@@ -1,0 +1,234 @@
+msgid ""
+msgstr ""
+"Language: ko\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain\n"
+"Content-Transfer-Encoding: 8bit; charset=UTF-8\n"
+
+msgid "Errors.Unknown"
+msgstr "알려지지 않은 오류"
+
+msgid "Errors.Aborted"
+msgstr "중지됨"
+
+msgid "Errors.ExportOpen"
+msgstr "%s 보내기 오류: '%s' 파일 열 수 없음"
+
+msgid "Errors.ExportWrite"
+msgstr "%s 보내기 오류: '%s' 파일 쓸 수 없음"
+
+msgid "Errors.FileNotFound"
+msgstr "'%s' 파일 찾을 수 없음"
+
+msgid "Errors.ObjectNotFound"
+msgstr "'%s %s.%s'오브젝트 찾기 실패"
+
+msgid "Errors.PackageNotFound"
+msgstr "패키지 '%s'용 파일 찾을 수 없음"
+
+msgid "Errors.PackageResolveFailed"
+msgstr "패키지명 찾을 수 없음"
+
+msgid "Errors.FilenameToPackage"
+msgstr "파일명 '%s'은 패키지명으로 변환할 수 없음"
+
+msgid "Errors.Sandbox"
+msgstr "본 샌드박스에서는 패키지 '%s'에 액세스할 수 없음"
+
+msgid "Errors.PackageVersion"
+msgstr "패키지 '%s' 버전 일치하지 않음"
+
+msgid "Errors.FailedLoad"
+msgstr "'%s 불러오기 실패': %s"
+
+msgid "Errors.ConfigNotFound"
+msgstr "구성파일에서 '%s' 찾을 수 없음"
+
+msgid "Errors.LoadClassMismatch"
+msgstr "%s는 %s.%s의 하위 클래스가 아님"
+
+msgid "Errors.NotDll"
+msgstr "'%s'은 DLL 패키지가 아님; 보낼 '%s' 찾을 수 없음"
+
+msgid "Errors.NotInDll"
+msgstr "'%s.dll'에서 '%s' 찾을 수 없음"
+
+msgid "Errors.FailedLoadPackage"
+msgstr "패키지 불러오기 실패: %s"
+
+msgid "Errors.FailedLoadObject"
+msgstr "'%s %s.%s' 불러오기 실패: %s"
+
+msgid "Errors.TransientImport"
+msgstr "임시 오브젝트 가져오기: %s"
+
+msgid "Errors.FailedSavePrivate"
+msgstr "%s 저장할 수 없음: 그래프는 외부의 별도 오브젝트 %s와 연결되어 있음"
+
+msgid "Errors.FailedImportPrivate"
+msgstr "별도 오브젝트 %s %s 가져오기 실패"
+
+msgid "Errors.FailedCreate"
+msgstr "생성하려는 %s %s 찾을 수 없음"
+
+msgid "Errors.FailedImport"
+msgstr "파일 '%s'에서 %s 찾을 수 없음"
+
+msgid "Errors.FailedSaveFile"
+msgstr "'%s'파일 저장 실패: %s"
+
+msgid "Errors.SaveWarning"
+msgstr "'%s' 저장 경고"
+
+msgid "Errors.NotPackaged"
+msgstr "오브젝트 패키지되지 않았음: %s %s"
+
+msgid "Errors.NotWithin"
+msgstr "오브젝트 %s %s는 %s 대신 %s에 생성되었음"
+
+msgid "Errors.Abstract"
+msgstr "오브젝트 %s 생성할 수 없음: 클래스 %s는 추상적임"
+
+msgid "Errors.NoReplace"
+msgstr "%s는 %s으로 대체할 수 없음"
+
+msgid "Errors.NoFindImport"
+msgstr "가져올 '%s' 파일 찾을 수 없음"
+
+msgid "Errors.ReadFileFailed"
+msgstr "가져올 '%s' 파일 읽기 실패"
+
+msgid "Errors.SeekFailed"
+msgstr "파일 탐색 오류"
+
+msgid "Errors.OpenFailed"
+msgstr "파일 열기 오류"
+
+msgid "Errors.WriteFailed"
+msgstr "파일 쓰기 실패"
+
+msgid "Errors.ReadEof"
+msgstr "파일의 끝을 넘었음"
+
+msgid "Errors.IniReadOnly"
+msgstr "%s 파일은 쓰기 방지가 되어 있음; 설정을 저장할 수 없음"
+
+msgid "Errors.UrlFailed"
+msgstr "URL 런칭 실패"
+
+msgid "Errors.Warning"
+msgstr "경고"
+
+msgid "Errors.Question"
+msgstr "질문"
+
+msgid "Errors.OutOfMemory"
+msgstr "가상 메모리가 부족합니다. 이의 방지를 위해서는 기본 하드 디스크에 충분한 공간을 확보해야 합니다."
+
+msgid "Errors.History"
+msgstr "히스토리"
+
+msgid "Errors.Assert"
+msgstr "어서트 실패: %s [파일:%s] [라인: %i]"
+
+msgid "Errors.Debug"
+msgstr "디버그 어서트 실패: %s [파일:%s] [라인: %i]"
+
+msgid "Errors.LinkerExists"
+msgstr "'%s'을 위한 링커는 이미 존재함"
+
+msgid "Errors.BinaryFormat"
+msgstr "'%s' 파일은 인식할 수 없는 데이터를 포함하고 있음"
+
+msgid "Errors.SerialSize"
+msgstr "%s: 시리얼 사이즈 불일치: 확보치 %i, 기대치 %i"
+
+msgid "Errors.ExportIndex"
+msgstr "보내기 색인 불량 %i/%i"
+
+msgid "Errors.ImportIndex"
+msgstr "가져오기 색인 불량 %i/%i"
+
+msgid "Errors.Password"
+msgstr "패스워드 인식 못함"
+
+msgid "Errors.Exec"
+msgstr "인식할 수 없는 명령어"
+
+msgid "Errors.BadProperty"
+msgstr "'%s': 불량하거나 없는 특성 '%s'"
+
+msgid "Errors.MisingIni"
+msgstr ".ini 파일 없음: %s"
+
+msgid "General.Product"
+msgstr "언리얼(Unreal)"
+
+msgid "General.Engine"
+msgstr "언리얼 엔진(Unreal Engine)"
+
+msgid "General.Copyright"
+msgstr "Copyright 2004 Epic Games, Inc."
+
+msgid "General.True"
+msgstr "True"
+
+msgid "General.False"
+msgstr "False"
+
+msgid "General.None"
+msgstr "None"
+
+msgid "General.Yes"
+msgstr "Yes"
+
+msgid "General.No"
+msgstr "No"
+
+msgid "Language.Language"
+msgstr "한국어(Korean)"
+
+msgid "Language.LangId"
+msgstr "18"
+
+msgid "Language.SubLangId"
+msgstr "1"
+
+msgid "Progress.Saving"
+msgstr "%s 파일을 저장중입니다..."
+
+msgid "Progress.Loading"
+msgstr "%s 파일을 불러오는중입니다..."
+
+msgid "Progress.Closing"
+msgstr "닫습니다"
+
+msgid "Public.Object"
+msgstr "(Name=Core.HelloWorldCommandlet,Class=Class,MetaClass=Core.Commandlet)"
+
+msgid "Public.Preferences"
+msgstr "(Caption=\"파일 시스템\",Parent=\"고급\",Class=Core.System,Immediate=True)"
+
+msgid "Query.OldVersion"
+msgstr "%s 파일은 호환되지 않는 이전 버전으로 저장되었으며, 인식을 못하거나, 다운될 수 있습니다. 계속하시겠습니까?"
+
+msgid "Query.Name"
+msgstr "이름:"
+
+msgid "Query.Password"
+msgstr "패스워드:"
+
+msgid "Query.PassPrompt"
+msgstr "이름과 패스워드를 입력하십시오:"
+
+msgid "Query.PassDlg"
+msgstr "신원 확인"
+
+msgid "Query.Overwrite"
+msgstr "'%s' 파일은 업데이트해야 합니다. 기존 버전 위에 겹쳐 쓰기를 하시겠습니까?"
+
+msgid "Query.OverwriteReadOnly"
+msgstr "'%s'는 읽기 전용입니다. 그래도 겹쳐 쓰기를 하시겠습니까?"
+
+msgid "Query.CheckoutPerforce"
+msgstr "'%s'는 읽기 전용입니다. 다시 확인을 하시겠습니까?"

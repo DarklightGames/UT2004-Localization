@@ -1,0 +1,42 @@
+msgid ""
+msgstr ""
+"Language: he\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain\n"
+"Content-Transfer-Encoding: 8bit; charset=UTF-8\n"
+
+msgid "LevelInfo0.Title"
+msgstr "Morpheus3"
+
+msgid "LevelSummary.Title"
+msgstr "Morpheus3"
+
+msgid "LevelSummary.Description"
+msgstr ".ןוציק תוביבסב חצנלו לגתסהל רינרוטה טלתא לש ותלוכיל ןיינעמ ןחבמ תוקפסמ ץראה רודכ לש הדיבכה חוכ לש תתחפומה העפשההו הלילדה הרפסומטאה .םאישב ליימ 12 לש םיהדמ הבוגל םיעיגמ וללה םינבמה תשולש ,םיחיתמ-לע םירמוח לש ינרדומה סנה תוכזב .התע הז הנבנש שדח Galaxyscraper Superstructure לש ושארב שממ תניוצמ הריז ואצמש ועדי LMC-ב"
+
+msgid "MessageTextureClient4.ScrollingMessage"
+msgstr "תוגירה %lf םע קחשמב ליבומ %lp"
+
+msgid "PhysicsVolume1.LocationName"
+msgstr "עקרקה לעמ ליימ 12"
+
+msgid "ZoneInfo0.LocationName"
+msgstr "בוהצה לדגמה םינפ"
+
+msgid "ZoneInfo1.LocationName"
+msgstr "לוחכה לדגמה םינפ"
+
+msgid "ZoneInfo2.LocationName"
+msgstr "עקרקה לעמ ליימ 12"
+
+msgid "ZoneInfo3.LocationName"
+msgstr "לוחכה לדגמה םינפ"
+
+msgid "ZoneInfo4.LocationName"
+msgstr "בוהצה לדגמה םינפ"
+
+msgid "ZoneInfo5.LocationName"
+msgstr "םודאה לדגמה םינפ"
+
+msgid "ZoneInfo6.LocationName"
+msgstr "םודאה לדגמה םינפ"

@@ -1,0 +1,234 @@
+msgid ""
+msgstr ""
+"Language: it\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain\n"
+"Content-Transfer-Encoding: 8bit; charset=UTF-8\n"
+
+msgid "Errors.Unknown"
+msgstr "Errore sconosciuto"
+
+msgid "Errors.Aborted"
+msgstr "Annullato"
+
+msgid "Errors.ExportOpen"
+msgstr "Errore di esportazione di %s: impossibile aprire il file '%s'"
+
+msgid "Errors.ExportWrite"
+msgstr "Errore di esportazione di %s: impossibile scrivere sul file '%s'"
+
+msgid "Errors.FileNotFound"
+msgstr "Impossibile trovare il file '%s'"
+
+msgid "Errors.ObjectNotFound"
+msgstr "Impossibile trovare l'oggetto '%s %s.%s'"
+
+msgid "Errors.PackageNotFound"
+msgstr "Impossibile trovare il file del pacchetto '%s'"
+
+msgid "Errors.PackageResolveFailed"
+msgstr "Impossibile risolvere il nome del pacchetto"
+
+msgid "Errors.FilenameToPackage"
+msgstr "Impossibile convertire il nome di file '%s' in un nome di pacchetto"
+
+msgid "Errors.Sandbox"
+msgstr "Il pacchetto '%s' non è accessibile in questo sandbox"
+
+msgid "Errors.PackageVersion"
+msgstr "Versione del pacchetto '%s' non corrispondente"
+
+msgid "Errors.FailedLoad"
+msgstr "Impossibile caricare '%s': %s"
+
+msgid "Errors.ConfigNotFound"
+msgstr "Impossibile trovare '%s' nel file di configurazione"
+
+msgid "Errors.LoadClassMismatch"
+msgstr "%s non è una classe figlia di %s.%s"
+
+msgid "Errors.NotDll"
+msgstr "%s' non è un pacchetto DLL; impossibile trovare l'esportazione '%s'"
+
+msgid "Errors.NotInDll"
+msgstr "Impossibile trovare '%s' in '%s.dll'"
+
+msgid "Errors.FailedLoadPackage"
+msgstr "Caricamento fallito del pacchetto: %s"
+
+msgid "Errors.FailedLoadObject"
+msgstr "Caricamento fallito di '%s %s.%s': %s"
+
+msgid "Errors.TransientImport"
+msgstr "Oggetto transiente importato: %s"
+
+msgid "Errors.FailedSavePrivate"
+msgstr "Impossibile salvare %s: il grafico è connesso all'oggetto esterno privato %s"
+
+msgid "Errors.FailedImportPrivate"
+msgstr "Impossibile importare l'oggetto privato %s %s"
+
+msgid "Errors.FailedCreate"
+msgstr "%s %s non trovato per la creazione"
+
+msgid "Errors.FailedImport"
+msgstr "Impossibile trovare %s nel file '%s'"
+
+msgid "Errors.FailedSaveFile"
+msgstr "Errore nel salvataggio del file '%s': %s"
+
+msgid "Errors.SaveWarning"
+msgstr "Errore nel salvataggio di '%s'"
+
+msgid "Errors.NotPackaged"
+msgstr "Oggetto non impacchettato: %s %s"
+
+msgid "Errors.NotWithin"
+msgstr "L'oggetto %s %s è stato creato in %s invece di %s"
+
+msgid "Errors.Abstract"
+msgstr "Impossibile creare l'oggetto %s: la classe %s è astratta"
+
+msgid "Errors.NoReplace"
+msgstr "Impossibile sostituire %s con %s"
+
+msgid "Errors.NoFindImport"
+msgstr "Impossibile trovare il file '%s' da importare"
+
+msgid "Errors.ReadFileFailed"
+msgstr "Impossibile leggere il file '%s' da importare"
+
+msgid "Errors.SeekFailed"
+msgstr "Errore di ricerca del file"
+
+msgid "Errors.OpenFailed"
+msgstr "Errore di apertura del file"
+
+msgid "Errors.WriteFailed"
+msgstr "Errore di scrittura sul file"
+
+msgid "Errors.ReadEof"
+msgstr "Lettura oltre la fine del file"
+
+msgid "Errors.IniReadOnly"
+msgstr "Il file %s è protetto in scrittura; impossibile salvare le impostazioni"
+
+msgid "Errors.UrlFailed"
+msgstr "Errore di apertura dell'URL"
+
+msgid "Errors.Warning"
+msgstr "Avviso"
+
+msgid "Errors.Question"
+msgstr "Domanda"
+
+msgid "Errors.OutOfMemory"
+msgstr "Memoria virtuale esaurita. Per prevenire questa circostanza, devi liberare altro spazio sul disco primario."
+
+msgid "Errors.History"
+msgstr "Storia"
+
+msgid "Errors.Assert"
+msgstr "Asserzione fallita: %s [File:%s] [Linea: %i]"
+
+msgid "Errors.Debug"
+msgstr "Asserzione di debug fallita: %s [File:%s] [Linea: %i]"
+
+msgid "Errors.LinkerExists"
+msgstr "Esiste già il collegatore per '%s'"
+
+msgid "Errors.BinaryFormat"
+msgstr "Il file '%s' contiene dati irriconoscibili"
+
+msgid "Errors.SerialSize"
+msgstr "%s: errore della lunghezza seriale: ricevuta %i, attesa %i"
+
+msgid "Errors.ExportIndex"
+msgstr "Indice di esportazione %i/%i corrotto"
+
+msgid "Errors.ImportIndex"
+msgstr "Indice di importazione %i/%i corrotto"
+
+msgid "Errors.Password"
+msgstr "Password non riconosciuta"
+
+msgid "Errors.Exec"
+msgstr "Comando non riconosciuto"
+
+msgid "Errors.BadProperty"
+msgstr "%s': proprietà '%s' corrotta o mancante"
+
+msgid "Errors.MisingIni"
+msgstr "File .ini mancante: %s"
+
+msgid "General.Product"
+msgstr "Unreal"
+
+msgid "General.Engine"
+msgstr "Motore di Unreal"
+
+msgid "General.Copyright"
+msgstr "Copyright 2004 Epic Games, Inc."
+
+msgid "General.True"
+msgstr "Vero"
+
+msgid "General.False"
+msgstr "Falso"
+
+msgid "General.None"
+msgstr "Nessuno"
+
+msgid "General.Yes"
+msgstr "Sì"
+
+msgid "General.No"
+msgstr "No"
+
+msgid "Language.Language"
+msgstr "Italiano"
+
+msgid "Language.LangId"
+msgstr "16"
+
+msgid "Language.SubLangId"
+msgstr "0"
+
+msgid "Progress.Saving"
+msgstr "Salvataggio file %s..."
+
+msgid "Progress.Loading"
+msgstr "Caricamento file %s..."
+
+msgid "Progress.Closing"
+msgstr "Chiusura"
+
+msgid "Public.Object"
+msgstr "(Name=Core.HelloWorldCommandlet,Class=Class,MetaClass=Core.Commandlet)"
+
+msgid "Public.Preferences"
+msgstr "(Caption=\"File System\",Parent=\"Advanced\",Class=Core.System,Immediate=True)"
+
+msgid "Query.OldVersion"
+msgstr "Il file %s è stato salvato da una versione precedente, non compatibile verso il basso con questa. Leggendolo, potrebbe verificarsi un errore e il blocco del programma. Vuoi proseguire lo stesso?"
+
+msgid "Query.Name"
+msgstr "Nome:"
+
+msgid "Query.Password"
+msgstr "Password:"
+
+msgid "Query.PassPrompt"
+msgstr "Inserisci nome e password:"
+
+msgid "Query.PassDlg"
+msgstr "Controllo identità"
+
+msgid "Query.Overwrite"
+msgstr "Il file '%s' deve essere aggiornato. Vuoi sovrascrivere la versione esistente?"
+
+msgid "Query.OverwriteReadOnly"
+msgstr "%s' è indicato come file di sola scrittura. Vuoi sovrascrivere?"
+
+msgid "Query.CheckoutPerforce"
+msgstr "%s' è di sola lettura. Vuoi forzare l'operazione?"

@@ -1,0 +1,72 @@
+msgid ""
+msgstr ""
+"Language: en\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain\n"
+"Content-Transfer-Encoding: 8bit; charset=UTF-8\n"
+
+msgid "LevelInfo0.Title"
+msgstr "Grendelkeep"
+
+msgid "LevelInfo6.Title"
+msgstr "Grendelkeep"
+
+msgid "LevelSummary.Title"
+msgstr "Grendelkeep"
+
+msgid "LevelSummary.Description"
+msgstr "Prieth Callas was a hard, cruel man, fond of torturing his enemies before sending them to their deaths. He raised creatures of great size and ferocity, setting them against his prisoners in arenas of his own creation. Grendelkeep is the last of his diabolical constructions, left to fall into ruin after Callas was dragged from the battlements by his own men and fed to the creatures he bred in the dark kennels below. The rain has washed away the blood, but the evil that bred here has left a much deeper stain."
+
+msgid "ZoneInfo0.LocationName"
+msgstr "Great Room Hall"
+
+msgid "ZoneInfo1.LocationName"
+msgstr "Great Room"
+
+msgid "ZoneInfo10.LocationName"
+msgstr "Sniper Nest"
+
+msgid "ZoneInfo11.LocationName"
+msgstr "Great Room Hall"
+
+msgid "ZoneInfo12.LocationName"
+msgstr "Lower Flak Hall"
+
+msgid "ZoneInfo13.LocationName"
+msgstr "Lower Flak Hall"
+
+msgid "ZoneInfo14.LocationName"
+msgstr "Great Room Hall"
+
+msgid "ZoneInfo2.LocationName"
+msgstr "Great Amp Hall"
+
+msgid "ZoneInfo28.LocationName"
+msgstr "Upper Rocket Hall"
+
+msgid "ZoneInfo3.LocationName"
+msgstr "Upper Rocket Hall"
+
+msgid "ZoneInfo30.LocationName"
+msgstr "Great Room"
+
+msgid "ZoneInfo31.LocationName"
+msgstr "Great Room"
+
+msgid "ZoneInfo4.LocationName"
+msgstr "Great Room"
+
+msgid "ZoneInfo5.LocationName"
+msgstr "Upper Rocket Hall"
+
+msgid "ZoneInfo6.LocationName"
+msgstr "Mini Hall"
+
+msgid "ZoneInfo7.LocationName"
+msgstr "Mini Hall"
+
+msgid "ZoneInfo8.LocationName"
+msgstr "Great Tower"
+
+msgid "ZoneInfo9.LocationName"
+msgstr "Sniper Nest"

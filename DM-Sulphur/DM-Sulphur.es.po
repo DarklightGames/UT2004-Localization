@@ -1,0 +1,21 @@
+msgid ""
+msgstr ""
+"Language: es\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain\n"
+"Content-Transfer-Encoding: 8bit; charset=UTF-8\n"
+
+msgid "LevelInfo0.Title"
+msgstr "Azufre"
+
+msgid "LevelSummary.Title"
+msgstr "Azufre"
+
+msgid "LevelSummary.Description"
+msgstr "¿Te gustaría estar aquí? Probablemente no. Desde la pérdida de la Capa de Ozono, estas estaciones de control meteorológico sufren tormentas permanentes y fuertes vientos. La interminable lluvia ácida ha corroído lo que en su día fueron orgullosos ejemplos del progreso tecnológico, reduciéndolos a oxidados armatostes que dominan el horizonte."
+
+msgid "PhysicsVolume3.LocationName"
+msgstr "Seis millas Sobre El Nivel Del Mar"
+
+msgid "ZoneInfo3.LocationName"
+msgstr "6 millas Sobre El Nivel Del Mar"

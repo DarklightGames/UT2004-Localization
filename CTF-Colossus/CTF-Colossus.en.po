@@ -1,0 +1,42 @@
+msgid ""
+msgstr ""
+"Language: en\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain\n"
+"Content-Transfer-Encoding: 8bit; charset=UTF-8\n"
+
+msgid "LevelInfo0.Title"
+msgstr "Colossus"
+
+msgid "LevelSummary.Title"
+msgstr "Colossus"
+
+msgid "LevelSummary.Description"
+msgstr "By taking advantage of the fast moving high ground and the relative cover of the low, tactically proficient players can make their way to the flag practically unscathed.  Returning with the flag, on the other hand, is another matter altogether."
+
+msgid "Volume0.LocationName"
+msgstr "Blue Rear Base"
+
+msgid "Volume1.LocationName"
+msgstr "Blue Forward Base"
+
+msgid "Volume2.LocationName"
+msgstr "Neutral Zone"
+
+msgid "Volume3.LocationName"
+msgstr "Red Forward Base"
+
+msgid "Volume4.LocationName"
+msgstr "Red Rear Base"
+
+msgid "ZoneInfo1.LocationName"
+msgstr "Red Bunker"
+
+msgid "ZoneInfo2.LocationName"
+msgstr "Blue Bunker"
+
+msgid "xBlueFlagBase0.ObjectiveName"
+msgstr "BlueFlagBase"
+
+msgid "xRedFlagBase0.ObjectiveName"
+msgstr "RedFlagBase"

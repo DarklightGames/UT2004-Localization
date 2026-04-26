@@ -1,0 +1,126 @@
+msgid ""
+msgstr ""
+"Language: ru\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain\n"
+"Content-Transfer-Encoding: 8bit; charset=UTF-8\n"
+
+msgid "LevelInfo0.Title"
+msgstr "Temple Of Anubis"
+
+msgid "LevelInfo6.Title"
+msgstr "Temple Of Anubis"
+
+msgid "LevelSummary.Title"
+msgstr "Temple Of Anubis"
+
+msgid "ZoneInfo0.LocationName"
+msgstr "Искупитель"
+
+msgid "ZoneInfo1.LocationName"
+msgstr "Песчаная дюна (Суперщит)"
+
+msgid "ZoneInfo10.LocationName"
+msgstr "Южная точка возрождения Синих"
+
+msgid "ZoneInfo12.LocationName"
+msgstr "Южная точка возрождения Синих"
+
+msgid "ZoneInfo13.LocationName"
+msgstr "Южная точка возрождения Синих"
+
+msgid "ZoneInfo14.LocationName"
+msgstr "Верхний северный проход Красных"
+
+msgid "ZoneInfo15.LocationName"
+msgstr "База Красных"
+
+msgid "ZoneInfo16.LocationName"
+msgstr "База Красных"
+
+msgid "ZoneInfo17.LocationName"
+msgstr "Северная точка возрождения Красных"
+
+msgid "ZoneInfo18.LocationName"
+msgstr "Северная точка возрождения Синих"
+
+msgid "ZoneInfo19.LocationName"
+msgstr "Южная точка возрождения Красных"
+
+msgid "ZoneInfo2.LocationName"
+msgstr "Помещение с Ракетной установкой"
+
+msgid "ZoneInfo20.LocationName"
+msgstr "Южная точка возрождения Красных"
+
+msgid "ZoneInfo21.LocationName"
+msgstr "Южная точка возрождения Красных"
+
+msgid "ZoneInfo22.LocationName"
+msgstr "Южная точка возрождения Красных"
+
+msgid "ZoneInfo23.LocationName"
+msgstr "Северная точка возрождения Синих"
+
+msgid "ZoneInfo24.LocationName"
+msgstr "Северная точка возрождения Синих"
+
+msgid "ZoneInfo25.LocationName"
+msgstr "Центр"
+
+msgid "ZoneInfo26.LocationName"
+msgstr "Помещение с Осколочной пушкой"
+
+msgid "ZoneInfo27.LocationName"
+msgstr "Помещение с Осколочной пушкой"
+
+msgid "ZoneInfo28.LocationName"
+msgstr "Помещение с Ракетной установкой"
+
+msgid "ZoneInfo29.LocationName"
+msgstr "Центр (Красная сторона)"
+
+msgid "ZoneInfo3.LocationName"
+msgstr "Южная точка возрождения Красных"
+
+msgid "ZoneInfo30.LocationName"
+msgstr "Внутренний двор Красных"
+
+msgid "ZoneInfo31.LocationName"
+msgstr "Центр (Синяя сторона)"
+
+msgid "ZoneInfo32.LocationName"
+msgstr "Внутренний двор Красных"
+
+msgid "ZoneInfo33.LocationName"
+msgstr "Верхний южный проход Красных"
+
+msgid "ZoneInfo34.LocationName"
+msgstr "Верхний северный проход Красных"
+
+msgid "ZoneInfo35.LocationName"
+msgstr "Верхний северный проход Синих"
+
+msgid "ZoneInfo36.LocationName"
+msgstr "Верхний южный проход Красных"
+
+msgid "ZoneInfo37.LocationName"
+msgstr "Верхний северный проход Синих"
+
+msgid "ZoneInfo38.LocationName"
+msgstr "Верхний южный проход Синих"
+
+msgid "ZoneInfo39.LocationName"
+msgstr "Верхний южный проход Синих"
+
+msgid "ZoneInfo4.LocationName"
+msgstr "Внутренний двор Синих"
+
+msgid "ZoneInfo5.LocationName"
+msgstr "Внутренний двор Синих"
+
+msgid "ZoneInfo8.LocationName"
+msgstr "База Синих"
+
+msgid "ZoneInfo9.LocationName"
+msgstr "База Синих"

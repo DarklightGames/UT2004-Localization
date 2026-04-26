@@ -1,0 +1,45 @@
+msgid ""
+msgstr ""
+"Language: he\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain\n"
+"Content-Transfer-Encoding: 8bit; charset=UTF-8\n"
+
+msgid "LevelInfo0.Title"
+msgstr "Grassyknoll"
+
+msgid "LevelSummary.Title"
+msgstr "Grassyknoll"
+
+msgid "LevelSummary.Description"
+msgstr " .התיבה לגדה תא ףוס-ףוס ריזחהל ידכ סיבהל שיש םיביוא תרוש קר — היצריפסנוק ןיאו םסק ירודכ ןאכ ןיא .הדיחיה הבושתה אוה ךורחה רשבה ץופצפ .הארנ יתלב ביואל געולה ,המזלפ הבור לש יריה לילצל ףרוטמ קוחצ דהדהמ םינפלמ םש יא .םדה לש יתכתמה חירה תאו ,תירפוגהו תטהולה תכתמה תנחצ תא ומע איבמ םיצעה ןיב םח חור בשמ"
+
+msgid "LimitationVolume1.LocationName"
+msgstr "םישקומה הדש"
+
+msgid "PhysicsVolume12.LocationName"
+msgstr "םודאה ינוציחה רוזאה"
+
+msgid "PhysicsVolume13.LocationName"
+msgstr "לוחכה ינוציחה רוזאה"
+
+msgid "Volume0.LocationName"
+msgstr "לוחכה ןילנרדאה רוזא"
+
+msgid "Volume1.LocationName"
+msgstr "םיפלצה רעי"
+
+msgid "Volume2.LocationName"
+msgstr "Super Shield-ה רוזא"
+
+msgid "Volume3.LocationName"
+msgstr "םודאה ןילנרדאה רוזא"
+
+msgid "Volume4.LocationName"
+msgstr "Double Damage-ה רוזא"
+
+msgid "Volume5.LocationName"
+msgstr "לוחכה סיסבה"
+
+msgid "Volume6.LocationName"
+msgstr "םודאה סיסבה"

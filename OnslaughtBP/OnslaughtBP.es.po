@@ -1,0 +1,90 @@
+msgid ""
+msgstr ""
+"Language: es\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain\n"
+"Content-Transfer-Encoding: 8bit; charset=UTF-8\n"
+
+msgid "DamTypeArtilleryShell.DeathString"
+msgstr "%k ha arruinado el desfile de %o."
+
+msgid "DamTypeArtilleryShell.FemaleSuicide"
+msgstr "Un ataque de artillería se ha cargado a %o."
+
+msgid "DamTypeArtilleryShell.MaleSuicide"
+msgstr "Un ataque de artillería se ha cargado a %o."
+
+msgid "DamTypeONSCicadaLaser.DeathString"
+msgstr "El rayo de %k desintegró a %o."
+
+msgid "DamTypeONSCicadaLaser.FemaleSuicide"
+msgstr "%o utilizó su rayó en sí misma."
+
+msgid "DamTypeONSCicadaLaser.MaleSuicide"
+msgstr "%o utilizó su rayó en sí mismo."
+
+msgid "DamTypeONSCicadaRocket.DeathString"
+msgstr "%k hizo volar en pedazos a %o."
+
+msgid "DamTypeONSCicadaRocket.FemaleSuicide"
+msgstr "%o se ha autoinmolado."
+
+msgid "DamTypeONSCicadaRocket.MaleSuicide"
+msgstr "%o se ha autoinmolado."
+
+msgid "DamTypeShockTankProximityExplosion.DeathString"
+msgstr "%o se ha acercado demasiado al Paladin de %k."
+
+msgid "DamTypeShockTankShockBall.DeathString"
+msgstr "%o no ha podido evitar la explosión del Paladin de %k."
+
+msgid "MutVehiclePickups.FriendlyName"
+msgstr "Vehículos Recolectores"
+
+msgid "MutVehiclePickups.Description"
+msgstr "Los vehículos recogerán los items y se los darán al conductor."
+
+msgid "MutBonusVehicles.FriendlyName"
+msgstr "Vehículos Adicionales"
+
+msgid "MutBonusVehicles.Description"
+msgstr "En ciertos mapas oficiales, ciertos vehículos son reemplazados por el Cicada, el SPMA o el Paladin."
+
+msgid "ONSArtillery.VehiclePositionString"
+msgstr "en un SPMA"
+
+msgid "ONSArtillery.VehicleNameString"
+msgstr "SPMA"
+
+msgid "ONSArtillerySideGunPawn.VehiclePositionString"
+msgstr "en la Torreta Lateral de un SPMA"
+
+msgid "ONSArtillerySideGunPawn.VehicleNameString"
+msgstr "Torreta Lateral de SPMA"
+
+msgid "ONSDualACGatlingGunPawn.LockedMsg"
+msgstr " APROXIMÁNDOSE "
+
+msgid "ONSDualACGatlingGunPawn.VehiclePositionString"
+msgstr "en una Torreta Láser de Cicada"
+
+msgid "ONSDualACGatlingGunPawn.VehicleNameString"
+msgstr "Torreta Láser de Cicada"
+
+msgid "ONSDualAttackCraft.LockedMsg"
+msgstr " Bloqueado "
+
+msgid "ONSDualAttackCraft.CoPilotLabel"
+msgstr "En los Cañones"
+
+msgid "ONSDualAttackCraft.VehiclePositionString"
+msgstr "en un Cicada"
+
+msgid "ONSDualAttackCraft.VehicleNameString"
+msgstr "Cicada"
+
+msgid "ONSShockTank.VehiclePositionString"
+msgstr "en un Paladin"
+
+msgid "ONSShockTank.VehicleNameString"
+msgstr "Paladin"

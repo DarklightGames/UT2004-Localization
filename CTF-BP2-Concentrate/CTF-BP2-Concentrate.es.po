@@ -1,0 +1,105 @@
+msgid ""
+msgstr ""
+"Language: es\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain\n"
+"Content-Transfer-Encoding: 8bit; charset=UTF-8\n"
+
+msgid "LevelInfo0.Title"
+msgstr "Concentrado"
+
+msgid "LevelSummary.Title"
+msgstr "Concentrado"
+
+msgid "LevelSummary.Description"
+msgstr "En este puesto avanzado abandonado en lo profundo de los mares Eloreanos, no hay escapatoria para los que luchan, excepto a través de la victoria. La única salida es a través."
+
+msgid "PhysicsVolume0.LocationName"
+msgstr "Pozo de Pinchos Rojos"
+
+msgid "PhysicsVolume1.LocationName"
+msgstr "Pozo de Pinchos Azules"
+
+msgid "PhysicsVolume2.LocationName"
+msgstr "Pozo de Pinchos Azules"
+
+msgid "PhysicsVolume3.LocationName"
+msgstr "Pozo de Pinchos Azules"
+
+msgid "PhysicsVolume4.LocationName"
+msgstr "Pozo de Pinchos Rojos"
+
+msgid "PhysicsVolume5.LocationName"
+msgstr "Pozo de Pinchos Rojos"
+
+msgid "Volume1.LocationName"
+msgstr "Pozo de Bandera Azul"
+
+msgid "Volume10.LocationName"
+msgstr "Área Superior Roja"
+
+msgid "Volume11.LocationName"
+msgstr "Sala de Bandera Roja"
+
+msgid "Volume12.LocationName"
+msgstr "Área de Reaparición Roja"
+
+msgid "Volume3.LocationName"
+msgstr "Area Central"
+
+msgid "Volume4.LocationName"
+msgstr "Área Superior Azul"
+
+msgid "Volume5.LocationName"
+msgstr "Área Superior Azul"
+
+msgid "Volume6.LocationName"
+msgstr "Sala de Bandera Azul"
+
+msgid "Volume7.LocationName"
+msgstr "Pozo de Bandera Roja"
+
+msgid "Volume8.LocationName"
+msgstr "Área de Reaparición Azul"
+
+msgid "Volume9.LocationName"
+msgstr "Área Superior Roja"
+
+msgid "ZoneInfo0.LocationName"
+msgstr "En Algún Otro Lugar"
+
+msgid "ZoneInfo1.LocationName"
+msgstr "Corredor Superior Rojo"
+
+msgid "ZoneInfo2.LocationName"
+msgstr "Corredor Inferior Rojo"
+
+msgid "ZoneInfo3.LocationName"
+msgstr "Corredor Inferior Azul"
+
+msgid "ZoneInfo4.LocationName"
+msgstr "Corredor Superior Azul"
+
+msgid "ZoneInfo5.LocationName"
+msgstr "Base Azul"
+
+msgid "ZoneInfo6.LocationName"
+msgstr "Base Roja"
+
+msgid "fell_nogibs.DeathString"
+msgstr "%o ha tenido un puntiagudo final."
+
+msgid "fell_nogibs.FemaleSuicide"
+msgstr "%o ha tenido un puntiagudo final."
+
+msgid "fell_nogibs.MaleSuicide"
+msgstr "%o ha tenido un puntiagudo final."
+
+msgid "fell_nogibs2.DeathString"
+msgstr "%o se ha caído."
+
+msgid "fell_nogibs2.FemaleSuicide"
+msgstr "%o se ha caído."
+
+msgid "fell_nogibs2.MaleSuicide"
+msgstr "%o se ha caído."

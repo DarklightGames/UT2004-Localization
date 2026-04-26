@@ -1,0 +1,21 @@
+msgid ""
+msgstr ""
+"Language: en\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain\n"
+"Content-Transfer-Encoding: 8bit; charset=UTF-8\n"
+
+msgid "LevelInfo0.Title"
+msgstr "Sulphur"
+
+msgid "LevelSummary.Title"
+msgstr "Sulphur"
+
+msgid "LevelSummary.Description"
+msgstr "Wish you were here? Probably not. Since the loss of the O-Zone Layer, this venue of Weather Control Stations has been become home to permanent storms and high winds. The endless sulphuric acid rain that lashes down has rotted these once proud examples of technological progress into nothing more than rusting hulks that dominate the skyline."
+
+msgid "PhysicsVolume3.LocationName"
+msgstr "Six Miles Above Sea Level"
+
+msgid "ZoneInfo3.LocationName"
+msgstr "6 Miles Above Sea Level"

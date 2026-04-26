@@ -1,0 +1,42 @@
+msgid ""
+msgstr ""
+"Language: es\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain\n"
+"Content-Transfer-Encoding: 8bit; charset=UTF-8\n"
+
+msgid "LevelInfo0.Title"
+msgstr "Polvo de Hierro"
+
+msgid "LevelSummary.Title"
+msgstr "Polvo de Hierro"
+
+msgid "LevelSummary.Description"
+msgstr "¿Pan comido? Sí, claro... ¡prepárate para convertirte en un veterano curtido!"
+
+msgid "ZoneInfo1.LocationName"
+msgstr "Ascensor de Superescudo"
+
+msgid "ZoneInfo10.LocationName"
+msgstr "Ascensor Izquierdo"
+
+msgid "ZoneInfo2.LocationName"
+msgstr "Ascensor Derecho"
+
+msgid "ZoneInfo4.LocationName"
+msgstr "Arcos de Ametralladora"
+
+msgid "ZoneInfo5.LocationName"
+msgstr "Zona de Enlazadora"
+
+msgid "ZoneInfo6.LocationName"
+msgstr "Doble Salud"
+
+msgid "ZoneInfo7.LocationName"
+msgstr "Zona de Escudo"
+
+msgid "ZoneInfo8.LocationName"
+msgstr "Cámara Circular"
+
+msgid "ZoneInfo9.LocationName"
+msgstr "Pasarelas"

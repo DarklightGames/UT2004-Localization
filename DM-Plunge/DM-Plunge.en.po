@@ -1,0 +1,54 @@
+msgid ""
+msgstr ""
+"Language: en\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain\n"
+"Content-Transfer-Encoding: 8bit; charset=UTF-8\n"
+
+msgid "LevelInfo0.Title"
+msgstr "Plunge"
+
+msgid "LevelSummary.Title"
+msgstr "Plunge"
+
+msgid "PhysicsVolume0.LocationName"
+msgstr "8 Miles High"
+
+msgid "ZoneInfo1.LocationName"
+msgstr "Outside"
+
+msgid "ZoneInfo2.LocationName"
+msgstr "Green Tower Corridor"
+
+msgid "ZoneInfo4.LocationName"
+msgstr "Pink Tower - Bottom"
+
+msgid "ZoneInfo6.LocationName"
+msgstr "Green Tower Corridor"
+
+msgid "ZoneInfo7.LocationName"
+msgstr "Green Tower Corridor"
+
+msgid "ZoneInfo8.LocationName"
+msgstr "Green Tower Corridor"
+
+msgid "ZoneInfo13.LocationName"
+msgstr "Yellow Tower Corridor"
+
+msgid "ZoneInfo21.LocationName"
+msgstr "Yellow Tower Corridor"
+
+msgid "ZoneInfo22.LocationName"
+msgstr "Yellow Tower Corridor"
+
+msgid "ZoneInfo23.LocationName"
+msgstr "Yellow Tower Corridor"
+
+msgid "ZoneInfo24.LocationName"
+msgstr "Yellow Tower Corridor"
+
+msgid "ZoneInfo25.LocationName"
+msgstr "Yellow Tower Boiler"
+
+msgid "ZoneInfo27.LocationName"
+msgstr "Yellow Tower Spawn"

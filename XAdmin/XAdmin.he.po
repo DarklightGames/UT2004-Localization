@@ -1,0 +1,204 @@
+msgid ""
+msgstr ""
+"Language: he\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain\n"
+"Content-Transfer-Encoding: 8bit; charset=UTF-8\n"
+
+msgid "AdminIni.Msg_FinishGameEditFirst"
+msgstr "הפמה לש שדחמ הלעפה ינפל קחשמה תכירע תא םייסל ךילע"
+
+msgid "AdminIni.Msg_FinishGameRestart"
+msgstr "הלש שדחמ הלעפה וא הפמה יוניש ינפל קחשמה תכירע תא םייסל ךילע"
+
+msgid "AdminIni.Msg_MutNeedGameEdit"
+msgstr "'Mutators' תודוקפ ינפל 'Game Edit' תדוקפב שמתשהל ךילע"
+
+msgid "AdminIni.Msg_NoMutatorInUse"
+msgstr "שומישב Mutators ןיא"
+
+msgid "AdminIni.Msg_NoUnusedMuts"
+msgstr "שומישב םניאש Mutators ואצמנ אל"
+
+msgid "AdminIni.Msg_AddedMutator"
+msgstr ".שומישבש Mutators-ה תמישרל ףסונ '%Mutator%'"
+
+msgid "AdminIni.Msg_ErrAddingMutator"
+msgstr "שומישבש Mutators-ה תמישרל '%Mutator%' תפסוהב האיגש"
+
+msgid "AdminIni.Msg_RemovedMutator"
+msgstr "שומישבש Mutators-ה תמישרמ רסוה '%Mutator%'"
+
+msgid "AdminIni.Msg_ErrRemovingMutator"
+msgstr "שומישבש Mutators-ה תמישרמ '%Mutator%' תרסהב האיגש"
+
+msgid "AdminIni.Msg_MapListNeedGameEdit"
+msgstr "'MapList' תדוקפ ינפל 'Game Edit' תדוקפב שמתשהל ךילע"
+
+msgid "AdminIni.Msg_MustEndGameEdit"
+msgstr "קחשמה תכירע תא הליחת םייסל ךילע"
+
+msgid "AdminIni.Msg_EditingClass"
+msgstr "%Class% תא ךרוע"
+
+msgid "AdminIni.Msg_EditFailed"
+msgstr "הכירעה תלחתהב לשכ"
+
+msgid "AdminIni.Msg_AlreadyEdited"
+msgstr "רחא והשימ ידיב ךרענ רבכ קחשמה"
+
+msgid "AdminIni.Msg_NotEditing"
+msgstr "'Game Edit'-ב הליחת שמתשה ;קחשמה תורדגה תא ךרוע ךניא"
+
+msgid "AdminIni.Msg_EditingCompleted"
+msgstr "המלשוה הכירעה"
+
+msgid "AdminIni.Msg_EditingCancelled"
+msgstr "הלטוב הכירעה"
+
+msgid "AdminIni.Msg_NoBotGameFull"
+msgstr ".אלמ קחשמה ,טוב ףיסוהל ןתינ אל"
+
+msgid "AdminIni.Msg_NoAddNamedBot"
+msgstr "ליחתה קחשמהש רחאל קר תומשב םיטוב ףיסוהל רשפא"
+
+msgid "AdminIni.Msg_NoBotsPlaying"
+msgstr "קחשמב םיטוב עגרכ ןיא"
+
+msgid "AdminIni.Msg_GameNoSupportBots"
+msgstr "םיטובב ךמות וניא יחכונה קחשמה גוס"
+
+msgid "AdminIni.Msg_StatsNoBots"
+msgstr "לעפומ Worlds Stats רשאכ םיטובב טולשל ןתינ אל"
+
+msgid "AdminIni.Msg_SetBotNeedVal"
+msgstr "0 32-ל ןיב ירפסמ ךרע תשרוד וזה הדוקפה"
+
+msgid "xExtraPrivs.LoadMsg"
+msgstr "ונעטנ תופסונ תואשרה"
+
+msgid "xExtraPrivs.MainPrivs"
+msgstr "X"
+
+msgid "xExtraPrivs.SubPrivs"
+msgstr "Xb|Xc|Xp|Xs|Xi|Xv|Xm"
+
+msgid "xExtraPrivs.Tags<0>"
+msgstr "תונוש"
+
+msgid "xExtraPrivs.Tags<1>"
+msgstr "טוב תמר תעיבק"
+
+msgid "xExtraPrivs.Tags<2>"
+msgstr "ףוסמב שומיש"
+
+msgid "xExtraPrivs.Tags<3>"
+msgstr "םינקחש תמישר"
+
+msgid "xExtraPrivs.Tags<4>"
+msgstr "WebAdmin-ה ןיקס יוניש"
+
+msgid "xExtraPrivs.Tags<5>"
+msgstr "השיג תוינידמ לוהינ"
+
+msgid "xExtraPrivs.Tags<6>"
+msgstr "ילוק טא׳צ לוהינ"
+
+msgid "xExtraPrivs.Tags<7>"
+msgstr "קחשמ תרדגה"
+
+msgid "xGamePrivs.LoadMsg"
+msgstr "ונעטנ קחשמו תופמ תואשרה"
+
+msgid "xGamePrivs.MainPrivs"
+msgstr "M"
+
+msgid "xGamePrivs.SubPrivs"
+msgstr "Mr|Mt|Mm|Ml|Ms|Mu|Mb|Ma"
+
+msgid "xGamePrivs.Tags<0>"
+msgstr "קחשמ תורדגה/תופמ"
+
+msgid "xGamePrivs.Tags<1>"
+msgstr "הפמ שדחמ לעפה"
+
+msgid "xGamePrivs.Tags<2>"
+msgstr "קחשמ גוס הנש"
+
+msgid "xGamePrivs.Tags<3>"
+msgstr "הפמ הנש"
+
+msgid "xGamePrivs.Tags<4>"
+msgstr "תופמ תייצטור לוהינ"
+
+msgid "xGamePrivs.Tags<5>"
+msgstr "קחשמ תורדגה"
+
+msgid "xGamePrivs.Tags<6>"
+msgstr "Mutators תריחב"
+
+msgid "xGamePrivs.Tags<7>"
+msgstr "םיטוב לש הרסה/הפסוה"
+
+msgid "xGamePrivs.Tags<8>"
+msgstr "קחשמה בצמ"
+
+msgid "xKickPrivs.LoadMsg"
+msgstr "ונעטנ Kick Ban-ו תואשרה"
+
+msgid "xKickPrivs.MainPrivs"
+msgstr "K"
+
+msgid "xKickPrivs.SubPrivs"
+msgstr "Kp|Kb|Ko"
+
+msgid "xKickPrivs.Tags<0>"
+msgstr "Kick/Ban"
+
+msgid "xKickPrivs.Tags<1>"
+msgstr "הצוחה םינקחש רבעה"
+
+msgid "xKickPrivs.Tags<2>"
+msgstr "םינקחש םוסח"
+
+msgid "xKickPrivs.Tags<3>"
+msgstr "הצוחה םיטוב רבעה"
+
+msgid "xUserGroupPrivs.LoadMsg"
+msgstr "ןעטנ תוצובקו םילהנמ לוהינ"
+
+msgid "xUserGroupPrivs.MainPrivs"
+msgstr "A|G"
+
+msgid "xUserGroupPrivs.SubPrivs"
+msgstr "Al|Aa|Ae|Ag|Am|Gl|Ga|Ge"
+
+msgid "xUserGroupPrivs.Tags<0>"
+msgstr "םישמתשמ"
+
+msgid "xUserGroupPrivs.Tags<1>"
+msgstr "םילהנמ גצה"
+
+msgid "xUserGroupPrivs.Tags<2>"
+msgstr "םילהנמ רסה/ףסוה"
+
+msgid "xUserGroupPrivs.Tags<3>"
+msgstr "םילהנמ ךורע"
+
+msgid "xUserGroupPrivs.Tags<4>"
+msgstr "תוצובק ךייש"
+
+msgid "xUserGroupPrivs.Tags<5>"
+msgstr "םילהנמל ךופה"
+
+msgid "xUserGroupPrivs.Tags<6>"
+msgstr "תוצובק"
+
+msgid "xUserGroupPrivs.Tags<7>"
+msgstr "תוצובק גצה"
+
+msgid "xUserGroupPrivs.Tags<8>"
+msgstr "תוצובק רסה/ףסוה"
+
+msgid "xUserGroupPrivs.Tags<9>"
+msgstr "תוצובק ךורע"

@@ -1,0 +1,123 @@
+msgid ""
+msgstr ""
+"Language: he\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain\n"
+"Content-Transfer-Encoding: 8bit; charset=UTF-8\n"
+
+msgid "LevelInfo0.Title"
+msgstr "Twin Tombs"
+
+msgid "LevelSummary.Title"
+msgstr "Twin Tombs"
+
+msgid "ZoneInfo0.LocationName"
+msgstr "לוחכה ןוילעה ןורדסמה"
+
+msgid "ZoneInfo1.LocationName"
+msgstr "לוחכה סיסבה"
+
+msgid "ZoneInfo11.LocationName"
+msgstr "םודאה סיסבה"
+
+msgid "ZoneInfo12.LocationName"
+msgstr "םודאה ןותחתה ןורדסמה"
+
+msgid "ZoneInfo13.LocationName"
+msgstr "םימודאה הציפקה יחטשמ"
+
+msgid "ZoneInfo15.LocationName"
+msgstr "םילוחכה הציפקה יחטשמ"
+
+msgid "ZoneInfo16.LocationName"
+msgstr "םודאה ןוילעה ןורדסמה"
+
+msgid "ZoneInfo17.LocationName"
+msgstr "םודאה גגה"
+
+msgid "ZoneInfo18.LocationName"
+msgstr "לוחכה ןותחתה ןורדסמה"
+
+msgid "ZoneInfo19.LocationName"
+msgstr "לוחכה ןוילעה ןורדסמה"
+
+msgid "ZoneInfo2.LocationName"
+msgstr "ינוציחה רוזאה"
+
+msgid "ZoneInfo21.LocationName"
+msgstr "םודאה ןותחתה ןורדסמה"
+
+msgid "ZoneInfo23.LocationName"
+msgstr "םודאה ןותחתה ןורדסמה"
+
+msgid "ZoneInfo24.LocationName"
+msgstr "לוחכה גגה"
+
+msgid "ZoneInfo26.LocationName"
+msgstr "םודאה סיסבה"
+
+msgid "ZoneInfo27.LocationName"
+msgstr "לוחכה ןותחתה ןורדסמה"
+
+msgid "ZoneInfo28.LocationName"
+msgstr "הלוחכה האובמה"
+
+msgid "ZoneInfo29.LocationName"
+msgstr "הלוחכה האובמה"
+
+msgid "ZoneInfo3.LocationName"
+msgstr "המודאה האובמה"
+
+msgid "ZoneInfo30.LocationName"
+msgstr "לוחכה ןוילעה ןורדסמה"
+
+msgid "ZoneInfo31.LocationName"
+msgstr "לוחכה ןוילעה ןורדסמה"
+
+msgid "ZoneInfo32.LocationName"
+msgstr "לוחכה ןוילעה ןורדסמה"
+
+msgid "ZoneInfo33.LocationName"
+msgstr "לוחכה סיסבה"
+
+msgid "ZoneInfo34.LocationName"
+msgstr "לוחכה ןוילעה ןורדסמה"
+
+msgid "ZoneInfo35.LocationName"
+msgstr "לוחכה ןותחתה ןורדסמה"
+
+msgid "ZoneInfo36.LocationName"
+msgstr "לוחכה סיסבה"
+
+msgid "ZoneInfo37.LocationName"
+msgstr "לוחכה ןותחתה ןורדסמה"
+
+msgid "ZoneInfo38.LocationName"
+msgstr "לוחכה ןוילעה ןורדסמה"
+
+msgid "ZoneInfo39.LocationName"
+msgstr "םודאה ןוילעה ןורדסמה"
+
+msgid "ZoneInfo4.LocationName"
+msgstr "המודאה האובמה"
+
+msgid "ZoneInfo40.LocationName"
+msgstr "לוחכה גגה"
+
+msgid "ZoneInfo42.LocationName"
+msgstr "םודאה ןותחתה ןורדסמה"
+
+msgid "ZoneInfo43.LocationName"
+msgstr "םודאה גגה"
+
+msgid "ZoneInfo5.LocationName"
+msgstr "םודאה ןוילעה ןורדסמה"
+
+msgid "ZoneInfo6.LocationName"
+msgstr "םודאה ןוילעה ןורדסמה"
+
+msgid "ZoneInfo8.LocationName"
+msgstr "םודאה סיסבה"
+
+msgid "ZoneInfo9.LocationName"
+msgstr "םודאה ןוילעה ןורדסמה"

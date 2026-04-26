@@ -1,0 +1,99 @@
+msgid ""
+msgstr ""
+"Language: ru\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain\n"
+"Content-Transfer-Encoding: 8bit; charset=UTF-8\n"
+
+msgid "LevelInfo0.Title"
+msgstr "Phobos Moon 2"
+
+msgid "LevelSummary.Title"
+msgstr "Phobos Moon 2"
+
+msgid "Volume1.LocationName"
+msgstr "Зал со Связующей пушкой"
+
+msgid "Volume2.LocationName"
+msgstr "Башня"
+
+msgid "ZoneInfo0.LocationName"
+msgstr "Космос"
+
+msgid "ZoneInfo1.LocationName"
+msgstr "Коридор с Миниганом"
+
+msgid "ZoneInfo10.LocationName"
+msgstr "Комната с Ракетной установкой"
+
+msgid "ZoneInfo11.LocationName"
+msgstr "Коридор с Миниганом"
+
+msgid "ZoneInfo12.LocationName"
+msgstr "Коридор с Биовинтовкой"
+
+msgid "ZoneInfo13.LocationName"
+msgstr "Коридор с Миниганом"
+
+msgid "ZoneInfo14.LocationName"
+msgstr "Коридор с Шоковой винтовкой"
+
+msgid "ZoneInfo15.LocationName"
+msgstr "Центр"
+
+msgid "ZoneInfo16.LocationName"
+msgstr "Снайперский зал"
+
+msgid "ZoneInfo17.LocationName"
+msgstr "Комната с Суперздоровьем"
+
+msgid "ZoneInfo18.LocationName"
+msgstr "Снайперский коридор"
+
+msgid "ZoneInfo19.LocationName"
+msgstr "Центр"
+
+msgid "ZoneInfo2.LocationName"
+msgstr "Комната с Суперздоровьем"
+
+msgid "ZoneInfo20.LocationName"
+msgstr "Коридор с Осколочной пушкой"
+
+msgid "ZoneInfo21.LocationName"
+msgstr "Коридор с Осколочной пушкой"
+
+msgid "ZoneInfo22.LocationName"
+msgstr "Коридор с Осколочной пушкой"
+
+msgid "ZoneInfo23.LocationName"
+msgstr "Коридор с Шоковой винтовкой"
+
+msgid "ZoneInfo24.LocationName"
+msgstr "Центр"
+
+msgid "ZoneInfo25.LocationName"
+msgstr "Коридор с Щитом"
+
+msgid "ZoneInfo26.LocationName"
+msgstr "Комната с Биовинтовкой"
+
+msgid "ZoneInfo3.LocationName"
+msgstr "Комната с Суперздоровьем"
+
+msgid "ZoneInfo4.LocationName"
+msgstr "Комната с Суперздоровьем"
+
+msgid "ZoneInfo5.LocationName"
+msgstr "Коридор с Биовинтовкой"
+
+msgid "ZoneInfo6.LocationName"
+msgstr "Зал со Связующей пушкой"
+
+msgid "ZoneInfo7.LocationName"
+msgstr "Центр"
+
+msgid "ZoneInfo8.LocationName"
+msgstr "Коридор с Шоковой винтовкой"
+
+msgid "ZoneInfo9.LocationName"
+msgstr "Коридор с Осколочной пушкой"

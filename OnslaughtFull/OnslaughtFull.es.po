@@ -1,0 +1,90 @@
+msgid ""
+msgstr ""
+"Language: es\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain\n"
+"Content-Transfer-Encoding: 8bit; charset=UTF-8\n"
+
+msgid "DamTypeIonTankBlast.DeathString"
+msgstr "%k ha ANIQUILADO a %o."
+
+msgid "DamTypeIonTankBlast.FemaleSuicide"
+msgstr "%o ha sido ANIQUILADA."
+
+msgid "DamTypeIonTankBlast.MaleSuicide"
+msgstr "%o ha sido ANIQUILADO."
+
+msgid "DamTypeMASCannon.DeathString"
+msgstr "¡%k ha VAPORIZADO a %o!"
+
+msgid "DamTypeMASCannon.FemaleSuicide"
+msgstr "¡%o ha sido VAPORIZADA!"
+
+msgid "DamTypeMASCannon.MaleSuicide"
+msgstr "¡%o ha sido VAPORIZADO!"
+
+msgid "DamTypeMASPlasma.DeathString"
+msgstr "La torreta del Leviathan de %k ha destrozado a %o."
+
+msgid "DamTypeMASPlasma.FemaleSuicide"
+msgstr "%o se ha autodestruido."
+
+msgid "DamTypeMASPlasma.MaleSuicide"
+msgstr "%o se ha autodestruido."
+
+msgid "MutVehicleArena.ArenaDisplayText"
+msgstr "Vehículo de Estadio"
+
+msgid "MutVehicleArena.ArenaDescText"
+msgstr "Determina qué tipo de vehículo se utilizará en el encuentro."
+
+msgid "MutVehicleArena.FriendlyName"
+msgstr "Estadio de Vehículos"
+
+msgid "MutVehicleArena.Description"
+msgstr "Sustituye todos los vehículos del mapa con un tipo concreto."
+
+msgid "ONSBomber.VehiclePositionString"
+msgstr "en un DragonFly"
+
+msgid "ONSBomber.VehicleNameString"
+msgstr "DragonFly"
+
+msgid "ONSGenericSD.VehiclePositionString"
+msgstr "indispuesto"
+
+msgid "ONSGenericSD.VehicleNameString"
+msgstr "TC-1200"
+
+msgid "ONSHoverTank_IonPlasma.VehiclePositionString"
+msgstr "en un Tanque de Plasma de Iones"
+
+msgid "ONSHoverTank_IonPlasma.VehicleNameString"
+msgstr "Tanque de Plasma de Iones"
+
+msgid "ONSMASSideGunPawn.VehiclePositionString"
+msgstr "en una Torreta de Leviathan"
+
+msgid "ONSMASSideGunPawn.VehicleNameString"
+msgstr "Torreta de Leviathan"
+
+msgid "ONSMobileAssaultStation.VehiclePositionString"
+msgstr "en un Leviathan"
+
+msgid "ONSMobileAssaultStation.VehicleNameString"
+msgstr "Leviathan"
+
+msgid "ONSPainter.Description"
+msgstr "El Emisor de Objetivo, similar al Emisor de Iones, emite un láser inocuo con su disparo principal. Sin embargo, a diferencia del Emisor de Iones, este láser llama a un bombardero que arrojará una serie de bombas en la dirección en la que esté mirando el usuario, centradas en el objetivo señalado. Las bombas incinerarán fácilmente al objetivo y a cualquier desafortunado que ande cerca."
+
+msgid "ONSPainter.ItemName"
+msgstr "Emisor de Objetivo"
+
+msgid "ONSPainterPickup.PickupMessage"
+msgstr "Has recogido el Emisor de Objetivo."
+
+msgid "ONSTankSecondaryTurretPawn_IonPlasma.VehiclePositionString"
+msgstr "en una Torreta Automática del Tanque de Iones de Plasma"
+
+msgid "ONSTankSecondaryTurretPawn_IonPlasma.VehicleNameString"
+msgstr "Torreta Automática de Tanque de Iones de Plasma"

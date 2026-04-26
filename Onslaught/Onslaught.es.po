@@ -1,0 +1,714 @@
+msgid ""
+msgstr ""
+"Language: es\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain\n"
+"Content-Transfer-Encoding: 8bit; charset=UTF-8\n"
+
+msgid "ActionMessage_ONS.Messages[0]"
+msgstr "Bienvenido al Tutorial de Acometida."
+
+msgid "ActionMessage_ONS.Messages[1]"
+msgstr "Hay muchos tipos de vehículos."
+
+msgid "ActionMessage_ONS.Messages[2]"
+msgstr "La tecla 'USAR' te mete o saca de vehículos."
+
+msgid "ActionMessage_ONS.Messages[3]"
+msgstr "Algunos vehículos pueden transportar pasajeros."
+
+msgid "ActionMessage_ONS.Messages[4]"
+msgstr "Cada equipo en Acometida tiene un Núcleo principal."
+
+msgid "ActionMessage_ONS.Messages[5]"
+msgstr "Cada Núcleo está conectado a los otros a través de Nodos."
+
+msgid "ActionMessage_ONS.Messages[6]"
+msgstr "Puedes ver la red de Nodos en el mapa superior."
+
+msgid "ActionMessage_ONS.Messages[7]"
+msgstr "El objetivo es destruir el Núcleo del otro equipo."
+
+msgid "ActionMessage_ONS.Messages[8]"
+msgstr "Ataca Nodos o Núcleos conectados a otros que controles."
+
+msgid "ActionMessage_ONS.Messages[9]"
+msgstr "Para poseer un Nodo, destrúyelo si es del enemigo."
+
+msgid "ActionMessage_ONS.Messages[10]"
+msgstr "Toca un Punto de Acceso Neutral para crear un Nodo amigo."
+
+msgid "ActionMessage_ONS.Messages[11]"
+msgstr "Los vehículos aparecen cerca de Nodos amigos y tu Núcleo."
+
+msgid "ActionMessage_ONS.Messages[12]"
+msgstr "Hasta que sean movidos, los vehículos enemigos no son útiles."
+
+msgid "ActionMessage_ONS.Messages[13]"
+msgstr "La Pistola ENLAZADORA puede curar vehículos y Nodos."
+
+msgid "ActionMessage_ONS.Messages[14]"
+msgstr "Los Núcleos dañados NO pueden ser reparados."
+
+msgid "ActionMessage_ONS.Messages[15]"
+msgstr "Crea una red de Nodos para ganar acceso a el Núcleo enemigo,"
+
+msgid "ActionMessage_ONS.Messages[16]"
+msgstr "después, DESTRÚYELO."
+
+msgid "ActionMessage_ONS.Messages[17]"
+msgstr "Así concluye el Tutorial de Acometida. Buena suerte."
+
+msgid "DamTypeAttackCraftMissle.DeathString"
+msgstr "%o no ha podido evitar el misil aire-aire de %k."
+
+msgid "DamTypeAttackCraftMissle.FemaleSuicide"
+msgstr "%o se ha borrado a sí misma del mapa."
+
+msgid "DamTypeAttackCraftMissle.MaleSuicide"
+msgstr "%o se ha borrado a sí mismo del mapa."
+
+msgid "DamTypeAttackCraftPlasma.DeathString"
+msgstr "El Raptor de %k ha llenado a %o con plasma."
+
+msgid "DamTypeAttackCraftPlasma.FemaleSuicide"
+msgstr "%o se ha cocinado con su propia ráfaga de plasma."
+
+msgid "DamTypeAttackCraftPlasma.MaleSuicide"
+msgstr "%o se ha cocinado con su propia ráfaga de plasma."
+
+msgid "DamTypeChargingBeam.DeathString"
+msgstr "%k ha incinerado a %o con sus rayos gemelos."
+
+msgid "DamTypeChargingBeam.FemaleSuicide"
+msgstr "%o ha conseguido, de alguna manera, dispararse con una torreta."
+
+msgid "DamTypeChargingBeam.MaleSuicide"
+msgstr "%o ha conseguido, de alguna manera, dispararse con una torreta."
+
+msgid "DamTypeDestroyedVehicleRoadKill.DeathString"
+msgstr "El vehículo de %k ha aniquilado a %o."
+
+msgid "DamTypeDestroyedVehicleRoadKill.FemaleSuicide"
+msgstr "%o no ha podido esquivar el vehículo que la arolló."
+
+msgid "DamTypeDestroyedVehicleRoadKill.MaleSuicide"
+msgstr "%o no ha podido esquivar el vehículo que lo arrolló."
+
+msgid "DamTypeHoverBikeHeadshot.DeathString"
+msgstr "%k le ha arrancado la cabeza a %o."
+
+msgid "DamTypeHoverBikePlasma.DeathString"
+msgstr "El Manta de %k ha llenado a %o con plasma."
+
+msgid "DamTypeHoverBikePlasma.FemaleSuicide"
+msgstr "%o se ha cocinado con su propia ráfaga de plasma."
+
+msgid "DamTypeHoverBikePlasma.MaleSuicide"
+msgstr "%o se ha cocinado con su propia ráfaga de plasma."
+
+msgid "DamTypeONSAVRiLRocket.DeathString"
+msgstr "%k ha volado a %o con un LiCAV."
+
+msgid "DamTypeONSAVRiLRocket.FemaleSuicide"
+msgstr "%o ha apuntado su arma donde no debía."
+
+msgid "DamTypeONSAVRiLRocket.MaleSuicide"
+msgstr "%o ha apuntado su arma donde no debía."
+
+msgid "DamTypeONSChainGun.DeathString"
+msgstr "El cañón automático de %k a agujerado a %o."
+
+msgid "DamTypeONSChainGun.FemaleSuicide"
+msgstr "%o ha apuntado su cañón automático donde no debía."
+
+msgid "DamTypeONSChainGun.MaleSuicide"
+msgstr "%o ha apuntado su cañón automático donde no debía."
+
+msgid "DamTypeONSGrenade.DeathString"
+msgstr "%o se ha divertido con las bolitas de %k..."
+
+msgid "DamTypeONSGrenade.FemaleSuicide"
+msgstr "%o, idiota, las granadas son para los enemigos..."
+
+msgid "DamTypeONSGrenade.MaleSuicide"
+msgstr "%o, idiota, las granadas son para los enemigos..."
+
+msgid "DamTypeONSMine.DeathString"
+msgstr "%o ha intentado traspasar el territorio privado de %k."
+
+msgid "DamTypeONSMine.FemaleSuicide"
+msgstr "%o ha probado una de sus minas... ¡y funcionaba!"
+
+msgid "DamTypeONSMine.MaleSuicide"
+msgstr "%o ha probado una de sus minas... ¡y funcionaba!"
+
+msgid "DamTypeONSRVBlade.DeathString"
+msgstr "%o ha sufrido una muerte cortante."
+
+msgid "DamTypeONSRVBlade.FemaleSuicide"
+msgstr "%o ha sido rebanada."
+
+msgid "DamTypeONSRVBlade.MaleSuicide"
+msgstr "%o ha sido rebanado."
+
+msgid "DamTypeONSVehicle.DeathString"
+msgstr "%o ha tenido un accidente."
+
+msgid "DamTypeONSVehicle.FemaleSuicide"
+msgstr "%o ha tenido un accidente."
+
+msgid "DamTypeONSVehicle.MaleSuicide"
+msgstr "%o ha tenido un accidente."
+
+msgid "DamTypeONSVehicleExplosion.DeathString"
+msgstr "%k ha eliminado a %o con una explosión de vehículo."
+
+msgid "DamTypeONSVehicleExplosion.FemaleSuicide"
+msgstr "%o estaba demasiado cerca del vehículo que destruyó."
+
+msgid "DamTypeONSVehicleExplosion.MaleSuicide"
+msgstr "%o estaba demasiado cerca del vehículo que destruyó."
+
+msgid "DamTypeONSWeb.DeathString"
+msgstr "%k ha amarrado a %o."
+
+msgid "DamTypeONSWeb.FemaleSuicide"
+msgstr "%o ha tenido un final pegadizo."
+
+msgid "DamTypeONSWeb.MaleSuicide"
+msgstr "%o ha tenido un final pegadizo."
+
+msgid "DamTypePRVCombo.DeathString"
+msgstr "%o no ha podido escapar del increíble combo de mina aérea de %k."
+
+msgid "DamTypePRVCombo.FemaleSuicide"
+msgstr "%o se ha apresurado en detonar sus minas aéreas."
+
+msgid "DamTypePRVCombo.MaleSuicide"
+msgstr "%o se ha apresurado en detonar sus minas aéreas."
+
+msgid "DamTypePRVLaser.DeathString"
+msgstr "El láser de %k ha impactado en %o."
+
+msgid "DamTypePRVLaser.FemaleSuicide"
+msgstr "%o ha usado el láser contra sí misma."
+
+msgid "DamTypePRVLaser.MaleSuicide"
+msgstr "%o ha usado el láser contra sí mismo."
+
+msgid "DamTypePancake.DeathString"
+msgstr "%k ha machacado a %o."
+
+msgid "DamTypePancake.FemaleSuicide"
+msgstr "%o ha sido machacada."
+
+msgid "DamTypePancake.MaleSuicide"
+msgstr "%o ha sido machacado."
+
+msgid "DamTypeRoadkill.DeathString"
+msgstr "%k ha atropellado a %o."
+
+msgid "DamTypeRoadkill.FemaleSuicide"
+msgstr "%o se ha embestido a sí misma."
+
+msgid "DamTypeRoadkill.MaleSuicide"
+msgstr "%o se ha embestido a sí mismo."
+
+msgid "DamTypeSkyMine.DeathString"
+msgstr "%o se ha comido la mina aérea de %k."
+
+msgid "DamTypeSkyMine.FemaleSuicide"
+msgstr "%o se ha comido su propia mina."
+
+msgid "DamTypeSkyMine.MaleSuicide"
+msgstr "%o se ha comido su propia mina."
+
+msgid "DamTypeTankShell.DeathString"
+msgstr "El proyectil de %k ha convertido a %o en pedacitos llameantes."
+
+msgid "DamTypeTankShell.FemaleSuicide"
+msgstr "%o disparó su cohete demasiado pronto."
+
+msgid "DamTypeTankShell.MaleSuicide"
+msgstr "%o disparó su cohete demasiado pronto."
+
+msgid "DamTypeTurretBeam.DeathString"
+msgstr "La torreta de %k ha electrificado a %o."
+
+msgid "DamTypeTurretBeam.FemaleSuicide"
+msgstr "%o ha conseguido, de alguna manera, dispararse con una torreta."
+
+msgid "DamTypeTurretBeam.MaleSuicide"
+msgstr "%o ha conseguido, de alguna manera, dispararse con una torreta."
+
+msgid "MutBigWheels.FriendlyName"
+msgstr "Ruedas Grandes"
+
+msgid "MutBigWheels.Description"
+msgstr "El tamaño de las ruedas dependerá de lo bien que lo estés haciendo."
+
+msgid "MutLightweightVehicles.DisplayText"
+msgstr "Multiplicador de Inercia"
+
+msgid "MutLightweightVehicles.DescText"
+msgstr "Los vehículos reciben este multiplicador de inercia por el daño."
+
+msgid "MutLightweightVehicles.FriendlyName"
+msgstr "Vehículos Ligeros"
+
+msgid "MutLightweightVehicles.Description"
+msgstr "Los vehículos volarán más lejos cuando los impactes."
+
+msgid "MutOnslaughtWeapons.ONSWeaponDisplayText[0]"
+msgstr "Incluir LiCAV"
+
+msgid "MutOnslaughtWeapons.ONSWeaponDisplayText[1]"
+msgstr "Reemplazar esto por el LiCAV"
+
+msgid "MutOnslaughtWeapons.ONSWeaponDisplayText[2]"
+msgstr "Incluir Minador"
+
+msgid "MutOnslaughtWeapons.ONSWeaponDisplayText[3]"
+msgstr "Reemplazar esto por el Minador"
+
+msgid "MutOnslaughtWeapons.ONSWeaponDisplayText[4]"
+msgstr "Incluir Lanzagranadas"
+
+msgid "MutOnslaughtWeapons.ONSWeaponDisplayText[5]"
+msgstr "Reemplazar esto por el Lanzagranadas"
+
+msgid "MutOnslaughtWeapons.ONSWeaponDescText[0]"
+msgstr "Si se activa, se añadirá el LiCAV al juego."
+
+msgid "MutOnslaughtWeapons.ONSWeaponDescText[1]"
+msgstr "Arma a la cual reemplazará el LiCAV."
+
+msgid "MutOnslaughtWeapons.ONSWeaponDescText[2]"
+msgstr "Si se activa, se añadirá el Minador al juego."
+
+msgid "MutOnslaughtWeapons.ONSWeaponDescText[3]"
+msgstr "Arma a la cual reemplazará el Minador."
+
+msgid "MutOnslaughtWeapons.ONSWeaponDescText[4]"
+msgstr "Si se activa, se añadirá el Lanzagranadas al juego."
+
+msgid "MutOnslaughtWeapons.ONSWeaponDescText[5]"
+msgstr "Arma a la cual reemplazará el Lanzagranadas."
+
+msgid "MutOnslaughtWeapons.FriendlyName"
+msgstr "Armas de Acometida"
+
+msgid "MutOnslaughtWeapons.Description"
+msgstr "Añade armas de Acometida a otros tipos de juego."
+
+msgid "MutWheeledVehicleStunts.FriendlyName"
+msgstr "Vehículos Acróbatas"
+
+msgid "MutWheeledVehicleStunts.Description"
+msgstr "Permite hacer saltar los vehiculos con ruedas. Mantén pulsada la tecla de Agacharse para cargar, y luego suéltala para saltar. Los vehículos también pueden ser controlados mientras están en el aire."
+
+msgid "ONSAVRiL.Description"
+msgstr "El LiCAV, o lanzacohetes antivehículos, dispara misiles buscadores de gran poder destructor."
+
+msgid "ONSAVRiL.ItemName"
+msgstr "LiCAV"
+
+msgid "ONSAVRiLAmmo.ItemName"
+msgstr "Cohetes Anti-Vehículos"
+
+msgid "ONSAVRiLAmmoPickup.PickupMessage"
+msgstr "Has recogido Cohetes Antivehículos"
+
+msgid "ONSAVRiLPickup.PickupMessage"
+msgstr "Has recogido el LiCAV."
+
+msgid "ONSAttackCraft.VehiclePositionString"
+msgstr "en un Raptor"
+
+msgid "ONSAttackCraft.VehicleNameString"
+msgstr "Raptor"
+
+msgid "ONSCrosshairs.Crosshair<0>.FriendlyName"
+msgstr "Círculo (3)"
+
+msgid "ONSCrosshairs.Crosshair<1>.FriendlyName"
+msgstr "Círculo (4)"
+
+msgid "ONSCrosshairs.Crosshair<2>.FriendlyName"
+msgstr "Círculo (5)"
+
+msgid "ONSDaredevilMessage.StuntInfoString1"
+msgstr "¡Temerario! Clasificación "
+
+msgid "ONSDaredevilMessage.StuntInfoString2"
+msgstr ", "
+
+msgid "ONSDaredevilMessage.StuntInfoString3"
+msgstr "m"
+
+msgid "ONSDaredevilMessage.StuntInfoString4"
+msgstr "Giro: "
+
+msgid "ONSDaredevilMessage.StuntInfoString5"
+msgstr "Vuelta: "
+
+msgid "ONSDaredevilMessage.StuntInfoString6"
+msgstr "Rollo: "
+
+msgid "ONSDaredevilMessage.StuntInfoString7"
+msgstr ", "
+
+msgid "ONSDaredevilMessage.StuntInfoString8"
+msgstr " segs."
+
+msgid "ONSDaredevilMessage.StuntDegrees"
+msgstr "°"
+
+msgid "ONSGrenadeAmmo.ItemName"
+msgstr "Granadas"
+
+msgid "ONSGrenadeAmmoPickup.PickupMessage"
+msgstr "Has recogido algunas granadas"
+
+msgid "ONSGrenadeLauncher.Description"
+msgstr "El lanzagranadas MGG dispara granadas adhesivas magnéticas que se adhieren a jugadores y vehículos enemigos."
+
+msgid "ONSGrenadeLauncher.ItemName"
+msgstr "Lanzagranadas"
+
+msgid "ONSGrenadePickup.PickupMessage"
+msgstr "Has recogido el lanzagranadas."
+
+msgid "ONSHoverBike.VehiclePositionString"
+msgstr "en un Manta"
+
+msgid "ONSHoverBike.VehicleNameString"
+msgstr "Manta"
+
+msgid "ONSHoverTank.VehiclePositionString"
+msgstr "en un Goliath"
+
+msgid "ONSHoverTank.VehicleNameString"
+msgstr "Goliath"
+
+msgid "ONSLinkDesignMessage.SaveSetupString"
+msgstr "Configuración de Enlace guardada correctamente."
+
+msgid "ONSLinkDesignMessage.LoadSetupString"
+msgstr "Configuración de Enlace cargada correctamente."
+
+msgid "ONSLinkDesignMessage.SaveFailedString"
+msgstr "¡No puedes sobrescribir las Configuraciones de Enlace oficiales!"
+
+msgid "ONSLinkDesignMessage.LoadFailedString"
+msgstr "Error al cargar la Configuración de Enlace ya que no existe una configuración con ese nombre."
+
+msgid "ONSLinkDesignMessage.DeleteSetupString"
+msgstr "Configuración de Enlace eliminada correctamente."
+
+msgid "ONSLinkDesignMessage.DeleteOfficialFailedString"
+msgstr "¡No puedes eliminar las Configuración de Enlace oficiales!"
+
+msgid "ONSLinkDesignMessage.DeleteNothingString"
+msgstr "Error al eliminar la Configuración de Enlace: no existe una configuración con ese nombre."
+
+msgid "ONSLinkDesignMessage.NoPathToPowerCoreString"
+msgstr "Imposible guardar Configuración de Enlace: no existe camino completo entre los Núcleos Energéticos."
+
+msgid "ONSLinkDesignMessage.LoadFailedNoPathToCoreString"
+msgstr "Error al cargar la Configuración de Enlace: no existe camino entre los Núcleos Energéticos."
+
+msgid "ONSMineAmmo.ItemName"
+msgstr "Minas Parásitas"
+
+msgid "ONSMineAmmoPickup.PickupMessage"
+msgstr "Has recogido algunas Minas Parásitas"
+
+msgid "ONSMineLayer.Description"
+msgstr "El Minador Araña se utiliza para desplegar Minas Araña, minas autónomas móviles que son muy efectivas tanto contra soldados de a pie como contra vehículos."
+
+msgid "ONSMineLayer.ItemName"
+msgstr "Minador Araña"
+
+msgid "ONSMineLayerPickup.PickupMessage"
+msgstr "Has recogido el Minador Araña."
+
+msgid "ONSOnslaughtGame.ONSPropsDisplayText[0]"
+msgstr "Drenaje de Núcleo en Prórroga"
+
+msgid "ONSOnslaughtGame.ONSPropsDisplayText[1]"
+msgstr "Config. Enlace Aleatoria Tras Reiniciar"
+
+msgid "ONSOnslaughtGame.ONSPropsDisplayText[2]"
+msgstr "Equipos Cambian Bando Tras Reiniciar"
+
+msgid "ONSOnslaughtGame.ONSPropDescText[0]"
+msgstr "En la prórroga, los Núcleos Energéticos pierden un máximo de esta cantidad de salud cada segundo."
+
+msgid "ONSOnslaughtGame.ONSPropDescText[1]"
+msgstr "Tras reiniciar, se escogerá una nueva Configuración de Enlace al azar."
+
+msgid "ONSOnslaughtGame.ONSPropDescText[2]"
+msgstr "Tras reiniciar, los equipos cambiarán de bando, defendiendo el Núcleo Eenrgético que estaban atacando."
+
+msgid "ONSOnslaughtGame.ONSHints<0>"
+msgstr "¡Si recibes un mensaje de fijación de misil, intenta ocultarte rápidamente!"
+
+msgid "ONSOnslaughtGame.ONSHints<1>"
+msgstr "Los misiles del Raptor se fijan automáticamente en los Mantas y en otros Raptors."
+
+msgid "ONSOnslaughtGame.ONSHints<2>"
+msgstr "En el Raptor, pulsa %JUMP% para volar más alto y %DUCK% para volar más bajo."
+
+msgid "ONSOnslaughtGame.ONSHints<3>"
+msgstr "El Manta puede descender rápidamente para aplastar a tus enemigos pulsando %DUCK% o %ALTFIRE%."
+
+msgid "ONSOnslaughtGame.ONSHints<4>"
+msgstr "Pulsa %JUMP% para realizar un giro de 180 en el Hellbender o Scorpion."
+
+msgid "ONSOnslaughtGame.ONSHints<5>"
+msgstr "El Manta es el único vehículo con la habilidad de saltar."
+
+msgid "ONSOnslaughtGame.ONSHints<6>"
+msgstr "Cuando se despliega, el Leviathan es muy vulnerable a los ataques aéreos."
+
+msgid "ONSOnslaughtGame.ONSHints<7>"
+msgstr "Puedes curar a un vehículo aliado con el disparo alternativo del Arma Enlazadora."
+
+msgid "ONSOnslaughtGame.ONSHints<8>"
+msgstr "Puedes curar un Nodo de Energía aliado con el disparo alternativo del Arma Enlazadora."
+
+msgid "ONSOnslaughtGame.ONSHints<9>"
+msgstr "Es imposible curar al Núcleo Energético, ¡así que defiéndelo a toda costa!"
+
+msgid "ONSOnslaughtGame.ONSHints<10>"
+msgstr "Pulsa %TOGGLERADARMAP% para activar y desactivar el Mapa de Radar."
+
+msgid "ONSOnslaughtGame.ONSHints<11>"
+msgstr "La explosión de un vehículo puede herirte o matarte."
+
+msgid "ONSOnslaughtGame.ONSHints<12>"
+msgstr "Las Minas Araña del enemigo pueden ser destruidas, pero algunas armas son más eficaces que otras en esa tarea."
+
+msgid "ONSOnslaughtGame.ONSHints<13>"
+msgstr "Al pulsar %USE% en un Nodo de Energía, puedes teletransportarte a cualquier otro nodo controlado por tu equipo."
+
+msgid "ONSOnslaughtGame.ONSHints<14>"
+msgstr "No podrás reaparecer en un Nodo de Energía que esté bajo ataque, aunque lo controle tu equipo."
+
+msgid "ONSOnslaughtGame.ONSHints<15>"
+msgstr "Si mueres, cualquier Mina Araña o Granada que hayas disparado explotará."
+
+msgid "ONSOnslaughtGame.ONSHints<16>"
+msgstr "Pulsa  %VOICETALK% para chatear por voz con tu equipo."
+
+msgid "ONSOnslaughtGame.ONSHints<17>"
+msgstr "%BASEPATH 0% te mostrará la ruta al Nodo o Núcleo Energético más cercano que pueda atacar el equipo Rojo, mientras que %BASEPATH 1% hará lo propio con el Azul."
+
+msgid "ONSOnslaughtGame.ONSHints<18>"
+msgstr "Pulsa %TOGGLEBEHINDVIEW% para cambiar entre los modos de visión en primera y tercera persona en los vehículos."
+
+msgid "ONSOnslaughtGame.ONSHints<19>"
+msgstr "Los cohetes LiCAV perseguirán a un vehículo enemigo ocupado mientras lo mantengas en tu punto de mira."
+
+msgid "ONSOnslaughtGame.ONSHints<20>"
+msgstr "Cuando encuentres un objetivo con el LiCAV, pulsa el disparo alternativo para hacer zoom y fijar la vista en ese objetivo."
+
+msgid "ONSOnslaughtGame.ONSHints<21>"
+msgstr "La luz verde en lo alto de los casilleros de armas indica que hay munición adicional disponible en ese casillero."
+
+msgid "ONSOnslaughtGame.ONSHints<22>"
+msgstr "Ataca los Nodos de Energía que tengan haces del color del equipo enemigo sobre ellos."
+
+msgid "ONSOnslaughtGame.ONSHints<23>"
+msgstr "No puedes atacar al Núcleo o Nodo de Energía si hay un Escudo de Energía. Elimina el escudo controlando el Nodo que está enlazado con él."
+
+msgid "ONSOnslaughtGame.ONSHints<24>"
+msgstr "El Lanzagranadas dispara granadas adherentes que se pegan a los vehículos y los jugadores. Tienes que detonarlas tú mismo con el disparo alternativo (pulsa %ALTFIRE%)"
+
+msgid "ONSOnslaughtGame.ONSHints<25>"
+msgstr "El Bombardero, llamado por el Emisor de Objetivo, puede ser abatido por el fuego enemigo."
+
+msgid "ONSOnslaughtGame.GameName"
+msgstr "Acometida"
+
+msgid "ONSOnslaughtGame.Description"
+msgstr "Tu equipo debe hacerse con el control de los Nodos de Energía en plan 'conecta los puntos' para establecer una línea directa con el Núcleo Energético del enemigo. Una vez que hayas establecido un enlace con el Nodo siguiente, puedes destruirlo si lo controla el enemigo. Controla el Nodo de Energía para tu equipo tocándolo e iniciando el proceso de construcción (Utiliza el disparo alternativo del Arma Enlazadora para acelerar las cosas). Una vez que tu equipo tenga un enlace con el Núcleo Energético del enemigo, atácalo para destruirlo."
+
+msgid "ONSOnslaughtMessage.RedTeamDominatesString"
+msgstr "¡El Equipo Rojo Consigue la Victoria!"
+
+msgid "ONSOnslaughtMessage.BlueTeamDominatesString"
+msgstr "¡El Equipo Azul Consigue la Victoria!"
+
+msgid "ONSOnslaughtMessage.RedTeamPowerCoreString"
+msgstr "¡Nodo de Energía Rojo Construido!"
+
+msgid "ONSOnslaughtMessage.BlueTeamPowerCoreString"
+msgstr "¡Nodo de Energía Azul Construido!"
+
+msgid "ONSOnslaughtMessage.VehicleLockedString"
+msgstr "¡Vehículo Cerrado!"
+
+msgid "ONSOnslaughtMessage.InvincibleCoreString"
+msgstr "¡No Puedes Dañar Nodos de Energía No Enlazados!"
+
+msgid "ONSOnslaughtMessage.UnattainableNodeString"
+msgstr "¡No Puedes Obtener Nodos de Energía No Enlazados!"
+
+msgid "ONSOnslaughtMessage.RedPowerCoreAttackedString"
+msgstr "¡Núcleo Energético Rojo Bajo Ataque!"
+
+msgid "ONSOnslaughtMessage.BluePowerCoreAttackedString"
+msgstr "¡Núcleo Energético Azul Bajo Ataque!"
+
+msgid "ONSOnslaughtMessage.RedPowerNodeAttackedString"
+msgstr "¡Nodo de Energía Rojo Bajo Ataque!"
+
+msgid "ONSOnslaughtMessage.BluePowerNodeAttackedString"
+msgstr "¡Nodo de Energía Azul Bajo Ataque!"
+
+msgid "ONSOnslaughtMessage.InWayOfVehicleSpawnString"
+msgstr "¡Estás en medio de una generación de vehículo!"
+
+msgid "ONSOnslaughtMessage.MissileLockOnString"
+msgstr "¡Misil Fijado!"
+
+msgid "ONSOnslaughtMessage.UnpoweredString"
+msgstr "¡Torreta Sin Energía!"
+
+msgid "ONSOnslaughtMessage.RedPowerCoreDestroyedString"
+msgstr "Núcleo Energético Rojo Destruido"
+
+msgid "ONSOnslaughtMessage.BluePowerCoreDestroyedString"
+msgstr "Núcleo Energético Azul Destruido"
+
+msgid "ONSOnslaughtMessage.RedPowerNodeDestroyedString"
+msgstr "Nodo de Energía Rojo Destruido"
+
+msgid "ONSOnslaughtMessage.BluePowerNodeDestroyedString"
+msgstr "Nodo de Energía Azul Destruido"
+
+msgid "ONSOnslaughtMessage.RedPowerCoreCriticalString"
+msgstr "¡Núcleo Energético Rojo en Estado Crítico!"
+
+msgid "ONSOnslaughtMessage.BluePowerCoreCriticalString"
+msgstr "¡Núcleo Energético Azul en Estado Crítico!"
+
+msgid "ONSOnslaughtMessage.PressUseToTeleportString"
+msgstr "Pulsa Usar para teletransportarte a otro nodo"
+
+msgid "ONSOnslaughtMessage.RedPowerCoreVulnerableString"
+msgstr "¡Núcleo Energético Rojo Vulnerable!"
+
+msgid "ONSOnslaughtMessage.BluePowerCoreVulnerableString"
+msgstr "¡Núcleo Energético Azul Vulnerable!"
+
+msgid "ONSOnslaughtMessage.RedPowerNodeUnderConstructionString"
+msgstr "¡Nodo de Energía Rojo en Construcción!"
+
+msgid "ONSOnslaughtMessage.BluePowerNodeUnderConstructionString"
+msgstr "¡Nodo de Energía Azul en Construcción!"
+
+msgid "ONSOnslaughtMessage.RedPowerCoreDamagedString"
+msgstr "¡Núcleo Energético Rojo Al 50%!"
+
+msgid "ONSOnslaughtMessage.BluePowerCoreDamagedString"
+msgstr "¡Núcleo Energético Azul Al 50%!"
+
+msgid "ONSOnslaughtMessage.RedPowerNodeSeveredString"
+msgstr "¡Nodo de Energía Rojo Aislado!"
+
+msgid "ONSOnslaughtMessage.BluePowerNodeSeveredString"
+msgstr "¡Nodo de Energía Azul Aislado!"
+
+msgid "ONSOnslaughtMessage.PowerCoresAreDrainingString"
+msgstr "¡Los Núcleos Energéticos Están Siendo Drenados!"
+
+msgid "ONSOnslaughtMessage.UnhealablePowerCoreString"
+msgstr "¡No puedes curar tu Núcleo Energético!"
+
+msgid "ONSOnslaughtMessage.AvrilLockOnString"
+msgstr "¡Misil Buscador de Calor Aproximándose!"
+
+msgid "ONSOnslaughtMessage.CameraDeploy"
+msgstr "¡Para desplegar la cámara, pulsa Disparo Alternativo!"
+
+msgid "ONSOnslaughtMessage.MoveReticle"
+msgstr "Para Apuntar, presiona Adelante y Despl. Lateral"
+
+msgid "ONSOnslaughtMessage.SPMAAcquiredString"
+msgstr "SPMA Adquirido"
+
+msgid "ONSPRV.VehiclePositionString"
+msgstr "en un Hellbender"
+
+msgid "ONSPRV.VehicleNameString"
+msgstr "HellBender"
+
+msgid "ONSPRVRearGunPawn.VehiclePositionString"
+msgstr "en la torreta trasera de un Hellbender"
+
+msgid "ONSPRVRearGunPawn.VehicleNameString"
+msgstr "Torreta Trasera Hellbender"
+
+msgid "ONSPRVSideGunPawn.VehiclePositionString"
+msgstr "en la torreta lateral de un Hellbender"
+
+msgid "ONSPRVSideGunPawn.VehicleNameString"
+msgstr "Torreta Lateral Hellbender"
+
+msgid "ONSPowerCore.ObjectiveStringSuffix"
+msgstr " Núcleo Energético"
+
+msgid "ONSPowerNode.NeutralString"
+msgstr "Nodo de Energía Neutral"
+
+msgid "ONSPowerNode.ConstructingString"
+msgstr " Construyendo Nodo de Energía"
+
+msgid "ONSPowerNode.ObjectiveStringSuffix"
+msgstr " Nodo de Energía"
+
+msgid "ONSRV.VehiclePositionString"
+msgstr "en un Scorpion"
+
+msgid "ONSRV.VehicleNameString"
+msgstr "Scorpion"
+
+msgid "ONSStationaryWeaponPawn.VehiclePositionString"
+msgstr "manejando una Torreta de Energía"
+
+msgid "ONSStationaryWeaponPawn.VehicleNameString"
+msgstr "Torreta de Energía"
+
+msgid "ONSTankSecondaryTurretPawn.VehiclePositionString"
+msgstr "en la Torreta Automática de un Goliath"
+
+msgid "ONSTankSecondaryTurretPawn.VehicleNameString"
+msgstr "Torreta Automática de Goliath"
+
+msgid "ONSVehicleKillMessage.KillString[0]"
+msgstr "¡Matanza en la Carretera!"
+
+msgid "ONSVehicleKillMessage.KillString[1]"
+msgstr "¡Golpear y Correr!"
+
+msgid "ONSVehicleKillMessage.KillString[2]"
+msgstr "¡Masacre al Volante!"
+
+msgid "ONSVehicleKillMessage.KillString[3]"
+msgstr "¡Homicidio Sobre Ruedas!"
+
+msgid "ONSVehicleKillMessage.KillString[4]"
+msgstr "¡Aplanado!"
+
+msgid "ONSVehicleKillMessage.KillString[5]"
+msgstr "¡Vista de Águila!"
+
+msgid "ONSVehicleKillMessage.KillString[6]"
+msgstr "¡As!"
+
+msgid "ONSVehicleKillMessage.KillString[7]"
+msgstr "¡Imparable!"

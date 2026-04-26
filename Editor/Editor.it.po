@@ -1,0 +1,288 @@
+msgid ""
+msgstr ""
+"Language: it\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain\n"
+"Content-Transfer-Encoding: 8bit; charset=UTF-8\n"
+
+msgid "Public.Object"
+msgstr "(Name=Editor.SetNormalLODCommandlet,Class=Class,MetaClass=Core.Commandlet)"
+
+msgid "Public.Preferences"
+msgstr "(Caption=\"Griglia di rotazione\",Parent=\"Editor\",Class=Editor.EditorEngine,Immediate=True,Category=RotationGrid)"
+
+msgid "PkgCommandlet.HelpCmd"
+msgstr "pkg"
+
+msgid "PkgCommandlet.HelpOneLiner"
+msgstr "Importa/esporta dati da/a pacchetti usando strutture a directory."
+
+msgid "PkgCommandlet.HelpUsage"
+msgstr "pkg [import/export] [texture/sound] [nome_pacchetto] [directory]"
+
+msgid "PkgCommandlet.HelpParm[0]"
+msgstr "import/export"
+
+msgid "PkgCommandlet.HelpDesc[0]"
+msgstr "Ciò che stai cercando di fare con i dati"
+
+msgid "PkgCommandlet.HelpParm[1]"
+msgstr "texture/sound"
+
+msgid "PkgCommandlet.HelpDesc[1]"
+msgstr "Il tipo di pacchetto con cui stai lavorando"
+
+msgid "PkgCommandlet.HelpParm[2]"
+msgstr "nome_pacchetto"
+
+msgid "PkgCommandlet.HelpDesc[2]"
+msgstr "Il pacchetto da cui stai creando/esportando"
+
+msgid "PkgCommandlet.HelpParm[3]"
+msgstr "directory"
+
+msgid "PkgCommandlet.HelpDesc[3]"
+msgstr "La directory dove leggere/scrivere"
+
+msgid "MasterCommandlet.HelpCmd"
+msgstr "master"
+
+msgid "MasterCommandlet.HelpOneLiner"
+msgstr "Crea i file principali di installazione"
+
+msgid "MasterCommandlet.HelpUsage"
+msgstr "master [-opzione...] [parametro=valore]..."
+
+msgid "MasterCommandlet.HelpParm[0]"
+msgstr "MasterPath"
+
+msgid "MasterCommandlet.HelpDesc[0]"
+msgstr "Cartella base da cui vengono copiati i file"
+
+msgid "MasterCommandlet.HelpParm[1]"
+msgstr "SrcPath"
+
+msgid "MasterCommandlet.HelpDesc[1]"
+msgstr "Cartella base in cui vengono copiati i file"
+
+msgid "MasterCommandlet.HelpParm[2]"
+msgstr "RefPath"
+
+msgid "MasterCommandlet.HelpDesc[2]"
+msgstr "Percorso dei file di riferimento compressi"
+
+msgid "MapConvertCommandlet.HelpCmd"
+msgstr "mapconvert"
+
+msgid "MapConvertCommandlet.HelpOneLiner"
+msgstr "Converte le mappe dal vecchio al nuovo formato (senza trasformare i motivi)"
+
+msgid "MapConvertCommandlet.HelpUsage"
+msgstr "mapconvert file_origine file_destinazione"
+
+msgid "MapConvertCommandlet.HelpParm[0]"
+msgstr "file_origine"
+
+msgid "MapConvertCommandlet.HelpDesc[0]"
+msgstr "Nome del file della mappa da leggere"
+
+msgid "MapConvertCommandlet.HelpParm[1]"
+msgstr "file_destinazione"
+
+msgid "MapConvertCommandlet.HelpDesc[1]"
+msgstr "Nome del file della mappa su cui scrivere"
+
+msgid "MakeCommandlet.HelpCmd"
+msgstr "make"
+
+msgid "MakeCommandlet.HelpOneLiner"
+msgstr "Ricostruisce i pacchetti UnrealScript"
+
+msgid "MakeCommandlet.HelpUsage"
+msgstr "make [-opzione...] [parametro=valore]..."
+
+msgid "MakeCommandlet.HelpParm[0]"
+msgstr "Silent"
+
+msgid "MakeCommandlet.HelpDesc[0]"
+msgstr "Nessuna richiesta; presuppone \"sì\" a tutte le domande"
+
+msgid "MakeCommandlet.HelpParm[1]"
+msgstr "NoBind"
+
+msgid "MakeCommandlet.HelpDesc[1]"
+msgstr "Non costringe le funzioni native a essere legate alle DLL"
+
+msgid "MakeCommandlet.HelpParm[2]"
+msgstr "Tutti"
+
+msgid "MakeCommandlet.HelpDesc[2]"
+msgstr "Ricostruzione pulita (in caso contrario è incrementale)"
+
+msgid "DXTConvertCommandlet.HelpCmd"
+msgstr "dxtconvert"
+
+msgid "DXTConvertCommandlet.HelpOneLiner"
+msgstr "Converte le texture DXT3/5 in DXT1/RGBA"
+
+msgid "DXTConvertCommandlet.HelpUsage"
+msgstr "dxtconvert percorso_origine percorso_destinazione"
+
+msgid "DXTConvertCommandlet.HelpParm[0]"
+msgstr "srcpath"
+
+msgid "DXTConvertCommandlet.HelpDesc[0]"
+msgstr "Percorso dei file di origine"
+
+msgid "DXTConvertCommandlet.HelpParm[1]"
+msgstr "percorso_destinazione"
+
+msgid "DXTConvertCommandlet.HelpDesc[1]"
+msgstr "Percorso dei file di destinazione"
+
+msgid "DataRipCommandlet.HelpCmd"
+msgstr "datarip"
+
+msgid "DataRipCommandlet.HelpOneLiner"
+msgstr "Crea un pacchetto da cui sono stati estratti i dati delle texture, della musica e dell'audio."
+
+msgid "DataRipCommandlet.HelpUsage"
+msgstr "datarip pacchetto_origine.est pacchetto_destinazione.est"
+
+msgid "DataRipCommandlet.HelpParm[0]"
+msgstr "pacchetto_origine.est"
+
+msgid "DataRipCommandlet.HelpDesc[0]"
+msgstr "Pacchetto di origine"
+
+msgid "DataRipCommandlet.HelpParm[1]"
+msgstr "pacchetto_destinazione.est"
+
+msgid "DataRipCommandlet.HelpDesc[1]"
+msgstr "Pacchetto di destinazione"
+
+msgid "PackageFlagCommandlet.HelpCmd"
+msgstr "packageflag"
+
+msgid "PackageFlagCommandlet.HelpOneLiner"
+msgstr "Imposta gli attributi dei pacchetti nei relativi file"
+
+msgid "PackageFlagCommandlet.HelpUsage"
+msgstr "packageflag origine.est [destinazione.est <+|->attributo [<+|->attributo] ...]"
+
+msgid "PackageFlagCommandlet.HelpParm[0]"
+msgstr "origine.est"
+
+msgid "PackageFlagCommandlet.HelpDesc[0]"
+msgstr "File del pacchetto esistente da caricare"
+
+msgid "PackageFlagCommandlet.HelpParm[1]"
+msgstr "destinazione.est"
+
+msgid "PackageFlagCommandlet.HelpDesc[1]"
+msgstr "Nome del nuovo file di pacchetto con le nuove impostazioni degli attributi"
+
+msgid "PackageFlagCommandlet.HelpParm[2]"
+msgstr "attributo"
+
+msgid "PackageFlagCommandlet.HelpDesc[2]"
+msgstr "+ per attivare un attributo, - per disattivarlo, seguiti da una di queste opzioni:"
+
+msgid "PackageFlagCommandlet.HelpParm[3]"
+msgstr " "
+
+msgid "PackageFlagCommandlet.HelpDesc[3]"
+msgstr "  AllowDownload"
+
+msgid "PackageFlagCommandlet.HelpParm[4]"
+msgstr " "
+
+msgid "PackageFlagCommandlet.HelpDesc[4]"
+msgstr "  ClientOptional"
+
+msgid "PackageFlagCommandlet.HelpParm[5]"
+msgstr " "
+
+msgid "PackageFlagCommandlet.HelpDesc[5]"
+msgstr "  ServerSideOnly"
+
+msgid "PackageFlagCommandlet.HelpParm[6]"
+msgstr " "
+
+msgid "PackageFlagCommandlet.HelpDesc[6]"
+msgstr "  BrokenLinks"
+
+msgid "PackageFlagCommandlet.HelpParm[7]"
+msgstr " "
+
+msgid "PackageFlagCommandlet.HelpDesc[7]"
+msgstr "  Unsecure"
+
+msgid "ConformCommandlet.HelpCmd"
+msgstr "conform"
+
+msgid "ConformCommandlet.HelpOneLiner"
+msgstr "Genera file binari conformi"
+
+msgid "ConformCommandlet.HelpUsage"
+msgstr "conform file_esistente.est file_vecchio.est"
+
+msgid "ConformCommandlet.HelpParm[0]"
+msgstr "file_esistente.est"
+
+msgid "ConformCommandlet.HelpDesc[0]"
+msgstr "File binario esistente da caricare, conformare e salvare"
+
+msgid "ConformCommandlet.HelpParm[1]"
+msgstr "file_vecchio.est"
+
+msgid "ConformCommandlet.HelpDesc[1]"
+msgstr "Vecchio file con cui il file binario di origine deve essere reso compatibile"
+
+msgid "BatchExportCommandlet.HelpCmd"
+msgstr "batchexport"
+
+msgid "BatchExportCommandlet.HelpOneLiner"
+msgstr "Esporta oggetti in blocco"
+
+msgid "BatchExportCommandlet.HelpUsage"
+msgstr "batchexport pacchetto.est nome_classe est_esportazione"
+
+msgid "BatchExportCommandlet.HelpParm[0]"
+msgstr "pacchetto.est"
+
+msgid "BatchExportCommandlet.HelpDesc[0]"
+msgstr "Pacchetto contenente gli oggetti da esportare"
+
+msgid "BatchExportCommandlet.HelpParm[1]"
+msgstr "nome_classe"
+
+msgid "BatchExportCommandlet.HelpDesc[1]"
+msgstr "Classe dell'oggetto da esportare"
+
+msgid "BatchExportCommandlet.HelpParm[2]"
+msgstr "est_esportazione"
+
+msgid "BatchExportCommandlet.HelpDesc[2]"
+msgstr "Estensione del file di esportazione"
+
+msgid "BatchExportCommandlet.HelpParm[3]"
+msgstr "percorso"
+
+msgid "BatchExportCommandlet.HelpDesc[3]"
+msgstr "Percorso di esportazione, come c:\Percorso"
+
+msgid "AnalyzeContentCommandlet.HelpCmd"
+msgstr "analyzecontent"
+
+msgid "AnalyzeContentCommandlet.HelpOneLiner"
+msgstr "Analizza le mappe"
+
+msgid "AnalyzeContentCommandlet.HelpUsage"
+msgstr "analyzecontent nome_mappa"
+
+msgid "AnalyzeContentCommandlet.HelpParm[0]"
+msgstr "nome_mappa"
+
+msgid "AnalyzeContentCommandlet.HelpDesc[0]"
+msgstr "Percorso del file di una mappa"

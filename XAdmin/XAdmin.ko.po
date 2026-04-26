@@ -1,0 +1,276 @@
+msgid ""
+msgstr ""
+"Language: ko\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain\n"
+"Content-Transfer-Encoding: 8bit; charset=UTF-8\n"
+
+msgid "AdminIni.Msg_PlayerList"
+msgstr "플레이어 리스트:"
+
+msgid "AdminIni.Msg_FinishGameEditFirst"
+msgstr "맵을 재시작하기 전에 게임 편집을 마쳐야 합니다."
+
+msgid "AdminIni.Msg_FinishGameRestart"
+msgstr "맵을 변경하거나 재시작 전에 게임 편집을 마쳐야 합니다."
+
+msgid "AdminIni.Msg_GameNoSupportBots"
+msgstr "현재의 게임 방식은 봇을 지원하지 않습니다"
+
+msgid "AdminIni.Msg_StatsNoBots"
+msgstr "전세계 통계 사용시에는 봇을 사용하지 못합니다"
+
+msgid "AdminIni.Msg_NextMapNotFound"
+msgstr "지정한 맵 찾을 수 없습니다; 이전 맵으로 재시작합니다."
+
+msgid "AdminIni.Msg_ChangingMapTo"
+msgstr "맵을 %Next Map%으로 변경합니다."
+
+msgid "AdminIni.Msg_PlayerBanned"
+msgstr "이 서버에서 %Player%님의 접근을 차단합니다."
+
+msgid "AdminIni.Msg_SessionBanned"
+msgstr "이번 경기에서 %Player%님의 접근을 차단합니다."
+
+msgid "AdminIni.Msg_PlayerKicked"
+msgstr "%Player%님이 추방당했습니다."
+
+msgid "AdminIni.Msg_NoBotGameFull"
+msgstr "참여인원이 포화상태기 때문에 봇을 추가할 수 없습니다."
+
+msgid "AdminIni.Msg_NoAddNamedBot"
+msgstr "경기가 시작되면 이름이 주어진 봇만 추가할 수 있습니다"
+
+msgid "AdminIni.Msg_NoBotsPlaying"
+msgstr "현재 플레이 중인 봇이 없습니다"
+
+msgid "AdminIni.Msg_SetBotNeedVal"
+msgstr "이 명령은 0에서 32의 수치를 요합니다"
+
+msgid "AdminIni.Msg_MutNeedGameEdit"
+msgstr "'뮤턴트' 명령어 전에 '게임 편집' 명령어를 사용합니다."
+
+msgid "AdminIni.Msg_NoMutatorInUse"
+msgstr "사용 중인 뮤테이터가 없습니다."
+
+msgid "AdminIni.Msg_NoUnusedMuts"
+msgstr "사용 중인 뮤테이터를 확인합니다."
+
+msgid "AdminIni.Msg_AddedMutator"
+msgstr "'%Mutator%'를 사용할 뮤테이터 리스트에 추가합니다."
+
+msgid "AdminIni.Msg_ErrAddingMutator"
+msgstr "'%Mutator%'를 사용할 뮤테이터 리스트에 추가하는 도중 오류가 발생하였습니다."
+
+msgid "AdminIni.Msg_RemovedMutator"
+msgstr "'%Mutator%'를 뮤테이터 리스트에서 제거합니다."
+
+msgid "AdminIni.Msg_ErrRemovingMutator"
+msgstr "'%Mutator%'를 뮤테이터 리스트에서 제거하는 도중 오류가 발생하였습니다."
+
+msgid "AdminIni.Msg_MapListNeedGameEdit"
+msgstr "'맵리스트' 명령을 사용하기 전에 '게임 편집'명령을 사용합니다."
+
+msgid "AdminIni.Msg_MapRotationList"
+msgstr "맵리스트 %maplist%의 리스트."
+
+msgid "AdminIni.Msg_NoMapInRotation"
+msgstr "%maplist%의 맵이 구성되지 않았습니다."
+
+msgid "AdminIni.Msg_NoMapsAdded"
+msgstr "맵리스트 %maplist%에 맵이 추가되지 않았습니다."
+
+msgid "AdminIni.Msg_AddedMapToList"
+msgstr "맵이 맵리스트에 성공적으로 추가되었습니다."
+
+msgid "AdminIni.Msg_NoMapsRemoved"
+msgstr "맵리스트 %maplist%에서 맵이 제거되지 않았습니다."
+
+msgid "AdminIni.Msg_RemovedMapFromList"
+msgstr "맵이 맵리스트에서 성공적으로 제거되었습니다."
+
+msgid "AdminIni.Msg_NoMapsFound"
+msgstr "맵리스트 %maplist%에서 매칭 맵이 확인되지 않습니다."
+
+msgid "AdminIni.Msg_MapIsInRotation"
+msgstr "매칭 %maplist% 맵"
+
+msgid "AdminIni.Msg_MapNotInRotation"
+msgstr "%maplist%에 속하지 않는 매칭 맵."
+
+msgid "AdminIni.Msg_MustEndGameEdit"
+msgstr "먼저 게임 편집을 종료합니다."
+
+msgid "AdminIni.Msg_EditingClass"
+msgstr "%Class% 편집 중."
+
+msgid "AdminIni.Msg_EditFailed"
+msgstr "편집 실패."
+
+msgid "AdminIni.Msg_AlreadyEdited"
+msgstr "이미 다른 사람이 게임을 편집하고 있습니다."
+
+msgid "AdminIni.Msg_NotEditing"
+msgstr "게임 설정을 편집하지 않고 있습니다. 먼저 '게임 편집'를 사용합니다."
+
+msgid "AdminIni.Msg_EditingCompleted"
+msgstr "편집 완료"
+
+msgid "AdminIni.Msg_EditingCancelled"
+msgstr "편집 취소"
+
+msgid "AdminIni.Msg_UnknownParam"
+msgstr "알려지지 않은 파라미터: %Value%"
+
+msgid "AdminIni.Msg_NoParamsFound"
+msgstr "확인되지 않은 파라미터!"
+
+msgid "AdminIni.Msg_ParamModified"
+msgstr "성공적으로 변경하였습니다."
+
+msgid "AdminIni.Msg_ParamNotModified"
+msgstr "파라미터를 변경할 수 없습니다"
+
+msgid "AdminIni.Msg_EditingMapList"
+msgstr "맵리스트 편집 중"
+
+msgid "AdminIni.Msg_MapListAdded"
+msgstr "게임 방식에 %listname% 맵리스트를 성공적으로 추가하였습니다."
+
+msgid "AdminIni.Msg_MapListRemoved"
+msgstr "게임 방식에 %listname% 맵리스트를 성공적으로 제거하였습니다."
+
+msgid "AdminIni.Msg_AllMapLists"
+msgstr "%gametype%에 맞는 맵리스트가 있습니다."
+
+msgid "AdminIni.Msg_AllGameMaps"
+msgstr "유효한 맵(추가 가능)"
+
+msgid "xExtraPrivs.LoadMsg"
+msgstr "추가 권한이 로드됩니다"
+
+msgid "xExtraPrivs.MainPrivs"
+msgstr "X"
+
+msgid "xExtraPrivs.SubPrivs"
+msgstr "Xb|Xc|Xp|Xs|Xi|Xv|Xm"
+
+msgid "xExtraPrivs.Tags[0]"
+msgstr "기타"
+
+msgid "xExtraPrivs.Tags[1]"
+msgstr "봇 스킬을 설정합니다."
+
+msgid "xExtraPrivs.Tags[2]"
+msgstr "콘솔을 사용합니다."
+
+msgid "xExtraPrivs.Tags[3]"
+msgstr "플레이어 리스트"
+
+msgid "xExtraPrivs.Tags[4]"
+msgstr "웹관리자 스킨을 변경합니다."
+
+msgid "xExtraPrivs.Tags[5]"
+msgstr "엑세스 규정을 관리합니다."
+
+msgid "xExtraPrivs.Tags[6]"
+msgstr "음성 채팅 관리"
+
+msgid "xExtraPrivs.Tags[7]"
+msgstr "매치 설정"
+
+msgid "xGamePrivs.LoadMsg"
+msgstr "맵과 게임 권한이 로드됩니다."
+
+msgid "xGamePrivs.MainPrivs"
+msgstr "M"
+
+msgid "xGamePrivs.SubPrivs"
+msgstr "Mr|Mt|Mm|Ml|Ms|Mu|Mb|Ma"
+
+msgid "xGamePrivs.Tags[0]"
+msgstr "맵/게임 설정사항"
+
+msgid "xGamePrivs.Tags[1]"
+msgstr "맵을 재시작합니다."
+
+msgid "xGamePrivs.Tags[2]"
+msgstr "게임 타입을 변경합니다."
+
+msgid "xGamePrivs.Tags[3]"
+msgstr "맵을 변경합니다."
+
+msgid "xGamePrivs.Tags[4]"
+msgstr "맵 로테이션을 관리합니다."
+
+msgid "xGamePrivs.Tags[5]"
+msgstr "게임 설정사항"
+
+msgid "xGamePrivs.Tags[6]"
+msgstr "뮤턴트를 선택합니다."
+
+msgid "xGamePrivs.Tags[7]"
+msgstr "봇을 추가/제거합니다."
+
+msgid "xGamePrivs.Tags[8]"
+msgstr "게임 상황"
+
+msgid "xKickPrivs.LoadMsg"
+msgstr "추방과 금지 권한이 로드됩니다."
+
+msgid "xKickPrivs.MainPrivs"
+msgstr "K"
+
+msgid "xKickPrivs.SubPrivs"
+msgstr "Kp|Kb|Ko"
+
+msgid "xKickPrivs.Tags[0]"
+msgstr "추방/금지"
+
+msgid "xKickPrivs.Tags[1]"
+msgstr "플레이어를 추방합니다."
+
+msgid "xKickPrivs.Tags[2]"
+msgstr "플레이어를 금지시킵니다."
+
+msgid "xKickPrivs.Tags[3]"
+msgstr "봇을 추방합니다."
+
+msgid "xUserGroupPrivs.LoadMsg"
+msgstr "관리자와 그룹관리가 로드됩니다."
+
+msgid "xUserGroupPrivs.MainPrivs"
+msgstr "A|G"
+
+msgid "xUserGroupPrivs.SubPrivs"
+msgstr "Al|Aa|Ae|Ag|Am|Gl|Ga|Ge"
+
+msgid "xUserGroupPrivs.Tags[0]"
+msgstr "사용자"
+
+msgid "xUserGroupPrivs.Tags[1]"
+msgstr "관리자를 명단에 올립니다."
+
+msgid "xUserGroupPrivs.Tags[2]"
+msgstr "관리자를 추가/제거합니다."
+
+msgid "xUserGroupPrivs.Tags[3]"
+msgstr "관리자를 편집합니다."
+
+msgid "xUserGroupPrivs.Tags[4]"
+msgstr "그룹을 할당합니다."
+
+msgid "xUserGroupPrivs.Tags[5]"
+msgstr "매니저를 설정합니다."
+
+msgid "xUserGroupPrivs.Tags[6]"
+msgstr "그룹"
+
+msgid "xUserGroupPrivs.Tags[7]"
+msgstr "그룹을 명단에 올립니다."
+
+msgid "xUserGroupPrivs.Tags[8]"
+msgstr "그룹을 추가/제거합니다."
+
+msgid "xUserGroupPrivs.Tags[9]"
+msgstr "그룹을 편집합니다."

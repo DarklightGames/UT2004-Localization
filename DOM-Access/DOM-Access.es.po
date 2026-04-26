@@ -1,0 +1,54 @@
+msgid ""
+msgstr ""
+"Language: es\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain\n"
+"Content-Transfer-Encoding: 8bit; charset=UTF-8\n"
+
+msgid "LevelInfo0.Title"
+msgstr "Acceso"
+
+msgid "LevelSummary.Title"
+msgstr "Acceso"
+
+msgid "LevelSummary.Description"
+msgstr "Quita el sello al punto de dominación que prefieras controlando el botón de acceso del centro del estadio."
+
+msgid "ZoneInfo0.LocationName"
+msgstr "Sala de Interruptor"
+
+msgid "ZoneInfo1.LocationName"
+msgstr "Cámaras de Reaparición Azules"
+
+msgid "ZoneInfo10.LocationName"
+msgstr "Sala de Interruptor"
+
+msgid "ZoneInfo11.LocationName"
+msgstr "Sala Punto A"
+
+msgid "ZoneInfo12.LocationName"
+msgstr "Sala Punto B"
+
+msgid "ZoneInfo2.LocationName"
+msgstr "Cámaras de Reaparición Rojas"
+
+msgid "ZoneInfo3.LocationName"
+msgstr "Cámaras de Reaparición Rojas"
+
+msgid "ZoneInfo4.LocationName"
+msgstr "Cámaras de Reaparición Azules"
+
+msgid "ZoneInfo5.LocationName"
+msgstr "Cámaras de Reaparición Azules"
+
+msgid "ZoneInfo6.LocationName"
+msgstr "Cámaras de Reaparición Rojas"
+
+msgid "ZoneInfo7.LocationName"
+msgstr "Sala de Interruptor"
+
+msgid "ZoneInfo8.LocationName"
+msgstr "Sala de Interruptor"
+
+msgid "ZoneInfo9.LocationName"
+msgstr "Sala de Interruptor"

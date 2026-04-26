@@ -1,0 +1,129 @@
+msgid ""
+msgstr ""
+"Language: es\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain\n"
+"Content-Transfer-Encoding: 8bit; charset=UTF-8\n"
+
+msgid "Setup.LocalProduct"
+msgstr "Unreal Tournament 2004"
+
+msgid "Setup.DefaultFolder"
+msgstr "C:\UT2004"
+
+msgid "Setup.ReadMe"
+msgstr "Help\ReadMe.est.txt"
+
+msgid "Setup.SetupWindowTitle"
+msgstr "Configuración de Unreal Tournament 2004"
+
+msgid "Setup.AutoplayWindowTitle"
+msgstr "Opciones de Unreal Tournament 2004"
+
+msgid "Setup.ProductURL"
+msgstr "http://www.unrealtournament2004.com/"
+
+msgid "Setup.VersionURL"
+msgstr "http://unreal.epicgames.com/versions.htm"
+
+msgid "Setup.Developer"
+msgstr "Epic Games"
+
+msgid "Setup.DeveloperURL"
+msgstr "http://www.epicgames.com/"
+
+msgid "Setup.Logo"
+msgstr "Help\InstallerLogo.bmp"
+
+msgid "Setup.License"
+msgstr "License.int"
+
+msgid "General.PlayLevelCommand"
+msgstr "&Jugar este nivel de UT2004"
+
+msgid "General.OpenLinkCommand"
+msgstr "&Abrir este enlace de UT2004"
+
+msgid "General.InstallModuleCommand"
+msgstr "&Instalar este módulo de UT2004"
+
+msgid "General.EditLevelCommand"
+msgstr "&Editar este nivel de UT2004"
+
+msgid "General.SafeDiscAdminRights"
+msgstr "Para ejecutar este programa necesitas privilegios de administrador, no vale una cuenta limitada de usuario ni una de invitado."
+
+msgid "General.SafeDiscNoDisk"
+msgstr "No hay disco en la unidad. Inserta el disco con la etiqueta 'Unreal Tournament 2004 Play Disc' para continuar."
+
+msgid "General.SafeDiscNoDrive"
+msgstr "No se ha detectado CD-ROM ni DVD-ROM."
+
+msgid "General.SafeDiscTitlebar"
+msgstr "Unreal Tournament 2004"
+
+msgid "General.SafeDiscWrongDisc"
+msgstr "Disco erróneo en la unidad. Inserta el disco con la etiqueta 'Unreal Tournament 2004 Play Disc' para continuar."
+
+msgid "UnrealGameContentGroup.Caption"
+msgstr "Contenidos del juego"
+
+msgid "UnrealGameContentGroup.Description"
+msgstr "Instálalo para obtener el mejor rendimiento. Si no lo seleccionas, los contenidos del juego se cargarán durante su ejecución desde el CD, disminuyendo el rendimiento, pero usando menos espacio en el disco duro."
+
+msgid "GameGroup.Caption"
+msgstr "Juego UT2004"
+
+msgid "GameGroup.Description"
+msgstr "Se necesita una instalación."
+
+msgid "DirectXGroup.Caption"
+msgstr "DirectX 9.0b"
+
+msgid "DirectXGroup.Description"
+msgstr "Controladores opcionales de Microsoft Direct 9.0b para conseguir compatibilidad con gráficos, sonido y joystick mejorados."
+
+msgid "OpenALGroup.Caption"
+msgstr "OpenAL"
+
+msgid "OpenALGroup.Description"
+msgstr "Necesario para los efectos de sonido acelerados 3D."
+
+msgid "Win2000XPGroup.Caption"
+msgstr "Windows 2000/XP Direct3D"
+
+msgid "Win2000XPGroup.Description"
+msgstr "Necesario para Windows 2000/XP [temporal- no para la edición]"
+
+msgid "EditorGroup.Caption"
+msgstr "Editor Unreal"
+
+msgid "EditorGroup.Description"
+msgstr "Editor de mundos de Unreal, para crear tus propios entornos 3D de Unreal. Para usuarios avanzados, la instalación es opcional."
+
+msgid "PlayShortcut.Caption"
+msgstr "Jugar UT2004"
+
+msgid "DesktopShortcut.Caption"
+msgstr "Jugar UT2004"
+
+msgid "DesktopGroup.Caption"
+msgstr "Enlace al escritorio"
+
+msgid "DesktopGroup.Description"
+msgstr "Crea un enlace al escritorio para jugar a UT2004."
+
+msgid "SafeModeShortcut.Caption"
+msgstr "Modo a prueba de fallos de UT2004"
+
+msgid "EditorShortcut.Caption"
+msgstr "Editor de UT2004"
+
+msgid "DocumentationShortcut.Caption"
+msgstr "Notas de edición"
+
+msgid "WebShortcut.Caption"
+msgstr "Página web de UT2004"
+
+msgid "UninstallShortcut.Caption"
+msgstr "Desinstalar Unreal Tournament 2004"

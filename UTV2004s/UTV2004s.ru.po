@@ -1,0 +1,24 @@
+msgid ""
+msgstr ""
+"Language: ru\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain\n"
+"Content-Transfer-Encoding: 8bit; charset=UTF-8\n"
+
+msgid "Public.Object.Class"
+msgstr "Class"
+
+msgid "Public.Object.MetaClass"
+msgstr "Engine.Mutator"
+
+msgid "Public.Object.Name"
+msgstr "UTV2004s.utvMutator"
+
+msgid "Public.Object.Description"
+msgstr "Необходимо для работы режима отображения всех объектов (SeeAll) в UTV2004"
+
+msgid "utvMutator.FriendlyName"
+msgstr "UTV2004S"
+
+msgid "utvMutator.Description"
+msgstr "Необходимо для работы режима отображения всех объектов (SeeAll) в UTV2004"

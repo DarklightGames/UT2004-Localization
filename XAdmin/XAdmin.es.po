@@ -1,0 +1,204 @@
+msgid ""
+msgstr ""
+"Language: es\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain\n"
+"Content-Transfer-Encoding: 8bit; charset=UTF-8\n"
+
+msgid "AdminIni.Msg_FinishGameEditFirst"
+msgstr "Tienes que finalizar tu Edición de Juego antes de volver a iniciar el mapa"
+
+msgid "AdminIni.Msg_FinishGameRestart"
+msgstr "Tienes que finalizar tu Edición de Juego antes de cambiar o reiniciar el mapa"
+
+msgid "AdminIni.Msg_MutNeedGameEdit"
+msgstr "Debes usar el comando 'Editar Juego' antes de los comandos de 'Mutadores'"
+
+msgid "AdminIni.Msg_NoMutatorInUse"
+msgstr "No hay Mutadores en juego"
+
+msgid "AdminIni.Msg_NoUnusedMuts"
+msgstr "No se han encontrado mutadores sin usar"
+
+msgid "AdminIni.Msg_AddedMutator"
+msgstr "Añadido '%Mutator%' a la lista de mutadores utilizados."
+
+msgid "AdminIni.Msg_ErrAddingMutator"
+msgstr "Error Añadiendo '%Mutator%' a Lista de Mutadores Utilizados"
+
+msgid "AdminIni.Msg_RemovedMutator"
+msgstr "Eliminado '%Mutator%' de Lista de Mutadores Utilizados"
+
+msgid "AdminIni.Msg_ErrRemovingMutator"
+msgstr "Error Eliminando '%Mutator%' de Lista de Mutadores Utilizados"
+
+msgid "AdminIni.Msg_MapListNeedGameEdit"
+msgstr "Debes usar el comando 'Editar Juego' antes de comandos de 'Lista de Mapas'"
+
+msgid "AdminIni.Msg_MustEndGameEdit"
+msgstr "Primero debes terminar de Editar el Juego"
+
+msgid "AdminIni.Msg_EditingClass"
+msgstr "Editando %Class%"
+
+msgid "AdminIni.Msg_EditFailed"
+msgstr "Error Iniciando la Edición"
+
+msgid "AdminIni.Msg_AlreadyEdited"
+msgstr "El Juego Ya Ha Sido Editado por Otra Persona"
+
+msgid "AdminIni.Msg_NotEditing"
+msgstr "No estás editando los parámetros del juego, usa antes 'Editar Juego'."
+
+msgid "AdminIni.Msg_EditingCompleted"
+msgstr "Edición Completada"
+
+msgid "AdminIni.Msg_EditingCancelled"
+msgstr "Edición Cancelada"
+
+msgid "AdminIni.Msg_NoBotGameFull"
+msgstr "No se puede añadir un bot, el juego está lleno."
+
+msgid "AdminIni.Msg_NoAddNamedBot"
+msgstr "Solo se pueden añadir bots con nombre cuando el encuentro haya empezado"
+
+msgid "AdminIni.Msg_NoBotsPlaying"
+msgstr "No hay bots que estén jugando"
+
+msgid "AdminIni.Msg_GameNoSupportBots"
+msgstr "El Tipo de Juego actual no admite Bots"
+
+msgid "AdminIni.Msg_StatsNoBots"
+msgstr "No se pueden controlar bots cuando están activadas las Estadísticas Mundiales"
+
+msgid "AdminIni.Msg_SetBotNeedVal"
+msgstr "Este comando requiere un valor numérico entre 0 y 32"
+
+msgid "xExtraPrivs.LoadMsg"
+msgstr "Privilegios Extraordinarios Cargados"
+
+msgid "xExtraPrivs.MainPrivs"
+msgstr "X"
+
+msgid "xExtraPrivs.SubPrivs"
+msgstr "Xb|Xc|Xp|Xs|Xi|Xv|Xm"
+
+msgid "xExtraPrivs.Tags<0>"
+msgstr "Miscelláneo"
+
+msgid "xExtraPrivs.Tags<1>"
+msgstr "Establecer Habilidad Bot"
+
+msgid "xExtraPrivs.Tags<2>"
+msgstr "Utilizar Consola"
+
+msgid "xExtraPrivs.Tags<3>"
+msgstr "Lista Jugadores"
+
+msgid "xExtraPrivs.Tags<4>"
+msgstr "Cambiar Piel Admin Web"
+
+msgid "xExtraPrivs.Tags<5>"
+msgstr "Gestionar Políticas Acceso"
+
+msgid "xExtraPrivs.Tags<6>"
+msgstr "Gestionar Chat de Voz"
+
+msgid "xExtraPrivs.Tags<7>"
+msgstr "Configurar Encuentro"
+
+msgid "xGamePrivs.LoadMsg"
+msgstr "Privilegios de Mapa y Juego Cargados"
+
+msgid "xGamePrivs.MainPrivs"
+msgstr "M"
+
+msgid "xGamePrivs.SubPrivs"
+msgstr "Mr|Mt|Mm|Ml|Ms|Mu|Mb|Ma"
+
+msgid "xGamePrivs.Tags<0>"
+msgstr "Mapas/Ajustes de Juego"
+
+msgid "xGamePrivs.Tags<1>"
+msgstr "Reiniciar Mapa"
+
+msgid "xGamePrivs.Tags<2>"
+msgstr "Cambiar Tipo de Juego"
+
+msgid "xGamePrivs.Tags<3>"
+msgstr "Cambiar Mapa"
+
+msgid "xGamePrivs.Tags<4>"
+msgstr "Gestionar Rotación de Mapas"
+
+msgid "xGamePrivs.Tags<5>"
+msgstr "Ajustes de Juego"
+
+msgid "xGamePrivs.Tags<6>"
+msgstr "Seleccionar Mutadores"
+
+msgid "xGamePrivs.Tags<7>"
+msgstr "Añadir/Eliminar Bots"
+
+msgid "xGamePrivs.Tags<8>"
+msgstr "Estado de Juego"
+
+msgid "xKickPrivs.LoadMsg"
+msgstr "Privilegios de Expulsión y Veto Cargados"
+
+msgid "xKickPrivs.MainPrivs"
+msgstr "K"
+
+msgid "xKickPrivs.SubPrivs"
+msgstr "Kp|Kb|Ko"
+
+msgid "xKickPrivs.Tags<0>"
+msgstr "Expulsar/Vetar"
+
+msgid "xKickPrivs.Tags<1>"
+msgstr "Expulsar Jugadores"
+
+msgid "xKickPrivs.Tags<2>"
+msgstr "Vetar Jugadores"
+
+msgid "xKickPrivs.Tags<3>"
+msgstr "Expulsar Bots"
+
+msgid "xUserGroupPrivs.LoadMsg"
+msgstr "Gestión de Grupos y Administradores Cargada"
+
+msgid "xUserGroupPrivs.MainPrivs"
+msgstr "A|G"
+
+msgid "xUserGroupPrivs.SubPrivs"
+msgstr "Al|Aa|Ae|Ag|Am|Gl|Ga|Ge"
+
+msgid "xUserGroupPrivs.Tags<0>"
+msgstr "Usuarios"
+
+msgid "xUserGroupPrivs.Tags<1>"
+msgstr "Listar Admins"
+
+msgid "xUserGroupPrivs.Tags<2>"
+msgstr "Añadir/Eliminar Admins"
+
+msgid "xUserGroupPrivs.Tags<3>"
+msgstr "Editar Admins"
+
+msgid "xUserGroupPrivs.Tags<4>"
+msgstr "Asignar Grupos"
+
+msgid "xUserGroupPrivs.Tags<5>"
+msgstr "Crear Gestores"
+
+msgid "xUserGroupPrivs.Tags<6>"
+msgstr "Grupos"
+
+msgid "xUserGroupPrivs.Tags<7>"
+msgstr "Listar Grupos"
+
+msgid "xUserGroupPrivs.Tags<8>"
+msgstr "Añadir/Eliminar Grupos"
+
+msgid "xUserGroupPrivs.Tags<9>"
+msgstr "Editar Grupos"

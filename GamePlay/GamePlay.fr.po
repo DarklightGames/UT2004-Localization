@@ -1,0 +1,522 @@
+msgid ""
+msgstr ""
+"Language: fr\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain\n"
+"Content-Transfer-Encoding: 8bit; charset=UTF-8\n"
+
+msgid "ACTION_DamageActor.ActionString"
+msgstr "Endomm. acteur"
+
+msgid "ACTION_DestroyActor.ActionString"
+msgstr "Détr. acteur"
+
+msgid "ACTION_FinishRotation.ActionString"
+msgstr "Finir rotation"
+
+msgid "ACTION_FireWeapon.ActionString"
+msgstr "tir arme"
+
+msgid "ACTION_FireWeaponAt.ActionString"
+msgstr "tir arme"
+
+msgid "ACTION_Freeze.ActionString"
+msgstr "Geler"
+
+msgid "ACTION_HealActor.ActionString"
+msgstr "Guérir acteur"
+
+msgid "ACTION_Jump.ActionString"
+msgstr "Saut"
+
+msgid "ACTION_LocalizedMessage.ActionString"
+msgstr "Message localisé"
+
+msgid "ACTION_SetPhysics.ActionString"
+msgstr "modif. physique pour"
+
+msgid "ACTION_ShootTarget.ActionString"
+msgstr "tir. sur cible"
+
+msgid "ACTION_SpawnActor.ActionString"
+msgstr "Ren. act."
+
+msgid "ACTION_ThrowWeapon.ActionString"
+msgstr "lâcher arme"
+
+msgid "ActionMessage_BR.Messages[0]"
+msgstr "Bombe de Balle"
+
+msgid "ActionMessage_BR.Messages[1]"
+msgstr "Au début du match, la balle est au centre"
+
+msgid "ActionMessage_BR.Messages[2]"
+msgstr "Touchez la balle pour la ramasser"
+
+msgid "ActionMessage_BR.Messages[3]"
+msgstr "Le porteur de la balle ne peut pas attaquer"
+
+msgid "ActionMessage_BR.Messages[4]"
+msgstr "Tir primaire pour lancer la balle"
+
+msgid "ActionMessage_BR.Messages[5]"
+msgstr "Tir secondaire pour viser un équipier"
+
+msgid "ActionMessage_BR.Messages[6]"
+msgstr "Passe aux équipiers"
+
+msgid "ActionMessage_BR.Messages[7]"
+msgstr "But rond pour chaque équipe"
+
+msgid "ActionMessage_BR.Messages[8]"
+msgstr "Lancer de balle=3 pts"
+
+msgid "ActionMessage_BR.Messages[9]"
+msgstr "Sauter avec la balle=7 pts"
+
+msgid "ActionMessage_BR.Messages[10]"
+msgstr "Bonne chance !"
+
+msgid "ActionMessage_CTF.Messages[0]"
+msgstr "Capture de Drapeau"
+
+msgid "ActionMessage_CTF.Messages[1]"
+msgstr "2 bases : rouge et bleue"
+
+msgid "ActionMessage_CTF.Messages[2]"
+msgstr "Touchez le drapeau ennemi pour le prendre"
+
+msgid "ActionMessage_CTF.Messages[3]"
+msgstr "Revenez à votre base"
+
+msgid "ActionMessage_CTF.Messages[4]"
+msgstr "Touchez votre drapeau pour marquer"
+
+msgid "ActionMessage_CTF.Messages[5]"
+msgstr "Perte du drapeau lors de la téléportation"
+
+msgid "ActionMessage_CTF.Messages[6]"
+msgstr "Limite de captures par défaut est de 3"
+
+msgid "ActionMessage_CTF.Messages[7]"
+msgstr "Bonne chance !"
+
+msgid "ActionMessage_DM.Messages[0]"
+msgstr "DeathMatch"
+
+msgid "ActionMessage_DM.Messages[1]"
+msgstr "Appuyez sur TIR pour apparaître"
+
+msgid "ActionMessage_DM.Messages[2]"
+msgstr "2 modes de tir"
+
+msgid "ActionMessage_DM.Messages[3]"
+msgstr "Tir primaire et tir secondaire"
+
+msgid "ActionMessage_DM.Messages[4]"
+msgstr "Fusil d'assaut"
+
+msgid "ActionMessage_DM.Messages[5]"
+msgstr "Tire des balles et des grenades"
+
+msgid "ActionMessage_DM.Messages[6]"
+msgstr "Marteau-bouclier"
+
+msgid "ActionMessage_DM.Messages[7]"
+msgstr "Utile en attaque au corps-à-corps"
+
+msgid "ActionMessage_DM.Messages[8]"
+msgstr "Bouclier-protecteur"
+
+msgid "ActionMessage_DM.Messages[9]"
+msgstr "Explorez le niveau et trouvez d'autres armes"
+
+msgid "ActionMessage_DM.Messages[10]"
+msgstr "Flak Cannon"
+
+msgid "ActionMessage_DM.Messages[11]"
+msgstr "Fusil bio"
+
+msgid "ActionMessage_DM.Messages[12]"
+msgstr "Minigun"
+
+msgid "ActionMessage_DM.Messages[13]"
+msgstr "Déplacements"
+
+msgid "ActionMessage_DM.Messages[14]"
+msgstr "ZQSD=touches de déplacements par défaut"
+
+msgid "ActionMessage_DM.Messages[15]"
+msgstr "Appuyez deux fois sur une touche pour esquiver"
+
+msgid "ActionMessage_DM.Messages[16]"
+msgstr "Sauter"
+
+msgid "ActionMessage_DM.Messages[17]"
+msgstr "Double saut"
+
+msgid "ActionMessage_DM.Messages[18]"
+msgstr "Bonus"
+
+msgid "ActionMessage_DM.Messages[19]"
+msgstr "Ampoules de santé"
+
+msgid "ActionMessage_DM.Messages[20]"
+msgstr "Aides médicales"
+
+msgid "ActionMessage_DM.Messages[21]"
+msgstr "Baril de santé"
+
+msgid "ActionMessage_DM.Messages[22]"
+msgstr "Armure"
+
+msgid "ActionMessage_DM.Messages[23]"
+msgstr "Bouclier"
+
+msgid "ActionMessage_DM.Messages[24]"
+msgstr "Super-bouclier"
+
+msgid "ActionMessage_DM.Messages[25]"
+msgstr "Adrénaline"
+
+msgid "ActionMessage_DM.Messages[26]"
+msgstr "100 points d'adrénaline = combo de capacité"
+
+msgid "ActionMessage_DM.Messages[27]"
+msgstr "Amplificateur de dégâts"
+
+msgid "ActionMessage_DM.Messages[28]"
+msgstr "Atteignez la limite de frags en premier !"
+
+msgid "ActionMessage_DM.Messages[29]"
+msgstr "Les suicides jouent contre vous"
+
+msgid "ActionMessage_DM.Messages[30]"
+msgstr "Bonne chance !"
+
+msgid "ActionMessage_DOM.Messages[0]"
+msgstr "Double Domination"
+
+msgid "ActionMessage_DOM.Messages[1]"
+msgstr "Points de contrôle : A & B"
+
+msgid "ActionMessage_DOM.Messages[2]"
+msgstr "Tenez les 2 points de contrôle pendant 10 sec"
+
+msgid "ActionMessage_DOM.Messages[3]"
+msgstr "Touchez  un point pour en prendre le contrôle"
+
+msgid "ActionMessage_DOM.Messages[4]"
+msgstr "Bonne chance !"
+
+msgid "ActionMessage_SubTitle.Delays[0]"
+msgstr "4.000000"
+
+msgid "ActionMessage_SubTitle.Delays[1]"
+msgstr "4.000000"
+
+msgid "ActionMessage_SubTitle.Delays[2]"
+msgstr "8.000000"
+
+msgid "ActionMessage_SubTitle.Delays[3]"
+msgstr "8.000000"
+
+msgid "ActionMessage_SubTitle.Delays[4]"
+msgstr "8.000000"
+
+msgid "ActionMessage_SubTitle.Delays[5]"
+msgstr "8.000000"
+
+msgid "ActionMessage_SubTitle.Delays[6]"
+msgstr "8.000000"
+
+msgid "ActionMessage_SubTitle.Delays[7]"
+msgstr "8.000000"
+
+msgid "ActionMessage_SubTitle.Delays[8]"
+msgstr "8.000000"
+
+msgid "ActionMessage_SubTitle.Delays[9]"
+msgstr "8.000000"
+
+msgid "ActionMessage_SubTitle.Delays[10]"
+msgstr "8.000000"
+
+msgid "ActionMessage_SubTitle.Delays[11]"
+msgstr "8.000000"
+
+msgid "ActionMessage_SubTitle.Delays[12]"
+msgstr "8.000000"
+
+msgid "ActionMessage_SubTitle.Delays[13]"
+msgstr "8.000000"
+
+msgid "ActionMessage_SubTitle.Delays[14]"
+msgstr "8.000000"
+
+msgid "ActionMessage_SubTitle.Delays[15]"
+msgstr "8.000000"
+
+msgid "ActionMessage_SubTitle.Delays[16]"
+msgstr "8.000000"
+
+msgid "ActionMessage_SubTitle.Delays[17]"
+msgstr "8.000000"
+
+msgid "ActionMessage_SubTitle.Delays[18]"
+msgstr "8.000000"
+
+msgid "ActionMessage_SubTitle.Delays[19]"
+msgstr "8.000000"
+
+msgid "ActionMessage_SubTitle.Delays[20]"
+msgstr "8.000000"
+
+msgid "ActionMessage_SubTitle.Delays[21]"
+msgstr "8.000000"
+
+msgid "ActionMessage_SubTitle.Delays[22]"
+msgstr "0.000000"
+
+msgid "ActionMessage_SubTitle.Delays[23]"
+msgstr "0.000000"
+
+msgid "ActionMessage_SubTitle.Delays[24]"
+msgstr "0.000000"
+
+msgid "ActionMessage_SubTitle.Delays[25]"
+msgstr "0.000000"
+
+msgid "ActionMessage_SubTitle.Delays[26]"
+msgstr "0.000000"
+
+msgid "ActionMessage_SubTitle.Delays[27]"
+msgstr "0.000000"
+
+msgid "ActionMessage_SubTitle.Delays[28]"
+msgstr "0.000000"
+
+msgid "ActionMessage_SubTitle.Delays[29]"
+msgstr "0.000000"
+
+msgid "ActionMessage_SubTitle.Delays[30]"
+msgstr "0.000000"
+
+msgid "ActionMessage_SubTitle.Delays[31]"
+msgstr "0.000000"
+
+msgid "ActionMessage_SubTitle.Messages[0]"
+msgstr "De quoi j'ai l'air ?"
+
+msgid "ActionMessage_SubTitle.Messages[1]"
+msgstr "Moins bien que moi, trésor..."
+
+msgid "ActionMessage_SubTitle.Messages[2]"
+msgstr "Nous voici réunis pour une nouvelle édition du sport le plus meurtrier de la galaxie. Un tournoi où les joueurs deviennent des dieux et où les perdants paient le prix fort !"
+
+msgid "ActionMessage_SubTitle.Messages[3]"
+msgstr "LES VOILA ! Autrefois rivaux, ils forment maintenant l'une des plus féroces équipes."
+
+msgid "ActionMessage_SubTitle.Messages[4]"
+msgstr "C'est vrai. Rien ne vaut l'expérience et ces trois-là en ont à revendre."
+
+msgid "ActionMessage_SubTitle.Messages[5]"
+msgstr "Regardez Malcolm ! Voilà quelqu'un qui sait garder son sang-froid au combat."
+
+msgid "ActionMessage_SubTitle.Messages[6]"
+msgstr "Ce Brock... Aussi dangereux pour les femmes à l'extérieur que pour les hommes dans l'arène !"
+
+msgid "ActionMessage_SubTitle.Messages[7]"
+msgstr "J'adore regarder Lauren. C'est un tel... concentré d'énergie."
+
+msgid "ActionMessage_SubTitle.Messages[8]"
+msgstr "Ouais, c'est ça... regarder Lauren pour son énergie..."
+
+msgid "ActionMessage_SubTitle.Messages[9]"
+msgstr "Cette fois il est à MOI !"
+
+msgid "ActionMessage_SubTitle.Messages[10]"
+msgstr "AAGGGHHHHRRRR"
+
+msgid "ActionMessage_SubTitle.Messages[11]"
+msgstr "Super, Gorge ! Trop fort ! Ouais, baby, c'est génial !"
+
+msgid "ActionMessage_SubTitle.Messages[12]"
+msgstr "MAAAALLLCOOOOOLM !"
+
+msgid "ActionMessage_SubTitle.Messages[13]"
+msgstr "Bon sang, vous avez vu ça ?"
+
+msgid "ActionMessage_SubTitle.Messages[14]"
+msgstr "Je vais vous dire, Jim, ce Gorge n'a aucun respect pour ses fans."
+
+msgid "ActionMessage_SubTitle.Messages[15]"
+msgstr "Oh, je crois qu'il est encore furieux de cette nouvelle cicatrice que lui a laissée Malcolm au dernier match."
+
+msgid "ActionMessage_SubTitle.Messages[16]"
+msgstr "Ouais, il va vouloir le faire PAYER pour ça."
+
+msgid "ActionMessage_SubTitle.Messages[17]"
+msgstr "Ouais, ça devrait chauffer ce soir."
+
+msgid "ActionMessage_SubTitle.Messages[18]"
+msgstr "Comme l'équipe de Malcolm est championne en titre, elle choisira l'arène de ce soir."
+
+msgid "ActionMessage_SubTitle.Messages[19]"
+msgstr "On dirait que ça va être... les glaciers de Kalendra."
+
+msgid "ActionMessage_SubTitle.Messages[20]"
+msgstr "Ah ouais, j'adore cette arène, Malcolm y règne en maître..."
+
+msgid "ActionMessage_SubTitle.Messages[21]"
+msgstr "Le match de ce soir va être un bain de sang."
+
+msgid "Action_CHANGELEVEL.ActionString"
+msgstr "Modif. niv."
+
+msgid "Action_CHANGESCRIPT.ActionString"
+msgstr "Modif. script"
+
+msgid "Action_CHANGETEAM.ActionString"
+msgstr "Chang. équipe"
+
+msgid "Action_CROUCH.ActionString"
+msgstr "au sol"
+
+msgid "Action_ConsoleCommand.ActionString"
+msgstr "comm. console"
+
+msgid "Action_DAMAGEINSTIGATOR.ActionString"
+msgstr "Instig. dégâts"
+
+msgid "Action_DESTROYPAWN.ActionString"
+msgstr "détruire pion"
+
+msgid "Action_DISPLAYMESSAGE.ActionString"
+msgstr "aff. message"
+
+msgid "Action_DrawHUDMaterial.ActionString"
+msgstr "dessiner texture HUD"
+
+msgid "Action_ENDSECTION.ActionString"
+msgstr "term. sect."
+
+msgid "Action_FADEVIEW.ActionString"
+msgstr "fondu aff"
+
+msgid "Action_GOTOACTION.ActionString"
+msgstr "rej. action"
+
+msgid "Action_IFCONDITION.ActionString"
+msgstr "Condition Si"
+
+msgid "Action_KILLINSTIGATOR.ActionString"
+msgstr "Instig. dégâts"
+
+msgid "Action_LEAVESEQUENCE.ActionString"
+msgstr "quitter séq."
+
+msgid "Action_MOVETOPLAYER.ActionString"
+msgstr "Dépl v. joueur"
+
+msgid "Action_MOVETOPOINT.ActionString"
+msgstr "Dépl v. point"
+
+msgid "Action_PLAYAMBIENTSOUND.ActionString"
+msgstr "jouer son d'ambiance"
+
+msgid "Action_PLAYANIM.ActionString"
+msgstr "jouer animation"
+
+msgid "Action_PLAYANNOUNCEMENT.ActionString"
+msgstr "jouer annonce"
+
+msgid "Action_PLAYLOCALSOUND.ActionString"
+msgstr "jouer son"
+
+msgid "Action_PLAYMUSIC.ActionString"
+msgstr "jouer mus."
+
+msgid "Action_PLAYSOUND.ActionString"
+msgstr "jouer son"
+
+msgid "Action_RUN.ActionString"
+msgstr "Courir"
+
+msgid "Action_SETALERTNESS.ActionString"
+msgstr "déf. Vigilance"
+
+msgid "Action_SETVIEWTARGET.ActionString"
+msgstr "déf. vue cible"
+
+msgid "Action_STOPANIMATION.ActionString"
+msgstr "arrêter anim."
+
+msgid "Action_TRIGGEREVENT.ActionString"
+msgstr "décl. évén."
+
+msgid "Action_TURNTOWARDPLAYER.ActionString"
+msgstr "Rotat. vers joueur"
+
+msgid "Action_WAITFORANIMEND.ActionString"
+msgstr "Att. fin anim."
+
+msgid "Action_WAITFOREVENT.ActionString"
+msgstr "Att. évén. ext."
+
+msgid "Action_WAITFORPLAYER.ActionString"
+msgstr "Attendre joueur"
+
+msgid "Action_WAITFORTIMER.ActionString"
+msgstr "Att. chrono"
+
+msgid "Action_WALK.ActionString"
+msgstr "marcher"
+
+msgid "Burned.DeathString"
+msgstr "%o est grillé(e)."
+
+msgid "Corroded.DeathString"
+msgstr "%o a été dissous par %k."
+
+msgid "Corroded.FemaleSuicide"
+msgstr "%o s'est dissous."
+
+msgid "Corroded.MaleSuicide"
+msgstr "%o s'est dissous."
+
+msgid "Counter.CountMessage"
+msgstr "Plus que %i..."
+
+msgid "Counter.CompleteMessage"
+msgstr "Terminé !"
+
+msgid "Depressurized.DeathString"
+msgstr "%o dépressurisé(e) par %k."
+
+msgid "Depressurized.FemaleSuicide"
+msgstr "%o dépressurisé(e)."
+
+msgid "Depressurized.MaleSuicide"
+msgstr "%o dépressurisé(e)."
+
+msgid "Drowned.DeathString"
+msgstr "%o a oublié de respirer."
+
+msgid "Drowned.FemaleSuicide"
+msgstr "%o a oublié de respirer."
+
+msgid "Drowned.MaleSuicide"
+msgstr "%o a oublié de respirer."
+
+msgid "MessageTextureClient.HisMessage"
+msgstr "son"
+
+msgid "MessageTextureClient.HerMessage"
+msgstr "sa"
+
+msgid "ScriptedAction.ActionString"
+msgstr "act. non spécifiée"
+
+msgid "WaterVolume.LocationName"
+msgstr "sous l'eau"

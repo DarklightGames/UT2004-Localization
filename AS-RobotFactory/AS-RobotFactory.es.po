@@ -1,0 +1,285 @@
+msgid ""
+msgstr ""
+"Language: es\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain\n"
+"Content-Transfer-Encoding: 8bit; charset=UTF-8\n"
+
+msgid "Action_DISPLAYMESSAGE0.Message"
+msgstr "Alineando antena..."
+
+msgid "Action_DISPLAYMESSAGE1.Message"
+msgstr "Las puertas blindadas abrirán en ..."
+
+msgid "Action_DISPLAYMESSAGE2.Message"
+msgstr "...3 segundos..."
+
+msgid "Action_DISPLAYMESSAGE3.Message"
+msgstr "...2 segundos..."
+
+msgid "Action_DISPLAYMESSAGE4.Message"
+msgstr "...1 segundo..."
+
+msgid "Action_DISPLAYMESSAGE5.Message"
+msgstr "...señal recibida"
+
+msgid "Action_DISPLAYMESSAGE6.Message"
+msgstr "...3 segundos..."
+
+msgid "Action_DISPLAYMESSAGE7.Message"
+msgstr "...2 segundos..."
+
+msgid "Action_DISPLAYMESSAGE8.Message"
+msgstr "...1 segundo..."
+
+msgid "Action_DISPLAYMESSAGE9.Message"
+msgstr "¡Puertas blindadas que se abren!"
+
+msgid "DestroyableObjective_SM0.DestructionMessage"
+msgstr "¡Defensas exteriores superadas!"
+
+msgid "DestroyableObjective_SM0.ObjectiveDescription"
+msgstr "Destruye la puerta"
+
+msgid "DestroyableObjective_SM0.Objective_Info_Attacker"
+msgstr "Destruye la puerta principal"
+
+msgid "DestroyableObjective_SM0.Objective_Info_Defender"
+msgstr "Defiende la puerta principal"
+
+msgid "DestroyableObjective_SM1.ObjectiveName"
+msgstr "Cables de Datos"
+
+msgid "DestroyableObjective_SM1.DestructionMessage"
+msgstr "¡Cables de Datos Cortados!"
+
+msgid "DestroyableObjective_SM1.ObjectiveDescription"
+msgstr "Corta los cables de datos"
+
+msgid "DestroyableObjective_SM1.Objective_Info_Attacker"
+msgstr "Corta los cables de datos"
+
+msgid "DestroyableObjective_SM1.Objective_Info_Defender"
+msgstr "Defiende los cables de datos"
+
+msgid "DestroyableObjective_SM2.ObjectiveName"
+msgstr "Componente de Escudo 1"
+
+msgid "DestroyableObjective_SM2.DestructionMessage"
+msgstr "¡Generador de escudos destruido!"
+
+msgid "DestroyableObjective_SM2.ObjectiveDescription"
+msgstr "Destroza el nexo del escudo"
+
+msgid "DestroyableObjective_SM2.Objective_Info_Attacker"
+msgstr "Destruye el componente del escudo"
+
+msgid "DestroyableObjective_SM2.Objective_Info_Defender"
+msgstr "Defiende el nexo del escudo"
+
+msgid "DestroyableObjective_SM3.ObjectiveName"
+msgstr "Componente de Escudo 3"
+
+msgid "DestroyableObjective_SM3.DestructionMessage"
+msgstr "¡Generador de escudos destruido!"
+
+msgid "DestroyableObjective_SM3.ObjectiveDescription"
+msgstr "Destroza el nexo del escudo"
+
+msgid "DestroyableObjective_SM3.Objective_Info_Attacker"
+msgstr "Destruye el componente del escudo"
+
+msgid "DestroyableObjective_SM3.Objective_Info_Defender"
+msgstr "Defiende el nexo del escudo"
+
+msgid "DestroyableObjective_SM4.ObjectiveName"
+msgstr "Componente de Escudo 2"
+
+msgid "DestroyableObjective_SM4.DestructionMessage"
+msgstr "¡Generador de escudos destruido!"
+
+msgid "DestroyableObjective_SM4.ObjectiveDescription"
+msgstr "Destroza el nexo del escudo"
+
+msgid "DestroyableObjective_SM4.Objective_Info_Attacker"
+msgstr "Destruye el componente del escudo"
+
+msgid "DestroyableObjective_SM4.Objective_Info_Defender"
+msgstr "Defiende el nexo del escudo"
+
+msgid "DestroyableObjective_SM5.ObjectiveName"
+msgstr "Generador de IA"
+
+msgid "DestroyableObjective_SM5.DestructionMessage"
+msgstr "¡Generador de IA destruido!"
+
+msgid "DestroyableObjective_SM5.ObjectiveDescription"
+msgstr "Destruye el generador de IA"
+
+msgid "DestroyableObjective_SM5.Objective_Info_Attacker"
+msgstr "Destruye el generador de IA"
+
+msgid "DestroyableObjective_SM5.Objective_Info_Defender"
+msgstr "Defiende el generador de IA"
+
+msgid "HoldObjective2.ObjectiveName"
+msgstr "Activación de Teletransporte"
+
+msgid "HoldObjective2.DestructionMessage"
+msgstr "Nueva ubicación de atacantes disponible"
+
+msgid "HoldObjective2.ObjectiveDescription"
+msgstr "Alinea la antena del satélite"
+
+msgid "HoldObjective2.Objective_Info_Attacker"
+msgstr "Alinea la antena del satélite"
+
+msgid "HoldObjective2.Objective_Info_Defender"
+msgstr "Defiende los controles del satélite"
+
+msgid "LevelInfo0.Title"
+msgstr "Fábrica de Robots"
+
+msgid "LevelSummary.Title"
+msgstr "Fábrica de Robots"
+
+msgid "LevelSummary.Description"
+msgstr "Este escenario es una recreación del levantamiento de robots Liandri en el asteroide mecánico LBX-7683 y su aplastamiento por fuerzas humanas. LBX-7683 fue un puesto de investigación y desarrollo de la siguiente generación de robots de Liandri. Los mejores científicos de Liandri introdujeron en las máquinas que diseñaron inteligencias artificiales cada vez más sofisticadas. Con el tiempo, se rebelaron contra los humanos y tomaron el control del asteroide, encargándose de forma brutal de sus creadores y explotando las ricas vetas de materiales que estaban en la roca. Los comandantes de Liandri diseñaron un plan para golpear directamente en la planta de producción de robots. Durante un asalto total al mundo, un pequeño equipo se infiltró con el único objetivo de destruir los generadores de IA, destruyendo así la capacidad de las máquinas para reproducirse y acabando con el levantamiento."
+
+msgid "SceneSubtitles0.SubTitles<0>"
+msgstr "Este escenario recrea el levantamiento robot de Liandri en el asteroide mecánico de LBX-7683"
+
+msgid "SceneSubtitles0.SubTitles<1>"
+msgstr "y su aplastamiento por fuerzas humanas."
+
+msgid "SceneSubtitles0.SubTitles<2>"
+msgstr "LBX-7683 fue un puesto de investigación y desarrollo de la siguiente generación de robots Liandri."
+
+msgid "SceneSubtitles0.SubTitles<3>"
+msgstr "Los mejores científicos de Liandri introdujeron en las máquinas que diseñaron inteligencias artificiales cada vez más sofisticadas."
+
+msgid "SceneSubtitles0.SubTitles<4>"
+msgstr "Al final, se rebelaron contra los humanos y tomaron el control del asteroide y las lunas circundantes,"
+
+msgid "SceneSubtitles0.SubTitles<5>"
+msgstr "encargándose de forma brutal de sus creadores y explotando las ricas vetas de materiales que estaban en la roca."
+
+msgid "SceneSubtitles0.SubTitles<6>"
+msgstr "Los comandantes de Liandri diseñaron un plan para golpear directamente en la planta de producción de robots."
+
+msgid "SceneSubtitles0.SubTitles<7>"
+msgstr "Durante un asalto total al mundo, un pequeño equipo se infiltró con el único objetivo de destruir los generadores de IA,"
+
+msgid "SceneSubtitles0.SubTitles<8>"
+msgstr "destruyendo así la capacidad de las máquinas para reproducirse y acabando con el levantamiento."
+
+msgid "SceneSubtitles0.SubTitles<9>"
+msgstr "Has aterrizado cerca de las instalaciones de atraque y carga de la fábrica de robots."
+
+msgid "SceneSubtitles0.SubTitles<10>"
+msgstr "El objetivo es infiltrarse en la fábrica y destruir el generador de Inteligencia Artificial."
+
+msgid "SceneSubtitles0.SubTitles<11>"
+msgstr "Primero, debes alinear la antena parabólica para conseguir una regeneración más cercana."
+
+msgid "SceneSubtitles0.SubTitles<12>"
+msgstr "Despues, destruye la puerta que bloquea la entrada a la fábrica."
+
+msgid "SceneSubtitles0.SubTitles<14>"
+msgstr "Una vez que la fábrica ha sido infiltrada debes cortar los cables de datos."
+
+msgid "SceneSubtitles0.SubTitles<16>"
+msgstr "Destruye los tres componentes del nexo del escudo para descubrir el generador de Inteligencia Artificial."
+
+msgid "SceneSubtitles0.SubTitles<18>"
+msgstr "Finalmente, destruye el generador de Inteligencia Artificial para detener la producción de robots."
+
+msgid "Volume0.LocationName"
+msgstr "Fuera de la puerta de acceso"
+
+msgid "Volume1.LocationName"
+msgstr "Plataforma norte"
+
+msgid "Volume3.LocationName"
+msgstr "Zona de inicio de atacantes"
+
+msgid "Volume4.LocationName"
+msgstr "Sala de control de la plataforma"
+
+msgid "Volume6.LocationName"
+msgstr "Plataforma sur"
+
+msgid "ZoneInfo0.LocationName"
+msgstr "Generador de IA"
+
+msgid "ZoneInfo1.LocationName"
+msgstr "Plataforma exterior de carga"
+
+msgid "ZoneInfo11.LocationName"
+msgstr "Sala de empaquetado"
+
+msgid "ZoneInfo12.LocationName"
+msgstr "Sala de transferencia de datos"
+
+msgid "ZoneInfo13.LocationName"
+msgstr "Depósito"
+
+msgid "ZoneInfo14.LocationName"
+msgstr "Sala de control del generador"
+
+msgid "ZoneInfo15.LocationName"
+msgstr "Planta trituradora"
+
+msgid "ZoneInfo16.LocationName"
+msgstr "Entrada a la fábrica"
+
+msgid "ZoneInfo18.LocationName"
+msgstr "Sala de control del generador"
+
+msgid "ZoneInfo2.LocationName"
+msgstr "Cadena de producción de IA"
+
+msgid "ZoneInfo20.LocationName"
+msgstr "Depósito"
+
+msgid "ZoneInfo21.LocationName"
+msgstr "Conducto a la sala de transferencia de datos"
+
+msgid "ZoneInfo22.LocationName"
+msgstr "Sala de empaquetado"
+
+msgid "ZoneInfo23.LocationName"
+msgstr "Sala de empaquetado"
+
+msgid "ZoneInfo24.LocationName"
+msgstr "Anexo al generador de escudo"
+
+msgid "ZoneInfo25.LocationName"
+msgstr "Sala de transferencia de datos"
+
+msgid "ZoneInfo26.LocationName"
+msgstr "Generador de IA"
+
+msgid "ZoneInfo27.LocationName"
+msgstr "Planta trituradora"
+
+msgid "ZoneInfo28.LocationName"
+msgstr "Cintas transportadoras AI"
+
+msgid "ZoneInfo3.LocationName"
+msgstr "Conducto a la sala de transferencia de datos"
+
+msgid "ZoneInfo4.LocationName"
+msgstr "Cámara de concentración de datos"
+
+msgid "ZoneInfo5.LocationName"
+msgstr "Generadores de escudo"
+
+msgid "ZoneInfo6.LocationName"
+msgstr "Sala de control de la plataforma"
+
+msgid "ZoneInfo7.LocationName"
+msgstr "Fuerzas del cine"
+
+msgid "ZoneInfo9.LocationName"
+msgstr "Anexo al generador de escudo"

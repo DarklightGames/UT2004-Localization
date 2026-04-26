@@ -1,0 +1,75 @@
+msgid ""
+msgstr ""
+"Language: es\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain\n"
+"Content-Transfer-Encoding: 8bit; charset=UTF-8\n"
+
+msgid "LevelInfo0.Title"
+msgstr "Balancín"
+
+msgid "LevelSummary.Title"
+msgstr "Balancín"
+
+msgid "Volume0.LocationName"
+msgstr "Dom A, Sótano"
+
+msgid "Volume1.LocationName"
+msgstr "Dom B, Sótano"
+
+msgid "Volume10.LocationName"
+msgstr "Área Central"
+
+msgid "Volume11.LocationName"
+msgstr "Torre Francotiradores"
+
+msgid "Volume12.LocationName"
+msgstr "Dom B, Plataforma 3"
+
+msgid "Volume13.LocationName"
+msgstr "Dom A, Plataforma 3"
+
+msgid "Volume15.LocationName"
+msgstr "Dom B"
+
+msgid "Volume16.LocationName"
+msgstr "Dom A"
+
+msgid "Volume2.LocationName"
+msgstr "Dom B, Plataforma 2"
+
+msgid "Volume3.LocationName"
+msgstr "Dom B, Nido del Cuervo"
+
+msgid "Volume4.LocationName"
+msgstr "Dom B, Nido del Cuervo"
+
+msgid "Volume5.LocationName"
+msgstr "Dom A, Plataforma 2"
+
+msgid "Volume6.LocationName"
+msgstr "Dom A, Plataforma 1"
+
+msgid "Volume7.LocationName"
+msgstr "Dom B, Plataforma 1"
+
+msgid "Volume8.LocationName"
+msgstr "Zonas de Reaparición"
+
+msgid "ZoneInfo1.LocationName"
+msgstr "Dom B, Sótano"
+
+msgid "ZoneInfo12.LocationName"
+msgstr "Dom A, Plataforma 1"
+
+msgid "ZoneInfo15.LocationName"
+msgstr "Dom A, Plataforma 3"
+
+msgid "ZoneInfo4.LocationName"
+msgstr "Dom B, Plataforma 1"
+
+msgid "ZoneInfo7.LocationName"
+msgstr "Dom B, Plataforma 3"
+
+msgid "ZoneInfo9.LocationName"
+msgstr "Dom A, Sótano"

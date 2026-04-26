@@ -1,0 +1,756 @@
+msgid ""
+msgstr ""
+"Language: ko\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain\n"
+"Content-Transfer-Encoding: 8bit; charset=UTF-8\n"
+
+msgid "ActionMessage_ONS.Messages[0]"
+msgstr "온슬롯 트레이닝에 오신 걸 환영합니다."
+
+msgid "ActionMessage_ONS.Messages[1]"
+msgstr "이 게임 방식에서는 여러 종류의 탈것이 제공됩니다."
+
+msgid "ActionMessage_ONS.Messages[2]"
+msgstr "'사용'키를 이용하여 탈것에 오르거나 내려올 수 있습니다."
+
+msgid "ActionMessage_ONS.Messages[3]"
+msgstr "어떤 차량은 여러명을 태울 수 있습니다."
+
+msgid "ActionMessage_ONS.Messages[4]"
+msgstr "각 팀은 기지내에 파워코어를 가지고 있습니다."
+
+msgid "ActionMessage_ONS.Messages[5]"
+msgstr "파워코어는 파워노드를 통하여 서로 연결됩니다."
+
+msgid "ActionMessage_ONS.Messages[6]"
+msgstr "파워노드의 연결관계는 미니맵에서 볼 수 있습니다."
+
+msgid "ActionMessage_ONS.Messages[7]"
+msgstr "이 게임방식의 목적은 적의 파워코어를 파괴하는 것입니다."
+
+msgid "ActionMessage_ONS.Messages[8]"
+msgstr "아군이 점령한 파워노드나 파워코어와 연결되어 있는 노드및 코어만 공격할 수 있습니다."
+
+msgid "ActionMessage_ONS.Messages[9]"
+msgstr "만약에 파워노드가 적의 지배하에 있다면 파워노드를 공격하여 파괴합니다."
+
+msgid "ActionMessage_ONS.Messages[10]"
+msgstr "중립 파워노드를 점령하여 아군의 파워노드로 만듭니다."
+
+msgid "ActionMessage_ONS.Messages[11]"
+msgstr "탈것은 점령한 파워노드나 아군 파워코어 주변에서 생성됩니다."
+
+msgid "ActionMessage_ONS.Messages[12]"
+msgstr "적 팀이 그들의 차량을 사용하기 전까지는, 적 차량들은 잠겨 있어 사용할 수 없습니다."
+
+msgid "ActionMessage_ONS.Messages[13]"
+msgstr "링크건의 대체발사는 탈것과 아군 파워노드의 피해를 수리할 수 있습니다."
+
+msgid "ActionMessage_ONS.Messages[14]"
+msgstr "파워코어는 수리할 수 없습니다."
+
+msgid "ActionMessage_ONS.Messages[15]"
+msgstr "파워노드를 점령하여 적 파워코어에까지 연결한 후,"
+
+msgid "ActionMessage_ONS.Messages[16]"
+msgstr "파괴해야 합니다."
+
+msgid "ActionMessage_ONS.Messages[17]"
+msgstr "행운을 빕니다!"
+
+msgid "DamTypeAttackCraftMissle.DeathString"
+msgstr "%o 님이 %k 님의 공대공 미사일을 피하지 못하고 사망했습니다"
+
+msgid "DamTypeAttackCraftMissle.FemaleSuicide"
+msgstr "%o 님이 자폭하였습니다"
+
+msgid "DamTypeAttackCraftMissle.MaleSuicide"
+msgstr "%o 님이 자폭하였습니다"
+
+msgid "DamTypeAttackCraftPlasma.DeathString"
+msgstr "%o 님의 랩터가 %k 님의 플라즈마에 의해 파괴되었습니다"
+
+msgid "DamTypeAttackCraftPlasma.FemaleSuicide"
+msgstr "%o 님이 자신의 플라즈마 폭발에 의해 사망하였습니다"
+
+msgid "DamTypeAttackCraftPlasma.MaleSuicide"
+msgstr "%o 님이 자신의 플라즈마 폭발에 의해 사망하였습니다"
+
+msgid "DamTypeChargingBeam.DeathString"
+msgstr "%o 님이 %k 님의 트윈빔에 의해 재가되었습니다"
+
+msgid "DamTypeChargingBeam.FemaleSuicide"
+msgstr "%o 님이 자살하였습니다"
+
+msgid "DamTypeChargingBeam.MaleSuicide"
+msgstr "%o 님이 자살하였습니다"
+
+msgid "DamTypeDestroyedVehicleRoadKill.DeathString"
+msgstr "%k 님의 차량이 파괴되면서, %o 님을 깔아 뭉개버렸습니다."
+
+msgid "DamTypeDestroyedVehicleRoadKill.FemaleSuicide"
+msgstr "%o 님은 자신이 파괴한 차량을 피할 수 없었습니다."
+
+msgid "DamTypeDestroyedVehicleRoadKill.MaleSuicide"
+msgstr "%o 님은 자신이 파괴한 차량을 피할 수 없었습니다."
+
+msgid "DamTypeHoverBikeHeadshot.DeathString"
+msgstr "%k 님이 %o 님의 머리를 절단하였습니다"
+
+msgid "DamTypeHoverBikePlasma.DeathString"
+msgstr "%o 님이 %k 님의 플라즈마에 의해 사망하였습니다"
+
+msgid "DamTypeHoverBikePlasma.FemaleSuicide"
+msgstr "%o 님이 자신의 플라즈마 폭발에 의해 사망하였습니다"
+
+msgid "DamTypeHoverBikePlasma.MaleSuicide"
+msgstr "%o 님이 자신의 플라즈마 폭발에 의해 사망하였습니다"
+
+msgid "DamTypeMASCannon.DeathString"
+msgstr "%o 님이 증발되었습니다"
+
+msgid "DamTypeMASCannon.FemaleSuicide"
+msgstr "%o 님이 증발되었습니다"
+
+msgid "DamTypeMASCannon.MaleSuicide"
+msgstr "%o 님이 증발되었습니다"
+
+msgid "DamTypeONSAVRiLRocket.DeathString"
+msgstr "%k 님이 %o 님을 Anti-Vehicle Rocket Launcher로 날렸버렸습니다"
+
+msgid "DamTypeONSAVRiLRocket.FemaleSuicide"
+msgstr "%o 님이 자살하였습니다"
+
+msgid "DamTypeONSAVRiLRocket.MaleSuicide"
+msgstr "%o 님이 자살하였습니다"
+
+msgid "DamTypeONSChainGun.DeathString"
+msgstr "%o 님이 %k 님의 미니건에 의해 벌집이 되었습니다 "
+
+msgid "DamTypeONSChainGun.FemaleSuicide"
+msgstr "%o 님이 자신에게 미니건을 가격했습니다"
+
+msgid "DamTypeONSChainGun.MaleSuicide"
+msgstr "%o 님이 자신에게 미니건을 가격했습니다"
+
+msgid "DamTypeONSGrenade.DeathString"
+msgstr "%o 님이 %k 님의 수류탄과 함께 폭발했습니다."
+
+msgid "DamTypeONSGrenade.FemaleSuicide"
+msgstr "멍청한 %o, 수류탄은 적에게 던지는 무기입니다"
+
+msgid "DamTypeONSGrenade.MaleSuicide"
+msgstr "멍청한 %o, 수류탄은 적에게 던지는 무기입니다"
+
+msgid "DamTypeONSMine.DeathString"
+msgstr "%o 님이 %k 님의 지역에 불법 침입했습니다"
+
+msgid "DamTypeONSMine.FemaleSuicide"
+msgstr "%o 님이 자신의 지뢰를 시험하다가 터졌습니다!"
+
+msgid "DamTypeONSMine.MaleSuicide"
+msgstr "%o 님이 자신의 지뢰를 시험하다가 터졌습니다!"
+
+msgid "DamTypeONSRVBlade.DeathString"
+msgstr "%o 님이 두 동강 났습니다"
+
+msgid "DamTypeONSRVBlade.FemaleSuicide"
+msgstr "%o 님이 두 동강 났습니다"
+
+msgid "DamTypeONSRVBlade.MaleSuicide"
+msgstr "%o 님이 두 동강 났습니다"
+
+msgid "DamTypeONSVehicle.DeathString"
+msgstr "%o 님이 사고를 당했습니다"
+
+msgid "DamTypeONSVehicle.FemaleSuicide"
+msgstr "%o 님이 사고를 당했습니다"
+
+msgid "DamTypeONSVehicle.MaleSuicide"
+msgstr "%o 님이 사고를 당했습니다"
+
+msgid "DamTypeONSVehicleExplosion.DeathString"
+msgstr "%k 님이 %o 님의 차량을 파괴시켰습니다"
+
+msgid "DamTypeONSVehicleExplosion.FemaleSuicide"
+msgstr "%o 님 스스로 폭발하였습니다"
+
+msgid "DamTypeONSVehicleExplosion.MaleSuicide"
+msgstr "%o 님 스스로 폭발하였습니다"
+
+msgid "DamTypeONSRocket.DeathString"
+msgstr "%o 님이 %k 님의 로켓 터렛에 맞아 사망하였습니다"
+
+msgid "DamTypeONSRocket.FemaleSuicide"
+msgstr "%o 님이 로켓을 너무 일찍 쏘았습니다."
+
+msgid "DamTypeONSRocket.MaleSuicide"
+msgstr "%o 님이 로켓을 너무 일찍 쏘았습니다."
+
+msgid "DamTypeONSWeb.DeathString"
+msgstr "%o 님이 %k 님에 의해 사망하였습니다"
+
+msgid "DamTypeONSWeb.FemaleSuicide"
+msgstr "%o 님은 비참한 죽음을 당했습니다"
+
+msgid "DamTypeONSWeb.MaleSuicide"
+msgstr "%o 님은 비참한 죽음을 당했습니다"
+
+msgid "DamTypePRVCombo.DeathString"
+msgstr "%o 님은 %k 님의 공중지뢰를 피하지 못했습니다"
+
+msgid "DamTypePRVCombo.FemaleSuicide"
+msgstr "%o 님이 자신의 공중지뢰를 너무 일찍 폭파시켰습니다"
+
+msgid "DamTypePRVCombo.MaleSuicide"
+msgstr "%o 님이 자신의 공중지뢰를 너무 일찍 폭발시켰습니다"
+
+msgid "DamTypePRVLaser.DeathString"
+msgstr "%k 님의 레이저로 %o 님에게 충격을 가했습니다"
+
+msgid "DamTypePRVLaser.FemaleSuicide"
+msgstr "%o 님이 자신에게 레이저를 사용했습니다"
+
+msgid "DamTypePRVLaser.MaleSuicide"
+msgstr "%o 님이 자신에게 레이저를 사용했습니다"
+
+msgid "DamTypePRVPlasma.DeathString"
+msgstr "%o 님이 %k 님의 플라즈마를 너무 많이 맞았습니다"
+
+msgid "DamTypePRVPlasma.FemaleSuicide"
+msgstr "%o 님이 자신의 플라즈마에 타서 사망하였습니다"
+
+msgid "DamTypePRVPlasma.MaleSuicide"
+msgstr "%o 님이 자신의 플라즈마에 타서 사망하였습니다"
+
+msgid "DamTypePancake.DeathString"
+msgstr "%o 님이 %k님에게 무참히 뭉개졌습니다"
+
+msgid "DamTypePancake.FemaleSuicide"
+msgstr "%o 님이 무참히 뭉개졌습니다"
+
+msgid "DamTypePancake.MaleSuicide"
+msgstr "%o 님이 무참히 뭉개졌습니다"
+
+msgid "DamTypeRoadkill.DeathString"
+msgstr "%k 님이 %o 을 밟고 지나갔습니다"
+
+msgid "DamTypeRoadkill.FemaleSuicide"
+msgstr "%o 님 스스로 짓밟혔습니다"
+
+msgid "DamTypeRoadkill.MaleSuicide"
+msgstr "%o 님 스스로 짓밟혔습니다"
+
+msgid "DamTypeSkyMine.DeathString"
+msgstr "%o 님이 %k 님의 공중지뢰로 뛰어들었습니다"
+
+msgid "DamTypeSkyMine.FemaleSuicide"
+msgstr "%o 님이 자신의 공중지뢰로 뛰어들었습니다"
+
+msgid "DamTypeSkyMine.MaleSuicide"
+msgstr "%o 님이 자신의 공중지뢰로 뛰어들었습니다"
+
+msgid "DamTypeTankShell.DeathString"
+msgstr "%k 님의 포격에 의해 %o 님은 산산 조각이 되어 불타고 있습니다."
+
+msgid "DamTypeTankShell.FemaleSuicide"
+msgstr "%o 님은 너무 일찍 로켓을 발사했습니다."
+
+msgid "DamTypeTankShell.MaleSuicide"
+msgstr "%o 님은 너무 일찍 로켓을 발사했습니다."
+
+msgid "DamTypeTurretBeam.DeathString"
+msgstr "%k 님의 터렛에 %o 님이 전기충격을 받았습니다"
+
+msgid "DamTypeTurretBeam.FemaleSuicide"
+msgstr "%o 님은 터렛으로 자기를 쐈습니다"
+
+msgid "DamTypeTurretBeam.MaleSuicide"
+msgstr "%o 님은 터렛으로 자기를 쐈습니다"
+
+msgid "MutJumpingRV.FriendlyName"
+msgstr "점프하는 RV차"
+
+msgid "MutJumpingRV.Description"
+msgstr "플레이어는 RV차를 점프하게 할 수 있습니다. 점프 키를 누르고 있다가 놓으면 점프합니다."
+
+msgid "MutBigWheels.FriendlyName"
+msgstr "빅휠"
+
+msgid "MutBigWheels.Description"
+msgstr "플레이어의 실력에 따라 차량의 바퀴 크기가 바뀌게 됩니다"
+
+msgid "MutLightweightVehicles.DisplayText"
+msgstr "모멘텀 멀티플라이어"
+
+msgid "MutLightweightVehicles.DescText"
+msgstr "손상을 입으면 이 몇 배의 모멘텀을 얻습니다"
+
+msgid "MutLightweightVehicles.FriendlyName"
+msgstr "경량 차량"
+
+msgid "MutLightweightVehicles.Description"
+msgstr "차량이 타격에 의해 날아오를 경우 더 높이 날아오르도록 합니다."
+
+msgid "MutOnslaughtWeapons.ONSWeaponDisplayText[0]"
+msgstr "AVRiL 포함"
+
+msgid "MutOnslaughtWeapons.ONSWeaponDisplayText[1]"
+msgstr "선택한 무기를 AVRiL로 대체"
+
+msgid "MutOnslaughtWeapons.ONSWeaponDisplayText[2]"
+msgstr "마인 레이어를 포함"
+
+msgid "MutOnslaughtWeapons.ONSWeaponDisplayText[3]"
+msgstr "선택한 무기를 마인 레이어로 대체"
+
+msgid "MutOnslaughtWeapons.ONSWeaponDisplayText[4]"
+msgstr "그레네이드 런처를 포함"
+
+msgid "MutOnslaughtWeapons.ONSWeaponDisplayText[5]"
+msgstr "선택한 무기를 그레네이드 런처로 대체"
+
+msgid "MutOnslaughtWeapons.ONSWeaponDescText[0]"
+msgstr "AVRiL을 게임에 추가하려면 선택하십시오"
+
+msgid "MutOnslaughtWeapons.ONSWeaponDescText[1]"
+msgstr "선택한 무기를 AVRiL로 대체합니다"
+
+msgid "MutOnslaughtWeapons.ONSWeaponDescText[2]"
+msgstr "마인 레이어를 게임에 추가하려면 선택하십시오"
+
+msgid "MutOnslaughtWeapons.ONSWeaponDescText[3]"
+msgstr "선택한 무기를 마인 레이어로 대체합니다"
+
+msgid "MutOnslaughtWeapons.ONSWeaponDescText[4]"
+msgstr "그레네이드 런처를 게임에 추가하려면 선택하십시오"
+
+msgid "MutOnslaughtWeapons.ONSWeaponDescText[5]"
+msgstr "선택한 무기를 그레네이드 런처로 대체합니다"
+
+msgid "MutOnslaughtWeapons.FriendlyName"
+msgstr "온슬롯 전용 무기 사용"
+
+msgid "MutOnslaughtWeapons.Description"
+msgstr "다른 게임방식에 온슬롯 전용 무기를 사용할 수 있도록 합니다."
+
+msgid "MutWheeledVehicleAirControl.FriendlyName"
+msgstr "차량 스턴트"
+
+msgid "MutWheeledVehicleAirControl.Description"
+msgstr "공중에 있을 동안 차량의 컨트롤을 일부 허용합니다."
+
+msgid "MutWheeledVehicleStunts.FriendlyName"
+msgstr "차량 스턴트"
+
+msgid "MutWheeledVehicleStunts.Description"
+msgstr "플레이어는 차량을 점프시킬 수 있습니다. '앉기'키를 누르고 있다가 놓으면 점프합니다. 또한 공중에서 잠시동안 차량 컨트롤이 가능합니다."
+
+msgid "MutWheeledVehicleJumping.FriendlyName"
+msgstr "점프하는 차량"
+
+msgid "MutWheeledVehicleJumping.Description"
+msgstr "플레이어는 차량을 점프시킬 수 있습니다. '앉기'키를 누르고 있다가 놓으면 점프합니다."
+
+msgid "ONSAVRiL.Description"
+msgstr "AVRiL 즉, Anti-Vehicle Rocket Launcher는 탈것에 치명적인 피해를 주는 강력한 유도 미사일을 발사합니다."
+
+msgid "ONSAVRiL.ItemName"
+msgstr "AVRiL"
+
+msgid "ONSAVRiLAmmo.ItemName"
+msgstr "Anti-vehicle Rocket"
+
+msgid "ONSAVRiLAmmoPickup.PickupMessage"
+msgstr "Anti-vehicle Rocket 탄약을 획득하였습니다."
+
+msgid "ONSAVRiLPickup.PickupMessage"
+msgstr "Anti-vehicle Rocket을 획득하였습니다."
+
+msgid "ONSAttackCraft.VehiclePositionString"
+msgstr "Raptor 내부"
+
+msgid "ONSAttackCraft.VehicleNameString"
+msgstr "Raptor"
+
+msgid "ONSCrosshairs.Crosshair<0>.FriendlyName"
+msgstr "Circle (3)"
+
+msgid "ONSCrosshairs.Crosshair<1>.FriendlyName"
+msgstr "Circle (4)"
+
+msgid "ONSCrosshairs.Crosshair<2>.FriendlyName"
+msgstr "Circle (5)"
+
+msgid "ONSDaredevilMessage.StuntInfoString1"
+msgstr "데어데블! 레벨 "
+
+msgid "ONSDaredevilMessage.StuntInfoString2"
+msgstr ", "
+
+msgid "ONSDaredevilMessage.StuntInfoString3"
+msgstr "분"
+
+msgid "ONSDaredevilMessage.StuntInfoString4"
+msgstr "스핀: "
+
+msgid "ONSDaredevilMessage.StuntInfoString5"
+msgstr "? 플립: "
+
+msgid "ONSDaredevilMessage.StuntInfoString6"
+msgstr "? 롤: "
+
+msgid "ONSDaredevilMessage.StuntInfoString7"
+msgstr "? "
+
+msgid "ONSDaredevilMessage.StuntInfoString8"
+msgstr " 초"
+
+msgid "ONSBomber.VehiclePositionString"
+msgstr "드래곤 플라이 내부"
+
+msgid "ONSBomber.VehicleNameString"
+msgstr "드래곤 플라이"
+
+msgid "ONSGrenadeAmmo.ItemName"
+msgstr "수류탄"
+
+msgid "ONSGrenadeAmmoPickup.PickupMessage"
+msgstr "수류탄을 획득하였습니다."
+
+msgid "ONSGrenadeLauncher.Description"
+msgstr "MGG 수류탄 런처는 상대편 플레이어와 차량에 달라붙는 자기성 수류탄을 발사합니다."
+
+msgid "ONSGrenadeLauncher.ItemName"
+msgstr "수류탄 런처"
+
+msgid "ONSGrenadePickup.PickupMessage"
+msgstr "수류탄 런처를 획득하였습니다."
+
+msgid "ONSHoverBike.VehiclePositionString"
+msgstr "만타 내부"
+
+msgid "ONSHoverBike.VehicleNameString"
+msgstr "만타"
+
+msgid "ONSHoverTank.VehiclePositionString"
+msgstr "골리앗 내부"
+
+msgid "ONSHoverTank.VehicleNameString"
+msgstr "골리앗"
+
+msgid "ONSLinkDesignMessage.SaveSetupString"
+msgstr "링크 셋업을 성공적으로 저장하였습니다."
+
+msgid "ONSLinkDesignMessage.LoadSetupString"
+msgstr "링크 셋업을 성공적으로 불러왔습니다."
+
+msgid "ONSLinkDesignMessage.SaveFailedString"
+msgstr "공식 링크 셋업은 덮어 쓸 수 없습니다.!"
+
+msgid "ONSLinkDesignMessage.LoadFailedString"
+msgstr "지정한 링크 셋업 이름이 존재하지 않는 관계로 불러오기에 실패하였습니다."
+
+msgid "ONSLinkDesignMessage.DeleteSetupString"
+msgstr "링크 셋업을 성공적으로 삭제하였습니다."
+
+msgid "ONSLinkDesignMessage.DeleteOfficialFailedString"
+msgstr "공식 링크 셋업은 삭제할 수 없습니다.!"
+
+msgid "ONSLinkDesignMessage.DeleteNothingString"
+msgstr "지정한 링크 셋업 이름이 존재하지 않는 관계로 링크 셋업의 삭제에 실패하였습니다."
+
+msgid "ONSLinkDesignMessage.NoSeverPowercoreString"
+msgstr "팀의 메인 파워코어에서 모든 링크를 전부 제거 할 수 없습니다!"
+
+msgid "ONSLinkDesignMessage.LoadFailedNoPathToCoreString"
+msgstr "링크 셋업을 불러올 수 없습니다. 파워코어간의 연결이 완전하지 않습니다."
+
+msgid "ONSMineAmmo.ItemName"
+msgstr "패러사이트 마인"
+
+msgid "ONSMineAmmoPickup.PickupMessage"
+msgstr "패러사이트 마인를 획득하였습니다."
+
+msgid "ONSMineLayer.Description"
+msgstr "스파이더 마인 레이어는 보병과 차량 모두에 상당히 효과가 뛰어난 자동 이동 지뢰인 스파이더 마인을 발사할 수 있습니다"
+
+msgid "ONSMineLayer.ItemName"
+msgstr "마인 레이어"
+
+msgid "ONSMineLayerPickup.PickupMessage"
+msgstr "마인 레이어를 획득하였습니다."
+
+msgid "ONSOnslaughtGame.ONSPropsDisplayText[0]"
+msgstr "제한시간 초과시 코어 내구력 소모"
+
+msgid "ONSOnslaughtGame.ONSPropsDisplayText[1]"
+msgstr "초기화후 랜덤 링크 셋업"
+
+msgid "ONSOnslaughtGame.ONSPropDescText[0]"
+msgstr "제한시간이 초과된 후에 파워코어는 매초마다 지정한 설정만큼 내구력를 잃습니다."
+
+msgid "ONSOnslaughtGame.ONSPropDescText[1]"
+msgstr "초기화후 임의로 새 링크 셋업 선택될 것임."
+
+msgid "ONSOnslaughtGame.ONSHints<0>"
+msgstr "미사일 경고을 받으면 재빨리 피하도록 하십시요!"
+
+msgid "ONSOnslaughtGame.ONSHints<1>"
+msgstr "랩터의 미사일은 자동으로 만타와 다른 랩터를 추적합니다."
+
+msgid "ONSOnslaughtGame.ONSHints<2>"
+msgstr "랩터는 %JUMP%를 누르면 상승하고, %DUCK%을 누르면 하강합니다."
+
+msgid "ONSOnslaughtGame.ONSHints<3>"
+msgstr "만타는 %DUCK% 이나 %ALTFIRE%를 눌러 고도를 낮춘 상태에서 적을 공격할 수 있습니다."
+
+msgid "ONSOnslaughtGame.ONSHints<4>"
+msgstr "헬벤더나 스콜피온에서 %JUMP%를 누르면 180 회전이 가능합니다."
+
+msgid "ONSOnslaughtGame.ONSHints<5>"
+msgstr "일반적인 설정에서는 만타만이 점프가 가능합니다."
+
+msgid "ONSOnslaughtGame.ONSHints<6>"
+msgstr "레비아탄은 공중 공격에 취약합니다."
+
+msgid "ONSOnslaughtGame.ONSHints<7>"
+msgstr "링크건 2차 사격 모드로 아군 차량을 수리할 수 있습니다."
+
+msgid "ONSOnslaughtGame.ONSHints<8>"
+msgstr "링크건 2차 사격 모드로 아군 파워 노드를 수리할 수 있습니다."
+
+msgid "ONSOnslaughtGame.ONSHints<9>"
+msgstr "파워 코어는 고칠수 없으므로 무슨 수를 써서라도 방어하십시요!"
+
+msgid "ONSOnslaughtGame.ONSHints<10>"
+msgstr "%TOGGLERADARMAP%을 사용하시면 레이더 맵을 토글(On/Off) 하실수 있습니다."
+
+msgid "ONSOnslaughtGame.ONSHints<11>"
+msgstr "플레이어 근처에서 폭파되는 차량으로 인해 피해를 입을 수 있습니다."
+
+msgid "ONSOnslaughtGame.ONSHints<12>"
+msgstr "적의 스파이더 마인은 파괴 가 합니다. 무기들중 스파이더 마인을 파괴하기에 효율적인 무기가 있으니 잘 사용하십시요."
+
+msgid "ONSOnslaughtGame.ONSHints<13>"
+msgstr "%USE%를 파워노드에서 누르시면 아군이 점령한 파워노드로 순간이동할 수 있습니다."
+
+msgid "ONSOnslaughtGame.ONSHints<14>"
+msgstr "이미 점령한 파워노드라도 적의 공격을 당하는 중에는 그곳에서 재생할 수 없습니다."
+
+msgid "ONSOnslaughtGame.ONSHints<15>"
+msgstr "당신이 죽으면, 당신이 설치한 스파이더 마인 또는 수류탄은 자동으로 터집니다."
+
+msgid "ONSOnslaughtGame.ONSHints<16>"
+msgstr "%VOICETALK%를 누르면 팀 맴버들과 음성채팅을 할 수 있습니다."
+
+msgid "ONSOnslaughtGame.ONSHints<17>"
+msgstr "%BASEPATH 0%는 가장 가까운 파워노드로 가는 길을 알려주거나 홍팀이 공격할 수 있는 파워노드를 알려줍니다. 청팀은 %BASEPATH 1%을 사용하면 됩니다."
+
+msgid "ONSOnslaughtGame.ONSHints<18>"
+msgstr "%TOGGLEBEHINDVIEW%은 차량을 일인칭시점 또는 삼인칭 시점으로 전환합니다."
+
+msgid "ONSOnslaughtGame.ONSHints<19>"
+msgstr "AVRiL rocket은 목표물을 조준점을 고정하면 자동으로 유도됩니다."
+
+msgid "ONSOnslaughtGame.ONSHints<20>"
+msgstr "AVRiL로 목표물 발견했을 경우, 2차 발사키를 누르면 목표물에 조준점을 고정하는 동시에 목표물이 확대됩니다."
+
+msgid "ONSOnslaughtGame.ONSHints<21>"
+msgstr "무기 라커에 있는 녹색불은 무기와 탄약이 들어있음을 알려줍니다."
+
+msgid "ONSOnslaughtGame.ONSHints<22>"
+msgstr "상대팀색과 같은 빔이 하늘로 올라가고 있는 파워노드를 공격하십시오."
+
+msgid "ONSOnslaughtGame.ONSHints<23>"
+msgstr "에너지 실드가 둘러쳐져 있는 상대팀의 파워노드나 파워코어는 공격할 수 없습니다. 이 실드는 그것과 연결되어 있는 파워노드를 점령 할 경우 제거 됩니다."
+
+msgid "ONSOnslaughtGame.ONSHints<24>"
+msgstr "수류탄 런처는 적 차량이나 플레이어에게 달라붙는 접착성 수류탄을 발사합니다. 2차 발사을 누르면 수류탄을 폭파시킬 수 있습니다. (%ALTFIRE%를 사용하십시요.)"
+
+msgid "ONSOnslaughtGame.ONSHints<25>"
+msgstr "타켓 페인터가 유도한 폭탄은 상대팀이 격추 가능합니다."
+
+msgid "ONSOnslaughtGame.ONSHints<26>"
+msgstr "온슬롯 경기중 제한시간 안에 2점 얻게되면 승리하게 되고, 제한 시간이 지난 후엔 1점을 얻게 되면 경기에서 승리하게 됩니다."
+
+msgid "ONSOnslaughtGame.GameName"
+msgstr "온슬롯"
+
+msgid "ONSOnslaughtGame.Description"
+msgstr "온슬롯:  각 팀의 파워 코어는 링크된 파워 노드 네트워크를 통해 다른 파워코어에 연결되어있습니다.  게임의 목적은 다른 팀의 파워 코어를 파괴하는 것입니다. 이를 위해선 먼저 가까운 파워노드를 통제해야 하며, 그것과 연결된 파워노드를 점차적으로 점령해서 적 파워 코어에까지 연결 해야 합니다. 팀은 이미 확보한 파워노드와 연결된 파워노드만 점령 수 있습니다."
+
+msgid "ONSOnslaughtMessage.RedTeamDominatesString"
+msgstr "홍팀 승리했습니다!"
+
+msgid "ONSOnslaughtMessage.BlueTeamDominatesString"
+msgstr "청팀 승리했습니다!"
+
+msgid "ONSOnslaughtMessage.RedTeamPowerCoreString"
+msgstr "홍팀 파워노드 구축했습니다!"
+
+msgid "ONSOnslaughtMessage.BlueTeamPowerCoreString"
+msgstr "청팀 파워노드 구축했습니다!"
+
+msgid "ONSOnslaughtMessage.VehicleLockedString"
+msgstr "이 차량은 사용할 수 없습니다!"
+
+msgid "ONSOnslaughtMessage.InvincibleCoreString"
+msgstr "링크 되지 않은 파워노드는 공격할 수 없습니다!"
+
+msgid "ONSOnslaughtMessage.UnattainableNodeString"
+msgstr "링크 되지 않은 파워노드는 구축할 수 없습니다!"
+
+msgid "ONSOnslaughtMessage.RedPowerCoreAttackedString"
+msgstr "홍팀 파워코어가 공격당하고 있습니다!"
+
+msgid "ONSOnslaughtMessage.BluePowerCoreAttackedString"
+msgstr "청팀 파워코어가 공격당하고 있습니다!"
+
+msgid "ONSOnslaughtMessage.RedPowerNodeAttackedString"
+msgstr "홍팀 파워노드가 공격당하고 있습니다!"
+
+msgid "ONSOnslaughtMessage.BluePowerNodeAttackedString"
+msgstr "청팀 파워노드가 공격당하고 있습니다!"
+
+msgid "ONSOnslaughtMessage.InWayOfVehicleSpawnString"
+msgstr "당신은 차량 생성을 방해하고 있습니다!"
+
+msgid "ONSOnslaughtMessage.MissileLockOnString"
+msgstr "미사일 Lock-On!"
+
+msgid "ONSOnslaughtMessage.UnpoweredString"
+msgstr "터렛 사용 불가!"
+
+msgid "ONSOnslaughtMessage.RedPowerCoreDestroyedString"
+msgstr "홍팀 파워코어가 파괴됨"
+
+msgid "ONSOnslaughtMessage.BluePowerCoreDestroyedString"
+msgstr "청팀 파워코어가 파괴됨"
+
+msgid "ONSOnslaughtMessage.RedPowerNodeDestroyedString"
+msgstr "홍팀 파워노드가 파괴됨"
+
+msgid "ONSOnslaughtMessage.BluePowerNodeDestroyedString"
+msgstr "청팀 파워노드가 파괴됨"
+
+msgid "ONSOnslaughtMessage.RedPowerCoreCriticalString"
+msgstr "홍팀 파워코어가 파괴 직전입니다!"
+
+msgid "ONSOnslaughtMessage.BluePowerCoreCriticalString"
+msgstr "청팀 파워코어가 파괴 직전입니다"
+
+msgid "ONSOnslaughtMessage.PressUseToTeleportString"
+msgstr "다른 파워노드로 순간이동하려면 사용버튼을 누르십시오"
+
+msgid "ONSOnslaughtMessage.RedPowerCoreVulnerableString"
+msgstr "홍팀 파워코어가 공격에 노출되었습니다!"
+
+msgid "ONSOnslaughtMessage.BluePowerCoreVulnerableString"
+msgstr "청팀 파워코어가 공격에 노출되었습니다!"
+
+msgid "ONSOnslaughtMessage.RedPowerNodeUnderConstructionString"
+msgstr "홍팀 파워노드 구축중!"
+
+msgid "ONSOnslaughtMessage.BluePowerNodeUnderConstructionString"
+msgstr "청팀 파워노드 구축중!"
+
+msgid "ONSOnslaughtMessage.RedPowerCoreDamagedString"
+msgstr "홍팀 파워코어 내구력 50%로 감소!"
+
+msgid "ONSOnslaughtMessage.BluePowerCoreDamagedString"
+msgstr "청팀 파워코어 내구력 50%로 감소!"
+
+msgid "ONSOnslaughtMessage.RedPowerNodeSeveredString"
+msgstr "홍팀 파워노드가 고립되었습니다!"
+
+msgid "ONSOnslaughtMessage.BluePowerNodeSeveredString"
+msgstr "청팀 파워노드가 고립되었습니다!"
+
+msgid "ONSOnslaughtMessage.PowerCoresAreDrainingString"
+msgstr "파워코어의 내구력이 떨어지고 있습니다!"
+
+msgid "ONSOnslaughtMessage.UnhealablePowerCoreString"
+msgstr "파워코어는 수리가 불가능합니다!"
+
+msgid "ONSPRV.VehiclePositionString"
+msgstr "헬벤더 내부"
+
+msgid "ONSPRV.VehicleNameString"
+msgstr "헬벤더"
+
+msgid "ONSPRVRearGunPawn.VehiclePositionString"
+msgstr "헬벤더 후방 터렛"
+
+msgid "ONSPRVRearGunPawn.VehicleNameString"
+msgstr "헬벤더 후방 터렛"
+
+msgid "ONSPRVSideGunPawn.VehiclePositionString"
+msgstr "헬벤더 측면 터렛"
+
+msgid "ONSPRVSideGunPawn.VehicleNameString"
+msgstr "헬벤더 측면 터렛"
+
+msgid "ONSPainter.ItemName"
+msgstr "타겟 페인터"
+
+msgid "ONSPowerCore.ObjectiveStringSuffix"
+msgstr "파워코어"
+
+msgid "ONSPowerCoreBlue.DestructionMessage"
+msgstr "블루 파워코어 파괴됨"
+
+msgid "ONSPowerCoreRed.DestructionMessage"
+msgstr "레드 파워코어 파괴됨"
+
+msgid "ONSPowerNode.NeutralString"
+msgstr "중립 파워노드"
+
+msgid "ONSPowerNode.ConstructingString"
+msgstr " 팀 구축 파워노드"
+
+msgid "ONSPowerNode.ObjectiveStringSuffix"
+msgstr " 팀 파워노드"
+
+msgid "ONSRV.VehiclePositionString"
+msgstr "스콜피온 내부"
+
+msgid "ONSRV.VehicleNameString"
+msgstr "스콜피온"
+
+msgid "ONSStationaryWeaponPawn.VehiclePositionString"
+msgstr "터렛 배치"
+
+msgid "ONSStationaryWeaponPawn.VehicleNameString"
+msgstr "에너지 터렛"
+
+msgid "ONSTankSecondaryTurretPawn.VehiclePositionString"
+msgstr "골리앗 터렛 내부"
+
+msgid "ONSTankSecondaryTurretPawn.VehicleNameString"
+msgstr "골리앗 미니건 터렛"
+
+msgid "ONSVehicleKillMessage.KillString[0]"
+msgstr "로드 킬!"
+
+msgid "ONSVehicleKillMessage.KillString[1]"
+msgstr "히트 앤 런!"
+
+msgid "ONSVehicleKillMessage.KillString[2]"
+msgstr "로드 레이지!"
+
+msgid "ONSVehicleKillMessage.KillString[3]"
+msgstr "비히큘러 맨슬러터!"
+
+msgid "ONSVehicleKillMessage.KillString[4]"
+msgstr "팬케잌!"
+
+msgid "ONSVehicleKillMessage.KillString[5]"
+msgstr "이글 아이!"
+
+msgid "ONSVehicleKillMessage.KillString[6]"
+msgstr "탑건!"
+
+msgid "ONSVehicleKillMessage.KillString[7]"
+msgstr "펜더 벤더!"

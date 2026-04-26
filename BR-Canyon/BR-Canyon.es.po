@@ -1,0 +1,45 @@
+msgid ""
+msgstr ""
+"Language: es\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain\n"
+"Content-Transfer-Encoding: 8bit; charset=UTF-8\n"
+
+msgid "LevelInfo0.Title"
+msgstr "Cañón"
+
+msgid "LevelSummary.Title"
+msgstr "Cañón"
+
+msgid "LevelSummary.Description"
+msgstr "Combate sangriento y cruel en exteriores, ¿qué más se puede pedir? Esta pequeña zona está dividida por un rápido y mortal río. Se recomienda NO nadar."
+
+msgid "Volume1.LocationName"
+msgstr "Puesto de Francotirador Azul"
+
+msgid "Volume2.LocationName"
+msgstr "Depósito de Bomba Azul"
+
+msgid "Volume3.LocationName"
+msgstr "Estanque de Reaparición Sur Azul"
+
+msgid "Volume4.LocationName"
+msgstr "Estanque de Reaparición Norte Azul"
+
+msgid "Volume6.LocationName"
+msgstr "Puesto de Francotirador Rojo"
+
+msgid "Volume7.LocationName"
+msgstr "Estanque de Reaparición Norte Roja"
+
+msgid "Volume8.LocationName"
+msgstr "Estanque de Reaparición Sur Roja"
+
+msgid "Volume9.LocationName"
+msgstr "Depósito de Bomba Rojo"
+
+msgid "WaterVolume0.LocationName"
+msgstr "Con Los Peces"
+
+msgid "ZoneInfo1.LocationName"
+msgstr "Afueras"

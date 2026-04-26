@@ -1,0 +1,42 @@
+msgid ""
+msgstr ""
+"Language: en\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain\n"
+"Content-Transfer-Encoding: 8bit; charset=UTF-8\n"
+
+msgid "LevelInfo0.Title"
+msgstr "Dawn"
+
+msgid "LevelSummary.Title"
+msgstr "Dawn"
+
+msgid "LevelSummary.Description"
+msgstr "When Government prospectors happened upon this planet, Liandri knew they had found their next Onslaught arena. A primordial world still in the early stages of life, the lush landscape and rolling hills provide a serene and fitting environment for wholesale destruction."
+
+msgid "Volume0.LocationName"
+msgstr "Blue Base"
+
+msgid "Volume1.LocationName"
+msgstr "Red Base"
+
+msgid "Volume10.LocationName"
+msgstr "Central West Node (1)"
+
+msgid "Volume5.LocationName"
+msgstr "Northeast Node (3)"
+
+msgid "Volume6.LocationName"
+msgstr "Northwest Node (6)"
+
+msgid "Volume7.LocationName"
+msgstr "Southwest Node (2)"
+
+msgid "Volume8.LocationName"
+msgstr "Southeast Node (5)"
+
+msgid "Volume9.LocationName"
+msgstr "Central East Node (4)"
+
+msgid "ZoneInfo0.LocationName"
+msgstr "Outside"

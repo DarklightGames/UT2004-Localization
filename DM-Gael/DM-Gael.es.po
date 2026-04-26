@@ -1,0 +1,15 @@
+msgid ""
+msgstr ""
+"Language: es\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain\n"
+"Content-Transfer-Encoding: 8bit; charset=UTF-8\n"
+
+msgid "LevelInfo0.Title"
+msgstr "gaélico"
+
+msgid "LevelSummary.Title"
+msgstr "gaélico"
+
+msgid "PhysicsVolume0.LocationName"
+msgstr "El Pozo"

@@ -1,0 +1,87 @@
+msgid ""
+msgstr ""
+"Language: en\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain\n"
+"Content-Transfer-Encoding: 8bit; charset=UTF-8\n"
+
+msgid "ClassicSniperAmmo.ItemName"
+msgstr "Sniper Bullets"
+
+msgid "ClassicSniperAmmoPickup.PickupMessage"
+msgstr "You picked up sniper ammo."
+
+msgid "ClassicSniperRifle.Description"
+msgstr "This high muzzle velocity sniper rifle with a 10X scope is a lethal weapon at any range, especially if you can land a head shot."
+
+msgid "ClassicSniperRifle.ItemName"
+msgstr "Sniper Rifle"
+
+msgid "ClassicSniperRiflePickup.PickupMessage"
+msgstr "You got the Sniper Rifle."
+
+msgid "DamTypeClassicHeadshot.DeathString"
+msgstr "%k put a bullet in %o's skull."
+
+msgid "DamTypeClassicHeadshot.FemaleSuicide"
+msgstr "%o shot herself in the head."
+
+msgid "DamTypeClassicHeadshot.MaleSuicide"
+msgstr "%o shot himself in the head."
+
+msgid "DamTypeClassicSniper.DeathString"
+msgstr "%k put a hole in %o"
+
+msgid "DamTypeClassicSniper.FemaleSuicide"
+msgstr "%o shot herself in the foot."
+
+msgid "DamTypeClassicSniper.MaleSuicide"
+msgstr "%o shot himself in the foot."
+
+msgid "MutUTClassic.DJString"
+msgstr "Allow Double Jumping"
+
+msgid "MutUTClassic.WDString"
+msgstr "Allow Wall Dodging"
+
+msgid "MutUTClassic.DDJString"
+msgstr "Allow Dodge Double Jumping"
+
+msgid "MutUTClassic.DJHelp"
+msgstr "If enabled, players can double jump at the peak of jumps."
+
+msgid "MutUTClassic.WDHelp"
+msgstr "If enabled, players can dodge off walls."
+
+msgid "MutUTClassic.DDJHelp"
+msgstr "If enabled, players can double jump at the peak of dodge jumps."
+
+msgid "MutUTClassic.WeapString"
+msgstr "Modify Weapon Damage"
+
+msgid "MutUTClassic.WeapHelp"
+msgstr "If enabled, weapons do more damage."
+
+msgid "MutUTClassic.TranslocString"
+msgstr "Modify Translocator"
+
+msgid "MutUTClassic.TranslocHelp"
+msgstr "If enabled, translocator recharges faster."
+
+msgid "MutUTClassic.FriendlyName"
+msgstr "UT Classic"
+
+msgid "MutUTClassic.Description"
+msgstr "Classic UT style weapons and movement options."
+
+msgid "MutUseLightning.FriendlyName"
+msgstr "Lightning Guns"
+
+msgid "MutUseLightning.Description"
+msgstr "Replace all sniper rifles with lightning guns."
+
+msgid "MutUseSniper.FriendlyName"
+msgstr "Sniper Rifles"
+
+msgid "MutUseSniper.Description"
+msgstr "Replace all lightning guns with sniper rifles."

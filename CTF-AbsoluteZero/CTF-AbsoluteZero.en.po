@@ -1,0 +1,99 @@
+msgid ""
+msgstr ""
+"Language: en\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain\n"
+"Content-Transfer-Encoding: 8bit; charset=UTF-8\n"
+
+msgid "LevelInfo0.Title"
+msgstr "Absolute Zero"
+
+msgid "LevelSummary.Title"
+msgstr "Absolute Zero"
+
+msgid "LevelSummary.Description"
+msgstr "Absolute Zero was initially constructed as a scientific outpost to study glacial drift. Over the years, global warming and massive earth tremors nearly shook the base off of its foundation. The researchers and scientists were hastily evacuated and Liandri quickly purchased the base for the Tournament. The warm reception given to you by your team may help offset the sub-zero temperatures, but don't get too comfortable, your foes have something much colder in store for you..."
+
+msgid "Volume0.LocationName"
+msgstr "Red Lower Generator Room"
+
+msgid "Volume1.LocationName"
+msgstr "Blue Lower Generator Room"
+
+msgid "Volume10.LocationName"
+msgstr "Blue Lower Hall"
+
+msgid "Volume11.LocationName"
+msgstr "Red Lower Hall"
+
+msgid "Volume12.LocationName"
+msgstr "Red Flag Room"
+
+msgid "Volume13.LocationName"
+msgstr "Blue Flag Room"
+
+msgid "Volume14.LocationName"
+msgstr "Blue Upper Hall A-Side"
+
+msgid "Volume15.LocationName"
+msgstr "Blue Upper Hall B-Side"
+
+msgid "Volume16.LocationName"
+msgstr "Blue Flag Stairs"
+
+msgid "Volume17.LocationName"
+msgstr "Red Upper Hall A-Side"
+
+msgid "Volume18.LocationName"
+msgstr "Red Upper Hall B-Side"
+
+msgid "Volume19.LocationName"
+msgstr "Red Flag Stairs"
+
+msgid "Volume2.LocationName"
+msgstr "Blue Upper Generator Room"
+
+msgid "Volume20.LocationName"
+msgstr "Red Upper Hall"
+
+msgid "Volume21.LocationName"
+msgstr "Blue Upper Hall"
+
+msgid "Volume23.LocationName"
+msgstr "Ion Painter Bridge"
+
+msgid "Volume24.LocationName"
+msgstr "Redeemer Bridge"
+
+msgid "Volume25.LocationName"
+msgstr "Blue Sniper Tower: Redeemer Side"
+
+msgid "Volume26.LocationName"
+msgstr "Blue Sniper Tower: Painter Side"
+
+msgid "Volume27.LocationName"
+msgstr "Red Sniper Tower: Redeemer Side"
+
+msgid "Volume28.LocationName"
+msgstr "Red Sniper Tower: Painter Side"
+
+msgid "Volume29.LocationName"
+msgstr "Blue Outside"
+
+msgid "Volume3.LocationName"
+msgstr "Red Upper Generator Room"
+
+msgid "Volume30.LocationName"
+msgstr "Red Outside"
+
+msgid "Volume6.LocationName"
+msgstr "Red Lower Hall B-Side"
+
+msgid "Volume7.LocationName"
+msgstr "Red Lower Hall A-Side"
+
+msgid "Volume8.LocationName"
+msgstr "Blue Lower Hall B-Side"
+
+msgid "Volume9.LocationName"
+msgstr "Blue Lower Hall A-Side"

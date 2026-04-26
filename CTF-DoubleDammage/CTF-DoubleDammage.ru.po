@@ -1,0 +1,195 @@
+msgid ""
+msgstr ""
+"Language: ru\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain\n"
+"Content-Transfer-Encoding: 8bit; charset=UTF-8\n"
+
+msgid "LevelInfo0.Title"
+msgstr "Double Dammage"
+
+msgid "LevelSummary.Title"
+msgstr "Double Dammage"
+
+msgid "LevelSummary.Description"
+msgstr "Некоторые скажут, что нужно быть безумцем, чтобы рубиться на плотине в самый разгар зимы. Мы же здесь называем таких 'жертвами'."
+
+msgid "PhysicsVolume1.LocationName"
+msgstr "Ледяное поле"
+
+msgid "ZoneInfo0.LocationName"
+msgstr "Комната с Синим флагом"
+
+msgid "ZoneInfo11.LocationName"
+msgstr "Подсобка Синих"
+
+msgid "ZoneInfo20.LocationName"
+msgstr "Подсобка Синих"
+
+msgid "ZoneInfo24.LocationName"
+msgstr "Комната с Красным флагом"
+
+msgid "ZoneInfo29.LocationName"
+msgstr "Подсобка Красных"
+
+msgid "ZoneInfo30.LocationName"
+msgstr "Вестибюль Синих"
+
+msgid "ZoneInfo37.LocationName"
+msgstr "Фойе Синих"
+
+msgid "ZoneInfo40.LocationName"
+msgstr "Левый верхний зал Синих"
+
+msgid "ZoneInfo41.LocationName"
+msgstr "Левый верхний зал Синих"
+
+msgid "ZoneInfo42.LocationName"
+msgstr "Правый верхний зал Синих"
+
+msgid "ZoneInfo43.LocationName"
+msgstr "Правый верхний зал Синих"
+
+msgid "ZoneInfo44.LocationName"
+msgstr "Снайперский лифт Красных"
+
+msgid "ZoneInfo45.LocationName"
+msgstr "Подсобка Красных"
+
+msgid "ZoneInfo46.LocationName"
+msgstr "Подсобка Красных"
+
+msgid "ZoneInfo47.LocationName"
+msgstr "Вестибюль Красных"
+
+msgid "ZoneInfo48.LocationName"
+msgstr "Фойе Красных"
+
+msgid "ZoneInfo49.LocationName"
+msgstr "Левый верхний зал Красных"
+
+msgid "ZoneInfo5.LocationName"
+msgstr "Задняя комната Синих"
+
+msgid "ZoneInfo50.LocationName"
+msgstr "Левый верхний зал Красных"
+
+msgid "ZoneInfo51.LocationName"
+msgstr "Правый верхний зал Красных"
+
+msgid "ZoneInfo52.LocationName"
+msgstr "Правый верхний зал Красных"
+
+msgid "ZoneInfo53.LocationName"
+msgstr "Правый верхний зал Красных"
+
+msgid "ZoneInfo54.LocationName"
+msgstr "Фойе Красных"
+
+msgid "ZoneInfo56.LocationName"
+msgstr "Верхнее фойе Красных"
+
+msgid "ZoneInfo57.LocationName"
+msgstr "Верхнее фойе Красных"
+
+msgid "ZoneInfo58.LocationName"
+msgstr "Левый верхний зал Красных"
+
+msgid "ZoneInfo59.LocationName"
+msgstr "Левый коридор Красных"
+
+msgid "ZoneInfo6.LocationName"
+msgstr "Снайперский лифт Синих"
+
+msgid "ZoneInfo60.LocationName"
+msgstr "Правый верхний зал Синих"
+
+msgid "ZoneInfo61.LocationName"
+msgstr "Фойе Красных"
+
+msgid "ZoneInfo62.LocationName"
+msgstr "Фойе Красных"
+
+msgid "ZoneInfo63.LocationName"
+msgstr "Левый коридор Красных"
+
+msgid "ZoneInfo64.LocationName"
+msgstr "Левый коридор Красных"
+
+msgid "ZoneInfo65.LocationName"
+msgstr "Левый коридор Красных"
+
+msgid "ZoneInfo66.LocationName"
+msgstr "Фойе Синих"
+
+msgid "ZoneInfo67.LocationName"
+msgstr "Правый коридор Красных"
+
+msgid "ZoneInfo68.LocationName"
+msgstr "Правый коридор Красных"
+
+msgid "ZoneInfo69.LocationName"
+msgstr "Фойе Красных"
+
+msgid "ZoneInfo7.LocationName"
+msgstr "Снаружи"
+
+msgid "ZoneInfo70.LocationName"
+msgstr "Фойе Синих"
+
+msgid "ZoneInfo71.LocationName"
+msgstr "Комната хранения Красных"
+
+msgid "ZoneInfo72.LocationName"
+msgstr "Комната хранения Красных"
+
+msgid "ZoneInfo73.LocationName"
+msgstr "Комната хранения Красных"
+
+msgid "ZoneInfo74.LocationName"
+msgstr "Правый коридор Красных"
+
+msgid "ZoneInfo75.LocationName"
+msgstr "Верхнее фойе Синих"
+
+msgid "ZoneInfo76.LocationName"
+msgstr "Верхнее фойе Синих"
+
+msgid "ZoneInfo77.LocationName"
+msgstr "Левый верхний зал Синих"
+
+msgid "ZoneInfo78.LocationName"
+msgstr "Левый коридор Синих"
+
+msgid "ZoneInfo79.LocationName"
+msgstr "Фойе Синих"
+
+msgid "ZoneInfo80.LocationName"
+msgstr "Фойе Синих"
+
+msgid "ZoneInfo81.LocationName"
+msgstr "Левый коридор Синих"
+
+msgid "ZoneInfo82.LocationName"
+msgstr "Левый коридор Синих"
+
+msgid "ZoneInfo83.LocationName"
+msgstr "Левый коридор Синих"
+
+msgid "ZoneInfo84.LocationName"
+msgstr "Правый коридор Синих"
+
+msgid "ZoneInfo85.LocationName"
+msgstr "Правый коридор Синих"
+
+msgid "ZoneInfo87.LocationName"
+msgstr "Комната хранения Синих"
+
+msgid "ZoneInfo88.LocationName"
+msgstr "Комната хранения Синих"
+
+msgid "ZoneInfo89.LocationName"
+msgstr "Комната хранения Синих"
+
+msgid "ZoneInfo90.LocationName"
+msgstr "Правый коридор Синих"

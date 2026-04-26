@@ -1,0 +1,126 @@
+msgid ""
+msgstr ""
+"Language: es\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain\n"
+"Content-Transfer-Encoding: 8bit; charset=UTF-8\n"
+
+msgid "LevelInfo0.Title"
+msgstr "Tutorial de Carrera de Bombardeo"
+
+msgid "LevelInfo6.Title"
+msgstr "Templo de Anubis"
+
+msgid "LevelSummary.Title"
+msgstr "Tutorial de Carrera de Bombardeo"
+
+msgid "ZoneInfo0.LocationName"
+msgstr "Redentor"
+
+msgid "ZoneInfo1.LocationName"
+msgstr "Duna Arenosa del Super Escudo"
+
+msgid "ZoneInfo10.LocationName"
+msgstr "Reaparición Sur Azul"
+
+msgid "ZoneInfo12.LocationName"
+msgstr "Reaparición Sur Azul"
+
+msgid "ZoneInfo13.LocationName"
+msgstr "Reaparición Sur Azul"
+
+msgid "ZoneInfo14.LocationName"
+msgstr "Entrada Superior Norte Roja"
+
+msgid "ZoneInfo15.LocationName"
+msgstr "Base Roja"
+
+msgid "ZoneInfo16.LocationName"
+msgstr "Base Roja"
+
+msgid "ZoneInfo17.LocationName"
+msgstr "Reaparición Norte Roja"
+
+msgid "ZoneInfo18.LocationName"
+msgstr "Reaparición Norte Azul"
+
+msgid "ZoneInfo19.LocationName"
+msgstr "Reaparición Sur Roja"
+
+msgid "ZoneInfo2.LocationName"
+msgstr "Sala de Lanzacohetes"
+
+msgid "ZoneInfo20.LocationName"
+msgstr "Reaparición Sur Roja"
+
+msgid "ZoneInfo21.LocationName"
+msgstr "Reaparición Sur Roja"
+
+msgid "ZoneInfo22.LocationName"
+msgstr "Reaparición Sur Roja"
+
+msgid "ZoneInfo23.LocationName"
+msgstr "Reaparición Norte Azul"
+
+msgid "ZoneInfo24.LocationName"
+msgstr "Reaparición Norte Azul"
+
+msgid "ZoneInfo25.LocationName"
+msgstr "Centro"
+
+msgid "ZoneInfo26.LocationName"
+msgstr "Sala de Cañón Antiaéreo"
+
+msgid "ZoneInfo27.LocationName"
+msgstr "Sala de Cañón Antiaéreo"
+
+msgid "ZoneInfo28.LocationName"
+msgstr "Sala de Lanzacohetes"
+
+msgid "ZoneInfo29.LocationName"
+msgstr "Centro (Lado Rojo)"
+
+msgid "ZoneInfo3.LocationName"
+msgstr "Reaparición Sur Roja"
+
+msgid "ZoneInfo30.LocationName"
+msgstr "Patio Rojo"
+
+msgid "ZoneInfo31.LocationName"
+msgstr "Centro (Lado Azul)"
+
+msgid "ZoneInfo32.LocationName"
+msgstr "Patio Rojo"
+
+msgid "ZoneInfo33.LocationName"
+msgstr "Entrada Superior Sur Roja"
+
+msgid "ZoneInfo34.LocationName"
+msgstr "Entrada Superior Norte Roja"
+
+msgid "ZoneInfo35.LocationName"
+msgstr "Entrada Superior Norte Azul"
+
+msgid "ZoneInfo36.LocationName"
+msgstr "Entrada Superior Sur Roja"
+
+msgid "ZoneInfo37.LocationName"
+msgstr "Entrada Superior Norte Azul"
+
+msgid "ZoneInfo38.LocationName"
+msgstr "Entrada Superior Sur Azul"
+
+msgid "ZoneInfo39.LocationName"
+msgstr "Entrada Superior Sur Azul"
+
+msgid "ZoneInfo4.LocationName"
+msgstr "Patio Azul"
+
+msgid "ZoneInfo5.LocationName"
+msgstr "Patio Azul"
+
+msgid "ZoneInfo8.LocationName"
+msgstr "Base Azul"
+
+msgid "ZoneInfo9.LocationName"
+msgstr "Base Azul"

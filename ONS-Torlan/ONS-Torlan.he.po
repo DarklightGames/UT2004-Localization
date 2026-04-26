@@ -1,0 +1,57 @@
+msgid ""
+msgstr ""
+"Language: he\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain\n"
+"Content-Transfer-Encoding: 8bit; charset=UTF-8\n"
+
+msgid "LevelInfo0.Title"
+msgstr "Torlan"
+
+msgid "LevelSummary.Title"
+msgstr "Torlan"
+
+msgid "LevelSummary.Description"
+msgstr ".םוצעה תרושקתה לדגמב הטילש חצנמל קינעהל לוכיש ביתנ — ביואה חטש ךות לא לק הפיקת ביתנ קפסמו ,ברקה הדש תא הצוחה שבי רהנ קיפא רצי ךומסה לגנו׳גה ימ תא רצועש רכסה .תעפוש לגנו׳ג תשבי לש םישביה םיילושה לע ,ולש הכומסה חוכה תקפסאבו יזכרמ תרושקת לדגמב הטילש לע זע ברקב תושגנתמ תועיס יתש"
+
+msgid "Volume0.LocationName"
+msgstr "לוחכה סיסבה"
+
+msgid "Volume1.LocationName"
+msgstr "יזכרמה ןוינקה"
+
+msgid "Volume11.LocationName"
+msgstr "יזכרמה ןוינקה"
+
+msgid "Volume12.LocationName"
+msgstr "(2) םודאה םיירפה תמוצ"
+
+msgid "Volume13.LocationName"
+msgstr "לדגמה רשג"
+
+msgid "Volume14.LocationName"
+msgstr "(3) יזכרמה תמוצה"
+
+msgid "Volume2.LocationName"
+msgstr "םודאה סיסבה"
+
+msgid "Volume3.LocationName"
+msgstr "לוחכה לדגמה"
+
+msgid "Volume4.LocationName"
+msgstr "םודאה לדגמה"
+
+msgid "Volume6.LocationName"
+msgstr "(1) םודאה Goliath-ה תמוצ"
+
+msgid "Volume7.LocationName"
+msgstr "(5) לוחכה Goliath-ה תמוצ"
+
+msgid "Volume8.LocationName"
+msgstr "(4) לוחכה םיירפה תמוצ"
+
+msgid "Volume9.LocationName"
+msgstr "יזכרמה לדגמה"
+
+msgid "ZoneInfo0.LocationName"
+msgstr "ץוחב"

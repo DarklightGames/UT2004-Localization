@@ -1,0 +1,243 @@
+msgid ""
+msgstr ""
+"Language: es\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain\n"
+"Content-Transfer-Encoding: 8bit; charset=UTF-8\n"
+
+msgid "Action_DISPLAYMESSAGE10.Message"
+msgstr "2..."
+
+msgid "Action_DISPLAYMESSAGE11.Message"
+msgstr "1..."
+
+msgid "Action_DISPLAYMESSAGE12.Message"
+msgstr "¡Las puertas han sido abiertas!"
+
+msgid "Action_DISPLAYMESSAGE4.Message"
+msgstr "¡Los atacantes se han infiltrado en la escotilla de reparación!"
+
+msgid "Action_DISPLAYMESSAGE6.Message"
+msgstr "¡Los atacantes han llegado al tráiler de armas!"
+
+msgid "Action_DISPLAYMESSAGE7.Message"
+msgstr "5..."
+
+msgid "Action_DISPLAYMESSAGE8.Message"
+msgstr "4..."
+
+msgid "Action_DISPLAYMESSAGE9.Message"
+msgstr "3..."
+
+msgid "HoldObjective1.DestructionMessage"
+msgstr "¡El alijo de armas avanzadas ha sido robado!"
+
+msgid "HoldObjective1.ObjectiveDescription"
+msgstr "Abra el panel para asegurar tu posición."
+
+msgid "HoldObjective1.Objective_Info_Attacker"
+msgstr "Abre el panel"
+
+msgid "HoldObjective1.Objective_Info_Defender"
+msgstr "Evita que el panel sea abierto"
+
+msgid "HoldObjective2.DestructionMessage"
+msgstr "¡La plataforma de abordaje ha sido extendida!"
+
+msgid "HoldObjective2.ObjectiveDescription"
+msgstr "Extiende la plataforma de embarque para continuar tu avance."
+
+msgid "HoldObjective2.Objective_Info_Attacker"
+msgstr "Extiende la plataforma de embarque"
+
+msgid "HoldObjective2.Objective_Info_Defender"
+msgstr "Evita que la plataforma de embarque sea extendida"
+
+msgid "HoldObjective3.DestructionMessage"
+msgstr "¡Los misiles N.E.X.U.S. han sido asegurados!"
+
+msgid "HoldObjective3.ObjectiveDescription"
+msgstr "¡Recupera los misiles N.E.X.U.S. y habrás terminado tu misión!"
+
+msgid "HoldObjective3.Objective_Info_Attacker"
+msgstr "Recupera los misiles N.E.X.U.S."
+
+msgid "HoldObjective3.Objective_Info_Defender"
+msgstr "Evita que los misiles N.E.X.U.S. sean recuperados"
+
+msgid "HoldObjective4.DestructionMessage"
+msgstr "¡Las puertas laterales han sido abiertas!"
+
+msgid "HoldObjective4.ObjectiveDescription"
+msgstr "Utiliza el interruptor de la puerta lateral para continuar."
+
+msgid "HoldObjective4.Objective_Info_Attacker"
+msgstr "Abre las puertas laterales"
+
+msgid "HoldObjective4.Objective_Info_Defender"
+msgstr "Defiende el interruptor de las puertas laterales"
+
+msgid "HoldObjective5.DestructionMessage"
+msgstr "¡Los explosivos han sido colocados!"
+
+msgid "HoldObjective5.ObjectiveDescription"
+msgstr "Coloca los explosivos en la puerta trasera para acceder a la nave de reparación"
+
+msgid "HoldObjective5.Objective_Info_Attacker"
+msgstr "Coloca los explosivos en la puerta."
+
+msgid "HoldObjective5.Objective_Info_Defender"
+msgstr "Defiende la puerta"
+
+msgid "HoldObjective6.DestructionMessage"
+msgstr "¡Los refuerzos están en camino!"
+
+msgid "HoldObjective6.ObjectiveDescription"
+msgstr "Abre la puerta trasera de la nave de reparación para avanzar."
+
+msgid "HoldObjective6.Objective_Info_Attacker"
+msgstr "Abre la puerta trasera"
+
+msgid "HoldObjective6.Objective_Info_Defender"
+msgstr "Defiende la puerta trasera"
+
+msgid "InfoPod0.POD_Message"
+msgstr "¡ ¡ ¡Q U É D A T E    A T R Á S ! ! !"
+
+msgid "InfoPod19.POD_Message"
+msgstr "BAJA POR AQUÍ"
+
+msgid "InfoPod20.POD_Message"
+msgstr "BAJA POR AQUÍ"
+
+msgid "InfoPod21.POD_Message"
+msgstr "BAJA POR AQUÍ"
+
+msgid "InfoPod30.POD_Message"
+msgstr "¡ ¡ ¡Q U É D A T E    A T R Á S ! ! !"
+
+msgid "LevelInfo0.Title"
+msgstr "Convoy"
+
+msgid "LevelInfo9.Title"
+msgstr "Convoy"
+
+msgid "LevelSummary.Title"
+msgstr "Convoy"
+
+msgid "LevelSummary.Description"
+msgstr "Este escenario es una recreación de la recuperación de los prototipos de misiles N.E.X.U.S., por parte del ejército del N.G.T., tras haber sido robados por los Hellions. Las fuerzas del N.G.T. pudieron localizar la ubicación del alijo gracias a un dispositivo de rastreo oculto en estas mortíferas armas de destrucción masiva. La ubicación exacta de los misiles se pudo averiguar durante el breve espacio de tiempo en el que eran transportados desde un lugar a otro en territorio de Taron, y el ejército se vio obligado a atacar en ese mismo instante."
+
+msgid "SceneSubtitles0.SubTitles<0>"
+msgstr "Este escenario es una recreación de la recuperación de los prototipos de misiles N.E.X.U.S., por parte del ejército del N.G.T., tras haber sido robados por los Hellions."
+
+msgid "SceneSubtitles0.SubTitles<1>"
+msgstr "Las fuerzas del N.G.T. pudieron localizar la ubicación del alijo gracias a un dispositivo de rastreo oculto en estas mortíferas armas de destrucción masiva."
+
+msgid "SceneSubtitles0.SubTitles<2>"
+msgstr "La ubicación exacta de los misiles se pudo averiguar durante el breve espacio de tiempo en el que eran transportados desde un lugar a otro en territorio de Taron, y el ejército se vio obligado a atacar en ese mismo instante."
+
+msgid "SceneSubtitles0.SubTitles<3>"
+msgstr "Los atacantes primero deberán arreglárselas para llegar a la plataforma de embarque de los Hellions. Manipula los controles y extiende la plataforma para que pueda continuar el ataque."
+
+msgid "SceneSubtitles0.SubTitles<5>"
+msgstr "En este momento podría ser una buena idea que los atacantes quitaran el panel de control y convirtieran el sistema de circuitos para que trabajara para ellos y no para los Hellions. Permitiría mejorar las armas y avanzar más rápido."
+
+msgid "SceneSubtitles0.SubTitles<7>"
+msgstr "Los atacantes deben cruzar la plataforma de embarque, llegar a la puerta trasera y colocar explosivos en ella para poder entrar en la nave de reparación Hellion."
+
+msgid "SceneSubtitles0.SubTitles<9>"
+msgstr "Para poder realizar un avance más rápido, abre las puertas traseras de la nave de reparación. Esto permitirá que los atacantes empiecen mucho más cerca de su siguiente objetivo."
+
+msgid "SceneSubtitles0.SubTitles<11>"
+msgstr "Un aviso. Hay un tanque de gasolina en la nave de reparación, cuidado con tus disparos o puede explotar, haciendo que el avance sea más difícil."
+
+msgid "SceneSubtitles0.SubTitles<13>"
+msgstr "Los atacantes tienen que girar el conmutador para seguir avanzando. Esto les permitirá controlar las puertas laterales para llegar al objetivo final. Este conmutador también puede tomar el control de las puertas traseras, si es que todavía no se ha hecho."
+
+msgid "SceneSubtitles0.SubTitles<15>"
+msgstr "Los atacantes deberán llegar hasta el transporte de armas, mantener el conmutador y recuperar los N.E.X.U.S."
+
+msgid "Trigger_ASMessageTrigger0.Message"
+msgstr "¡Ataque aéreo inminente! ¡Busca refugio de inmediato!"
+
+msgid "TriggeredObjective0.DestructionMessage"
+msgstr "¡Se ha abierto el transporte de los N.E.X.U.S.!"
+
+msgid "TriggeredObjective0.ObjectiveDescription"
+msgstr "Llega hasta el transporte de misiles N.E.X.U.S. y ábrelo"
+
+msgid "TriggeredObjective0.Objective_Info_Attacker"
+msgstr "Llega hasta el transporte de misiles N.E.X.U.S."
+
+msgid "TriggeredObjective0.Objective_Info_Defender"
+msgstr "Defiende el transporte de misiles N.E.X.U.S."
+
+msgid "Volume1.LocationName"
+msgstr "Vehículo atacante"
+
+msgid "Volume12.LocationName"
+msgstr "Torre de francotirador trasera"
+
+msgid "Volume13.LocationName"
+msgstr "Torre de francotirador trasera"
+
+msgid "Volume14.LocationName"
+msgstr "Plataforma de Cañón Automático"
+
+msgid "Volume15.LocationName"
+msgstr "Plataforma de Cañón Automático"
+
+msgid "Volume16.LocationName"
+msgstr "Torre de vanguardia de francotirador"
+
+msgid "Volume17.LocationName"
+msgstr "Torre de vanguardia de francotirador"
+
+msgid "Volume2.LocationName"
+msgstr "Remolque de carga"
+
+msgid "Volume3.LocationName"
+msgstr "Vehículo de plataforma de abordaje"
+
+msgid "Volume4.LocationName"
+msgstr "Alijo de armas de vanguardia"
+
+msgid "Volume5.LocationName"
+msgstr "Tráiler de tuberías"
+
+msgid "Volume6.LocationName"
+msgstr "Vehículo de tráiler de armas"
+
+msgid "Volume7.LocationName"
+msgstr "Techo de tráiler de armas"
+
+msgid "Volume8.LocationName"
+msgstr "Plataforma de abordaje"
+
+msgid "Volume9.LocationName"
+msgstr "Plataforma de abordaje"
+
+msgid "ZoneInfo1.LocationName"
+msgstr "Exterior"
+
+msgid "ZoneInfo2.LocationName"
+msgstr "Puente de nave de reparación"
+
+msgid "ZoneInfo3.LocationName"
+msgstr "Cubierta superior de nave de reparación"
+
+msgid "ZoneInfo4.LocationName"
+msgstr "Cubierta superior de nave de reparación"
+
+msgid "ZoneInfo6.LocationName"
+msgstr "Puerta"
+
+msgid "ZoneInfo7.LocationName"
+msgstr "Nave de reparación"
+
+msgid "ZoneInfo8.LocationName"
+msgstr "Interior del tráiler de armas"
+
+msgid "ZoneInfo9.LocationName"
+msgstr "Exterior"

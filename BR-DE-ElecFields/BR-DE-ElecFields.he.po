@@ -1,0 +1,108 @@
+msgid ""
+msgstr ""
+"Language: he\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain\n"
+"Content-Transfer-Encoding: 8bit; charset=UTF-8\n"
+
+msgid "LevelInfo0.Title"
+msgstr "ElecFields"
+
+msgid "LevelSummary.Title"
+msgstr "ElecFields"
+
+msgid "LevelSummary.Description"
+msgstr ".דואמ הכורא הטמל ךרדה — Purgatory לש םילערומה םיימשב םימחלנ םהשכ תע לכב דחא רבד רוכזל םינקחשה לע ,Bombing Run-ב םא ןיבו CTF-ב םירחתמ םא ןיב .הטיחשב ןוחצינה לא םכרד תא םיסלפמ םיפתתשמה רשאכ ףשחנ ינרדומה רוטאידלגה לש יתימאה ועבט .הרבעש הנועב וגצוה זאמ םירינרוטב רתויב םיירלופופה ברקה ירתאמ דחאכ םמצע תא וחיכוה Marakan Flow לש םייטטסה םילדגמה"
+
+msgid "Volume0.LocationName"
+msgstr "הלוחכה תיזחה"
+
+msgid "Volume1.LocationName"
+msgstr "לוחכה העפוהה רוזא"
+
+msgid "Volume10.LocationName"
+msgstr "המודאה תינופצה סיסבה תפמר"
+
+msgid "Volume11.LocationName"
+msgstr "המודאה תימורדה סיסבה תפמר"
+
+msgid "Volume12.LocationName"
+msgstr "הלוחכה תימורדה תימדקה הנותחתה הפמרה"
+
+msgid "Volume13.LocationName"
+msgstr "המודאה תינופצה תימדקה הנותחתה הפמרה"
+
+msgid "Volume14.LocationName"
+msgstr "הלוחכה תימורדה תימדקה הנותחתה הפמרה"
+
+msgid "Volume15.LocationName"
+msgstr "הלוחכה תינופצה תימדקה הנותחתה הפמרה"
+
+msgid "Volume16.LocationName"
+msgstr "המודאה תינופצה תימדקה הנותחתה הפמרה"
+
+msgid "Volume17.LocationName"
+msgstr "המודאה תימורדה תימדקה הנותחתה הפמרה"
+
+msgid "Volume18.LocationName"
+msgstr "ןוילעה יעצמאה רוזאה"
+
+msgid "Volume19.LocationName"
+msgstr "לדגמה רוזא"
+
+msgid "Volume2.LocationName"
+msgstr "ןותחתה יעצמאה רוזאה"
+
+msgid "Volume20.LocationName"
+msgstr "הלוחכה תימדקה הנוילעה הפמרה"
+
+msgid "Volume21.LocationName"
+msgstr "הלוחכה תימדקה הנוילעה הפמרה"
+
+msgid "Volume22.LocationName"
+msgstr "הלוחכה תימדקה הנוילעה הפמרה"
+
+msgid "Volume23.LocationName"
+msgstr "המודאה תימדקה הנוילעה הפמרה"
+
+msgid "Volume24.LocationName"
+msgstr "המודאה תימדקה הנוילעה הפמרה"
+
+msgid "Volume25.LocationName"
+msgstr "המודאה תימדקה הנוילעה הפמרה"
+
+msgid "Volume26.LocationName"
+msgstr "המודאה תימורדה תימדקה הנותחתה הפמרה"
+
+msgid "Volume27.LocationName"
+msgstr "הלוחכה תינופצה תימדקה הנותחתה הפמרה"
+
+msgid "Volume28.LocationName"
+msgstr "לוחכה סיסבה"
+
+msgid "Volume29.LocationName"
+msgstr "Shield-ה חטשמ"
+
+msgid "Volume3.LocationName"
+msgstr "םודאה העפוהה רוזא"
+
+msgid "Volume4.LocationName"
+msgstr "המודאה תיזחה"
+
+msgid "Volume5.LocationName"
+msgstr "הלוחכה תימורדה סיסבה תפמר"
+
+msgid "Volume6.LocationName"
+msgstr "הלוחכה תינופצה סיסבה תפמר"
+
+msgid "Volume7.LocationName"
+msgstr "םודאה סיסבה"
+
+msgid "Volume8.LocationName"
+msgstr "המודאה תיזחה"
+
+msgid "Volume9.LocationName"
+msgstr "הלוחכה תיזחה"
+
+msgid "ZoneInfo0.LocationName"
+msgstr "ץוחב"

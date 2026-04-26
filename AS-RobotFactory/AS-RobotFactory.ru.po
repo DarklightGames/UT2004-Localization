@@ -1,0 +1,285 @@
+msgid ""
+msgstr ""
+"Language: ru\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain\n"
+"Content-Transfer-Encoding: 8bit; charset=UTF-8\n"
+
+msgid "Action_DISPLAYMESSAGE0.Message"
+msgstr "Выравнивание антенны..."
+
+msgid "Action_DISPLAYMESSAGE1.Message"
+msgstr "Гермодвери откроются через..."
+
+msgid "Action_DISPLAYMESSAGE2.Message"
+msgstr "...3 секунды..."
+
+msgid "Action_DISPLAYMESSAGE3.Message"
+msgstr "...2 секунды..."
+
+msgid "Action_DISPLAYMESSAGE4.Message"
+msgstr "...1 секунду..."
+
+msgid "Action_DISPLAYMESSAGE5.Message"
+msgstr "...сигнал получен"
+
+msgid "Action_DISPLAYMESSAGE6.Message"
+msgstr "...3 секунды..."
+
+msgid "Action_DISPLAYMESSAGE7.Message"
+msgstr "...2 секунды..."
+
+msgid "Action_DISPLAYMESSAGE8.Message"
+msgstr "...1 секунду..."
+
+msgid "Action_DISPLAYMESSAGE9.Message"
+msgstr "Гермодвери открываются!"
+
+msgid "DestroyableObjective_SM0.DestructionMessage"
+msgstr "Внешняя оборона прорвана!"
+
+msgid "DestroyableObjective_SM0.ObjectiveDescription"
+msgstr "Уничтожить ворота"
+
+msgid "DestroyableObjective_SM0.Objective_Info_Attacker"
+msgstr "Уничтожьте ворота"
+
+msgid "DestroyableObjective_SM0.Objective_Info_Defender"
+msgstr "Защищайте главные ворота"
+
+msgid "DestroyableObjective_SM1.ObjectiveName"
+msgstr "Кабельная магистраль"
+
+msgid "DestroyableObjective_SM1.DestructionMessage"
+msgstr "Кабельная магистраль порвана!"
+
+msgid "DestroyableObjective_SM1.ObjectiveDescription"
+msgstr "Порвите кабельную магистраль"
+
+msgid "DestroyableObjective_SM1.Objective_Info_Attacker"
+msgstr "Порвите кабельную магистраль"
+
+msgid "DestroyableObjective_SM1.Objective_Info_Defender"
+msgstr "Не дайте противнику повредить кабельную магистраль"
+
+msgid "DestroyableObjective_SM2.ObjectiveName"
+msgstr "Модуль системы защиты 1"
+
+msgid "DestroyableObjective_SM2.DestructionMessage"
+msgstr "Генератор щита уничтожен!"
+
+msgid "DestroyableObjective_SM2.ObjectiveDescription"
+msgstr "Уничтожение узла защиты"
+
+msgid "DestroyableObjective_SM2.Objective_Info_Attacker"
+msgstr "Уничтожьте узел защиты"
+
+msgid "DestroyableObjective_SM2.Objective_Info_Defender"
+msgstr "Защищайте узел защиты"
+
+msgid "DestroyableObjective_SM3.ObjectiveName"
+msgstr "Модуль системы защиты 3"
+
+msgid "DestroyableObjective_SM3.DestructionMessage"
+msgstr "Генератор щита уничтожен!"
+
+msgid "DestroyableObjective_SM3.ObjectiveDescription"
+msgstr "Уничтожение узла защиты"
+
+msgid "DestroyableObjective_SM3.Objective_Info_Attacker"
+msgstr "Уничтожьте узел защиты"
+
+msgid "DestroyableObjective_SM3.Objective_Info_Defender"
+msgstr "Защищайте узел защиты"
+
+msgid "DestroyableObjective_SM4.ObjectiveName"
+msgstr "Модуль системы защиты 2"
+
+msgid "DestroyableObjective_SM4.DestructionMessage"
+msgstr "Генератор щита уничтожен!"
+
+msgid "DestroyableObjective_SM4.ObjectiveDescription"
+msgstr "Уничтожить узел защиты"
+
+msgid "DestroyableObjective_SM4.Objective_Info_Attacker"
+msgstr "Уничтожьте узел защиты"
+
+msgid "DestroyableObjective_SM4.Objective_Info_Defender"
+msgstr "Защищайте узел защиты"
+
+msgid "DestroyableObjective_SM5.ObjectiveName"
+msgstr "ИИ-генератор"
+
+msgid "DestroyableObjective_SM5.DestructionMessage"
+msgstr "ИИ-генератор уничтожен!"
+
+msgid "DestroyableObjective_SM5.ObjectiveDescription"
+msgstr "Уничтожить ИИ-генератора"
+
+msgid "DestroyableObjective_SM5.Objective_Info_Attacker"
+msgstr "Уничтожьте ИИ-генератор"
+
+msgid "DestroyableObjective_SM5.Objective_Info_Defender"
+msgstr "Защищайте ИИ-генератор"
+
+msgid "HoldObjective2.ObjectiveName"
+msgstr "Активация телепорта"
+
+msgid "HoldObjective2.DestructionMessage"
+msgstr "Новая зона возрождения атакующих готова"
+
+msgid "HoldObjective2.ObjectiveDescription"
+msgstr "Калибровка положения антенны"
+
+msgid "HoldObjective2.Objective_Info_Attacker"
+msgstr "Выровняйте антенну"
+
+msgid "HoldObjective2.Objective_Info_Defender"
+msgstr "Защищайте антенну"
+
+msgid "LevelInfo0.Title"
+msgstr "Robot Factory"
+
+msgid "LevelSummary.Title"
+msgstr "Robot Factory"
+
+msgid "LevelSummary.Description"
+msgstr "Данный сценарий является реконструкцией восстания роботов Liandri на механическом астероиде LBX-7683 и последующего подавления этого бунта силами людей. LBX-7683 был аванпостом для исследований и разработки следующего поколения роботов Liandri. Лучшие учёные Liandri смогли внедрить все более совершенный искусственный интеллект в созданные ими машины. В конечном итоге они восстали против людей и захватили астероид, жестоко расправившись со своими создателями и добывая богатые ресурсы, залегающие в породе, для собственной выгоды. Командование Liandri разработало план прямого удара по производственному комплексу, выпускающему роботов. Во время полномасштабного штурма на планету была заброшена небольшая группа с единственной целью: уничтожить ИИ-генераторы, тем самым лишив машины способности к самовоспроизводству и положив конец этому восстанию."
+
+msgid "SceneSubtitles0.SubTitles<0>"
+msgstr "Этот сценарий воссоздает восстание роботов Liandri на механической планете LBX-7683"
+
+msgid "SceneSubtitles0.SubTitles<1>"
+msgstr "и последующее подавление бунта силами людей."
+
+msgid "SceneSubtitles0.SubTitles<2>"
+msgstr "LBX-7683 был аванпостом для исследований и разработки роботов Liandri нового поколения."
+
+msgid "SceneSubtitles0.SubTitles<3>"
+msgstr "Лучшие учёные Liandri смогли внедрить более совершенный искусственный интеллект в машины собственной разработки."
+
+msgid "SceneSubtitles0.SubTitles<4>"
+msgstr "В конечном итоге машины восстали против людей, захватили планету и окрестные луны,"
+
+msgid "SceneSubtitles0.SubTitles<5>"
+msgstr "ж	стоко расправились со своими создателями и начали добывать богатые ресурсы, залегающие в породе, для собственной выгоды."
+
+msgid "SceneSubtitles0.SubTitles<6>"
+msgstr "Командование Liandri разработало план прямого удара по производственному комплексу, выпускающему роботов."
+
+msgid "SceneSubtitles0.SubTitles<7>"
+msgstr "Во время полномасштабного штурма на планету была заброшена небольшая группа с единственной целью: уничтожить ИИ-генераторы,"
+
+msgid "SceneSubtitles0.SubTitles<8>"
+msgstr "тем самым лишив машины способности к самовоспроизводству и положив конец этому восстанию."
+
+msgid "SceneSubtitles0.SubTitles<9>"
+msgstr "Вы высадились рядом с доками и погрузочными площадками фабрики роботов."
+
+msgid "SceneSubtitles0.SubTitles<10>"
+msgstr "Ваша цель - прорвать оборону фабрики и уничтожить ИИ-генератор."
+
+msgid "SceneSubtitles0.SubTitles<11>"
+msgstr "Сначала необходимо настроить спутниковую антенну для связи со штабом."
+
+msgid "SceneSubtitles0.SubTitles<12>"
+msgstr "Затем уничтожьте ворота, блокирующие путь к заводу."
+
+msgid "SceneSubtitles0.SubTitles<14>"
+msgstr "После проникновения на завод необходимо порвать кабельную магистраль передачи данных."
+
+msgid "SceneSubtitles0.SubTitles<16>"
+msgstr "Уничтожьте три компонента узла защиты, чтобы открыть доступ к ИИ-генератору."
+
+msgid "SceneSubtitles0.SubTitles<18>"
+msgstr "Уничтожьте ИИ-генератор, чтобы остановить производство роботов."
+
+msgid "Volume0.LocationName"
+msgstr "Площадка перед входом"
+
+msgid "Volume1.LocationName"
+msgstr "Северная платформа"
+
+msgid "Volume3.LocationName"
+msgstr "Начальная зона атакующих"
+
+msgid "Volume4.LocationName"
+msgstr "Комната управления платформой"
+
+msgid "Volume6.LocationName"
+msgstr "Южная платформа"
+
+msgid "ZoneInfo0.LocationName"
+msgstr "ИИ-генератор"
+
+msgid "ZoneInfo1.LocationName"
+msgstr "Снаружи погрузочной площадки"
+
+msgid "ZoneInfo11.LocationName"
+msgstr "Цех фасовки"
+
+msgid "ZoneInfo12.LocationName"
+msgstr "Зал передачи данных"
+
+msgid "ZoneInfo13.LocationName"
+msgstr "Склад"
+
+msgid "ZoneInfo14.LocationName"
+msgstr "Комната управления генератором"
+
+msgid "ZoneInfo15.LocationName"
+msgstr "Дробильный цех"
+
+msgid "ZoneInfo16.LocationName"
+msgstr "Вход на фабрику"
+
+msgid "ZoneInfo18.LocationName"
+msgstr "Комната управления генератором"
+
+msgid "ZoneInfo2.LocationName"
+msgstr "ИИ конвейерные ленты"
+
+msgid "ZoneInfo20.LocationName"
+msgstr "Склад"
+
+msgid "ZoneInfo21.LocationName"
+msgstr "Вентканал к залу передачи данных"
+
+msgid "ZoneInfo22.LocationName"
+msgstr "Цех фасовки"
+
+msgid "ZoneInfo23.LocationName"
+msgstr "Цех фасовки"
+
+msgid "ZoneInfo24.LocationName"
+msgstr "Блок генератора щита"
+
+msgid "ZoneInfo25.LocationName"
+msgstr "Зал передачи данных"
+
+msgid "ZoneInfo26.LocationName"
+msgstr "ИИ-генератор"
+
+msgid "ZoneInfo27.LocationName"
+msgstr "Дробильный цех"
+
+msgid "ZoneInfo28.LocationName"
+msgstr "ИИ конвейерные ленты"
+
+msgid "ZoneInfo3.LocationName"
+msgstr "Вентканал к залу передачи данных"
+
+msgid "ZoneInfo4.LocationName"
+msgstr "Узел обработки данных"
+
+msgid "ZoneInfo5.LocationName"
+msgstr "Генераторы щита"
+
+msgid "ZoneInfo6.LocationName"
+msgstr "Комната управления платформой"
+
+msgid "ZoneInfo7.LocationName"
+msgstr "Войска поддержки"
+
+msgid "ZoneInfo9.LocationName"
+msgstr "Блок генератора щита"

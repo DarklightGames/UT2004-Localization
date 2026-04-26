@@ -1,0 +1,141 @@
+msgid ""
+msgstr ""
+"Language: ru\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain\n"
+"Content-Transfer-Encoding: 8bit; charset=UTF-8\n"
+
+msgid "BlockingVolume3.LocationName"
+msgstr "В небесах"
+
+msgid "BlockingVolume61.LocationName"
+msgstr "В небесах"
+
+msgid "LevelInfo0.Title"
+msgstr "Deck 17"
+
+msgid "LevelSummary.Title"
+msgstr "Cubierta 17"
+
+msgid "LevelSummary.Description"
+msgstr "Добро пожаловать на Палубу 17 - Магнитный нефтезавод... 'Горячий' сосед Палубы 16."
+
+msgid "Volume0.LocationName"
+msgstr "Лифты П17 - Нижний уровень (Щит)"
+
+msgid "Volume10.LocationName"
+msgstr "Главный зал П17 - Запад (Связующая пушка)"
+
+msgid "Volume4.LocationName"
+msgstr "Главный зал - Нижний Северный уступ (Двойной урон)"
+
+msgid "Volume5.LocationName"
+msgstr "Главный зал П17 - Восточный уступ (Щит)"
+
+msgid "Volume6.LocationName"
+msgstr "Лифты П17 -  Нижний уровень (2 аптечки)"
+
+msgid "Volume7.LocationName"
+msgstr "Главный зал П17 - Центр (Миниган)"
+
+msgid "Volume8.LocationName"
+msgstr "Огромный бассейн лавы (Ракетная установка)"
+
+msgid "ZoneInfo25.LocationName"
+msgstr "Палуба 16 (Запретная зона)"
+
+msgid "ZoneInfo30.LocationName"
+msgstr "Оранжевая изогнутая секция"
+
+msgid "ZoneInfo32.LocationName"
+msgstr "Синяя комната (Ракетная установка)"
+
+msgid "ZoneInfo37.LocationName"
+msgstr "Верхний коридор"
+
+msgid "ZoneInfo40.LocationName"
+msgstr "Верхний маленький бассейн лавы (Громобой)"
+
+msgid "ZoneInfo41.LocationName"
+msgstr "Под вентилятором у лифта"
+
+msgid "ZoneInfo43.LocationName"
+msgstr "Запрещённый проход к палубе 16"
+
+msgid "ZoneInfo45.LocationName"
+msgstr "Выход на пересечение П17/П16"
+
+msgid "ZoneInfo47.LocationName"
+msgstr "Палуба 16 (Запретная зона)"
+
+msgid "ZoneInfo48.LocationName"
+msgstr "Палуба 16 (Запретная зона)"
+
+msgid "ZoneInfo49.LocationName"
+msgstr "Палуба 16 (Запретная зона)"
+
+msgid "ZoneInfo50.LocationName"
+msgstr "Пересечение П17/П16 (Биовинтовка)"
+
+msgid "ZoneInfo51.LocationName"
+msgstr "Палуба 16 (Запретная зона)"
+
+msgid "ZoneInfo52.LocationName"
+msgstr "Палуба 16 (Запретная зона)"
+
+msgid "ZoneInfo53.LocationName"
+msgstr "У лифтов - Восточный верхний уровень"
+
+msgid "ZoneInfo54.LocationName"
+msgstr "Верхний коридор (Осколочная пушка)"
+
+msgid "ZoneInfo55.LocationName"
+msgstr "Верхний коридор Т-образной секции"
+
+msgid "ZoneInfo56.LocationName"
+msgstr "Основной проход в верхний коридор"
+
+msgid "ZoneInfo57.LocationName"
+msgstr "Лифты - Верхний уровень"
+
+msgid "ZoneInfo58.LocationName"
+msgstr "Над лифтами (Искупитель)"
+
+msgid "ZoneInfo59.LocationName"
+msgstr "Лифты - Нижний уровень (Шоковая винтовка)"
+
+msgid "ZoneInfo60.LocationName"
+msgstr "Лифты - Нижний уровень (Шоковая винтовка)"
+
+msgid "ZoneInfo61.LocationName"
+msgstr "Красный лифтовый коридор - Восток"
+
+msgid "ZoneInfo62.LocationName"
+msgstr "Красный лифтовый коридор - Запад"
+
+msgid "ZoneInfo63.LocationName"
+msgstr "Огромный бассейн лавы"
+
+msgid "ZoneInfo69.LocationName"
+msgstr "Огромный бассейн лавы (Суперщит)"
+
+msgid "ZoneInfo70.LocationName"
+msgstr "Главный зал - Восточный уступ (Биовинтовка)"
+
+msgid "ZoneInfo71.LocationName"
+msgstr "Главный зал - Центр"
+
+msgid "ZoneInfo73.LocationName"
+msgstr "Главный зал - Нижний Северный уступ (Шоковая винтовка)"
+
+msgid "ZoneInfo74.LocationName"
+msgstr "Главный зал - Снайперская позиция (Громобой)"
+
+msgid "ZoneInfo76.LocationName"
+msgstr "Высокий Северный коридор (2 аптечки)"
+
+msgid "ZoneInfo77.LocationName"
+msgstr "Нижний маленький бассейн лавы (Осколочная пушка)"
+
+msgid "ZoneInfo78.LocationName"
+msgstr "Оранжевая прямая секция"

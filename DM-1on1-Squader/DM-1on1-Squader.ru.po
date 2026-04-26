@@ -1,0 +1,51 @@
+msgid ""
+msgstr ""
+"Language: ru\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain\n"
+"Content-Transfer-Encoding: 8bit; charset=UTF-8\n"
+
+msgid "LevelInfo0.Title"
+msgstr "Squader"
+
+msgid "LevelSummary.Title"
+msgstr "Squader"
+
+msgid "LevelSummary.Description"
+msgstr "Когда-то часть секретного военного комплекса, сегодня это холодное сооружение принимает первоклассные дуэли Турнира. Напряжение растёт... как ты справишься под светом прожекторов?"
+
+msgid "ZoneInfo0.LocationName"
+msgstr "Зона Суперщита"
+
+msgid "ZoneInfo10.LocationName"
+msgstr "Залы с Двойным уроном"
+
+msgid "ZoneInfo11.LocationName"
+msgstr "Залы с Двойным уроном"
+
+msgid "ZoneInfo12.LocationName"
+msgstr "Зона Суперщита"
+
+msgid "ZoneInfo2.LocationName"
+msgstr "Лифт с Миниганом"
+
+msgid "ZoneInfo3.LocationName"
+msgstr "Зал с Осколочной пушкой"
+
+msgid "ZoneInfo4.LocationName"
+msgstr "Зал с Осколочной пушкой"
+
+msgid "ZoneInfo5.LocationName"
+msgstr "Удвоенное здоровье"
+
+msgid "ZoneInfo6.LocationName"
+msgstr "Уголок Биовинтовки"
+
+msgid "ZoneInfo7.LocationName"
+msgstr "Зона с открытым горизонтом"
+
+msgid "ZoneInfo8.LocationName"
+msgstr "Зона с открытым горизонтом"
+
+msgid "ZoneInfo9.LocationName"
+msgstr "Залы с Двойным уроном"

@@ -1,0 +1,378 @@
+msgid ""
+msgstr ""
+"Language: en\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain\n"
+"Content-Transfer-Encoding: 8bit; charset=UTF-8\n"
+
+msgid "DestroyableObjective1.ObjectiveName"
+msgstr "Secondary Dam Controls"
+
+msgid "DestroyableObjective1.DestructionMessage"
+msgstr "Secondary Dam Shutdown"
+
+msgid "DestroyableObjective1.ObjectiveDescription"
+msgstr "Destroy the dam controls"
+
+msgid "DestroyableObjective1.Objective_Info_Attacker"
+msgstr "Shutdown Secondary Dam"
+
+msgid "DestroyableObjective1.Objective_Info_Defender"
+msgstr "Defend Secondary Dam"
+
+msgid "DestroyableObjective5.ObjectiveName"
+msgstr "Primary Dam Controls"
+
+msgid "DestroyableObjective5.DestructionMessage"
+msgstr "Primary Dam Shutdown"
+
+msgid "DestroyableObjective5.ObjectiveDescription"
+msgstr "Destroy the dam controls"
+
+msgid "DestroyableObjective5.Objective_Info_Attacker"
+msgstr "Shutdown Primary Dam"
+
+msgid "DestroyableObjective5.Objective_Info_Defender"
+msgstr "Defend Primary Dam"
+
+msgid "DestroyableObjective_SM1.ObjectiveName"
+msgstr "Depot Door"
+
+msgid "DestroyableObjective_SM1.DestructionMessage"
+msgstr "Depot Door Destroyed"
+
+msgid "DestroyableObjective_SM1.ObjectiveDescription"
+msgstr "Destroy the depot doors blocking your path  "
+
+msgid "DestroyableObjective_SM1.Objective_Info_Attacker"
+msgstr "Destroy the Depot Door"
+
+msgid "DestroyableObjective_SM1.Objective_Info_Defender"
+msgstr "Defend the Depot Door"
+
+msgid "DestroyableObjective_SM2.ObjectiveName"
+msgstr "Blast Door"
+
+msgid "DestroyableObjective_SM2.DestructionMessage"
+msgstr "Blast Door Breached!"
+
+msgid "DestroyableObjective_SM2.ObjectiveDescription"
+msgstr "Destroy blast door blocking the base exit"
+
+msgid "DestroyableObjective_SM2.Objective_Info_Attacker"
+msgstr "Destroy the Blast Door"
+
+msgid "DestroyableObjective_SM2.Objective_Info_Defender"
+msgstr "Defend the Blast Door"
+
+msgid "DestroyableObjective_SM3.ObjectiveName"
+msgstr "Access Tunnel Doors"
+
+msgid "DestroyableObjective_SM3.DestructionMessage"
+msgstr "Access Tunnel Doors Destroyed"
+
+msgid "DestroyableObjective_SM3.ObjectiveDescription"
+msgstr "Use the ion tank to destroy the power station access doors"
+
+msgid "DestroyableObjective_SM3.Objective_Info_Attacker"
+msgstr "Destroy Access Doors"
+
+msgid "DestroyableObjective_SM3.Objective_Info_Defender"
+msgstr "Protect Access Doors"
+
+msgid "HoldObjective0.ObjectiveName"
+msgstr "Ion Core Switch"
+
+msgid "HoldObjective0.DestructionMessage"
+msgstr "Ion Core Switch Activated"
+
+msgid "HoldObjective0.ObjectiveDescription"
+msgstr "Pull the core levers to activate the ion core"
+
+msgid "HoldObjective0.Objective_Info_Attacker"
+msgstr "Activate the Ion Core"
+
+msgid "HoldObjective0.Objective_Info_Defender"
+msgstr "Defend the Ion Core"
+
+msgid "HoldObjective2.ObjectiveName"
+msgstr "Security Gate Controls"
+
+msgid "HoldObjective2.DestructionMessage"
+msgstr "Security Gate Open"
+
+msgid "HoldObjective2.ObjectiveDescription"
+msgstr "Pull the power lever to open the security gate"
+
+msgid "HoldObjective2.Objective_Info_Attacker"
+msgstr "Open Security Gate"
+
+msgid "HoldObjective2.Objective_Info_Defender"
+msgstr "Defend Power Station"
+
+msgid "HoldObjective4.ObjectiveName"
+msgstr "Bridge Controls"
+
+msgid "HoldObjective4.DestructionMessage"
+msgstr "Bridge Raised"
+
+msgid "HoldObjective4.ObjectiveDescription"
+msgstr "Use the control box to raise the bridge"
+
+msgid "HoldObjective4.Objective_Info_Attacker"
+msgstr "Activate the Ion Core"
+
+msgid "HoldObjective4.Objective_Info_Defender"
+msgstr "Defend the Ion Core"
+
+msgid "HoldObjective5.ObjectiveName"
+msgstr "Ion Core Switch"
+
+msgid "HoldObjective5.DestructionMessage"
+msgstr "Ion Core Switch Activated"
+
+msgid "HoldObjective5.ObjectiveDescription"
+msgstr "Pull the core levers to activate the ion core"
+
+msgid "HoldObjective5.Objective_Info_Attacker"
+msgstr "Activate the Ion Core"
+
+msgid "HoldObjective5.Objective_Info_Defender"
+msgstr "Defend the Ion Core"
+
+msgid "LevelInfo0.Title"
+msgstr "Glacier"
+
+msgid "LevelSummary.Title"
+msgstr "Glacier"
+
+msgid "LevelSummary.Description"
+msgstr "In one of the most daring acts of the mostly covert Corporation Wars, Izanagi Corporation's research facility on Lamdon 3 was raided and destroyed by a strike force from the Axon Research Corporation, despite the protection offered by the elite NEG ThunderCrash force.  This scenario recreates that mission.  Axon was able to not only destroy the facility, but also retrieve the advanced plasma ion tank under development there.  You must infiltrate the facility, steal the plasma ion tank, and destroy the entire facility."
+
+msgid "ProximityObjective0.ObjectiveName"
+msgstr "Infiltrate Base"
+
+msgid "ProximityObjective0.DestructionMessage"
+msgstr "Base Infiltrated"
+
+msgid "ProximityObjective0.ObjectiveDescription"
+msgstr "Pass through the base doors to infiltrate the base "
+
+msgid "ProximityObjective0.Objective_Info_Attacker"
+msgstr "Infiltrate the Base"
+
+msgid "ProximityObjective0.Objective_Info_Defender"
+msgstr "Defend the Base"
+
+msgid "ProximityObjective1.ObjectiveName"
+msgstr "Infiltrate Base"
+
+msgid "ProximityObjective1.DestructionMessage"
+msgstr "Base Infiltrated"
+
+msgid "ProximityObjective1.ObjectiveDescription"
+msgstr "Pass through the base doors to infiltrate the base "
+
+msgid "ProximityObjective1.Objective_Info_Attacker"
+msgstr "Infiltrate the Base"
+
+msgid "ProximityObjective1.Objective_Info_Defender"
+msgstr "Defend the Base"
+
+msgid "ProximityObjective9.ObjectiveName"
+msgstr "Base Exit"
+
+msgid "ProximityObjective9.DestructionMessage"
+msgstr "The Tank has Escaped"
+
+msgid "ProximityObjective9.ObjectiveDescription"
+msgstr "Drive the tank out of the base"
+
+msgid "ProximityObjective9.Objective_Info_Attacker"
+msgstr "Escape the Base"
+
+msgid "ProximityObjective9.Objective_Info_Defender"
+msgstr "Stop the Tank From Escaping"
+
+msgid "SceneSubtitles0.SubTitles<0>"
+msgstr "In one of the most daring acts of the mostly covert Corporation Wars, Izanagi Corporation's research facility on Lamdon 3 was raided and destroyed"
+
+msgid "SceneSubtitles0.SubTitles<1>"
+msgstr "by a strike force from the Axon Research Corporation, despite the protection offered by the elite NEG ThunderCrash force."
+
+msgid "SceneSubtitles0.SubTitles<2>"
+msgstr "This scenario re-creates that mission.  Axon was able to not only destroy the facility, but also retrieve the advanced plasma ion tank under development there."
+
+msgid "SceneSubtitles0.SubTitles<3>"
+msgstr "You must infiltrate the facility, steal the Ion Plasma Tank, and destroy the entire facility."
+
+msgid "SceneSubtitles0.SubTitles<4>"
+msgstr "To infiltrate the base you must first cross the frozen lake. Note that the controls to the base access bridge are located within close proximity to the base entrance."
+
+msgid "SceneSubtitles0.SubTitles<5>"
+msgstr "Raising the bridge will considerably shorten the distance for your teammates to enter the base."
+
+msgid "SceneSubtitles0.SubTitles<6>"
+msgstr "Once inside the base you set the ion core to overload, by operating these two switches. "
+
+msgid "SceneSubtitles0.SubTitles<7>"
+msgstr "This will trigger the base's first emergency protocols, opening all exits and allowing you to steal the Ion Tank."
+
+msgid "SceneSubtitles0.SubTitles<8>"
+msgstr "Once you have obtained the tank, continue up the access tunnel toward the power station. The power station feeds power directly from the two hydroelectric dams to the ion core."
+
+msgid "SceneSubtitles0.SubTitles<9>"
+msgstr "To gain access to the dams the security gate must be opened. The controls for the security gate are located within the power station."
+
+msgid "SceneSubtitles0.SubTitles<10>"
+msgstr "The flood valves in the two hydroelectric dams must be opened."
+
+msgid "SceneSubtitles0.SubTitles<11>"
+msgstr "This will cause a power surge big enough to generate a chain reaction within the ion core."
+
+msgid "SceneSubtitles0.SubTitles<12>"
+msgstr "Once the floodgates are open the second emergency protocol will initialize opening all base exits."
+
+msgid "SceneSubtitles0.SubTitles<13>"
+msgstr "With the floodgates open, one objective remains. The only way to escape the base is through the outer wall."
+
+msgid "SceneSubtitles0.SubTitles<14>"
+msgstr "The outer wall has blast doors which are hardened to repel any attack. However they are not entirely invulnerable."
+
+msgid "SceneSubtitles0.SubTitles<15>"
+msgstr "Because of unprecedented power of the ion tank's cannon, several direct shots should be enough to destroy them. When the doors are destroyed drive the tank out to freedom."
+
+msgid "TriggeredObjective2.ObjectiveName"
+msgstr "Ion Tank"
+
+msgid "TriggeredObjective2.DestructionMessage"
+msgstr "Tank Captured"
+
+msgid "TriggeredObjective2.Objective_Info_Attacker"
+msgstr "Capture the Tank"
+
+msgid "TriggeredObjective2.Objective_Info_Defender"
+msgstr "Defend the Tank"
+
+msgid "Volume0.LocationName"
+msgstr "tank hanger exit"
+
+msgid "Volume1.LocationName"
+msgstr "left base area"
+
+msgid "Volume10.LocationName"
+msgstr "right base area"
+
+msgid "Volume11.LocationName"
+msgstr "ion core"
+
+msgid "Volume12.LocationName"
+msgstr "power station interior"
+
+msgid "Volume13.LocationName"
+msgstr "secondary dam interior"
+
+msgid "Volume14.LocationName"
+msgstr "secondary dam interior"
+
+msgid "Volume15.LocationName"
+msgstr "primary dam interior"
+
+msgid "Volume16.LocationName"
+msgstr "primary dam interior"
+
+msgid "Volume2.LocationName"
+msgstr "secondary dam wall"
+
+msgid "Volume3.LocationName"
+msgstr "left base area"
+
+msgid "Volume4.LocationName"
+msgstr "rightbase area"
+
+msgid "Volume6.LocationName"
+msgstr "primary dam wall"
+
+msgid "Volume7.LocationName"
+msgstr "base exit"
+
+msgid "Volume8.LocationName"
+msgstr "base entrance"
+
+msgid "Volume9.LocationName"
+msgstr "bridge"
+
+msgid "ZoneInfo0.LocationName"
+msgstr "outside"
+
+msgid "ZoneInfo1.LocationName"
+msgstr "storage area"
+
+msgid "ZoneInfo10.LocationName"
+msgstr "left tower entrance"
+
+msgid "ZoneInfo11.LocationName"
+msgstr "left tower corridor"
+
+msgid "ZoneInfo12.LocationName"
+msgstr "Tank Hangar"
+
+msgid "ZoneInfo13.LocationName"
+msgstr "base entrance tunnel"
+
+msgid "ZoneInfo14.LocationName"
+msgstr "Tank Hanger "
+
+msgid "ZoneInfo15.LocationName"
+msgstr "ion core"
+
+msgid "ZoneInfo16.LocationName"
+msgstr "access tunnel"
+
+msgid "ZoneInfo17.LocationName"
+msgstr "power station control room"
+
+msgid "ZoneInfo18.LocationName"
+msgstr "base exit control room"
+
+msgid "ZoneInfo19.LocationName"
+msgstr "power station corridor "
+
+msgid "ZoneInfo2.LocationName"
+msgstr "right tower entrance"
+
+msgid "ZoneInfo20.LocationName"
+msgstr "lower power station "
+
+msgid "ZoneInfo21.LocationName"
+msgstr "depot"
+
+msgid "ZoneInfo22.LocationName"
+msgstr "secondary dam control room"
+
+msgid "ZoneInfo23.LocationName"
+msgstr "primary dam control room"
+
+msgid "ZoneInfo24.LocationName"
+msgstr "primary dam observation room"
+
+msgid "ZoneInfo25.LocationName"
+msgstr "ion core"
+
+msgid "ZoneInfo26.LocationName"
+msgstr "secondary dam observation room"
+
+msgid "ZoneInfo27.LocationName"
+msgstr "base exit control room"
+
+msgid "ZoneInfo3.LocationName"
+msgstr "ion core"
+
+msgid "ZoneInfo4.LocationName"
+msgstr "left tower corridor"
+
+msgid "ZoneInfo5.LocationName"
+msgstr "upper power station"
+
+msgid "ZoneInfo8.LocationName"
+msgstr "right tower corridor"

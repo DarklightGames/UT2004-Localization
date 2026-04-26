@@ -1,0 +1,66 @@
+msgid ""
+msgstr ""
+"Language: he\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain\n"
+"Content-Transfer-Encoding: 8bit; charset=UTF-8\n"
+
+msgid "LevelInfo0.Title"
+msgstr "Atlantis"
+
+msgid "LevelSummary.Title"
+msgstr "Atlantis"
+
+msgid "LevelSummary.Description"
+msgstr ".עבצא וביטרי אל וליפא םירחתמהש ךכל םיגאוד םיירותסמ םייטנלטא תוחוכ ,םיל תחתמ תוגיל 000,20 ןכוש אוהש ףא .רינרוטה רובע םוחתל ץוחמ אוהש רמוא חרכהב אל הז לבא ,סונייקואה לש רתויב םילפאה םיקמעמה לא עקש ילוא הזה יגולותימהו רידאה ןילופורטמה"
+
+msgid "Volume0.LocationName"
+msgstr "B הטילשה תדוקנ"
+
+msgid "Volume1.LocationName"
+msgstr "A הטילשה תדוקנ"
+
+msgid "ZoneInfo0.LocationName"
+msgstr "Flak Cannon-ה רוזא"
+
+msgid "ZoneInfo1.LocationName"
+msgstr "Rocket Launcher-ה רוזא"
+
+msgid "ZoneInfo10.LocationName"
+msgstr "Rocket Launcher-ה רוזא"
+
+msgid "ZoneInfo11.LocationName"
+msgstr "Rocket Launcher-ה רוזא"
+
+msgid "ZoneInfo12.LocationName"
+msgstr "Rocket Launcher-ה רוזא"
+
+msgid "ZoneInfo2.LocationName"
+msgstr "Rocket Launcher-ה רוזא"
+
+msgid "ZoneInfo3.LocationName"
+msgstr "Flak Cannon-ה רוזא"
+
+msgid "ZoneInfo4.LocationName"
+msgstr "Flak Cannon-ה רוזא"
+
+msgid "ZoneInfo5.LocationName"
+msgstr "תיזכרמה הכשלה"
+
+msgid "ZoneInfo6.LocationName"
+msgstr "Flak Cannon-ה רוזא"
+
+msgid "ZoneInfo7.LocationName"
+msgstr "Rocket Launcher-ה רוזא"
+
+msgid "ZoneInfo8.LocationName"
+msgstr "Flak Cannon-ה רוזא"
+
+msgid "ZoneInfo9.LocationName"
+msgstr "Rocket Launcher-ה רוזא"
+
+msgid "xDomPointA0.ObjectiveName"
+msgstr "A הטילש תדוקנ"
+
+msgid "xDomPointB1.ObjectiveName"
+msgstr "B הטילש תדוקנ"

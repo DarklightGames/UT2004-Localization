@@ -1,0 +1,48 @@
+msgid ""
+msgstr ""
+"Language: es\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain\n"
+"Content-Transfer-Encoding: 8bit; charset=UTF-8\n"
+
+msgid "LevelInfo0.Title"
+msgstr "Campos de Batalla Pistola"
+
+msgid "LevelSummary.Title"
+msgstr "Campos de Batalla Pistola"
+
+msgid "LevelSummary.Description"
+msgstr "Este complejo gemelo de hormigón y metal combina la belleza de la naturaleza con las duras líneas de la arquitectura industrial para crear un campo de batalla feroz. ¿Dónde está mi Pistola?"
+
+msgid "ZoneInfo0.LocationName"
+msgstr "Exteriores"
+
+msgid "ZoneInfo1.LocationName"
+msgstr "Sala de Bandera Azul"
+
+msgid "ZoneInfo11.LocationName"
+msgstr "Sala de Bandera Roja"
+
+msgid "ZoneInfo12.LocationName"
+msgstr "Interiores Base Roja A"
+
+msgid "ZoneInfo13.LocationName"
+msgstr "Interiores Base Roja B"
+
+msgid "ZoneInfo14.LocationName"
+msgstr "Vestíbulo Antiaéreo Base Roja"
+
+msgid "ZoneInfo15.LocationName"
+msgstr "Vestíbulo Base Roja A"
+
+msgid "ZoneInfo2.LocationName"
+msgstr "Interiores Base Azul A"
+
+msgid "ZoneInfo3.LocationName"
+msgstr "Interiores Base Azul B"
+
+msgid "ZoneInfo4.LocationName"
+msgstr "Vestíbulo Antiaéreo Base Azul"
+
+msgid "ZoneInfo5.LocationName"
+msgstr "Vestíbulo Base Azul A"

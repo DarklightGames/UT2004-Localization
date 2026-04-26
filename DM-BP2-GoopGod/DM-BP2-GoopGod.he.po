@@ -1,0 +1,15 @@
+msgid ""
+msgstr ""
+"Language: he\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain\n"
+"Content-Transfer-Encoding: 8bit; charset=UTF-8\n"
+
+msgid "LevelInfo0.Title"
+msgstr "The Goopgod Cult Refugium"
+
+msgid "LevelSummary.Title"
+msgstr "The Goopgod Cult Refugium"
+
+msgid "LevelSummary.Description"
+msgstr ".לוכהו תופוג — רינרוט תריזל בסוה ונממ רתונש המו ,הרכנ רוזאה .שומיש ינב Tarydium יצברמ רחא שופיחב תיתרגש תינייוול הקירסב הלגתה שדקמהו ,ךכ לכ לזמ ירב ויה אל רבכ םה ,תאז תמועל ,Liandri לומ .םיזזובה Skaarj-ה ירדעמ הזה שודקה הרובקה רתא תא ריתסהל Nali יריזנ וחילצה םינש ךשמב"

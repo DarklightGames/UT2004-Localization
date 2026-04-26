@@ -1,0 +1,303 @@
+msgid ""
+msgstr ""
+"Language: es\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain\n"
+"Content-Transfer-Encoding: 8bit; charset=UTF-8\n"
+
+msgid "DecoText.Default"
+msgstr "Sin datos."
+
+msgid "DecoText.AlienFemaleAA"
+msgstr "Nombre: Mokara|Edad:   20|Raza:   Gen Mo´Kai||Datos:|Hermana de Damarus y segunda en la descendencia al cetro de Mobeth, Mokara cree que su hermana no es merecedora del título que quiere usurpar mostrándose la mejor en batalla. Calmada y reservada, observa atentamente a los enemigos para descubrir las debilidades ocultas.||"
+
+msgid "DecoText.AlienFemaleAB"
+msgstr "Nombre: Makreth|Edad:   24|Raza:   Gen Mo´Kai||Datos:|Una doncella guerrera del clan Hueso Amarillo, Makreth lleva con orgullo la máscara de la muerte heredada durante generaciones en su familia. Sus colmillos y mirada cortante han hecho que más de un oponente se paralice temiendo por su vida.||"
+
+msgid "DecoText.AlienFemaleBA"
+msgstr "Nombre: Faraleth|Edad:   28|Raza:   Gen Mo´Kai||Datos:|Cuando la plaga humana conocida como Azote Carmesí aniquiló su tribu, la curandera Faraleth enloqueció de pena, atormentada por su propia impotencia para combatir la enfermedad. Ahora cada muerte que sufre en los torneos es un pequeño paso hacia la redención.||"
+
+msgid "DecoText.AlienFemaleBB"
+msgstr "Nombre: Nebri|Edad:   26|Raza:   Gen Mo´Kai||Datos:|Su cara está desfigurada por el veneno de un depredador Arbóreo. Nebri se inscribió en los torneos en lugar de enfrentarse al rechazo de los que una vez fueran sus pretendientes. Poco sabe su compatriota Damarus que sus sentimientos por él son considerablemente poco hostiles.||"
+
+msgid "DecoText.AlienMaleAA"
+msgstr "Nombre: Damarus|Edad:   23|Raza:   Gen Mo´Kai||Datos:|El hijo de Mobeth, líder de la tribu Gik Ma, Damarus se ha forjado un nombre por sus méritos en las arenas. Como voluntario disfruta de muchos placeres físicos, pero aquellos que piensan que su estilo de vida hedonista le ha emblandecido no le han visto en el lado equivocado de un Bio Rifle.||"
+
+msgid "DecoText.AlienMaleAB"
+msgstr "Nombre: Komek|Edad:   27|Raza:   Gen Mo'Kai||Datos:|Como Makreth, Komek prefiere llevar la máscara mortuoria de su familia al combate. Esto le ha hecho acreedor del desprecio de Motig, que prefiere instigar miedo en sus enemigos con exhibiciones de habilidad en lugar de con llamativos adornos faciales.||"
+
+msgid "DecoText.AlienMaleBA"
+msgstr "Nombre: Motig|Edad:   19|Raza:   Gen Mo'Kai||Datos:|Motig es el más jóven de los participantes Gen Mo'Kai, además del más entusiasta y extrovertido de los reclutas. Maneja al público como un instrumento bien afinado, usando estilo y refinamiento para impresionar mientras pisotea a sus enemigos. Subestimar sus habilidades en combate puede ser el último error que cometas.||"
+
+msgid "DecoText.AlienMaleBB"
+msgstr "Nombre: Selig|Edad:   25|Raza:   Gen Mo'Kai||Datos:|A diferencia de su ostentoso amigo Motig, Selig es mucho más reservado. Entre competiciones, le gusta explorar los mundos que visita y documentar los interesantes hallazgos que realiza, o enzarzarse en un letal juego de gato y ratón con cualquiera que se cruce con él.||"
+
+msgid "DecoText.BotAA"
+msgstr "Nombre: Thorax|Edad:   N/A|Raza:   Forma de vida|        artificial||Datos:|Implacable en competición y poseedor de una inmortalidad digital que ni los orgánicos son capaces de entender, Thorax tiene una sola meta: la victoria.||"
+
+msgid "DecoText.BotAB"
+msgstr "Nombre: Mandible|Edad:   N/A|Raza:   Forma de vida|        artificial||Datos:|El programador de Mandible pensó que sería interesante que su creación contemplara el significado de la vida. Tres días y 76 cuerpos más tarde el autómata seguía sin una respuesta, pero ha obtenido un extenso conocimiento de la fisiología humana.||"
+
+msgid "DecoText.BotBA"
+msgstr "Nombre: Widowmaker|Edad:   N/A|Raza:   Forma de vida|        artificial||Datos:|Widowmaker es uno de los pocos drones de batalla que es por completo inorgánico. Detección de amenazas avanzada y lógica evasiva incorporada hacen de este ser una fuerza a tener en cuenta.||"
+
+msgid "DecoText.BotBB"
+msgstr "Nombre: Syzygy|Edad:   N/A|Raza:   Forma de vida|        artificial||Datos:|Syzygy lleva el término \"tecnología de punta\" a un nuevo nivel.||"
+
+msgid "DecoText.BotCA"
+msgstr "Nombre: Cobalt|Edad:   N/A|Raza:   Forma de vida|        artificial||Datos:|Todos los soldados se entrenan para el combate usando drones para mejorar su puntería. Pero ¿y si el drone es más listo, más fuerte y tú eres el blanco?||"
+
+msgid "DecoText.BotCB"
+msgstr "Nombre: Rapier|Edad:   N/A|Raza:   Forma de vida|        artificial||Datos:|Corta, trocea, destripa y decapita, ve en la oscuridad y puede rastrear tu ADN. ¡Como una chica que espera en una noche de baile!||"
+
+msgid "DecoText.BotDA"
+msgstr "Nombre: Corrosion|Edad:   N/A|Raza:   Forma de vida|        artificial||Datos:|Debajo del frío metal externo, arde un alma tan brillante como una estrella moribunda. La esencia de un ser que quiere gobernar la galaxia al lado del Emperador. Cuando sus sueños fueron arrebatados tan fácilmente como su carne moribunda, Corrosion ahora sólo existe para buscar la venganza.||"
+
+msgid "DecoText.BotDB"
+msgstr "Nombre: Renegade|Edad:   N/A|Raza:   Forma de vida|        artificial||Datos:|No se otorgará misericordia por este drone ya que el dispositivo se quitó de la última actualización del sistema.||"
+
+msgid "DecoText.EgyptFemaleAA"
+msgstr "Nombre: Diva|Edad:   18|Raza:   Humana||Datos:|Conocida por sus encantos y carisma fuera del suelo del Torneo, Diva aprovecha su reputación siendo extremadamente perversa en su búsqueda de la victoria. Obtiene mucha diversión al mandar notas de amistad a sus oponentes antes de un partido.||"
+
+msgid "DecoText.EgyptFemaleAB"
+msgstr "Nombre: Memphis|Edad:   21|Raza:   Humana||Datos:|Fue una hija preciosa de la aristocracia que ha acabado aburrida de su vida mimada y ha acabado en la arena. Memphis se ha convertido en una guerrera endurecida adicta a la adrenalina del combate y la supervivencia.||"
+
+msgid "DecoText.EgyptFemaleBA"
+msgstr "Nombre: Asp|Edad:   25|Raza:   Humana||Datos:|Bella y mortal, Asp es tan rápida al atacar como su apodo y más aún para asegurarse de que sus victimas no se recuperan de su mordedura.||"
+
+msgid "DecoText.EgyptFemaleBB"
+msgstr "Nombre: Cleopatra|Edad:   25|Raza:   Humana|Datos:|Cleopatra y Asp tienen algo en común, puede que tengas razón. Pero no es algo que quieras descubrir desarmado.||"
+
+msgid "DecoText.EgyptMaleAA"
+msgstr "Nombre:  Scarab|Edad:   24|Raza:   Humana||Datos:|Teniente de la Legión del Desierto y veterano de tres guerras tribales, Scarab es un estratega frío y calculador que prefiere atraer a sus enemigos al descubierto, donde puede matarlos a placer.||"
+
+msgid "DecoText.EgyptMaleAB"
+msgstr "Nombre: Horus|Edad:   28|Raza:   Humana||Datos:|Tres generaciones de combate en la arena han hecho de la estirpe de Horus una fuerza a tener en cuenta y bastante popular entre la muchedumbre. Se alegra de comunicar a las damas que está disponible para sesiones privadas de autógrafos después del partido de esta noche.||"
+
+msgid "DecoText.EgyptMaleBA"
+msgstr "Nombre: Roc|Edad:   27|Raza:   Humana||Datos:|Antiguo oficial de los Guardianes del templo, Roc descubrió que su posición daba pocas recompensas. La falta acusada de incidencias criminales en la ciudad era una carrera muy fácil. Fueron las palabras alentadoras de un reclutador imperial las que le convencieron al final de que dejara su mundo y se aventurara a la galaxia.||"
+
+msgid "DecoText.EgyptMaleBB"
+msgstr "Nombre: Hyena|Edad:   27|Raza:   Humana||Datos:|Para los guerreros del Yermo del Norte, mostrar emociones es un signo de debilidad. Hyena no ha derramado una lágrima en su vida; cada gota de agua siendo más preciosa que su sangre. Nacido para batallar en la arena del desierto, ahora lucha para volver allí.||"
+
+msgid "DecoText.JuggFemaleAA"
+msgstr "Nombre: Rylisa|Edad:   32|Raza:   Homo Sapiens|        (Mejora Genética)||Datos:|Antigua Líder de la Unión de Mineros Local Nº 732G, Rylisa vio el soborno que le ofreció un oficial imperial como si fuera un insulto, así que le cortó las manos y usó chips de ID subdermales para acceder a sus cuentas, lo que la llevó a las Minas de Hielo Allerianas.||"
+
+msgid "DecoText.JuggFemaleAB"
+msgstr "Nombre: Reinha|Edad:   29|Raza:   Homo Sapiens|        (Mejora Genética)||Datos:|Después de que su marido muriera en un accidente de minería, Reinha no tenía nada por lo que vivir, adoptó el sobrenombre que su esposo la dio en portugués y se preparó para conocer el significado de la muerte.||"
+
+msgid "DecoText.JuggFemaleBA"
+msgstr "Nombre: Ambrosia|Edad:   26|Raza:   Homo Sapiens|        (Mejora Genética)||Datos:|Levantadora de pesas mejorada genéticamente que estranguló a un juez en un ataque de rabia inducida por la adrenalina, Ambrosía se ha resignado a la vida en los torneos.||"
+
+msgid "DecoText.JuggFemaleBB"
+msgstr "Nombre: Siren|Edad:   27|Raza:   Homo Sapiens|        (Mejora Genética)||Datos:|No sólo es víctima de fuertes azotes; tiene ADN de árbol unido directamente a sus genes. No hay nada bonito en Sirena y ella es la primera en admitirlo. Pero si se lo mencionas pateará tu culo.||"
+
+msgid "DecoText.JuggMaleAA"
+msgstr "Nombre: Gorge|Edad:   34|Raza:   Homo Sapiens|        (Mejora Genética)||Datos:|Se debe ser un tipo de persona especial para sobrevivir en el duro entorno de la Colonia penal Alleriana. ||Se necesita otro tipo de persona para que disfrute con ello.||Gorge es más que un superviviente, es un depredador al que le encanta el sufrimiento. Una vez encarcelado, Gorge se sentía en el Torneo como un pez en el agua, mejorando sus habilidades de combate dentro y fuera de la arena. La falta de armas de fuego en las minas de la prisión no afectó a su entrenamiento.||¿Quién necesita una pistola si se tienen manos y dientes?||"
+
+msgid "DecoText.JuggMaleAB"
+msgstr "Nombre: Frostbite|Edad:   37|Raza:   Homo Sapiens|        (Mejora Genética)||Datos:|Puedes sentir su gélida mirada a distancia, como la gangrena extendiéndose bajo tu carne. Te devora, quiere transformar tu sangre por hielo y tu corazón en piedra. Imagina lo que hará cuando te ponga las manos encima.||"
+
+msgid "DecoText.JuggMaleBA"
+msgstr "Nombre: Cannonball|Edad:   28|Raza:   Homo Sapiens|        (Mejora Genética)||Datos:|Si un compresor de basura y un tanque tuvieran descendencia, entonces Cannonball sería el resultado. Grande, desagradable y con una personalidad de un oso pardo rabioso, sólo un suicida compartiría celda con este criminal profesional.||"
+
+msgid "DecoText.JuggMaleBB"
+msgstr "Nombre: Arclite|Edad:   24|Raza:   Homo Sapiens|        (Mejora Genética)||Datos:|A diferencia de sus colegas, Arclite no es ni un criminal ni un asesino por naturaleza. Su presencia en el torneo es fruto de su composición genética. Sin embargo, ten cuidado cuando estés cerca de él; no está contento de estar aquí.||"
+
+msgid "DecoText.MercFemaleAA"
+msgstr "Nombre: Prism|Edad:   26|Raza:   Humana||Datos:|Habiendo crecido en las desvencijadas naves de la VII Flota Mercenaria, Prism es mitad ingeniera y mitad mercenaria. Obtuvo su nombre del dispositivo ocular personal que diseñó mientras inspeccionaba mamparas para descubrir micro-roturas.||"
+
+msgid "DecoText.MercFemaleAB"
+msgstr "Nombre: BlackJack|Edad:   26|Raza:   Humana||Datos:|No dejes que esos bonitos ojos te engañen. Es dura como el acero y se las arregla en la arena mejor que la mayoría de los hombres. Como exploradora de grupos de incursión Mercenarios, se ganó una reputación de confianza y valor cuando aún era una niña. Pero ya nadie es un niño. También dejó eso atrás.||"
+
+msgid "DecoText.MercFemaleBA"
+msgstr "Nombre:  Sapphire|Edad:   27|Raza:   Humana||Datos:|De voz suave, inteligente y atractiva, aunque sumamente brutal en la arena, Sapphire acelera los corazones de muchos combatientes (aunque a menudo por muy distintas y variadas razones).||"
+
+msgid "DecoText.MercFemaleBB"
+msgstr "Nombre: Satin|Edad:   24|Raza:   Humana||Datos:|Fue hace sólo dos años cuando un Dreadnought imperial capturó su nave de clan y mandó a su cargamento humano a los muelles de esclavos de Briggan IV. El esclavista la vio bonita y se la quedó, pero sus cuidados no deseados le proporcionaron una laringe rota y una fugaz visita a la luz al final del tunel. El Supervisor Driak que siempre despreció al esclavista, le cayó bien la chica y la entrenó para los Torneos, y desde entonces ha estado allí.||"
+
+msgid "DecoText.MercFemaleCA"
+msgstr "Nombre: Lauren|Edad:   34|Raza:   Humana||Datos:|Feroz, leal, y técnicamente muy capaz. Su constitución puede que sea delgada, pero tiene unos reflejos increíbles. Nacida en el seno de una familia de mineros de asteriodes, se hizo conocer borrando del mapa a la competencia de su padre antes de dedicarse por completo a los Torneos. ¿Su punto débil? Se rumorea que haría cualquier cosa por defender al amor de su juventud, Brock.||"
+
+msgid "DecoText.MercMaleAA"
+msgstr "Nombre: Wraith|Edad:   27|Raza:   Humana||Datos:|Un participante de los Torneos desde que tenía 19 años, Wraith ha tomado parte en la mayoría de las batallas salvajes luchadas en la arena.|Considerando su largo historial de combate y las lesiones que ha tenido, surge la cuestión de qué puede asustar más: su cuerpo o su mente.||"
+
+msgid "DecoText.MercMaleAB"
+msgstr "Nombre:  Torch|Edad:   28|Raza:   Humana||Datos:|No es muy hablador que digamos, pero cuando necesitas dar órdenes no es bueno tener que hacerte oír por encima de tus propios hombres. Si necesita dejar clara una cuestión, Torch prefiere hacerlo con pura potencia de fuego.||"
+
+msgid "DecoText.MercMaleBA"
+msgstr "Nombre: Romulus|Edad:   26|Raza:   Humana||Datos:|Ayudado por su hermano gemelo, Romulus ha demostrado que con un buen equipo detrás, un buen líder puede llegar a cualquier lugar. Así que no importa si su hermano se siente algo envidioso y a veces se disparen el uno al otro. Para eso están los tanques de clonación ¿no?||"
+
+msgid "DecoText.MercMaleBB"
+msgstr "Nombre: Remus|Edad:   26|Raza:   Humana||Datos:|Ser gemelo en los Torneos no está del todo mal, siempre que estés en el mismo lado. Si crees que es duro enfrentarte con tu hermano en la arena, imagina cuando tienen tu misma cara. Una cosa lo hace más fácil: es un auténtico idiota.||"
+
+msgid "DecoText.MercMaleCA"
+msgstr "Nombre: Brock|Edad:   45|Raza:   Humana||Datos:|Recién salido de la academia interestelar, es descendiente de una rica familia de Marte. Se rumorea que mató a su mentor durante su preparación y que su padre sobornó a las autoridades. Pueden cruzársele los cables, pero la mayoría de las veces sigue las órdenes.||"
+
+msgid "DecoText.MercMaleDA"
+msgstr "Nombre: Malcolm|Edad:   42|Raza:   Humana||Datos:|Datos:|No necesita presentación: el veterano más famoso de los Torneos, conocido en cualquier planeta. Con el orgullo tranquilo típico de los nacidos en la Tierra, y con un fuerte sentido de lealtad, Malcolm es un auténtico superviviente y un líder nato.||"
+
+msgid "DecoText.NightFemaleAA"
+msgstr "Nombre: Domina|Edad:   54|Raza:   Homo Sapiens|        Medusae||Datos:|Una trampa andante que se alimenta de la compasión de sus víctimas; Domina acecha en las esquinas oscuras de mil mundos buscando enemigos del Imperio.|Como todos los miembros de la Fuerza de vigilancia, Domina posee la habilidad única de descubrir la traición cuando nadie la ha cometido.|Algunos dicen que puede oír los pensamientos de culpabilidad, otros que puede encontrar las fibras de rebeldía unidas al ADN.|Sea lo que sea, si las sombras te hablan con voz de niña un día, corre, y no pares de correr mientras te quede aliento en el cuerpo.||"
+
+msgid "DecoText.NightFemaleAB"
+msgstr "Nombre: Subversa|Edad:   38|Raza:   Homo Sapiens|        Medusae||Datos:|Sus ojos carentes de vida son dos órbitas vacías que contemplan el mundo con una mirada sin sentimientos. Un fino rastro de saliva cae de su fuertemente cerrada boca, que nunca limpia. Sólo una cosa proporciona una chispa de vitalidad a su torturada alma: el sufrimiento de los demás.||"
+
+msgid "DecoText.NightFemaleBA"
+msgstr "Nombre:  Lilith|Edad:   19|Raza:   Humana Cibernética||Datos:|Habiendo perdido sus piernas en un ataque a un transporte imperial de suministros médicos, Lilith fue capturada y sentenciada a un borrado de personalidad en el centro penal de Purgatorio. Con su mente y cuerpo reconstruidos desde cero, ahora sirve como cazarrecompensas del Imperio.||"
+
+msgid "DecoText.NightFemaleBB"
+msgstr "Nombre: Fate|Edad:   Desconocida|Raza:   Humana Cibernética||Datos:|De niña sus sueños estaban llenos de diabólicas monstruosidades, pesadillas que deseaban alimentarse del sufrimiento humano. Décadas más tarde sólo quedan las pesadillas; la inocencia de la infancia es un cuento de hadas para débiles.|| "
+
+msgid "DecoText.NightMaleAA"
+msgstr "Nombre:  Brutalis|Edad:   24|Raza:   Homo Sapiens|        Taratis||Datos:|Tan fuerte como feo, Brutalis formaba parte de un experimento para crear un híbrido entre prisioneros humanos y Taratis que fuera una auténtica e inteligente máquina de matar. El proyecto fue abandonado tras obtener un éxito muy superior al que nadie podría haber imaginado.||"
+
+msgid "DecoText.NightMaleAB"
+msgstr "Nombre: Ravage|Edad:   Desconocida|Raza:   Homo Sapiens|        Taratis||Datos:|Si las regulaciones de la Liga permitieran el combate desarmado, la competición sería muy breve con Ravage involucrado, y muy, muy sucia.||"
+
+msgid "DecoText.NightMaleBA"
+msgstr "Nombre: Mr. Crow|Edad:   apróx. 36|Raza:   Homo Sapiens|        Medusae||Datos:|Mr. Crow proporciona estilo y cultura a un deporte tan brutal y decadente como cualquiera de la historia. El hecho de que esté loco de atar y le guste lo extravagante sólo añade encanto a los ojos del público.||"
+
+msgid "DecoText.NightMaleBB"
+msgstr "Nombre: Harlequin|Edad:   34|Raza:   Homo Sapiens|        Medusae||Datos:|¿Alguna vez te has preguntado por qué a los niños les asustan los payasos? Ahora ya lo sabes.||"
+
+msgid "DecoText.Arborea"
+msgstr "ID Planeta:            JX-4230, Arbórea|Tipo de Planeta:       Tropical|Temp. Media:           27º Celsius|Población:             12 millones|Exportación Principal: Algas Comestibles|Importación Principal: Células de Fusión||Datos:|Hogar de los Gen Mo'Kai, Arbórea es un paradisíaco planeta de vastas junglas y selvas tropicales. La raza indígena depende fundamentalmente de tecnología orgánica, pero los antropólogos han obtenido pruebas de peso del uso de otras tecnologías entre la población.||"
+
+msgid "DecoText.Anubis"
+msgstr "ID Planeta:            ME-334, Anubis|Tipo de Planeta:       Luna Desértica|Temp. Media:           42º Celsius|Población:             43 millones|Exportación Principal: Silicio|Importación Principal: Agua||Datos:|Hace casi tres milenios, una colonia de humanos del desierto egipcio fue transplantada a esta remota luna como parte de un experimento alienígena. Mientras el imperio egipcio en la Tierra pasó por su inevitable declive hasta ir a parar a los libros de historia, los colonos de Anubis prosperaron, creando una civilización que combina la arquitectura de sus ancestros con la tecnología moderna.||"
+
+msgid "DecoText.Alleria"
+msgstr "ID Planeta:            JX-237, Alleria|Tipo de Planeta:       Mundo Helado|Temp. Media:           -20º Celsius|Población:             34,716|Exportación Principal: Iridio|Importación Principal: Balas Proteínicas||Datos:|Colonia penal para obreros, Alleria suministra valiosos minerales a media docena de sistemas. Las duras condiciones de vida, y los turnos brutalmente largos aseguran que sólo los criminales más fuertes y peligrosos sobrevivan.||"
+
+msgid "DecoText.Purgatory"
+msgstr "ID Planeta:            MX-2389, Purgatorio|Tipo de Planeta:       Volcánico|Temp. Media:           54º Celsius|Población:             107,835|Exportación Principal: Compuestos de Azufre|Importación Principal: Estropajos CO2|Datos:|El Centro de Reeducación Imperial de Purgatorio constituye el destino final de los enemigos del Imperio. Se sabe que, al ser sentenciado a reeducación, más de un curtido criminal se ha echado a llorar, o ha implorado clemencia mientras los Supervisores se lo llevaban a rastras. Muchos consideran que estos monstruos reciben lo que se merecen, pero los monstruos que se producen en las incubadoras del centro los volverían locos de miedo.||"
+
+msgid "DecoText.Sanctuary"
+msgstr "ID Planeta:            N/A, Santuario|Tipo de Planeta:       Desconocido|Temp. Media:           Desconocida|Exportación Principal: Desconocida|Importación Principal: Desconocida||Datos:|Hace cierto tiempo que los Inquisidores sospechan que el Grupo de Combate Polaris mantiene comunicaciones con un planeta colonial todavía por identificar. Dicho planeta, que se identifica únicamente con el nombre de Santuario, es un refugio para mercenarios que transgreden la ley imperial. A pesar del uso de informadores e interrogatorios, el paradero de este planeta sigue siendo desconocido.||"
+
+msgid "DecoText.Premaka"
+msgstr "ID Planeta:            VX-739, Premaka|Tipo de Planeta:       Yermo|Temp. Media:           Variaciones Radicales|Población:             0, Sólo Drones|Exportación Principal: Balas Proteínicas|Importación Principal: Desconocida||Datos:|Poblado íntegramente por drones, el planeta Premaka sirve de escala para el refinado y distribución de suplementos proteínicos de puestos de avanzada coloniales. Aunque la razón dada para situar las instalaciones de procesamiento en un entorno tan hostil es retardar el crecimiento de bacterias, hay quien sospecha que podría ser simplemente para impedir que los curiosos descubran lo que realmente hay en la comida.||"
+
+msgid "DecoText.SkaarjAA"
+msgstr "Nombre: Dominator|Edad:   Desconocida|Raza:   Skaarj||Datos:|Brutal y astuto, Dominator ejemplifica el código del guerrero Skaarj.||"
+
+msgid "DecoText.SkaarjAB"
+msgstr "Nombre: Guardian|Edad:   Desconocida|Raza:   Skaarj||Datos:|Guardian desprecia a las especies inferiores y quiere demostrar la superioridad de los Skaarj. En su tiempo libre le gusta cazar Nali y otras razas esclavas.||"
+
+msgid "DecoText.SkaarjBA"
+msgstr "Nombre: Skakruk|Edad:   Desconocida|Raza:   Skaarj||Datos:|Increíblemente fuerte, incluso para un Skaarj, Skakruk atribuye su poder a que devora la médula espinal de sus enemigos.||"
+
+msgid "DecoText.SkaarjBB"
+msgstr "Nombre: Kraagesh|Edad:   Desconocida|Raza:   Skaarj||Datos:|Kraagesh, \"Señor de los Krall\" en el idioma Skaarj, es famoso por su efectivo uso del Krall a la hora de subyugar a otras razas.||"
+
+msgid "DecoText.SkaarjCA"
+msgstr "Nombre: ClanLord|Edad:   Desconocida|Raza:   Skaarj||Datos:|El Líder del Clan Iron Skull es temido y reverenciado entre los Skaarj, debido a su inigualable habilidad en el combate.||"
+
+msgid "DecoText.SkaarjCB"
+msgstr "Nombre: Drekorig|Edad:   Desconocida|Raza:   Skaarj||Datos:|Drekorig lucha en el Torneo por el honor de su clan, el cual cayó en desgracia durante las guerras entre Humanos y Skaarj, cuando la Nave Nodriza Skaarj fue destruida.||"
+
+msgid "DecoText.SkaarjDA"
+msgstr "Nombre: Gaargod|Edad:   Desconocida|Raza:   Skaarj||Datos:|De lo que antes era una familia de buena posición dentro del clan Iron Skull, Gaargod aspira a utilizar su éxito en el torneo como trampolín para machacar a sus enemigos en el mundo natal.||"
+
+msgid "DecoText.SkaarjDB"
+msgstr "Nombre: Gkublok|Edad:   Desconocida|Raza:   Skaarj||Datos:|Gkublok fue apodado \"Muerte Andante\" por los Nali durante su estancia en Na Pali.||"
+
+msgid "DecoText.XanRobotAA"
+msgstr "Nombre: Virus|Edad:   Desconocida|Raza:   Cibernética||Datos:|Una máquina de matar sin remordimientos, Virus se especializa en causar la muerte con el Rifle de Choque.||"
+
+msgid "DecoText.XanRobotAB"
+msgstr "Nombre: Cyclops|Edad:   Desconocida|Raza:   Cibernética||Datos:|Cyclops debe ser mantenido en animación suspendida cuando no hay encuentros, ya que tiene problemas en diferenciar el Torneo de la vida real.||"
+
+msgid "DecoText.XanRobotBA"
+msgstr "Nombre: Axon|Edad:   Desconocida|Raza:   Cibernética||Datos:|Axon fue el primer guerrero de Liandri equipado con el sistema de amplificación y armadura corporal BioMech Mark III, el cual Xan Kriegor hizo legendario.||"
+
+msgid "DecoText.XanRobotBB"
+msgstr "Nombre: Xan Kriegor|Edad:   Desconocida|Raza:   Cibernética||Datos:|Xan Kriegor, antiguo Campeón del Torneo, es casi una figura mítica. Su vuelta, después de varios años de aislamiento, ha sido recibida con gran temor entre los demás competidores del Torneo.||"
+
+msgid "DecoText.XanRobotCA"
+msgstr "Nombre: Cathode|Edad:   Desconocida|Raza:   Cibernética||Datos:|La Corporación Liandri no ha proporcionado datos de este competidor.||"
+
+msgid "DecoText.XanRobotCB"
+msgstr "Nombre: Matrix|Edad:   Desconocida|Raza:   Cibernética||Datos:|La Corporación Liandri no ha proporcionado datos de este competidor.||"
+
+msgid "DecoText.XanRobotDA"
+msgstr "Nombre: Divisor|Edad:   Desconocida|Raza:   Cibernética||Datos:|La Corporación Liandri no ha proporcionado datos de este competidor.||"
+
+msgid "DecoText.XanRobotDB"
+msgstr "Nombre: Enigma|Edad:   Desconocida|Raza:   Cibernética||Datos:|La Corporación Liandri no ha proporcionado datos de este competidor.||"
+
+msgid "DecoText.ThunderCrashAA"
+msgstr "Nombre: Othello|Edad:   34|Raza:   Humana||Datos:|El don para el combate de Othello ya era evidente desde su más tierna juventud; fue entrenado para ser miembro de la fuerza de elite Thunder Crash desde los nueve años.||"
+
+msgid "DecoText.ThunderCrashAB"
+msgstr "Nombre: Jakob|Edad:   31|Raza:   Humana||Datos:|Poco se sabe de los orígenes de Jakob, excepto que creció en mundos mineros fronterizos en el Margen de Centauro.||"
+
+msgid "DecoText.ThunderCrashAC"
+msgstr "Nombre: Taye|Edad:   34|Raza:   Humana||Datos:|Taye es el hermano gemelo de Othello, y su don para el combate era evidente desde su más tierna juventud. Fue entrenado para ser miembro de la fuerza de elite Thunder Crash desde los nueve años.||"
+
+msgid "DecoText.ThunderCrashBA"
+msgstr "Nombre: Azure|Edad:   39|Raza:   Humana||Datos:|Nacida en el seno de una familia muy adinerada, Azure ha sido adiestrada por los mejores luchadores de su época. Ha recibido tratamientos de ingeniería física de los hospitales más prestigiosos, y su habilidad como luchadora ha alcanzado casi la perfección.||"
+
+msgid "DecoText.ThunderCrashBB"
+msgstr "Nombre: Aryss|Edad:   27|Raza:   Humana||Datos:|Aryss, una ex-piloto de aviación de gran talento, se ha ganado su lugar en el equipo Thunder Crash gracias a su destreza y agilidad, las cuales encajan muy bien en los campos de batalla.||"
+
+msgid "DecoText.ThunderCrashCA"
+msgstr "Nombre: Riker|Edad:   31|Raza:   Humana||Datos:|A Riker le gusta matar a sus víctimas con estilo utilizando técnicas innovadoras. Siempre está ideando nuevas formas de cargarse a sus adversarios, y ha recibido varios premios por sus improvisaciones tan creativas.||"
+
+msgid "DecoText.ThunderCrashCB"
+msgstr "Nombre: Picard|Edad:   32|Raza:   Humana||Datos:|La Corporación Izanagi busca a Picard por el robo del diseño de un nuevo y secreto caza espacial. Su estatus como competidor del Torneo le garantiza inmunidad.||"
+
+msgid "DecoText.ThunderCrashDA"
+msgstr "Nombre: Annika|Edad:   28|Raza:   Humana||Datos:|La hermana de Annika murió en un accidente mientras trabajaba en las minas de Vulcana 32, debido a la incompetencia de los directivos de Liandri. Se ha incorporado a Thunder Crash para ayudarles a ganar el Torneo, y poder así vengarse, mediante una demanda colectiva, de la empresa implicada en la muerte de su hermana.||"
+
+msgid "DecoText.ThunderCrashDB"
+msgstr "Nombre: Tamika|Edad:   25|Raza:   Humana||Datos:|La madre de Tamika la abandonó cuando sólo era una niña, y los hombres que la criaron abusaron de ella. Esta horrible experiencia ha endurecido su alma, y el resentimiento le ha convertido en una luchadora cruel con un nivel especial de agresividad para con los competidores del sexo masculino.||"
+
+msgid "DecoText.HellionsAA"
+msgstr "Nombre: Outlaw|Edad:   32|Raza:   Humana||Datos:|Outlaw fue reclutado en los Hellions después de haberse ganado una reputación por su carrera criminal, en la cual mató a casi 300 civiles.||"
+
+msgid "DecoText.HellionsAB"
+msgstr "Nombre: Garrett|Edad:   37|Raza:   Humana||Datos:|Garrett ha sido un Hellion desde que nació. Este mujeriego atrae a bastantes de las fans que no siguen a los Hellions gracias su comportamiento brusco.||"
+
+msgid "DecoText.HellionsBA"
+msgstr "Nombre: Zarina|Edad:   24|Raza:   Humana||Datos:|Zarina es una auténtica rebelde. Es una juerguista impenitente y suele combatir en estado de intoxicación. Cree que le da ventaja.||"
+
+msgid "DecoText.HellionsBB"
+msgstr "Nombre: Kaela|Edad:   28|Raza:   Humana||Datos:|Kaela es tan desagradable como parece. Si sus blasfemias no te matan, lo hará su arma.||"
+
+msgid "DecoText.HellionsCA"
+msgstr "Nombre: Kane|Edad:   29|Raza:   Humana||Datos:|No es solo que Kane sea un psicópata, es que tiene personalidades múltiples que modifican su estilo de lucha de manera instantánea.||"
+
+msgid "DecoText.HellionsCB"
+msgstr "Nombre: Baird|Edad:   26|Raza:   Humana||Datos:|Dicen que a los que hay que vigilar es a los tranquilos. Baird es inusualmente tranquilo, hasta que llega la hora del combate. Entonces se convierte en un torbellino que no para hasta acabar con cada uno de sus oponentes.||"
+
+msgid "DecoText.HellionsDA"
+msgstr "Nombre: Rae|Edad:   23|Raza:   Humana||Datos:|Rae y su hermana Greith fueron adoptadas de niñas por los Hellions, que estaban saqueando una colonia que se cree que había sido asaltada por los Skaarj.||"
+
+msgid "DecoText.HellionsDB"
+msgstr "Nombre: Greith|Edad:   23|Raza:   Humana||Datos:|Rae y su hermana Greith fueron adoptadas de niñas por los Hellions, que estaban saqueando una colonia que se cree que había sido asaltada por los Skaarj.||"
+
+msgid "DecoText.NewNightmare"
+msgstr "Nombre: Abaddon|Edad:   31|Raza:   Humana||Datos:|Abaddon, el líder de Black Legion, es el resultado de experimentos masivos de manipulación genética. La corporación que los patrocinaba los consideró un fracaso ya que, aunque sea un asesino tremendamente eficiente, el constante dolor al que es sometido su cuerpo se supone que limitará su esperanza de vida, disminuyendo el potencial comercial de esta tecnología.||"
+
+msgid "DecoText.Ophelia"
+msgstr "Nombre: Ophelia|Edad:   23|Raza:   Humana||Datos:|Ophelia ha ascendido con rapidez hasta una posición de importancia entre los Hellions, siendo la Hellion más joven seleccionada para participar en el equipo del Torneo. También es conocida por el desarrollo de nuevas tácticas usando su arma favorita, el Arma Enlazadora.||"
+
+msgid "DecoText.MechaSkaarj"
+msgstr "Nombre: Mekkor|Edad:   Desconocida|Raza:   Skaarj||Datos:|Mekkor es del clan Black Fist, enemigos acérrimos del clan Iron Skull. Herido de gravedad en batalla, está probando en el Torneo su nueva armadura cibernética.||"
+
+msgid "DecoText.MechaSkaarjB"
+msgstr "Nombre: Skrilax|Edad:   Desconocida|Raza:   Skaarj||Datos:|Skrilax es del clan Black Fist, enemigos acérrimos del clan Iron Skull. Junto a su hermano, Mekkor, fue herido de gravedad mientras combatía contra el clan Iron Skull.||"
+
+msgid "DecoText.BarkTooth"
+msgstr "Nombre: BarkTooth|Edad:   32|Raza:   Humana||Datos:|Barktooth prefiere desgarrar a sus adversarios con sus propias manos que matarlos desde lejos. También disfruta disparando el Cañón Antiaéreo a bocajarro.||"
+
+msgid "DecoText.Karag"
+msgstr "Nombre: Karag|Edad:   42|Raza:   Humana||Datos:|Antes de unirse a Iron Guard, Karag mejoró su manejo de las armas durante un largo servicio como Marshall para la Autoridad Colonial Terrestre (TCA). Su estilo y su confianza ya han conseguido cautivar a la audiencia del Torneo.||"
+
+msgid "DecoText.Necris"
+msgstr "Nombre: Kragoth|Edad:   127|Raza:   Necris||Datos:|Después de una ausencia de varios años, los Necris se preparan para volver al Torneo. Kragoth participa para probar la competición.||"
+
+msgid "DecoText.NecrisB"
+msgstr "Nombre: Thannis|Edad:   93|Raza:   Necris||Datos:|Después de una ausencia de varios años, los Necris se preparan para volver al Torneo. Thannis participa para probar la competición.||"

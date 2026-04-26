@@ -1,0 +1,66 @@
+msgid ""
+msgstr ""
+"Language: ru\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain\n"
+"Content-Transfer-Encoding: 8bit; charset=UTF-8\n"
+
+msgid "LevelInfo0.Title"
+msgstr "Scorched Earth"
+
+msgid "LevelSummary.Title"
+msgstr "Scorched Earth"
+
+msgid "PhysicsVolume0.LocationName"
+msgstr "Точка возрождения Синих"
+
+msgid "PhysicsVolume1.LocationName"
+msgstr "Точка возрождения Красных"
+
+msgid "ZoneInfo0.LocationName"
+msgstr "Центр (внутри)"
+
+msgid "ZoneInfo1.LocationName"
+msgstr "Задний проход Б"
+
+msgid "ZoneInfo14.LocationName"
+msgstr "Снаружи"
+
+msgid "ZoneInfo15.LocationName"
+msgstr "Центр (внутри)"
+
+msgid "ZoneInfo16.LocationName"
+msgstr "Точка возрождения Синих"
+
+msgid "ZoneInfo17.LocationName"
+msgstr "Передний проход А"
+
+msgid "ZoneInfo18.LocationName"
+msgstr "Передний проход А"
+
+msgid "ZoneInfo19.LocationName"
+msgstr "Зал А"
+
+msgid "ZoneInfo20.LocationName"
+msgstr "Задний проход А"
+
+msgid "ZoneInfo3.LocationName"
+msgstr "Центр (внутри)"
+
+msgid "ZoneInfo4.LocationName"
+msgstr "Центр (внутри)"
+
+msgid "ZoneInfo5.LocationName"
+msgstr "Центр (внутри)"
+
+msgid "ZoneInfo6.LocationName"
+msgstr "Передний проход Б"
+
+msgid "ZoneInfo7.LocationName"
+msgstr "Точка возрождения Красных"
+
+msgid "ZoneInfo8.LocationName"
+msgstr "Передний проход Б"
+
+msgid "ZoneInfo9.LocationName"
+msgstr "Зал Б"

@@ -1,0 +1,30 @@
+msgid ""
+msgstr ""
+"Language: he\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain\n"
+"Content-Transfer-Encoding: 8bit; charset=UTF-8\n"
+
+msgid "LevelInfo0.Title"
+msgstr "Trite"
+
+msgid "LevelSummary.Title"
+msgstr "Trite"
+
+msgid "LevelSummary.Description"
+msgstr "...ךתוא הפיקמש הדלפה ומכ רקל ךופהל לולע התאש וא ,הזה שוטנה ןקתמב ךורד ראשיהו ךלש בגה לע רומש"
+
+msgid "ZoneInfo0.LocationName"
+msgstr "Flak-ה רוזא"
+
+msgid "ZoneInfo1.LocationName"
+msgstr "UDamage-ה רוזא"
+
+msgid "ZoneInfo2.LocationName"
+msgstr "Shield-ה רדח"
+
+msgid "ZoneInfo3.LocationName"
+msgstr "Sniper Rifle-ה רוזא"
+
+msgid "ZoneInfo4.LocationName"
+msgstr "Shock Rifle-ה םלוא"

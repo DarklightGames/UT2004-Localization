@@ -1,0 +1,30 @@
+msgid ""
+msgstr ""
+"Language: he\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain\n"
+"Content-Transfer-Encoding: 8bit; charset=UTF-8\n"
+
+msgid "LevelInfo0.Title"
+msgstr "DesertIsle"
+
+msgid "LevelSummary.Title"
+msgstr "DesertIsle"
+
+msgid "LevelSummary.Description"
+msgstr "?ומידאי וימימ רשאכ ראשיי המ .לוח לש סונייקוא בלב הזה קוריה יאה רובע םייחה םצע אוה דחא ןטק גלפ ,תחפוק שמש תחת"
+
+msgid "Volume0.LocationName"
+msgstr "רהנה ףוס"
+
+msgid "Volume1.LocationName"
+msgstr "העבגה"
+
+msgid "Volume2.LocationName"
+msgstr "רהנה תליחת"
+
+msgid "Volume3.LocationName"
+msgstr "רהנה עצמא"
+
+msgid "ZoneInfo0.LocationName"
+msgstr "=רבדמ="

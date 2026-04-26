@@ -1,0 +1,258 @@
+msgid ""
+msgstr ""
+"Language: de\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain\n"
+"Content-Transfer-Encoding: 8bit; charset=UTF-8\n"
+
+msgid "DamTypeBelch.DeathString"
+msgstr "%o wurde von einem Gasbag gebrutzelt."
+
+msgid "DamTypeBelch.FemaleSuicide"
+msgstr "Ein Gasbag ist in die Luft geflogen."
+
+msgid "DamTypeBelch.MaleSuicide"
+msgstr "Ein Gasbag ist in die Luft geflogen."
+
+msgid "DamTypeBruteRocket.DeathString"
+msgstr "%o wurde von einer Brute Rocket weggefegt."
+
+msgid "DamTypeBruteRocket.FemaleSuicide"
+msgstr "Ein Brute hat seine Rakete verfrüht abgefeuert."
+
+msgid "DamTypeBruteRocket.MaleSuicide"
+msgstr "Ein Brute hat seine Rakete verfrüht abgefeuert."
+
+msgid "DamTypeKrallBolt.DeathString"
+msgstr "%o wurde von einem Krall pulverisiert."
+
+msgid "DamTypeSkaarjProj.DeathString"
+msgstr "%o wurde von einem Skaarj abgefackelt."
+
+msgid "DamTypeWarlordRocket.DeathString"
+msgstr "%o wurde von einem Warlord aufs Übelste massakriert."
+
+msgid "DamTypeWarlordRocket.FemaleSuicide"
+msgstr "Ein Warlord hat seine Rakete verfrüht abgefeuert."
+
+msgid "DamTypeWarlordRocket.MaleSuicide"
+msgstr "Ein Warlord hat seine Rakete verfrüht abgefeuert."
+
+msgid "HUDInvasion.YouveLostTheMatch"
+msgstr "Die Invasion geht weiter"
+
+msgid "Invasion.InvasionPropText[0]"
+msgstr "Startwelle"
+
+msgid "Invasion.InvasionPropText[1]"
+msgstr "Letzte Welle"
+
+msgid "Invasion.InvasionPropText[2]"
+msgstr "Wellenkonfiguration"
+
+msgid "Invasion.InvasionPropText[3]"
+msgstr "Eindringlinge"
+
+msgid "Invasion.InvasionPropText[4]"
+msgstr "Wellenanzahl"
+
+msgid "Invasion.InvasionPropText[5]"
+msgstr "Max Eindringlinge"
+
+msgid "Invasion.InvasionPropText[6]"
+msgstr "Dauer"
+
+msgid "Invasion.InvasionPropText[7]"
+msgstr "Schwierigkeit"
+
+msgid "Invasion.InvasionDescText[0]"
+msgstr "Geben Sie die erste Welle kommender Monster für eine Map an."
+
+msgid "Invasion.InvasionDescText[1]"
+msgstr "Geben Sie die letzte zu vernichtende Welle an, um eine Map abzuschließen."
+
+msgid "Invasion.InvasionDescText[2]"
+msgstr "Konfigurieren der Eigenschaften jeder Welle."
+
+msgid "Invasion.InvasionDescText[3]"
+msgstr "Wählen Sie die zu konfigurierende Welle aus."
+
+msgid "Invasion.InvasionDescText[4]"
+msgstr "Setzen Sie neben jedem Monster, das zu dieser Welle gehören soll, ein Häkchen."
+
+msgid "Invasion.InvasionDescText[5]"
+msgstr "Höchstzahl an Monstern, die gleichzeitig in der Karte sein können."
+
+msgid "Invasion.InvasionDescText[6]"
+msgstr "Dauer (in Sekunden) der Welle."
+
+msgid "Invasion.InvasionDescText[7]"
+msgstr "Anpassen der relativen Intelligenz der Eindringlinge."
+
+msgid "Invasion.SPBotDesc"
+msgstr "Geben Sie die Anzahl der Bots (maximal 2 für Invasion) ein, die teilnehmen sollen."
+
+msgid "Invasion.GameName"
+msgstr "Invasion"
+
+msgid "Invasion.Description"
+msgstr "Sie müssen sich zusammen mit den anderen Spielern so lange wie möglich gegen angreifende Monster bewähren."
+
+msgid "Invasion.GIPropsDisplayText[0]"
+msgstr "Monstergeschicklichkeit"
+
+msgid "Invasion.GIPropDescText[0]"
+msgstr "Einstellen der Geschicklichkeit eindringender Monster."
+
+msgid "InvasionDeathMessage.SomeoneString"
+msgstr "ein Monster"
+
+msgid "InvasionMessage.OutMessage"
+msgstr "ist DRAUSSEN!"
+
+msgid "InvasionWaveConfig.WCFGClose.Caption"
+msgstr "Schließ."
+
+msgid "InvasionWaveConfig.WCFGCreat01.Caption"
+msgstr "Pupae"
+
+msgid "InvasionWaveConfig.WCFGCreat01.Hint"
+msgstr "Der Skaarj Pupae."
+
+msgid "InvasionWaveConfig.WCFGCreat02.Caption"
+msgstr "Razor Fly"
+
+msgid "InvasionWaveConfig.WCFGCreat02.Hint"
+msgstr "Die Razor Fly."
+
+msgid "InvasionWaveConfig.WCFGCreat03.Caption"
+msgstr "Manta"
+
+msgid "InvasionWaveConfig.WCFGCreat03.Hint"
+msgstr "Der Manta."
+
+msgid "InvasionWaveConfig.WCFGCreat04.Caption"
+msgstr "Krall"
+
+msgid "InvasionWaveConfig.WCFGCreat04.Hint"
+msgstr "Der Krall."
+
+msgid "InvasionWaveConfig.WCFGCreat05.Caption"
+msgstr "Elite Krall."
+
+msgid "InvasionWaveConfig.WCFGCreat05.Hint"
+msgstr "Der Elite Krall."
+
+msgid "InvasionWaveConfig.WCFGCreat06.Caption"
+msgstr "Gasbag"
+
+msgid "InvasionWaveConfig.WCFGCreat06.Hint"
+msgstr "Der Gasbag."
+
+msgid "InvasionWaveConfig.WCFGCreat07.Caption"
+msgstr "Brute"
+
+msgid "InvasionWaveConfig.WCFGCreat07.Hint"
+msgstr "Der Brute."
+
+msgid "InvasionWaveConfig.WCFGCreat08.Caption"
+msgstr "Skaarj"
+
+msgid "InvasionWaveConfig.WCFGCreat08.Hint"
+msgstr "Der Skaarj."
+
+msgid "InvasionWaveConfig.WCFGCreat09.Caption"
+msgstr "Behemoth"
+
+msgid "InvasionWaveConfig.WCFGCreat09.Hint"
+msgstr "Der Behemoth."
+
+msgid "InvasionWaveConfig.WCFGCreat10.Caption"
+msgstr "Ice Skaarj"
+
+msgid "InvasionWaveConfig.WCFGCreat10.Hint"
+msgstr "Ice Skaarj."
+
+msgid "InvasionWaveConfig.WCFGCreat11.Caption"
+msgstr "Fire Skaarj"
+
+msgid "InvasionWaveConfig.WCFGCreat11.Hint"
+msgstr "Der Fire Skaarj."
+
+msgid "InvasionWaveConfig.WCFGCreat12.Caption"
+msgstr "Warlord"
+
+msgid "InvasionWaveConfig.WCFGCreat12.Hint"
+msgstr "Der Warlord."
+
+msgid "InvasionWaveConfig.WCFGCreat13.Caption"
+msgstr "Pupae"
+
+msgid "InvasionWaveConfig.WCFGCreat13.Hint"
+msgstr "Der Skaarj Pupae."
+
+msgid "InvasionWaveConfig.WCFGCreat14.Caption"
+msgstr "Pupae"
+
+msgid "InvasionWaveConfig.WCFGCreat14.Hint"
+msgstr "Der Skaarj Pupae."
+
+msgid "InvasionWaveConfig.WCFGCreat15.Caption"
+msgstr "Razor Fly"
+
+msgid "InvasionWaveConfig.WCFGCreat15.Hint"
+msgstr "Die Razor Fly."
+
+msgid "InvasionWaveConfig.WCFGCreat16.Caption"
+msgstr "Razor Fly"
+
+msgid "InvasionWaveConfig.WCFGCreat16.Hint"
+msgstr "Die Razor Fly."
+
+msgid "InvasionWaveConfig.WCFGDifficulty.Hint"
+msgstr "How hard should the monsters on this wave be."
+
+msgid "InvasionWaveConfig.WCFGDuration.Caption"
+msgstr "Dauer"
+
+msgid "InvasionWaveConfig.WCFGDuration.Hint"
+msgstr "Wie lange jede Welle andauert."
+
+msgid "InvasionWaveConfig.WCFGLabel1.Caption"
+msgstr "Konfigurieren jeder Welle ..."
+
+msgid "InvasionWaveConfig.WCFGLabel2.Caption"
+msgstr "Schwierigkeit"
+
+msgid "InvasionWaveConfig.WCFGReset.Caption"
+msgstr "Zurücksetzen"
+
+msgid "InvasionWaveConfig.WCFGWaveNo.Caption"
+msgstr "Welle nein"
+
+msgid "InvasionWaveConfig.WCFGWaveNo.Hint"
+msgstr "Wählen Sie aus, welche Welle angepasst werden soll."
+
+msgid "MeleeDamage.DeathString"
+msgstr "%o wurde ausgeweidet."
+
+msgid "MeleeDamage.FemaleSuicide"
+msgstr "%o wurde zerhackt."
+
+msgid "MeleeDamage.MaleSuicide"
+msgstr "%o wurde zerhackt."
+
+msgid "ScoreboardInvasion.TeamScoreString"
+msgstr "Team-Punktestand"
+
+msgid "ScoreboardInvasion.WaveString"
+msgstr "Welle"
+
+msgid "TAB_IAInvasion.IAInvasionInitialWave.Caption"
+msgstr "Erste Welle"
+
+msgid "TAB_IAInvasion.IAInvasionInitialWave.Hint"
+msgstr "Wählen Sie die Anfangswelle aus."
+
+msgid "TAB_IAInvasion.IAInvasionWaveConfig.Caption"
+msgstr "Wellen konfigurieren"

@@ -1,0 +1,1269 @@
+msgid ""
+msgstr ""
+"Language: ru\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain\n"
+"Content-Transfer-Encoding: 8bit; charset=UTF-8\n"
+
+msgid "Public.Object.Name"
+msgstr "Engine.ExportCacheCommandlet"
+
+msgid "Public.Object.Class"
+msgstr "Class"
+
+msgid "Public.Object.MetaClass"
+msgstr "Core.Commandlet"
+
+msgid "Public.Preferences.Caption"
+msgstr "Public Server Information"
+
+msgid "Public.Preferences.Parent"
+msgstr "Networking"
+
+msgid "Public.Preferences.Class"
+msgstr "Engine.GameReplicationInfo"
+
+msgid "Public.Preferences.Immediate"
+msgstr "True"
+
+msgid "Errors.NetOpen"
+msgstr "Ошибка при открытии файла"
+
+msgid "Errors.NetWrite"
+msgstr "Ошибка при записи файла"
+
+msgid "Errors.NetRefused"
+msgstr "Сервер не отправил %s"
+
+msgid "Errors.NetClose"
+msgstr "Ошибка при закрытии файла"
+
+msgid "Errors.NetSize"
+msgstr "Несовпадение файлового размера"
+
+msgid "Errors.NetMove"
+msgstr "Ошибка при перемещении файла"
+
+msgid "Errors.NetInvalid"
+msgstr "Получен некорректный файловый запрос"
+
+msgid "Errors.NoDownload"
+msgstr "Пакет %s не может быть загружен"
+
+msgid "Errors.DownloadFailed"
+msgstr "Загрузка пакета %s не удалась: %s"
+
+msgid "Errors.RequestDenied"
+msgstr "Запрос файла сервером: отказ"
+
+msgid "Errors.ConnectionFailed"
+msgstr "Соединение потеряно"
+
+msgid "Errors.ChAllocate"
+msgstr "Не удалось присвоить канал"
+
+msgid "Errors.NetAlready"
+msgstr "Маршрутизация уже активна"
+
+msgid "Errors.NetListen"
+msgstr "Сбой подключения: отсутствует контекст компоновщика."
+
+msgid "Errors.LoadEntry"
+msgstr "Не удалось загрузить запись: %s"
+
+msgid "Errors.InvalidUrl"
+msgstr "Неверный URL адрес: %s"
+
+msgid "Errors.InvalidLink"
+msgstr "Некорректная ссылка: %s"
+
+msgid "Errors.FailedBrowse"
+msgstr "Не удалось ввести %s: %s"
+
+msgid "Errors.Listen"
+msgstr "Ошибка связи: %s"
+
+msgid "Errors.AbortToEntry"
+msgstr "Ошибка; возврат к исходным данным"
+
+msgid "Errors.ServerOpen"
+msgstr "Серверы не могут открыть URL адреса"
+
+msgid "Errors.ServerListen"
+msgstr "Выделенный сервер не может принимать подключения: %s"
+
+msgid "Errors.Pending"
+msgstr "Сбой ожидания подключения к %s; %s"
+
+msgid "Errors.LoadPlayerClass"
+msgstr "Не удалось загрузить класс игрока"
+
+msgid "Errors.ServerOutdated"
+msgstr "Версия сервера устарела"
+
+msgid "Errors.ClientOutdated"
+msgstr "Вам необходимо установить актуальные патчи"
+
+msgid "Errors.InvalidCDKey"
+msgstr "Похоже, ваш CD ключ неверный. Необходимо переустановить игру и ввести CD ключ вновь для устранения ошибки."
+
+msgid "Errors.ConnectLost"
+msgstr "Соединение потеряно"
+
+msgid "Errors.DemoFileMissing"
+msgstr "Отсутствует пакет %s для проигрывания демо-записи"
+
+msgid "Errors.DownloadNotAllowed"
+msgstr "Загрузка s% запрещена"
+
+msgid "General.Upgrade"
+msgstr "Для входа на сервер, необходимо установить последнее бесплатное обновление Unreal, доступное на сайте Epic:"
+
+msgid "General.UpgradeURL"
+msgstr "https://www.epicgames.com/unrealtournament"
+
+msgid "General.UpgradeQuestion"
+msgstr "Желаете запустить ваш браузер и перейти на страницу обновления?"
+
+msgid "General.Version"
+msgstr "Версия %i"
+
+msgid "KeyNames.Up"
+msgstr "ВВЕРХ"
+
+msgid "KeyNames.Right"
+msgstr "ВПРАВО"
+
+msgid "KeyNames.Left"
+msgstr "ВЛЕВО"
+
+msgid "KeyNames.Down"
+msgstr "ВНИЗ"
+
+msgid "KeyNames.LeftMouse"
+msgstr "ЛЕВАЯ КНОПКА МЫШИ"
+
+msgid "KeyNames.RightMouse"
+msgstr "ПРАВАЯ КНОПКА МЫШИ"
+
+msgid "KeyNames.MiddleMouse"
+msgstr "СРЕДНЯЯ КНОПКА МЫШИ"
+
+msgid "KeyNames.MouseX"
+msgstr "МЫШЬ (ОСЬ X)"
+
+msgid "KeyNames.MouseY"
+msgstr "МЫШЬ (ОСЬ Y)"
+
+msgid "KeyNames.MouseZ"
+msgstr "МЫШЬ (ОСЬ Z)"
+
+msgid "KeyNames.MouseW"
+msgstr "МЫШЬ (КОЛЕСО)"
+
+msgid "KeyNames.JoyX"
+msgstr "ГЕЙМПАД X"
+
+msgid "KeyNames.JoyY"
+msgstr "ГЕЙМПАД Y"
+
+msgid "KeyNames.JoyZ"
+msgstr "ГЕЙМПАД Z"
+
+msgid "KeyNames.JoyU"
+msgstr "ГЕЙМПАД U"
+
+msgid "KeyNames.JoyV"
+msgstr "ГЕЙМПАД V"
+
+msgid "KeyNames.JoySlider1"
+msgstr "СЛАЙДЕР ГЕЙМПАДА 1"
+
+msgid "KeyNames.JoySlider2"
+msgstr "СЛАЙДЕР ГЕЙМПАДА 2"
+
+msgid "KeyNames.MouseWheelUp"
+msgstr "КОЛЕСО МЫШИ (ВВЕРХ)"
+
+msgid "KeyNames.MouseWheelDown"
+msgstr "КОЛЕСО МЫШИ (ВНИЗ)"
+
+msgid "KeyNames.Joy1"
+msgstr "ГЕЙМПАД 1"
+
+msgid "KeyNames.Joy2"
+msgstr "ГЕЙМПАД 2"
+
+msgid "KeyNames.Joy3"
+msgstr "ГЕЙМПАД 3"
+
+msgid "KeyNames.Joy4"
+msgstr "ГЕЙМПАД 4"
+
+msgid "KeyNames.Joy5"
+msgstr "ГЕЙМПАД 5"
+
+msgid "KeyNames.Joy6"
+msgstr "ГЕЙМПАД 6"
+
+msgid "KeyNames.Joy7"
+msgstr "ГЕЙМПАД 7"
+
+msgid "KeyNames.Joy8"
+msgstr "ГЕЙМПАД 8"
+
+msgid "KeyNames.Joy9"
+msgstr "ГЕЙМПАД 9"
+
+msgid "KeyNames.Joy10"
+msgstr "ГЕЙМПАД 10"
+
+msgid "KeyNames.Joy11"
+msgstr "ГЕЙМПАД 11"
+
+msgid "KeyNames.Joy12"
+msgstr "ГЕЙМПАД 12"
+
+msgid "KeyNames.Joy13"
+msgstr "ГЕЙМПАД 13"
+
+msgid "KeyNames.Joy14"
+msgstr "ГЕЙМПАД 14"
+
+msgid "KeyNames.Joy15"
+msgstr "ГЕЙМПАД 15"
+
+msgid "KeyNames.Joy16"
+msgstr "ГЕЙМПАД 16"
+
+msgid "KeyNames.Space"
+msgstr "ПРОБЕЛ"
+
+msgid "KeyNames.PageUp"
+msgstr "PAGE UP"
+
+msgid "KeyNames.PageDown"
+msgstr "PAGE DOWN"
+
+msgid "KeyNames.End"
+msgstr "END"
+
+msgid "KeyNames.Home"
+msgstr "HOME"
+
+msgid "KeyNames.Select"
+msgstr "SELECT"
+
+msgid "KeyNames.Print"
+msgstr "PRINT"
+
+msgid "KeyNames.Execute"
+msgstr "ENTER (УСТАРЕВШАЯ)"
+
+msgid "KeyNames.PrintScrn"
+msgstr "PRINT SCREEN\""
+
+msgid "KeyNames.Insert"
+msgstr "INSERT"
+
+msgid "KeyNames.Delete"
+msgstr "DELETE"
+
+msgid "KeyNames.Help"
+msgstr "ПОМОЩЬ"
+
+msgid "KeyNames.NumPad0"
+msgstr "NUM 0"
+
+msgid "KeyNames.NumPad1"
+msgstr "NUM 1"
+
+msgid "KeyNames.NumPad2"
+msgstr "NUM 2"
+
+msgid "KeyNames.NumPad3"
+msgstr "NUM 3"
+
+msgid "KeyNames.NumPad4"
+msgstr "NUM 4"
+
+msgid "KeyNames.NumPad5"
+msgstr "NUM 5"
+
+msgid "KeyNames.NumPad6"
+msgstr "NUM 6"
+
+msgid "KeyNames.NumPad7"
+msgstr "NUM 7"
+
+msgid "KeyNames.NumPad8"
+msgstr "NUM 8"
+
+msgid "KeyNames.NumPad9"
+msgstr "NUM 9"
+
+msgid "KeyNames.GreyStar"
+msgstr "NUM *"
+
+msgid "KeyNames.GreyPlus"
+msgstr "NUM +"
+
+msgid "KeyNames.Separator"
+msgstr "|"
+
+msgid "KeyNames.GreyMinus"
+msgstr "NUM -"
+
+msgid "KeyNames.NumPadPeriod"
+msgstr "NUM ."
+
+msgid "KeyNames.GreySlash"
+msgstr "NUM /"
+
+msgid "KeyNames.Pause"
+msgstr "PAUSE"
+
+msgid "KeyNames.CapsLock"
+msgstr "CAPS LOCK"
+
+msgid "KeyNames.Tab"
+msgstr "TAB"
+
+msgid "KeyNames.Enter"
+msgstr "ENTER"
+
+msgid "KeyNames.Shift"
+msgstr "SHIFT"
+
+msgid "KeyNames.NumLock"
+msgstr "NUM LOCK"
+
+msgid "KeyNames.Escape"
+msgstr "ESCAPE"
+
+msgid "Progress.CancelledConnect"
+msgstr "Отмена попытки подключения"
+
+msgid "Progress.RunningNet"
+msgstr "%s: %s (кол-во игроков: %i)"
+
+msgid "Progress.NetReceiving"
+msgstr "Получение %s: %i/%i"
+
+msgid "Progress.NetReceiveOk"
+msgstr "Успешно получено %s"
+
+msgid "Progress.NetSend"
+msgstr "Отправка %s"
+
+msgid "Progress.NetSending"
+msgstr "Отправляю %s: %i/%i"
+
+msgid "Progress.Connecting"
+msgstr "Подключение (F10 для отмены)..."
+
+msgid "Progress.Listening"
+msgstr "Соединение для клиентов..."
+
+msgid "Progress.Loading"
+msgstr "Загрузка"
+
+msgid "Progress.Saving"
+msgstr "Сохранение"
+
+msgid "Progress.Paused"
+msgstr "Приостановлено %s"
+
+msgid "Progress.ReceiveFile"
+msgstr "Получение %s (F10 для отмены)"
+
+msgid "Progress.ReceiveOptionalFile"
+msgstr "Получение дополнительного файла %s (Нажмите F10 для пропуска)"
+
+msgid "Progress.ReceiveTotalPackages"
+msgstr "Пакетов загружено: %i из %i"
+
+msgid "Progress.ReceiveTotalSize"
+msgstr "Общий несжатый размер: %iK, Выполнено: %3.1f%% (%iK)"
+
+msgid "Progress.ReceiveSize"
+msgstr "Размер: %iK, Выполнено: %3.1f%%"
+
+msgid "Progress.ConnectingText"
+msgstr "Подключение (F10 для отмены):"
+
+msgid "Progress.ConnectingURL"
+msgstr "%s://%s/%s"
+
+msgid "Progress.CorruptConnect"
+msgstr "Несовместимость игровых файлов!"
+
+msgid "UpgradeDrivers.OutdatedDrivers"
+msgstr "Вы используете устаревшие драйвера для видеокарты, которые могут работать некорректно."
+
+msgid "UpgradeDrivers.OursOrWeb"
+msgstr "Выберите 'ДА' для установки последних драйверов с CD-диска или 'НЕТ' для посещения сайта производителя"
+
+msgid "UpgradeDrivers.InsertCD"
+msgstr "Пожалуйста вставьте третий диск Unreal Tournament 2004"
+
+msgid "UpgradeDrivers.NvidiaURL"
+msgstr "http://www.nvidia.com/content/drivers/drivers.asp"
+
+msgid "UpgradeDrivers.AtiURL"
+msgstr "https://www.amd.com/en/support/download/drivers.html"
+
+msgid "UpgradeDrivers.CDButton"
+msgstr "Обновить с CD-диска"
+
+msgid "UpgradeDrivers.WebButton"
+msgstr "Обновить с сайта"
+
+msgid "UpgradeDrivers.cancelButton"
+msgstr "Не обновлять"
+
+msgid "MasterMD5Commandlet.HelpCmd"
+msgstr "mastermd5"
+
+msgid "MasterMD5Commandlet.HelpOneLiner"
+msgstr "Манипулирование базой данных Master MD5."
+
+msgid "MasterMD5Commandlet.HelpUsage"
+msgstr "mastermd5 [-option ..] <params>"
+
+msgid "MasterMD5Commandlet.HelpWebLink"
+msgstr "https://www.oldunreal.com/UnrealReference/servertips.htm"
+
+msgid "MasterMD5Commandlet.HelpParm[0]"
+msgstr "-c"
+
+msgid "MasterMD5Commandlet.HelpDesc[0]"
+msgstr "Создать новую базу данных MD5."
+
+msgid "MasterMD5Commandlet.HelpParm[1]"
+msgstr "-a"
+
+msgid "MasterMD5Commandlet.HelpDesc[1]"
+msgstr "Добавить новый пакет в базу данных."
+
+msgid "MasterMD5Commandlet.HelpParm[2]"
+msgstr "-s"
+
+msgid "MasterMD5Commandlet.HelpDesc[2]"
+msgstr "Отобразить текущую базу данных."
+
+msgid "MasterMD5Commandlet.HelpParm[3]"
+msgstr "-r"
+
+msgid "MasterMD5Commandlet.HelpDesc[3]"
+msgstr "Принудительно внести изменения во все записи <param>."
+
+msgid "UModUnpackCommandlet.HelpCmd"
+msgstr "umodunpack"
+
+msgid "UModUnpackCommandlet.HelpOneLiner"
+msgstr "Распаковать UMOD файлы."
+
+msgid "UModUnpackCommandlet.HelpUsage"
+msgstr "umodunpack [-option] <filename>"
+
+msgid "UModUnpackCommandlet.HelpWebLink"
+msgstr "https://www.oldunreal.com/UnrealReference/servertips.htm"
+
+msgid "UModUnpackCommandlet.HelpParm[0]"
+msgstr "-x"
+
+msgid "UModUnpackCommandlet.HelpDesc[0]"
+msgstr "Распаковать файлы из <filename>."
+
+msgid "UModUnpackCommandlet.HelpParm[1]"
+msgstr "-l"
+
+msgid "UModUnpackCommandlet.HelpDesc[1]"
+msgstr "Отобразить файлы в <filename> без распаковки."
+
+msgid "ServerCommandlet.HelpCmd"
+msgstr "server"
+
+msgid "ServerCommandlet.HelpOneLiner"
+msgstr "Сетевой игровой сервер"
+
+msgid "ServerCommandlet.HelpUsage"
+msgstr "server map.unr[?game=gametype] [-option...] [parm=value]..."
+
+msgid "ServerCommandlet.HelpWebLink"
+msgstr "https://www.oldunreal.com/UnrealReference/servertips.htm"
+
+msgid "ServerCommandlet.HelpParm[0]"
+msgstr "Log"
+
+msgid "ServerCommandlet.HelpDesc[0]"
+msgstr "Выберите лог для генерации."
+
+msgid "ServerCommandlet.HelpParm[1]"
+msgstr "AllAdmin"
+
+msgid "ServerCommandlet.HelpDesc[1]"
+msgstr "Наделить всех игроков полномочиями администратора."
+
+msgid "ExportCacheCommandlet.HelpCmd"
+msgstr "exportcache"
+
+msgid "ExportCacheCommandlet.HelpOneLiner"
+msgstr "Создание записей в кэше для указанных пакетов."
+
+msgid "ExportCacheCommandlet.HelpUsage"
+msgstr "exportcache [-a] [-y] [-v] <package.ext> [package.ext...] [destfilename.ucl]"
+
+msgid "ExportCacheCommandlet.HelpWebLink"
+msgstr "http://unreal.epicgames.com/unrealcaching.htm"
+
+msgid "ExportCacheCommandlet.HelpParm[0]"
+msgstr "-a"
+
+msgid "ExportCacheCommandlet.HelpDesc[0]"
+msgstr "Обновить совпадающие записи в destfilename.ucl. Добавить новые записи."
+
+msgid "ExportCacheCommandlet.HelpParm[1]"
+msgstr "-y"
+
+msgid "ExportCacheCommandlet.HelpDesc[1]"
+msgstr "Автоматически отвечать 'Да' на все запросы во время работы."
+
+msgid "ExportCacheCommandlet.HelpParm[2]"
+msgstr "-v"
+
+msgid "ExportCacheCommandlet.HelpDesc[2]"
+msgstr "Подробный вывод (в ucc.log)"
+
+msgid "ExportCacheCommandlet.HelpParm[3]"
+msgstr "package.ext"
+
+msgid "ExportCacheCommandlet.HelpDesc[3]"
+msgstr "Список пакетов (включая расширение), разделённых пробелами, которые следует экспортировать. Поддерживаются подстановочные знаки. Указание путей не обязательно."
+
+msgid "ExportCacheCommandlet.HelpParm[4]"
+msgstr "destfilename.ucl"
+
+msgid "ExportCacheCommandlet.HelpDesc[4]"
+msgstr "Файл назначения для экспортируемых записей. Имя файла по умолчанию — это имя экспортируемого пакета. Для экспорта нескольких пакетов в один файл .ucl необходимо указать имя файла назначения."
+
+msgid "AccessControl.IPBanned"
+msgstr "Ваш IP-адрес был забанен на этом сервере."
+
+msgid "AccessControl.WrongPassword"
+msgstr "Введённый вами пароль неверный."
+
+msgid "AccessControl.NeedPassword"
+msgstr "Необходимо ввести пароль для входа в игру."
+
+msgid "AccessControl.SessionBanned"
+msgstr "Ваш IP-адрес был забанен в этой игровой сессии."
+
+msgid "AccessControl.KickedMsg"
+msgstr "Вы были исключены из игры."
+
+msgid "AccessControl.DefaultKickReason"
+msgstr "Не определено"
+
+msgid "AccessControl.IdleKickReason"
+msgstr "Исключён за бездействие."
+
+msgid "AccessControl.ACDisplayText[0]"
+msgstr "Пароль игры"
+
+msgid "AccessControl.ACDisplayText[1]"
+msgstr "Политика доступа"
+
+msgid "AccessControl.ACDisplayText[2]"
+msgstr "Пароль администратора"
+
+msgid "AccessControl.ACDisplayText[3]"
+msgstr "Задержка авторизации"
+
+msgid "AccessControl.ACDescText[0]"
+msgstr "Если этот пароль установлен, игрокам потребуется ввести его для подключения к серверу."
+
+msgid "AccessControl.ACDescText[1]"
+msgstr "Указывает IP-адреса или диапазоны адресов, которые были забанены."
+
+msgid "AccessControl.ACDescText[2]"
+msgstr "Для входа на сервер с правами администратора требуется пароль."
+
+msgid "AccessControl.ACDescText[3]"
+msgstr "Количество секунд, которое пользователь должен подождать после неудачной попытки входа в систему, прежде чем сможет войти снова."
+
+msgid "AdminBase.Msg_PlayerList"
+msgstr "Список игроков:"
+
+msgid "AdminBase.Msg_AllGameMaps"
+msgstr "Допустимые карты (можно добавить)"
+
+msgid "AdminBase.Msg_AllMapLists"
+msgstr "Доступные набор карт для режима '%gametype%'."
+
+msgid "AdminBase.Msg_MapRotationList"
+msgstr "Активные карты для набора '%maplist%'."
+
+msgid "AdminBase.Msg_NoMapsAdded"
+msgstr "Ни одной карты не добавлено в %maplist%."
+
+msgid "AdminBase.Msg_AddedMapToList"
+msgstr "Карты были успешно добавлены в список"
+
+msgid "AdminBase.Msg_NoMapsRemoved"
+msgstr "Ни одной карты не удалено из набора '%maplist%'."
+
+msgid "AdminBase.Msg_RemovedFromList"
+msgstr "Карты были успешно удалены из списка"
+
+msgid "AdminBase.Msg_PlayerBanned"
+msgstr "%Player% был забанен на сервере"
+
+msgid "AdminBase.Msg_SessionBanned"
+msgstr "%Player% был забанен в матче"
+
+msgid "AdminBase.Msg_PlayerKicked"
+msgstr "%Player% был исключён из игры."
+
+msgid "AdminBase.Msg_NextMapNotFound"
+msgstr "Отсутствует следующая карта; Перезапуск текущей карты"
+
+msgid "AdminBase.Msg_ChangingMapTo"
+msgstr "Смена карты на %NextMap%"
+
+msgid "AdminBase.Msg_NoMapInRotation"
+msgstr "Карты не настроены для набора %maplist%."
+
+msgid "AdminBase.Msg_NoMapsFound"
+msgstr "Необходимых карт для %maplist% не найдено."
+
+msgid "AdminBase.Msg_MapIsInRotation"
+msgstr "Проверка карт для %maplist%"
+
+msgid "AdminBase.Msg_MapNotInRotation"
+msgstr "Нужные карты, отсутсвующие в списке для %maplist%."
+
+msgid "AdminBase.Msg_UnknownParam"
+msgstr "Неизвестный параметр: %Value%"
+
+msgid "AdminBase.Msg_NoParamsFound"
+msgstr "Параметры отсутсвуют!"
+
+msgid "AdminBase.Msg_ParamModified"
+msgstr "Изменения применены"
+
+msgid "AdminBase.Msg_ParamNotModified"
+msgstr "Невозможно изменить параметр"
+
+msgid "AdminBase.Msg_MapListAdded"
+msgstr "Набор '%listname%' успешно добавлен для игрового режима"
+
+msgid "AdminBase.Msg_MapListRemoved"
+msgstr "Набор '%listname%' успешно удалён для игрового режима"
+
+msgid "AdminBase.Msg_EditingMapList"
+msgstr "Редактирование списка"
+
+msgid "Ammo.PickupMessage"
+msgstr "Вы подобрали боеприпасы."
+
+msgid "BroadcastHandler.BHDisplayText[0]"
+msgstr "Заглушить зрителей"
+
+msgid "BroadcastHandler.BHDisplayText[1]"
+msgstr "Отделить зрителей"
+
+msgid "BroadcastHandler.BHDescText[0]"
+msgstr "Активируйте опцию, чтобы запретить зрителям общаться в чате во время игры."
+
+msgid "BroadcastHandler.BHDescText[1]"
+msgstr "Активируйте опцию, чтобы вынести зрителей в отдельный чат."
+
+msgid "Canvas.TinyFontName"
+msgstr "UT2003Fonts.FontMono"
+
+msgid "Canvas.SmallFontName"
+msgstr "UT2003Fonts.FontMono"
+
+msgid "Canvas.MedFontName"
+msgstr "UT2003Fonts.FontMono800x600"
+
+msgid "ChatRoomMessage.AnonText"
+msgstr "Кто-то"
+
+msgid "ChatRoomMessage.ChatRoomString[0]"
+msgstr "Канал содержит неверное название или отсутсвует: '%title%'."
+
+msgid "ChatRoomMessage.ChatRoomString[1]"
+msgstr "Уже участник канала '%title%'."
+
+msgid "ChatRoomMessage.ChatRoomString[2]"
+msgstr "Для канала '%title%' требуется пароль!"
+
+msgid "ChatRoomMessage.ChatRoomString[3]"
+msgstr "Неверный пароль для канала '%title%'."
+
+msgid "ChatRoomMessage.ChatRoomString[4]"
+msgstr "Вы были забанены в канале '%title%'."
+
+msgid "ChatRoomMessage.ChatRoomString[5]"
+msgstr "Невозможно присоединиться к каналу '%title%'. Нет доступных мест!"
+
+msgid "ChatRoomMessage.ChatRoomString[6]"
+msgstr "Вы не можете присоединиться к каналу '%title%'."
+
+msgid "ChatRoomMessage.ChatRoomString[7]"
+msgstr "Успешное присоединение к каналу '%title%'."
+
+msgid "ChatRoomMessage.ChatRoomString[8]"
+msgstr "Вы покинули канал '%title%'."
+
+msgid "ChatRoomMessage.ChatRoomString[9]"
+msgstr "Вы общаетесь в канале '%title%'."
+
+msgid "ChatRoomMessage.ChatRoomString[10]"
+msgstr "Вы больше не общаетесь в канале '%title%'."
+
+msgid "ChatRoomMessage.ChatRoomString[11]"
+msgstr "%pri%' присоединился к '%title%'."
+
+msgid "ChatRoomMessage.ChatRoomString[12]"
+msgstr "%pri%' покинул канал '%title%'."
+
+msgid "ChatRoomMessage.ChatRoomString[13]"
+msgstr "'%pri%' успешно забанен в вашем персональном канале."
+
+msgid "ChatRoomMessage.ChatRoomString[14]"
+msgstr "Не удалось запретить голосовой чат. Игрок с таким ID не найден."
+
+msgid "ChatRoomMessage.ChatRoomString[15]"
+msgstr "Голосовой чат недоступен на этом сервере."
+
+msgid "Crushed.DeathString"
+msgstr "%o размозжён %k."
+
+msgid "Crushed.FemaleSuicide"
+msgstr "%o расплющена."
+
+msgid "Crushed.MaleSuicide"
+msgstr "%o расплющен."
+
+msgid "DamRanOver.DeathString"
+msgstr "%k переехал %o."
+
+msgid "DamRanOver.FemaleSuicide"
+msgstr "%o не заметила транспорт."
+
+msgid "DamRanOver.MaleSuicide"
+msgstr "%o не заметил транспорт."
+
+msgid "DamTypeTelefragged.DeathString"
+msgstr "%k материализовался внутри %o."
+
+msgid "DamTypeTelefragged.FemaleSuicide"
+msgstr "%k материализовался внутри %o."
+
+msgid "DamTypeTelefragged.MaleSuicide"
+msgstr "%k материализовался внутри %o."
+
+msgid "DamageType.DeathString"
+msgstr "%o устранён %k."
+
+msgid "DamageType.FemaleSuicide"
+msgstr "%o прикончила себя."
+
+msgid "DamageType.MaleSuicide"
+msgstr "%o прикончил себя."
+
+msgid "FailedConnect.FailMessage[0]"
+msgstr "НЕ УДАЛОСЬ ПРИСОЕДНИТЬСЯ. ТРЕБУЕТСЯ ПАРОЛЬ."
+
+msgid "FailedConnect.FailMessage[1]"
+msgstr "НЕ УДАЛОСЬ ПРИСОЕДНИТЬСЯ. НЕВЕРНЫЙ ПАРОЛЬ."
+
+msgid "FailedConnect.FailMessage[2]"
+msgstr "НЕ УДАЛОСЬ ПРИСОЕДНИТЬСЯ. ИГРА УЖЕ НАЧАЛАСЬ."
+
+msgid "FailedConnect.FailMessage[3]"
+msgstr "НЕ УДАЛОСЬ ПРИСОЕДНИТЬСЯ."
+
+msgid "FellLava.DeathString"
+msgstr "%k искупал %o в горячих источниках."
+
+msgid "FellLava.FemaleSuicide"
+msgstr "Огонь оказался сильнее %o."
+
+msgid "FellLava.MaleSuicide"
+msgstr "Огонь оказался сильнее %o."
+
+msgid "GameInfo.bAlternateMode"
+msgstr "False"
+
+msgid "GameInfo.GoreLevelText[0]"
+msgstr "Никакой жести"
+
+msgid "GameInfo.GoreLevelText[1]"
+msgstr "Сниженная жестокость"
+
+msgid "GameInfo.GoreLevelText[2]"
+msgstr "Резня"
+
+msgid "GameInfo.DefaultPlayerName"
+msgstr "Player"
+
+msgid "GameInfo.GameName"
+msgstr "Игра"
+
+msgid "GameInfo.GIPropsDisplayText[0]"
+msgstr "Уровень ИИ бота"
+
+msgid "GameInfo.GIPropsDisplayText[1]"
+msgstr "Оружие не исчезает"
+
+msgid "GameInfo.GIPropsDisplayText[2]"
+msgstr "Сниженный уровень жестокости"
+
+msgid "GameInfo.GIPropsDisplayText[3]"
+msgstr "Скорость игры"
+
+msgid "GameInfo.GIPropsDisplayText[4]"
+msgstr "Максимум зрителей"
+
+msgid "GameInfo.GIPropsDisplayText[5]"
+msgstr "Максимум игроков"
+
+msgid "GameInfo.GIPropsDisplayText[6]"
+msgstr "Лимит очков"
+
+msgid "GameInfo.GIPropsDisplayText[7]"
+msgstr "Лимит возрождений"
+
+msgid "GameInfo.GIPropsDisplayText[8]"
+msgstr "Лимит времени"
+
+msgid "GameInfo.GIPropsDisplayText[9]"
+msgstr "Запись мировой статистики"
+
+msgid "GameInfo.GIPropsDisplayText[10]"
+msgstr "Разрешить выбрасывать оружие"
+
+msgid "GameInfo.GIPropsDisplayText[11]"
+msgstr "Разрешить вид от третьего лица"
+
+msgid "GameInfo.GIPropsDisplayText[12]"
+msgstr "Разрешить администратору приостанавливать игру"
+
+msgid "GameInfo.GIPropsDisplayText[13]"
+msgstr "Время отключения за бездействие"
+
+msgid "GameInfo.GIPropsDisplayText[14]"
+msgstr "Тряска оружия"
+
+msgid "GameInfo.GIPropDescText[0]"
+msgstr "Настроить уровень ИИ оппонентов."
+
+msgid "GameInfo.GIPropDescText[1]"
+msgstr "Если активно, оружие всегда будет доступно для подбора."
+
+msgid "GameInfo.GIPropDescText[2]"
+msgstr "Активируйте параметр, чтобы снизить количество крови и ошмёток."
+
+msgid "GameInfo.GIPropDescText[3]"
+msgstr "Управляет течением времени игры."
+
+msgid "GameInfo.GIPropDescText[4]"
+msgstr "Устанавливает максимальное количество зрителей, смотрящих игру."
+
+msgid "GameInfo.GIPropDescText[5]"
+msgstr "Устанавливает максимальное количество игроков в матче."
+
+msgid "GameInfo.GIPropDescText[6]"
+msgstr "Игра заканчивается при достижении указанного количества очков."
+
+msgid "GameInfo.GIPropDescText[7]"
+msgstr "Устанавливает лимит на количество возрождений игроков."
+
+msgid "GameInfo.GIPropDescText[8]"
+msgstr "Игра заканчивается по истечении таймера."
+
+msgid "GameInfo.GIPropDescText[9]"
+msgstr "Включите эту опцию, чтобы отправлять игровую статистику на глобальный сервер статистики UT2004."
+
+msgid "GameInfo.GIPropDescText[10]"
+msgstr "Если активно, игроки могут выбрасывать оружие из рук."
+
+msgid "GameInfo.GIPropDescText[11]"
+msgstr "Разрешает игрокам менять камеру."
+
+msgid "GameInfo.GIPropDescText[12]"
+msgstr "Определяет возможность приостановки игры администратором."
+
+msgid "GameInfo.GIPropDescText[13]"
+msgstr "Определяет количество времени, необходимое для исключения бездействующих игроков с сервера."
+
+msgid "GameInfo.GIPropDescText[14]"
+msgstr "Если активно, то стрельба из некоторых видов оружия может вызывать тряску камеры."
+
+msgid "GameInfo.GIPropsExtras[0]"
+msgstr "0.000000;Новичок;1.000000;Обычный;2.000000;Опытный;3.000000;Эксперт;4.000000;Адепт;5.000000;Мастер;6.000000;Нелюдь;7.000000;Богоподобный"
+
+msgid "GameInfo.NoBindString"
+msgstr "[Пусто]"
+
+msgid "GameMessage.SwitchLevelMessage"
+msgstr "Смена уровней"
+
+msgid "GameMessage.LeftMessage"
+msgstr " покинул игру."
+
+msgid "GameMessage.FailedTeamMessage"
+msgstr "Не удалось подобрать команду для игрока"
+
+msgid "GameMessage.FailedPlaceMessage"
+msgstr "Не удалось найти стартовую позицию"
+
+msgid "GameMessage.FailedSpawnMessage"
+msgstr "Не удалось заспаунить игрока"
+
+msgid "GameMessage.EnteredMessage"
+msgstr " присоединился к игре."
+
+msgid "GameMessage.MaxedOutMessage"
+msgstr "Сервер полон."
+
+msgid "GameMessage.OvertimeMessage"
+msgstr "По итогам основного времени счёт равный. Внезапная смерть в овертайме!!!"
+
+msgid "GameMessage.GlobalNameChange"
+msgstr "изменил имя на"
+
+msgid "GameMessage.NewTeamMessage"
+msgstr "сейчас в"
+
+msgid "GameMessage.NoNameChange"
+msgstr "Имя уже используется."
+
+msgid "GameMessage.VoteStarted"
+msgstr "начал голосование."
+
+msgid "GameMessage.VotePassed"
+msgstr "Голосование завершено."
+
+msgid "GameMessage.MustHaveStats"
+msgstr "Для подключения к серверу необходимо включить статистику."
+
+msgid "GameMessage.CantBeSpectator"
+msgstr "Извините, сейчас вы не можете наблюдать за игрой."
+
+msgid "GameMessage.CantBePlayer"
+msgstr "Извините, сейчас вы не можете стать активным игроком."
+
+msgid "GameMessage.BecameSpectator"
+msgstr "наблюдает за игрой."
+
+msgid "GameMessage.NewPlayerMessage"
+msgstr "Новый игрок вступает в игру."
+
+msgid "GameMessage.KickWarning"
+msgstr "Вас скоро исключат за бездействие!"
+
+msgid "GameMessage.NewSpecMessage"
+msgstr "Зритель присоединяется к игре/"
+
+msgid "GameMessage.SpecEnteredMessage"
+msgstr " присоединился как зритель."
+
+msgid "GameMessage.SomeoneBecameSpectator"
+msgstr "Кто-то стал зрителем."
+
+msgid "GameProfile.PositionName[0]"
+msgstr "АВТОВЫБОР"
+
+msgid "GameProfile.PositionName[1]"
+msgstr "ОБОРОНА"
+
+msgid "GameProfile.PositionName[2]"
+msgstr "АТАКА"
+
+msgid "GameProfile.PositionName[3]"
+msgstr "СКИТАНИЕ"
+
+msgid "GameProfile.PositionName[4]"
+msgstr "ПОДДЕРЖКА"
+
+msgid "GameReplicationInfo.GRIPropsDisplayText[0]"
+msgstr "Название сервера"
+
+msgid "GameReplicationInfo.GRIPropsDisplayText[1]"
+msgstr "Имя администратора"
+
+msgid "GameReplicationInfo.GRIPropsDisplayText[2]"
+msgstr "E-mail администратора"
+
+msgid "GameReplicationInfo.GRIPropsDisplayText[3]"
+msgstr "MOTD"
+
+msgid "GameReplicationInfo.GRIPropsDisplayText[4]"
+msgstr "FQDN"
+
+msgid "GameReplicationInfo.GRIPropDescText[0]"
+msgstr "Название сервера, отображающееся в браузере серверов."
+
+msgid "GameReplicationInfo.GRIPropDescText[1]"
+msgstr "Имя администратора сервера."
+
+msgid "GameReplicationInfo.GRIPropDescText[2]"
+msgstr "Почта администратора сервера."
+
+msgid "GameReplicationInfo.GRIPropDescText[3]"
+msgstr "Сообщение дня."
+
+msgid "GameReplicationInfo.GRIPropDescText[4]"
+msgstr "Полное имя домена (если не используется статический IPv4 адрес)"
+
+msgid "Gibbed.DeathString"
+msgstr "%o разлетелся на части."
+
+msgid "Gibbed.FemaleSuicide"
+msgstr "%o превратилась в фарш."
+
+msgid "Gibbed.MaleSuicide"
+msgstr "%o превратился в фарш."
+
+msgid "HUD.ProgressFontName"
+msgstr "UT2003Fonts.FontEurostile12"
+
+msgid "HUD.FontArrayNames[0]"
+msgstr "Engine.DefaultFont"
+
+msgid "HUD.FontArrayNames[1]"
+msgstr "Engine.DefaultFont"
+
+msgid "HUD.FontArrayNames[2]"
+msgstr "Engine.DefaultFont"
+
+msgid "HUD.FontArrayNames[3]"
+msgstr "Engine.DefaultFont"
+
+msgid "HUD.FontArrayNames[4]"
+msgstr "Engine.DefaultFont"
+
+msgid "HUD.FontArrayNames[5]"
+msgstr "Engine.DefaultFont"
+
+msgid "HUD.FontArrayNames[6]"
+msgstr "Engine.DefaultFont"
+
+msgid "HUD.FontArrayNames[7]"
+msgstr "Engine.DefaultFont"
+
+msgid "HUD.FontArrayNames[8]"
+msgstr "Engine.DefaultFont"
+
+msgid "Info.RulesGroup"
+msgstr "Правила"
+
+msgid "Info.GameGroup"
+msgstr "Игра"
+
+msgid "Info.ServerGroup"
+msgstr "Сервер"
+
+msgid "Info.ChatGroup"
+msgstr "Чат"
+
+msgid "Info.BotsGroup"
+msgstr "Боты"
+
+msgid "Info.MapVoteGroup"
+msgstr "Голосование за карту"
+
+msgid "Info.KickVoteGroup"
+msgstr "Исключить голосованием"
+
+msgid "LevelInfo.Title"
+msgstr "Безымянный"
+
+msgid "MaplistManager.DefaultListName"
+msgstr "По умолчанию"
+
+msgid "MaplistManager.InvalidGameType"
+msgstr "не удалось загрузить. Обычно это означает, что файл с расширением .u был удалён, а файл с расширением .int/.rut — нет."
+
+msgid "MaplistManager.ReallyInvalidGameType"
+msgstr "Запрошенный режим '%gametype%' невозможно загрузить."
+
+msgid "MaplistManager.DefaultListExists"
+msgstr "Режим игры уже присутствует в списке!"
+
+msgid "MatSubAction.Desc"
+msgstr "Н/Д"
+
+msgid "Pickup.PickupMessage"
+msgstr "Схватил предмет."
+
+msgid "PlayerController.QuickSaveString"
+msgstr "Быстрое сохранение"
+
+msgid "PlayerController.NoPauseMessage"
+msgstr "Невозможно приостанавить игру"
+
+msgid "PlayerController.ViewingFrom"
+msgstr "Наблюдение от лица"
+
+msgid "PlayerController.OwnCamera"
+msgstr "Наблюдение за собой"
+
+msgid "PlayerReplicationInfo.StringDead"
+msgstr "Мёртв"
+
+msgid "PlayerReplicationInfo.StringSpectating"
+msgstr "Наблюдает"
+
+msgid "PlayerReplicationInfo.StringUnknown"
+msgstr "Неизвестно"
+
+msgid "StreamPlaylistManager.DefaultPlaylistName"
+msgstr "Новый список"
+
+msgid "SubActionCameraEffect.Desc"
+msgstr "Эффект камеры"
+
+msgid "SubActionCameraShake.Desc"
+msgstr "Тряска"
+
+msgid "SubActionFOV.Desc"
+msgstr "Поле зрения"
+
+msgid "SubActionFade.Desc"
+msgstr "Затемнение"
+
+msgid "SubActionGameSpeed.Desc"
+msgstr "Скорость игры"
+
+msgid "SubActionOrientation.Desc"
+msgstr "Ориентация"
+
+msgid "SubActionSceneSpeed.Desc"
+msgstr "Скорость сцены"
+
+msgid "SubActionSubTitle.Desc"
+msgstr "Субтитры"
+
+msgid "SubActionTrigger.Desc"
+msgstr "Триггер"
+
+msgid "Suicided.DeathString"
+msgstr "У %o порвался тромб."
+
+msgid "Suicided.FemaleSuicide"
+msgstr "У %o порвался тромб."
+
+msgid "Suicided.MaleSuicide"
+msgstr "У %o порвался тромб."
+
+msgid "TeamInfo.TeamName"
+msgstr "Команда"
+
+msgid "TeamInfo.ColorNames[0]"
+msgstr "Красные"
+
+msgid "TeamInfo.ColorNames[1]"
+msgstr "Синие"
+
+msgid "TeamInfo.ColorNames[2]"
+msgstr "Зелёные"
+
+msgid "TeamInfo.ColorNames[3]"
+msgstr "Золотые"
+
+msgid "Vehicle.VehiclePositionString"
+msgstr "в транспорте"
+
+msgid "Vehicle.VehicleNameString"
+msgstr "Транспорт"
+
+msgid "VoiceChatReplicationInfo.PublicChannelNames<0>"
+msgstr "Публичный"
+
+msgid "VoiceChatReplicationInfo.PublicChannelNames<1>"
+msgstr "Локальный"
+
+msgid "VoiceChatReplicationInfo.VCDisplayText[0]"
+msgstr "Разрешить голосовой чат"
+
+msgid "VoiceChatReplicationInfo.VCDisplayText[1]"
+msgstr "Разрешить локальный канал"
+
+msgid "VoiceChatReplicationInfo.VCDisplayText[2]"
+msgstr "Дальность локального чата"
+
+msgid "VoiceChatReplicationInfo.VCDisplayText[3]"
+msgstr "Радиус локального чата"
+
+msgid "VoiceChatReplicationInfo.VCDisplayText[4]"
+msgstr "Разрешенные VoIP-кодеки"
+
+msgid "VoiceChatReplicationInfo.VCDisplayText[5]"
+msgstr "Разрешенные сетевые VoIP-кодеки"
+
+msgid "VoiceChatReplicationInfo.VCDescText[0]"
+msgstr "Разрешить голосовой чат на сервере."
+
+msgid "VoiceChatReplicationInfo.VCDescText[1]"
+msgstr "Определяет, будет ли создан 'локальный' канал голосового чата, позволяющий игрокам общаться со всеми в непосредственной близости."
+
+msgid "VoiceChatReplicationInfo.VCDescText[2]"
+msgstr "Максимальное расстояние, на котором можно услышать голос в локальном канале."
+
+msgid "VoiceChatReplicationInfo.VCDescText[3]"
+msgstr "Расстояние затухания локального голосового чата."
+
+msgid "VoiceChatReplicationInfo.VCDescText[4]"
+msgstr "Укажите, какие кодеки присутствуют на сервере и должны использоваться в сетевых играх."
+
+msgid "VoiceChatReplicationInfo.VCDescText[5]"
+msgstr "Укажите, какие кодеки присутствуют на сервере и должны использоваться в играх по локальной сети."
+
+msgid "VoiceChatReplicationInfo.InstalledCodec<0>.CodecName"
+msgstr "Наименьшая задержка"
+
+msgid "VoiceChatReplicationInfo.InstalledCodec<0>.CodecDescription"
+msgstr "(4.8kbps) - Меньшая нагрузка на сеть, но низкое качество."
+
+msgid "VoiceChatReplicationInfo.InstalledCodec<1>.CodecName"
+msgstr "Лучшее качество"
+
+msgid "VoiceChatReplicationInfo.InstalledCodec<1>.CodecDescription"
+msgstr "(9.6kbps) - Использует больше трафика, но при этом качество лучше."
+
+msgid "Volume.LocationName"
+msgstr "неопределено"
+
+msgid "Weapon.MessageNoAmmo"
+msgstr " без боеприпасов"
+
+msgid "WeaponPickup.PickupMessage"
+msgstr "Вы подобрали оружие"
+
+msgid "XBoxPlayerInput.LookPresets[0].PresetName"
+msgstr "Линейный"
+
+msgid "XBoxPlayerInput.LookPresets[1].PresetName"
+msgstr "Экспонента"
+
+msgid "XBoxPlayerInput.LookPresets[2].PresetName"
+msgstr "Гибрид"
+
+msgid "XBoxPlayerInput.LookPresets[3].PresetName"
+msgstr "Пользовательский"
+
+msgid "fell.DeathString"
+msgstr "%k столкнул %o в пропасть."
+
+msgid "fell.FemaleSuicide"
+msgstr "%o разбежавшись прыгнула со скалы."
+
+msgid "fell.MaleSuicide"
+msgstr "%o разбежавшись прыгнул со скалы."

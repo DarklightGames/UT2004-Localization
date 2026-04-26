@@ -1,0 +1,87 @@
+msgid ""
+msgstr ""
+"Language: he\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain\n"
+"Content-Transfer-Encoding: 8bit; charset=UTF-8\n"
+
+msgid "ClassicSniperAmmo.ItemName"
+msgstr "םיפלצ ירודכ"
+
+msgid "ClassicSniperAmmoPickup.PickupMessage"
+msgstr ".םיפלצ תשומחת תפסא"
+
+msgid "ClassicSniperRifle.Description"
+msgstr ".שארב עוגפל לגוסמ התא םא דחוימב ,חווט לכב ינלטק קשנ אוה X10 תנווכו ההובג עול תוריהמ לעב םיפלצ הבור"
+
+msgid "ClassicSniperRifle.ItemName"
+msgstr "Sniper Rifle"
+
+msgid "ClassicSniperRiflePickup.PickupMessage"
+msgstr ".Sniper Rifle-ה תא תלביק"
+
+msgid "DamTypeClassicHeadshot.DeathString"
+msgstr ".%o לש תלוגלוגה ךרד רודכ חלש %k"
+
+msgid "DamTypeClassicHeadshot.FemaleSuicide"
+msgstr ".שארב המצעל התרי %o"
+
+msgid "DamTypeClassicHeadshot.MaleSuicide"
+msgstr ".שארב ומצעל הרי %o"
+
+msgid "DamTypeClassicSniper.DeathString"
+msgstr ".%o תא ררוח %k"
+
+msgid "DamTypeClassicSniper.FemaleSuicide"
+msgstr ".לגרב המצעל התרי %o"
+
+msgid "DamTypeClassicSniper.MaleSuicide"
+msgstr ".לגרב ומצעל הרי %o"
+
+msgid "MutUTClassic.DJString"
+msgstr "Double Jump רשפא"
+
+msgid "MutUTClassic.WDString"
+msgstr "Wall Dodge רשפא"
+
+msgid "MutUTClassic.DDJString"
+msgstr "Dodge Double Jump רשפא"
+
+msgid "MutUTClassic.DJHelp"
+msgstr ".הציפקה אישב Double Jump עצבל םילוכי םינקחש ,הליעפ תורשפאה םא"
+
+msgid "MutUTClassic.WDHelp"
+msgstr ".תוריקמ ףחדיהל םילוכי םינקחש ,הליעפ תורשפאה םא"
+
+msgid "MutUTClassic.DDJHelp"
+msgstr ".׳גדודה תוציפק אישב Double Jump עצבל םילוכי םינקחש ,הליעפ תורשפאה םא"
+
+msgid "MutUTClassic.WeapString"
+msgstr "קשנה קזנ תא הנש"
+
+msgid "MutUTClassic.WeapHelp"
+msgstr ".קזנ רתויל םימרוג קשנה ילכ ,הליעפ תורשפאה םא"
+
+msgid "MutUTClassic.TranslocString"
+msgstr "Translocator-ה תא הנש"
+
+msgid "MutUTClassic.TranslocHelp"
+msgstr ".רתוי רהמ שדחמ ןעטנ Translocator-ה ,הליעפ תורשפאה םא"
+
+msgid "MutUTClassic.FriendlyName"
+msgstr "UT Classic"
+
+msgid "MutUTClassic.Description"
+msgstr ".תויסאלק העונת תויורשפאו םייסאלק UT יקשנ"
+
+msgid "MutUseLightning.FriendlyName"
+msgstr "Lightning Guns"
+
+msgid "MutUseLightning.Description"
+msgstr ".Lightning Guns-ב םיפלצה יבור לכ תא ףלחה"
+
+msgid "MutUseSniper.FriendlyName"
+msgstr "Sniper Rifles"
+
+msgid "MutUseSniper.Description"
+msgstr ".Sniper Rifles-ב Lightning-ה יבור לכ תא ףלחה"

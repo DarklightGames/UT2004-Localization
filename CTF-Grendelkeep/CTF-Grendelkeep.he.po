@@ -1,0 +1,201 @@
+msgid ""
+msgstr ""
+"Language: he\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain\n"
+"Content-Transfer-Encoding: 8bit; charset=UTF-8\n"
+
+msgid "LevelInfo0.Title"
+msgstr "Grendelkeep"
+
+msgid "LevelInfo12.Title"
+msgstr "Grendelkeep"
+
+msgid "LevelInfo6.Title"
+msgstr "Grendelkeep"
+
+msgid "LevelSummary.Title"
+msgstr "Grendelkeep"
+
+msgid "LevelSummary.Description"
+msgstr ".רתוי הברה קומע םתכ ריתוה ןאכ לדגש עורה ךא ,םדה תא ףטש ילוא םשגה .תחתמש םילפאה םיבולכב לדיגש םירוציל לכאמל ךלשוהו ולש וישנא ידיב תומוחה ןמ ררגנ Callas-ש רחאל בקריהל רתונש ,םיינטשה וינבממ ןורחאה אוה Grendelkeep .ומצעב הנבש תוריזב ויריסאב םתוא חלישו ,םיירזכאו םימוצע םירוצי לדיג אוה .םתומל םתוא חלשש ינפל ויביוא תא תונעל הנהנש ,רזכאו חושק םדא היה Prieth Callas"
+
+msgid "ZoneInfo0.LocationName"
+msgstr "לוחכה ישארה רדחה"
+
+msgid "ZoneInfo1.LocationName"
+msgstr "לודגה םלואה"
+
+msgid "ZoneInfo10.LocationName"
+msgstr "זכרמה"
+
+msgid "ZoneInfo11.LocationName"
+msgstr "לוחכה ישארה םלואה"
+
+msgid "ZoneInfo12.LocationName"
+msgstr "לודגה םלואה"
+
+msgid "ZoneInfo13.LocationName"
+msgstr "לוחכה ןותחתה Flak-ה םלוא"
+
+msgid "ZoneInfo14.LocationName"
+msgstr "לוחכה ןותחתה םלואה"
+
+msgid "ZoneInfo2.LocationName"
+msgstr "לוחכה סיסבה"
+
+msgid "ZoneInfo28.LocationName"
+msgstr "הלוחכה העפוהה"
+
+msgid "ZoneInfo3.LocationName"
+msgstr "הלוחכה העפוהה"
+
+msgid "ZoneInfo30.LocationName"
+msgstr "לוחכה ישארה רדחה"
+
+msgid "ZoneInfo31.LocationName"
+msgstr "לודגה םלואה"
+
+msgid "ZoneInfo32.LocationName"
+msgstr "לודגה םלואה םלוא"
+
+msgid "ZoneInfo33.LocationName"
+msgstr "לודגה Amp-ה םלוא"
+
+msgid "ZoneInfo34.LocationName"
+msgstr "ןוילעה Rocket-ה םלוא"
+
+msgid "ZoneInfo35.LocationName"
+msgstr "ןוילעה Rocket-ה םלוא"
+
+msgid "ZoneInfo36.LocationName"
+msgstr "ןוילעה Rocket-ה םלוא"
+
+msgid "ZoneInfo37.LocationName"
+msgstr "Mini-ה םלוא"
+
+msgid "ZoneInfo38.LocationName"
+msgstr "Mini-ה םלוא"
+
+msgid "ZoneInfo39.LocationName"
+msgstr "לודגה לדגמה"
+
+msgid "ZoneInfo4.LocationName"
+msgstr "לוחכה ישארה רדחה"
+
+msgid "ZoneInfo40.LocationName"
+msgstr "םיפלצה ןק"
+
+msgid "ZoneInfo41.LocationName"
+msgstr "לודגה םלואה םלוא"
+
+msgid "ZoneInfo42.LocationName"
+msgstr "ןותחתה Flak-ה םלוא"
+
+msgid "ZoneInfo43.LocationName"
+msgstr "לודגה םלואה םלוא"
+
+msgid "ZoneInfo44.LocationName"
+msgstr "לודגה םלואה"
+
+msgid "ZoneInfo45.LocationName"
+msgstr "םודאה ןותחתה Flak-ה םלוא"
+
+msgid "ZoneInfo47.LocationName"
+msgstr "לודגה םלואה"
+
+msgid "ZoneInfo48.LocationName"
+msgstr "לודגה םלואה םלוא"
+
+msgid "ZoneInfo49.LocationName"
+msgstr "לודגה Amp-ה םלוא"
+
+msgid "ZoneInfo5.LocationName"
+msgstr "הלוחכה העפוהה"
+
+msgid "ZoneInfo50.LocationName"
+msgstr "םודאה ישארה רדחה"
+
+msgid "ZoneInfo51.LocationName"
+msgstr "םודאה ישארה רדחה"
+
+msgid "ZoneInfo52.LocationName"
+msgstr "םודאה סיסבה"
+
+msgid "ZoneInfo53.LocationName"
+msgstr "המודאה העפוהה"
+
+msgid "ZoneInfo54.LocationName"
+msgstr "המודאה העפוהה"
+
+msgid "ZoneInfo55.LocationName"
+msgstr "המודאה העפוהה"
+
+msgid "ZoneInfo56.LocationName"
+msgstr "םודאה םיפלצה םלוא"
+
+msgid "ZoneInfo57.LocationName"
+msgstr "םודאה םיפלצה םלוא"
+
+msgid "ZoneInfo58.LocationName"
+msgstr "תומודאה תולגועמה תוגרדמה"
+
+msgid "ZoneInfo59.LocationName"
+msgstr "זכרמה"
+
+msgid "ZoneInfo6.LocationName"
+msgstr "לוחכה םיפלצה םלוא"
+
+msgid "ZoneInfo60.LocationName"
+msgstr "ןוילעה Rocket-ה םלוא"
+
+msgid "ZoneInfo61.LocationName"
+msgstr "םודאה ישארה םלואה"
+
+msgid "ZoneInfo62.LocationName"
+msgstr "ןוילעה Rocket-ה םלוא"
+
+msgid "ZoneInfo64.LocationName"
+msgstr "םודאה ןותחתה םלואה"
+
+msgid "ZoneInfo65.LocationName"
+msgstr "םודאה ישארה רדחה"
+
+msgid "ZoneInfo66.LocationName"
+msgstr "לודגה םלואה"
+
+msgid "ZoneInfo67.LocationName"
+msgstr "לודגה םלואה"
+
+msgid "ZoneInfo68.LocationName"
+msgstr "ןוילעה Rocket-ה םלוא"
+
+msgid "ZoneInfo69.LocationName"
+msgstr "Mini-ה םלוא"
+
+msgid "ZoneInfo7.LocationName"
+msgstr "לוחכה םיפלצה םלוא"
+
+msgid "ZoneInfo70.LocationName"
+msgstr "Mini-ה םלוא"
+
+msgid "ZoneInfo72.LocationName"
+msgstr "םיפלצה ןק"
+
+msgid "ZoneInfo73.LocationName"
+msgstr "םיפלצה ןק"
+
+msgid "ZoneInfo74.LocationName"
+msgstr "לודגה םלואה םלוא"
+
+msgid "ZoneInfo76.LocationName"
+msgstr "לודגה םלואה םלוא"
+
+msgid "ZoneInfo77.LocationName"
+msgstr "לודגה םלואה"
+
+msgid "ZoneInfo8.LocationName"
+msgstr "תולוחכה תולגועמה תוגרדמה"
+
+msgid "ZoneInfo9.LocationName"
+msgstr "זכרמה"

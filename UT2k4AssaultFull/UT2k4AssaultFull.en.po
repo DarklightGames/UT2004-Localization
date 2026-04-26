@@ -1,0 +1,93 @@
+msgid ""
+msgstr ""
+"Language: en\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain\n"
+"Content-Transfer-Encoding: 8bit; charset=UTF-8\n"
+
+msgid "ASTurret_IonCannon.VehiclePositionString"
+msgstr "manning an Ion Cannon"
+
+msgid "ASTurret_IonCannon.VehicleNameString"
+msgstr "Ion Cannon"
+
+msgid "ASTurret_LinkTurret.VehiclePositionString"
+msgstr "manning a Link Turret"
+
+msgid "ASTurret_LinkTurret.VehicleNameString"
+msgstr "Link Turret"
+
+msgid "ASVehicle_SpaceFighter_Human.VehiclePositionString"
+msgstr "in a spacefighter"
+
+msgid "ASVehicle_SpaceFighter_Human.VehicleNameString"
+msgstr "Human Spacefighter"
+
+msgid "ASVehicle_SpaceFighter_Skaarj.VehicleNameString"
+msgstr "Skaarj Spacefighter"
+
+msgid "DamTypeBallTurretPlasma.DeathString"
+msgstr "%o was served an extra helping of %k's plasma."
+
+msgid "DamTypeBallTurretPlasma.FemaleSuicide"
+msgstr "%o fried herself with her own plasma blast."
+
+msgid "DamTypeBallTurretPlasma.MaleSuicide"
+msgstr "%o fried himself with his own plasma blast."
+
+msgid "DamTypeIonCannonBlast.DeathString"
+msgstr "%o was OBLITERATED by %k"
+
+msgid "DamTypeIonCannonBlast.FemaleSuicide"
+msgstr "%o was OBLITERATED"
+
+msgid "DamTypeIonCannonBlast.MaleSuicide"
+msgstr "%o was OBLITERATED"
+
+msgid "DamTypeLinkTurretBeam.DeathString"
+msgstr "%o was carved up by %k's green shaft."
+
+msgid "DamTypeLinkTurretBeam.FemaleSuicide"
+msgstr "%o shafted herself."
+
+msgid "DamTypeLinkTurretBeam.MaleSuicide"
+msgstr "%o shafted himself."
+
+msgid "DamTypeLinkTurretPlasma.DeathString"
+msgstr "%o was served an extra helping of %k's plasma."
+
+msgid "DamTypeLinkTurretPlasma.FemaleSuicide"
+msgstr "%o fried herself with her own plasma blast."
+
+msgid "DamTypeLinkTurretPlasma.MaleSuicide"
+msgstr "%o fried himself with his own plasma blast."
+
+msgid "DamTypeSpaceFighterLaser.DeathString"
+msgstr "%o was served an extra helping of %k's lasers."
+
+msgid "DamTypeSpaceFighterLaser.FemaleSuicide"
+msgstr "%o fried herself with her own laser blast."
+
+msgid "DamTypeSpaceFighterLaser.MaleSuicide"
+msgstr "%o fried himself with his own laser blast."
+
+msgid "DamTypeSpaceFighterMissile.DeathString"
+msgstr "%o couldn't avoid %k's missile."
+
+msgid "DamTypeSpaceFighterMissile.FemaleSuicide"
+msgstr "%o blasted herself out of space."
+
+msgid "DamTypeSpaceFighterMissile.MaleSuicide"
+msgstr "%o blasted himself out of space."
+
+msgid "Weapon_LinkTurret.ItemName"
+msgstr "Turret weapon"
+
+msgid "Weapon_SpaceFighter.ItemName"
+msgstr "SpaceFighter weapon"
+
+msgid "Weapon_Turret.ItemName"
+msgstr "Turret weapon"
+
+msgid "Weapon_Turret_IonCannon.ItemName"
+msgstr "Ion Cannon Turret weapon"

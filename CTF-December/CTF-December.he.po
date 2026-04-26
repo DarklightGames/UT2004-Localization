@@ -1,0 +1,138 @@
+msgid ""
+msgstr ""
+"Language: he\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain\n"
+"Content-Transfer-Encoding: 8bit; charset=UTF-8\n"
+
+msgid "LevelInfo0.Title"
+msgstr "December"
+
+msgid "LevelSummary.Title"
+msgstr "December"
+
+msgid "ZoneInfo0.LocationName"
+msgstr "הלוחכה הנותחתה השיגה"
+
+msgid "ZoneInfo1.LocationName"
+msgstr "לוחכה חטשמה"
+
+msgid "ZoneInfo10.LocationName"
+msgstr "המודאה רוניצה תאיצי"
+
+msgid "ZoneInfo11.LocationName"
+msgstr "םודאה לגדל השיגה"
+
+msgid "ZoneInfo12.LocationName"
+msgstr ")ןימי( תומודאה תותלדה"
+
+msgid "ZoneInfo13.LocationName"
+msgstr "2 המודאה תילעמה"
+
+msgid "ZoneInfo14.LocationName"
+msgstr "לוחכה רקנובה לש הכימתה את"
+
+msgid "ZoneInfo16.LocationName"
+msgstr "םודאה לגדה סיסב"
+
+msgid "ZoneInfo17.LocationName"
+msgstr "םודאה ןוילעה לגדה סיסב"
+
+msgid "ZoneInfo18.LocationName"
+msgstr "לוחכה הסינכה םלוא"
+
+msgid "ZoneInfo19.LocationName"
+msgstr "תולוחכה הסינכה תוגרדמ"
+
+msgid "ZoneInfo20.LocationName"
+msgstr "הלוחכה האובמה"
+
+msgid "ZoneInfo21.LocationName"
+msgstr "המודאה הנותחתה השיגה"
+
+msgid "ZoneInfo22.LocationName"
+msgstr "לוחכה תמוצה"
+
+msgid "ZoneInfo23.LocationName"
+msgstr "לוחכה השיגה םלוא"
+
+msgid "ZoneInfo24.LocationName"
+msgstr ")לאמש( תולוחכה תותלדה"
+
+msgid "ZoneInfo25.LocationName"
+msgstr "הלוחכה רוניצה תאיצי"
+
+msgid "ZoneInfo26.LocationName"
+msgstr "לוחכה לגדל השיגה"
+
+msgid "ZoneInfo27.LocationName"
+msgstr "םודאה הסינכה םלוא"
+
+msgid "ZoneInfo28.LocationName"
+msgstr ")ןימי( תולוחכה תותלדה"
+
+msgid "ZoneInfo29.LocationName"
+msgstr "2 הלוחכה תילעמה"
+
+msgid "ZoneInfo3.LocationName"
+msgstr "תומודאה הסינכה תוגרדמ"
+
+msgid "ZoneInfo31.LocationName"
+msgstr "לוחכה לגדה סיסב"
+
+msgid "ZoneInfo32.LocationName"
+msgstr "לוחכה ןוילעה לגדה סיסב"
+
+msgid "ZoneInfo34.LocationName"
+msgstr "לוחכה רקנובה"
+
+msgid "ZoneInfo35.LocationName"
+msgstr "לוחכה רקנובה"
+
+msgid "ZoneInfo36.LocationName"
+msgstr "םודאה ןותחתה ןורדסמה"
+
+msgid "ZoneInfo38.LocationName"
+msgstr "הניגעה יפיצר"
+
+msgid "ZoneInfo39.LocationName"
+msgstr "םודאה תילעמה רדח"
+
+msgid "ZoneInfo4.LocationName"
+msgstr "המודאה האובמה"
+
+msgid "ZoneInfo40.LocationName"
+msgstr "לוחכה ןותחתה ןורדסמה"
+
+msgid "ZoneInfo41.LocationName"
+msgstr "םודאה רזעה םלוא"
+
+msgid "ZoneInfo42.LocationName"
+msgstr "לוחכה תילעמה רדח"
+
+msgid "ZoneInfo43.LocationName"
+msgstr "לוחכה רזעה םלוא"
+
+msgid "ZoneInfo44.LocationName"
+msgstr "1 המודאה תילעמה"
+
+msgid "ZoneInfo45.LocationName"
+msgstr "1 הלוחכה תילעמה"
+
+msgid "ZoneInfo46.LocationName"
+msgstr "םודאה רקנובה"
+
+msgid "ZoneInfo47.LocationName"
+msgstr "םודאה רקנובה לש הכימתה את"
+
+msgid "ZoneInfo5.LocationName"
+msgstr "םודאה חטשמה"
+
+msgid "ZoneInfo6.LocationName"
+msgstr "םודאה תמוצה"
+
+msgid "ZoneInfo7.LocationName"
+msgstr ")לאמש( תומודאה תותלדה"
+
+msgid "ZoneInfo8.LocationName"
+msgstr "םודאה השיגה םלוא"

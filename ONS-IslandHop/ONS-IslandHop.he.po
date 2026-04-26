@@ -1,0 +1,87 @@
+msgid ""
+msgstr ""
+"Language: he\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain\n"
+"Content-Transfer-Encoding: 8bit; charset=UTF-8\n"
+
+msgid "LevelInfo0.Title"
+msgstr "Island Hop"
+
+msgid "LevelSummary.Title"
+msgstr "Island Hop"
+
+msgid "LevelSummary.Description"
+msgstr ".הרובחתל תירקיעה הריחבה היהת Manta-ה .ברקל רישי ביתנ םיקפסמ םניא ךא ,םייעקרק בכר ילכל םיניוצמ םנמא הלאה םירשגה .םייאה ןיב תעכ תרבחמ םירשג תרדס ,רינרוטב שומישל בסוהש רחאל .21-ה האמה לש תוישונאה תומחלמב רעשכ םעפ שמיש הזה ישעגה גלפיכראה"
+
+msgid "Volume0.LocationName"
+msgstr "יברעמ-םורדה יאה"
+
+msgid "Volume1.LocationName"
+msgstr "יברעמ-םורדה יאה"
+
+msgid "Volume10.LocationName"
+msgstr "םודאה סיסבה"
+
+msgid "Volume11.LocationName"
+msgstr "יברעמה יאה"
+
+msgid "Volume12.LocationName"
+msgstr "יברעמ-ןופצה יאה"
+
+msgid "Volume13.LocationName"
+msgstr "(1) יברעמ-ןופצה תמוצה"
+
+msgid "Volume14.LocationName"
+msgstr "יברעמ-ןופצה יאה"
+
+msgid "Volume15.LocationName"
+msgstr "יחרזמ-ןופצה יאה"
+
+msgid "Volume16.LocationName"
+msgstr "יחרזמ-ןופצה יאה"
+
+msgid "Volume17.LocationName"
+msgstr "יחרזמ-ןופצה יאה"
+
+msgid "Volume18.LocationName"
+msgstr "(4) לוחכה םיירפה תמוצ"
+
+msgid "Volume19.LocationName"
+msgstr "יחרזמה יאה"
+
+msgid "Volume2.LocationName"
+msgstr "יברעמ-םורדה יאה"
+
+msgid "Volume20.LocationName"
+msgstr "ןטקה יחרזמ-ןופצה יאה"
+
+msgid "Volume21.LocationName"
+msgstr "לוחכה סיסבה"
+
+msgid "Volume22.LocationName"
+msgstr "יחרזמה יאה"
+
+msgid "Volume23.LocationName"
+msgstr "יחרזמ-םורדה יאה"
+
+msgid "Volume24.LocationName"
+msgstr "(3) יחרזמ-םורדה תמוצה"
+
+msgid "Volume25.LocationName"
+msgstr "יחרזמ-םורדה יאה"
+
+msgid "Volume26.LocationName"
+msgstr "שעגה רה"
+
+msgid "Volume3.LocationName"
+msgstr "(2) םודאה םיירפה תמוצ"
+
+msgid "Volume5.LocationName"
+msgstr "יברעמה יאה"
+
+msgid "Volume9.LocationName"
+msgstr "ןטקה יברעמ-םורדה יאה"
+
+msgid "ZoneInfo1.LocationName"
+msgstr "ץוחב"

@@ -1,0 +1,1221 @@
+msgid ""
+msgstr ""
+"Language: de\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain\n"
+"Content-Transfer-Encoding: 8bit; charset=UTF-8\n"
+
+msgid "Public.Object.Name"
+msgstr "XGame.RobotVoice"
+
+msgid "Public.Object.Class"
+msgstr "Class"
+
+msgid "Public.Object.MetaClass"
+msgstr "XGame.xVoicePack"
+
+msgid "AlienFemaleVoice.TauntString[21]"
+msgstr "Leck mich"
+
+msgid "AlienFemaleVoice.TauntString[22]"
+msgstr "Camper!"
+
+msgid "AlienFemaleVoice.TauntString[23]"
+msgstr "Dummbeutel!"
+
+msgid "AlienFemaleVoice.TauntString[24]"
+msgstr "Spammer!"
+
+msgid "AlienFemaleVoice.TauntString[25]"
+msgstr "Lutscher"
+
+msgid "AlienFemaleVoice.TauntString[26]"
+msgstr "Erzähl es jemand anderem"
+
+msgid "AlienFemaleVoice.TauntString[27]"
+msgstr "Du Schwachkopf!"
+
+msgid "AlienFemaleVoice.VoicePackName"
+msgstr "Weibliches Alien"
+
+msgid "AlienMaleVoice.TauntString[21]"
+msgstr "Leck mich"
+
+msgid "AlienMaleVoice.TauntString[22]"
+msgstr "Camper!"
+
+msgid "AlienMaleVoice.TauntString[23]"
+msgstr "Dummbeutel!"
+
+msgid "AlienMaleVoice.TauntString[24]"
+msgstr "Spammer!"
+
+msgid "AlienMaleVoice.TauntString[25]"
+msgstr "Lutscher"
+
+msgid "AlienMaleVoice.TauntString[26]"
+msgstr "Erzähl es jemand anderem"
+
+msgid "AlienMaleVoice.TauntString[27]"
+msgstr "Du Schwachkopf!"
+
+msgid "AlienMaleVoice.VoicePackName"
+msgstr "Männliches Alien"
+
+msgid "BloodRites.ChallengeName"
+msgstr "Blutige Rituale"
+
+msgid "BloodRites.ChallengeDescription"
+msgstr "Fordern Sie ein gegnerisches Team auf, um einen seiner Mitspieler zu spielen."
+
+msgid "BossDM.GameName"
+msgstr "Championship Match"
+
+msgid "CLOnslaught.EntryLabels<0>"
+msgstr "Hit & Run"
+
+msgid "CLOnslaught.EntryLabels<1>"
+msgstr "Roadkill"
+
+msgid "CLOnslaught.EntryLabels<2>"
+msgstr "Straßenschießerei"
+
+msgid "CLOnslaught.EntryLabels<3>"
+msgstr "Armageddon"
+
+msgid "CLOnslaught.EntryLabels<4>"
+msgstr "Straßenkrieger"
+
+msgid "ChallengeGame.msgGotChallenged"
+msgstr "Wir wurden herausgefordert"
+
+msgid "ChallengeGame.msgWeChallenged"
+msgstr "Wir haben herausgefordert"
+
+msgid "ChallengeGame.msgFor"
+msgstr "für"
+
+msgid "ChampRosterFinal.TeamName"
+msgstr "Championship Match"
+
+msgid "ChampRosterSemiFinal.TeamName"
+msgstr "Championship Match"
+
+msgid "ComboBerserk.ExecMessage"
+msgstr "Berserker!"
+
+msgid "ComboDefensive.ExecMessage"
+msgstr "Booster!"
+
+msgid "ComboInvis.ExecMessage"
+msgstr "Unsichtbar!"
+
+msgid "ComboSpeed.ExecMessage"
+msgstr "Geschwindigkeit!"
+
+msgid "DMRosterBeatTeam.TeamName"
+msgstr "Death Match"
+
+msgid "DMRosterGael.TeamName"
+msgstr "Death Match"
+
+msgid "DMRosterLeviathan.TeamName"
+msgstr "Death Match"
+
+msgid "DMRosterOceanic.TeamName"
+msgstr "Death Match"
+
+msgid "DMRosterTrainingDay.TeamName"
+msgstr "Death Match"
+
+msgid "DamTypeIonVolume.DeathString"
+msgstr "%o wurde von %k AUSGELÖSCHT!"
+
+msgid "DamTypeIonVolume.FemaleSuicide"
+msgstr "%o wurde AUSGELÖSCHT"
+
+msgid "DamTypeIonVolume.MaleSuicide"
+msgstr "%o wurde AUSGELÖSCHT"
+
+msgid "IonCannonKillWarning.CountDownTrailer"
+msgstr "..."
+
+msgid "IonCannonKillWarning.WarningString"
+msgstr "Ein Ionen-Satellit im Orbit zielt auf Sie!"
+
+msgid "JuggFemaleVoice.TauntString[21]"
+msgstr "Das Leben ist Schmerz, finde dich damit ab."
+
+msgid "JuggFemaleVoice.TauntString[22]"
+msgstr "Genau zwischen die Augen"
+
+msgid "JuggFemaleVoice.TauntString[23]"
+msgstr "Sammelt sie ein und packt sie in den Sack"
+
+msgid "JuggFemaleVoice.TauntString[24]"
+msgstr "Das war fies."
+
+msgid "JuggFemaleVoice.TauntString[25]"
+msgstr "Bluten kannst Du besser als schießen."
+
+msgid "JuggFemaleVoice.TauntString[26]"
+msgstr "Du bist schlecht."
+
+msgid "JuggFemaleVoice.TauntString[27]"
+msgstr "Leck mich"
+
+msgid "JuggFemaleVoice.OtherString[32]"
+msgstr "Ich kann meine Beine nicht spüren."
+
+msgid "JuggFemaleVoice.OtherString[33]"
+msgstr "Netter Schuss"
+
+msgid "JuggFemaleVoice.VoicePackName"
+msgstr "Weibl. Juggernaut"
+
+msgid "JuggMaleVoice.TauntString[21]"
+msgstr "Das Leben ist Schmerz, finde dich damit ab."
+
+msgid "JuggMaleVoice.TauntString[22]"
+msgstr "Genau zwischen die Augen"
+
+msgid "JuggMaleVoice.TauntString[23]"
+msgstr "Sammelt sie ein und packt sie in den Sack"
+
+msgid "JuggMaleVoice.TauntString[24]"
+msgstr "Das war fies."
+
+msgid "JuggMaleVoice.TauntString[25]"
+msgstr "Bluten kannst Du besser als schießen."
+
+msgid "JuggMaleVoice.TauntString[26]"
+msgstr "Du bist schlecht."
+
+msgid "JuggMaleVoice.OtherString[32]"
+msgstr "Ich kann meine Beine nicht spüren."
+
+msgid "JuggMaleVoice.OtherString[33]"
+msgstr "Netter Schuss"
+
+msgid "JuggMaleVoice.VoicePackName"
+msgstr "Männl. Juggernaut"
+
+msgid "LavaVolume.LocationName"
+msgstr "in Lava"
+
+msgid "ManoEMano.ChallengeName"
+msgstr "Anführerkampf"
+
+msgid "ManoEMano.ChallengeDescription"
+msgstr "Ein Kampf Mann gegen Mann zwischen Anführern."
+
+msgid "MercFemaleVoice.TauntString[21]"
+msgstr "Ducke dich schneller beim nächsten Mal"
+
+msgid "MercFemaleVoice.TauntString[22]"
+msgstr "Halte still, verdammt"
+
+msgid "MercFemaleVoice.TauntString[23]"
+msgstr "Heilige Scheiße"
+
+msgid "MercFemaleVoice.TauntString[24]"
+msgstr "Halte einfach still, und ich mache es schnell."
+
+msgid "MercFemaleVoice.TauntString[25]"
+msgstr "Tötet sie alle"
+
+msgid "MercFemaleVoice.TauntString[26]"
+msgstr "Festgenagelt"
+
+msgid "MercFemaleVoice.TauntString[27]"
+msgstr "Noch nicht einmal knapp"
+
+msgid "MercFemaleVoice.TauntString[28]"
+msgstr "Aus dem Weg"
+
+msgid "MercFemaleVoice.TauntString[29]"
+msgstr "Nimm das"
+
+msgid "MercFemaleVoice.TauntString[30]"
+msgstr "Versuche, die Sicherheit auszuschalten"
+
+msgid "MercFemaleVoice.TauntAbbrev[24]"
+msgstr "Halte einfach still."
+
+msgid "MercFemaleVoice.OtherString[32]"
+msgstr "Nicht schlecht"
+
+msgid "MercFemaleVoice.VoicePackName"
+msgstr "Weiblicher Söldner"
+
+msgid "MercMaleVoice.TauntString[21]"
+msgstr "Ducke dich schneller beim nächsten Mal"
+
+msgid "MercMaleVoice.TauntString[22]"
+msgstr "Halte still, verdammt"
+
+msgid "MercMaleVoice.TauntString[23]"
+msgstr "Heilige Scheiße"
+
+msgid "MercMaleVoice.TauntString[24]"
+msgstr "Halte einfach still, und ich mache es schnell."
+
+msgid "MercMaleVoice.TauntString[25]"
+msgstr "Tötet sie alle"
+
+msgid "MercMaleVoice.TauntString[26]"
+msgstr "Festgenagelt"
+
+msgid "MercMaleVoice.TauntString[27]"
+msgstr "Noch nicht einmal knapp"
+
+msgid "MercMaleVoice.TauntString[28]"
+msgstr "Aus dem Weg"
+
+msgid "MercMaleVoice.TauntString[29]"
+msgstr "Nimm das"
+
+msgid "MercMaleVoice.TauntString[30]"
+msgstr "Versuche, die Sicherheit auszuschalten"
+
+msgid "MercMaleVoice.TauntString[31]"
+msgstr "Du stirbst zu schnell."
+
+msgid "MercMaleVoice.TauntAbbrev[24]"
+msgstr "Halte einfach still."
+
+msgid "MercMaleVoice.OtherString[32]"
+msgstr "Nicht schlecht"
+
+msgid "MercMaleVoice.VoicePackName"
+msgstr "Männlicher Söldner"
+
+msgid "MultiKillMessage.KillString[0]"
+msgstr "Doppel-Kill!"
+
+msgid "MultiKillMessage.KillString[1]"
+msgstr "Multi-Kill!"
+
+msgid "MultiKillMessage.KillString[2]"
+msgstr "Mega-Kill!!"
+
+msgid "MultiKillMessage.KillString[3]"
+msgstr "ULTRA-KILL!!"
+
+msgid "MultiKillMessage.KillString[4]"
+msgstr "M O N S T E R K I L L !!!"
+
+msgid "MultiKillMessage.KillString[5]"
+msgstr "H A A R S T R Ä U B E N D !!!"
+
+msgid "MultiKillMessage.KillString[6]"
+msgstr "H E I L I G E   S C H E I S S E !"
+
+msgid "MutFastWeapSwitch.FriendlyName"
+msgstr "UT2003 Stil"
+
+msgid "MutFastWeapSwitch.Description"
+msgstr "Schnelles Waffenwechseln und Ausweichmanöver im UT2003-Stil."
+
+msgid "MutInstaGib.TranslocDisplayText"
+msgstr "Translocator erlauben"
+
+msgid "MutInstaGib.BoostDisplayText"
+msgstr "Teamkameraden-Boosts erlauben"
+
+msgid "MutInstaGib.TranslocDescText"
+msgstr "Spieler erhalten einen Translocator in ihrem Inventar."
+
+msgid "MutInstaGib.BoostDescText"
+msgstr "Teamkameraden bekommen einen gewaltigen Boost, wenn sie vom InstaGib Rifle getroffen werden."
+
+msgid "MutInstaGib.FriendlyName"
+msgstr "InstaGib"
+
+msgid "MutInstaGib.Description"
+msgstr "Sofortige Kills mit modifizierten Shock-Rifles."
+
+msgid "MutNoAdrenaline.FriendlyName"
+msgstr "Kein Adrenalin"
+
+msgid "MutNoAdrenaline.Description"
+msgstr "Adrenalin-Pickups werden von der Map entfernt."
+
+msgid "MutQuadJump.FriendlyName"
+msgstr "Vierfach-Sprung"
+
+msgid "MutQuadJump.Description"
+msgstr "Wenn ein Doppelsprung einfach nicht genug ist."
+
+msgid "MutRegen.FriendlyName"
+msgstr "Regenerierung"
+
+msgid "MutRegen.Description"
+msgstr "Regenerierung der Gesundheit"
+
+msgid "MutSlomoDeath.FriendlyName"
+msgstr "Zeitlupen-Leichen"
+
+msgid "MutSlomoDeath.Description"
+msgstr "Der Tod hat keine Eile."
+
+msgid "MutSpeciesStats.FriendlyName"
+msgstr "Spez.-Statistik"
+
+msgid "MutSpeciesStats.Description"
+msgstr "Für jede Spezies eigene Kampf-Statistiken."
+
+msgid "MutUDamageReward.FriendlyName"
+msgstr "U-Schaden-Belohnung"
+
+msgid "MutUDamageReward.Description"
+msgstr "Alle verbleibenden U-Schaden-Powerups werden vom Spieler weggeschleudert, wenn er getötet wird."
+
+msgid "MutVampire.FriendlyName"
+msgstr "Vampir"
+
+msgid "MutVampire.Description"
+msgstr "Beschädigen des Gegners bringt Heilung."
+
+msgid "MutZoomInstagib.FriendlyName"
+msgstr "InstaGib mit Zoom"
+
+msgid "MutZoomInstagib.Description"
+msgstr "Sofortige Kills mit modifizierten Shock-Rifles mit Scharfschützenfernrohren."
+
+msgid "NightFemaleVoice.TauntString[21]"
+msgstr "Frischfleisch"
+
+msgid "NightFemaleVoice.TauntString[22]"
+msgstr "Ich muss dich zerbrechen."
+
+msgid "NightFemaleVoice.TauntString[23]"
+msgstr "Ich werde deine Seele aufsaugen."
+
+msgid "NightFemaleVoice.TauntString[24]"
+msgstr "Deine Seele ist verloren."
+
+msgid "NightFemaleVoice.TauntString[25]"
+msgstr "Triff auf deinen Henker."
+
+msgid "NightFemaleVoice.TauntString[26]"
+msgstr "Ich bin dein Tod."
+
+msgid "NightFemaleVoice.TauntString[27]"
+msgstr "Keine Tränen, bitte ..."
+
+msgid "NightFemaleVoice.TauntString[28]"
+msgstr "Der Schmerz reinigt dich."
+
+msgid "NightFemaleVoice.VoicePackName"
+msgstr "Weibl. Albtraum"
+
+msgid "NightMaleVoice.TauntString[21]"
+msgstr "Frischfleisch"
+
+msgid "NightMaleVoice.TauntString[22]"
+msgstr "Ich muss dich zerbrechen."
+
+msgid "NightMaleVoice.TauntString[23]"
+msgstr "Ich werde deine Seele aufsaugen."
+
+msgid "NightMaleVoice.TauntString[24]"
+msgstr "Deine Seele ist verloren."
+
+msgid "NightMaleVoice.TauntString[25]"
+msgstr "Triff auf deinen Henker."
+
+msgid "NightMaleVoice.TauntString[26]"
+msgstr "Ich bin dein Tod."
+
+msgid "NightMaleVoice.TauntString[27]"
+msgstr "Keine Tränen, bitte ..."
+
+msgid "NightMaleVoice.TauntString[28]"
+msgstr "Der Schmerz reinigt dich."
+
+msgid "NightMaleVoice.VoicePackName"
+msgstr "Männl. Albtraum"
+
+msgid "PhantomBloodReavers.TeamDescription"
+msgstr "Die Blood Reavers, eine Organisation von Söldnern und ehemaligen Militärspezialisten, trachten vor allem nach Ruhm und Geld. Von dem Preisgeld für den Gewinn des Tournaments versprechen sie sich fast unbegrenzten Reichtum und Macht."
+
+msgid "PhantomBloodReavers.TeamName"
+msgstr "Blood Reavers"
+
+msgid "PhantomDarkPhalanx.TeamDescription"
+msgstr "Die Dark Phalanx besteht aus hoch-dekorierten Militärspezialisten, die sich im Krieg zwischen den Menschen und den Skaarj verdient gemacht haben. Jetzt präsentiert sich diese Elite im Tournament."
+
+msgid "PhantomDarkPhalanx.TeamName"
+msgstr "Dark Phalanx"
+
+msgid "PhantomEpic.TeamDescription"
+msgstr "Epic wurde 1991 gegründet und war schon immer ein Pionier für innovative PC-Spiele, neue Business-Modelle und fortschrittliche Spiele-Technologien. Epic wurde gegründet von Tim Sweeney (Jill of the Jungle, Unreal) und kurz darauf kamen auch Mark Rein (VP of Marketing), James Schmalz (Epic Pinball, Extreme Pinball, Unreal) und Cliff Bleszinski (Jazz Jackrabbit, Unreal) ins Team."
+
+msgid "PhantomEpic.TeamName"
+msgstr "Epic Games, Inc."
+
+msgid "PhantomNecrisBlackLegion.TeamDescription"
+msgstr "Das mächtige Team der Necris Phayder-Assassinen strebt nach der Herrschaft im Tournament."
+
+msgid "PhantomNecrisBlackLegion.TeamName"
+msgstr "Necris Black Legion"
+
+msgid "PhantomRawSteel.TeamDescription"
+msgstr "In die Kampftruppe 'Raw Steel' werden nur Männer aufgenommen. Mit ihrer Synthese aus menschlichen Muskeln und Schaumstoffmetall zählt für 'Raw Steel' nur die pure Kraft."
+
+msgid "PhantomRawSteel.TeamName"
+msgstr "Raw Steel"
+
+msgid "RobotVoice.TauntString[21]"
+msgstr "Stirb, Mensch!"
+
+msgid "RobotVoice.TauntString[22]"
+msgstr "Schneller, stärker, besser"
+
+msgid "RobotVoice.TauntString[23]"
+msgstr "Du wirst Angst vor mir haben."
+
+msgid "RobotVoice.TauntString[24]"
+msgstr "Fleisch ist ein Konstruktionsfehler."
+
+msgid "RobotVoice.TauntString[25]"
+msgstr "Mein Sieg ist dein Tod."
+
+msgid "RobotVoice.TauntString[26]"
+msgstr "Nicht inakzeptabel"
+
+msgid "RobotVoice.TauntString[27]"
+msgstr "Fehlerhafter Prozess terminiert"
+
+msgid "RobotVoice.TauntString[28]"
+msgstr "Sei Zeuge meiner Perfektion."
+
+msgid "RobotVoice.TauntString[29]"
+msgstr "Du stirbst zu schnell."
+
+msgid "RobotVoice.TauntString[30]"
+msgstr "Du bist eine leichte Beute."
+
+msgid "RobotVoice.TauntString[31]"
+msgstr "Deine Programmierung ist minderwertig."
+
+msgid "RobotVoice.OtherString[32]"
+msgstr "Umleitung wichtiger Systeme"
+
+msgid "RobotVoice.OtherString[33]"
+msgstr "Du passt dich gut an."
+
+msgid "RobotVoice.VoicePackName"
+msgstr "Bot"
+
+msgid "SPECIES_Alien.SpeciesName"
+msgstr "Alien"
+
+msgid "SPECIES_Alien.TauntAnimNames[8]"
+msgstr "Schwanzwedeln"
+
+msgid "SPECIES_Alien.TauntAnimNames[9]"
+msgstr "Gewehrprüfung"
+
+msgid "SPECIES_Alien.TauntAnimNames[10]"
+msgstr "Entlassung"
+
+msgid "SPECIES_Alien.TauntAnimNames[11]"
+msgstr "360"
+
+msgid "SPECIES_Bot.SpeciesName"
+msgstr "Bot"
+
+msgid "SPECIES_Bot.TauntAnimNames[8]"
+msgstr "Willst du?"
+
+msgid "SPECIES_Egypt.SpeciesName"
+msgstr "Ägypter"
+
+msgid "SPECIES_Jugg.SpeciesName"
+msgstr "Juggernaut"
+
+msgid "SPECIES_Jugg.TauntAnimNames[7]"
+msgstr "Muskeln anspannen"
+
+msgid "SPECIES_Jugg.TauntAnimNames[8]"
+msgstr "Stampfen"
+
+msgid "SPECIES_Jugg.TauntAnimNames[9]"
+msgstr "Rücken kratzen"
+
+msgid "SPECIES_Jugg.TauntAnimNames[10]"
+msgstr "Hintern zeigen"
+
+msgid "SPECIES_Jugg.TauntAnimNames[11]"
+msgstr "Kopf kratzen"
+
+msgid "SPECIES_Merc.SpeciesName"
+msgstr "Mercenary"
+
+msgid "SPECIES_Night.SpeciesName"
+msgstr "Nacht"
+
+msgid "SpecialKillMessage.DecapitationString"
+msgstr "Kopfschuss!"
+
+msgid "SpeciesSkaarj.SpeciesName"
+msgstr "Skaarj"
+
+msgid "SpeciesSkaarj.TauntAnimNames[4]"
+msgstr "Haare hochschnippen"
+
+msgid "SpeciesSkaarj.TauntAnimNames[5]"
+msgstr "Schwingen"
+
+msgid "SpeciesSkaarj.TauntAnimNames[6]"
+msgstr "Scannen"
+
+msgid "SpeciesSkaarj.TauntAnimNames[7]"
+msgstr "Finger"
+
+msgid "SpeciesSkaarj.TauntAnimNames[8]"
+msgstr "Still"
+
+msgid "SpeciesType.SpeciesName"
+msgstr "Mensch"
+
+msgid "SpeciesType.TauntAnimNames[0]"
+msgstr "Zeigen"
+
+msgid "SpeciesType.TauntAnimNames[1]"
+msgstr "Locken"
+
+msgid "SpeciesType.TauntAnimNames[2]"
+msgstr "Anhalten"
+
+msgid "SpeciesType.TauntAnimNames[3]"
+msgstr "Grüßen"
+
+msgid "SpeciesType.TauntAnimNames[4]"
+msgstr "Beckenstoß"
+
+msgid "SpeciesType.TauntAnimNames[5]"
+msgstr "Hinternklaps"
+
+msgid "SpeciesType.TauntAnimNames[6]"
+msgstr "Kehle durchschneiden"
+
+msgid "SpeciesType.TauntAnimNames[7]"
+msgstr "Einzigartig"
+
+msgid "SpeciesType.TauntAnimNames[8]"
+msgstr "Team-Spott"
+
+msgid "SpeciesType.TauntAnimNames[9]"
+msgstr "Team-Leerlauf"
+
+msgid "TeamApocalypse.TeamName"
+msgstr "Apokalypse"
+
+msgid "TeamBlackLegion.TeamName"
+msgstr "Black Legion"
+
+msgid "TeamBloodFists.TeamName"
+msgstr "Blood Fists"
+
+msgid "TeamBoneCrushers.TeamName"
+msgstr "Bone Crushers"
+
+msgid "TeamColdSteel.TeamName"
+msgstr "Cold Steel"
+
+msgid "TeamCorrupt.TeamDescription"
+msgstr "Bis zu seiner Niederlage gegen Malcom im vierten offiziellen Tournament galt Xan Kriegor als unbesiegbar. Nach einer langen Pause ist er jetzt zurückgekehrt, um das Liandri-Team, The Corrupt, als Anführer zum Sieg zu führen. Xan gibt sich nicht mit den Vorrunden ab, da er sie für unter seiner Würde erachtet."
+
+msgid "TeamCorrupt.TeamName"
+msgstr "The Corrupt"
+
+msgid "TeamCrusaders.TeamName"
+msgstr "Crusaders"
+
+msgid "TeamDragonBreath.TeamName"
+msgstr "Dragonbreath"
+
+msgid "TeamFirestorm.TeamName"
+msgstr "Firestorm"
+
+msgid "TeamGoliath.TeamDescription"
+msgstr "Nach dem letztjährigen Gewinn des Tournaments durch Gorges Juggernauts sponsert die Axon Research Corporation jetzt Goliath. Das Unternehmen hofft auf ein Finale, an dem nur Juggernauts teilnehmen."
+
+msgid "TeamGoliath.TeamName"
+msgstr "Goliath"
+
+msgid "TeamHellions.TeamDescription"
+msgstr "Die Hellions waren einst unter den Menschen als Piraten und Vagabunden gefürchtet und verachtet. Jetzt wollen sie sich als respektable Söldner verdingen. Sie nehmen am Wettkampf teil, um ihre Fähigkeiten vor potentiellen Kunden zu demonstrieren."
+
+msgid "TeamHellions.TeamName"
+msgstr "Hellions"
+
+msgid "TeamIronGuard.TeamName"
+msgstr "Iron Guard"
+
+msgid "TeamIronSkull.TeamDescription"
+msgstr "In diesem Jahr tritt der Iron Skull-Clan für das Skaarj-Empire an. Der Clan kämpft damit auch um seine Ehre, da er lange Zeit für den Verlust des Skaarj-Mutterschiffs in den Kriegen zwischen den Menschen und Skaarj verantwortlich gemacht wurde."
+
+msgid "TeamIronSkull.TeamName"
+msgstr "Iron Skull Skaarj"
+
+msgid "TeamJuggernauts.TeamDescription"
+msgstr "Gorge will unbedingt beweisen, dass seine Zeit als Tournament-Champion keine Ausnahme war. Er hat dafür wieder das Juggernaut-Team reaktiviert. Das Juggernaut-Team wird für das diesjährige Tournament von der Axon Research Corporation mit Rüstung und bio-genetischen Upgrades versorgt."
+
+msgid "TeamJuggernauts.TeamName"
+msgstr "Juggernauts"
+
+msgid "TeamNewBlacklegion.TeamDescription"
+msgstr "Die Black Legion ist eine Gruppe genetisch furchtbar deformierter Testsubjekte, die aus einem Waffenexperiment hervorgingen. Ihr diesjähriger Führer, Abaddon, ist das derzeit fortschrittlichste Produkt dieser Testreihen. "
+
+msgid "TeamNewBlacklegion.TeamName"
+msgstr "Black Legion"
+
+msgid "TeamNewBloodfist.TeamDescription"
+msgstr "Das Team Blood Fist ist das einzige rein kybernetische Team im Tournament. Die internen Programme dieser Krieger werden jedes Jahr aktualisiert, so dass sie im Laufe der Zeit immer tödlichere Gegner werden."
+
+msgid "TeamNewBloodfist.TeamName"
+msgstr "Blood Fist"
+
+msgid "TeamNewFirestorm.TeamDescription"
+msgstr "Die Mokara sind respektierte und gefürchtete Krieger. Die Elite-Einheit der Mokaka, die Einheit Firestorm, sendet jedes Jahr ihre besten Krieger zum Tournament."
+
+msgid "TeamNewFirestorm.TeamName"
+msgstr "Firestorm"
+
+msgid "TeamNewIronGuard.TeamDescription"
+msgstr "Brock und Lauren haben sich Malcolm während seiner Zeit als Tournament-Champion angeschlossen. Aufgrund von Zwistigkeiten und gegenseitigen Schuldzuweisungen im Zuge der unglaublichen Niederlage im letztjährigen Tournament hat sich das Team wieder aufgelöst. Brock und Lauren führen jetzt wieder ihr altes Team, Iron Guard, an. "
+
+msgid "TeamNewIronGuard.TeamName"
+msgstr "Iron Guard"
+
+msgid "TeamNewSunblade.TeamDescription"
+msgstr "Sun Blade besteht aus früheren Tempelwachen und Veteranen der Wüstenlegion. Sie sehen den Sieg im Tournament als ihre einzige Hoffnung auf ein Begräbnis und ein ewiges Leben im Tal der Könige von Luxor IV an."
+
+msgid "TeamNewSunblade.TeamName"
+msgstr "Sun Blade"
+
+msgid "TeamNewSuperNova.TeamDescription"
+msgstr "Das Team Super Nova besteht aus Söldnern der 7. Söldnerflotte. Diese Krieger wollen mit der Teilnahme am Tournament ihre Schulden bei der Izanagi Corporation begleichen."
+
+msgid "TeamNewSuperNova.TeamName"
+msgstr "Super Nova"
+
+msgid "TeamNightstalkers.TeamName"
+msgstr "Nightstalkers"
+
+msgid "TeamPainMachine.TeamName"
+msgstr "Pain Machine"
+
+msgid "TeamSunBlades.TeamName"
+msgstr "Sun Blades"
+
+msgid "TeamSupernova.TeamName"
+msgstr "Super Nova"
+
+msgid "TeamThundercrash.TeamDescription"
+msgstr "Nach dem viel beachteten Streit mit Brock und Lauren hat sich Malcom wieder seinem früheren Team, Thunder Crash, angeschlossen. Malcom leidet derzeit noch unter einer Verletzung aus dem letztjährigen Wettbewerb. Aber man erwartet, dass er rechtzeitig zum Tournament-Finale wieder ganz kuriert ist."
+
+msgid "TeamThundercrash.TeamName"
+msgstr "Thunder Crash"
+
+msgid "TeamVenom.TeamName"
+msgstr "Venom"
+
+msgid "TeamWarCry.TeamName"
+msgstr "WarCry"
+
+msgid "UT2003LadderInfo.CHAMP1.MenuName"
+msgstr "Tournament Halbfinale"
+
+msgid "UT2003LadderInfo.CHAMP2.MenuName"
+msgstr "Tournament Finale"
+
+msgid "UT2003LadderInfo.DM0.MenuName"
+msgstr "Deathmatch Tutorial"
+
+msgid "UT2K4DMRoster.TeamName"
+msgstr "Death Match"
+
+msgid "UT2K4GameProfile.msgSpecialAward[0]"
+msgstr "Flak-Affe"
+
+msgid "UT2K4GameProfile.msgSpecialAward[1]"
+msgstr "Kombo-Flittchen!"
+
+msgid "UT2K4GameProfile.msgSpecialAward[2]"
+msgstr "Kopfjäger!"
+
+msgid "UT2K4GameProfile.msgSpecialAward[3]"
+msgstr "Straßengemetzel!"
+
+msgid "UT2K4GameProfile.msgSpecialAward[4]"
+msgstr "Hattrick"
+
+msgid "UT2K4GameProfile.msgSpecialAward[5]"
+msgstr "Unberührbarer"
+
+msgid "UT2K4GameProfile.msgCheater"
+msgstr "CHEATER!!!"
+
+msgid "UT2K4GameProfile.msgCredits"
+msgstr "Credits"
+
+msgid "UT2K4GameProfile.msgCredit"
+msgstr "Credit"
+
+msgid "UT2K4GameProfile.msgChallengeGame"
+msgstr "Herausforderungsspiel"
+
+msgid "UT2K4GameProfile.msgAdditionalLadder"
+msgstr "Zusätzliches Leiterspiel"
+
+msgid "UT2K4GameProfile.msgMatch"
+msgstr "Match"
+
+msgid "UT2K4GameProfile.msgLadderGame"
+msgstr "Leiterspiel"
+
+msgid "UT2K4GameProfile.msgChampionship"
+msgstr "Meisterschaft"
+
+msgid "UT2K4LadderInfo.DM0.MenuName"
+msgstr "Death Match Tutorial"
+
+msgid "xBlueFlagBase.ObjectiveName"
+msgstr "BLAUE Flagge"
+
+msgid "xBombDelivery.ObjectiveStringSuffix"
+msgstr " Tor"
+
+msgid "xBombHUDMessage.YouHaveFlagString"
+msgstr "Ball bei Ihnen, an Feindbasis abliefern!"
+
+msgid "xBombHUDMessage.EnemyHasFlagString"
+msgstr "Feind hat den Ball, zurückholen!"
+
+msgid "xBombMessage.ReturnBlue"
+msgstr "holt Ball zurück!"
+
+msgid "xBombMessage.ReturnRed"
+msgstr "holt Ball zurück!"
+
+msgid "xBombMessage.ReturnedBlue"
+msgstr "Ball zurück!"
+
+msgid "xBombMessage.ReturnedRed"
+msgstr "Ball zurück!"
+
+msgid "xBombMessage.CaptureBlue"
+msgstr "hat das Tor erzielt!"
+
+msgid "xBombMessage.CaptureRed"
+msgstr "hat das Tor erzielt!"
+
+msgid "xBombMessage.DroppedBlue"
+msgstr "ließ Ball fallen!"
+
+msgid "xBombMessage.DroppedRed"
+msgstr "ließ Ball fallen!"
+
+msgid "xBombMessage.HasBlue"
+msgstr "hat den Ball!"
+
+msgid "xBombMessage.HasRed"
+msgstr "hat den Ball!"
+
+msgid "xBombSpawn.ObjectiveName"
+msgstr "Erscheinen der Bomben"
+
+msgid "xBombingRun.BRPropText"
+msgstr "Ballkontakt-Verzögerung"
+
+msgid "xBombingRun.BRPropText2"
+msgstr "Ballwerfer verbraucht Translocator"
+
+msgid "xBombingRun.BRDescText"
+msgstr "Bei Auswahl muss ein Spieler einige Sekunden warten, nachdem er den Ball geworfen hat, bevor er ihn wieder aufsammelt."
+
+msgid "xBombingRun.BRDescText2"
+msgstr "Bei Auswahl muss ein Spieler einige Sekunden warten, nachdem er den Ball geworfen hat, bevor er den Translocator benutzen kann (oder bis jemand anderes den Ball fängt oder aufhebt)."
+
+msgid "xBombingRun.BRHints<0>"
+msgstr "Mit %BASEPATH 0% können Sie den Weg zur Basis des roten Teams und mit %BASEPATH 1% den Weg zur Basis des blauen Teams anzeigen."
+
+msgid "xBombingRun.BRHints<1>"
+msgstr "Wenn Sie den Translocator abfeuern, wird die Translocator-Scheibe ausgesendet. Wenn Sie nochmals %FIRE% drücken, wird die Scheibe wieder eingeholt, während das Drücken auf %A:TFIRE% Sie umgehend zum Standort der Scheibe teleportiert (wenn Sie dorthin passen)."
+
+msgid "xBombingRun.BRHints<2>"
+msgstr "Während Sie den Ball tragen, können Sie Mitspieler anvisieren, indem Sie %ALTFIRE% drücken. Wenn Sie %FIRE% drücken, wird der Ball zum anvisierten Mitspieler befördert."
+
+msgid "xBombingRun.BRHints<3>"
+msgstr "Wenn Sie nach dem Abschuss der Translocator-Scheibe %SWITCHWEAPON 10% drücken, können Sie durch die Augen der eingebauten Kamera blicken."
+
+msgid "xBombingRun.BRHints<4>"
+msgstr "Wenn Sie %FIRE% drücken, während %ALTFIRE% immer noch gedrückt gehalten wird, nachdem Sie mit dem Translocator einen Teleport durchgeführt haben, wechseln Sie zur vorherigen Waffe zurück."
+
+msgid "xBombingRun.GameName"
+msgstr "Bombing Run"
+
+msgid "xBombingRun.Description"
+msgstr "Bei jedem Level liegt am Anfang ein Ball in der Mitte des Spielfelds. Ihr Team kann Punkte sammeln, indem es den Ball in das gegnerische Tor schießt. Sie erhalten 7 Punkte, wenn Sie mit dem Ball durch das Tor springen, und 3 Punkte, wenn Sie den Ball ins Tor schießen. Der Ball kann an Mitspieler abgegeben werden und fällt zu Boden, wenn der Spieler, der ihn hat, getötet wird."
+
+msgid "xCTFGame.GameName"
+msgstr "Capture the Flag"
+
+msgid "xCTFGame.Description"
+msgstr "Ihr Team muss Punkte sammeln, indem es sich die Flagge des Gegners von dessen Basis holt und zu seiner eigenen Flagge bringt. Wenn der Flaggenträger getötet wird, fällt die Flagge zu Boden und ist für jedermann zugänglich. Wenn Ihre Teamflagge geholt worden ist, muss sie erst wieder zurückgeholt werden (indem Sie sie berühren, nachdem sie zu Boden gefallen ist), bevor Ihr Team wieder Punkte machen kann."
+
+msgid "xDeathMatch.GameName"
+msgstr "DeathMatch"
+
+msgid "xDeathMatch.Description"
+msgstr "Jeder gegen jeden! Töten oder getötet werden. Der Spieler mit den meisten Frags gewinnt."
+
+msgid "xDeathMessage.KilledString"
+msgstr "ist tot durch"
+
+msgid "xDeathMessage.SomeoneString"
+msgstr "jemand"
+
+msgid "xDomMessage.YouControlBothPointsString"
+msgstr "Ihr Team kontrolliert beide Punkte!"
+
+msgid "xDomMessage.EnemyControlsBothPointsString"
+msgstr "Feind kontrolliert beide Punkte!"
+
+msgid "xDomPointA.PointName"
+msgstr "A"
+
+msgid "xDomPointA.ObjectiveName"
+msgstr "Punkt A"
+
+msgid "xDomPointB.PointName"
+msgstr "B"
+
+msgid "xDomPointB.ObjectiveName"
+msgstr "Punkt B"
+
+msgid "xDoubleDom.DDomPropsDisplayText[0]"
+msgstr "Zeit für Punkte"
+
+msgid "xDoubleDom.DDomPropsDisplayText[1]"
+msgstr "Deaktivierungszeit"
+
+msgid "xDoubleDom.DDomPropDescText[0]"
+msgstr "Bestimmt, wie lange Domination-Punkte gehalten werden müssen, um einen Punkt zu erzielen."
+
+msgid "xDoubleDom.DDomPropDescText[1]"
+msgstr "Bestimmt, wie lange Domination-Punkte deaktiviert sind, nachdem ein Punkt erzielt wurde."
+
+msgid "xDoubleDom.GameName"
+msgstr "Double Domination"
+
+msgid "xDoubleDom.Description"
+msgstr "Ihr Team holt Punkte, wenn es beide Kontrollpunkte zehn Sekunden lang hält. Durch Berührung des Punktes wird die Kontrolle übernommen. Nach den zehn Sekunden sind die Kontrollpunkte wieder neutral."
+
+msgid "xFallingVolume.LocationName"
+msgstr "fliegend"
+
+msgid "xKillerMessagePlus.YouKilled"
+msgstr "Getötet:"
+
+msgid "xRedFlagBase.ObjectiveName"
+msgstr "ROTE Flagge"
+
+msgid "xTeamGame.GameName"
+msgstr "Team Death Match"
+
+msgid "xTeamGame.Description"
+msgstr "Zwei Teams kämpfen gegeneinander um die Vorherrschaft auf dem Schlachtfeld. Das Team mit den meisten Frags gewinnt."
+
+msgid "xUtil.NoPreference"
+msgstr "Keine Waffenpräferenz"
+
+msgid "xUtil.FavoriteWeapon"
+msgstr "Lieblingswaffe:"
+
+msgid "xUtil.AgilityString"
+msgstr "Wendigkeit:"
+
+msgid "xUtil.TacticsString"
+msgstr "Teamtaktik:"
+
+msgid "xUtil.AccuracyString"
+msgstr "Genauigkeit:"
+
+msgid "xUtil.AggressivenessString"
+msgstr "Aggressivität:"
+
+msgid "xVehicleCTFGame.VCTFHints<0>"
+msgstr "Die Flagge kann nicht in einen Manta oder Raptor getragen werden."
+
+msgid "xVehicleCTFGame.GameName"
+msgstr "Fahrzeug-CTF"
+
+msgid "xVehicleCTFGame.Description"
+msgstr "Wie traditionelles Capture The Flag, nur dass Fahrzeuge dabei sind! Die Flagge kann nur in Bodenfahrzeugen mitgenommen werden."
+
+msgid "xVictimMessage.YouWereKilledBy"
+msgstr "Getötet von"
+
+msgid "xVictimMessage.KilledByTrailer"
+msgstr "!"
+
+msgid "xVoicePack.AckString[0]"
+msgstr "Positiv"
+
+msgid "xVoicePack.AckString[1]"
+msgstr "Ich habs"
+
+msgid "xVoicePack.AckString[2]"
+msgstr "Ich bin dran"
+
+msgid "xVoicePack.AckString[3]"
+msgstr "Roger"
+
+msgid "xVoicePack.FFireString[0]"
+msgstr "Ich bin in deinem Team!"
+
+msgid "xVoicePack.FFireString[1]"
+msgstr "Ich bin in deinem Team, Trottel!"
+
+msgid "xVoicePack.FFireString[2]"
+msgstr "Gleiches Team!"
+
+msgid "xVoicePack.FFireAbbrev[1]"
+msgstr "Dein Team, Trottel!"
+
+msgid "xVoicePack.TauntString[0]"
+msgstr "Und bleib unten"
+
+msgid "xVoicePack.TauntString[1]"
+msgstr "Will noch jemand etwas?"
+
+msgid "xVoicePack.TauntString[2]"
+msgstr "Bumm!"
+
+msgid "xVoicePack.TauntString[3]"
+msgstr "BRENNE!"
+
+msgid "xVoicePack.TauntString[4]"
+msgstr "Stirb, Schlampe!"
+
+msgid "xVoicePack.TauntString[5]"
+msgstr "Friss DAS!"
+
+msgid "xVoicePack.TauntString[6]"
+msgstr "Du kämpfst wie Nali."
+
+msgid "xVoicePack.TauntString[7]"
+msgstr "Hast du nicht mehr drauf?"
+
+msgid "xVoicePack.TauntString[8]"
+msgstr "Leck mich"
+
+msgid "xVoicePack.TauntString[9]"
+msgstr "Loser"
+
+msgid "xVoicePack.TauntString[10]"
+msgstr "MEIN Haus"
+
+msgid "xVoicePack.TauntString[11]"
+msgstr "Der Nächste bitte!"
+
+msgid "xVoicePack.TauntString[12]"
+msgstr "Oh JAAAH!"
+
+msgid "xVoicePack.TauntString[13]"
+msgstr "Dein Arsch gehört mir."
+
+msgid "xVoicePack.TauntString[14]"
+msgstr "Wiedersehen"
+
+msgid "xVoicePack.TauntString[15]"
+msgstr "Das MUSSTE wehtun."
+
+msgid "xVoicePack.TauntString[16]"
+msgstr "Nutzlos"
+
+msgid "xVoicePack.TauntString[17]"
+msgstr "Du spielst wie ein kleines Mädchen."
+
+msgid "xVoicePack.TauntString[18]"
+msgstr "Du wirst sterben."
+
+msgid "xVoicePack.TauntString[19]"
+msgstr "Gefällt dir das?"
+
+msgid "xVoicePack.TauntString[20]"
+msgstr "Du Flittchen"
+
+msgid "xVoicePack.OrderString[0]"
+msgstr "Basis verteidigen"
+
+msgid "xVoicePack.OrderString[1]"
+msgstr "Stellung halten."
+
+msgid "xVoicePack.OrderString[2]"
+msgstr "Basis angreifen."
+
+msgid "xVoicePack.OrderString[3]"
+msgstr "Deckung."
+
+msgid "xVoicePack.OrderString[4]"
+msgstr "Suchen & zerstören"
+
+msgid "xVoicePack.OrderString[10]"
+msgstr "Fahne holen."
+
+msgid "xVoicePack.OrderString[11]"
+msgstr "Flagge verteidigen"
+
+msgid "xVoicePack.OrderString[12]"
+msgstr "Alpha angreifen"
+
+msgid "xVoicePack.OrderString[13]"
+msgstr "Bravo angreifen"
+
+msgid "xVoicePack.OrderString[14]"
+msgstr "Ball holen"
+
+msgid "xVoicePack.OrderAbbrev[0]"
+msgstr "Verteidigen"
+
+msgid "xVoicePack.OrderAbbrev[2]"
+msgstr "Angreifen"
+
+msgid "xVoicePack.OtherString[0]"
+msgstr "Basis wird nicht verteidigt!"
+
+msgid "xVoicePack.OtherString[1]"
+msgstr "Jemand muss unsere Flagge zurückholen!"
+
+msgid "xVoicePack.OtherString[2]"
+msgstr "Ich habe die Flagge"
+
+msgid "xVoicePack.OtherString[3]"
+msgstr "Ich halte deinen Rücken frei"
+
+msgid "xVoicePack.OtherString[4]"
+msgstr "Ich wurde getroffen"
+
+msgid "xVoicePack.OtherString[5]"
+msgstr "Mann gefallen!"
+
+msgid "xVoicePack.OtherString[6]"
+msgstr "Ich bin ganz allein hier %l"
+
+msgid "xVoicePack.OtherString[7]"
+msgstr "Negativ!"
+
+msgid "xVoicePack.OtherString[8]"
+msgstr "Ich habe unsere Flagge"
+
+msgid "xVoicePack.OtherString[9]"
+msgstr "Ich bin in Position %l"
+
+msgid "xVoicePack.OtherString[10]"
+msgstr "Ich gehe rein!"
+
+msgid "xVoicePack.OtherString[11]"
+msgstr "Bereich ist sicher"
+
+msgid "xVoicePack.OtherString[12]"
+msgstr "Feindlicher Flaggenträger %l"
+
+msgid "xVoicePack.OtherString[13]"
+msgstr "Ich brauche Unterstützung %l"
+
+msgid "xVoicePack.OtherString[14]"
+msgstr "Unterwegs!"
+
+msgid "xVoicePack.OtherString[15]"
+msgstr "Feindlicher Ballträger %l"
+
+msgid "xVoicePack.OtherString[16]"
+msgstr "Alpha sicher!"
+
+msgid "xVoicePack.OtherString[17]"
+msgstr "Bravo sicher!"
+
+msgid "xVoicePack.OtherString[18]"
+msgstr "Alpha angreifen"
+
+msgid "xVoicePack.OtherString[19]"
+msgstr "Bravo angreifen"
+
+msgid "xVoicePack.OtherString[20]"
+msgstr "Die Basis wird angegriffen %l"
+
+msgid "xVoicePack.OtherString[21]"
+msgstr "Wir werden überrannt %l!"
+
+msgid "xVoicePack.OtherString[22]"
+msgstr "Unter schwerem Beschuss %l"
+
+msgid "xVoicePack.OtherString[23]"
+msgstr "Alpha verteidigen"
+
+msgid "xVoicePack.OtherString[24]"
+msgstr "Bravo verteidigen"
+
+msgid "xVoicePack.OtherString[25]"
+msgstr "Hol den Ball"
+
+msgid "xVoicePack.OtherString[26]"
+msgstr "Ich bin bei der Verteidigung"
+
+msgid "xVoicePack.OtherString[27]"
+msgstr "Ich bin beim Angriff"
+
+msgid "xVoicePack.OtherString[28]"
+msgstr "Punkt Alpha einnehmen"
+
+msgid "xVoicePack.OtherString[29]"
+msgstr "Punkt Bravo einnehmen"
+
+msgid "xVoicePack.OtherString[30]"
+msgstr "Sanitäter"
+
+msgid "xVoicePack.OtherString[31]"
+msgstr "Nett"
+
+msgid "xVoicePack.OtherAbbrev[1]"
+msgstr "Holt unsere Flagge!"
+
+msgid "xVoicePack.OtherAbbrev[2]"
+msgstr "Habe die Flagge"
+
+msgid "xVoicePack.OtherAbbrev[3]"
+msgstr "Ich halte deinen Rücken frei"
+
+msgid "xVoicePack.OtherAbbrev[6]"
+msgstr "Ganz allein!"
+
+msgid "xVoicePack.OtherAbbrev[8]"
+msgstr "Habe unsere Flagge"
+
+msgid "xVoicePack.OtherAbbrev[9]"
+msgstr "In Position"
+
+msgid "xVoicePack.OtherAbbrev[12]"
+msgstr "Feindlicher Flaggenträger"
+
+msgid "xVoicePack.OtherAbbrev[13]"
+msgstr "Ich brauche Unterstützung"
+
+msgid "xVoicePack.OtherAbbrev[15]"
+msgstr "Feindlicher Ballträger"
+
+msgid "xVoicePack.OtherAbbrev[20]"
+msgstr "Basis wird angegriffen"
+
+msgid "xVoicePack.OtherAbbrev[21]"
+msgstr "Werden überrannt"
+
+msgid "xVoicePack.OtherAbbrev[22]"
+msgstr "Unter schwerem Beschuss"

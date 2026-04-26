@@ -1,0 +1,15 @@
+msgid ""
+msgstr ""
+"Language: es\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain\n"
+"Content-Transfer-Encoding: 8bit; charset=UTF-8\n"
+
+msgid "LevelInfo0.Title"
+msgstr "El Refugio del Culto Goopgod"
+
+msgid "LevelSummary.Title"
+msgstr "El Refugio del Culto Goopgod"
+
+msgid "LevelSummary.Description"
+msgstr "Durante años, los Monjes Nali se las arreglaron para mantener este cementerio sagrado oculto de las hordas de saqueadores Skaarj. Sin embargo, no tuvieron tanta suerte con Liandri, y el Templo fue descubierto por un barrido de satélite de rutina en busca de depósitos de Taridio utilizables. El área fue minada y lo que quedó de ella se convirtió en una arena de torneo, con cadáveres y todo."

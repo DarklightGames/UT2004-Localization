@@ -1,0 +1,33 @@
+msgid ""
+msgstr ""
+"Language: es\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain\n"
+"Content-Transfer-Encoding: 8bit; charset=UTF-8\n"
+
+msgid "LevelInfo0.Title"
+msgstr "Renaciente"
+
+msgid "LevelSummary.Title"
+msgstr "Renaciente"
+
+msgid "LevelSummary.Description"
+msgstr "En las profundidades de los bosques de Gen Mo'kai reside la clave del renacimiento. Por desgracia para los participantes del torneo que logran encontrar este estadio, esa clave es la muerte."
+
+msgid "Volume0.LocationName"
+msgstr "Cerro del Punto B"
+
+msgid "Volume1.LocationName"
+msgstr "Cerro del Punto A"
+
+msgid "Volume2.LocationName"
+msgstr "Valle Intermedio"
+
+msgid "Volume3.LocationName"
+msgstr "Puente de Mejora"
+
+msgid "Volume4.LocationName"
+msgstr "Puente de Mejora"
+
+msgid "ZoneInfo0.LocationName"
+msgstr "Zonas de Reaparición"

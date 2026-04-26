@@ -1,0 +1,60 @@
+msgid ""
+msgstr ""
+"Language: ru\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain\n"
+"Content-Transfer-Encoding: 8bit; charset=UTF-8\n"
+
+msgid "Public.Class.Class"
+msgstr "WinDrv.WindowsClient"
+
+msgid "Public.Class.SuperClass"
+msgstr "Engine.Client"
+
+msgid "Public.Preferences.Caption"
+msgstr "Windows"
+
+msgid "Public.Preferences.Parent"
+msgstr "Joystick"
+
+msgid "Public.Preferences.Class"
+msgstr "WinDrv.WindowsClient"
+
+msgid "Public.Preferences.Immediate"
+msgstr "True"
+
+msgid "Public.Preferences.Category"
+msgstr "Joystick"
+
+msgid "Errors.Failed3D"
+msgstr "Ошибка инициализации 3D-оборудования"
+
+msgid "Errors.DDrawMode"
+msgstr "DirectDraw не удалось установить запрошенный видеорежим."
+
+msgid "General.ViewPersp"
+msgstr "Вид в перспективе"
+
+msgid "General.ViewXY"
+msgstr "Вид ссверху"
+
+msgid "General.ViewXZ"
+msgstr "Вид XZ"
+
+msgid "General.ViewYZ"
+msgstr "Вид YZ"
+
+msgid "General.ViewOther"
+msgstr "Окно просмотра"
+
+msgid "General.Color16"
+msgstr "16-битный цвет"
+
+msgid "General.Color32"
+msgstr "32-битный цвет"
+
+msgid "General.AdvancedOptions"
+msgstr "Расширенные опции"
+
+msgid "WindowsClient.ClassCaption"
+msgstr "Стандартный менеджер окон"

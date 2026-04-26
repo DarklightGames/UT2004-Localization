@@ -1,0 +1,66 @@
+msgid ""
+msgstr ""
+"Language: es\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain\n"
+"Content-Transfer-Encoding: 8bit; charset=UTF-8\n"
+
+msgid "LevelInfo0.Title"
+msgstr "Tumba de Hielo"
+
+msgid "LevelSummary.Title"
+msgstr "Tumba de Hielo"
+
+msgid "LevelSummary.Description"
+msgstr "Ponte las manoplas y abrígate bien, porque las cosas se van a poner heladas y muy sangrientas en este estrecho estadio."
+
+msgid "ZoneInfo0.LocationName"
+msgstr "Caverna Bio Rifle"
+
+msgid "ZoneInfo1.LocationName"
+msgstr "Rampa"
+
+msgid "ZoneInfo10.LocationName"
+msgstr "Cuatro Cataratas"
+
+msgid "ZoneInfo11.LocationName"
+msgstr "Cuatro Cataratas"
+
+msgid "ZoneInfo12.LocationName"
+msgstr "Caverna Bio Rifle"
+
+msgid "ZoneInfo14.LocationName"
+msgstr "Tumba de Hielo"
+
+msgid "ZoneInfo15.LocationName"
+msgstr "Tumba de Hielo"
+
+msgid "ZoneInfo16.LocationName"
+msgstr "Arma Eléctrica"
+
+msgid "ZoneInfo17.LocationName"
+msgstr "Arma Eléctrica"
+
+msgid "ZoneInfo2.LocationName"
+msgstr "Tumba de Hielo"
+
+msgid "ZoneInfo3.LocationName"
+msgstr "Cataratas Dobles"
+
+msgid "ZoneInfo4.LocationName"
+msgstr "Arma Eléctrica"
+
+msgid "ZoneInfo5.LocationName"
+msgstr "Tumba de Hielo"
+
+msgid "ZoneInfo6.LocationName"
+msgstr "Tumba de Hielo"
+
+msgid "ZoneInfo7.LocationName"
+msgstr "Atrio"
+
+msgid "ZoneInfo8.LocationName"
+msgstr "Rampa"
+
+msgid "ZoneInfo9.LocationName"
+msgstr "Cuatro Cataratas"

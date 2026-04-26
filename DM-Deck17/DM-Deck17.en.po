@@ -1,0 +1,141 @@
+msgid ""
+msgstr ""
+"Language: en\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain\n"
+"Content-Transfer-Encoding: 8bit; charset=UTF-8\n"
+
+msgid "BlockingVolume3.LocationName"
+msgstr "In the Sky"
+
+msgid "BlockingVolume61.LocationName"
+msgstr "In the Sky"
+
+msgid "LevelInfo0.Title"
+msgstr "Deck 17"
+
+msgid "LevelSummary.Title"
+msgstr "Deck 17"
+
+msgid "LevelSummary.Description"
+msgstr "Enter Deck 17 - Magma Refinery... Deck 16's HOT neighbor."
+
+msgid "Volume0.LocationName"
+msgstr "D17 Elevators - Lower Level (Shield Pack)"
+
+msgid "Volume10.LocationName"
+msgstr "D17 Main Room - West (Link Gun)"
+
+msgid "Volume4.LocationName"
+msgstr "Main Room - Low N. Ledge (UDamage)"
+
+msgid "Volume5.LocationName"
+msgstr "D17 Main Room - East Ledge (Shield Pack)"
+
+msgid "Volume6.LocationName"
+msgstr "D17 Elevators - Lower Level (2 Health Packs)"
+
+msgid "Volume7.LocationName"
+msgstr "D17 Main Room - Middle (Minigun)"
+
+msgid "Volume8.LocationName"
+msgstr "Giant Lava Pool (Rocket Launcher)"
+
+msgid "ZoneInfo25.LocationName"
+msgstr "Deck 16 (Restricted Area)"
+
+msgid "ZoneInfo30.LocationName"
+msgstr "Orange Corridor Curve"
+
+msgid "ZoneInfo32.LocationName"
+msgstr "Blue Room (Rocket Launcher)"
+
+msgid "ZoneInfo37.LocationName"
+msgstr "Upper Hallway"
+
+msgid "ZoneInfo40.LocationName"
+msgstr "Upper Small Lava Pool (Lightning Gun)"
+
+msgid "ZoneInfo41.LocationName"
+msgstr "Under Exhaust Fan Near Elevators"
+
+msgid "ZoneInfo43.LocationName"
+msgstr "Restricted Entrance to Deck 16"
+
+msgid "ZoneInfo45.LocationName"
+msgstr "Entrance to D17/D16 Junction"
+
+msgid "ZoneInfo47.LocationName"
+msgstr "Deck 16 (Restricted Area)"
+
+msgid "ZoneInfo48.LocationName"
+msgstr "Deck 16 (Restricted Area)"
+
+msgid "ZoneInfo49.LocationName"
+msgstr "Deck 16 (Restricted Area)"
+
+msgid "ZoneInfo50.LocationName"
+msgstr "D17/D16 Junction (Bio-Rifle)"
+
+msgid "ZoneInfo51.LocationName"
+msgstr "Deck 16 (Restricted Area)"
+
+msgid "ZoneInfo52.LocationName"
+msgstr "Deck 16 (Restricted Area)"
+
+msgid "ZoneInfo53.LocationName"
+msgstr "Near Elevators - Eastern Upper Level"
+
+msgid "ZoneInfo54.LocationName"
+msgstr "Upper Hallway (Flak Cannon)"
+
+msgid "ZoneInfo55.LocationName"
+msgstr "T-Section of Upper Hallway"
+
+msgid "ZoneInfo56.LocationName"
+msgstr "Main Entrance to Upper Hallway"
+
+msgid "ZoneInfo57.LocationName"
+msgstr "Elevators - Upper Level"
+
+msgid "ZoneInfo58.LocationName"
+msgstr "Above Elevators (Redeemer)"
+
+msgid "ZoneInfo59.LocationName"
+msgstr "Elevators - Lower Level (Shock Rifle)"
+
+msgid "ZoneInfo60.LocationName"
+msgstr "Elevators - Lower Level (Shock Rifle)"
+
+msgid "ZoneInfo61.LocationName"
+msgstr "Red Elevator Corridor - East"
+
+msgid "ZoneInfo62.LocationName"
+msgstr "Red Elevator Corridor - West"
+
+msgid "ZoneInfo63.LocationName"
+msgstr "Giant Lava Pool"
+
+msgid "ZoneInfo69.LocationName"
+msgstr "Giant Lava Pit (Super Shield Pack)"
+
+msgid "ZoneInfo70.LocationName"
+msgstr "Main Room - East Ledge (Bio-Rifle)"
+
+msgid "ZoneInfo71.LocationName"
+msgstr "Main Room - Middle"
+
+msgid "ZoneInfo73.LocationName"
+msgstr "Main Room - Low N. Ledge (Shock Rifle)"
+
+msgid "ZoneInfo74.LocationName"
+msgstr "Main Room - Sniper Ledge (Lightning Gun)"
+
+msgid "ZoneInfo76.LocationName"
+msgstr "Tall North Corridor (2 Health Packs)"
+
+msgid "ZoneInfo77.LocationName"
+msgstr "Lower Small Lava Pool (Flak Cannon)"
+
+msgid "ZoneInfo78.LocationName"
+msgstr "Orange Corridor Straightaway"

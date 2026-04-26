@@ -1,0 +1,348 @@
+msgid ""
+msgstr ""
+"Language: he\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain\n"
+"Content-Transfer-Encoding: 8bit; charset=UTF-8\n"
+
+msgid "Errors.MissingProductTitle"
+msgstr "וז הייקיתב %s ןתינ אל"
+
+msgid "Errors.MissingProductInstalled"
+msgstr "ןיקתהל"
+
+msgid "Errors.MissingProductPatched"
+msgstr "ןכדעל"
+
+msgid "Errors.MissingProductThis"
+msgstr "הז ןוכדע"
+
+msgid "Errors.MissingProduct"
+msgstr ".רצומה לע עדימל הטמלש טנרטניאה רושיק לע ץוחלל לכותn\n\.תעכ ותוא ןקתהו אצ וא ,%s לש תמייקה הייקיתה תא רתא אנא .הייקיתב הליחת ןקתוי %s-ש שרוד %s"
+
+msgid "Errors.OldVersion"
+msgstr ".תעכ רגסית הנקתהה תינכותn\n\.ףסונ עדימל הטמלש טנרטניאה רושיק לע ץוחלל לכות .בוש הסנו רתוי השדח וא %i הסרגב %s תא ןקתה אנא .)%i הסרג ךתושרב( רתוי הנשי ךלש בשחמה לעש הסרגה ךא ,רתוי השדח וא %i הסרגב %s תא שרוד %s"
+
+msgid "Errors.FolderTitle"
+msgstr "%s הייקית"
+
+msgid "Errors.FolderFormat"
+msgstr ".בוש הסנ אנא .הפקת הניא ,%s ,תנזהש הייקיתה"
+
+msgid "Errors.CDKeyTitle"
+msgstr "ןיקת אל CD חתפמ"
+
+msgid "Errors.CDKeyFormat"
+msgstr ".בוש הסנו תרבוחה בגב ספדומה רפסמה לומ CD-ה חתפמ תא בוש קודב אנא .ןוכנ וניא תנזהש CD-ה חתפמ"
+
+msgid "Errors.AlreadyRunningTitle"
+msgstr "שומישב רצומהש ןמזב ןיקתהל ןתינ אל"
+
+msgid "Errors.AlreadyRunning"
+msgstr ".Cancel לע ץחל ,תאצל ידכ .OK לע ץחלו תעכ םילעופש םירחאה םיקתועה לכ תא רוגס אנא ,הנקתהה ךילהתב ךישמהל ידכ"
+
+msgid "Errors.WrongCdTitle"
+msgstr "CD-ROM-ב ואצמנ אל םיצבקה"
+
+msgid "Errors.WrongCd"
+msgstr ".ןנוכב אצמנ םיאתמה קסידהש אדו אנאn\n\.CD-ROM-ה ןנוכב האצמנ אל %s לש %s ץבוקה לש היופצה הסרגה"
+
+msgid "Errors.MissingInstallerFile"
+msgstr "אצמנ אל הנקתהה ץבוק"
+
+msgid "Errors.MissingReferenceFile"
+msgstr "אצמנ אל סוחייה ץבוק"
+
+msgid "Errors.MissingSourceFile"
+msgstr "אצמנ אל רוקמה ץבוק"
+
+msgid "Errors.FailedOpenSource"
+msgstr "הלשכנ רוקמה ץבוק תחיתפ"
+
+msgid "Errors.FailedOpenDest"
+msgstr "הלשכנ דעיה ץבוק תחיתפ"
+
+msgid "Errors.FailedReadingSource"
+msgstr "הלשכנ רוקמה ץבוק תאירק"
+
+msgid "Errors.FailedWritingDest"
+msgstr "הלשכנ דעיה ץבוק תביתכ"
+
+msgid "Errors.FailedLoadingUpdate"
+msgstr "הלשכנ ןוכדעה ץבוק תניעט"
+
+msgid "Errors.FailedReadingReference"
+msgstr "הלשכנ סוחייה ץבוק תאירק"
+
+msgid "Errors.FailedClosingSource"
+msgstr "הלשכנ רוקמה ץבוק תריגס"
+
+msgid "Errors.FailedClosingDest"
+msgstr "הלשכנ דעיה ץבוק תריגס"
+
+msgid "Errors.FailedMakeDir"
+msgstr "הלשכנ דעיה ץבוק רובע הייקיתה תריצי"
+
+msgid "Errors.AdviseBadMedia"
+msgstr ".בוש הסנו ךלש CD-ה ןנוכ תא קודב ,ךולכלמ קסידה תא תוקנל הסנ ,CD ךותמ ןיקתמ התא םא .המוגפ רוקמה תיידמש ןכתיי"
+
+msgid "Errors.AdviseBadDownload"
+msgstr ".םימוגפ תדרוהש ןוכדעה יצבוקש ןכתיי"
+
+msgid "Errors.AdviseBadDest"
+msgstr ".םימוגפ םירוטקס וב שיש וא ,אלמ דעיה ןנוכש ןכתיי"
+
+msgid "Errors.PatchCorrupt"
+msgstr "%sn\n\.םוגפ %s ןוקיתה ץבוק"
+
+msgid "Errors.CdFileMismatch"
+msgstr ".%s תא ןכדעל ןתינ אל ןכל .היופצה הסרגב וניא CD-ROM-ה ןמ %s ץבוקה"
+
+msgid "General.Space"
+msgstr "טייב-הגמ %i"
+
+msgid "General.Ready"
+msgstr ".%s תא ןיקתהל ילבמ תאצל ידכ 'Cancel' לע ץחלn\.הנקתהב ליחתהל ידכ 'Install' לע ץחלn\n\%s :איה דעיה תייקיתn\.%s תא ןיקתהל הנכומ הנקתהה תינכות"
+
+msgid "General.InstallCancel"
+msgstr "הנקתה לטב"
+
+msgid "General.CancelPrompt"
+msgstr "?לטבל ךנוצרבש חוטב התא םאה .יוארכ לועפל %s-מ ענמי תעכ הנקתהה לוטיב !הרהזא"
+
+msgid "General.DidCancel"
+msgstr ".יוארכ לעפי אל אוהו החלצהב ןקתוה אל רצומה .הנקתהה תא תלטיב"
+
+msgid "General.CdDescription"
+msgstr ".הטמל התוא ןזה אנא ,יוגש ןפואב תגצומ ןנוכה תוא םא .'Next' לע ץחלו ךלש ןנוכל %s לש CD-ROM-ה תא סנכה אנאn\n\.%s לש ירוקמה CD-ROM-ה ןמ םיצבק המכ קיתעהל שי ,%s לש ןוכדעה תא ןיקתהל ידכ"
+
+msgid "General.CdDrive"
+msgstr "CD-ROM ןנוכ"
+
+msgid "General.NotEnoughSpaceTitle"
+msgstr "םש ןיקתהל ןתינ אל"
+
+msgid "General.NotEnoughSpace"
+msgstr ".בוש הסנו ףסונ םוקמ הנפ ,אצ וא ,יונפ םוקמ רתוי םע ןנוכ רחב אנא .%s תא ןיקתהל ידכ %s ןנוכב יונפ םוקמ קיפסמ ןיא"
+
+msgid "General.Finish"
+msgstr "םויס&"
+
+msgid "General.RebootButton"
+msgstr "שדחמ לחתא&"
+
+msgid "General.ExitButton"
+msgstr "האיצי&"
+
+msgid "General.Abbreviation"
+msgstr "UT2004 לש הנקתהה תינכות"
+
+msgid "General.CDPromptTitle"
+msgstr "קסידל ןיתממ"
+
+msgid "General.CDPromptMessage"
+msgstr "Unreal Tournament 2004 לש %d רפסמ קסיד תא סנכה אנא"
+
+msgid "General.LastCDPromptMessage"
+msgstr "Unreal Tournament 2004 לש 6 רפסמ קסיד תא סנכה אנא"
+
+msgid "General.InstallQFE"
+msgstr ".האבה חיש-ודה תביתבש תוארוהה יפל לעפ אנא .DirectX 8.1-ל ןוכדע ןיקתהל הכירצ Unreal Tournament 2004 לש הנקתהה תינכות"
+
+msgid "General.ECEPromptTitle"
+msgstr "קסידל ןיתממ"
+
+msgid "General.ECEPromptMessage"
+msgstr "Mod Installer Disc 1 תא סנכה אנא"
+
+msgid "IDDIALOG_FilerPageAutoPlay.IDC_Play"
+msgstr "קחש&"
+
+msgid "IDDIALOG_FilerPageAutoPlay.IDC_Reinstall"
+msgstr "ןקתה&"
+
+msgid "IDDIALOG_FilerPageAutoPlay.IDC_Uninstall"
+msgstr "הנקתה רסה&"
+
+msgid "IDDIALOG_FilerPageAutoPlay.IDC_ReleaseNotes"
+msgstr "הסרג& תורעה"
+
+msgid "IDDIALOG_FilerPageAutoPlay.IDC_Web"
+msgstr "Unreal Tournament 2004& רתא"
+
+msgid "IDDIALOG_FilerPageAutoPlay.IDC_Complete"
+msgstr "!החלצהב המלשוה הנקתהה"
+
+msgid "IDDIALOG_FilerPageAutoPlay.IDC_CompleteReboot"
+msgstr ".בשחמה תא לחתאל ךילע ,קחשמה ינפלn\!החלצהב המלשוה הנקתהה"
+
+msgid "IDDIALOG_FilerPageWelcome.IDC_WelcomePrompt"
+msgstr ".ףסונ עדימ תלבקל ץוחלל לכות םהילעש טנרטניא ירושיק ליכמ הטמלש הביתב עדימהn\n\.תאצל ידכ תע לכב 'Cancel' לע ץחל וא ,הנקתהה תא ליחתהל ידכ 'Next' לע ץחלn\n\.ךלש בשחמב %s תא ןיקתהל דמוע התא"
+
+msgid "IDDIALOG_FilerPageWelcome.IDC_WelcomePromptUpdate"
+msgstr ".ףסונ עדימ תלבקל ץוחלל לכות םהילעש טנרטניא ירושיק ליכמ הטמלש הביתב עדימהn\n\.תאצל ידכ תע לכב 'Cancel' לע ץחל וא ,הנקתהה תא ליחתהל ידכ 'Next' לע ץחלn\n\.%s הסרגל %s לש ךלש קתועה תא ןכדעת וז תינכות"
+
+msgid "IDDIALOG_FilerPageWelcome.IDC_LanguagePrompt"
+msgstr "הפש&"
+
+msgid "IDDIALOG_FilerPageLicense.IDC_LicenseText"
+msgstr ".יושירה יאנתל ךתמכסה תא תבייחמ וז תינכות תנקתה .קחשמה םע קפוסש םכסהה תא ףילחמש ,אבה ןוישירה םכסה תא ארק אנא"
+
+msgid "IDDIALOG_FilerPageLicense.IDC_LicenseQuestion"
+msgstr ".'Cancel' לע וא 'I Agree' לע ץחל ?ליעלש יושירה יאנתל םיכסמ התא םאה"
+
+msgid "IDDIALOG_FilerPageComponents.IDC_ComponentsText"
+msgstr ".ןיקתהל ךנוצרבש םיביכרה תא רחב"
+
+msgid "IDDIALOG_FilerPageComponents.IDC_ComponentsPrompt"
+msgstr ":םיביכר&"
+
+msgid "IDDIALOG_FilerPageComponents.IDC_DiskSpaceFrame"
+msgstr "קסיד חטש"
+
+msgid "IDDIALOG_FilerPageComponents.IDC_DescriptionFrame"
+msgstr "רואית"
+
+msgid "IDDIALOG_FilerPageComponents.IDC_SpaceRequiredMessage"
+msgstr ":שרדנ"
+
+msgid "IDDIALOG_FilerPageComponents.IDC_SpaceAvailableMessage"
+msgstr ":ןימז"
+
+msgid "IDDIALOG_FilerPageUninstallComponents.IDC_ComponentsText"
+msgstr ".ריסהל ךנוצרבש םיביכרה תא רחב"
+
+msgid "IDDIALOG_FilerPageUninstallComponents.IDC_ComponentsPrompt"
+msgstr ":םיביכר&"
+
+msgid "IDDIALOG_FilerPageUninstallComponents.IDC_DependenciesFrame"
+msgstr "תויולת"
+
+msgid "IDDIALOG_FilerPageUninstallComponents.IDC_DependenciesText"
+msgstr "%s :םיאבה םיביכרה תא ריסי הלועפה ךשמה"
+
+msgid "IDDIALOG_FilerPageFolder.IDC_FolderDescription"
+msgstr "NewFolder\\: C:המגודל ,ןנוכה תוא ללוכ השדחה הייקיתה לש אלמה םשה תא דלקה ,תרחא הייקיתב ןיקתהל ידכn\n\.Next לע ץחל ,וז הייקיתב ןיקתהל ידכn\n\.האבה הייקיתב %s תא ןיקתת הנקתהה תינכות"
+
+msgid "IDDIALOG_FilerPageFolder.IDC_FolderDescriptionPatch"
+msgstr "SomeFolder\\: C:המגודל ,ןנוכה תוא ללוכ תמייקה הייקיתה לש אלמה םשה תא דלקה ,דחא קתועמ רתוי ךלצא ןקתומ םאn\n\.Next לע ץחל ,ךישמהל ידכn\n\.האבה הייקיתב %s לש תמייקה הנקתהה תא ןכדעת הנקתהה תינכות"
+
+msgid "IDDIALOG_FilerPageFolder.IDC_FolderDescriptionMissing"
+msgstr "SomeFolder\\: C:המגודל ,ןנוכה תוא ללוכ תמייקה הייקיתה לש אלמה םשה תא דלקהn\n\.%s לש תמייק הנקתה ןכדעת הנקתהה תינכות"
+
+msgid "IDDIALOG_FilerPageFolder.IDC_FolderHolder"
+msgstr "דעי תייקית"
+
+msgid "IDDIALOG_FilerPageFolder.IDC_Browse"
+msgstr "ןויע&"
+
+msgid "IDDIALOG_FilerPageFolder.IDC_Default"
+msgstr "ספא&"
+
+msgid "IDDIALOG_FilerPageFolder.IDC_SpaceAvailableMessage"
+msgstr ":ןנוכב יונפ םוקמ"
+
+msgid "IDDIALOG_FilerPageFolder.IDC_FullSpaceRequiredMessage"
+msgstr ":לדחמה תרירב תנקתהל שרדנ םוקמ"
+
+msgid "IDDIALOG_FilerPageCDKey.IDC_CDKeyDescription"
+msgstr ".ךישמהל ידכ Next לע ץחל ,CD-ה חתפמ תא תנזהש רחאלn\n\XXXXX-XXXXX-XXXXX-XXXXX תינבתב CD-ה חתפמ תא גרזהל שיn\n\.םיפקמ ללוכ ,עיפומ אוהש יפכ קוידב CD-ה חתפמ תא דלקה .תרבוחה בגב ספדומש תורפסה 20 ןב CD-ה חתפמ תא ןזה אנא"
+
+msgid "IDDIALOG_FilerPageCDKey.IDC_CDKeyHolder"
+msgstr "CD חתפמ"
+
+msgid "IDDIALOG_FilerPageInstallProgress.IDC_InstallText"
+msgstr "...םיצבק ןיקתמ"
+
+msgid "IDDIALOG_FilerPageInstallProgress.IDC_InstallingText"
+msgstr ":ןיקתמ"
+
+msgid "IDDIALOG_FilerPageInstallProgress.IDC_ProgressText"
+msgstr ":ץבוק תומדקתה"
+
+msgid "IDDIALOG_FilerPageInstallProgress.IDC_TotalText"
+msgstr ":תללוכ תומדקתה"
+
+msgid "IDDIALOG_FilerPageUninstallProgress.IDC_InstallText"
+msgstr "...םיצבק ריסמ"
+
+msgid "IDDIALOG_FilerPageUninstallProgress.IDC_InstallingText"
+msgstr ":דבעמ"
+
+msgid "IDDIALOG_FilerPageUninstallProgress.IDC_ProgressText"
+msgstr ":ץבוק תומדקתה"
+
+msgid "IDDIALOG_FilerPageUninstallProgress.IDC_TotalText"
+msgstr ":תללוכ תומדקתה"
+
+msgid "IDDIALOG_Restart.IDC_Restart"
+msgstr "Windows תא שדחמ לעפה&"
+
+msgid "IDDIALOG_Restart.IDC_RestartMessage"
+msgstr ".הנקתהה תא םילשהל ידכ Windows תא שדחמ ליעפהל ךילע"
+
+msgid "IDDIALOG_Restart.IDC_RestartText"
+msgstr ".Restart Windows רותפכה לע ץחל ןכמ רחאל .ןנוכב אצמנ ןיידעש טקסיד לכ אצוה .םייחכונה םיכמסמה לכ תא רומשו ,MS-DOS תונולח ללוכ ,חותפ םושיי לכ רוגס ,שדחמ הלעפהה ינפל"
+
+msgid "IDDIALOG_Restart.IDC_Complete"
+msgstr ".םלשות הנקתהה ,Windows לש שדחמ הלעפה רחאל"
+
+msgid "IDDIALOG_Restart.IDC_Exit"
+msgstr "הנקתהה תינכותמ האיצ&י"
+
+msgid "IDDIALOG_WizardDialog.IDC_WizardDialog"
+msgstr "Unreal לש הנקתהה תינכות"
+
+msgid "IDDIALOG_FailedRequirement.IDC_FailedRequirement"
+msgstr "ןאכ רצומה תא ןיקתהל ןתינ אל"
+
+msgid "IDDIALOG_FailedRequirement.IDC_FailedMessage"
+msgstr ".ףסונ עדימל הטמלש טנרטניאה רושיק לע ץוחלל לכותn\n\.תעכ ותוא ןקתהו אצ וא ,תמייקה הייקיתה תא רתא אנא .הייקיתב הליחת ןקתוי אבה רצומהש שרוד הז רצומ"
+
+msgid "IDDIALOG_FailedRequirement.IDC_ProductHolder"
+msgstr "שרדנ רצומ"
+
+msgid "IDDIALOG_ProductInfo.IDC_ProductHolder"
+msgstr "רצומ"
+
+msgid "IDDIALOG_ProductInfo.IDC_ProductText"
+msgstr ":רצומ"
+
+msgid "IDDIALOG_ProductInfo.IDC_VersionText"
+msgstr ":הסרג"
+
+msgid "IDDIALOG_ProductInfo.IDC_DeveloperText"
+msgstr ":חתפמ"
+
+msgid "IDDIALOG_FilerPageUninstall.IDC_UninstallPrompt"
+msgstr ":םיאבה םיביכרה תא ריסת וז הלועפ"
+
+msgid "IDDIALOG_FilerPageUninstall.IDC_UninstallQuestion"
+msgstr "?הלא םיביכר ריסהל ךנוצרבש חוטב התא םאה"
+
+msgid "IDDIALOG_AutopatchPageGo.IDC_AutoUpdateText"
+msgstr "...תיטמוטוא םיצבק ןכדעמ"
+
+msgid "IDDIALOG_AutopatchPageGo.IDC_UpdatingText"
+msgstr "...דירוהל הסנמ"
+
+msgid "IDDIALOG_AutopatchPageGo.IDC_ProgressText"
+msgstr "הדרוהה תומדקתה"
+
+msgid "IDDIALOG_AutopatchPageGo.IDC_Manual"
+msgstr "תשרב תינדיה הדרוהה דומעל רובעל ידכ ןאכ ץחל"
+
+msgid "IDDIALOG_AutopatchPageGo.ManualDownloadPage"
+msgstr "http://unreal.epicgames.com/ut2004versions.htm"
+
+msgid "IDDIALOG_AutopatchPageGo.CancelText"
+msgstr "?הזה יטמוטואה ןוכדעה תא לטבל ךנוצרבש חוטב התא םאה .LAN-וב דיחי ןקחש בצמב קר קחשל לכות ,יטמוטואה ןוכדעה תא םילשתש דע"
+
+msgid "IDDIALOG_AutopatchPageGo.ContactingText"
+msgstr " :רתאה םע רשק רצוי"
+
+msgid "IDDIALOG_AutopatchPageGo.DownloadingText"
+msgstr " :ץבוק דירומ"
+
+msgid "IDDIALOG_AutopatchPageGo.SuccessText"
+msgstr ".ןוכדעה תא ןיקתהל ידכ 'Finish' לע ץחל .החלצהב ודרוה םיצבקה"

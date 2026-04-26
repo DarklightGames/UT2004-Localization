@@ -1,0 +1,531 @@
+msgid ""
+msgstr ""
+"Language: en\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain\n"
+"Content-Transfer-Encoding: 8bit; charset=UTF-8\n"
+
+msgid "ACTION_DamageActor.ActionString"
+msgstr "Damage actor"
+
+msgid "ACTION_DestroyActor.ActionString"
+msgstr "Destroy actor"
+
+msgid "ACTION_FinishRotation.ActionString"
+msgstr "Finish rotation"
+
+msgid "ACTION_FireWeapon.ActionString"
+msgstr "fire weapon"
+
+msgid "ACTION_FireWeaponAt.ActionString"
+msgstr "fire weapon"
+
+msgid "ACTION_Freeze.ActionString"
+msgstr "Freeze"
+
+msgid "ACTION_HealActor.ActionString"
+msgstr "Heal actor"
+
+msgid "ACTION_Jump.ActionString"
+msgstr "Jump"
+
+msgid "ACTION_LocalizedMessage.ActionString"
+msgstr "Localized Message"
+
+msgid "ACTION_PlayLIPSinc.ActionString"
+msgstr "Play LIPSinc"
+
+msgid "ACTION_SetPhysics.ActionString"
+msgstr "change physics to "
+
+msgid "ACTION_ShootTarget.ActionString"
+msgstr "shoot target"
+
+msgid "ACTION_SpawnActor.ActionString"
+msgstr "Spawn actor"
+
+msgid "ACTION_SubTitles.ActionString"
+msgstr "SubTitles"
+
+msgid "ACTION_ThrowWeapon.ActionString"
+msgstr "throw weapon"
+
+msgid "ACTION_WaitForLIPSincAnimEnd.ActionString"
+msgstr "Wait for LIPSincAnimEnd"
+
+msgid "ActionMessage_BR.Messages[0]"
+msgstr "Bombing Run"
+
+msgid "ActionMessage_BR.Messages[1]"
+msgstr "The ball is in the center"
+
+msgid "ActionMessage_BR.Messages[2]"
+msgstr "Touch the ball to pick it up"
+
+msgid "ActionMessage_BR.Messages[3]"
+msgstr "The ball carrier cannot attack"
+
+msgid "ActionMessage_BR.Messages[4]"
+msgstr "Primary fire shoots ball"
+
+msgid "ActionMessage_BR.Messages[5]"
+msgstr "Alternate fire targets teammates"
+
+msgid "ActionMessage_BR.Messages[6]"
+msgstr "Pass the ball to teammates"
+
+msgid "ActionMessage_BR.Messages[7]"
+msgstr "Each team has a round goal"
+
+msgid "ActionMessage_BR.Messages[8]"
+msgstr "Throwing the ball = 3 points"
+
+msgid "ActionMessage_BR.Messages[9]"
+msgstr "Carrying it = 7 points"
+
+msgid "ActionMessage_BR.Messages[10]"
+msgstr "Good luck!"
+
+msgid "ActionMessage_CTF.Messages[0]"
+msgstr "Capture the Flag"
+
+msgid "ActionMessage_CTF.Messages[1]"
+msgstr "Two bases : red and blue"
+
+msgid "ActionMessage_CTF.Messages[2]"
+msgstr "Touch enemy flag to take it"
+
+msgid "ActionMessage_CTF.Messages[3]"
+msgstr "Return to your base"
+
+msgid "ActionMessage_CTF.Messages[4]"
+msgstr "Touch your flag to score"
+
+msgid "ActionMessage_CTF.Messages[5]"
+msgstr "Translocating will drop the flag"
+
+msgid "ActionMessage_CTF.Messages[6]"
+msgstr "Default capture limit is 3"
+
+msgid "ActionMessage_CTF.Messages[7]"
+msgstr "Good luck!"
+
+msgid "ActionMessage_DM.Messages[0]"
+msgstr "Deathmatch"
+
+msgid "ActionMessage_DM.Messages[1]"
+msgstr "Press fire to spawn"
+
+msgid "ActionMessage_DM.Messages[2]"
+msgstr "Weapons have two firing modes"
+
+msgid "ActionMessage_DM.Messages[3]"
+msgstr "Regular and alternate fire"
+
+msgid "ActionMessage_DM.Messages[4]"
+msgstr "Assault Rifle"
+
+msgid "ActionMessage_DM.Messages[5]"
+msgstr "Fires bullets and grenades"
+
+msgid "ActionMessage_DM.Messages[6]"
+msgstr "Shield Gun"
+
+msgid "ActionMessage_DM.Messages[7]"
+msgstr "Melee attack"
+
+msgid "ActionMessage_DM.Messages[8]"
+msgstr "Protective Shield"
+
+msgid "ActionMessage_DM.Messages[9]"
+msgstr "Explore to find other weapons"
+
+msgid "ActionMessage_DM.Messages[10]"
+msgstr "Flak Cannon"
+
+msgid "ActionMessage_DM.Messages[11]"
+msgstr "Bio-Rifle"
+
+msgid "ActionMessage_DM.Messages[12]"
+msgstr "Minigun"
+
+msgid "ActionMessage_DM.Messages[13]"
+msgstr "Movement"
+
+msgid "ActionMessage_DM.Messages[14]"
+msgstr "WASD = Default movement keys"
+
+msgid "ActionMessage_DM.Messages[15]"
+msgstr "Double tap a key to dodge"
+
+msgid "ActionMessage_DM.Messages[16]"
+msgstr "Jumping"
+
+msgid "ActionMessage_DM.Messages[17]"
+msgstr "Double jump"
+
+msgid "ActionMessage_DM.Messages[18]"
+msgstr "Powerups"
+
+msgid "ActionMessage_DM.Messages[19]"
+msgstr "Health vials"
+
+msgid "ActionMessage_DM.Messages[20]"
+msgstr "Health pack"
+
+msgid "ActionMessage_DM.Messages[21]"
+msgstr "Big Keg O' Health"
+
+msgid "ActionMessage_DM.Messages[22]"
+msgstr "Armor"
+
+msgid "ActionMessage_DM.Messages[23]"
+msgstr "Shield Pack"
+
+msgid "ActionMessage_DM.Messages[24]"
+msgstr "Super Shield Pack"
+
+msgid "ActionMessage_DM.Messages[25]"
+msgstr "Adrenaline"
+
+msgid "ActionMessage_DM.Messages[26]"
+msgstr "Adrenaline can be used for combos"
+
+msgid "ActionMessage_DM.Messages[27]"
+msgstr "Damage Amplifier"
+
+msgid "ActionMessage_DM.Messages[28]"
+msgstr "Reach the frag limit first!"
+
+msgid "ActionMessage_DM.Messages[29]"
+msgstr "Suicides count against you"
+
+msgid "ActionMessage_DM.Messages[30]"
+msgstr "Good luck!"
+
+msgid "ActionMessage_DOM.Messages[0]"
+msgstr "Double Domination"
+
+msgid "ActionMessage_DOM.Messages[1]"
+msgstr "Control points : A & B"
+
+msgid "ActionMessage_DOM.Messages[2]"
+msgstr "Hold points for 10 seconds"
+
+msgid "ActionMessage_DOM.Messages[3]"
+msgstr "Touch point to take control"
+
+msgid "ActionMessage_DOM.Messages[4]"
+msgstr "Good luck!"
+
+msgid "ActionMessage_SubTitle.Delays[0]"
+msgstr "4.000000"
+
+msgid "ActionMessage_SubTitle.Delays[1]"
+msgstr "4.000000"
+
+msgid "ActionMessage_SubTitle.Delays[2]"
+msgstr "8.000000"
+
+msgid "ActionMessage_SubTitle.Delays[3]"
+msgstr "8.000000"
+
+msgid "ActionMessage_SubTitle.Delays[4]"
+msgstr "8.000000"
+
+msgid "ActionMessage_SubTitle.Delays[5]"
+msgstr "8.000000"
+
+msgid "ActionMessage_SubTitle.Delays[6]"
+msgstr "8.000000"
+
+msgid "ActionMessage_SubTitle.Delays[7]"
+msgstr "8.000000"
+
+msgid "ActionMessage_SubTitle.Delays[8]"
+msgstr "8.000000"
+
+msgid "ActionMessage_SubTitle.Delays[9]"
+msgstr "8.000000"
+
+msgid "ActionMessage_SubTitle.Delays[10]"
+msgstr "8.000000"
+
+msgid "ActionMessage_SubTitle.Delays[11]"
+msgstr "8.000000"
+
+msgid "ActionMessage_SubTitle.Delays[12]"
+msgstr "8.000000"
+
+msgid "ActionMessage_SubTitle.Delays[13]"
+msgstr "8.000000"
+
+msgid "ActionMessage_SubTitle.Delays[14]"
+msgstr "8.000000"
+
+msgid "ActionMessage_SubTitle.Delays[15]"
+msgstr "8.000000"
+
+msgid "ActionMessage_SubTitle.Delays[16]"
+msgstr "8.000000"
+
+msgid "ActionMessage_SubTitle.Delays[17]"
+msgstr "8.000000"
+
+msgid "ActionMessage_SubTitle.Delays[18]"
+msgstr "8.000000"
+
+msgid "ActionMessage_SubTitle.Delays[19]"
+msgstr "8.000000"
+
+msgid "ActionMessage_SubTitle.Delays[20]"
+msgstr "8.000000"
+
+msgid "ActionMessage_SubTitle.Delays[21]"
+msgstr "8.000000"
+
+msgid "ActionMessage_SubTitle.Delays[22]"
+msgstr "0.000000"
+
+msgid "ActionMessage_SubTitle.Delays[23]"
+msgstr "0.000000"
+
+msgid "ActionMessage_SubTitle.Delays[24]"
+msgstr "0.000000"
+
+msgid "ActionMessage_SubTitle.Delays[25]"
+msgstr "0.000000"
+
+msgid "ActionMessage_SubTitle.Delays[26]"
+msgstr "0.000000"
+
+msgid "ActionMessage_SubTitle.Delays[27]"
+msgstr "0.000000"
+
+msgid "ActionMessage_SubTitle.Delays[28]"
+msgstr "0.000000"
+
+msgid "ActionMessage_SubTitle.Delays[29]"
+msgstr "0.000000"
+
+msgid "ActionMessage_SubTitle.Delays[30]"
+msgstr "0.000000"
+
+msgid "ActionMessage_SubTitle.Delays[31]"
+msgstr "0.000000"
+
+msgid "ActionMessage_SubTitle.Messages[0]"
+msgstr "How do I look?"
+
+msgid "ActionMessage_SubTitle.Messages[1]"
+msgstr "Not as good as me baby..."
+
+msgid "ActionMessage_SubTitle.Messages[2]"
+msgstr "Well fans here we are for another edition of the bloodiest sport in the Galaxy. A tournament where the winners become gods and the losers pay the ultimate price!"
+
+msgid "ActionMessage_SubTitle.Messages[3]"
+msgstr "THERE THEY ARE! Once they were rivals, but now they're one of the fiercest teams around."
+
+msgid "ActionMessage_SubTitle.Messages[4]"
+msgstr "That's right. Nothing beats experience and each one of these three brings loads of it to the table."
+
+msgid "ActionMessage_SubTitle.Messages[5]"
+msgstr "Look at Malcolm! Now there's a guy who can really keep his cool in a fire-fight."
+
+msgid "ActionMessage_SubTitle.Messages[6]"
+msgstr "That Brock. He's as dangerous to the ladies OUT-side the ring as he is to his foes IN-side!"
+
+msgid "ActionMessage_SubTitle.Messages[7]"
+msgstr "I love watching Lauren. She's such a little....bundle of energy."
+
+msgid "ActionMessage_SubTitle.Messages[8]"
+msgstr "Yeah right.....you like watching Lauren for her energy."
+
+msgid "ActionMessage_SubTitle.Messages[9]"
+msgstr "This time he's MINE!!"
+
+msgid "ActionMessage_SubTitle.Messages[10]"
+msgstr "AAGGGHHHHRRRR"
+
+msgid "ActionMessage_SubTitle.Messages[11]"
+msgstr "You d'man Gorge! You rock! Yeah baby, com'on, now, you d'man dude!"
+
+msgid "ActionMessage_SubTitle.Messages[12]"
+msgstr "MAAAALLLCOOOOOMMM!"
+
+msgid "ActionMessage_SubTitle.Messages[13]"
+msgstr "Oh, man, did you see that?"
+
+msgid "ActionMessage_SubTitle.Messages[14]"
+msgstr "I tell you Jim, that Gorge, he just has no respect for his fans."
+
+msgid "ActionMessage_SubTitle.Messages[15]"
+msgstr "Well, I think he is still pissed about that new scar on his face, courtesy of Malcolm in their last match."
+
+msgid "ActionMessage_SubTitle.Messages[16]"
+msgstr "Yea, I think he is looking for a little PAYBACK."
+
+msgid "ActionMessage_SubTitle.Messages[17]"
+msgstr "Yep, it should be a good one tonight."
+
+msgid "ActionMessage_SubTitle.Messages[18]"
+msgstr "Since Malcolm's team are the reigning champs, they get to choose tonight's arena."
+
+msgid "ActionMessage_SubTitle.Messages[19]"
+msgstr "Looks like it's gonna be... Kalendra Icefields."
+
+msgid "ActionMessage_SubTitle.Messages[20]"
+msgstr "Awww Yeah, I love this arena, Malcolm does really well here."
+
+msgid "ActionMessage_SubTitle.Messages[21]"
+msgstr "Tonight's match oughta be a real blood-bath."
+
+msgid "Action_CHANGELEVEL.ActionString"
+msgstr "Change level"
+
+msgid "Action_CHANGESCRIPT.ActionString"
+msgstr "Change script"
+
+msgid "Action_CHANGETEAM.ActionString"
+msgstr "Change Team"
+
+msgid "Action_CROUCH.ActionString"
+msgstr "crouch"
+
+msgid "Action_ConsoleCommand.ActionString"
+msgstr "console command"
+
+msgid "Action_DAMAGEINSTIGATOR.ActionString"
+msgstr "Damage instigator"
+
+msgid "Action_DESTROYPAWN.ActionString"
+msgstr "destroy pawn"
+
+msgid "Action_DISPLAYMESSAGE.ActionString"
+msgstr "display message"
+
+msgid "Action_DrawHUDMaterial.ActionString"
+msgstr "draw HUD texture"
+
+msgid "Action_ENDSECTION.ActionString"
+msgstr "end section"
+
+msgid "Action_FADEVIEW.ActionString"
+msgstr "fade view"
+
+msgid "Action_GOTOACTION.ActionString"
+msgstr "go to action"
+
+msgid "Action_IFCONDITION.ActionString"
+msgstr "If condition"
+
+msgid "Action_KILLINSTIGATOR.ActionString"
+msgstr "Damage instigator"
+
+msgid "Action_LEAVESEQUENCE.ActionString"
+msgstr "leave sequence"
+
+msgid "Action_MOVETOPLAYER.ActionString"
+msgstr "Move to player"
+
+msgid "Action_MOVETOPOINT.ActionString"
+msgstr "Move to point"
+
+msgid "Action_PLAYAMBIENTSOUND.ActionString"
+msgstr "play ambient sound"
+
+msgid "Action_PLAYANIM.ActionString"
+msgstr "play animation"
+
+msgid "Action_PLAYANNOUNCEMENT.ActionString"
+msgstr "play announcement"
+
+msgid "Action_PLAYLOCALSOUND.ActionString"
+msgstr "play sound"
+
+msgid "Action_PLAYMUSIC.ActionString"
+msgstr "play song"
+
+msgid "Action_PLAYSOUND.ActionString"
+msgstr "play sound"
+
+msgid "Action_RUN.ActionString"
+msgstr "Run"
+
+msgid "Action_SETALERTNESS.ActionString"
+msgstr "set alertness"
+
+msgid "Action_SETVIEWTARGET.ActionString"
+msgstr "set viewtarget"
+
+msgid "Action_STOPANIMATION.ActionString"
+msgstr "stop animation"
+
+msgid "Action_TRIGGEREVENT.ActionString"
+msgstr "trigger event"
+
+msgid "Action_TURNTOWARDPLAYER.ActionString"
+msgstr "Turn toward player"
+
+msgid "Action_WAITFORANIMEND.ActionString"
+msgstr "Wait for animend"
+
+msgid "Action_WAITFOREVENT.ActionString"
+msgstr "Wait for external event"
+
+msgid "Action_WAITFORPLAYER.ActionString"
+msgstr "Wait for player"
+
+msgid "Action_WAITFORTIMER.ActionString"
+msgstr "Wait for timer"
+
+msgid "Action_WALK.ActionString"
+msgstr "walk"
+
+msgid "Burned.DeathString"
+msgstr "%o was sauteed."
+
+msgid "Corroded.DeathString"
+msgstr "%o was dissolved by %k's."
+
+msgid "Corroded.FemaleSuicide"
+msgstr "%o dissolved in slime."
+
+msgid "Corroded.MaleSuicide"
+msgstr "%o dissolved in slime."
+
+msgid "Counter.CountMessage"
+msgstr "Only %i more to go..."
+
+msgid "Counter.CompleteMessage"
+msgstr "Completed!"
+
+msgid "Depressurized.DeathString"
+msgstr "%o was depressurized by %k."
+
+msgid "Depressurized.FemaleSuicide"
+msgstr "%o was depressurized."
+
+msgid "Depressurized.MaleSuicide"
+msgstr "%o was depressurized."
+
+msgid "Drowned.DeathString"
+msgstr "%o forgot to come up for air."
+
+msgid "Drowned.FemaleSuicide"
+msgstr "%o forgot to come up for air."
+
+msgid "Drowned.MaleSuicide"
+msgstr "%o forgot to come up for air."
+
+msgid "MessageTextureClient.HisMessage"
+msgstr "his"
+
+msgid "MessageTextureClient.HerMessage"
+msgstr "her"
+
+msgid "ScriptedAction.ActionString"
+msgstr "unspecified action"
+
+msgid "WaterVolume.LocationName"
+msgstr "under water"

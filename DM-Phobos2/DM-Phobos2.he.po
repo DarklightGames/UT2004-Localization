@@ -1,0 +1,99 @@
+msgid ""
+msgstr ""
+"Language: he\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain\n"
+"Content-Transfer-Encoding: 8bit; charset=UTF-8\n"
+
+msgid "LevelInfo0.Title"
+msgstr "Phobos Moon 2"
+
+msgid "LevelSummary.Title"
+msgstr "Phobos Moon 2"
+
+msgid "Volume1.LocationName"
+msgstr "Link Gun-ה רדח"
+
+msgid "Volume2.LocationName"
+msgstr "לדגמה"
+
+msgid "ZoneInfo0.LocationName"
+msgstr "ללחה"
+
+msgid "ZoneInfo1.LocationName"
+msgstr "Minigun-ה ןורדסמ"
+
+msgid "ZoneInfo10.LocationName"
+msgstr "Rocket Launcher-ה רדח"
+
+msgid "ZoneInfo11.LocationName"
+msgstr "Minigun-ה ןורדסמ"
+
+msgid "ZoneInfo12.LocationName"
+msgstr "Bio-Rifle-ה ןורדסמ"
+
+msgid "ZoneInfo13.LocationName"
+msgstr "Minigun-ה ןורדסמ"
+
+msgid "ZoneInfo14.LocationName"
+msgstr "Shock Rifle-ה ןורדסמ"
+
+msgid "ZoneInfo15.LocationName"
+msgstr "זכרמה"
+
+msgid "ZoneInfo16.LocationName"
+msgstr "םיפלצה רדח"
+
+msgid "ZoneInfo17.LocationName"
+msgstr "Super Health-ה רדח"
+
+msgid "ZoneInfo18.LocationName"
+msgstr "םיפלצה ןורדסמ"
+
+msgid "ZoneInfo19.LocationName"
+msgstr "זכרמה"
+
+msgid "ZoneInfo2.LocationName"
+msgstr "Super Health-ה רדח"
+
+msgid "ZoneInfo20.LocationName"
+msgstr "Flak-ה ןורדסמ"
+
+msgid "ZoneInfo21.LocationName"
+msgstr "Flak-ה ןורדסמ"
+
+msgid "ZoneInfo22.LocationName"
+msgstr "Flak-ה ןורדסמ"
+
+msgid "ZoneInfo23.LocationName"
+msgstr "Shock Rifle-ה ןורדסמ"
+
+msgid "ZoneInfo24.LocationName"
+msgstr "זכרמה"
+
+msgid "ZoneInfo25.LocationName"
+msgstr "Shield-ה ןורדסמ"
+
+msgid "ZoneInfo26.LocationName"
+msgstr "Bio-Rifle-ה ןורדסמ"
+
+msgid "ZoneInfo3.LocationName"
+msgstr "Super Health-ה רדח"
+
+msgid "ZoneInfo4.LocationName"
+msgstr "Super Health-ה רדח"
+
+msgid "ZoneInfo5.LocationName"
+msgstr "Bio-Rifle-ה ןורדסמ"
+
+msgid "ZoneInfo6.LocationName"
+msgstr "Link Gun-ה רדח"
+
+msgid "ZoneInfo7.LocationName"
+msgstr "זכרמה"
+
+msgid "ZoneInfo8.LocationName"
+msgstr "Shock Rifle-ה ןורדסמ"
+
+msgid "ZoneInfo9.LocationName"
+msgstr "Flak-ה ןורדסמ"

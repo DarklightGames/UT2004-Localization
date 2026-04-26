@@ -1,0 +1,183 @@
+msgid ""
+msgstr ""
+"Language: ru\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain\n"
+"Content-Transfer-Encoding: 8bit; charset=UTF-8\n"
+
+msgid "ComboCrate.ExecMessage"
+msgstr "Замаскирован!"
+
+msgid "ComboMiniMe.ExecMessage"
+msgstr "Миниатюрный!"
+
+msgid "DamTypeMutant.DeathString"
+msgstr "%o получил фатальную мутацию!"
+
+msgid "DamTypeMutant.FemaleSuicide"
+msgstr "%o получила фатальную мутацию!"
+
+msgid "DamTypeMutant.MaleSuicide"
+msgstr "%o получил фатальную мутацию!"
+
+msgid "HudLMS.LivesRemainingString"
+msgstr "Осталось возрождений"
+
+msgid "HudLMS.PlayersRemainString"
+msgstr "Осталось игроков: "
+
+msgid "HudMutant.MutantRangeFontName"
+msgstr "UT2003Fonts.FontMono"
+
+msgid "HudMutant.BottomFeederText"
+msgstr "ПАДАЛЬЩИК"
+
+msgid "LMSMessage.YouAreCamperMessage"
+msgstr "Хватит кемперить!"
+
+msgid "LMSMessage.SomeoneIsCamperMessage"
+msgstr " "
+
+msgid "LMSMessage.SomeoneIsCamperMessageTrailer"
+msgstr "кемперит и не краснеет!"
+
+msgid "MutCrateCombo.CamoDisplayText"
+msgstr "Оптическая маскировка"
+
+msgid "MutCrateCombo.MiniDisplayText"
+msgstr "Миниатюризация"
+
+msgid "MutCrateCombo.CamoDescText"
+msgstr "При активации вы накладываете голографическую проекцию элементов окружения, становясь практически незаметным для датчиков и визуального обнаружения"
+
+msgid "MutCrateCombo.MiniDescText"
+msgstr "При активации данного комбо-адреналина ваш персонаж подвергается молекулярному сжатию, временно уменьшая физические габариты и зону поражения."
+
+msgid "MutCrateCombo.FriendlyName"
+msgstr "Бонусные комбо"
+
+msgid "MutCrateCombo.Description"
+msgstr "Добавляет Миниатюризацию (LLLL) и Оптическую маскировку (RRRR)."
+
+msgid "MutantMessage.YouAreMutantMessage"
+msgstr "Вы мутировали!"
+
+msgid "MutantMessage.SomeoneIsMutantMessage"
+msgstr " "
+
+msgid "MutantMessage.SomeoneIsMutantMessageTrailer"
+msgstr "мутировал!"
+
+msgid "MutantMessage.FFAMessage"
+msgstr "'Первая кровь' вызывает мутацию!"
+
+msgid "MutantMessage.BottomFeederMessage"
+msgstr "Вы - Падальщик!"
+
+msgid "MutantMessage.NotBottomFeederMessage"
+msgstr "Вы больше не Падальщик!"
+
+msgid "MutantNameMessage.BottomFeederMesg"
+msgstr "(ПАДАЛЬЩИК)"
+
+msgid "ScoreBoardLMS.LivesText"
+msgstr "ВОЗРОЖДЕНИЙ"
+
+msgid "Tab_IALastManStanding.IARulesExtraLives.Caption"
+msgstr "Убийство восполняет здоровье"
+
+msgid "Tab_IALastManStanding.IARulesExtraLives.Hint"
+msgstr "Если активно, часть здоровья восстанавливается после каждого убийства."
+
+msgid "Tab_IALastManStanding.IARulesLMSAllowAdrenaline.Caption"
+msgstr "Разрешить адреналин"
+
+msgid "Tab_IALastManStanding.IARulesLMSAllowAdrenaline.Hint"
+msgstr "Если активно, игроки могут использовать адреналин."
+
+msgid "Tab_IALastManStanding.IARulesLMSAllowPickups.Caption"
+msgstr "Разрешить подбор предметов"
+
+msgid "Tab_IALastManStanding.IARulesLMSAllowPickups.Hint"
+msgstr "Если активно, разрешает подбор обычных предметов."
+
+msgid "Tab_IALastManStanding.IARulesSuperWeaps.Caption"
+msgstr "Разрешить супероружие"
+
+msgid "Tab_IALastManStanding.IARulesSuperWeaps.Hint"
+msgstr "Если активно, игроки могут подбирать супероружие."
+
+msgid "Tab_IAMutant.TargetScoreString"
+msgstr "Лимит очков"
+
+msgid "Tab_IAMutant.IARulesBottomFeeders.Caption"
+msgstr "Падальщик"
+
+msgid "Tab_IAMutant.IARulesBottomFeeders.Hint"
+msgstr "Если активно, аутсайдеры с самым низким счётом может убивать любых соперников."
+
+msgid "xLastManStandingGame.LMSPropsDisplayText[0]"
+msgstr "Порог обнаружения кемпера"
+
+msgid "xLastManStandingGame.LMSPropsDisplayText[1]"
+msgstr "Интервал предупреждения кемпера"
+
+msgid "xLastManStandingGame.LMSPropsDisplayText[2]"
+msgstr "Вампиризм"
+
+msgid "xLastManStandingGame.LMSPropsDisplayText[3]"
+msgstr "Разрешить супероружие"
+
+msgid "xLastManStandingGame.LMSPropsDisplayText[4]"
+msgstr "Сигнал обнаружения кемпера"
+
+msgid "xLastManStandingGame.LMSPropsDisplayText[5]"
+msgstr "Разрешить подбор предметов"
+
+msgid "xLastManStandingGame.LMSPropsDisplayText[6]"
+msgstr "Разрешить адреналин"
+
+msgid "xLastManStandingGame.LMSPropsDisplayText[7]"
+msgstr "Полный боезапас"
+
+msgid "xLastManStandingGame.LMSPropDescText[0]"
+msgstr "Задает время, в течение которого игрок может оставаться неподвижным до включения предупреждения."
+
+msgid "xLastManStandingGame.LMSPropDescText[1]"
+msgstr "Определяет как часто может появляться предупреждение."
+
+msgid "xLastManStandingGame.LMSPropDescText[2]"
+msgstr "Если активно, здоровье игрока восстанавливается с каждым убийством."
+
+msgid "xLastManStandingGame.LMSPropDescText[3]"
+msgstr "Если активно, позволяет игрокам иметь супероружие в снаряжении."
+
+msgid "xLastManStandingGame.LMSPropDescText[4]"
+msgstr "Активирует звуковое оповещение при длительном нахождении в одной точке."
+
+msgid "xLastManStandingGame.LMSPropDescText[5]"
+msgstr "Если активно, можно собирать предметы по карте."
+
+msgid "xLastManStandingGame.LMSPropDescText[6]"
+msgstr "Если активно, игроки могут использовать адреналиновые комбо."
+
+msgid "xLastManStandingGame.LMSPropDescText[7]"
+msgstr "Если активно, игроки начинают с полным боезапасом."
+
+msgid "xLastManStandingGame.GameName"
+msgstr "Последний выживший"
+
+msgid "xLastManStandingGame.Description"
+msgstr "Каждый игрок начинает с ограниченным числом жизней.  Цель: остаться последним выжившим после завершения матча."
+
+msgid "xMutantGame.MutPropText"
+msgstr "Разрешить 'режим Падальщика'"
+
+msgid "xMutantGame.MutDescText"
+msgstr "Если активно, аутсайдер с самым низким счётом может убивать любых соперников."
+
+msgid "xMutantGame.GameName"
+msgstr "Мутант"
+
+msgid "xMutantGame.Description"
+msgstr "Первый совершивший убийство игрок становится Мутантом. Остальные ведут на него охоту: убийство Мутанта передаёт статус и суперспособности. Игрок с наименьшим счётом становится Падальщиком и получает право на устранение любых целей."

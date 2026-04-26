@@ -1,0 +1,45 @@
+msgid ""
+msgstr ""
+"Language: en\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain\n"
+"Content-Transfer-Encoding: 8bit; charset=UTF-8\n"
+
+msgid "LevelInfo0.Title"
+msgstr "Grassyknoll"
+
+msgid "LevelSummary.Title"
+msgstr "Grassyknoll"
+
+msgid "LevelSummary.Description"
+msgstr "A warm breeze through the trees brings the stink of hot metal and sulphur, and the coppery scent of blood. Somewhere ahead crazed laughter echoes the report of a plasma rifle, taunting an unseen enemy. The sizzle of scorched flesh is the only answer. There's no magic bullets here, no conspiracy, just a gauntlet of enemies to overcome and finally bring the flag home. "
+
+msgid "LimitationVolume1.LocationName"
+msgstr "MineField"
+
+msgid "PhysicsVolume12.LocationName"
+msgstr "Red Outdoors"
+
+msgid "PhysicsVolume13.LocationName"
+msgstr "Blue Outdoors"
+
+msgid "Volume0.LocationName"
+msgstr "Blue Adrenaline"
+
+msgid "Volume1.LocationName"
+msgstr "Sniper Forest"
+
+msgid "Volume2.LocationName"
+msgstr "Super Shield"
+
+msgid "Volume3.LocationName"
+msgstr "Red Adrenaline"
+
+msgid "Volume4.LocationName"
+msgstr "Double Damage"
+
+msgid "Volume5.LocationName"
+msgstr "Blue Base"
+
+msgid "Volume6.LocationName"
+msgstr "Red Base"

@@ -1,0 +1,21 @@
+msgid ""
+msgstr ""
+"Language: ru\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain\n"
+"Content-Transfer-Encoding: 8bit; charset=UTF-8\n"
+
+msgid "LevelInfo0.Title"
+msgstr "Sulphur"
+
+msgid "LevelSummary.Title"
+msgstr "Sulphur"
+
+msgid "LevelSummary.Description"
+msgstr "Хотели бы вы здесь побывать? Вряд ли. После разрушения Озонового слоя этот комплекс станций контроля погоды стал зоной постоянных штормов и сильных ветров. Бесконечные дожди из серной кислоты превратили эти объекты технологического прогресса в ржавые остовы, доминирующие в небесном ландшафте."
+
+msgid "PhysicsVolume3.LocationName"
+msgstr "Шесть миль над уровнем моря"
+
+msgid "ZoneInfo3.LocationName"
+msgstr "6 миль над уровнем моря"

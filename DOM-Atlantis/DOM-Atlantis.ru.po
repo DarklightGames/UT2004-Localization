@@ -1,0 +1,60 @@
+msgid ""
+msgstr ""
+"Language: ru\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain\n"
+"Content-Transfer-Encoding: 8bit; charset=UTF-8\n"
+
+msgid "LevelInfo0.Title"
+msgstr "Atlantis"
+
+msgid "LevelSummary.Title"
+msgstr "Atlantis"
+
+msgid "LevelSummary.Description"
+msgstr "Этот великий мифический мегаполис, возможно, и погрузился в самую пучину океана, но это вовсе не значит, что он закрыт для Турнира. Несмотря на то что он находится на глубине 20 000 лье, странные Атлантические силы гарантируют, что участники не промочат даже пальца ноги."
+
+msgid "Volume0.LocationName"
+msgstr "Точка Б"
+
+msgid "Volume1.LocationName"
+msgstr "Точка А"
+
+msgid "ZoneInfo0.LocationName"
+msgstr "Осколочная пушка"
+
+msgid "ZoneInfo1.LocationName"
+msgstr "Ракетная установка"
+
+msgid "ZoneInfo10.LocationName"
+msgstr "Ракетная установка"
+
+msgid "ZoneInfo11.LocationName"
+msgstr "Ракетная установка"
+
+msgid "ZoneInfo12.LocationName"
+msgstr "Ракетная установка"
+
+msgid "ZoneInfo2.LocationName"
+msgstr "Ракетная установка"
+
+msgid "ZoneInfo3.LocationName"
+msgstr "Осколочная пушка"
+
+msgid "ZoneInfo4.LocationName"
+msgstr "Осколочная пушка"
+
+msgid "ZoneInfo5.LocationName"
+msgstr "Центральная камера"
+
+msgid "ZoneInfo6.LocationName"
+msgstr "Осколочная пушка"
+
+msgid "ZoneInfo7.LocationName"
+msgstr "Ракетная установка"
+
+msgid "ZoneInfo8.LocationName"
+msgstr "Осколочная пушка"
+
+msgid "ZoneInfo9.LocationName"
+msgstr "Ракетная установка"

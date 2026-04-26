@@ -1,0 +1,348 @@
+msgid ""
+msgstr ""
+"Language: en\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain\n"
+"Content-Transfer-Encoding: 8bit; charset=UTF-8\n"
+
+msgid "Errors.MissingProductTitle"
+msgstr "%s can't be %s in this folder"
+
+msgid "Errors.MissingProductInstalled"
+msgstr "installed"
+
+msgid "Errors.MissingProductPatched"
+msgstr "updated"
+
+msgid "Errors.MissingProductThis"
+msgstr "This update"
+
+msgid "Errors.MissingProduct"
+msgstr "%s requires %s to be installed in the folder first. Please locate the existing folder for %s, or exit and install it now.\n\nYou can click on the web link below for product information."
+
+msgid "Errors.OldVersion"
+msgstr "%s requires %s version %i or later, but the version on your machine is older (you have version %i). Please install %s version %i or later and try again. You can click on the web link below for more information.\n\nSetup will now exit."
+
+msgid "Errors.FolderTitle"
+msgstr "Folder %s"
+
+msgid "Errors.FolderFormat"
+msgstr "The folder you entered, %s, is not valid.  Please try again."
+
+msgid "Errors.CDKeyTitle"
+msgstr "Invalid CD Key"
+
+msgid "Errors.CDKeyFormat"
+msgstr "The CD key you entered was not correct.  Please re-check your CD key against the number printed on the back of your manual and try again."
+
+msgid "Errors.AlreadyRunningTitle"
+msgstr "Can't Install While In Use"
+
+msgid "Errors.AlreadyRunning"
+msgstr "To continue the installation process, please shut down all other running copies and press OK.  To exit, press Cancel."
+
+msgid "Errors.WrongCdTitle"
+msgstr "Files Not Found On CD-ROM"
+
+msgid "Errors.WrongCd"
+msgstr "The expected version of %s file %s was not found on the CD-ROM drive.\n\nPlease verify that the proper CD is in the drive."
+
+msgid "Errors.MissingInstallerFile"
+msgstr "Installer file not found"
+
+msgid "Errors.MissingReferenceFile"
+msgstr "Reference file not found"
+
+msgid "Errors.MissingSourceFile"
+msgstr "Source file not found"
+
+msgid "Errors.FailedOpenSource"
+msgstr "Failed opening source file"
+
+msgid "Errors.FailedOpenDest"
+msgstr "Failed opening destination file"
+
+msgid "Errors.FailedReadingSource"
+msgstr "Failed reading source file"
+
+msgid "Errors.FailedWritingDest"
+msgstr "Failed writing destination file"
+
+msgid "Errors.FailedLoadingUpdate"
+msgstr "Failed loading update file"
+
+msgid "Errors.FailedReadingReference"
+msgstr "Failed reading reference file"
+
+msgid "Errors.FailedClosingSource"
+msgstr "Failed closing source file"
+
+msgid "Errors.FailedClosingDest"
+msgstr "Failed closing destination file"
+
+msgid "Errors.FailedMakeDir"
+msgstr "Failed making directory for destination file"
+
+msgid "Errors.AdviseBadMedia"
+msgstr "The source media may be bad.  If installing from a CD, try cleaning the CD to remove any dirt, check your CD drive, and try again."
+
+msgid "Errors.AdviseBadDownload"
+msgstr "The update files you downloaded may be corrupted."
+
+msgid "Errors.AdviseBadDest"
+msgstr "The destination drive might be full, or it might have bad sectors."
+
+msgid "Errors.PatchCorrupt"
+msgstr "The patch file %s is corrupt.\n\n%s"
+
+msgid "Errors.CdFileMismatch"
+msgstr "The file %s from the CD-ROM is not the expected version. Therefore, %s can't be patched."
+
+msgid "General.Space"
+msgstr "%i Megabytes"
+
+msgid "General.Ready"
+msgstr "Setup is ready to install %s.\nThe destination folder is: %s\n\nClick 'Install' to begin installation.\nClick 'Cancel' to exit without installing %s."
+
+msgid "General.InstallCancel"
+msgstr "Cancel Installation"
+
+msgid "General.CancelPrompt"
+msgstr "Warning!  Canceling the installation now will prevent %s from functioning properly.  Are you sure you want to cancel it?"
+
+msgid "General.DidCancel"
+msgstr "You cancelled installation.  The product has not been successfully installed and will not function correctly."
+
+msgid "General.CdDescription"
+msgstr "To install the %s update, some files must be copied off the original %s CD-ROM.\n\nPlease place the %s CD-ROM in your drive, and click 'Next'.  If your CD drive letter is shown incorrectly, please enter it below."
+
+msgid "General.CdDrive"
+msgstr "CD-ROM Drive"
+
+msgid "General.NotEnoughSpaceTitle"
+msgstr "Can't Install There"
+
+msgid "General.NotEnoughSpace"
+msgstr "There is not enough space available on drive %s to install %s.  Please select a drive with more free space, or exit, free up more space, and try again."
+
+msgid "General.Finish"
+msgstr "&Finish"
+
+msgid "General.RebootButton"
+msgstr "&Reboot"
+
+msgid "General.ExitButton"
+msgstr "&Exit"
+
+msgid "General.Abbreviation"
+msgstr "UT2004 Setup"
+
+msgid "General.CDPromptTitle"
+msgstr "Waiting for CD"
+
+msgid "General.CDPromptMessage"
+msgstr "Please insert Unreal Tournament 2004 CD number %d"
+
+msgid "General.LastCDPromptMessage"
+msgstr "Please insert Unreal Tournament 2004 CD number 6"
+
+msgid "General.InstallQFE"
+msgstr "Unreal Tournament 2004 Setup needs to install an update to DirectX 8.1.  Please follow the instructions in the following dialog box."
+
+msgid "General.ECEPromptTitle"
+msgstr "Waiting for CD"
+
+msgid "General.ECEPromptMessage"
+msgstr "Please insert the Mod Installer Disc 1"
+
+msgid "IDDIALOG_FilerPageAutoPlay.IDC_Play"
+msgstr "&Play"
+
+msgid "IDDIALOG_FilerPageAutoPlay.IDC_Reinstall"
+msgstr "&Install"
+
+msgid "IDDIALOG_FilerPageAutoPlay.IDC_Uninstall"
+msgstr "&Uninstall"
+
+msgid "IDDIALOG_FilerPageAutoPlay.IDC_ReleaseNotes"
+msgstr "Release &Notes"
+
+msgid "IDDIALOG_FilerPageAutoPlay.IDC_Web"
+msgstr "Unreal Tournament 2004 &Web Site"
+
+msgid "IDDIALOG_FilerPageAutoPlay.IDC_Complete"
+msgstr "Installation Completed Successfully!"
+
+msgid "IDDIALOG_FilerPageAutoPlay.IDC_CompleteReboot"
+msgstr "Installation Completed Successfully!\nBefore playing, you must reboot your computer."
+
+msgid "IDDIALOG_FilerPageWelcome.IDC_WelcomePrompt"
+msgstr "You are about to install %s on your computer.\n\nClick 'Next' to begin Setup, or click 'Cancel' at any time to exit.\n\nThe information in the box below contains Web links you can click on to obtain more information."
+
+msgid "IDDIALOG_FilerPageWelcome.IDC_WelcomePromptUpdate"
+msgstr "This program will update your copy of %s to version %s.\n\nClick 'Next' to begin Setup, or click 'Cancel' at any time to exit.\n\nThe information in the box below contains Web links you can click on to obtain more information."
+
+msgid "IDDIALOG_FilerPageWelcome.IDC_LanguagePrompt"
+msgstr "&Language"
+
+msgid "IDDIALOG_FilerPageLicense.IDC_LicenseText"
+msgstr "Please read the following license agreement, which replaces the one that shipped with the game.  Installation of this program requires you to agree to the licensing terms."
+
+msgid "IDDIALOG_FilerPageLicense.IDC_LicenseQuestion"
+msgstr "Do you agree to the above licensing terms?  Click 'I Agree' or 'Cancel'."
+
+msgid "IDDIALOG_FilerPageComponents.IDC_ComponentsText"
+msgstr "Select the components you wish to install."
+
+msgid "IDDIALOG_FilerPageComponents.IDC_ComponentsPrompt"
+msgstr "&Components:"
+
+msgid "IDDIALOG_FilerPageComponents.IDC_DiskSpaceFrame"
+msgstr "Disk Space"
+
+msgid "IDDIALOG_FilerPageComponents.IDC_DescriptionFrame"
+msgstr "Description"
+
+msgid "IDDIALOG_FilerPageComponents.IDC_SpaceRequiredMessage"
+msgstr "Required:"
+
+msgid "IDDIALOG_FilerPageComponents.IDC_SpaceAvailableMessage"
+msgstr "Available:"
+
+msgid "IDDIALOG_FilerPageUninstallComponents.IDC_ComponentsText"
+msgstr "Select the components you wish to uninstall."
+
+msgid "IDDIALOG_FilerPageUninstallComponents.IDC_ComponentsPrompt"
+msgstr "&Components:"
+
+msgid "IDDIALOG_FilerPageUninstallComponents.IDC_DependenciesFrame"
+msgstr "Dependencies"
+
+msgid "IDDIALOG_FilerPageUninstallComponents.IDC_DependenciesText"
+msgstr "Proceeding will uninstall the following components: %s"
+
+msgid "IDDIALOG_FilerPageFolder.IDC_FolderDescription"
+msgstr "Setup will install %s in the following folder.\n\nTo install in this folder, click Next.\n\nTo install in a different folder, type the complete name of the new folder including the drive letter, for example: C:\\NewFolder"
+
+msgid "IDDIALOG_FilerPageFolder.IDC_FolderDescriptionPatch"
+msgstr "Setup will update the existing installation of %s in the following folder.\n\nTo proceed, click Next.\n\nIf you have more than one copy installed, type the complete name of the existing folder including the drive letter, for example: C:\\SomeFolder"
+
+msgid "IDDIALOG_FilerPageFolder.IDC_FolderDescriptionMissing"
+msgstr "Setup will update an existing installation of %s.\n\nType the complete name of the existing folder including the drive letter, for example: C:\\SomeFolder"
+
+msgid "IDDIALOG_FilerPageFolder.IDC_FolderHolder"
+msgstr "Destination Folder"
+
+msgid "IDDIALOG_FilerPageFolder.IDC_Browse"
+msgstr "&Browse"
+
+msgid "IDDIALOG_FilerPageFolder.IDC_Default"
+msgstr "&Reset"
+
+msgid "IDDIALOG_FilerPageFolder.IDC_SpaceAvailableMessage"
+msgstr "Space Available On Drive:"
+
+msgid "IDDIALOG_FilerPageFolder.IDC_FullSpaceRequiredMessage"
+msgstr "Space Required For Default Install:"
+
+msgid "IDDIALOG_FilerPageCDKey.IDC_CDKeyDescription"
+msgstr "Please enter the 20-digit CD key found printed on the back of your manual.  Type the CD key exactly as it appears, including any dashes.\n\nThe CD key should be entered in the format XXXXX-XXXXX-XXXXX-XXXXX\n\nOnce you have entered your CD key, click Next to proceed."
+
+msgid "IDDIALOG_FilerPageCDKey.IDC_CDKeyHolder"
+msgstr "CD Key"
+
+msgid "IDDIALOG_FilerPageInstallProgress.IDC_InstallText"
+msgstr "Installing Files..."
+
+msgid "IDDIALOG_FilerPageInstallProgress.IDC_InstallingText"
+msgstr "Installing:"
+
+msgid "IDDIALOG_FilerPageInstallProgress.IDC_ProgressText"
+msgstr "File Progress:"
+
+msgid "IDDIALOG_FilerPageInstallProgress.IDC_TotalText"
+msgstr "Total Progress:"
+
+msgid "IDDIALOG_FilerPageUninstallProgress.IDC_InstallText"
+msgstr "Uninstalling Files..."
+
+msgid "IDDIALOG_FilerPageUninstallProgress.IDC_InstallingText"
+msgstr "Processing:"
+
+msgid "IDDIALOG_FilerPageUninstallProgress.IDC_ProgressText"
+msgstr "File Progress:"
+
+msgid "IDDIALOG_FilerPageUninstallProgress.IDC_TotalText"
+msgstr "Total Progress:"
+
+msgid "IDDIALOG_Restart.IDC_Restart"
+msgstr "&Restart Windows"
+
+msgid "IDDIALOG_Restart.IDC_RestartMessage"
+msgstr "You need to restart Windows to complete the installation."
+
+msgid "IDDIALOG_Restart.IDC_RestartText"
+msgstr "Before you restart, close any open applications, including MS-DOS sessions, and save all current documents. Remove any floppy disks still inserted in a disk drive. Then, click the Restart Windows button."
+
+msgid "IDDIALOG_Restart.IDC_Complete"
+msgstr "After restarting Windows, Setup will be complete."
+
+msgid "IDDIALOG_Restart.IDC_Exit"
+msgstr "E&xit Setup"
+
+msgid "IDDIALOG_WizardDialog.IDC_WizardDialog"
+msgstr "Unreal Tournament 2004 Setup"
+
+msgid "IDDIALOG_FailedRequirement.IDC_FailedRequirement"
+msgstr "This product can't be installed here"
+
+msgid "IDDIALOG_FailedRequirement.IDC_FailedMessage"
+msgstr "This product requires the following product to be installed in the folder first. Please locate the existing folder, or exit and install it now.\n\nYou can click on the web link below for more information."
+
+msgid "IDDIALOG_FailedRequirement.IDC_ProductHolder"
+msgstr "Product Required"
+
+msgid "IDDIALOG_ProductInfo.IDC_ProductHolder"
+msgstr "Product"
+
+msgid "IDDIALOG_ProductInfo.IDC_ProductText"
+msgstr "Product:"
+
+msgid "IDDIALOG_ProductInfo.IDC_VersionText"
+msgstr "Version:"
+
+msgid "IDDIALOG_ProductInfo.IDC_DeveloperText"
+msgstr "Developer:"
+
+msgid "IDDIALOG_FilerPageUninstall.IDC_UninstallPrompt"
+msgstr "This will uninstall the following components:"
+
+msgid "IDDIALOG_FilerPageUninstall.IDC_UninstallQuestion"
+msgstr "Are you sure you want to remove these components?"
+
+msgid "IDDIALOG_AutopatchPageGo.IDC_AutoUpdateText"
+msgstr "Auto-Updating Files..."
+
+msgid "IDDIALOG_AutopatchPageGo.IDC_UpdatingText"
+msgstr "Attempting to download..."
+
+msgid "IDDIALOG_AutopatchPageGo.IDC_ProgressText"
+msgstr "Download Progress"
+
+msgid "IDDIALOG_AutopatchPageGo.IDC_Manual"
+msgstr "Click here to go to manual download page on the web"
+
+msgid "IDDIALOG_AutopatchPageGo.ManualDownloadPage"
+msgstr "http://unreal.epicgames.com/ut2004versions.htm"
+
+msgid "IDDIALOG_AutopatchPageGo.CancelText"
+msgstr "Until you complete auto-update, you will only be able to play single-player and LAN.  Are you sure you want to cancel this auto-update?"
+
+msgid "IDDIALOG_AutopatchPageGo.ContactingText"
+msgstr "Contacting site: "
+
+msgid "IDDIALOG_AutopatchPageGo.DownloadingText"
+msgstr "Downloading file: "
+
+msgid "IDDIALOG_AutopatchPageGo.SuccessText"
+msgstr "Successfully downloaded files. Click 'Finish' to install the update."

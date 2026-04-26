@@ -1,0 +1,30 @@
+msgid ""
+msgstr ""
+"Language: ru\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain\n"
+"Content-Transfer-Encoding: 8bit; charset=UTF-8\n"
+
+msgid "LevelInfo0.Title"
+msgstr "Rrajigar"
+
+msgid "LevelSummary.Title"
+msgstr "Rrajigar"
+
+msgid "LevelSummary.Description"
+msgstr "Сражайтесь в недрах шахт Рраджигар."
+
+msgid "Volume0.LocationName"
+msgstr "Машинная зона"
+
+msgid "Volume1.LocationName"
+msgstr "Водопад"
+
+msgid "Volume2.LocationName"
+msgstr "Зона с щитом"
+
+msgid "Volume3.LocationName"
+msgstr "Шоковая зона"
+
+msgid "WaterVolume0.LocationName"
+msgstr "Река"

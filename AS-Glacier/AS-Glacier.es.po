@@ -1,0 +1,378 @@
+msgid ""
+msgstr ""
+"Language: es\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain\n"
+"Content-Transfer-Encoding: 8bit; charset=UTF-8\n"
+
+msgid "DestroyableObjective1.ObjectiveName"
+msgstr "Controles de Represa Secundaria"
+
+msgid "DestroyableObjective1.DestructionMessage"
+msgstr "Represa Secundaria Apagada"
+
+msgid "DestroyableObjective1.ObjectiveDescription"
+msgstr "Destruye los controles de la Represa"
+
+msgid "DestroyableObjective1.Objective_Info_Attacker"
+msgstr "Apaga la Represa Secundaria"
+
+msgid "DestroyableObjective1.Objective_Info_Defender"
+msgstr "Defiende la Represa Secundaria"
+
+msgid "DestroyableObjective5.ObjectiveName"
+msgstr "Controles de Represa Primaria"
+
+msgid "DestroyableObjective5.DestructionMessage"
+msgstr "Represa Primaria Apagada"
+
+msgid "DestroyableObjective5.ObjectiveDescription"
+msgstr "Destruye los controles de la Represa"
+
+msgid "DestroyableObjective5.Objective_Info_Attacker"
+msgstr "Apaga la Represa Primaria"
+
+msgid "DestroyableObjective5.Objective_Info_Defender"
+msgstr "Defiende la Represa Primaria"
+
+msgid "DestroyableObjective_SM1.ObjectiveName"
+msgstr "Puerta del Depósito"
+
+msgid "DestroyableObjective_SM1.DestructionMessage"
+msgstr "Puerta del Depósito Destruida"
+
+msgid "DestroyableObjective_SM1.ObjectiveDescription"
+msgstr "Destruye las Puertas del Depósito que interrumpen tu camino"
+
+msgid "DestroyableObjective_SM1.Objective_Info_Attacker"
+msgstr "Destruye la Puerta del Depósito"
+
+msgid "DestroyableObjective_SM1.Objective_Info_Defender"
+msgstr "Defiende la Puerta del Depósito"
+
+msgid "DestroyableObjective_SM2.ObjectiveName"
+msgstr "Puerta Acorazada"
+
+msgid "DestroyableObjective_SM2.DestructionMessage"
+msgstr "¡Puerta Acorazada Atravesada!"
+
+msgid "DestroyableObjective_SM2.ObjectiveDescription"
+msgstr "Destruye la puerta acorazada que cierra la salida de la base"
+
+msgid "DestroyableObjective_SM2.Objective_Info_Attacker"
+msgstr "Destruye la Puerta Acorazada"
+
+msgid "DestroyableObjective_SM2.Objective_Info_Defender"
+msgstr "Defiende la Puerta Acorazada"
+
+msgid "DestroyableObjective_SM3.ObjectiveName"
+msgstr "Puertas del Túnel de Acceso"
+
+msgid "DestroyableObjective_SM3.DestructionMessage"
+msgstr "Puertas del Túnel de Acceso Destruidas"
+
+msgid "DestroyableObjective_SM3.ObjectiveDescription"
+msgstr "Utiliza el tanque de iones para destruir las puertas de acceso a la estación de energía"
+
+msgid "DestroyableObjective_SM3.Objective_Info_Attacker"
+msgstr "Destruye las puertas de acceso"
+
+msgid "DestroyableObjective_SM3.Objective_Info_Defender"
+msgstr "Protege las puertas de acceso"
+
+msgid "HoldObjective0.ObjectiveName"
+msgstr "Conmutador de Núcleo Iónico"
+
+msgid "HoldObjective0.DestructionMessage"
+msgstr "Conmutador de Núcleo Iónico Activado"
+
+msgid "HoldObjective0.ObjectiveDescription"
+msgstr "Mueve las palancas del núcleo para activar el Núcleo Iónico"
+
+msgid "HoldObjective0.Objective_Info_Attacker"
+msgstr "Activa el Núcleo Iónico"
+
+msgid "HoldObjective0.Objective_Info_Defender"
+msgstr "Defiende el Núcleo Iónico"
+
+msgid "HoldObjective2.ObjectiveName"
+msgstr "Controles de Portal de Seguridad"
+
+msgid "HoldObjective2.DestructionMessage"
+msgstr "Portal de Seguridad Abierto"
+
+msgid "HoldObjective2.ObjectiveDescription"
+msgstr "Tira de la palanca para abrir el portal de seguridad"
+
+msgid "HoldObjective2.Objective_Info_Attacker"
+msgstr "Abre el Portal de Seguridad"
+
+msgid "HoldObjective2.Objective_Info_Defender"
+msgstr "Defiende la Estación de Energía"
+
+msgid "HoldObjective4.ObjectiveName"
+msgstr "Controles del Puente"
+
+msgid "HoldObjective4.DestructionMessage"
+msgstr "Puente Elevado"
+
+msgid "HoldObjective4.ObjectiveDescription"
+msgstr "Usa la caja de control para elevar el puente"
+
+msgid "HoldObjective4.Objective_Info_Attacker"
+msgstr "Activa el Núcleo Iónico"
+
+msgid "HoldObjective4.Objective_Info_Defender"
+msgstr "Defiende el Núcleo Iónico"
+
+msgid "HoldObjective5.ObjectiveName"
+msgstr "Conmutador de Núcleo Iónico"
+
+msgid "HoldObjective5.DestructionMessage"
+msgstr "Conmutador de Núcleo Iónico Activado"
+
+msgid "HoldObjective5.ObjectiveDescription"
+msgstr "Mueve las palancas del núcleo para activar el Núcleo Iónico"
+
+msgid "HoldObjective5.Objective_Info_Attacker"
+msgstr "Activa el Núcleo Iónico"
+
+msgid "HoldObjective5.Objective_Info_Defender"
+msgstr "Defiende el Núcleo Iónico"
+
+msgid "LevelInfo0.Title"
+msgstr "Glaciar"
+
+msgid "LevelSummary.Title"
+msgstr "Glaciar"
+
+msgid "LevelSummary.Description"
+msgstr "En una de las más atrevidas acciones de las usualmente secretas Guerras Corporativas, la instalación de investigación de la corporación Izanagi en Lamdon 3 fue asaltada y destruida por una fuerza de asalto de la corporación Axon Research, a pesar de la protección que ofrecía la fuerza de élite Thunder Crash del N.G.T. Este escenario recrea esa misión. Axon no solo pudo destruir la instalación, sino que también se hizo con el tanque avanzado iónico de plasma que se estaba desarrollando allí. Tienes que infiltrarte en la instalación, robar el tanque y destruir todo el complejo."
+
+msgid "ProximityObjective0.ObjectiveName"
+msgstr "Infíltrate en la Base"
+
+msgid "ProximityObjective0.DestructionMessage"
+msgstr "Base Penetrada"
+
+msgid "ProximityObjective0.ObjectiveDescription"
+msgstr "Supera las puertas para infiltrarte en la base"
+
+msgid "ProximityObjective0.Objective_Info_Attacker"
+msgstr "Infíltrate en la Base"
+
+msgid "ProximityObjective0.Objective_Info_Defender"
+msgstr "Defiende la Base"
+
+msgid "ProximityObjective1.ObjectiveName"
+msgstr "Infíltrate en la Base"
+
+msgid "ProximityObjective1.DestructionMessage"
+msgstr "Base Penetrada"
+
+msgid "ProximityObjective1.ObjectiveDescription"
+msgstr "Supera las puertas para infiltrarte en la base"
+
+msgid "ProximityObjective1.Objective_Info_Attacker"
+msgstr "Infíltrate en la Base"
+
+msgid "ProximityObjective1.Objective_Info_Defender"
+msgstr "Defiende la Base"
+
+msgid "ProximityObjective9.ObjectiveName"
+msgstr "Salida de la Base"
+
+msgid "ProximityObjective9.DestructionMessage"
+msgstr "El Tanque ha Escapado"
+
+msgid "ProximityObjective9.ObjectiveDescription"
+msgstr "Lleva el tanque fuera de la base"
+
+msgid "ProximityObjective9.Objective_Info_Attacker"
+msgstr "Escapa de la Base"
+
+msgid "ProximityObjective9.Objective_Info_Defender"
+msgstr "Evita que el Tanque Escape"
+
+msgid "SceneSubtitles0.SubTitles<0>"
+msgstr "En una de las más atrevidas acciones de las usualmente secretas Guerras Corporativas, la instalación de investigación de la corporación Izanagi en Lamdon 3 fue asaltada y destruida"
+
+msgid "SceneSubtitles0.SubTitles<1>"
+msgstr "por una fuerza de asalto de la corporación Axon Research, a pesar de la protección que ofrecía la fuerza de élite Thunder Crash del N.G.T."
+
+msgid "SceneSubtitles0.SubTitles<2>"
+msgstr "Este escenario recrea esa misión. Axon no solo pudo destruir la instalación, sino que también se hizo con el tanque avanzado iónico de plasma que se estaba desarrollando allí."
+
+msgid "SceneSubtitles0.SubTitles<3>"
+msgstr "Debes infiltrate en la instalación, robar el tanque de Plasma de Iones, y destruir lo restante de la estructura del centro."
+
+msgid "SceneSubtitles0.SubTitles<4>"
+msgstr "Para infiltrarte en la base debes primero cruzar el lago helado. Ten en cuenta que los controles hacia la base para acceder el puente están localizados cerca de la entrada de la base."
+
+msgid "SceneSubtitles0.SubTitles<5>"
+msgstr "Elevar el puente reducirá considerablemente la distancia para tus compañeros de equipo para que así entren en la base."
+
+msgid "SceneSubtitles0.SubTitles<6>"
+msgstr "Una vez dentro de la base debes programar el núcleo de Iones para que se sobrecargue, operando estos dos interruptores."
+
+msgid "SceneSubtitles0.SubTitles<7>"
+msgstr "Esto empezará el primer protocolo de emergencia de la base, abriendo todas las puertas y permitiendote entrar y robar el tanque de Iones."
+
+msgid "SceneSubtitles0.SubTitles<8>"
+msgstr "Una vez hayas obtenido el tanque, continua hacia arriba por el acceso del tunel hacia la planta eléctrica. La planta eléctrica se alimenta directamente de las dos presas hidroeléctricas al núcleo de Iones."
+
+msgid "SceneSubtitles0.SubTitles<9>"
+msgstr "Para acceder las presas la puerta de seguridad debe estar abierta. Los controles de la puerta de seguridad están situados dentro de la planta de electricidad."
+
+msgid "SceneSubtitles0.SubTitles<10>"
+msgstr "Las válvulas de las dos presas hidroélectricas deben estar abiertas."
+
+msgid "SceneSubtitles0.SubTitles<11>"
+msgstr "Esto causará una sobrecarga suficiente como para generar una reacción en cadena dentro del núcleo de Iones."
+
+msgid "SceneSubtitles0.SubTitles<12>"
+msgstr "Una vez que las puertas de evacución están abiertas el segundo protocolo de emergencia se activará abriendo todas las salidas de la base."
+
+msgid "SceneSubtitles0.SubTitles<13>"
+msgstr "Con las puertas de evacuación abiertas, solo queda un objetivo. El unico modo de escapar de la base es por el muro exterior."
+
+msgid "SceneSubtitles0.SubTitles<14>"
+msgstr "El muro exterior tiene puertas de acero endurecidas para evitar cualquier intento de entrada o salida enemiga. Aun así no son invulnerables."
+
+msgid "SceneSubtitles0.SubTitles<15>"
+msgstr "Con el increible poder del cañón de Iones, varias descargas directas serán más que suficientes para destruirlos. Cuando estas puertas estén destruidas, solo resta conducir el tanque hacia la libertad."
+
+msgid "TriggeredObjective2.ObjectiveName"
+msgstr "Tanque de Iones"
+
+msgid "TriggeredObjective2.DestructionMessage"
+msgstr "Tanque Capturado"
+
+msgid "TriggeredObjective2.Objective_Info_Attacker"
+msgstr "Captura el Tanque"
+
+msgid "TriggeredObjective2.Objective_Info_Defender"
+msgstr "Defiende el Tanque"
+
+msgid "Volume0.LocationName"
+msgstr "Salida del Hangar del Tanque"
+
+msgid "Volume1.LocationName"
+msgstr "Zona Izquierda de la Base"
+
+msgid "Volume10.LocationName"
+msgstr "Zona Derecha de la Base"
+
+msgid "Volume11.LocationName"
+msgstr "Núcleo Iónico"
+
+msgid "Volume12.LocationName"
+msgstr "Interior de Estación de Energía"
+
+msgid "Volume13.LocationName"
+msgstr "Interior de Represa Secundaria"
+
+msgid "Volume14.LocationName"
+msgstr "Interior de Represa Secundaria"
+
+msgid "Volume15.LocationName"
+msgstr "Interior de Represa Primaria"
+
+msgid "Volume16.LocationName"
+msgstr "Interior de Represa Primaria"
+
+msgid "Volume2.LocationName"
+msgstr "Muro de Represa Secundaria"
+
+msgid "Volume3.LocationName"
+msgstr "Zona Izquierda de la Base"
+
+msgid "Volume4.LocationName"
+msgstr "Zona Derecha de la Base"
+
+msgid "Volume6.LocationName"
+msgstr "Muro de Represa Primaria"
+
+msgid "Volume7.LocationName"
+msgstr "Salida de la Base"
+
+msgid "Volume8.LocationName"
+msgstr "Entrada a la Base"
+
+msgid "Volume9.LocationName"
+msgstr "Puente"
+
+msgid "ZoneInfo0.LocationName"
+msgstr "Exterior"
+
+msgid "ZoneInfo1.LocationName"
+msgstr "Zona de Almacenamiento"
+
+msgid "ZoneInfo10.LocationName"
+msgstr "Entrada a Torre Izquierda"
+
+msgid "ZoneInfo11.LocationName"
+msgstr "Pasillo de Torre Izquierda"
+
+msgid "ZoneInfo12.LocationName"
+msgstr "Hangar del Tanque"
+
+msgid "ZoneInfo13.LocationName"
+msgstr "Túnel de Entrada a la Base"
+
+msgid "ZoneInfo14.LocationName"
+msgstr "Hangar del Tanque"
+
+msgid "ZoneInfo15.LocationName"
+msgstr "Núcleo Iónico"
+
+msgid "ZoneInfo16.LocationName"
+msgstr "Túnel de Acceso"
+
+msgid "ZoneInfo17.LocationName"
+msgstr "Sala de Control de Estación de Energía"
+
+msgid "ZoneInfo18.LocationName"
+msgstr "Sala de Control de Salida de Base"
+
+msgid "ZoneInfo19.LocationName"
+msgstr "Pasillo de Estación de Energía"
+
+msgid "ZoneInfo2.LocationName"
+msgstr "Entrada a la Torre Derecha"
+
+msgid "ZoneInfo20.LocationName"
+msgstr "Estación de Energía Inferior"
+
+msgid "ZoneInfo21.LocationName"
+msgstr "Depósito"
+
+msgid "ZoneInfo22.LocationName"
+msgstr "Sala de Control de Represa Secundaria"
+
+msgid "ZoneInfo23.LocationName"
+msgstr "Sala de Control de Represa Primaria"
+
+msgid "ZoneInfo24.LocationName"
+msgstr "Sala de Observación de Represa Primaria"
+
+msgid "ZoneInfo25.LocationName"
+msgstr "Núcleo Iónico"
+
+msgid "ZoneInfo26.LocationName"
+msgstr "Sala de Observación de Represa Secundaria"
+
+msgid "ZoneInfo27.LocationName"
+msgstr "Sala de Control de Salida de Base"
+
+msgid "ZoneInfo3.LocationName"
+msgstr "Núcleo Iónico"
+
+msgid "ZoneInfo4.LocationName"
+msgstr "Pasillo de Torre Izquierda"
+
+msgid "ZoneInfo5.LocationName"
+msgstr "Estación de Energía Superior"
+
+msgid "ZoneInfo8.LocationName"
+msgstr "Pasillo de Torre Derecha"

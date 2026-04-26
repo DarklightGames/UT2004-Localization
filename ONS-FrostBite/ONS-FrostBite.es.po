@@ -1,0 +1,204 @@
+msgid ""
+msgstr ""
+"Language: es\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain\n"
+"Content-Transfer-Encoding: 8bit; charset=UTF-8\n"
+
+msgid "Counter0.CompleteMessage"
+msgstr "¡Secreto activado!"
+
+msgid "LevelInfo0.Title"
+msgstr "Congelación"
+
+msgid "LevelInfo0.LevelEnterText"
+msgstr "Iván Madrigal tradujo la versión española; Luciano Balducchi la corrigió."
+
+msgid "LevelSummary.Title"
+msgstr "Congelación"
+
+msgid "LevelSummary.Description"
+msgstr "No te dejes engañar por la aparente simplicidad de este yermo helado. Aunque es uno de los estadios más pequeños de Acometida, Congelación se define por su ritmo frenético y reñidas batallas."
+
+msgid "LevelSummary.LevelEnterText"
+msgstr "Iván Madrigal tradujo la versión española; Luciano Balducchi la corrigió."
+
+msgid "MessageTrigger0.Message"
+msgstr "Peter Respondek"
+
+msgid "MessageTrigger1.Message"
+msgstr "Rogelio Olguin"
+
+msgid "MessageTrigger10.Message"
+msgstr "Phil Cole"
+
+msgid "MessageTrigger11.Message"
+msgstr "Nate Overman"
+
+msgid "MessageTrigger2.Message"
+msgstr "Jeff Geis"
+
+msgid "MessageTrigger3.Message"
+msgstr "David Sirmons"
+
+msgid "MessageTrigger4.Message"
+msgstr "Matt Oelfke"
+
+msgid "MessageTrigger5.Message"
+msgstr "Stuart Fitzsimmons"
+
+msgid "MessageTrigger6.Message"
+msgstr "Ron Prestenback"
+
+msgid "MessageTrigger7.Message"
+msgstr "Ben Beckwith"
+
+msgid "MessageTrigger8.Message"
+msgstr "Laurent Delayen"
+
+msgid "MessageTrigger9.Message"
+msgstr "Dave Hagewood"
+
+msgid "PhysicsVolume51.LocationName"
+msgstr "Escondite Secreto Subterráneo"
+
+msgid "Volume0.LocationName"
+msgstr "Torre Azul"
+
+msgid "Volume1.LocationName"
+msgstr "Base Roja"
+
+msgid "Volume10.LocationName"
+msgstr "Núcleo Rojo"
+
+msgid "Volume11.LocationName"
+msgstr "Núcleo Rojo"
+
+msgid "Volume12.LocationName"
+msgstr "Nodo Central (3)"
+
+msgid "Volume13.LocationName"
+msgstr "Entrada Roja"
+
+msgid "Volume14.LocationName"
+msgstr "Nodo Central (3)"
+
+msgid "Volume15.LocationName"
+msgstr "Nodo Central (3)"
+
+msgid "Volume16.LocationName"
+msgstr "Torre Roja"
+
+msgid "Volume17.LocationName"
+msgstr "Nodo Central (3)"
+
+msgid "Volume18.LocationName"
+msgstr "Valle Sureste"
+
+msgid "Volume19.LocationName"
+msgstr "Southwest Lake"
+
+msgid "Volume2.LocationName"
+msgstr "Torre Azul"
+
+msgid "Volume20.LocationName"
+msgstr "Lago Noroeste"
+
+msgid "Volume21.LocationName"
+msgstr "Valle Noreste"
+
+msgid "Volume22.LocationName"
+msgstr "Lago Central"
+
+msgid "Volume23.LocationName"
+msgstr "Cañón del Norte"
+
+msgid "Volume24.LocationName"
+msgstr "Cañón del Sur"
+
+msgid "Volume25.LocationName"
+msgstr "Nodo Sureste (1)"
+
+msgid "Volume26.LocationName"
+msgstr "Nodo Nordeste (2)"
+
+msgid "Volume27.LocationName"
+msgstr "Montaña Central"
+
+msgid "Volume29.LocationName"
+msgstr "Montaña Central"
+
+msgid "Volume3.LocationName"
+msgstr "Nodo Central (3)"
+
+msgid "Volume30.LocationName"
+msgstr "Norte"
+
+msgid "Volume31.LocationName"
+msgstr "Sur"
+
+msgid "Volume4.LocationName"
+msgstr "Torre Roja"
+
+msgid "Volume5.LocationName"
+msgstr "Base Azul"
+
+msgid "Volume6.LocationName"
+msgstr "Núcleo Azul"
+
+msgid "Volume7.LocationName"
+msgstr "Núcleo Azul"
+
+msgid "Volume8.LocationName"
+msgstr "Nodo Central (3)"
+
+msgid "Volume9.LocationName"
+msgstr "Entrada Azul"
+
+msgid "ZoneInfo0.LocationName"
+msgstr "Entrada Azul"
+
+msgid "ZoneInfo1.LocationName"
+msgstr "Torre Azul"
+
+msgid "ZoneInfo10.LocationName"
+msgstr "Nodo Central (3)"
+
+msgid "ZoneInfo11.LocationName"
+msgstr "Nodo Central (3)"
+
+msgid "ZoneInfo12.LocationName"
+msgstr "Torre Roja"
+
+msgid "ZoneInfo13.LocationName"
+msgstr "Base Roja"
+
+msgid "ZoneInfo14.LocationName"
+msgstr "Escondite Secreto"
+
+msgid "ZoneInfo15.LocationName"
+msgstr "Área de Secreto Especial"
+
+msgid "ZoneInfo2.LocationName"
+msgstr "Torre Roja"
+
+msgid "ZoneInfo3.LocationName"
+msgstr "Exterior"
+
+msgid "ZoneInfo4.LocationName"
+msgstr "Torre Roja"
+
+msgid "ZoneInfo5.LocationName"
+msgstr "Torre Azul"
+
+msgid "ZoneInfo6.LocationName"
+msgstr "Nodo Central (3)"
+
+msgid "ZoneInfo7.LocationName"
+msgstr "Torre Roja"
+
+msgid "ZoneInfo8.LocationName"
+msgstr "Nodo Central (3)"
+
+msgid "ZoneInfo9.LocationName"
+msgstr "Nodo Central (3)"

@@ -1,0 +1,57 @@
+msgid ""
+msgstr ""
+"Language: en\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain\n"
+"Content-Transfer-Encoding: 8bit; charset=UTF-8\n"
+
+msgid "LevelInfo0.Title"
+msgstr "HyperBlast2"
+
+msgid "LevelSummary.Title"
+msgstr "HyperBlast2"
+
+msgid "LevelSummary.Description"
+msgstr "Thanks to Magnetic Anti-Vacuum Resonance technology, combatants are able to battle outside of Xan's 'HyperBlast' arena ship for an extended period of time. Use extreme caution though, one mistake and you'll find yourself floating in space."
+
+msgid "ZoneInfo0.LocationName"
+msgstr "lower ventricle "
+
+msgid "ZoneInfo1.LocationName"
+msgstr "port side ramp"
+
+msgid "ZoneInfo10.LocationName"
+msgstr "upper atrium"
+
+msgid "ZoneInfo11.LocationName"
+msgstr "port side interior"
+
+msgid "ZoneInfo12.LocationName"
+msgstr "exterior"
+
+msgid "ZoneInfo13.LocationName"
+msgstr "starboard moon hallway"
+
+msgid "ZoneInfo14.LocationName"
+msgstr "aft room"
+
+msgid "ZoneInfo2.LocationName"
+msgstr "starboard side ramp"
+
+msgid "ZoneInfo4.LocationName"
+msgstr "upper ventricle "
+
+msgid "ZoneInfo5.LocationName"
+msgstr "lower atrium"
+
+msgid "ZoneInfo6.LocationName"
+msgstr "starboard side interior"
+
+msgid "ZoneInfo7.LocationName"
+msgstr "port moon hallway"
+
+msgid "ZoneInfo8.LocationName"
+msgstr "starboard side wing"
+
+msgid "ZoneInfo9.LocationName"
+msgstr "port side wing"

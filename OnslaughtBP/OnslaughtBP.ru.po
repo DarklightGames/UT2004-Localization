@@ -1,0 +1,90 @@
+msgid ""
+msgstr ""
+"Language: ru\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain\n"
+"Content-Transfer-Encoding: 8bit; charset=UTF-8\n"
+
+msgid "DamTypeArtilleryShell.DeathString"
+msgstr "%k испортил праздник %o."
+
+msgid "DamTypeArtilleryShell.FemaleSuicide"
+msgstr "%o была накрыта артиллерийским огнём."
+
+msgid "DamTypeArtilleryShell.MaleSuicide"
+msgstr "%o был накрыт артиллерийским огнём."
+
+msgid "DamTypeONSCicadaLaser.DeathString"
+msgstr "%o получил ожог от бластера %k."
+
+msgid "DamTypeONSCicadaLaser.FemaleSuicide"
+msgstr "%o покончила с собой выстрелом из бластера."
+
+msgid "DamTypeONSCicadaLaser.MaleSuicide"
+msgstr "%o покончил с собой выстрелом из бластера."
+
+msgid "DamTypeONSCicadaRocket.DeathString"
+msgstr "%k разнёс %o в клочья."
+
+msgid "DamTypeONSCicadaRocket.FemaleSuicide"
+msgstr "%o знатно подорвала себя."
+
+msgid "DamTypeONSCicadaRocket.MaleSuicide"
+msgstr "%o знатно подорвал себя."
+
+msgid "DamTypeShockTankProximityExplosion.DeathString"
+msgstr "%o слишком близко подобрался к 'Паладину' %k."
+
+msgid "DamTypeShockTankShockBall.DeathString"
+msgstr "%o не увернулся от выстрела 'Паладина' %k."
+
+msgid "MutVehiclePickups.FriendlyName"
+msgstr "Транспорт-сборщик"
+
+msgid "MutVehiclePickups.Description"
+msgstr "Транспорт подбирает предметы и передаёт их водителю."
+
+msgid "MutBonusVehicles.FriendlyName"
+msgstr "Бонусный транспорт"
+
+msgid "MutBonusVehicles.Description"
+msgstr "На некоторых официальных картах заменяет определённые единицы техники на 'Цикаду', 'SPMA' или 'Паладин'."
+
+msgid "ONSArtillery.VehiclePositionString"
+msgstr "в SPMA"
+
+msgid "ONSArtillery.VehicleNameString"
+msgstr "SPMA"
+
+msgid "ONSArtillerySideGunPawn.VehiclePositionString"
+msgstr "за Боковой турелью SPMA"
+
+msgid "ONSArtillerySideGunPawn.VehicleNameString"
+msgstr "Боковая турель SPMA"
+
+msgid "ONSDualACGatlingGunPawn.LockedMsg"
+msgstr " ОБСТРЕЛ "
+
+msgid "ONSDualACGatlingGunPawn.VehiclePositionString"
+msgstr "за Лазерной турелью Цикады"
+
+msgid "ONSDualACGatlingGunPawn.VehicleNameString"
+msgstr "Лазерная турель Цикады"
+
+msgid "ONSDualAttackCraft.LockedMsg"
+msgstr " Заблокировано "
+
+msgid "ONSDualAttackCraft.CoPilotLabel"
+msgstr "Стрелок"
+
+msgid "ONSDualAttackCraft.VehiclePositionString"
+msgstr "в Цикаде"
+
+msgid "ONSDualAttackCraft.VehicleNameString"
+msgstr "Цикада"
+
+msgid "ONSShockTank.VehiclePositionString"
+msgstr "в Паладине"
+
+msgid "ONSShockTank.VehicleNameString"
+msgstr "Паладин"

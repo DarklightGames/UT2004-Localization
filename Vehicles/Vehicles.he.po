@@ -1,0 +1,18 @@
+msgid ""
+msgstr ""
+"Language: he\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain\n"
+"Content-Transfer-Encoding: 8bit; charset=UTF-8\n"
+
+msgid "BulldogMessage.GetInMessage"
+msgstr ".בכרל סנכיהל ידכ [Use] לע ץחל"
+
+msgid "BulldogMessage.GetOutMessage"
+msgstr ".בכרהמ תאצל ידכ [Use] לע ץחל"
+
+msgid "BulldogMessage.TooManyCarsMessage"
+msgstr "!בכר ילכ ידמ רתוי שי רבכ"
+
+msgid "BulldogMessage.FlipCarMessage"
+msgstr ".בכרה תא ךופהל ידכ [Use] לע ץחל"

@@ -1,0 +1,84 @@
+msgid ""
+msgstr ""
+"Language: en\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain\n"
+"Content-Transfer-Encoding: 8bit; charset=UTF-8\n"
+
+msgid "LevelInfo0.Title"
+msgstr "Geothermal"
+
+msgid "LevelSummary.Title"
+msgstr "Geothermal"
+
+msgid "Volume0.LocationName"
+msgstr "Middle Walkway"
+
+msgid "WaterVolume5.LocationName"
+msgstr "Blue Water"
+
+msgid "WaterVolume7.LocationName"
+msgstr "Red Water"
+
+msgid "ZoneInfo0.LocationName"
+msgstr "RED Flag Room"
+
+msgid "ZoneInfo1.LocationName"
+msgstr "RED Machine Room"
+
+msgid "ZoneInfo10.LocationName"
+msgstr "BLUE Machine Room"
+
+msgid "ZoneInfo11.LocationName"
+msgstr "BLUE Water Room"
+
+msgid "ZoneInfo12.LocationName"
+msgstr "RED Flag Room"
+
+msgid "ZoneInfo13.LocationName"
+msgstr "Middle"
+
+msgid "ZoneInfo14.LocationName"
+msgstr "RED High Entrance"
+
+msgid "ZoneInfo15.LocationName"
+msgstr "BLUE Low Entrance"
+
+msgid "ZoneInfo19.LocationName"
+msgstr "BLUE High Entrance"
+
+msgid "ZoneInfo2.LocationName"
+msgstr "RED Water Room"
+
+msgid "ZoneInfo20.LocationName"
+msgstr "BLUE High Entrance"
+
+msgid "ZoneInfo23.LocationName"
+msgstr "BLUE High Entrance"
+
+msgid "ZoneInfo24.LocationName"
+msgstr "BLUE Flag Room"
+
+msgid "ZoneInfo25.LocationName"
+msgstr "BLUE Flag Room"
+
+msgid "ZoneInfo26.LocationName"
+msgstr "BLUE High Entrance"
+
+msgid "ZoneInfo4.LocationName"
+msgstr "RED Low Entrance"
+
+msgid "ZoneInfo5.LocationName"
+msgstr "RED High Entrance"
+
+msgid "ZoneInfo6.LocationName"
+msgstr "RED High Entrance"
+
+msgid "ZoneInfo7.LocationName"
+msgstr "BLUE Flag Room"
+
+msgid "ZoneInfo8.LocationName"
+msgstr "RED High Entrance"
+
+msgid "ZoneInfo9.LocationName"
+msgstr "RED Flag Room"

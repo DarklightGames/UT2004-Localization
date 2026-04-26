@@ -1,0 +1,87 @@
+msgid ""
+msgstr ""
+"Language: ru\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain\n"
+"Content-Transfer-Encoding: 8bit; charset=UTF-8\n"
+
+msgid "LevelInfo0.Title"
+msgstr "Facing Worlds 3"
+
+msgid "LevelSummary.Title"
+msgstr "Facing Worlds 3"
+
+msgid "Volume0.LocationName"
+msgstr "Уровень 3 базы Красных"
+
+msgid "Volume1.LocationName"
+msgstr "Уровень 3 базы Синих"
+
+msgid "Volume10.LocationName"
+msgstr "Щит Красных"
+
+msgid "Volume11.LocationName"
+msgstr "Щит Синих"
+
+msgid "Volume12.LocationName"
+msgstr "Заднее помещение Красных"
+
+msgid "Volume13.LocationName"
+msgstr "Заднее помещение Синих"
+
+msgid "Volume2.LocationName"
+msgstr "Уровень 2 базы Синих"
+
+msgid "Volume3.LocationName"
+msgstr "Уровень 2 базы Красных"
+
+msgid "Volume4.LocationName"
+msgstr "Осколочная пушка у Синих"
+
+msgid "Volume5.LocationName"
+msgstr "Осколочная пушка у Красных"
+
+msgid "Volume6.LocationName"
+msgstr "Осколочная пушка у Синих"
+
+msgid "Volume7.LocationName"
+msgstr "Осколочная пушка у Синих"
+
+msgid "Volume8.LocationName"
+msgstr "Осколочная пушка у Красных"
+
+msgid "Volume9.LocationName"
+msgstr "Осколочная пушка у Красных"
+
+msgid "ZoneInfo1.LocationName"
+msgstr "База Синих"
+
+msgid "ZoneInfo10.LocationName"
+msgstr "Миниган Красных"
+
+msgid "ZoneInfo11.LocationName"
+msgstr "Колонны Красныхs"
+
+msgid "ZoneInfo2.LocationName"
+msgstr "Миниган Синих"
+
+msgid "ZoneInfo3.LocationName"
+msgstr "Миниган Синих"
+
+msgid "ZoneInfo4.LocationName"
+msgstr "Колонны Синих"
+
+msgid "ZoneInfo5.LocationName"
+msgstr "Миниган Синих"
+
+msgid "ZoneInfo6.LocationName"
+msgstr "Снаружи"
+
+msgid "ZoneInfo7.LocationName"
+msgstr "База Красных"
+
+msgid "ZoneInfo8.LocationName"
+msgstr "Миниган Красных"
+
+msgid "ZoneInfo9.LocationName"
+msgstr "Миниган Красных"

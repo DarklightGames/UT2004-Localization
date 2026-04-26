@@ -1,0 +1,93 @@
+msgid ""
+msgstr ""
+"Language: it\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain\n"
+"Content-Transfer-Encoding: 8bit; charset=UTF-8\n"
+
+msgid "ASTurret_IonCannon.VehiclePositionString"
+msgstr "presidia un cannone a ioni"
+
+msgid "ASTurret_IonCannon.VehicleNameString"
+msgstr "Cannone a ioni"
+
+msgid "ASTurret_LinkTurret.VehiclePositionString"
+msgstr "Presidia una torretta Link"
+
+msgid "ASTurret_LinkTurret.VehicleNameString"
+msgstr "Torretta Link"
+
+msgid "ASVehicle_SpaceFighter_Human.VehiclePositionString"
+msgstr "in un caccia spaziale"
+
+msgid "ASVehicle_SpaceFighter_Human.VehicleNameString"
+msgstr "Caccia spaziale degli umani"
+
+msgid "ASVehicle_SpaceFighter_Skaarj.VehicleNameString"
+msgstr "Caccia spaziale degli Skaarj"
+
+msgid "DamTypeBallTurretPlasma.DeathString"
+msgstr "%o ha ricevuto una dose extra di plasma da %k."
+
+msgid "DamTypeBallTurretPlasma.FemaleSuicide"
+msgstr "%o si frigge con il suo stesso plasma."
+
+msgid "DamTypeBallTurretPlasma.MaleSuicide"
+msgstr "%o si frigge con il suo stesso plasma."
+
+msgid "DamTypeIonCannonBlast.DeathString"
+msgstr "%o SVANISCE NEL NULLA"
+
+msgid "DamTypeIonCannonBlast.FemaleSuicide"
+msgstr "%o SVANISCE NEL NULLA"
+
+msgid "DamTypeIonCannonBlast.MaleSuicide"
+msgstr "%o SVANISCE NEL NULLA"
+
+msgid "DamTypeLinkTurretBeam.DeathString"
+msgstr "%o finisce male: il fascio verde di %k fa un'altra vittima."
+
+msgid "DamTypeLinkTurretBeam.FemaleSuicide"
+msgstr "%o si è impalata da sola."
+
+msgid "DamTypeLinkTurretBeam.MaleSuicide"
+msgstr "%o si è impalata da solo."
+
+msgid "DamTypeLinkTurretPlasma.DeathString"
+msgstr "%o ha ricevuto una dose extra di plasma da %k."
+
+msgid "DamTypeLinkTurretPlasma.FemaleSuicide"
+msgstr "%o si frigge con il suo stesso plasma."
+
+msgid "DamTypeLinkTurretPlasma.MaleSuicide"
+msgstr "%o si frigge con il suo stesso plasma."
+
+msgid "DamTypeSpaceFighterLaser.DeathString"
+msgstr "%o ha ricevuto una dose extra di laser da %k."
+
+msgid "DamTypeSpaceFighterLaser.FemaleSuicide"
+msgstr "%o si frigge con il suo stesso laser."
+
+msgid "DamTypeSpaceFighterLaser.MaleSuicide"
+msgstr "%o si frigge con il suo stesso laser."
+
+msgid "DamTypeSpaceFighterMissile.DeathString"
+msgstr "%o non ha saputo evitare il missile di %k."
+
+msgid "DamTypeSpaceFighterMissile.FemaleSuicide"
+msgstr "%o si è fatta a pezzi da sola."
+
+msgid "DamTypeSpaceFighterMissile.MaleSuicide"
+msgstr "%o si è fatta a pezzi da solo."
+
+msgid "Weapon_LinkTurret.ItemName"
+msgstr "Arma per torretta"
+
+msgid "Weapon_SpaceFighter.ItemName"
+msgstr "Arma del caccia spaziale"
+
+msgid "Weapon_Turret.ItemName"
+msgstr "Arma per torretta"
+
+msgid "Weapon_Turret_IonCannon.ItemName"
+msgstr "Arma della torretta del cannone a ioni"

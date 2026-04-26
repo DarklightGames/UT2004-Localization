@@ -1,0 +1,1254 @@
+msgid ""
+msgstr ""
+"Language: ko\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain\n"
+"Content-Transfer-Encoding: 8bit; charset=UTF-8\n"
+
+msgid "Public.Object.Name"
+msgstr "XGame.RobotVoice"
+
+msgid "Public.Object.Class"
+msgstr "Class"
+
+msgid "Public.Object.MetaClass"
+msgstr "XGame.xVoicePack"
+
+msgid "AlienFemaleVoice.TauntString[21]"
+msgstr "덤벼보시지"
+
+msgid "AlienFemaleVoice.TauntString[22]"
+msgstr "캠퍼!"
+
+msgid "AlienFemaleVoice.TauntString[23]"
+msgstr "덜 떨어지긴"
+
+msgid "AlienFemaleVoice.TauntString[24]"
+msgstr "쇼한다"
+
+msgid "AlienFemaleVoice.TauntString[25]"
+msgstr "얼간이!"
+
+msgid "AlienFemaleVoice.TauntString[26]"
+msgstr "손이 말을 안 듣나 보지?"
+
+msgid "AlienFemaleVoice.TauntString[27]"
+msgstr "미친놈!"
+
+msgid "AlienFemaleVoice.VoicePackName"
+msgstr "여자 외계인"
+
+msgid "AlienMaleVoice.TauntString[21]"
+msgstr "덤벼봐"
+
+msgid "AlienMaleVoice.TauntString[22]"
+msgstr "캠퍼!"
+
+msgid "AlienMaleVoice.TauntString[23]"
+msgstr "덜 떨어지긴"
+
+msgid "AlienMaleVoice.TauntString[24]"
+msgstr "쇼하냐?"
+
+msgid "AlienMaleVoice.TauntString[25]"
+msgstr "얼간이"
+
+msgid "AlienMaleVoice.TauntString[26]"
+msgstr "왜? 손이 말을 안 들어?"
+
+msgid "AlienMaleVoice.TauntString[27]"
+msgstr "미친 놈!"
+
+msgid "AlienMaleVoice.VoicePackName"
+msgstr "남자 외계인"
+
+msgid "BloodRites.ChallengeName"
+msgstr "블러드 라잇"
+
+msgid "BloodRites.ChallengeDescription"
+msgstr "상대팀에서 팀 맴버를 걸고 도전을 신청했습니다."
+
+msgid "BossDM.GameName"
+msgstr "챔피언쉽 매치"
+
+msgid "CLOnslaught.EntryLabels<0>"
+msgstr "뺑소니"
+
+msgid "CLOnslaught.EntryLabels<1>"
+msgstr "차에 치임"
+
+msgid "CLOnslaught.EntryLabels<2>"
+msgstr "드라이브 바이 슈팅"
+
+msgid "CLOnslaught.EntryLabels<3>"
+msgstr "로드 워리어"
+
+msgid "CLOnslaught.EntryLabels<4>"
+msgstr "코어 멜트다운"
+
+msgid "CLOnslaught.EntryLabels<5>"
+msgstr "차량 살육자"
+
+msgid "ChallengeGame.msgGotChallenged"
+msgstr "도전을 받았습니다."
+
+msgid "ChallengeGame.msgWeChallenged"
+msgstr "도전하였습니다."
+
+msgid "ChallengeGame.msgFor"
+msgstr ""
+
+msgid "ChampRosterFinal.TeamName"
+msgstr "챔피언쉽 매치"
+
+msgid "ChampRosterSemiFinal.TeamName"
+msgstr "챔피언쉽 매치"
+
+msgid "ComboBerserk.ExecMessage"
+msgstr "버서크!"
+
+msgid "ComboDefensive.ExecMessage"
+msgstr "부스터!"
+
+msgid "ComboInvis.ExecMessage"
+msgstr "투명!"
+
+msgid "ComboSpeed.ExecMessage"
+msgstr "스피드!"
+
+msgid "DMRosterBeatTeam.TeamName"
+msgstr "데스 매치"
+
+msgid "DMRosterGael.TeamName"
+msgstr "데스 매치"
+
+msgid "DMRosterLeviathan.TeamName"
+msgstr "데스 매치"
+
+msgid "DMRosterOceanic.TeamName"
+msgstr "데스 매치"
+
+msgid "DMRosterTrainingDay.TeamName"
+msgstr "데스 매치"
+
+msgid "DamTypeIonVolume.DeathString"
+msgstr "%o 님이 %k 님에 의해 제거당했습니다"
+
+msgid "DamTypeIonVolume.FemaleSuicide"
+msgstr "%o 님이 자살하였습니다"
+
+msgid "DamTypeIonVolume.MaleSuicide"
+msgstr "%o 님이 자살하였습니다"
+
+msgid "InstagibCTF.ZoomDisplayText"
+msgstr "확대 가능"
+
+msgid "InstagibCTF.ZoomDescText"
+msgstr "사살용 총에 조준경이 달려 있습니다."
+
+msgid "InstagibCTF.GameName"
+msgstr "사살용 CTF"
+
+msgid "IonCannonKillWarning.CountDownTrailer"
+msgstr "..."
+
+msgid "IonCannonKillWarning.WarningString"
+msgstr "경고! 이온 캐논의 공격 범위안에 있습니다!"
+
+msgid "DamTypeThrowDriver.DeathString"
+msgstr "%k 님이 %o 님을 치었습니다"
+
+msgid "DamTypeThrowDriver.FemaleSuicide"
+msgstr "%o 님이 운전중 심장마비를 일으켰습니다"
+
+msgid "DamTypeThrowDriver.MaleSuicide"
+msgstr "%o 님이 운전중 심장마비를 일으켰습니다"
+
+msgid "JuggFemaleVoice.TauntString[21]"
+msgstr "인생은 괴로운 법, 이겨내야지"
+
+msgid "JuggFemaleVoice.TauntString[22]"
+msgstr "놀랬지"
+
+msgid "JuggFemaleVoice.TauntString[23]"
+msgstr "집어치워라"
+
+msgid "JuggFemaleVoice.TauntString[24]"
+msgstr "좀 심했지"
+
+msgid "JuggFemaleVoice.TauntString[25]"
+msgstr "쏘는 거보다 맞는 게 많네"
+
+msgid "JuggFemaleVoice.TauntString[26]"
+msgstr "형편 없군"
+
+msgid "JuggFemaleVoice.TauntString[27]"
+msgstr "날 이겨봐"
+
+msgid "JuggFemaleVoice.OtherString[32]"
+msgstr "진짜 멋지지 않아?"
+
+msgid "JuggFemaleVoice.OtherString[33]"
+msgstr "나이스 샷"
+
+msgid "JuggFemaleVoice.VoicePackName"
+msgstr "여성 저거너트"
+
+msgid "JuggMaleVoice.TauntString[21]"
+msgstr "인생은 괴로운 법, 이겨내야지"
+
+msgid "JuggMaleVoice.TauntString[22]"
+msgstr "놀랬지"
+
+msgid "JuggMaleVoice.TauntString[23]"
+msgstr "집어치워라"
+
+msgid "JuggMaleVoice.TauntString[24]"
+msgstr "좀 심했지"
+
+msgid "JuggMaleVoice.TauntString[25]"
+msgstr "쏘는 거보다 맞는 게 많네"
+
+msgid "JuggMaleVoice.TauntString[26]"
+msgstr "형편 없군"
+
+msgid "JuggMaleVoice.OtherString[32]"
+msgstr "진짜 멋지지 않아?"
+
+msgid "JuggMaleVoice.OtherString[33]"
+msgstr "나이스 샷"
+
+msgid "JuggMaleVoice.VoicePackName"
+msgstr "남성 저거너트"
+
+msgid "LavaVolume.LocationName"
+msgstr "용암속"
+
+msgid "ManoEMano.ChallengeName"
+msgstr "일 대 일"
+
+msgid "ManoEMano.ChallengeDescription"
+msgstr "상대팀 리더와 일 대 일 경기를 가집니다."
+
+msgid "MercFemaleVoice.TauntString[21]"
+msgstr "다음번엔 빨리 피해"
+
+msgid "MercFemaleVoice.TauntString[22]"
+msgstr "움직이지마"
+
+msgid "MercFemaleVoice.TauntString[23]"
+msgstr "젠장"
+
+msgid "MercFemaleVoice.TauntString[24]"
+msgstr "가만 있어봐 내가 빨리 끝내줄게"
+
+msgid "MercFemaleVoice.TauntString[25]"
+msgstr "다 죽여"
+
+msgid "MercFemaleVoice.TauntString[26]"
+msgstr "잡았다"
+
+msgid "MercFemaleVoice.TauntString[27]"
+msgstr "한참 빗나갔어"
+
+msgid "MercFemaleVoice.TauntString[28]"
+msgstr "비켜봐"
+
+msgid "MercFemaleVoice.TauntString[29]"
+msgstr "이거나 먹어라"
+
+msgid "MercFemaleVoice.TauntString[30]"
+msgstr "안전장치 풀어봐"
+
+msgid "MercFemaleVoice.TauntAbbrev[24]"
+msgstr "제발 가만히 있어"
+
+msgid "MercFemaleVoice.OtherString[32]"
+msgstr "제법인걸"
+
+msgid "MercFemaleVoice.VoicePackName"
+msgstr "여성 용병"
+
+msgid "MercMaleVoice.TauntString[21]"
+msgstr "다음번엔 빨리 피해"
+
+msgid "MercMaleVoice.TauntString[22]"
+msgstr "움직이지마"
+
+msgid "MercMaleVoice.TauntString[23]"
+msgstr "젠장"
+
+msgid "MercMaleVoice.TauntString[24]"
+msgstr "가만 있어봐 내가 빨리 끝내줄게"
+
+msgid "MercMaleVoice.TauntString[25]"
+msgstr "다 죽여"
+
+msgid "MercMaleVoice.TauntString[26]"
+msgstr "잡았다"
+
+msgid "MercMaleVoice.TauntString[27]"
+msgstr "한참 빗나갔어"
+
+msgid "MercMaleVoice.TauntString[28]"
+msgstr "비켜봐"
+
+msgid "MercMaleVoice.TauntString[29]"
+msgstr "이거나 먹어라"
+
+msgid "MercMaleVoice.TauntString[30]"
+msgstr "안전장치 풀어봐"
+
+msgid "MercMaleVoice.TauntString[31]"
+msgstr "너무 쉽게 죽는 걸"
+
+msgid "MercMaleVoice.TauntAbbrev[24]"
+msgstr "가만 좀 있어"
+
+msgid "MercMaleVoice.OtherString[32]"
+msgstr "제법이군"
+
+msgid "MercMaleVoice.VoicePackName"
+msgstr "남성 용병"
+
+msgid "MultiKillMessage.KillString[0]"
+msgstr "더블 킬!"
+
+msgid "MultiKillMessage.KillString[1]"
+msgstr "멀티 킬!"
+
+msgid "MultiKillMessage.KillString[2]"
+msgstr "메가 킬!!"
+
+msgid "MultiKillMessage.KillString[3]"
+msgstr "울트라 킬!!"
+
+msgid "MultiKillMessage.KillString[4]"
+msgstr "몬스터 킬 !!!"
+
+msgid "MultiKillMessage.KillString[5]"
+msgstr "루디크러스 킬!!!"
+
+msgid "MultiKillMessage.KillString[6]"
+msgstr "홀리 쉿!!!"
+
+msgid "MutBoostDodging.FriendlyName"
+msgstr "가속 닷징"
+
+msgid "MutBoostDodging.Description"
+msgstr "UT2003 스타일의 가속 닷징기능을 사용합니다."
+
+msgid "MutFastWeapSwitch.FriendlyName"
+msgstr "빠른 무기 교환"
+
+msgid "MutFastWeapSwitch.Description"
+msgstr "UT2003 스타일처럼 빠르게 무기를 교환할 수 있습니다."
+
+msgid "MutHeliumCorpses.FriendlyName"
+msgstr "떠다니는 시체"
+
+msgid "MutHeliumCorpses.Description"
+msgstr "시체의 무게를 줄어들어 공중에 부유합니다."
+
+msgid "MutInstaGib.TranslocDisplayText"
+msgstr "트랜스로케이터 허용"
+
+msgid "MutInstaGib.BoostDisplayText"
+msgstr "아군 부스팅 허용"
+
+msgid "MutInstaGib.TranslocDescText"
+msgstr "게임에서 트랜스로케이터를 사용할 수 있습니다."
+
+msgid "MutInstaGib.BoostDescText"
+msgstr "아군에게 강화 쇼크 라이플을 쏘아 그들의 이동속도를 순간적으로 증가시킬 수 있습니다."
+
+msgid "MutInstaGib.FriendlyName"
+msgstr "인스타깁"
+
+msgid "MutInstaGib.Description"
+msgstr "플레이어는 목표물을 한방에 사살할 수 있도록 개량된 쇼크 라이플을 사용하게 됩니다."
+
+msgid "MutNoAdrenaline.FriendlyName"
+msgstr "아드레날린 없음"
+
+msgid "MutNoAdrenaline.Description"
+msgstr "경기중 아드레날린을 획득할 수 없습니다."
+
+msgid "MutQuadJump.FriendlyName"
+msgstr "4중 점프"
+
+msgid "MutQuadJump.Description"
+msgstr "이중 점프로는 성에 차지 않을 때 사용하십시오. 4중 점프가 가능해집니다."
+
+msgid "MutRegen.FriendlyName"
+msgstr "재생"
+
+msgid "MutRegen.Description"
+msgstr "모든 플레이어는 조금씩 체력을 회복합니다."
+
+msgid "MutSlomoDeath.FriendlyName"
+msgstr "시체 슬로우 모션"
+
+msgid "MutSlomoDeath.Description"
+msgstr "죽음을 서두를 이유는 없습니다."
+
+msgid "MutSpeciesStats.FriendlyName"
+msgstr "종족별 특징"
+
+msgid "MutSpeciesStats.Description"
+msgstr "각 종족들은 그들만의 독특한 특성을 가지게 됩니다."
+
+msgid "MutUDamageReward.FriendlyName"
+msgstr "UDamage 리워드"
+
+msgid "MutUDamageReward.Description"
+msgstr "적을 제거했을 경우, 그가 사용중이던 UDamege(예: 더블 데미지) 아이템이 소멸되지 않고 그대로 남아 있도록 합니다."
+
+msgid "MutVampire.FriendlyName"
+msgstr "뱀파이어"
+
+msgid "MutVampire.Description"
+msgstr "적을 공격할수록 플레이어의 체력이 회복됩니다"
+
+msgid "MutZoomInstagib.FriendlyName"
+msgstr "줌 인스타깁"
+
+msgid "MutZoomInstagib.Description"
+msgstr "플레이어는 목표물을 한방에 사살할 수 있으며, 확대경이 장착된 개량 쇼크 라이플을 사용하게 됩니다."
+
+msgid "NightFemaleVoice.TauntString[21]"
+msgstr "신선한 고기군"
+
+msgid "NightFemaleVoice.TauntString[22]"
+msgstr "널 부셔야만 해"
+
+msgid "NightFemaleVoice.TauntString[23]"
+msgstr "네 영혼을 삼켜버리겠어"
+
+msgid "NightFemaleVoice.TauntString[24]"
+msgstr "네 영혼은 사라졌어"
+
+msgid "NightFemaleVoice.TauntString[25]"
+msgstr "네 사형집행인이다"
+
+msgid "NightFemaleVoice.TauntString[26]"
+msgstr "난 죽음의 신이다"
+
+msgid "NightFemaleVoice.TauntString[27]"
+msgstr "울지마 응?"
+
+msgid "NightFemaleVoice.TauntString[28]"
+msgstr "고통이 정화시켜줄 것이다"
+
+msgid "NightFemaleVoice.VoicePackName"
+msgstr "여성 나이트메어"
+
+msgid "NightMaleVoice.TauntString[21]"
+msgstr "신선한 고기"
+
+msgid "NightMaleVoice.TauntString[22]"
+msgstr "널 부셔야만 해"
+
+msgid "NightMaleVoice.TauntString[23]"
+msgstr "네 영혼을 삼켜버리겠어"
+
+msgid "NightMaleVoice.TauntString[24]"
+msgstr "네 영혼은 사라졌어"
+
+msgid "NightMaleVoice.TauntString[25]"
+msgstr "네 사형집행인이다"
+
+msgid "NightMaleVoice.TauntString[26]"
+msgstr "난 죽음의 신이다"
+
+msgid "NightMaleVoice.TauntString[27]"
+msgstr "울지 마라."
+
+msgid "NightMaleVoice.TauntString[28]"
+msgstr "고통이 정화시켜줄 것이다"
+
+msgid "NightMaleVoice.VoicePackName"
+msgstr "남성 나이트메어"
+
+msgid "PhantomBloodReavers.TeamDescription"
+msgstr "용병들과 군인 출신 스페셜리스트로 구성된 블러드 리버스(Blood Reavers) 멤버들은 명예와 재산에 관심이 있습니다. 그들은 토너먼트 승자에게 주어지는 무한한으로 부와 힘을 탐하고 있습니다."
+
+msgid "PhantomBloodReavers.TeamName"
+msgstr "Blood Reavers"
+
+msgid "PhantomDarkPhalanx.TeamDescription"
+msgstr "다크 페이랭스(Dark Phalanx)는 명예로운 군 전문가 집단입니다. 그들 모두 인간 대 스카즈 전쟁에서 그들 자신의 능력을 충분히 과시했었고, 지금은 토너먼트 승리라는 명예를 갈망하고 있습니다."
+
+msgid "PhantomDarkPhalanx.TeamName"
+msgstr "Dark Phalanx"
+
+msgid "PhantomEpic.TeamDescription"
+msgstr "1991에 만들어진 에픽(Epic)은 오랫동안 훌륭한 PC 게임, 새로운 비지니스 모델, 획기적인 게임 테크놀로지 부문의 개척자 역할을 해왔습니다. 팀 스위니(Tim Sweeney) (Jill of the Jungle, Unreal)가 에픽사를 창립했으며 곧이어 마크 레인(Mark Rein) (VP of Marketing)과 제임스 쉬몰즈(James Schmalz) (Epic Pinball, Extreme Pinball, Unreal), 클리프 블레진스키(Cliff Bleszinski) (Jazz Jackrabbit, Unreal)가 합류했습니다."
+
+msgid "PhantomEpic.TeamName"
+msgstr "Epic Games, Inc."
+
+msgid "PhantomNecrisBlackLegion.TeamDescription"
+msgstr "막강한 네크리스 페이더(Necris Phayder) 군단은 토너먼트를 지배하려고 합니다."
+
+msgid "PhantomNecrisBlackLegion.TeamName"
+msgstr "Necris Black Legion"
+
+msgid "PhantomRawSteel.TeamDescription"
+msgstr "오직 남자들만이 로우 스틸(Raw Steel)이라 알려진 파이팅 조직의 팀원으로 인정받을 수 있습니다. 인간의 근육과 폴리폼 금속 합성체인 로우 스틸(Raw Steel)은, 그 모든 도덕을 초월하는 체력과 힘을 지지하는 자들입니다."
+
+msgid "PhantomRawSteel.TeamName"
+msgstr "Raw Steel"
+
+msgid "RobotVoice.TauntString[21]"
+msgstr "죽어라 인간"
+
+msgid "RobotVoice.TauntString[22]"
+msgstr "더 빨리 더 쌔게"
+
+msgid "RobotVoice.TauntString[23]"
+msgstr "날 두려워하라"
+
+msgid "RobotVoice.TauntString[24]"
+msgstr "유기체의 육체는 설계 오류다"
+
+msgid "RobotVoice.TauntString[25]"
+msgstr "나의 승리. 너의 패배"
+
+msgid "RobotVoice.TauntString[26]"
+msgstr "받아 줄만 하군"
+
+msgid "RobotVoice.TauntString[27]"
+msgstr "제거 완료"
+
+msgid "RobotVoice.TauntString[28]"
+msgstr "나의 완벽함을 보라"
+
+msgid "RobotVoice.TauntString[29]"
+msgstr "넌 너무 쉽게 죽어"
+
+msgid "RobotVoice.TauntString[30]"
+msgstr "넌 쉬운 목표물이다"
+
+msgid "RobotVoice.TauntString[31]"
+msgstr "네 프로그램은 열등하군"
+
+msgid "RobotVoice.OtherString[32]"
+msgstr "주요 시스템 변경"
+
+msgid "RobotVoice.OtherString[33]"
+msgstr "적응 잘 하는군"
+
+msgid "RobotVoice.VoicePackName"
+msgstr "로봇"
+
+msgid "SPECIES_Alien.SpeciesName"
+msgstr "에일리언"
+
+msgid "SPECIES_Alien.TauntAnimNames[8]"
+msgstr "꼬리 흔들기"
+
+msgid "SPECIES_Alien.TauntAnimNames[9]"
+msgstr "총 확인"
+
+msgid "SPECIES_Alien.TauntAnimNames[10]"
+msgstr "해산"
+
+msgid "SPECIES_Alien.TauntAnimNames[11]"
+msgstr "360"
+
+msgid "SPECIES_Bot.SpeciesName"
+msgstr "로봇"
+
+msgid "SPECIES_Bot.TauntAnimNames[8]"
+msgstr "좀 줄까?"
+
+msgid "SPECIES_Egypt.SpeciesName"
+msgstr "이집트인"
+
+msgid "SPECIES_Jugg.SpeciesName"
+msgstr "저거너트"
+
+msgid "SPECIES_Jugg.TauntAnimNames[7]"
+msgstr "굽히기"
+
+msgid "SPECIES_Jugg.TauntAnimNames[8]"
+msgstr "발구르기"
+
+msgid "SPECIES_Jugg.TauntAnimNames[9]"
+msgstr "등 긁기"
+
+msgid "SPECIES_Jugg.TauntAnimNames[10]"
+msgstr "엉덩이 보이기"
+
+msgid "SPECIES_Jugg.TauntAnimNames[11]"
+msgstr "머리 긁기"
+
+msgid "SPECIES_Merc.SpeciesName"
+msgstr "용병"
+
+msgid "SPECIES_Night.SpeciesName"
+msgstr "나이트메어"
+
+msgid "SpecialKillMessage.DecapitationString"
+msgstr "헤드 샷!!"
+
+msgid "SpeciesSkaarj.SpeciesName"
+msgstr "스카즈"
+
+msgid "SpeciesSkaarj.TauntAnimNames[4]"
+msgstr "헤어 플립"
+
+msgid "SpeciesSkaarj.TauntAnimNames[5]"
+msgstr "속옷 보이기"
+
+msgid "SpeciesSkaarj.TauntAnimNames[6]"
+msgstr "훑어보기"
+
+msgid "SpeciesSkaarj.TauntAnimNames[7]"
+msgstr "손가락"
+
+msgid "SpeciesSkaarj.TauntAnimNames[8]"
+msgstr "게으름 피우기"
+
+msgid "SpeciesType.SpeciesName"
+msgstr "휴먼"
+
+msgid "SpeciesType.TauntAnimNames[0]"
+msgstr "포인트"
+
+msgid "SpeciesType.TauntAnimNames[1]"
+msgstr "손짓"
+
+msgid "SpeciesType.TauntAnimNames[2]"
+msgstr "절뚝거리기"
+
+msgid "SpeciesType.TauntAnimNames[3]"
+msgstr "환호성"
+
+msgid "SpeciesType.TauntAnimNames[4]"
+msgstr "하체 내밀기"
+
+msgid "SpeciesType.TauntAnimNames[5]"
+msgstr "엉덩이 흔들기"
+
+msgid "SpeciesType.TauntAnimNames[6]"
+msgstr "목긋기"
+
+msgid "SpeciesType.TauntAnimNames[7]"
+msgstr "특별"
+
+msgid "SpeciesType.TauntAnimNames[8]"
+msgstr "팀 조롱"
+
+msgid "SpeciesType.TauntAnimNames[9]"
+msgstr "팀 게으름"
+
+msgid "TeamApocalypse.TeamName"
+msgstr "Apocalypse"
+
+msgid "TeamBlackLegion.TeamName"
+msgstr "BlackLegion"
+
+msgid "TeamBloodFists.TeamName"
+msgstr "BloodFists"
+
+msgid "TeamBoneCrushers.TeamName"
+msgstr "BoneCrushers"
+
+msgid "TeamColdSteel.TeamName"
+msgstr "ColdSteel"
+
+msgid "TeamCorrupt.TeamDescription"
+msgstr "젠 크라이거(Xan Kriegor)는 4번째 공식 토너먼트 결승전에서 말콤에게 패하기 전까지 오랫동안 무적이라 여겨졌던 강자입니다. 오랜 기간의 잠적 후 라이언드리팀 커럽트(Corrupt)의 우승을 위해 돌아왔습니다. Xan은 처음 몇 라운드는 관심밖이마려 참가조차 하지 않습니다."
+
+msgid "TeamCorrupt.TeamName"
+msgstr "The Corrupt"
+
+msgid "TeamCrusaders.TeamName"
+msgstr "Crusaders"
+
+msgid "TeamDragonBreath.TeamName"
+msgstr "DragonBreath"
+
+msgid "TeamFirestorm.TeamName"
+msgstr "Firestorm"
+
+msgid "TeamGoliath.TeamDescription"
+msgstr "지난해 토너먼트에서 고지(Gorge)의 저거너트(Juggernauts)가 성공한 데 이어 또다시 저거너트만의 결승전을 성취하기 위해 액손 리서치사(Axon Research Corporation)는 골리앗을 후원하고 있습니다."
+
+msgid "TeamGoliath.TeamName"
+msgstr "Goliath"
+
+msgid "TeamHellions.TeamDescription"
+msgstr "해적, 반역자들로, 인간들이 가장 두려워하고 싫어하는 헬리온즈(Hellions)는 용병으로 인정받고자 합니다. 그들은 잠재적인 고객들에게 능력을 증명해 보이기 위해 토너먼트에 참가했습니다."
+
+msgid "TeamHellions.TeamName"
+msgstr "Hellions"
+
+msgid "TeamIronGuard.TeamName"
+msgstr "IronGuard"
+
+msgid "TeamIronSkull.TeamDescription"
+msgstr "올해 스카즈 제국의 대표는 아이언 스컬(Iron Skull) 족입니다. 인간 대 스카즈 전쟁에서 스카즈 모함을 잃어버린 것에 대한 책임감 때문에 명예 회복을 외치며 승리를 다짐하고 있습니다."
+
+msgid "TeamIronSkull.TeamName"
+msgstr "Iron Skull Skaarj"
+
+msgid "TeamJuggernauts.TeamDescription"
+msgstr "고지(Gorge)는 1년간 토너먼트 챔피언으로 있었던 게 절대 요행이 아니라는 것을 증명하려고 각오가 단단합니다. 그는 저거너트(Juggernauts)팀을 챔피언 자리에 앉히려고 재조직 하였습니다. 액손 리서치사(Axon Research Corporation)는 금년의 토너먼트를 위해 저거너트팀의 업그레이드를 단행했습니다."
+
+msgid "TeamJuggernauts.TeamName"
+msgstr "Juggernauts"
+
+msgid "TeamNewBlacklegion.TeamDescription"
+msgstr "블랙리전(BlackLegion)은 군사목적의 유전자변형 테스트로 심하게 기형이 된 실험대상들로 구성되었습니다. 올해는 이 중 최고봉인 어배돈(Abaddon)을 새로운 리더로 삼고 있습니다."
+
+msgid "TeamNewBlacklegion.TeamName"
+msgstr "Black Legion"
+
+msgid "TeamNewBloodfist.TeamDescription"
+msgstr "토너먼트에서 100% 인공두뇌라고 인정한 유일한 팀, 블러드 피스트(BloodFists) 전사들은 매해 프로그램을 업그레이드해서 더욱 파괴력을 높였습니다."
+
+msgid "TeamNewBloodfist.TeamName"
+msgstr "Blood Fist"
+
+msgid "TeamNewFirestorm.TeamDescription"
+msgstr "전사 모카라는 존경과 두려움의 대상합니다. 모카라의 엘리트 전사팀 파이어스톰(Firestorm)은 매년 자신들의 최고 군인들을 토너먼트에 보내고 있습니다."
+
+msgid "TeamNewFirestorm.TeamName"
+msgstr "Firestorm"
+
+msgid "TeamNewIronGuard.TeamDescription"
+msgstr "브록(Brock)과 로렌(Lauren)은 토너먼트 챔피언으로 군림하는 동안 말콤(Malcolm)과 힘을 합쳤지만, 지난해 토너먼트에서 참패한 것을 놓고 내분과 비난이 일어 결국 팀이 해체되고 말았습니다. 이제 이 둘은 자신들의 옛날 팀 아이언 가드(Iron Guard)를 이끌고 돌아왔습니다."
+
+msgid "TeamNewIronGuard.TeamName"
+msgstr "Iron Guard"
+
+msgid "TeamNewSunblade.TeamDescription"
+msgstr "선 블레이드(Sun Blade)는 이전의 템플 가디언즈(Temple Guardians)와 데저트 리전(Desert Legion)의 베테랑이 모여 결성한 팀입니다. 그들은 토너먼트에서의 승리만이 왕들의 계곡에 묻혀 영생을 얻을 수 있는 유일한 방법이라고 믿고 있습니다."
+
+msgid "TeamNewSunblade.TeamName"
+msgstr "Sun Blade"
+
+msgid "TeamNewSuperNova.TeamDescription"
+msgstr "제 7 용병함대의 용병팀 슈퍼 노바(Super Nova)는 이자나기(Izanagi Corporation)사의 빚을 갚기 위해 토너먼트에 참가했습니다."
+
+msgid "TeamNewSuperNova.TeamName"
+msgstr "Super Nova"
+
+msgid "TeamNightstalkers.TeamName"
+msgstr "Nightstalkers"
+
+msgid "TeamPainMachine.TeamName"
+msgstr "PainMachine"
+
+msgid "TeamSunBlades.TeamName"
+msgstr "SunBlades"
+
+msgid "TeamSupernova.TeamName"
+msgstr "Supernova"
+
+msgid "TeamThundercrash.TeamDescription"
+msgstr "오랜 팀 동료였던 브록(Brock)과 로렌(Lauren)과의 결별은 이미 유명한 사실입니다. 그후 말콤(Malcolm)은 자신의 옛 팀 썬더 크래쉬(Thunder Crash)를 이끌고 돌아왔습니다. 말콤은 현재 작년 챔피언쉽 매치에서 입은 부상에서 회복 중이지만 토너먼트 결승전을 할 때 즈음엔 완전히 건강해질 것입니다."
+
+msgid "TeamThundercrash.TeamName"
+msgstr "Thunder Crash"
+
+msgid "TeamVenom.TeamName"
+msgstr "Venom"
+
+msgid "TeamWarCry.TeamName"
+msgstr "WarCry"
+
+msgid "UT2003LadderInfo.CHAMP1.MenuName"
+msgstr "토너먼트 준결승전"
+
+msgid "UT2003LadderInfo.CHAMP2.MenuName"
+msgstr "토너먼트 결승전"
+
+msgid "UT2003LadderInfo.DM0.MenuName"
+msgstr "데스 매치 튜토리얼"
+
+msgid "UT2K4DMRoster.TeamName"
+msgstr "데스매치(Death Match)"
+
+msgid "UT2K4GameProfile.msgSpecialAward[0]"
+msgstr "플랙몽키"
+
+msgid "UT2K4GameProfile.msgSpecialAward[1]"
+msgstr "콤보의 제왕"
+
+msgid "UT2K4GameProfile.msgSpecialAward[2]"
+msgstr "헤드 헌터"
+
+msgid "UT2K4GameProfile.msgSpecialAward[3]"
+msgstr "분노의 질주"
+
+msgid "UT2K4GameProfile.msgSpecialAward[4]"
+msgstr "해트 트릭"
+
+msgid "UT2K4GameProfile.msgSpecialAward[5]"
+msgstr "언터처블"
+
+msgid "UT2K4GameProfile.msgCheater"
+msgstr "사기꾼!!!"
+
+msgid "UT2K4GameProfile.msgCredits"
+msgstr "크레딧츠"
+
+msgid "UT2K4GameProfile.msgCredit"
+msgstr "크레딧"
+
+msgid "UT2K4GameProfile.msgChallengeGame"
+msgstr "챌린지"
+
+msgid "UT2K4GameProfile.msgAdditionalLadder"
+msgstr "추가 레더 게임"
+
+msgid "UT2K4GameProfile.msgMatch"
+msgstr "매치"
+
+msgid "UT2K4GameProfile.msgLadderGame"
+msgstr "레더 게임"
+
+msgid "UT2K4GameProfile.msgChampionship"
+msgstr "챔피언쉽"
+
+msgid "UT2K4LadderInfo.DM0.MenuName"
+msgstr "데스 매치 튜토리얼"
+
+msgid "xBlueFlagBase.ObjectiveName"
+msgstr "청기"
+
+msgid "xBombDelivery.ObjectiveStringSuffix"
+msgstr "골"
+
+msgid "xBombHUDMessage.YouHaveFlagString"
+msgstr "볼을 가지고 있습니다. 적 기지로 돌진하십시오!"
+
+msgid "xBombHUDMessage.EnemyHasFlagString"
+msgstr "적이 볼을 가졌습니다. 되찾아야 합니다!"
+
+msgid "xBombMessage.ReturnBlue"
+msgstr "볼을 돌려줍니다!"
+
+msgid "xBombMessage.ReturnRed"
+msgstr "볼을 돌려줍니다!"
+
+msgid "xBombMessage.ReturnedBlue"
+msgstr "볼이 반환되었습니다!"
+
+msgid "xBombMessage.ReturnedRed"
+msgstr "볼이 반환되었습니다!"
+
+msgid "xBombMessage.CaptureBlue"
+msgstr "골 인!"
+
+msgid "xBombMessage.CaptureRed"
+msgstr "골 인!"
+
+msgid "xBombMessage.DroppedBlue"
+msgstr "볼을 떨어뜨렸습니다!"
+
+msgid "xBombMessage.DroppedRed"
+msgstr "볼을 떨어뜨렸습니다!"
+
+msgid "xBombMessage.HasBlue"
+msgstr "볼을 가지고 있습니다!"
+
+msgid "xBombMessage.HasRed"
+msgstr "볼을 가지고 있습니다!"
+
+msgid "xBombSpawn.ObjectiveName"
+msgstr "볼(bomb) 재생"
+
+msgid "xBombingRun.BRPropText"
+msgstr "볼 콘택트 지연"
+
+msgid "xBombingRun.BRPropText2"
+msgstr "볼 런쳐는 트렌스로케이터의 에너지를 소모합니다"
+
+msgid "xBombingRun.BRDescText"
+msgstr "체크한 경우, 플레이어는 볼을 던진 후 다시 집기 전에 몇 초 기다려야만 합니다."
+
+msgid "xBombingRun.BRDescText2"
+msgstr "체크한 경우, 플레이어는 볼을 던진 후 바로 트랜스로케이트를 사용할 수 없으며, 몇 초 기다려야 합니다 (다른 사람이 볼을 뺏거나 집을 때에도 역시 기다려야 합니다)."
+
+msgid "xBombingRun.BRHints<0>"
+msgstr "플레이어는 %BASEPATH 0% 키를 이용해 홍팀의 기지로 이어지는 경로를 확인할 수 있고, %BASEPATH 1% 키를 이용해 청팀의 기지로 이어지는 경로를 확인할 수 있습니다."
+
+msgid "xBombingRun.BRHints<1>"
+msgstr "트랜스로케이터를 이용해 트랜스로케이터 탄두를 발사합니다. %FIRE% 키를 누르면 탄두는 되돌아 오게 되고, %ALTFIRE% 키를 누르면 즉시 탄두가 위치한 지점으로 순간이동 하게 됩니다."
+
+msgid "xBombingRun.BRHints<2>"
+msgstr "볼을 운반중인 경우, %ALTFIRE% 키를 이용해 볼을 패스할 팀맴버를 선택할 수 있고, %FIRE% 키를 이용해 선택한 팀맴버에게 볼을 패스할 수 있습니다."
+
+msgid "xBombingRun.BRHints<3>"
+msgstr "트랜스로케이터의 탄두를 발사한 후 %SWITCHWEAPON 10% 키를 이용하면, 탄두의 내부 카메라를 통하여 주변을 살펴볼 수 있습니다."
+
+msgid "xBombingRun.BRHints<4>"
+msgstr "순간이동후 %ALTFIRE% 키를 누른체 %FIRE%키를 누르게 되면 이전에 사용한 무기로 즉시 교체합니다."
+
+msgid "xBombingRun.GameName"
+msgstr "버밍 런"
+
+msgid "xBombingRun.Description"
+msgstr "버밍 런: 레벨의 중간에는 볼이 있습니다. 이것을 가지고 적 팀의 골문에 볼을 통과시키면 점수를 획득하게 됩니다. 볼을 가진채 그대로 골대를 통과하면 7점을 올릴 수 있고 볼을 적 골대에 던져 넣으면 3점을 얻습니다. 볼을 팀 동료에게 패스할 수 있고, 볼을 가지고 있던 플레이어가 죽으면 바닥에 볼이 떨어집니다."
+
+msgid "xCTFGame.GameName"
+msgstr "깃발 뺏기"
+
+msgid "xCTFGame.Description"
+msgstr "깃발 뺏기: 깃발 뺏기 게임에서 점수를 올리는 방법은 간단합니다. 적의 기지에서 깃발을 빼앗아 아군 깃발에 가져가면 점수를 획득합니다. 깃발을 운반하던 플레이어가 죽으면, 깃발은 땅에 떨어져 아무나 주울 수 있게 되며, 아군의 깃발을 뺏겼을 경우 어떤 방법을 써서라도 (깃발을 운반하는 자를 사살하여 깃발을 떨어뜨린 다음 그것을 터치하면 됩니다.) 깃발을 도로 가져와야합니다."
+
+msgid "xDeathMatch.GameName"
+msgstr "데스 매치"
+
+msgid "xDeathMatch.Description"
+msgstr "자신을 제외한 모든 플레이어가 적입니다. 살아남기 위해서는 그들을 죽여야 합니다. 최고 득점을 올린 플레이어가 승리합니다."
+
+msgid "xDeathMessage.KilledString"
+msgstr "사살 당했습니다"
+
+msgid "xDeathMessage.SomeoneString"
+msgstr "누구"
+
+msgid "xDomMessage.YouControlBothPointsString"
+msgstr "아군이 두 지점을 모두 장악하고 있습니다!"
+
+msgid "xDomMessage.EnemyControlsBothPointsString"
+msgstr "상대팀이 두 지점을 모두 장악하고 있습니다!"
+
+msgid "xDomPointA.PointName"
+msgstr "A"
+
+msgid "xDomPointA.ObjectiveName"
+msgstr "A 지점"
+
+msgid "xDomPointB.PointName"
+msgstr "B"
+
+msgid "xDomPointB.ObjectiveName"
+msgstr "B 지점"
+
+msgid "xDoubleDom.DDomPropsDisplayText[0]"
+msgstr "득점에 필요한 시간"
+
+msgid "xDoubleDom.DDomPropsDisplayText[1]"
+msgstr "비활성화 시간"
+
+msgid "xDoubleDom.DDomPropDescText[0]"
+msgstr "득점을 위해 얼마 동안 점령 지점을 장악하고 있어야 하는지 설정합니다."
+
+msgid "xDoubleDom.DDomPropDescText[1]"
+msgstr "득점 후 얼마 동안 점령 지점이 비활성화되는지 설정합니다."
+
+msgid "xDoubleDom.GameName"
+msgstr "더블 도미네이션"
+
+msgid "xDoubleDom.Description"
+msgstr "더블 도미네이션: 플레이어의 팀이 양쪽 컨트롤 포인트를 10초 동안 점령하고 있으면, 점수를 올립니다. 컨트롤 포인트를 점령하려면 가까이 다가서십시요. 점수를 획득한 후 컨트롤 포인트는 다시 중립상태로 돌아갑니다."
+
+msgid "xFallingVolume.LocationName"
+msgstr "공중"
+
+msgid "xKillerMessagePlus.YouKilled"
+msgstr "당신이 죽였습니다"
+
+msgid "xRedFlagBase.ObjectiveName"
+msgstr "적기"
+
+msgid "xTeamGame.GameName"
+msgstr "팀 데스매치"
+
+msgid "xTeamGame.Description"
+msgstr "팀 데스매치: 전장에서 우위를 차지하기 위해 두 팀이 백병전을 벌입니다. 보다 많은 점수를 획득한 팀이 이깁니다."
+
+msgid "xUtil.NoPreference"
+msgstr "선호하는 무기 없음"
+
+msgid "xUtil.FavoriteWeapon"
+msgstr "선호하는 무기:"
+
+msgid "xUtil.AgilityString"
+msgstr "민첩성:"
+
+msgid "xUtil.TacticsString"
+msgstr "팀 전술:"
+
+msgid "xUtil.AccuracyString"
+msgstr "정확도:"
+
+msgid "xUtil.AggressivenessString"
+msgstr "공격:"
+
+msgid "xVehicleCTFGame.VCTFHints<0>"
+msgstr "깃발은 만타나 랩터로는 운반할 수 없습니다."
+
+msgid "xVehicleCTFGame.GameName"
+msgstr "차량 CTF"
+
+msgid "xVehicleCTFGame.Description"
+msgstr "전통적인 깃발 뺏기와 같지만 탈것을 사용할 수 있습니다. 깃발은 지상차량으로만 운송할 수 있습니다."
+
+msgid "xVictimMessage.YouWereKilledBy"
+msgstr "당신은 사망하였습니다"
+
+msgid "xVictimMessage.KilledByTrailer"
+msgstr "!"
+
+msgid "xVoicePack.AckString[0]"
+msgstr "알았음"
+
+msgid "xVoicePack.AckString[1]"
+msgstr "오케이"
+
+msgid "xVoicePack.AckString[2]"
+msgstr "하는 중이야"
+
+msgid "xVoicePack.AckString[3]"
+msgstr "오버"
+
+msgid "xVoicePack.FFireString[0]"
+msgstr "난 당신 팀이야!"
+
+msgid "xVoicePack.FFireString[1]"
+msgstr "같은 팀이다. 멍청아!"
+
+msgid "xVoicePack.FFireString[2]"
+msgstr "같은 팀이야!"
+
+msgid "xVoicePack.FFireAbbrev[1]"
+msgstr "바보야, 난 당신 팀이야!"
+
+msgid "xVoicePack.TauntString[0]"
+msgstr "가만히 엎드려 있어"
+
+msgid "xVoicePack.TauntString[1]"
+msgstr "좀 당하고 싶은 사람 있어?"
+
+msgid "xVoicePack.TauntString[2]"
+msgstr "쾅!"
+
+msgid "xVoicePack.TauntString[3]"
+msgstr "활활 타올라라"
+
+msgid "xVoicePack.TauntString[4]"
+msgstr "죽어라 이년아"
+
+msgid "xVoicePack.TauntString[5]"
+msgstr "그거나 먹어라"
+
+msgid "xVoicePack.TauntString[6]"
+msgstr "그것도 싸우는 거냐?"
+
+msgid "xVoicePack.TauntString[7]"
+msgstr "그것밖에 못하니?"
+
+msgid "xVoicePack.TauntString[8]"
+msgstr "엿먹어라"
+
+msgid "xVoicePack.TauntString[9]"
+msgstr "패배자"
+
+msgid "xVoicePack.TauntString[10]"
+msgstr "여긴 내 구역이야"
+
+msgid "xVoicePack.TauntString[11]"
+msgstr "다음녀석!"
+
+msgid "xVoicePack.TauntString[12]"
+msgstr "오 예!"
+
+msgid "xVoicePack.TauntString[13]"
+msgstr "넌 안되"
+
+msgid "xVoicePack.TauntString[14]"
+msgstr "잘가게"
+
+msgid "xVoicePack.TauntString[15]"
+msgstr "아파야 하는 거야"
+
+msgid "xVoicePack.TauntString[16]"
+msgstr "쓸모없는 녀석"
+
+msgid "xVoicePack.TauntString[17]"
+msgstr "계집애같이 노는 군"
+
+msgid "xVoicePack.TauntString[18]"
+msgstr "죽어라"
+
+msgid "xVoicePack.TauntString[19]"
+msgstr "마음에 드나?"
+
+msgid "xVoicePack.TauntString[20]"
+msgstr "이런 잡년"
+
+msgid "xVoicePack.OrderString[0]"
+msgstr "기지를 방어하라"
+
+msgid "xVoicePack.OrderString[1]"
+msgstr "현 위치를 사수하라"
+
+msgid "xVoicePack.OrderString[2]"
+msgstr "기지를 공격하라"
+
+msgid "xVoicePack.OrderString[3]"
+msgstr "엄호바람"
+
+msgid "xVoicePack.OrderString[4]"
+msgstr "수색 사살하라"
+
+msgid "xVoicePack.OrderString[10]"
+msgstr "깃발을 잡아라"
+
+msgid "xVoicePack.OrderString[11]"
+msgstr "깃발을 지켜라"
+
+msgid "xVoicePack.OrderString[12]"
+msgstr "공격 알파"
+
+msgid "xVoicePack.OrderString[13]"
+msgstr "공격 브라보"
+
+msgid "xVoicePack.OrderString[14]"
+msgstr "볼을 잡아라"
+
+msgid "xVoicePack.OrderAbbrev[0]"
+msgstr "방어"
+
+msgid "xVoicePack.OrderAbbrev[2]"
+msgstr "공격"
+
+msgid "xVoicePack.OtherString[0]"
+msgstr "기지가 무방비상태다!"
+
+msgid "xVoicePack.OtherString[1]"
+msgstr "누가 우리 깃발 다시 가져와라!"
+
+msgid "xVoicePack.OtherString[2]"
+msgstr "내가 깃발을 가지고 있다"
+
+msgid "xVoicePack.OtherString[3]"
+msgstr "내가 뒤를 맡겠다"
+
+msgid "xVoicePack.OtherString[4]"
+msgstr "공격 받고 있다!"
+
+msgid "xVoicePack.OtherString[5]"
+msgstr "사망자 발생!"
+
+msgid "xVoicePack.OtherString[6]"
+msgstr "%l 여기 나 혼자밖에 없다"
+
+msgid "xVoicePack.OtherString[7]"
+msgstr "그럴수는 없다!"
+
+msgid "xVoicePack.OtherString[8]"
+msgstr "우리 깃발을 가지고 있다"
+
+msgid "xVoicePack.OtherString[9]"
+msgstr "%l 난 제 위치에 있다"
+
+msgid "xVoicePack.OtherString[10]"
+msgstr "지금 들어간다!"
+
+msgid "xVoicePack.OtherString[11]"
+msgstr "이곳은 안전하다"
+
+msgid "xVoicePack.OtherString[12]"
+msgstr "탈취된 아군 깃발이 %l에 있다"
+
+msgid "xVoicePack.OtherString[13]"
+msgstr "지원이 필요하다 %l"
+
+msgid "xVoicePack.OtherString[14]"
+msgstr "간다!"
+
+msgid "xVoicePack.OtherString[15]"
+msgstr "탈취된 볼이 %l에 있다"
+
+msgid "xVoicePack.OtherString[16]"
+msgstr "알파 점령!"
+
+msgid "xVoicePack.OtherString[17]"
+msgstr "브라보 점령!"
+
+msgid "xVoicePack.OtherString[18]"
+msgstr "알파 지점 공격하라"
+
+msgid "xVoicePack.OtherString[19]"
+msgstr "브라보 지점 공격하라"
+
+msgid "xVoicePack.OtherString[20]"
+msgstr "기지가 공격받고 있다 %l"
+
+msgid "xVoicePack.OtherString[21]"
+msgstr "우리가 밀리고 있다 %l!"
+
+msgid "xVoicePack.OtherString[22]"
+msgstr "집중 공격을 받고 있다 %l"
+
+msgid "xVoicePack.OtherString[23]"
+msgstr "알파 지점 방어"
+
+msgid "xVoicePack.OtherString[24]"
+msgstr "브라보 지점 방어"
+
+msgid "xVoicePack.OtherString[25]"
+msgstr "볼을 집어라"
+
+msgid "xVoicePack.OtherString[26]"
+msgstr "내가 방어한다"
+
+msgid "xVoicePack.OtherString[27]"
+msgstr "내가 공격한다"
+
+msgid "xVoicePack.OtherString[28]"
+msgstr "알파 지점을 접수하라"
+
+msgid "xVoicePack.OtherString[29]"
+msgstr "브라보 지점을 접수하라"
+
+msgid "xVoicePack.OtherString[30]"
+msgstr "위생병"
+
+msgid "xVoicePack.OtherString[31]"
+msgstr "잘했어"
+
+msgid "xVoicePack.OtherAbbrev[1]"
+msgstr "깃발을 되찾아와라!"
+
+msgid "xVoicePack.OtherAbbrev[2]"
+msgstr "깃발을 가졌다"
+
+msgid "xVoicePack.OtherAbbrev[3]"
+msgstr "뒤를 맡겠다"
+
+msgid "xVoicePack.OtherAbbrev[6]"
+msgstr "혼자다!"
+
+msgid "xVoicePack.OtherAbbrev[8]"
+msgstr "깃발이 탈취되었다"
+
+msgid "xVoicePack.OtherAbbrev[9]"
+msgstr "제 위치"
+
+msgid "xVoicePack.OtherAbbrev[12]"
+msgstr "적군 운반자가 여기 있다"
+
+msgid "xVoicePack.OtherAbbrev[13]"
+msgstr "지원 필요하다"
+
+msgid "xVoicePack.OtherAbbrev[15]"
+msgstr "적군 운반자가 여기 있다"
+
+msgid "xVoicePack.OtherAbbrev[20]"
+msgstr "기지가 공격 받고 있다"
+
+msgid "xVoicePack.OtherAbbrev[21]"
+msgstr "밀리고 있다"
+
+msgid "xVoicePack.OtherAbbrev[22]"
+msgstr "집중 공격을 받고 있다"

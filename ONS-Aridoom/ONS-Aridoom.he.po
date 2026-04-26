@@ -1,0 +1,30 @@
+msgid ""
+msgstr ""
+"Language: he\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain\n"
+"Content-Transfer-Encoding: 8bit; charset=UTF-8\n"
+
+msgid "LevelInfo0.Title"
+msgstr "Aridoom"
+
+msgid "LevelSummary.Title"
+msgstr "Aridoom"
+
+msgid "LevelSummary.Description"
+msgstr ".םיקנט יזגפ םה תודוסיה ,הזה הרקמבו ...תודוסיה ינפמ ךילע םיניגמ םיקיתעה ןחלושה ירה לש םיננושמה םיחירצה קר .ןאכ תרמגנ ךרדה"
+
+msgid "ZoneInfo0.LocationName"
+msgstr "םודאה םיירפה ךסומ"
+
+msgid "ZoneInfo1.LocationName"
+msgstr "ץוחב"
+
+msgid "ZoneInfo2.LocationName"
+msgstr "םודאה םיירפה ךסומ"
+
+msgid "ZoneInfo3.LocationName"
+msgstr "לוחכה םיירפה ךסומ"
+
+msgid "ZoneInfo4.LocationName"
+msgstr "לוחכה םיירפה ךסומ"

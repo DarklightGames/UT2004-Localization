@@ -1,0 +1,15 @@
+msgid ""
+msgstr ""
+"Language: es\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain\n"
+"Content-Transfer-Encoding: 8bit; charset=UTF-8\n"
+
+msgid "LevelInfo0.Title"
+msgstr "Calandras"
+
+msgid "LevelSummary.Title"
+msgstr "Calandras"
+
+msgid "LevelSummary.Description"
+msgstr "Alguna vez los patios de Calandras han sido hermosos y acogedores. Si bien el Templo se ha conservado, sus exteriores ahora tienen una utilidad mucho más hostil."

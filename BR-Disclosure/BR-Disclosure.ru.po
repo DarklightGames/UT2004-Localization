@@ -1,0 +1,165 @@
+msgid ""
+msgstr ""
+"Language: ru\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain\n"
+"Content-Transfer-Encoding: 8bit; charset=UTF-8\n"
+
+msgid "LevelInfo0.Title"
+msgstr "Disclosure"
+
+msgid "LevelSummary.Title"
+msgstr "Disclosure"
+
+msgid "ZoneInfo0.LocationName"
+msgstr "Зал возрождения Красных"
+
+msgid "ZoneInfo1.LocationName"
+msgstr "Зал возрождения Красных"
+
+msgid "ZoneInfo2.LocationName"
+msgstr "Зал возрождения Красных"
+
+msgid "ZoneInfo3.LocationName"
+msgstr "В тени лопастей"
+
+msgid "ZoneInfo33.LocationName"
+msgstr "Зал возрождения Красных"
+
+msgid "ZoneInfo34.LocationName"
+msgstr "Зал возрождения Красных"
+
+msgid "ZoneInfo35.LocationName"
+msgstr "Зал возрождения Красных"
+
+msgid "ZoneInfo36.LocationName"
+msgstr "В тени лопастей"
+
+msgid "ZoneInfo37.LocationName"
+msgstr "Снайперский зал Красных"
+
+msgid "ZoneInfo38.LocationName"
+msgstr "Снайперский зал Красных"
+
+msgid "ZoneInfo39.LocationName"
+msgstr "Снайперский зал Красных"
+
+msgid "ZoneInfo4.LocationName"
+msgstr "Зал возрождения Синих"
+
+msgid "ZoneInfo40.LocationName"
+msgstr "Снайперское гнездо Красных"
+
+msgid "ZoneInfo41.LocationName"
+msgstr "Ворота"
+
+msgid "ZoneInfo42.LocationName"
+msgstr "Центральный уровень над воротами"
+
+msgid "ZoneInfo43.LocationName"
+msgstr "Задний коридор"
+
+msgid "ZoneInfo44.LocationName"
+msgstr "Задний коридор Синих"
+
+msgid "ZoneInfo45.LocationName"
+msgstr "Задний коридор Красных"
+
+msgid "ZoneInfo46.LocationName"
+msgstr "Комната с Миниганом Красных"
+
+msgid "ZoneInfo47.LocationName"
+msgstr "Подход к воротам Красных"
+
+msgid "ZoneInfo48.LocationName"
+msgstr "Подход к воротам Красных"
+
+msgid "ZoneInfo49.LocationName"
+msgstr "Ворота Красных"
+
+msgid "ZoneInfo5.LocationName"
+msgstr "Зал возрождения Синих"
+
+msgid "ZoneInfo50.LocationName"
+msgstr "Подход к воротам Красных"
+
+msgid "ZoneInfo51.LocationName"
+msgstr "Подход к воротам Красных"
+
+msgid "ZoneInfo52.LocationName"
+msgstr "Подход к воротам Красных"
+
+msgid "ZoneInfo53.LocationName"
+msgstr "Подход к воротам Синих"
+
+msgid "ZoneInfo54.LocationName"
+msgstr "Подход к воротам Синих"
+
+msgid "ZoneInfo55.LocationName"
+msgstr "Подход к воротам Синих"
+
+msgid "ZoneInfo56.LocationName"
+msgstr "Подход к воротам Синих"
+
+msgid "ZoneInfo57.LocationName"
+msgstr "Подход к воротам Синих"
+
+msgid "ZoneInfo58.LocationName"
+msgstr "Ворота Синих"
+
+msgid "ZoneInfo59.LocationName"
+msgstr "Комната с Миниганом Синих"
+
+msgid "ZoneInfo6.LocationName"
+msgstr "Зал возрождения Красных"
+
+msgid "ZoneInfo60.LocationName"
+msgstr "Зал возрождения Синих"
+
+msgid "ZoneInfo61.LocationName"
+msgstr "Зал возрождения Синих"
+
+msgid "ZoneInfo62.LocationName"
+msgstr "Зал возрождения Синих"
+
+msgid "ZoneInfo63.LocationName"
+msgstr "Зал возрождения Синих"
+
+msgid "ZoneInfo64.LocationName"
+msgstr "Зал возрождения Синих"
+
+msgid "ZoneInfo65.LocationName"
+msgstr "Снайперский зал Синих"
+
+msgid "ZoneInfo66.LocationName"
+msgstr "Снайперский зал Синих"
+
+msgid "ZoneInfo67.LocationName"
+msgstr "Снайперский зал Синих"
+
+msgid "ZoneInfo68.LocationName"
+msgstr "Снайперское гнездо Синих"
+
+msgid "ZoneInfo69.LocationName"
+msgstr "Зал возрождения Синих"
+
+msgid "ZoneInfo70.LocationName"
+msgstr "Коридор с Ракетной установкой Синих"
+
+msgid "ZoneInfo71.LocationName"
+msgstr "Коридор с Ракетной установкой Синих"
+
+msgid "ZoneInfo72.LocationName"
+msgstr "Коридор с Ракетной установкой Синих"
+
+msgid "ZoneInfo73.LocationName"
+msgstr "Коридор с Ракетной установкой Красных"
+
+msgid "ZoneInfo74.LocationName"
+msgstr "Коридор с Ракетной установкой Красных"
+
+msgid "ZoneInfo75.LocationName"
+msgstr "Коридор с Ракетной установкой Красных"
+
+msgid "ZoneInfo76.LocationName"
+msgstr "Зал возрождения Красных"

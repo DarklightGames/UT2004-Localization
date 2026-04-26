@@ -1,0 +1,381 @@
+msgid ""
+msgstr ""
+"Language: it\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain\n"
+"Content-Transfer-Encoding: 8bit; charset=UTF-8\n"
+
+msgid "ACTION_ASOpenSentinel.ActionString"
+msgstr "Sentinella sveglia"
+
+msgid "ACTION_ASSetPlayerSpawnArea.ActionString"
+msgstr "Azione_zona rientro giocatore"
+
+msgid "ACTION_ASTeleportToSpawnArea.ActionString"
+msgstr "teletrasporto alla zona di rientro"
+
+msgid "ACTION_PlayExplosionSound.ActionString"
+msgstr "Riproduci suono dell'esplosione"
+
+msgid "ACTION_PlayerViewShake.ActionString"
+msgstr "Vibrazione schermo giocatore"
+
+msgid "ASGameInfo.ASPropsDisplayText[0]"
+msgstr "Coppia di turni"
+
+msgid "ASGameInfo.ASPropsDisplayText[1]"
+msgstr "Durata limite turni"
+
+msgid "ASGameInfo.ASPropsDisplayText[2]"
+msgstr "Azzera conto alla rovescia"
+
+msgid "ASGameInfo.ASPropsDisplayText[3]"
+msgstr "Tempi di rinforzo"
+
+msgid "ASGameInfo.ASPropsDisplayText[4]"
+msgstr "Tempo di allenamento"
+
+msgid "ASGameInfo.ASPropDescText[0]"
+msgstr "Numero di coppie di turni (attacco e difesa) in questo incontro."
+
+msgid "ASGameInfo.ASPropDescText[1]"
+msgstr "Specifica la durata di ogni turno."
+
+msgid "ASGameInfo.ASPropDescText[2]"
+msgstr "Specifica quanto tempo trascorre fra un turno e l'altro."
+
+msgid "ASGameInfo.ASPropDescText[3]"
+msgstr "Specifica l'intervallo di tempo per l'arrivo dei rinforzi."
+
+msgid "ASGameInfo.ASPropDescText[4]"
+msgstr "Specifica la durata in secondi del turno di allenamento online."
+
+msgid "ASGameInfo.ASHints<0>"
+msgstr "Una tappa indica la posizione di un obiettivo."
+
+msgid "ASGameInfo.ASHints<1>"
+msgstr "Presta attenzione agli avvisi acustici e visivi quando un obiettivo è in pericolo."
+
+msgid "ASGameInfo.ASHints<2>"
+msgstr "Quando è stata attivata una nuova zona di rientro, premi %SWITCHWEAPON 10% per teletrasportarti immediatamente laggiù."
+
+msgid "ASGameInfo.ASHints<3>"
+msgstr "Premi %BASEPATH 0% o %BASEPATH 1% per evidenziare l’obiettivo attuale e il percorso necessario, facendo scorrere l’elenco degli obiettivi."
+
+msgid "ASGameInfo.ASHints<4>"
+msgstr "Osserva il conto alla rovescia del rientro per scoprire quando arriveranno i rinforzi."
+
+msgid "ASGameInfo.ASHints<5>"
+msgstr "Alcune armi sono più efficaci di altre a distruggere le mine ragno nemiche."
+
+msgid "ASGameInfo.ASHints<6>"
+msgstr "Puoi essere ferito o ucciso dai veicoli che esplodono vicino a te."
+
+msgid "ASGameInfo.ASHints<7>"
+msgstr "Puoi riparare un veicolo amico con il fuoco secondario del fucile Link."
+
+msgid "ASGameInfo.ASHints<8>"
+msgstr "Se muori, le mine ragno e le granate che hai lanciato esplodono."
+
+msgid "ASGameInfo.ASHints<9>"
+msgstr "La luce verde alla sommità degli armadietti delle armi indica che contengono munizioni aggiuntive."
+
+msgid "ASGameInfo.ASHints<10>"
+msgstr "Tutte le torrette possono zoomare in avanti premendo %MOVEFORWARD% e zoomare all'indietro premendo %MOVEBACKWARD%."
+
+msgid "ASGameInfo.ASHints<11>"
+msgstr "Le torrette Link hanno le stesse proprietà del fucile Link."
+
+msgid "ASGameInfo.ASHints<12>"
+msgstr "Il cannone a ioni e il carro a ioni, quando caricano il loro colpo, illuminano il loro bersaglio con un fascio laser."
+
+msgid "ASGameInfo.ASHints<13>"
+msgstr "Puoi selezionare le torrette comandate a distanza premendo %NEXTWEAPON% e %PREVWEAPON%."
+
+msgid "ASGameInfo.ASHints<14>"
+msgstr "Usando un caccia spaziale, puoi selezionare i bersagli premendo %NEXTWEAPON% e %PREVWEAPON%."
+
+msgid "ASGameInfo.ASHints<15>"
+msgstr "Puoi procurarti diversi trofei distruggendo un veicolo o torretta chiave, raggiungendo un obiettivo o attaccando con successo."
+
+msgid "ASGameInfo.ASHints<16>"
+msgstr "Il giocatore che raggiunge un obiettivo vince un trofeo, ma i punti di ricompensa vengono suddivisi fra tutti coloro che hanno contribuito."
+
+msgid "ASGameInfo.ASHints<17>"
+msgstr "Premi %TOGGLEBEHINDVIEW% per selezionare la modalità in prima o in terza persona sui veicoli."
+
+msgid "ASGameInfo.GameName"
+msgstr "Assalto"
+
+msgid "ASGameInfo.Description"
+msgstr "In ogni turno, una squadra gioca come attaccante, mentre l'altra è in difesa, nell'intervallarsi di scenari famosi (o nefasti). Dopo una coppia di turno, la squadra più efficace in attacco vince un punto."
+
+msgid "ASGameReplicationInfo.ERW_PracticeRoundEndedStr"
+msgstr "Turno di allenamento finito. Pronto!"
+
+msgid "ASGameReplicationInfo.ERW_RedAttackedStr"
+msgstr "Squadra blu ha attaccato con successo!"
+
+msgid "ASGameReplicationInfo.ERW_BlueAttackedStr"
+msgstr "Squadra rossa ha attaccato con successo!"
+
+msgid "ASGameReplicationInfo.ERW_RedDefendedStr"
+msgstr "Difesa squadra rossa riuscita!"
+
+msgid "ASGameReplicationInfo.ERW_BlueDefendedStr"
+msgstr "Difesa squadra blu riuscita!"
+
+msgid "ASGameReplicationInfo.ERW_RedMoreObjectivesStr"
+msgstr "La squadra rossa ha avuto successo (altri obiettivi)."
+
+msgid "ASGameReplicationInfo.ERW_BlueMoreObjectivesStr"
+msgstr "La squadra blu ha avuto successo (altri obiettivi)."
+
+msgid "ASGameReplicationInfo.ERW_RedMoreProgressStr"
+msgstr "La squadra rossa ha avuto successo (vicina al completamento)."
+
+msgid "ASGameReplicationInfo.ERW_BlueMoreProgressStr"
+msgstr "La squadra blu ha avuto successo (vicina al completamento)."
+
+msgid "ASGameReplicationInfo.ERW_RedGotSameOBJFasterStr"
+msgstr "La squadra rossa ha avuto successo (per prima)."
+
+msgid "ASGameReplicationInfo.ERW_BlueGotSameOBJFasterStr"
+msgstr "La squadra blu ha avuto successo (per prima)."
+
+msgid "ASGameReplicationInfo.ERW_DrawStr"
+msgstr "Partita pareggiata"
+
+msgid "ASOBJ_EnergyCore_Delivery.ObjectiveName"
+msgstr "Consegna del nucleo energetico"
+
+msgid "ASOBJ_EnergyCore_Spawn.ObjectiveName"
+msgstr "Apparizione di nucleo energetico"
+
+msgid "ASOBJ_EnergyCore_Spawn.PlayerDroppedMessage"
+msgstr " ha lasciato a terra il nucleo energetico!"
+
+msgid "ASOBJ_EnergyCore_Spawn.DroppedMessage"
+msgstr "Nucleo energetico lasciato a terra!"
+
+msgid "ASOBJ_EnergyCore_Spawn.EnergyCorePickedUp"
+msgstr "Nucleo energetico raccolto!"
+
+msgid "ASOBJ_EnergyCore_Spawn.PlayerPickedUpEnergyCore"
+msgstr " ha raccolto il nucleo energetico!"
+
+msgid "ASOBJ_EnergyCore_Spawn.PlayerCoreReset"
+msgstr "Ripritino nucleo energetico!"
+
+msgid "ASTurret.VehiclePositionString"
+msgstr "presidia una torretta"
+
+msgid "ASTurret.VehicleNameString"
+msgstr "Torretta a energia"
+
+msgid "ASTurret_Minigun.VehiclePositionString"
+msgstr "Presidia una torretta minigun"
+
+msgid "ASTurret_Minigun.VehicleNameString"
+msgstr "Torretta minigun"
+
+msgid "ASVehicle_Sentinel.VehicleNameString"
+msgstr "Sentinella"
+
+msgid "ASVehicle_Sentinel_Ceiling.VehicleNameString"
+msgstr "Sentinella sul tetto"
+
+msgid "ASVehicle_Sentinel_Floor.VehicleNameString"
+msgstr "Sentinella sul pavimento"
+
+msgid "ASVehicle_SpaceFighter.Text_Speed"
+msgstr "Velocità:"
+
+msgid "Ammo_Dummy.ItemName"
+msgstr "Finto"
+
+msgid "DamTypeExploBarrel.DeathString"
+msgstr "%k elimina %o grazie all'esplosione di un barile."
+
+msgid "DamTypeExploBarrel.FemaleSuicide"
+msgstr "%o era troppo vicina al barile che ha fatto saltare."
+
+msgid "DamTypeExploBarrel.MaleSuicide"
+msgstr "%o era troppo vicino al barile che ha fatto saltare."
+
+msgid "DamTypeMinigunTurretBullet.DeathString"
+msgstr "%o finisce a pezzettini sotto i colpi della torretta minigun di %k."
+
+msgid "DamTypeMinigunTurretBullet.FemaleSuicide"
+msgstr "%o si falcia con il suo stesso minigun."
+
+msgid "DamTypeMinigunTurretBullet.MaleSuicide"
+msgstr "%o si falcia con il suo stesso minigun."
+
+msgid "DamTypeSentinelLaser.DeathString"
+msgstr "%o ha ricevuto una dose extra di laser da %k."
+
+msgid "DamTypeSentinelLaser.FemaleSuicide"
+msgstr "%o si frigge con il suo stesso laser."
+
+msgid "DamTypeSentinelLaser.MaleSuicide"
+msgstr "%o si frigge con il suo stesso laser."
+
+msgid "DestroyVehicleObjective.ObjectiveName"
+msgstr "Obiettivo distruggi il veicolo"
+
+msgid "DestroyVehicleObjective.ObjectiveDescription"
+msgstr "Distruggi l'obiettivo per neutralizzarlo."
+
+msgid "DestroyVehicleObjective.Objective_Info_Attacker"
+msgstr "Obiettivo distruggi il veicolo "
+
+msgid "DestroyVehicleObjective.Objective_Info_Defender"
+msgstr "Difendi il veicolo obiettivo"
+
+msgid "GameObject_EnergyCore.PlayerDroppedMessage"
+msgstr " ha lasciato a terra il nucleo energetico!"
+
+msgid "GameObject_EnergyCore.DroppedMessage"
+msgstr "Nucleo energetico lasciato a terra!"
+
+msgid "GameObject_EnergyCore.EnergyCorePickedUp"
+msgstr "Nucleo energetico raccolto!"
+
+msgid "GameObject_EnergyCore.PlayerPickedUpEnergyCore"
+msgstr " ha raccolto il nucleo energetico!"
+
+msgid "GameObject_EnergyCore.PlayerCoreReset"
+msgstr "Ripritino nucleo energetico!"
+
+msgid "HUD_Assault.IP_Bracket_Open"
+msgstr "["
+
+msgid "HUD_Assault.IP_Bracket_Close"
+msgstr "]"
+
+msgid "HUD_Assault.Cardinal_North"
+msgstr "N"
+
+msgid "HUD_Assault.Cardinal_East"
+msgstr "E"
+
+msgid "HUD_Assault.Cardinal_South"
+msgstr "S"
+
+msgid "HUD_Assault.Cardinal_West"
+msgstr "O"
+
+msgid "HUD_Assault.NoGameReplicationInfoString"
+msgstr "Ricezione stato del server..."
+
+msgid "HUD_Assault.MetersString"
+msgstr "m"
+
+msgid "HUD_Assault.TargetString"
+msgstr "Obiettivo:"
+
+msgid "HUD_Assault.NoTargetString"
+msgstr "Nessun bersaglio"
+
+msgid "HUD_Assault.PracticeRoundString"
+msgstr "Turno di allenamento"
+
+msgid "InfoPod.POD_Message"
+msgstr "-=modulo informazioni=-"
+
+msgid "Message_ASKillMessages.KillString[0]"
+msgstr "Mira superiore!"
+
+msgid "Message_ASKillMessages.KillString[1]"
+msgstr "Demolizione!"
+
+msgid "Message_ASKillMessages.KillString[2]"
+msgstr "Bloccando rientro veicolo! Avviso 5 sec."
+
+msgid "Message_ASKillMessages.KillString[3]"
+msgstr "Bloccando rientro veicolo! Avviso 4 sec."
+
+msgid "Message_ASKillMessages.KillString[4]"
+msgstr "Bloccando rientro veicolo! Avviso 3 sec."
+
+msgid "Message_ASKillMessages.KillString[5]"
+msgstr "Bloccando rientro veicolo! Avviso 2 sec."
+
+msgid "Message_ASKillMessages.KillString[6]"
+msgstr "Bloccando rientro veicolo! Avviso 1 sec."
+
+msgid "Message_ASKillMessages.KillString[7]"
+msgstr "Lasciando campo di battaglia!"
+
+msgid "Message_AssaultTeamRole.Message_PostLogin_Attacker"
+msgstr "Stai attaccando!"
+
+msgid "Message_AssaultTeamRole.Message_PostLogin_Defender"
+msgstr "Stai difendendo!"
+
+msgid "Message_Awards.Msg[0]"
+msgstr "Hai raggiunto l'obiettivo!"
+
+msgid "Message_Awards.Msg[1]"
+msgstr "Obiettivo completato!"
+
+msgid "ObjectiveProgressDisplay.HeaderText"
+msgstr "Obiettivi"
+
+msgid "ObjectiveProgressDisplay.OptionalObjectivePrefix"
+msgstr "*"
+
+msgid "ObjectiveProgressDisplay.ObjTimesString"
+msgstr "x"
+
+msgid "ObjectiveProgressDisplay.TextCutSuffix"
+msgstr "..."
+
+msgid "ObjectiveProgressDisplay.SpaceSeparator"
+msgstr " "
+
+msgid "ObjectiveProgressDisplay.PrimaryObjectivePrefix"
+msgstr "-"
+
+msgid "ScoreBoard_Assault.RemainingRoundTime"
+msgstr "Tempo residuo turno:"
+
+msgid "ScoreBoard_Assault.CurrentRound"
+msgstr "Turno:"
+
+msgid "ScoreBoard_Assault.RoundSeparator"
+msgstr "-"
+
+msgid "ScoreBoard_Assault.Defender"
+msgstr "(Difensore)"
+
+msgid "ScoreBoard_Assault.Attacker"
+msgstr "(Attaccante)"
+
+msgid "ScoreBoard_Assault.WaitForReinforcements"
+msgstr " Sei stato ucciso. Rinforzi in"
+
+msgid "ScoreBoard_Assault.WaitingToSpawnReinforcements"
+msgstr "In attesa di rinforzi..."
+
+msgid "ScoreBoard_Assault.AutoRespawn"
+msgstr "Rientro automatico fra..."
+
+msgid "ScoreBoard_Assault.YouWonRound"
+msgstr "Hai vinto il turno!"
+
+msgid "ScoreBoard_Assault.YouLostRound"
+msgstr "Hai vinto il turno!"
+
+msgid "ScoreBoard_Assault.PracticeRoundOver"
+msgstr "Turno di allenamento finito."
+
+msgid "Trigger_ASMessageTrigger.Message"
+msgstr "Il mio messaggio"
+
+msgid "Weapon_Sentinel.ItemName"
+msgstr "Arma sentinella"
+
+msgid "Weapon_Turret_Minigun.ItemName"
+msgstr "arma per torretta"

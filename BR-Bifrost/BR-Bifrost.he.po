@@ -1,0 +1,57 @@
+msgid ""
+msgstr ""
+"Language: he\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain\n"
+"Content-Transfer-Encoding: 8bit; charset=UTF-8\n"
+
+msgid "LevelInfo0.Title"
+msgstr "Bifrost Bases"
+
+msgid "LevelSummary.Title"
+msgstr "Bifrost Bases"
+
+msgid "ZoneInfo1.LocationName"
+msgstr "לוחכה ימדקה רדחה"
+
+msgid "ZoneInfo12.LocationName"
+msgstr "םודאה ימדקה רדחה"
+
+msgid "ZoneInfo13.LocationName"
+msgstr "ץוחב"
+
+msgid "ZoneInfo14.LocationName"
+msgstr "םודאה ןורדסמה"
+
+msgid "ZoneInfo15.LocationName"
+msgstr "םודאה הצצפה רדח"
+
+msgid "ZoneInfo16.LocationName"
+msgstr "לוחכה ןורדסמה"
+
+msgid "ZoneInfo17.LocationName"
+msgstr "לוחכה הצצפה רדח"
+
+msgid "ZoneInfo2.LocationName"
+msgstr "םודאה הצצפה רדח"
+
+msgid "ZoneInfo4.LocationName"
+msgstr "לוחכה ןורדסמה"
+
+msgid "ZoneInfo5.LocationName"
+msgstr "םודאה ןורדסמה"
+
+msgid "ZoneInfo6.LocationName"
+msgstr "לוחכה הצצפה רדח"
+
+msgid "ZoneInfo7.LocationName"
+msgstr "המודאה הסינכה"
+
+msgid "ZoneInfo9.LocationName"
+msgstr "הלוחכה הסינכה"
+
+msgid "xBombDelivery0.DestructionMessage"
+msgstr "!העיקבמ המודאה הצובקה"
+
+msgid "xBombDelivery1.DestructionMessage"
+msgstr "!העיקבמ הלוחכה הצובקה"

@@ -1,0 +1,30 @@
+msgid ""
+msgstr ""
+"Language: es\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain\n"
+"Content-Transfer-Encoding: 8bit; charset=UTF-8\n"
+
+msgid "LevelInfo0.Title"
+msgstr "Trillado"
+
+msgid "LevelSummary.Title"
+msgstr "Trillado"
+
+msgid "LevelSummary.Description"
+msgstr "No te descuides, estate alerta en esta instalación abandonada o acabarás tan frío como el acero que te rodea..."
+
+msgid "ZoneInfo0.LocationName"
+msgstr "Zona de Antiaéreo"
+
+msgid "ZoneInfo1.LocationName"
+msgstr "Zona de Daño Doble"
+
+msgid "ZoneInfo2.LocationName"
+msgstr "Sala de Escudo"
+
+msgid "ZoneInfo3.LocationName"
+msgstr "Sala de Arma Eléctrica"
+
+msgid "ZoneInfo4.LocationName"
+msgstr "Sala del Rifle de Choque"

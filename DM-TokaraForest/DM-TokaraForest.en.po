@@ -1,0 +1,24 @@
+msgid ""
+msgstr ""
+"Language: en\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain\n"
+"Content-Transfer-Encoding: 8bit; charset=UTF-8\n"
+
+msgid "LevelInfo0.Title"
+msgstr "Tokara Forest"
+
+msgid "LevelInfo23.Title"
+msgstr "Tokara Forest"
+
+msgid "LevelSummary.Title"
+msgstr "Tokara Forest"
+
+msgid "Volume0.LocationName"
+msgstr "Ground Level"
+
+msgid "Volume1.LocationName"
+msgstr "Crystal Plateau"
+
+msgid "ZoneInfo0.LocationName"
+msgstr "Forest"

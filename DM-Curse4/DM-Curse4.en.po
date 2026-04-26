@@ -1,0 +1,102 @@
+msgid ""
+msgstr ""
+"Language: en\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain\n"
+"Content-Transfer-Encoding: 8bit; charset=UTF-8\n"
+
+msgid "LevelInfo0.Title"
+msgstr "Curse4"
+
+msgid "LevelSummary.Title"
+msgstr "Curse4"
+
+msgid "LevelSummary.Description"
+msgstr "Feel the walls closing in on you? A little claustrophobia maybe? When the flak starts flying and the shock combos fill the air, as you find yourself backed into a corner by a relentless pursuer you'll come to learn the meaning of the word cursed."
+
+msgid "ZoneInfo0.LocationName"
+msgstr "U- Damage Room"
+
+msgid "ZoneInfo1.LocationName"
+msgstr "Basement Hallway"
+
+msgid "ZoneInfo10.LocationName"
+msgstr "Upper Atrium"
+
+msgid "ZoneInfo11.LocationName"
+msgstr "Flak Cannon Room"
+
+msgid "ZoneInfo13.LocationName"
+msgstr "Upper Atrium"
+
+msgid "ZoneInfo14.LocationName"
+msgstr "Upper Atrium"
+
+msgid "ZoneInfo15.LocationName"
+msgstr "Upper Atrium"
+
+msgid "ZoneInfo16.LocationName"
+msgstr "Minigun Room"
+
+msgid "ZoneInfo17.LocationName"
+msgstr "Minigun Room"
+
+msgid "ZoneInfo18.LocationName"
+msgstr "Upper Atrium"
+
+msgid "ZoneInfo19.LocationName"
+msgstr "Rocket Launcher Loft"
+
+msgid "ZoneInfo2.LocationName"
+msgstr "Basement Hallway"
+
+msgid "ZoneInfo20.LocationName"
+msgstr "Upper Atrium"
+
+msgid "ZoneInfo21.LocationName"
+msgstr "Flak Cannon Room"
+
+msgid "ZoneInfo22.LocationName"
+msgstr "Flak Cannon Room"
+
+msgid "ZoneInfo23.LocationName"
+msgstr "U- Damage Room"
+
+msgid "ZoneInfo24.LocationName"
+msgstr "U- Damage Room"
+
+msgid "ZoneInfo25.LocationName"
+msgstr "Sniper Rifle Hallway"
+
+msgid "ZoneInfo26.LocationName"
+msgstr "Sniper Rifle Hallway"
+
+msgid "ZoneInfo27.LocationName"
+msgstr "Sniper Rifle Hallway"
+
+msgid "ZoneInfo28.LocationName"
+msgstr "Sniper Rifle Hallway"
+
+msgid "ZoneInfo29.LocationName"
+msgstr "Double Damage Room"
+
+msgid "ZoneInfo3.LocationName"
+msgstr "Dragon Heads Area"
+
+msgid "ZoneInfo4.LocationName"
+msgstr "Sniper Rifle Hallway"
+
+msgid "ZoneInfo5.LocationName"
+msgstr "Side Hallway"
+
+msgid "ZoneInfo6.LocationName"
+msgstr "Sniper Rifle Hallway"
+
+msgid "ZoneInfo7.LocationName"
+msgstr "Flak Cannon Room"
+
+msgid "ZoneInfo8.LocationName"
+msgstr "Sniper Rifle Hallway"
+
+msgid "ZoneInfo9.LocationName"
+msgstr "Middle Room"

@@ -1,0 +1,42 @@
+msgid ""
+msgstr ""
+"Language: he\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain\n"
+"Content-Transfer-Encoding: 8bit; charset=UTF-8\n"
+
+msgid "LevelInfo0.Title"
+msgstr "Irondust"
+
+msgid "LevelSummary.Title"
+msgstr "Irondust"
+
+msgid "LevelSummary.Description"
+msgstr "!Ironman ,קבא לוכאל ןנוכתת ...חטב ,חטב ?הגוע תכיתח"
+
+msgid "ZoneInfo1.LocationName"
+msgstr "Super Shield-ה תילעמ"
+
+msgid "ZoneInfo10.LocationName"
+msgstr "תילאמשה תילעמה"
+
+msgid "ZoneInfo2.LocationName"
+msgstr "תינמיה תילעמה"
+
+msgid "ZoneInfo4.LocationName"
+msgstr "Minigun-ה תותשק"
+
+msgid "ZoneInfo5.LocationName"
+msgstr "Link Gun-ה רוזא"
+
+msgid "ZoneInfo6.LocationName"
+msgstr "Double Health-ה רוזא"
+
+msgid "ZoneInfo7.LocationName"
+msgstr "Shield-ה רוזא"
+
+msgid "ZoneInfo8.LocationName"
+msgstr "ילגעמה םלואה"
+
+msgid "ZoneInfo9.LocationName"
+msgstr "םינוילעה םירבעמה"

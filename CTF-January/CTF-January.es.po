@@ -1,0 +1,102 @@
+msgid ""
+msgstr ""
+"Language: es\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain\n"
+"Content-Transfer-Encoding: 8bit; charset=UTF-8\n"
+
+msgid "LevelInfo0.Title"
+msgstr "January"
+
+msgid "LevelSummary.Title"
+msgstr "January"
+
+msgid "LevelSummary.Description"
+msgstr "Despues de un fallido intento de renovación, la Corporación Liandri autorizó la restructuración y reparación de la instalación 32356. Casi 2 años después, las puertas se reabrieron. ¡Bienvenidos a la instalación 32356-a, cuyo nombre código es January!"
+
+msgid "ZoneInfo0.LocationName"
+msgstr "Corredor Entrada AZUL"
+
+msgid "ZoneInfo10.LocationName"
+msgstr "Salida Tubería AZUL"
+
+msgid "ZoneInfo11.LocationName"
+msgstr "Acceso a Bandera AZUL"
+
+msgid "ZoneInfo12.LocationName"
+msgstr "Corredor Entrada ROJA"
+
+msgid "ZoneInfo14.LocationName"
+msgstr "Escaleras Entrada ROJA"
+
+msgid "ZoneInfo15.LocationName"
+msgstr "Vestíbulo ROJO"
+
+msgid "ZoneInfo16.LocationName"
+msgstr "Base de Bandera AZUL"
+
+msgid "ZoneInfo17.LocationName"
+msgstr "Base Bandera Superior AZUL"
+
+msgid "ZoneInfo18.LocationName"
+msgstr "Plataforma ROJA"
+
+msgid "ZoneInfo19.LocationName"
+msgstr "Puertas Base ROJA (Izq.)"
+
+msgid "ZoneInfo2.LocationName"
+msgstr "Plataforma AZUL"
+
+msgid "ZoneInfo20.LocationName"
+msgstr "Corredor Acceso ROJO"
+
+msgid "ZoneInfo21.LocationName"
+msgstr "Salida Tubería ROJA"
+
+msgid "ZoneInfo22.LocationName"
+msgstr "Acceso a Bandera ROJA"
+
+msgid "ZoneInfo23.LocationName"
+msgstr "Búnker ROJO"
+
+msgid "ZoneInfo24.LocationName"
+msgstr "Base de Bandera ROJA"
+
+msgid "ZoneInfo25.LocationName"
+msgstr "Base Bandera Superior ROJA"
+
+msgid "ZoneInfo26.LocationName"
+msgstr "Cruce ROJO"
+
+msgid "ZoneInfo27.LocationName"
+msgstr "Corredor Entrada AZUL"
+
+msgid "ZoneInfo29.LocationName"
+msgstr "Base Bandera Superior ROJA"
+
+msgid "ZoneInfo3.LocationName"
+msgstr "Escaleras Entrada AZUL"
+
+msgid "ZoneInfo30.LocationName"
+msgstr "Corredor Entrada ROJA"
+
+msgid "ZoneInfo31.LocationName"
+msgstr "Centro"
+
+msgid "ZoneInfo4.LocationName"
+msgstr "Vestíbulo AZUL"
+
+msgid "ZoneInfo46.LocationName"
+msgstr "Búnker AZUL"
+
+msgid "ZoneInfo6.LocationName"
+msgstr "Cruce AZUL"
+
+msgid "ZoneInfo7.LocationName"
+msgstr "Puertas Base AZUL (Izq.)"
+
+msgid "ZoneInfo8.LocationName"
+msgstr "Corredor Acceso AZUL"
+
+msgid "ZoneInfo9.LocationName"
+msgstr "Base Bandera Superior AZUL"

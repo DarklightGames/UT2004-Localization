@@ -1,0 +1,42 @@
+msgid ""
+msgstr ""
+"Language: ru\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain\n"
+"Content-Transfer-Encoding: 8bit; charset=UTF-8\n"
+
+msgid "LevelInfo0.Title"
+msgstr "Aswan"
+
+msgid "LevelSummary.Title"
+msgstr "Aswan"
+
+msgid "LevelSummary.Description"
+msgstr "Глубоко в сердце Океана Дюн крошечный оазис цивилизации ждёт измученного путника. Любого, кто переступит порог Храма Асвана, встретят радушно, но никто не выйдет оттуда, не пройдя испытания. Анубансы сотни лет использовали их для проверки своих кандидатов. Успех сулит славу и почёт, поражение - лишь кости, обглоданные падальщиками. Ты действительно настолько изнываешь от жажды?"
+
+msgid "ZoneInfo0.LocationName"
+msgstr "Центр"
+
+msgid "ZoneInfo1.LocationName"
+msgstr "Задний зал Б"
+
+msgid "ZoneInfo2.LocationName"
+msgstr "Задний зал А"
+
+msgid "ZoneInfo3.LocationName"
+msgstr "Осколочная пушка A"
+
+msgid "ZoneInfo4.LocationName"
+msgstr "Ракетная установка A"
+
+msgid "ZoneInfo5.LocationName"
+msgstr "Осколочная пушка B"
+
+msgid "ZoneInfo6.LocationName"
+msgstr "Ракетная установка B"
+
+msgid "ZoneInfo7.LocationName"
+msgstr "Точка возрождения Синих"
+
+msgid "ZoneInfo8.LocationName"
+msgstr "Точка возрождения Красных"

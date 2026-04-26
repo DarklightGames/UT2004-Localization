@@ -1,0 +1,213 @@
+msgid ""
+msgstr ""
+"Language: he\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain\n"
+"Content-Transfer-Encoding: 8bit; charset=UTF-8\n"
+
+msgid "ASCriticalObjectiveVolume2.LocationName"
+msgstr "תיתחתה תבכרה תנחת תסינכ"
+
+msgid "ASCriticalObjectiveVolume3.LocationName"
+msgstr "תיתחת תבכר"
+
+msgid "ASCriticalObjectiveVolume4.LocationName"
+msgstr "היילעה תנחת"
+
+msgid "Action_DISPLAYMESSAGE0.Message"
+msgstr "...5"
+
+msgid "Action_DISPLAYMESSAGE1.Message"
+msgstr "...4"
+
+msgid "Action_DISPLAYMESSAGE2.Message"
+msgstr "...3"
+
+msgid "Action_DISPLAYMESSAGE3.Message"
+msgstr "...2"
+
+msgid "Action_DISPLAYMESSAGE4.Message"
+msgstr "...1"
+
+msgid "DestroyableObjective_SM0.ObjectiveName"
+msgstr "רעשה לוענמ"
+
+msgid "DestroyableObjective_SM0.DestructionMessage"
+msgstr "!דמשוה רעשה לוענמ"
+
+msgid "DestroyableObjective_SM0.ObjectiveDescription"
+msgstr "רעשה לוענמ תא דמשה"
+
+msgid "DestroyableObjective_SM0.Objective_Info_Attacker"
+msgstr "רעשה לוענמ תא דמשה"
+
+msgid "DestroyableObjective_SM0.Objective_Info_Defender"
+msgstr "רעשה לוענמ לע ןגה"
+
+msgid "DestroyableObjective_SM1.ObjectiveName"
+msgstr "הדקירבה"
+
+msgid "DestroyableObjective_SM1.DestructionMessage"
+msgstr "!הדמשוה הדקירבה"
+
+msgid "DestroyableObjective_SM1.ObjectiveDescription"
+msgstr "הדקירבה תא דמשה"
+
+msgid "DestroyableObjective_SM1.Objective_Info_Attacker"
+msgstr "הדקירבה תא דמשה"
+
+msgid "DestroyableObjective_SM1.Objective_Info_Defender"
+msgstr "הדקירבה לע ןגה"
+
+msgid "DestroyableObjective_SM2.ObjectiveName"
+msgstr "רעשה לוענמ"
+
+msgid "DestroyableObjective_SM2.DestructionMessage"
+msgstr "!דמשוה רעשה לוענמ"
+
+msgid "DestroyableObjective_SM2.ObjectiveDescription"
+msgstr "רעשה לוענמ תא דמשה"
+
+msgid "DestroyableObjective_SM2.Objective_Info_Attacker"
+msgstr "רעשה לוענמ תא דמשה"
+
+msgid "DestroyableObjective_SM2.Objective_Info_Defender"
+msgstr "רעשה לוענמ לע ןגה"
+
+msgid "HoldObjective0.ObjectiveName"
+msgstr "2# ץפנ ןעטמ"
+
+msgid "HoldObjective0.DestructionMessage"
+msgstr "!םמוקמב וחנוה ץפנה ירמוח"
+
+msgid "HoldObjective0.ObjectiveDescription"
+msgstr "ץפנ ןעטמ חנה"
+
+msgid "HoldObjective0.Objective_Info_Attacker"
+msgstr "דוקיפה זכרמ תא דמשה"
+
+msgid "HoldObjective0.Objective_Info_Defender"
+msgstr "דוקיפה זכרמ לע ןגה"
+
+msgid "HoldObjective1.ObjectiveName"
+msgstr "ימדקה בצומה"
+
+msgid "HoldObjective1.DestructionMessage"
+msgstr "!שבכנ ימדקה בצומה"
+
+msgid "HoldObjective1.ObjectiveDescription"
+msgstr "ימדקה בצומה תא שובכ"
+
+msgid "HoldObjective1.Objective_Info_Attacker"
+msgstr "ימדקה בצומה תא חטבא"
+
+msgid "HoldObjective1.Objective_Info_Defender"
+msgstr "ימדקה בצומה לע ןגה"
+
+msgid "HoldObjective2.ObjectiveName"
+msgstr "1# ץפנ ןעטמ"
+
+msgid "HoldObjective2.DestructionMessage"
+msgstr "!םמוקמב וחנוה ץפנה ירמוח"
+
+msgid "HoldObjective2.ObjectiveDescription"
+msgstr "ץפנ ןעטמ חנה"
+
+msgid "HoldObjective2.Objective_Info_Attacker"
+msgstr "דוקיפה זכרמ תא דמשה"
+
+msgid "HoldObjective2.Objective_Info_Defender"
+msgstr "דוקיפה זכרמ לע ןגה"
+
+msgid "LevelInfo0.Title"
+msgstr "הלפנש ריעה"
+
+msgid "LevelSummary.Title"
+msgstr "הלפנש ריעה"
+
+msgid "LevelSummary.Description"
+msgstr ".NEG-ה תוחוכ ידיב םידרומה לש דוקיפה זכרמ תדמשה תא רזחשמ הז שיחרת .תוסורהה םירעב םיסיסב ומיקהש םילודגה םידיגאתה דצמ יאשח ןומימל וכז םיתעלש ,תובר םידרומ תוצובקב הלקתנ איה ,הלא םירוזא לע התוכמס תא תופכל התסינ השדחה ץראה רודכ תלשממ רשאכ .תוברח ץראה רודכ ירעמ תובר ורתונ /Skaarj-הםדאה תמחלמ רחאל"
+
+msgid "SceneSubtitles1.SubTitles<0>"
+msgstr ",הלא םירוזא לע התוכמס תא תופכל התסינ השדחה ץראה רודכ תלשממ רשאכ .תוברח ץראה רודכ ירעמ תובר ורתונ /Skaarj-הםדאה תמחלמ רחאל"
+
+msgid "SceneSubtitles1.SubTitles<1>"
+msgstr ".תוסורהה םירעב םיסיסב ומיקהש ,םילודגה םידיגאתה דצמ יאשח ןומימל וכז םיתעלש ,תובר םידרומ תוצובקב הלקתנ איה"
+
+msgid "SceneSubtitles1.SubTitles<2>"
+msgstr ".NEG-ה תוחוכ ידיב םידרומה לש דוקיפה זכרמ תדמשה תא רזחשמ הז שיחרת"
+
+msgid "SceneSubtitles1.SubTitles<3>"
+msgstr ".הדבכ מ״נ הנגה תמייק רקנובה ביבסש םושמ ,דוקיפה זכרממ תקחורמ םיפקותה לש הרדחהה תדוקנ ,ירוטסיהה ברקל םאתהב"
+
+msgid "SceneSubtitles1.SubTitles<4>"
+msgstr ".אבה דעיה לא םדקתהל ידכ הדקירבה תא דימשהל םהילע .ואצמיש תודגנתה לכ תוקנלו לגרב תובוחרב םכרד תא הליחת תושעל םיפקותה לע"
+
+msgid "SceneSubtitles1.SubTitles<5>"
+msgstr ".ךישמהל םהל רוזעיש רתוי דבכ דויצ לש חולשמ תחנוי ,יקנ רוזאה רשאכ .ימדקה בצומה לע טלתשהל םהילע ןכמ רחאל"
+
+msgid "SceneSubtitles1.SubTitles<6>"
+msgstr ".דוקיפה זכרמל עיגהל ידכ רקנובה לא רודחלו םהלש תונגהה תא ףוקעל ךילע היהי .הזה קזוחמה רקנובה ךותב קומע םירתתסמ םיניגמה"
+
+msgid "SceneSubtitles1.SubTitles<7>"
+msgstr ".תודגנתהה תא טטומל רומא הז .סיסבה לכ תא דימשהל ידכ ץפנ ירמוח חנהו יעקרק-תתה דוקיפה זכרמ לא עגה"
+
+msgid "Trigger_ASMessageTrigger0.Message"
+msgstr "!ץרפנ רקנובה"
+
+msgid "Trigger_ASMessageTrigger2.Message"
+msgstr "!דמשוה דוקיפה זכרמ"
+
+msgid "Trigger_ASMessageTrigger3.Message"
+msgstr "!!!וחנוה ץפנה ירמוח"
+
+msgid "Volume0.LocationName"
+msgstr "ימדקה בצומה"
+
+msgid "Volume1.LocationName"
+msgstr "םיפקותה לש התיחנה רוזא"
+
+msgid "Volume10.LocationName"
+msgstr "תוגרדמה"
+
+msgid "Volume11.LocationName"
+msgstr "תיתחתה תבכרה תנחת יבול"
+
+msgid "Volume12.LocationName"
+msgstr "הנחתה גג"
+
+msgid "Volume13.LocationName"
+msgstr "רורוואה יריפ"
+
+msgid "Volume14.LocationName"
+msgstr "תיתחת תבכר"
+
+msgid "Volume15.LocationName"
+msgstr "תיתחתה תבכרה יספ"
+
+msgid "Volume2.LocationName"
+msgstr "םידרומה לש תיפצתה תדמע"
+
+msgid "Volume3.LocationName"
+msgstr "Caudle תורדש"
+
+msgid "Volume4.LocationName"
+msgstr "םיפקותה לש התיחנה רוזא"
+
+msgid "Volume5.LocationName"
+msgstr "היילעה תנחת"
+
+msgid "Volume6.LocationName"
+msgstr "לספה רבעמ"
+
+msgid "Volume7.LocationName"
+msgstr "לספה רבעמ"
+
+msgid "Volume8.LocationName"
+msgstr "ימורה ליבשה"
+
+msgid "Volume9.LocationName"
+msgstr "תיתחתה תבכרה יסיטרכ ןכוד"
+
+msgid "ZoneInfo0.LocationName"
+msgstr "הברחה ריעה"

@@ -1,0 +1,57 @@
+msgid ""
+msgstr ""
+"Language: ru\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain\n"
+"Content-Transfer-Encoding: 8bit; charset=UTF-8\n"
+
+msgid "LevelInfo0.Title"
+msgstr "Bifrost Bases"
+
+msgid "LevelSummary.Title"
+msgstr "Bifrost Bases"
+
+msgid "ZoneInfo1.LocationName"
+msgstr "Фойе СИНИХ"
+
+msgid "ZoneInfo12.LocationName"
+msgstr "Фойе КРАСНЫХ"
+
+msgid "ZoneInfo13.LocationName"
+msgstr "Снаружи"
+
+msgid "ZoneInfo14.LocationName"
+msgstr "Коридор КРАСНЫХ"
+
+msgid "ZoneInfo15.LocationName"
+msgstr "Ворота КРАСНЫХ"
+
+msgid "ZoneInfo16.LocationName"
+msgstr "Коридор СИНИХ"
+
+msgid "ZoneInfo17.LocationName"
+msgstr "Ворота СИНИХ"
+
+msgid "ZoneInfo2.LocationName"
+msgstr "Ворота КРАСНЫХ"
+
+msgid "ZoneInfo4.LocationName"
+msgstr "Коридор СИНИХ"
+
+msgid "ZoneInfo5.LocationName"
+msgstr "Коридор КРАСНЫХ"
+
+msgid "ZoneInfo6.LocationName"
+msgstr "Ворота СИНИХ"
+
+msgid "ZoneInfo7.LocationName"
+msgstr "Проход КРАСНЫХ"
+
+msgid "ZoneInfo9.LocationName"
+msgstr "Проход СИНИХ"
+
+msgid "xBombDelivery0.DestructionMessage"
+msgstr "Красная команда зарабатывает очки!"
+
+msgid "xBombDelivery1.DestructionMessage"
+msgstr "Синяя команда зарабатывает очки!"

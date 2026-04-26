@@ -1,0 +1,102 @@
+msgid ""
+msgstr ""
+"Language: ru\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain\n"
+"Content-Transfer-Encoding: 8bit; charset=UTF-8\n"
+
+msgid "LevelInfo0.Title"
+msgstr "January"
+
+msgid "LevelSummary.Title"
+msgstr "January"
+
+msgid "LevelSummary.Description"
+msgstr "После неудачной попытки реконструкции корпорация Liandri санкционировала реструктуризацию и ремонт объекта 32356. Спустя почти 2 года ворота открыты. Добро пожаловать на объект 32356-a, кодовое имя 'Январь'!"
+
+msgid "ZoneInfo0.LocationName"
+msgstr "Вестибюль СИНИХ"
+
+msgid "ZoneInfo10.LocationName"
+msgstr "Выход из трубы СИНИХ"
+
+msgid "ZoneInfo11.LocationName"
+msgstr "Проход к флагу СИНИХ"
+
+msgid "ZoneInfo12.LocationName"
+msgstr "Вестибюль КРАСНЫХ"
+
+msgid "ZoneInfo14.LocationName"
+msgstr "Входная лестница КРАСНЫХ"
+
+msgid "ZoneInfo15.LocationName"
+msgstr "Фойе КРАСНЫХ"
+
+msgid "ZoneInfo16.LocationName"
+msgstr "База Синего флага"
+
+msgid "ZoneInfo17.LocationName"
+msgstr "Верхняя база флага СИНИХ"
+
+msgid "ZoneInfo18.LocationName"
+msgstr "Платформа КРАСНЫХ"
+
+msgid "ZoneInfo19.LocationName"
+msgstr "Красные двери (справа)"
+
+msgid "ZoneInfo2.LocationName"
+msgstr "Платформа СИНИХ"
+
+msgid "ZoneInfo20.LocationName"
+msgstr "Проход на базу КРАСНЫХ"
+
+msgid "ZoneInfo21.LocationName"
+msgstr "Выход из трубы КРАСНЫХ"
+
+msgid "ZoneInfo22.LocationName"
+msgstr "Проход к флагу КРАСНЫХ"
+
+msgid "ZoneInfo23.LocationName"
+msgstr "Бункер КРАСНЫХ"
+
+msgid "ZoneInfo24.LocationName"
+msgstr "База Красного флага"
+
+msgid "ZoneInfo25.LocationName"
+msgstr "Верхняя база флага КРАСНЫХ"
+
+msgid "ZoneInfo26.LocationName"
+msgstr "Перекресток КРАСНЫХ"
+
+msgid "ZoneInfo27.LocationName"
+msgstr "Вестибюль СИНИХ"
+
+msgid "ZoneInfo29.LocationName"
+msgstr "Верхняя база флага КРАСНЫХ"
+
+msgid "ZoneInfo3.LocationName"
+msgstr "Входная лестница СИНИХ"
+
+msgid "ZoneInfo30.LocationName"
+msgstr "Вестибюль КРАСНЫХ"
+
+msgid "ZoneInfo31.LocationName"
+msgstr "Центр"
+
+msgid "ZoneInfo4.LocationName"
+msgstr "Фойе СИНИХ"
+
+msgid "ZoneInfo46.LocationName"
+msgstr "Бункер СИНИХ"
+
+msgid "ZoneInfo6.LocationName"
+msgstr "Перекресток СИНИХ"
+
+msgid "ZoneInfo7.LocationName"
+msgstr "Синие двери (Слева)"
+
+msgid "ZoneInfo8.LocationName"
+msgstr "Проход на базу СИНИХ"
+
+msgid "ZoneInfo9.LocationName"
+msgstr "Верхняя база флага СИНИХ"

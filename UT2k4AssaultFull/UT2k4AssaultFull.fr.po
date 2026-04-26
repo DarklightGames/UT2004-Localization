@@ -1,0 +1,93 @@
+msgid ""
+msgstr ""
+"Language: fr\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain\n"
+"Content-Transfer-Encoding: 8bit; charset=UTF-8\n"
+
+msgid "ASTurret_IonCannon.VehiclePositionString"
+msgstr "contrôle un canon ionique"
+
+msgid "ASTurret_IonCannon.VehicleNameString"
+msgstr "Canon ionique"
+
+msgid "ASTurret_LinkTurret.VehiclePositionString"
+msgstr "contrôle une tourelle link"
+
+msgid "ASTurret_LinkTurret.VehicleNameString"
+msgstr "Tourelle Link"
+
+msgid "ASVehicle_SpaceFighter_Human.VehiclePositionString"
+msgstr "dans un chasseur spatial"
+
+msgid "ASVehicle_SpaceFighter_Human.VehicleNameString"
+msgstr "Chasseur spatial humain"
+
+msgid "ASVehicle_SpaceFighter_Skaarj.VehicleNameString"
+msgstr "Chasseur spatial skaarj"
+
+msgid "DamTypeBallTurretPlasma.DeathString"
+msgstr "%o a reçu de %k une dose de plasma supplémentaire."
+
+msgid "DamTypeBallTurretPlasma.FemaleSuicide"
+msgstr "%o s'est grillée avec son propre tir de plasma."
+
+msgid "DamTypeBallTurretPlasma.MaleSuicide"
+msgstr "%o s'est grillé avec son propre tir de plasma."
+
+msgid "DamTypeIonCannonBlast.DeathString"
+msgstr "%o a été OBLITERE(E)"
+
+msgid "DamTypeIonCannonBlast.FemaleSuicide"
+msgstr "%o a été OBLITEREE"
+
+msgid "DamTypeIonCannonBlast.MaleSuicide"
+msgstr "%o a été OBLITERE"
+
+msgid "DamTypeLinkTurretBeam.DeathString"
+msgstr "%o empalé(e) par le pieu vert de %k."
+
+msgid "DamTypeLinkTurretBeam.FemaleSuicide"
+msgstr "%o s'est empalée."
+
+msgid "DamTypeLinkTurretBeam.MaleSuicide"
+msgstr "%o s'est empalé."
+
+msgid "DamTypeLinkTurretPlasma.DeathString"
+msgstr "%o a reçu de %k une dose de plasma supplémentaire."
+
+msgid "DamTypeLinkTurretPlasma.FemaleSuicide"
+msgstr "%o s'est grillée avec son propre tir de plasma."
+
+msgid "DamTypeLinkTurretPlasma.MaleSuicide"
+msgstr "%o s'est grillé avec son propre tir de plasma."
+
+msgid "DamTypeSpaceFighterLaser.DeathString"
+msgstr "%o a reçu de %k une dose de laser supplémentaire."
+
+msgid "DamTypeSpaceFighterLaser.FemaleSuicide"
+msgstr "%o s'est grillée avec son propre tir laser."
+
+msgid "DamTypeSpaceFighterLaser.MaleSuicide"
+msgstr "%o s'est grillé avec son propre tir laser."
+
+msgid "DamTypeSpaceFighterMissile.DeathString"
+msgstr "%o n'a pas pu éviter le missile de %k."
+
+msgid "DamTypeSpaceFighterMissile.FemaleSuicide"
+msgstr "%o s'est explosée hors de l'espace."
+
+msgid "DamTypeSpaceFighterMissile.MaleSuicide"
+msgstr "%o s'est explosé hors de l'espace."
+
+msgid "Weapon_LinkTurret.ItemName"
+msgstr "Arme de tourelle"
+
+msgid "Weapon_SpaceFighter.ItemName"
+msgstr "Arme de chasseur spatial"
+
+msgid "Weapon_Turret.ItemName"
+msgstr "Arme de tourelle"
+
+msgid "Weapon_Turret_IonCannon.ItemName"
+msgstr "Arme de tourelle de canon ionique"

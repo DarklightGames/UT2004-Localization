@@ -1,0 +1,45 @@
+msgid ""
+msgstr ""
+"Language: es\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain\n"
+"Content-Transfer-Encoding: 8bit; charset=UTF-8\n"
+
+msgid "LevelInfo0.Title"
+msgstr "Leviatán"
+
+msgid "LevelSummary.Title"
+msgstr "Leviatán"
+
+msgid "ZoneInfo0.LocationName"
+msgstr "Pasadizo Superior Noreste"
+
+msgid "ZoneInfo1.LocationName"
+msgstr "Sala Principal"
+
+msgid "ZoneInfo10.LocationName"
+msgstr "Pasadizo Noreste"
+
+msgid "ZoneInfo2.LocationName"
+msgstr "Pasadizo Superior Noroeste"
+
+msgid "ZoneInfo3.LocationName"
+msgstr "Pasadizo Noroeste"
+
+msgid "ZoneInfo4.LocationName"
+msgstr "Cámara Oeste"
+
+msgid "ZoneInfo5.LocationName"
+msgstr "Pasadizo Suroeste"
+
+msgid "ZoneInfo6.LocationName"
+msgstr "Pasadizo Superior Suroeste"
+
+msgid "ZoneInfo7.LocationName"
+msgstr "Pasadizo Superior Sureste"
+
+msgid "ZoneInfo8.LocationName"
+msgstr "Pasadizo Sureste"
+
+msgid "ZoneInfo9.LocationName"
+msgstr "Cámara Este"

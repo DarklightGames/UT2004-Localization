@@ -1,0 +1,93 @@
+msgid ""
+msgstr ""
+"Language: he\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain\n"
+"Content-Transfer-Encoding: 8bit; charset=UTF-8\n"
+
+msgid "ASTurret_IonCannon.VehiclePositionString"
+msgstr "Ion חתות שייאמ"
+
+msgid "ASTurret_IonCannon.VehicleNameString"
+msgstr "Ion חתות"
+
+msgid "ASTurret_LinkTurret.VehiclePositionString"
+msgstr "Link חירצ שייאמ"
+
+msgid "ASTurret_LinkTurret.VehicleNameString"
+msgstr "Link חירצ"
+
+msgid "ASVehicle_SpaceFighter_Human.VehiclePositionString"
+msgstr "ללח סוטמב"
+
+msgid "ASVehicle_SpaceFighter_Human.VehicleNameString"
+msgstr "ישונאה ללחה סוטמ"
+
+msgid "ASVehicle_SpaceFighter_Skaarj.VehicleNameString"
+msgstr "Skaarj לש ללחה סוטמ"
+
+msgid "DamTypeBallTurretPlasma.DeathString"
+msgstr ".%k לש המזלפהמ תפסונ הנמ לביק %o"
+
+msgid "DamTypeBallTurretPlasma.FemaleSuicide"
+msgstr ".הלש המזלפה ץוציפב המצע תא הנגיט %o"
+
+msgid "DamTypeBallTurretPlasma.MaleSuicide"
+msgstr ".ולש המזלפה ץוציפב ומצע תא ןגיט %o"
+
+msgid "DamTypeIonCannonBlast.DeathString"
+msgstr "%k ידיב ןיטולחל דמשוה %o"
+
+msgid "DamTypeIonCannonBlast.FemaleSuicide"
+msgstr "ןיטולחל הדמשוה %o"
+
+msgid "DamTypeIonCannonBlast.MaleSuicide"
+msgstr "ןיטולחל דמשוה %o"
+
+msgid "DamTypeLinkTurretBeam.DeathString"
+msgstr ".%k לש הקוריה ןרקה ידיב סרפנ %o"
+
+msgid "DamTypeLinkTurretBeam.FemaleSuicide"
+msgstr ".המצע תא הרריח %o"
+
+msgid "DamTypeLinkTurretBeam.MaleSuicide"
+msgstr ".ומצע תא רריח %o"
+
+msgid "DamTypeLinkTurretPlasma.DeathString"
+msgstr ".%k לש המזלפהמ תפסונ הנמ לביק %o"
+
+msgid "DamTypeLinkTurretPlasma.FemaleSuicide"
+msgstr ".הלש המזלפה ץוציפב המצע תא הנגיט %o"
+
+msgid "DamTypeLinkTurretPlasma.MaleSuicide"
+msgstr ".ולש המזלפה ץוציפב ומצע תא ןגיט %o"
+
+msgid "DamTypeSpaceFighterLaser.DeathString"
+msgstr ".%k לש םירזיילהמ תפסונ הנמ לביק %o"
+
+msgid "DamTypeSpaceFighterLaser.FemaleSuicide"
+msgstr ".הלש רזיילה ץוציפב המצע תא הנגיט %o"
+
+msgid "DamTypeSpaceFighterLaser.MaleSuicide"
+msgstr ".ולש רזיילה ץוציפב ומצע תא ןגיט %o"
+
+msgid "DamTypeSpaceFighterMissile.DeathString"
+msgstr ".%k לש ליטהמ ענמיהל חילצה אל %o"
+
+msgid "DamTypeSpaceFighterMissile.FemaleSuicide"
+msgstr ".ללחל ץוחמ לא המצע תא הצצופ %o"
+
+msgid "DamTypeSpaceFighterMissile.MaleSuicide"
+msgstr ".ללחל ץוחמ לא ומצע תא ץצופ %o"
+
+msgid "Weapon_LinkTurret.ItemName"
+msgstr "חירצ קשנ"
+
+msgid "Weapon_SpaceFighter.ItemName"
+msgstr "ללח סוטמ קשנ"
+
+msgid "Weapon_Turret.ItemName"
+msgstr "חירצ קשנ"
+
+msgid "Weapon_Turret_IonCannon.ItemName"
+msgstr "Ion Cannon חירצ קשנ"

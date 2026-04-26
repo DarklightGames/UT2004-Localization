@@ -1,0 +1,27 @@
+msgid ""
+msgstr ""
+"Language: en\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain\n"
+"Content-Transfer-Encoding: 8bit; charset=UTF-8\n"
+
+msgid "LevelInfo0.Title"
+msgstr "The Junkyard"
+
+msgid "LevelInfo0.LevelEnterText"
+msgstr "Welcome to the Planet of Junk"
+
+msgid "LevelSummary.Title"
+msgstr "The Junkyard"
+
+msgid "LevelSummary.Description"
+msgstr "Down through eons, the refuse of civilizations has come to rest here.   You and your friends shall only add to the pile."
+
+msgid "LevelSummary.LevelEnterText"
+msgstr "Welcome to the Planet of Junk"
+
+msgid "ZoneInfo0.LocationName"
+msgstr "Lost in the Junk"
+
+msgid "ZoneInfo1.LocationName"
+msgstr "Lost in the Junk"

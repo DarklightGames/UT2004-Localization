@@ -1,0 +1,27 @@
+msgid ""
+msgstr ""
+"Language: ru\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain\n"
+"Content-Transfer-Encoding: 8bit; charset=UTF-8\n"
+
+msgid "LevelInfo0.Title"
+msgstr "The Junkyard"
+
+msgid "LevelInfo0.LevelEnterText"
+msgstr "Добро пожаловать на планету мусора"
+
+msgid "LevelSummary.Title"
+msgstr "The Junkyard"
+
+msgid "LevelSummary.Description"
+msgstr "С течением эонов здесь скапливались отходы цивилизаций. Вы и ваши друзья станете лишь очередным дополнением к этой груде."
+
+msgid "LevelSummary.LevelEnterText"
+msgstr "Добро пожаловать на планету мусора"
+
+msgid "ZoneInfo0.LocationName"
+msgstr "Утонул в мусоре"
+
+msgid "ZoneInfo1.LocationName"
+msgstr "Утонул в мусоре"

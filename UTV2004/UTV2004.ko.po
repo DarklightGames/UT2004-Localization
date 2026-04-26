@@ -1,0 +1,84 @@
+msgid ""
+msgstr ""
+"Language: ko\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain\n"
+"Content-Transfer-Encoding: 8bit; charset=UTF-8\n"
+
+msgid "Public.Object.Name"
+msgstr "UTV2004.UTVCommandlet"
+
+msgid "Public.Object.Class"
+msgstr "Class"
+
+msgid "Public.Object.MetaClass"
+msgstr "Core.Commandlet"
+
+msgid "UTVCommandlet.HelpCmd"
+msgstr "utv"
+
+msgid "UTVCommandlet.HelpOneLiner"
+msgstr "Starts an UTV2004 Server"
+
+msgid "UTVCommandlet.HelpUsage"
+msgstr "utv [serveraddress=<addr>] [serverport=<port>] [listenport=<port>] [primarypassword=<pass>] [vippassword=<pass>] [normalpassword=<pass>] [joinpassword=<pass>] [delay=<seconds>] [maxclients=<num>] [seeall=<1/0>]"
+
+msgid "UTVCommandlet.HelpParm[0]"
+msgstr "¼­¹ö ÁÖ¼Ò"
+
+msgid "UTVCommandlet.HelpDesc[0]"
+msgstr "ÇÁ·Ï½Ã°¡ ¿¬°áµÇ¾î¾ß ÇÏ´Â IP ÁÖ¼Ò"
+
+msgid "UTVCommandlet.HelpParm[1]"
+msgstr "¼­¹öÆ÷Æ®"
+
+msgid "UTVCommandlet.HelpDesc[1]"
+msgstr "ÇÁ·Ï½Ã°¡ ¿¬°áµÇ¾î¾ß ÇÏ´Â ¼­¹öÀÇ Æ÷Æ®"
+
+msgid "UTVCommandlet.HelpParm[2]"
+msgstr "Àü¼ÛÆ÷Æ®"
+
+msgid "UTVCommandlet.HelpDesc[2]"
+msgstr "Å¬¶óÀÌÀÌ¾ðÆ®¸¦ Àü¼ÛÇÏ´Â ÇÁ·Ï½ÃÀÇ Æ÷Æ®"
+
+msgid "UTVCommandlet.HelpParm[3]"
+msgstr "¿ì¼±ÆÐ½º¿öµå"
+
+msgid "UTVCommandlet.HelpDesc[3]"
+msgstr "1Â÷Àû Å¬¶óÀÌ¾ðÆ®°¡ µÇ±â À§ÇÑ ÆÐ½º¿öµå"
+
+msgid "UTVCommandlet.HelpParm[4]"
+msgstr "vip ÆÐ½º¿öµå"
+
+msgid "UTVCommandlet.HelpDesc[4]"
+msgstr "ÃÖ´ë Å¬¶óÀÌ¾ðÆ®¸¦ ÃÊ°úÇÒ ¼ö ÀÖ´Â ÆÐ½º¿öµå"
+
+msgid "UTVCommandlet.HelpParm[5]"
+msgstr "ÀÏ¹Ý ÆÐ½º¿öµå"
+
+msgid "UTVCommandlet.HelpDesc[5]"
+msgstr "Å¬¶óÀÌ¾ðÆ®°¡ ÇÁ·Ï½Ã¿¡ Á¢¼ÓÇÏ´Â ÆÐ½º¿öµå"
+
+msgid "UTVCommandlet.HelpParm[6]"
+msgstr "Âü°¡ ÆÐ½º¿öµå"
+
+msgid "UTVCommandlet.HelpDesc[6]"
+msgstr "ÇÁ·Ï½º°¡ °ÔÀÓ¿¡ Á¢¼ÓÇÒ ¶§ ¾²ÀÌ´Â ÆÐ½º¿öµå"
+
+msgid "UTVCommandlet.HelpParm[7]"
+msgstr "µô·¹ÀÌ"
+
+msgid "UTVCommandlet.HelpDesc[7]"
+msgstr "¼­¹ö¿¡¼­ Á¤º¸¸¦ °¡Áö°í ¿À´Â µ¿¾È °É¸®´Â ½Ã°£"
+
+msgid "UTVCommandlet.HelpParm[8]"
+msgstr "ÃÖ´ë Å¬¶óÀÌ¾ðÆ®"
+
+msgid "UTVCommandlet.HelpDesc[8]"
+msgstr "ÀÌ ÇÁ·Ï½Ã¿¡ Á¢¼ÓÇÒ ¼ö ÀÖ´Â ÃÖ´ë Å¬¶óÀÌ¾ðÆ® ¼ö"
+
+msgid "UTVCommandlet.HelpParm[9]"
+msgstr "¸ðµÎº¸±â/SEE ALL"
+
+msgid "UTVCommandlet.HelpDesc[9]"
+msgstr "ÇÁ·Ï½Ã°¡ ¸ðµÎº¸±â ¸ðµå¸¦ »ç¿ëÇÏ´Â°¡¸¦ °áÁ¤ÇÑ´Ù"

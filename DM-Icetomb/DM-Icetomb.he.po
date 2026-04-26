@@ -1,0 +1,66 @@
+msgid ""
+msgstr ""
+"Language: he\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain\n"
+"Content-Transfer-Encoding: 8bit; charset=UTF-8\n"
+
+msgid "LevelInfo0.Title"
+msgstr "Ice Tomb"
+
+msgid "LevelSummary.Title"
+msgstr "Ice Tomb"
+
+msgid "LevelSummary.Description"
+msgstr ".דואמ תממדמו דואמ האופק תויהל תדמוע תאזה הפופצה הריזה יכ ,םילותלתחה תא אבחהו תופפכה תא ןכה"
+
+msgid "ZoneInfo0.LocationName"
+msgstr "Bio-Rifle-ה תרעמ"
+
+msgid "ZoneInfo1.LocationName"
+msgstr "הפמרה"
+
+msgid "ZoneInfo10.LocationName"
+msgstr "םילפמה תעברא"
+
+msgid "ZoneInfo11.LocationName"
+msgstr "םילפמה תעברא"
+
+msgid "ZoneInfo12.LocationName"
+msgstr "Bio-Rifle-ה תרעמ"
+
+msgid "ZoneInfo14.LocationName"
+msgstr "חרקה רבק"
+
+msgid "ZoneInfo15.LocationName"
+msgstr "חרקה רבק"
+
+msgid "ZoneInfo16.LocationName"
+msgstr "Lightning Gun-ה רוזא"
+
+msgid "ZoneInfo17.LocationName"
+msgstr "Lightning Gun-ה רוזא"
+
+msgid "ZoneInfo2.LocationName"
+msgstr "חרקה רבק"
+
+msgid "ZoneInfo3.LocationName"
+msgstr "םילופכה םילפמה"
+
+msgid "ZoneInfo4.LocationName"
+msgstr "Lightning Gun-ה רוזא"
+
+msgid "ZoneInfo5.LocationName"
+msgstr "חרקה רבק"
+
+msgid "ZoneInfo6.LocationName"
+msgstr "חרקה רבק"
+
+msgid "ZoneInfo7.LocationName"
+msgstr "םוירטאה"
+
+msgid "ZoneInfo8.LocationName"
+msgstr "הפמרה"
+
+msgid "ZoneInfo9.LocationName"
+msgstr "םילפמה תעברא"

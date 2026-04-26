@@ -1,0 +1,126 @@
+msgid ""
+msgstr ""
+"Language: es\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain\n"
+"Content-Transfer-Encoding: 8bit; charset=UTF-8\n"
+
+msgid "LevelInfo0.Title"
+msgstr "Tumbas Gemelas"
+
+msgid "LevelSummary.Title"
+msgstr "Tumbas Gemelas"
+
+msgid "LevelSummary.Description"
+msgstr "El invierno ha llegado a las tumbas y los muertos están inquietos. Esta elegante recreación de las tumbas gemelas de los hermanos Ramses III y Rudamon tiene reputación de ser veloz, brutal y traicionera, igual que los faraones aquí sepultados."
+
+msgid "ZoneInfo0.LocationName"
+msgstr "Corredor superior azul"
+
+msgid "ZoneInfo1.LocationName"
+msgstr "Base azul"
+
+msgid "ZoneInfo11.LocationName"
+msgstr "Base roja"
+
+msgid "ZoneInfo12.LocationName"
+msgstr "Corredor inferior rojo"
+
+msgid "ZoneInfo13.LocationName"
+msgstr "Plataformas de salto rojas"
+
+msgid "ZoneInfo15.LocationName"
+msgstr "Plataformas de salto azules"
+
+msgid "ZoneInfo16.LocationName"
+msgstr "Corredor superior rojo"
+
+msgid "ZoneInfo17.LocationName"
+msgstr "Techo rojo"
+
+msgid "ZoneInfo18.LocationName"
+msgstr "Corredor inferior azul"
+
+msgid "ZoneInfo19.LocationName"
+msgstr "Corredor superior azul"
+
+msgid "ZoneInfo2.LocationName"
+msgstr "Exteriores"
+
+msgid "ZoneInfo21.LocationName"
+msgstr "Corredor inferior rojo"
+
+msgid "ZoneInfo23.LocationName"
+msgstr "Corredor inferior rojo"
+
+msgid "ZoneInfo24.LocationName"
+msgstr "Techo azul"
+
+msgid "ZoneInfo26.LocationName"
+msgstr "Base roja"
+
+msgid "ZoneInfo27.LocationName"
+msgstr "Corredor inferior azul"
+
+msgid "ZoneInfo28.LocationName"
+msgstr "Vestíbulo azul"
+
+msgid "ZoneInfo29.LocationName"
+msgstr "Vestíbulo azul"
+
+msgid "ZoneInfo3.LocationName"
+msgstr "Vestíbulo rojo"
+
+msgid "ZoneInfo30.LocationName"
+msgstr "Corredor superior azul"
+
+msgid "ZoneInfo31.LocationName"
+msgstr "Corredor superior azul"
+
+msgid "ZoneInfo32.LocationName"
+msgstr "Corredor superior azul"
+
+msgid "ZoneInfo33.LocationName"
+msgstr "Sala de Bandera Azul"
+
+msgid "ZoneInfo34.LocationName"
+msgstr "Corredor superior azul"
+
+msgid "ZoneInfo35.LocationName"
+msgstr "Corredor inferior azul"
+
+msgid "ZoneInfo36.LocationName"
+msgstr "Base azul"
+
+msgid "ZoneInfo37.LocationName"
+msgstr "Corredor inferior azul"
+
+msgid "ZoneInfo38.LocationName"
+msgstr "Corredor superior azul"
+
+msgid "ZoneInfo39.LocationName"
+msgstr "Corredor superior rojo"
+
+msgid "ZoneInfo4.LocationName"
+msgstr "Vestíbulo rojo"
+
+msgid "ZoneInfo40.LocationName"
+msgstr "Techo azul"
+
+msgid "ZoneInfo42.LocationName"
+msgstr "Corredor inferior rojo"
+
+msgid "ZoneInfo43.LocationName"
+msgstr "Techo rojo"
+
+msgid "ZoneInfo5.LocationName"
+msgstr "Corredor superior rojo"
+
+msgid "ZoneInfo6.LocationName"
+msgstr "Corredor superior rojo"
+
+msgid "ZoneInfo8.LocationName"
+msgstr "Sala de Bandera Roja"
+
+msgid "ZoneInfo9.LocationName"
+msgstr "Corredor superior rojo"

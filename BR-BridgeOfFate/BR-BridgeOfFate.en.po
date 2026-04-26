@@ -1,0 +1,84 @@
+msgid ""
+msgstr ""
+"Language: en\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain\n"
+"Content-Transfer-Encoding: 8bit; charset=UTF-8\n"
+
+msgid "LevelInfo0.Title"
+msgstr "Bridge of Fate"
+
+msgid "LevelSummary.Title"
+msgstr "Bridge of Fate"
+
+msgid "LevelSummary.Description"
+msgstr "Two sides, a huge cave in between, one bridge going from side to side, bridging the gap between two teams, bridging the gap between hope and despair."
+
+msgid "ZoneInfo0.LocationName"
+msgstr "Cave"
+
+msgid "ZoneInfo1.LocationName"
+msgstr "BLUE Armor Entrance"
+
+msgid "ZoneInfo10.LocationName"
+msgstr "BLUE Main Entrance"
+
+msgid "ZoneInfo11.LocationName"
+msgstr "BLUE Bomb Room"
+
+msgid "ZoneInfo12.LocationName"
+msgstr "BLUE Bomb Room"
+
+msgid "ZoneInfo13.LocationName"
+msgstr "BLUE BioRifle Entrance"
+
+msgid "ZoneInfo14.LocationName"
+msgstr "RED Bomb Room"
+
+msgid "ZoneInfo15.LocationName"
+msgstr "RED BioRifle Entrance"
+
+msgid "ZoneInfo16.LocationName"
+msgstr "RED Armor Entrance"
+
+msgid "ZoneInfo17.LocationName"
+msgstr "RED Armor Entrance"
+
+msgid "ZoneInfo18.LocationName"
+msgstr "RED BioRifle Entrance"
+
+msgid "ZoneInfo19.LocationName"
+msgstr "RED Main Entrance"
+
+msgid "ZoneInfo20.LocationName"
+msgstr "RED BioRifle Entrance"
+
+msgid "ZoneInfo21.LocationName"
+msgstr "RED Bomb Room"
+
+msgid "ZoneInfo22.LocationName"
+msgstr "RED Bomb Room"
+
+msgid "ZoneInfo23.LocationName"
+msgstr "RED Armor Entrance"
+
+msgid "ZoneInfo3.LocationName"
+msgstr "BLUE Bomb Room"
+
+msgid "ZoneInfo4.LocationName"
+msgstr "BLUE Pillar Room"
+
+msgid "ZoneInfo5.LocationName"
+msgstr "BLUE BioRifle Entrance"
+
+msgid "ZoneInfo6.LocationName"
+msgstr "BLUE Armor Entrance"
+
+msgid "ZoneInfo7.LocationName"
+msgstr "RED Pillar Room"
+
+msgid "ZoneInfo8.LocationName"
+msgstr "BLUE Armor Entrance"
+
+msgid "ZoneInfo9.LocationName"
+msgstr "BLUE BioRifle Entrance"

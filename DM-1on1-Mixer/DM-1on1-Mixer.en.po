@@ -1,0 +1,51 @@
+msgid ""
+msgstr ""
+"Language: en\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain\n"
+"Content-Transfer-Encoding: 8bit; charset=UTF-8\n"
+
+msgid "LevelInfo0.Title"
+msgstr "Mixer"
+
+msgid "LevelSummary.Title"
+msgstr "Mixer"
+
+msgid "LevelSummary.Description"
+msgstr "Gunsmoke and death aren't the only things you'll smell here."
+
+msgid "ZoneInfo0.LocationName"
+msgstr "Pipe"
+
+msgid "ZoneInfo1.LocationName"
+msgstr "Shield Chamber"
+
+msgid "ZoneInfo10.LocationName"
+msgstr "Minigun"
+
+msgid "ZoneInfo11.LocationName"
+msgstr "Rocket Launcher"
+
+msgid "ZoneInfo12.LocationName"
+msgstr "Double Damage"
+
+msgid "ZoneInfo13.LocationName"
+msgstr "Lift"
+
+msgid "ZoneInfo14.LocationName"
+msgstr "Lift"
+
+msgid "ZoneInfo3.LocationName"
+msgstr "Pipes"
+
+msgid "ZoneInfo5.LocationName"
+msgstr "Lightning Gun"
+
+msgid "ZoneInfo6.LocationName"
+msgstr "Link Gun"
+
+msgid "ZoneInfo7.LocationName"
+msgstr "Basement"
+
+msgid "ZoneInfo9.LocationName"
+msgstr "Shock Rifle"

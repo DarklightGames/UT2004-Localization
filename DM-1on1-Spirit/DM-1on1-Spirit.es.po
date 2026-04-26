@@ -1,0 +1,27 @@
+msgid ""
+msgstr ""
+"Language: es\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain\n"
+"Content-Transfer-Encoding: 8bit; charset=UTF-8\n"
+
+msgid "LevelInfo0.Title"
+msgstr "Espíritu"
+
+msgid "LevelSummary.Title"
+msgstr "Espíritu"
+
+msgid "LevelSummary.Description"
+msgstr "Esta antigua estructura tuvo en tiempos un significado religioso para sus habitantes. Sin embargo, desde su desaparición, el espíritu de este viejo lugar de culto se ha fatigado. Ahora solo pueden oírse los espíritus de los combatientes caídos... ¿te unirás a ellos?"
+
+msgid "ZoneInfo0.LocationName"
+msgstr "Cámara de Enlazadora"
+
+msgid "ZoneInfo2.LocationName"
+msgstr "Zona de Lanzacohetes"
+
+msgid "ZoneInfo3.LocationName"
+msgstr "Zona de Puente Doble"
+
+msgid "ZoneInfo4.LocationName"
+msgstr "Zona del Cañón Antiaéreo"

@@ -1,0 +1,69 @@
+msgid ""
+msgstr ""
+"Language: he\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain\n"
+"Content-Transfer-Encoding: 8bit; charset=UTF-8\n"
+
+msgid "LevelInfo0.Title"
+msgstr "Asbestos"
+
+msgid "LevelSummary.Title"
+msgstr "Asbestos"
+
+msgid "Trigger0.Message"
+msgstr "0wnage"
+
+msgid "Trigger1.Message"
+msgstr "0wnage"
+
+msgid "ZoneInfo0.LocationName"
+msgstr "Lightning Gun-ה רוזא"
+
+msgid "ZoneInfo10.LocationName"
+msgstr "הנטקה הכירבה"
+
+msgid "ZoneInfo13.LocationName"
+msgstr "Link Gun-ה רוזא"
+
+msgid "ZoneInfo14.LocationName"
+msgstr "Flak-ה רוזא"
+
+msgid "ZoneInfo15.LocationName"
+msgstr "Shock Rifle-ה רוזא"
+
+msgid "ZoneInfo16.LocationName"
+msgstr "Flak-ה תילעמ"
+
+msgid "ZoneInfo17.LocationName"
+msgstr "Lightning Gun-ה רוזא"
+
+msgid "ZoneInfo18.LocationName"
+msgstr "Bio-Rifle-ה רוזא"
+
+msgid "ZoneInfo19.LocationName"
+msgstr "Double Damage-ה רוזא"
+
+msgid "ZoneInfo2.LocationName"
+msgstr "Double Damage-ה רוזא"
+
+msgid "ZoneInfo3.LocationName"
+msgstr "Lightning Gun-ה רוזא"
+
+msgid "ZoneInfo4.LocationName"
+msgstr "Shock Rifle-ה רוזא"
+
+msgid "ZoneInfo5.LocationName"
+msgstr "Double Damage-ה רוזא"
+
+msgid "ZoneInfo6.LocationName"
+msgstr "Flak-ה רוזא"
+
+msgid "ZoneInfo7.LocationName"
+msgstr "Double Damage-ה תילעמ"
+
+msgid "ZoneInfo8.LocationName"
+msgstr "Shock Rifle-ה רוזא"
+
+msgid "ZoneInfo9.LocationName"
+msgstr "Double Damage-ה רוזא"

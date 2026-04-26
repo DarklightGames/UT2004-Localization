@@ -1,0 +1,66 @@
+msgid ""
+msgstr ""
+"Language: ru\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain\n"
+"Content-Transfer-Encoding: 8bit; charset=UTF-8\n"
+
+msgid "LevelInfo0.Title"
+msgstr "Ice Tomb"
+
+msgid "LevelSummary.Title"
+msgstr "Ice Tomb"
+
+msgid "LevelSummary.Description"
+msgstr "Подготовьтесь к низким температурам и высокой интенсивности ближнего боя на данной компактной арене."
+
+msgid "ZoneInfo0.LocationName"
+msgstr "Пещера с Биовинтовкой"
+
+msgid "ZoneInfo1.LocationName"
+msgstr "Трап"
+
+msgid "ZoneInfo10.LocationName"
+msgstr "Четыре водопада"
+
+msgid "ZoneInfo11.LocationName"
+msgstr "Четыре водопада"
+
+msgid "ZoneInfo12.LocationName"
+msgstr "Пещера с Биовинтовкой"
+
+msgid "ZoneInfo14.LocationName"
+msgstr "Ледяная гробница"
+
+msgid "ZoneInfo15.LocationName"
+msgstr "Ледяная гробница"
+
+msgid "ZoneInfo16.LocationName"
+msgstr "Громобой"
+
+msgid "ZoneInfo17.LocationName"
+msgstr "Громобой"
+
+msgid "ZoneInfo2.LocationName"
+msgstr "Ледяная гробница"
+
+msgid "ZoneInfo3.LocationName"
+msgstr "Два водопада"
+
+msgid "ZoneInfo4.LocationName"
+msgstr "Громобой"
+
+msgid "ZoneInfo5.LocationName"
+msgstr "Ледяная гробница"
+
+msgid "ZoneInfo6.LocationName"
+msgstr "Ледяная гробница"
+
+msgid "ZoneInfo7.LocationName"
+msgstr "Атриум"
+
+msgid "ZoneInfo8.LocationName"
+msgstr "Трап"
+
+msgid "ZoneInfo9.LocationName"
+msgstr "Четыре водопада"

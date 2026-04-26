@@ -1,0 +1,198 @@
+msgid ""
+msgstr ""
+"Language: ko\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain\n"
+"Content-Transfer-Encoding: 8bit; charset=UTF-8\n"
+
+msgid "ASCriticalObjectiveVolume2.LocationName"
+msgstr "지하철역 입구"
+
+msgid "ASCriticalObjectiveVolume3.LocationName"
+msgstr "지하철"
+
+msgid "ASCriticalObjectiveVolume4.LocationName"
+msgstr "보딩 스테이션"
+
+msgid "DestroyableObjective_SM0.ObjectiveName"
+msgstr "게이트 록"
+
+msgid "DestroyableObjective_SM0.DestructionMessage"
+msgstr "게이트 록이 파괴되었습니다!"
+
+msgid "DestroyableObjective_SM0.ObjectiveDescription"
+msgstr "게이트 록을 파괴하십시오"
+
+msgid "DestroyableObjective_SM0.Objective_Info_Attacker"
+msgstr "게이트 록을 파괴하라"
+
+msgid "DestroyableObjective_SM0.Objective_Info_Defender"
+msgstr "게이트 록을 방어하라"
+
+msgid "DestroyableObjective_SM1.ObjectiveName"
+msgstr "바리케이드"
+
+msgid "DestroyableObjective_SM1.DestructionMessage"
+msgstr "바리케이드가 파괴되었습니다!"
+
+msgid "DestroyableObjective_SM1.ObjectiveDescription"
+msgstr "바리케이드를 파괴하십시오"
+
+msgid "DestroyableObjective_SM1.Objective_Info_Attacker"
+msgstr "바리케이드를 파괴하라"
+
+msgid "DestroyableObjective_SM1.Objective_Info_Defender"
+msgstr "바리케이드를 방어하라"
+
+msgid "DestroyableObjective_SM2.ObjectiveName"
+msgstr "게이트 록"
+
+msgid "DestroyableObjective_SM2.DestructionMessage"
+msgstr "게이트 록이 파괴되었습니다!"
+
+msgid "DestroyableObjective_SM2.ObjectiveDescription"
+msgstr "게이트 록을 파괴하십시오"
+
+msgid "DestroyableObjective_SM2.Objective_Info_Attacker"
+msgstr "게이트 록을 파괴하라"
+
+msgid "DestroyableObjective_SM2.Objective_Info_Defender"
+msgstr "게이트 록을 방어하라"
+
+msgid "HoldObjective0.ObjectiveName"
+msgstr "폭발물 #2"
+
+msgid "HoldObjective0.DestructionMessage"
+msgstr "폭발물이 설치되었습니다!"
+
+msgid "HoldObjective0.ObjectiveDescription"
+msgstr "폭발물을 설치하십시오"
+
+msgid "HoldObjective0.Objective_Info_Attacker"
+msgstr "사령부를 파괴하라"
+
+msgid "HoldObjective0.Objective_Info_Defender"
+msgstr "사령부를 방어하라"
+
+msgid "HoldObjective1.ObjectiveName"
+msgstr "전방 전초기지"
+
+msgid "HoldObjective1.DestructionMessage"
+msgstr "전방 전초기지를 확보하였습니다!"
+
+msgid "HoldObjective1.ObjectiveDescription"
+msgstr "전방 전초기지를 확보하십시오"
+
+msgid "HoldObjective1.Objective_Info_Attacker"
+msgstr "전방 전초기지를 확보하라"
+
+msgid "HoldObjective1.Objective_Info_Defender"
+msgstr "전방 전초기지를 방어하라"
+
+msgid "HoldObjective2.ObjectiveName"
+msgstr "폭발물 #1"
+
+msgid "HoldObjective2.DestructionMessage"
+msgstr "폭발물이 설치되었습니다!"
+
+msgid "HoldObjective2.ObjectiveDescription"
+msgstr "폭발물을 설치하십시오"
+
+msgid "HoldObjective2.Objective_Info_Attacker"
+msgstr "사령부를 파괴하라"
+
+msgid "HoldObjective2.Objective_Info_Defender"
+msgstr "사령부를 방어하라"
+
+msgid "LevelInfo0.Title"
+msgstr "파괴된 도시"
+
+msgid "LevelSummary.Title"
+msgstr "파괴된 도시"
+
+msgid "LevelSummary.Description"
+msgstr "인류 대 스카즈 전쟁후 지구상의 많은 도시가 폐허가 되었습니다. 신 지구 정부(NEG)가 이 지역에 권력을 행사하려 하면서 많은 반란집단과 맞붙었습니다. 이 반란자들을 비밀리에 재정 후원하던 곳은 대기업으로, 파괴된 도시에 자신들의 기지를 이미 건설한 바 있습니다. 이 시나리오는 NEG 군대의 반란집단 사령부 파괴를 재연한 것입니다. 역사적인 전투에서 공격자들의 침투지점은 벙커 주변의 방공망이 워낙 두터운 까닭에 사령부에서 떨어진 곳이 선택되었습니다."
+
+msgid "SceneSubtitles1.SubTitles<0>"
+msgstr "인류 대 스카즈 전쟁으로 지구의 많은 도시들이 폐허가 되었습니다. 신 지구 정부(NEG)가 이들 도시에 대한 권한행사를 시도해 보지만"
+
+msgid "SceneSubtitles1.SubTitles<1>"
+msgstr "파괴된 도시에 기지를 건설한 거대 기업들로부터 비밀자금을 지원 받고 있는 여러 반란 세력을 만나게 됩니다."
+
+msgid "SceneSubtitles1.SubTitles<2>"
+msgstr "이 시나리오는 NEG군이 반란군의 사령부를 파괴하는 내용을 재구성하고 있습니다."
+
+msgid "SceneSubtitles1.SubTitles<3>"
+msgstr "과거 전투와 마찬가지로 공격군의 투입지점은 사령부와는 멀리 떨어져 있는데, 이는 비행공격에 대비한 벙커 주위의 막강한 대공 방어시설 때문입니다."
+
+msgid "SceneSubtitles1.SubTitles<4>"
+msgstr "공격군은 도보로 전진해 가며 만나게 되는 모든 저항군을 제거해야 합니다. 다음 목표물로 전진하기 위해 바리케이드를 파괴해야 합니다."
+
+msgid "SceneSubtitles1.SubTitles<5>"
+msgstr "이후에는 전초기지를 확보해야 합니다. 그 지역의 저항군을 모두 제거하고나면, 다음 전진을 지원하기 위해 중화력이 투입됩니다. "
+
+msgid "SceneSubtitles1.SubTitles<6>"
+msgstr "단단한 벙커 깊숙히 방어군이 잠복해 있습니다. 방어막을 통과한 후 사령부 진입을 위해 벙커에 침투해야 합니다."
+
+msgid "SceneSubtitles1.SubTitles<7>"
+msgstr "지하 사령부로 진입한 후 기지 전체를 파괴하기 위해 폭탄을 설치합니다. 이 작전으로 저항군은 항복하게 될 것입니다."
+
+msgid "Trigger_ASMessageTrigger0.Message"
+msgstr "벙커 침투당함!"
+
+msgid "Trigger_ASMessageTrigger2.Message"
+msgstr "사령부 파괴됨!"
+
+msgid "Trigger_ASMessageTrigger3.Message"
+msgstr "폭발물 준비!!!"
+
+msgid "Volume0.LocationName"
+msgstr "전방 전초기지"
+
+msgid "Volume1.LocationName"
+msgstr "공격자 투입 지역"
+
+msgid "Volume10.LocationName"
+msgstr "계단"
+
+msgid "Volume11.LocationName"
+msgstr "지하철 역 로비"
+
+msgid "Volume12.LocationName"
+msgstr "역 지붕"
+
+msgid "Volume13.LocationName"
+msgstr "환기구"
+
+msgid "Volume14.LocationName"
+msgstr "지하철"
+
+msgid "Volume15.LocationName"
+msgstr "지하철 선로"
+
+msgid "Volume2.LocationName"
+msgstr "반란자 망루"
+
+msgid "Volume3.LocationName"
+msgstr "코들가"
+
+msgid "Volume4.LocationName"
+msgstr "공격수 투입 지역"
+
+msgid "Volume5.LocationName"
+msgstr "보딩 스테이션"
+
+msgid "Volume6.LocationName"
+msgstr "스태츄 패스"
+
+msgid "Volume7.LocationName"
+msgstr "스태츄 패스"
+
+msgid "Volume8.LocationName"
+msgstr "로만 통행로"
+
+msgid "Volume9.LocationName"
+msgstr "지하철 표판매기"
+
+msgid "ZoneInfo0.LocationName"
+msgstr "파괴된 도시"

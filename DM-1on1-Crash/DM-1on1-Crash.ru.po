@@ -1,0 +1,39 @@
+msgid ""
+msgstr ""
+"Language: ru\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain\n"
+"Content-Transfer-Encoding: 8bit; charset=UTF-8\n"
+
+msgid "LevelInfo0.Title"
+msgstr "Crash"
+
+msgid "LevelSummary.Title"
+msgstr "Crash"
+
+msgid "LevelSummary.Description"
+msgstr "Давным-давно, в далёкой галактике, человек с израненным сердцем построил этот комплекс, чтобы проводить свой собственный турнир и размышлять о битвах прошлого. Легенда умалчивает, обрёл ли он когда-нибудь свободу, но кажется, что крики бесконечной скорби, доносящиеся из старых стен, пытаются дать ответ."
+
+msgid "ZoneInfo0.LocationName"
+msgstr "Меняющийся коридор"
+
+msgid "ZoneInfo1.LocationName"
+msgstr "Комната с биовинтовкой"
+
+msgid "ZoneInfo2.LocationName"
+msgstr "Зал с Шоковой винтовкой"
+
+msgid "ZoneInfo3.LocationName"
+msgstr "Комната с Бронёй"
+
+msgid "ZoneInfo4.LocationName"
+msgstr "Комната с Миниганом"
+
+msgid "ZoneInfo5.LocationName"
+msgstr "Точка появления Двойного урона"
+
+msgid "ZoneInfo6.LocationName"
+msgstr "Нижний коридор"
+
+msgid "ZoneInfo7.LocationName"
+msgstr "Комната с Осколочной пушкой"

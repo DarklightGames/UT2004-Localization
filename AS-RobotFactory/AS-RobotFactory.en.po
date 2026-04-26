@@ -1,0 +1,285 @@
+msgid ""
+msgstr ""
+"Language: en\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain\n"
+"Content-Transfer-Encoding: 8bit; charset=UTF-8\n"
+
+msgid "Action_DISPLAYMESSAGE0.Message"
+msgstr "Aligning dish ..."
+
+msgid "Action_DISPLAYMESSAGE1.Message"
+msgstr "Blast doors open in..."
+
+msgid "Action_DISPLAYMESSAGE2.Message"
+msgstr "... 3 seconds ..."
+
+msgid "Action_DISPLAYMESSAGE3.Message"
+msgstr "... 2 seconds ..."
+
+msgid "Action_DISPLAYMESSAGE4.Message"
+msgstr "... 1 second ..."
+
+msgid "Action_DISPLAYMESSAGE5.Message"
+msgstr "... signal received"
+
+msgid "Action_DISPLAYMESSAGE6.Message"
+msgstr "...3 seconds..."
+
+msgid "Action_DISPLAYMESSAGE7.Message"
+msgstr "...2 seconds..."
+
+msgid "Action_DISPLAYMESSAGE8.Message"
+msgstr "...1 second..."
+
+msgid "Action_DISPLAYMESSAGE9.Message"
+msgstr "Blast doors opening!"
+
+msgid "DestroyableObjective_SM0.DestructionMessage"
+msgstr "Outer defenses breached!"
+
+msgid "DestroyableObjective_SM0.ObjectiveDescription"
+msgstr "Destroy the gate"
+
+msgid "DestroyableObjective_SM0.Objective_Info_Attacker"
+msgstr "Destroy the gate"
+
+msgid "DestroyableObjective_SM0.Objective_Info_Defender"
+msgstr "Defend the main gate"
+
+msgid "DestroyableObjective_SM1.ObjectiveName"
+msgstr "Data Cables"
+
+msgid "DestroyableObjective_SM1.DestructionMessage"
+msgstr "Data Cables Cut!"
+
+msgid "DestroyableObjective_SM1.ObjectiveDescription"
+msgstr "Cut the Data Cables"
+
+msgid "DestroyableObjective_SM1.Objective_Info_Attacker"
+msgstr "Cut the Data Cables"
+
+msgid "DestroyableObjective_SM1.Objective_Info_Defender"
+msgstr "Defend the data cables"
+
+msgid "DestroyableObjective_SM2.ObjectiveName"
+msgstr "Shield Component 1"
+
+msgid "DestroyableObjective_SM2.DestructionMessage"
+msgstr "Shield generator destroyed!"
+
+msgid "DestroyableObjective_SM2.ObjectiveDescription"
+msgstr "Shatter the shield nexus"
+
+msgid "DestroyableObjective_SM2.Objective_Info_Attacker"
+msgstr "Destroy shield component"
+
+msgid "DestroyableObjective_SM2.Objective_Info_Defender"
+msgstr "Defend the shield nexus"
+
+msgid "DestroyableObjective_SM3.ObjectiveName"
+msgstr "Shield Component 3"
+
+msgid "DestroyableObjective_SM3.DestructionMessage"
+msgstr "Shield generator destroyed!"
+
+msgid "DestroyableObjective_SM3.ObjectiveDescription"
+msgstr "Shatter the shield nexus"
+
+msgid "DestroyableObjective_SM3.Objective_Info_Attacker"
+msgstr "Destroy shield component"
+
+msgid "DestroyableObjective_SM3.Objective_Info_Defender"
+msgstr "Defend the shield nexus"
+
+msgid "DestroyableObjective_SM4.ObjectiveName"
+msgstr "Shield Component 2"
+
+msgid "DestroyableObjective_SM4.DestructionMessage"
+msgstr "Shield generator destroyed!"
+
+msgid "DestroyableObjective_SM4.ObjectiveDescription"
+msgstr "Shatter the shield nexus"
+
+msgid "DestroyableObjective_SM4.Objective_Info_Attacker"
+msgstr "Destroy shield component"
+
+msgid "DestroyableObjective_SM4.Objective_Info_Defender"
+msgstr "Defend the shield nexus"
+
+msgid "DestroyableObjective_SM5.ObjectiveName"
+msgstr "AI Generator"
+
+msgid "DestroyableObjective_SM5.DestructionMessage"
+msgstr "AI generator destroyed!"
+
+msgid "DestroyableObjective_SM5.ObjectiveDescription"
+msgstr "Destroy the AI generator"
+
+msgid "DestroyableObjective_SM5.Objective_Info_Attacker"
+msgstr "Destroy the AI generator"
+
+msgid "DestroyableObjective_SM5.Objective_Info_Defender"
+msgstr "Defend the AI generator"
+
+msgid "HoldObjective2.ObjectiveName"
+msgstr "Teleporter Activation"
+
+msgid "HoldObjective2.DestructionMessage"
+msgstr "Attackers' new spawn location ready"
+
+msgid "HoldObjective2.ObjectiveDescription"
+msgstr "Align the satellite dish"
+
+msgid "HoldObjective2.Objective_Info_Attacker"
+msgstr "Align the satellite dish"
+
+msgid "HoldObjective2.Objective_Info_Defender"
+msgstr "Defend the satellite controls"
+
+msgid "LevelInfo0.Title"
+msgstr "Robot Factory"
+
+msgid "LevelSummary.Title"
+msgstr "Robot Factory"
+
+msgid "LevelSummary.Description"
+msgstr "This scenario is a recreation of the Liandri robot uprising on the mechanical asteroid of LBX-7683 and the subsequent quelling of this rebellion by human forces. LBX-7683 was an outpost for research and development of the next generation of Liandri robots. Liandri's best scientists were able to introduce increasingly sophisticated artificial intelligence into the machines that they designed. Eventually, they rebelled against the humans and took the asteroid as their own, brutally disposing of their creators and mining the rich materials embedded within the rock for their own gain. Liandri's commanders devised a plan to strike directly at the production facility manufacturing the robots. During an all-out assault on the world, a small team was inserted with the sole goal of destroying the AI generators, thereby destroying the ability of the machines to reproduce themselves and ending this uprising."
+
+msgid "SceneSubtitles0.SubTitles<0>"
+msgstr "This scenario is a recreation of the Liandri robot uprising on the mechanical planet of LBX-7683"
+
+msgid "SceneSubtitles0.SubTitles<1>"
+msgstr "and the subsequent quelling of this rebellion by human forces."
+
+msgid "SceneSubtitles0.SubTitles<2>"
+msgstr "LBX-7683 was an outpost for research and development of the next generation of Liandri robots."
+
+msgid "SceneSubtitles0.SubTitles<3>"
+msgstr "Liandri's best scientists were able to introduce increasingly sophisticated artificial intelligence into the machines that they designed."
+
+msgid "SceneSubtitles0.SubTitles<4>"
+msgstr "Eventually, they rebelled against the humans and took the planet, and surrounding moons, as their own,"
+
+msgid "SceneSubtitles0.SubTitles<5>"
+msgstr "brutally disposing of their creators and mining the rich materials embedded within the rock for their own gain."
+
+msgid "SceneSubtitles0.SubTitles<6>"
+msgstr "Liandri's commanders devised a plan to strike directly at the production facility manufacturing the robots."
+
+msgid "SceneSubtitles0.SubTitles<7>"
+msgstr "During an all-out assault on the world, a small team was inserted with the sole goal of destroying the AI generators,"
+
+msgid "SceneSubtitles0.SubTitles<8>"
+msgstr "thereby destroying the ability of the machines to reproduce themselves and ending this uprising."
+
+msgid "SceneSubtitles0.SubTitles<9>"
+msgstr "You have landed near the robot factory's docking and loading facilities."
+
+msgid "SceneSubtitles0.SubTitles<10>"
+msgstr "Your goal is to breach the factory's defenses and destroy the AI generator."
+
+msgid "SceneSubtitles0.SubTitles<11>"
+msgstr "First, you must align the Satellite Dish to contact your HeadQuarters."
+
+msgid "SceneSubtitles0.SubTitles<12>"
+msgstr "Then, destroy the gate that blocks entrance to the factory."
+
+msgid "SceneSubtitles0.SubTitles<14>"
+msgstr "Once the Factory has been infiltrated, you must cut the data cables."
+
+msgid "SceneSubtitles0.SubTitles<16>"
+msgstr "Shatter the three components of the shield nexus to uncover the AI generator."
+
+msgid "SceneSubtitles0.SubTitles<18>"
+msgstr "Destroy the AI generator to stop the Robot production."
+
+msgid "Volume0.LocationName"
+msgstr "Outside the access door"
+
+msgid "Volume1.LocationName"
+msgstr "Northern deck"
+
+msgid "Volume3.LocationName"
+msgstr "Attackers' staging area"
+
+msgid "Volume4.LocationName"
+msgstr "Deck control room"
+
+msgid "Volume6.LocationName"
+msgstr "Southern deck"
+
+msgid "ZoneInfo0.LocationName"
+msgstr "AI Generator"
+
+msgid "ZoneInfo1.LocationName"
+msgstr "Outside Loading Deck"
+
+msgid "ZoneInfo11.LocationName"
+msgstr "Packaging chamber"
+
+msgid "ZoneInfo12.LocationName"
+msgstr "Data transfer hall"
+
+msgid "ZoneInfo13.LocationName"
+msgstr "Warehouse"
+
+msgid "ZoneInfo14.LocationName"
+msgstr "Generator Control room"
+
+msgid "ZoneInfo15.LocationName"
+msgstr "Crusher plant"
+
+msgid "ZoneInfo16.LocationName"
+msgstr "Factory entrance"
+
+msgid "ZoneInfo18.LocationName"
+msgstr "Generator Control room"
+
+msgid "ZoneInfo2.LocationName"
+msgstr "AI Conveyor Belts"
+
+msgid "ZoneInfo20.LocationName"
+msgstr "Warehouse"
+
+msgid "ZoneInfo21.LocationName"
+msgstr "Duct to data transfer hall"
+
+msgid "ZoneInfo22.LocationName"
+msgstr "Packaging chamber"
+
+msgid "ZoneInfo23.LocationName"
+msgstr "Packaging chamber"
+
+msgid "ZoneInfo24.LocationName"
+msgstr "Shield Generator Annex"
+
+msgid "ZoneInfo25.LocationName"
+msgstr "Data transfer hall"
+
+msgid "ZoneInfo26.LocationName"
+msgstr "AI Generator"
+
+msgid "ZoneInfo27.LocationName"
+msgstr "Crusher plant"
+
+msgid "ZoneInfo28.LocationName"
+msgstr "AI Conveyor Belts"
+
+msgid "ZoneInfo3.LocationName"
+msgstr "Duct to data transfer hall"
+
+msgid "ZoneInfo4.LocationName"
+msgstr "Data hub chamber"
+
+msgid "ZoneInfo5.LocationName"
+msgstr "Shield generators"
+
+msgid "ZoneInfo6.LocationName"
+msgstr "Deck Control room"
+
+msgid "ZoneInfo7.LocationName"
+msgstr "Cine Forces"
+
+msgid "ZoneInfo9.LocationName"
+msgstr "Shield Generator Annex"

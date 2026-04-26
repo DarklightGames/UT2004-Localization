@@ -1,0 +1,177 @@
+msgid ""
+msgstr ""
+"Language: de\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain\n"
+"Content-Transfer-Encoding: 8bit; charset=UTF-8\n"
+
+msgid "Errors.Critical"
+msgstr "Kritischer Fehler"
+
+msgid "Errors.FailedConfigLoad"
+msgstr "%s (nicht geladen)"
+
+msgid "General.BrowseButton"
+msgstr "..."
+
+msgid "General.UseButton"
+msgstr "Benutzen"
+
+msgid "General.ClearButton"
+msgstr "Löschen"
+
+msgid "General.ColorButton"
+msgstr "Farbe"
+
+msgid "General.PickButton"
+msgstr "Wählen"
+
+msgid "General.FindButton"
+msgstr "Finden"
+
+msgid "General.OkButton"
+msgstr "OK"
+
+msgid "General.AddButton"
+msgstr "Hinzufügen"
+
+msgid "General.EmptyButton"
+msgstr "Leer"
+
+msgid "General.InsertButton"
+msgstr "Einfg"
+
+msgid "General.DeleteButton"
+msgstr "Entf"
+
+msgid "General.DefaultsButton"
+msgstr "Standardeinstellung"
+
+msgid "General.BackButton"
+msgstr "< &Zurück"
+
+msgid "General.NextButton"
+msgstr "&Weiter >"
+
+msgid "General.FinishButton"
+msgstr "&Fertig"
+
+msgid "General.CancelButton"
+msgstr "Abbrechen"
+
+msgid "General.InstallButton"
+msgstr "&Installieren"
+
+msgid "General.YesButton"
+msgstr "&Ja"
+
+msgid "General.NoButton"
+msgstr "&Nein"
+
+msgid "General.AgreeButton"
+msgstr "&Akzeptieren"
+
+msgid "General.LanguagePrompt"
+msgstr "Sprache:"
+
+msgid "General.LanguageWindow"
+msgstr "Sprachauswahl"
+
+msgid "General.LogWindow"
+msgstr "%s Log-Fenst."
+
+msgid "General.PropNone"
+msgstr "Keine Auswahl"
+
+msgid "General.PropSingle"
+msgstr "%s Eigensch."
+
+msgid "General.PropMulti"
+msgstr "%s Eigensch. (%i gewählt)"
+
+msgid "General.InsertCdText"
+msgstr "Bitte legen Sie die Unreal CD-Rom ins Laufwerk. Klicken Sie auf 'OK', um fortzufahren, oder auf 'Abbrechen', um das Programm zu beenden."
+
+msgid "General.InsertCdTitle"
+msgstr "CD zum Start benötigt"
+
+msgid "General.AdvancedOptionsTitle"
+msgstr "Erweiterte Optionen"
+
+msgid "General.Low"
+msgstr "Niedrig"
+
+msgid "General.High"
+msgstr "Hoch"
+
+msgid "General.New"
+msgstr "Neu"
+
+msgid "FirstRun.Caption"
+msgstr "Start-Konfiguration"
+
+msgid "FirstRun.LowMemory"
+msgstr "Sie haben %i Megabytes Speicherplatz. Um die Leistung zu verbessern, sind die Optionen 'Niedrige Texturdetails' und 'Niedrige Soundqualität' eingestellt worden. Sie können diese Einstellungen im Menü 'Leistungsmerkmale' ändern."
+
+msgid "FirstRun.NonMMX"
+msgstr "Sie benutzen keinen MMX-PC. Soundwiedergabe wurde auf niedrige Stufe eingestellt, um wenig Prozessorleist. zu beanspruchen. Einstellungen können im Menü 'Erweiterte Optionen / Audio' geändert werden."
+
+msgid "FirstRun.Starting"
+msgstr "Unreal wird mit neuen Einstellungen gestartet. Falls Sie Probleme haben, lesen Sie aus dem Startmenü in der Datei Hinweise die Sektion Fehlerhinweise."
+
+msgid "IDDIALOG_Directory.IDC_Directory"
+msgstr "Installationsordner"
+
+msgid "IDDIALOG_Directory.IDC_ChoosePrompt"
+msgstr "Bitte Installationsordner wählen."
+
+msgid "IDDIALOG_Directory.IDC_PathTitle"
+msgstr "&Pfad:"
+
+msgid "IDDIALOG_Directory.IDC_DirectoryTitle"
+msgstr "&Verzeichnisse:"
+
+msgid "IDDIALOG_Directory.IDC_DrivesTitle"
+msgstr "&Laufwerke:"
+
+msgid "IDDIALOG_Directory.IDC_NetworkButton"
+msgstr "&Netzwerk"
+
+msgid "IDDIALOG_Password.IDC_Password"
+msgstr "&Passwort:"
+
+msgid "IDDIALOG_Password.IDC_Prompt"
+msgstr "Geben Sie Namen und Passwort ein."
+
+msgid "IDDIALOG_Password.IDC_Name"
+msgstr "&Name:"
+
+msgid "IDMENU_NotifyIcon.ID_NotifyIcon"
+msgstr "Menü"
+
+msgid "IDMENU_NotifyIcon.ID_NotifyShowLog"
+msgstr "&UnrealServer Konsole"
+
+msgid "IDMENU_NotifyIcon.ID_NotifyAdvancedOptions"
+msgstr "Er&weiterte Optionen"
+
+msgid "IDMENU_NotifyIcon.ID_NotifyExit"
+msgstr "UnrealServer &beenden"
+
+msgid "IDMENU_Log.ID_LogFile"
+msgstr "&Datei"
+
+msgid "IDMENU_Log.ID_LogAdvancedOptions"
+msgstr "&Erweiterte Optionen"
+
+msgid "IDMENU_Log.ID_LogFileExit"
+msgstr "&Beenden"
+
+msgid "IDDIALOG_CrashBox.IDC_Copy"
+msgstr "Kopieren"
+
+msgid "IDDIALOG_CrashBox.IDC_BugReport"
+msgstr "Bugreport senden"
+
+msgid "IDDIALOG_CrashBox.BugReportURL"
+msgstr "http://mail1.epicgames.com/utbugreport.php3"

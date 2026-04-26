@@ -1,0 +1,384 @@
+msgid ""
+msgstr ""
+"Language: ru\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain\n"
+"Content-Transfer-Encoding: 8bit; charset=UTF-8\n"
+
+msgid "Public.Object.Class"
+msgstr "Class"
+
+msgid "Public.Object.MetaClass"
+msgstr "Engine.Mutator"
+
+msgid "Public.Object.Name"
+msgstr "XWeapons.MutNoSuperWeapon"
+
+msgid "Public.Object.Description"
+msgstr "Без Искупителя и Ионной пушки на карте."
+
+msgid "AssaultAmmo.ItemName"
+msgstr "Патроны"
+
+msgid "AssaultAmmoPickup.PickupMessage"
+msgstr "Вы подобрали ящик гранат и патронов."
+
+msgid "AssaultRifle.Description"
+msgstr "Недорогой и простой в производстве, карабин AR770 представляет собой лёгкое боевое решение калибра 5.56 мм, наиболее эффективное против небронированных противников. Обладая бронебойностью ниже среднего, эта винтовка лучше всего подходит на роль лёгкого оружия поддержки.|Опциональный подствольный гранатомёт M355 обеспечивает ту мощь, которая делает это оружие эффективным даже против тяжело бронированных целей.  Удвойте свою огневую мощь, подобрав вторую винтовку."
+
+msgid "AssaultRifle.ItemName"
+msgstr "Штурмовая винтовка (Assault Rifle)"
+
+msgid "AssaultRiflePickup.PickupMessage"
+msgstr "Вы подобрали Штурмовую винтовку."
+
+msgid "BallAmmo.ItemName"
+msgstr "Сферический снаряд"
+
+msgid "BallLauncher.ItemName"
+msgstr "Сферомёт (Ball Launcher)"
+
+msgid "BioAmmo.ItemName"
+msgstr "Биомасса"
+
+msgid "BioAmmoPickup.PickupMessage"
+msgstr "Вы подобрали немного Биомассы"
+
+msgid "BioRifle.Description"
+msgstr "Биовинтовка GES по-прежнему остаётся одним из самых спорных видов оружия на Турнире. Любимая одними и презираемая другими, она давно стала предметом споров о своей эффективности.||Некоторые консерваторы Турнира утверждают, что её использование равносильно созданию трусливых минных полей. Другие же настаивают, что она расширяет тактические возможности бойцов в защите.|Несмотря на вечные дискуссии, оружие обеспечивает быстрый обстрел больших площадей в основном режиме и запуск одиночного заряда переменной мощности во вторичном. Говоря простым языком, это позволяет либо накрыть область мелкими сгустками биошлака, либо выстрелить в цель одной огромной порцией слизи."
+
+msgid "BioRifle.ItemName"
+msgstr "Биовинтовка (Bio Rifle)"
+
+msgid "BioRiflePickup.PickupMessage"
+msgstr "Вы подобрали Биовинтовку"
+
+msgid "DamTypeAssaultBullet.DeathString"
+msgstr "%k изрешетил %o из Штурмовой винтовки."
+
+msgid "DamTypeAssaultBullet.FemaleSuicide"
+msgstr "%o превратилась в решето."
+
+msgid "DamTypeAssaultBullet.MaleSuicide"
+msgstr "%o превратился в решето."
+
+msgid "DamTypeAssaultGrenade.DeathString"
+msgstr "%o сыграл в 'горячую картошку' с гранатой %k и проиграл."
+
+msgid "DamTypeAssaultGrenade.FemaleSuicide"
+msgstr "%o перепутала направление броска."
+
+msgid "DamTypeAssaultGrenade.MaleSuicide"
+msgstr "%o перепутал направление броска."
+
+msgid "DamTypeBioGlob.DeathString"
+msgstr "%o растворился в биомассе, орошённой %k."
+
+msgid "DamTypeBioGlob.FemaleSuicide"
+msgstr "%o решила искупаться в собственной слизи."
+
+msgid "DamTypeBioGlob.MaleSuicide"
+msgstr "%o решил искупаться в собственной слизи."
+
+msgid "DamTypeFlakChunk.DeathString"
+msgstr "%k обрушил на %o шквал раскалённых осколков."
+
+msgid "DamTypeFlakChunk.FemaleSuicide"
+msgstr "%o нашинковала саму себя осколками."
+
+msgid "DamTypeFlakChunk.MaleSuicide"
+msgstr "%o нашинковал сам себя осколками."
+
+msgid "DamTypeFlakShell.DeathString"
+msgstr "%o был изорван в клочья осколками снаряда %k."
+
+msgid "DamTypeFlakShell.FemaleSuicide"
+msgstr "%o устроила себе осколочный салют."
+
+msgid "DamTypeFlakShell.MaleSuicide"
+msgstr "%o устроил себе осколочный салют."
+
+msgid "DamTypeIonBlast.DeathString"
+msgstr "%o был СТЁРТ В ПОРОШОК %k!"
+
+msgid "DamTypeIonBlast.FemaleSuicide"
+msgstr "%o СТЁРТА С ЛИЦА ЗЕМЛИ!"
+
+msgid "DamTypeIonBlast.MaleSuicide"
+msgstr "%o СТЁРТ С ЛИЦА ЗЕМЛИ!"
+
+msgid "DamTypeLinkPlasma.DeathString"
+msgstr "%k щедро угостил %o порцией плазмы."
+
+msgid "DamTypeLinkPlasma.FemaleSuicide"
+msgstr "%o поджарилась собственным зарядом плазмы."
+
+msgid "DamTypeLinkPlasma.MaleSuicide"
+msgstr "%o поджарился собственным зарядом плазмы."
+
+msgid "DamTypeLinkShaft.DeathString"
+msgstr "%o был разрезан зелёным лучом %k."
+
+msgid "DamTypeLinkShaft.FemaleSuicide"
+msgstr "%o стала жертвой собственного луча."
+
+msgid "DamTypeLinkShaft.MaleSuicide"
+msgstr "%o стал жертвой собственного луча."
+
+msgid "DamTypeMinigunBullet.DeathString"
+msgstr "%k низверг свинцовый дождь на голову %o."
+
+msgid "DamTypeMinigunBullet.FemaleSuicide"
+msgstr "%o попала под свинцовый дождь."
+
+msgid "DamTypeMinigunBullet.MaleSuicide"
+msgstr "%o попал под свинцовый дождь."
+
+msgid "DamTypeRedeemer.DeathString"
+msgstr "%k расщепил %o НА АТОМЫ!"
+
+msgid "DamTypeRedeemer.FemaleSuicide"
+msgstr "%o АННИГИЛИРОВАНА!"
+
+msgid "DamTypeRedeemer.MaleSuicide"
+msgstr "%o АННИГИЛИРОВАН!"
+
+msgid "DamTypeRocket.DeathString"
+msgstr "%o отправился в небытие верхом на ракете %k"
+
+msgid "DamTypeRocket.FemaleSuicide"
+msgstr "%o преждевременно доверила свою судьбу ракете."
+
+msgid "DamTypeRocket.MaleSuicide"
+msgstr "%o преждевременно доверил свою судьбу ракете."
+
+msgid "DamTypeShieldImpact.DeathString"
+msgstr "%k не оставил и мокрого места от %o."
+
+msgid "DamTypeShieldImpact.FemaleSuicide"
+msgstr "%o слишком увлеклась демонстрацией своей силы."
+
+msgid "DamTypeShieldImpact.MaleSuicide"
+msgstr "%o решил, что ему всё дозволено."
+
+msgid "DamTypeShockBall.DeathString"
+msgstr "%k наглядно продемонстрировал %o всю мощь шокового ядра."
+
+msgid "DamTypeShockBall.FemaleSuicide"
+msgstr "%o дезинтегрировала себя собственным шоковым ядром."
+
+msgid "DamTypeShockBall.MaleSuicide"
+msgstr "%o дезинтегрировал себя собственным шоковым ядром."
+
+msgid "DamTypeShockBeam.DeathString"
+msgstr "%k даровал %o смертельное просветление своим шоковым лучом."
+
+msgid "DamTypeShockBeam.FemaleSuicide"
+msgstr "%o дезинтегрировала сама себя каким-то немыслимым образом."
+
+msgid "DamTypeShockBeam.MaleSuicide"
+msgstr "%o дезинтегрировал сам себя каким-то немыслимым образом."
+
+msgid "DamTypeShockCombo.DeathString"
+msgstr "%o не смог уклониться от взрыва шокового комбо игрока %k."
+
+msgid "DamTypeShockCombo.FemaleSuicide"
+msgstr "%o совершила тактическую ошибку, проделывая шоковое комбо."
+
+msgid "DamTypeShockCombo.MaleSuicide"
+msgstr "%o совершил тактическую ошибку, проделывая шоковое комбо."
+
+msgid "DamTypeSniperHeadShot.DeathString"
+msgstr "%k хорошенько прожарил череп %o до хрустящей корочки."
+
+msgid "DamTypeSniperHeadShot.FemaleSuicide"
+msgstr "%o стала жертвой собственного пространственно-временного парадокса."
+
+msgid "DamTypeSniperHeadShot.MaleSuicide"
+msgstr "%o стал жертвой собственного пространственно-временного парадокса."
+
+msgid "DamTypeSniperShot.DeathString"
+msgstr "%k провёл шокотерапию для %o."
+
+msgid "DamTypeSniperShot.FemaleSuicide"
+msgstr "%o приобрела шокирующий опыт."
+
+msgid "DamTypeSniperShot.MaleSuicide"
+msgstr "%o приобрёл шокирующий опыт."
+
+msgid "DamTypeTeleFrag.DeathString"
+msgstr "%k грубо нарушил целостность материи %o."
+
+msgid "DamTypeTeleFrag.FemaleSuicide"
+msgstr "%o ступила туда, где не ступала нога человека."
+
+msgid "DamTypeTeleFrag.MaleSuicide"
+msgstr "%o ступил туда, где не ступала нога человека."
+
+msgid "FlakAmmo.ItemName"
+msgstr "Осколочные снаряды"
+
+msgid "FlakAmmoPickup.PickupMessage"
+msgstr "Вы подобрали 10 осколочных снарядов."
+
+msgid "FlakCannon.Description"
+msgstr "Осколочная пушка седьмой серии производства Trident Defensive Technologies получила дальнейшее развитие с выпуском Mk3 'Переговорщик'. Ионизированная шрапнель способна наносить органическим тканям ожоги второй и третьей степени, мгновенно прижигая места попаданий.||Доставка боеприпаса осуществляется двумя способами: веером ионизированных осколков напрямую из ствола; или через осколочные гранаты, которые детонируют при контакте, раскидывая шрапнель во всех направлениях."
+
+msgid "FlakCannon.ItemName"
+msgstr "Осколочная пушка (Flak Cannon)"
+
+msgid "FlakCannonPickup.PickupMessage"
+msgstr "Вы подобрали Осколочную пушку."
+
+msgid "GrenadeAmmo.ItemName"
+msgstr "Гранаты"
+
+msgid "LinkAmmo.ItemName"
+msgstr "Боеприпасы для Связующей пушки"
+
+msgid "LinkAmmoPickup.PickupMessage"
+msgstr "Вы подобрали заряды для Связующей пушки."
+
+msgid "LinkGun.Description"
+msgstr "Riordan Dynamic Weapon Systems объединяет лучшие достижения в области оружейного дизайна в Усовершенствованной плазменной винтовке v23, более известной как Связующая пушка.|Несмотря на то что основной режим стрельбы остался прежним, вторичный режим, режущий луч, был заменён на переключаемую энергетическую матрицу. При контакте с союзником она преобразуется в безвредный поток-носитель, передающий энергию из внутренних энергетических ячеек для усиления мощности любого игрока, также использующего Связующую пушку.|Следует отметить, что во время передачи энергии игрок становится крайне уязвимым для огня противника."
+
+msgid "LinkGun.ItemName"
+msgstr "Связующая пушка (Link Gun)"
+
+msgid "LinkGunPickup.PickupMessage"
+msgstr "Вы подобрали Связующую пушку."
+
+msgid "Minigun.Description"
+msgstr "23-мм многоствольный скорострельный пулемёт с вращающимся блоком стволов Schultz-Metzger T23-A способен вести огонь как высокоскоростными безгильзовыми боеприпасами, так и стандартными патронами с гильзой. Обладая весом всего 8 килограммов в незаряженном состоянии, T23 является крайне мобильным средством вооружении: при использовании дополнительного ремня пушку можно легко носить на спине.|T23-A - это выбор солдата, знающего толк в эффективном вооружении."
+
+msgid "Minigun.ItemName"
+msgstr "Миниган (Minigun)"
+
+msgid "MinigunAmmo.ItemName"
+msgstr "Патроны для Минигана"
+
+msgid "MinigunAmmoPickup.PickupMessage"
+msgstr "Вы подобрали 50 патронов для Минигана."
+
+msgid "MinigunPickup.PickupMessage"
+msgstr "Вы подобрали Миниган."
+
+msgid "MutArena.ArenaDisplayText"
+msgstr "Оружие арены"
+
+msgid "MutArena.ArenaDescText"
+msgstr "Определяет оружие, которое будет использоваться в матче на арене"
+
+msgid "MutArena.FriendlyName"
+msgstr "Арена"
+
+msgid "MutArena.Description"
+msgstr "Заменить оружие и боеприпасы на карте."
+
+msgid "MutNoSuperWeapon.FriendlyName"
+msgstr "Без супероружия"
+
+msgid "MutNoSuperWeapon.Description"
+msgstr "Супероружие будет отсутствовать на карте."
+
+msgid "Painter.Description"
+msgstr "На первый взгляд Ионный целеуказатель кажется вполне безобидным: при нажатии на курок он испускает лишь слабый лазерный луч малой мощности. Cпустя несколько секунд многогигаваттная орбитальная ионная пушка обрушивает свою мощь в уканную точку, нейтрализуя и превращая всё живое в округе в пыль.||Ионный целеуказатель - это устройство дистанционного наведения, используемое для ориентации и активации орбитальной пушки VAPOR или же Variable Altitude Phased Output Remote Weapons Platform (Орбитальная платформа дистанционного поражения с фазированным излучением). Благодаря телескопическому прицелу, который легко активируется вторичным режимом стрельбы, точность орудия значительно повышается.|Сразу после наведения мы настоятельно рекомендуем незамедлительно покинуть радиус зоны поражения, чтобы не стать случайной жертвой. Смотреть на луч также не рекомендуется."
+
+msgid "Painter.ItemName"
+msgstr "Ионный целеуказатель (Ion Painter)"
+
+msgid "PainterPickup.PickupMessage"
+msgstr "Вы подобрали Ионный целеуказатель."
+
+msgid "Redeemer.Description"
+msgstr "Стоит вам однажды увидеть этот миниатюрное ядерное устройство в действии, и вы признаете: Искупитель - мощнейшее орудие Турнира.|Основной режим стрельбы запускает медленную, но катастрофически разрушительную ракету; обязательно покиньте внушительный радиус поражения Искупителя до момента детонации. Альтернативный режим позволяет вам лично контролировать управляемый ядерный заряд, наблюдая ужас на лицах противников прямо от первого лица.||Учтите, что во время пилотирования снаряда вы становитесь крайне уязвимым. Из-за огромных габаритов боеприпаса, Искупитель разряжается после единственного выстрела."
+
+msgid "Redeemer.ItemName"
+msgstr "Искупитель (Redeemer)"
+
+msgid "RedeemerAmmo.ItemName"
+msgstr "Снаряд Искупителя"
+
+msgid "RedeemerPickup.PickupMessage"
+msgstr "Вы подобрали Искупитель."
+
+msgid "RocketAmmo.ItemName"
+msgstr "Ракеты"
+
+msgid "RocketAmmoPickup.PickupMessage"
+msgstr "Вы подобрали ракетный контейнер."
+
+msgid "RocketLauncher.Description"
+msgstr "Трёхствольная ракетная установка Трезубец (Trident) чрезвычайно популярна среди участников, предпочитающих максимальную огневую мощь.|Конструкция с вращающимся задним блоком заряжания позволяет производить как одиночные, так и залповые пуски, давая возможность выпустить до трёх неуправляемых ракет по цели.|Боеголовки спроектированы таким образом, чтобы при взрыве наносить сокрушительный удар взрывной волной не только по самой цели, но и по ближайшей площади вокруг неё."
+
+msgid "RocketLauncher.ItemName"
+msgstr "Ракетная установка (Rocket Launcher)"
+
+msgid "RocketLauncherPickup.PickupMessage"
+msgstr "Вы подобрали Ракетную установку."
+
+msgid "ShieldAmmo.ItemName"
+msgstr "Заряд щита"
+
+msgid "ShieldGun.Description"
+msgstr "Устройство для подавления беспорядков Kemphler DD280 обладает способностью противостоять летящим снарядам и энергетическим лучам не только сдерживая, но отражая их. Его плазменная волна наносит сокрушительный урон, буквально разрывая мягкие ткани, уничтожая внутренние органы и насыщая кровь смертельно опасными пузырьками газа.||Несмотря на то что это оружие предназначено для ближнего боя, в умелых руках оно столь же опасно, как и любое другое вооружение в вашем арсенале."
+
+msgid "ShieldGun.ItemName"
+msgstr "Щитовая пушка (Shield Gun)"
+
+msgid "ShieldGunPickup.PickupMessage"
+msgstr "Вы подобрали Щитовую пушку."
+
+msgid "ShockAmmo.ItemName"
+msgstr "Шоковое ядро"
+
+msgid "ShockAmmoPickup.PickupMessage"
+msgstr "Вы подобрали Шоковое ядро."
+
+msgid "ShockRifle.Description"
+msgstr "Шоковая винтовка ASMD или же Accelerated Structured Matter Driver (Ускоритель структурированной материи) практически не изменилась с момента своего включения в программу Турниров. Она оснащена двумя режимами огня, которые при совместном использовании создают сокрушительную ударную волну для нейтрализации противников.||Эта комбинированная атака достигается, когда оператор использует вторичный режим стрельбы для выпуска заряда плазмы в сторону цели.|Как только медленно движущийся плазменный заряд оказывается в зоне поражения, оператор может выпустить фотонный луч прямо в плазменное ядро, высвобождая взрывную энергию антифотонов, удерживаемых электромагнитным полем плазмы."
+
+msgid "ShockRifle.ItemName"
+msgstr "Шоковая винтовка (Shock Rifle)"
+
+msgid "ShockRiflePickup.PickupMessage"
+msgstr "Вы подобрали Шоковую винтовку."
+
+msgid "SniperAmmo.ItemName"
+msgstr "Электрические заряды"
+
+msgid "SniperAmmoPickup.PickupMessage"
+msgstr "Вы подобрали боеприпасы для Громобоя."
+
+msgid "SniperRifle.Description"
+msgstr "Громобой - это высокомощная энергетическая винтовка, способная разрушать даже самый тяжёлый панцирный доспех. Захват цели на дальней дистанции требует твёрдой руки, однако стабилизатор в оптическом прицеле значительно упрощает освоение этого оружия. Как только цель захвачена, оператор нажимает на спусковой крючок, нанося на неё протонную 'метку'. Через несколько миллисекунд винтовка испускает высоковольтную электрическую дугу, которая устремляется к разности потенциалов и аннигилирует цель."
+
+msgid "SniperRifle.ItemName"
+msgstr "Громобой (Lightning Gun)"
+
+msgid "SniperRiflePickup.PickupMessage"
+msgstr "Вы подобрали Громобой."
+
+msgid "SuperShockRifle.ItemName"
+msgstr "Супер Шоковая винтовка (Super Shock Rifle)"
+
+msgid "SuperShockRiflePickup.PickupMessage"
+msgstr "Вы подобрали Супер Шоковую винтовку."
+
+msgid "TransAmmo.ItemName"
+msgstr "Транслокатор (Translocator)"
+
+msgid "Translauncher.Description"
+msgstr "Транслокатор был изначально разработан исследовательским подразделением корпорации Liandri для экстренной эвакуации шахтёров при обрушении туннелей. Однако, стремительное расщепление и реконструкция материи могут приводить к ряду нежелательных эффектов, включая вспышки гнева и паранойи. Чтобы продлить карьеру нынешних участников Турнира, в низших лигах были введены ограничения на использование Транслокатора. Последняя модификация устройства оснащена камерой дистанционного управления, что исключительно полезно для разведки областей вне зоны видимости. Стоит заметить, что во время использования камеры пользователь фактически слеп и абсолютно беззащитен по отношению к своему непосредственному окружению."
+
+msgid "Translauncher.ItemName"
+msgstr "Транслокатор (Translocator)"
+
+msgid "Transpickup.PickupMessage"
+msgstr "Вы подобрали Транслокатор."
+
+msgid "WeaponLocker.LockerString"
+msgstr "Оружейная стойка"
+
+msgid "WeaponLocker.PickupMessage"
+msgstr "Вы пополнили запасы со стойки."

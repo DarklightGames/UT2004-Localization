@@ -1,0 +1,24 @@
+msgid ""
+msgstr ""
+"Language: en\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain\n"
+"Content-Transfer-Encoding: 8bit; charset=UTF-8\n"
+
+msgid "General.FrameWindow"
+msgstr "Unreal Level Editor"
+
+msgid "General.Start"
+msgstr "UnrealEd (Starting)"
+
+msgid "General.Exit"
+msgstr "UnrealEd (Exiting)"
+
+msgid "General.Run"
+msgstr "UnrealEd (Running)"
+
+msgid "General.Product"
+msgstr "UnrealEd"
+
+msgid "General.Abbreviation"
+msgstr "UEd"

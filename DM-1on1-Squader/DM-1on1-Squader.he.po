@@ -1,0 +1,51 @@
+msgid ""
+msgstr ""
+"Language: he\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain\n"
+"Content-Transfer-Encoding: 8bit; charset=UTF-8\n"
+
+msgid "LevelInfo0.Title"
+msgstr "Squader"
+
+msgid "LevelSummary.Title"
+msgstr "Squader"
+
+msgid "LevelSummary.Description"
+msgstr "?םירוקרזה רוא םע דדומתת ךיא ...ואישב ץחלה .רינרוטב דחא-לע-דחא לש םיליבומה םיברק-ודה ןמ המכ חראמ הזה רקה הנבמה םויכו ,ידוס יאבצ רקחמ ןקתממ קלח הז היה םעפ"
+
+msgid "ZoneInfo0.LocationName"
+msgstr "Super Shield-ה רוזא"
+
+msgid "ZoneInfo10.LocationName"
+msgstr "UDamage-ה תומלוא"
+
+msgid "ZoneInfo11.LocationName"
+msgstr "UDamage-ה תומלוא"
+
+msgid "ZoneInfo12.LocationName"
+msgstr "Super Shield-ה רוזא"
+
+msgid "ZoneInfo2.LocationName"
+msgstr "Minigun-ה תילעמ"
+
+msgid "ZoneInfo3.LocationName"
+msgstr "Flak-ה םלוא"
+
+msgid "ZoneInfo4.LocationName"
+msgstr "Flak-ה םלוא"
+
+msgid "ZoneInfo5.LocationName"
+msgstr "Double Health-ה רוזא"
+
+msgid "ZoneInfo6.LocationName"
+msgstr "Bio-Rifle-ה תניפ"
+
+msgid "ZoneInfo7.LocationName"
+msgstr "לודגה ןולחה רוזא"
+
+msgid "ZoneInfo8.LocationName"
+msgstr "לודגה ןולחה רוזא"
+
+msgid "ZoneInfo9.LocationName"
+msgstr "UDamage-ה תומלוא"

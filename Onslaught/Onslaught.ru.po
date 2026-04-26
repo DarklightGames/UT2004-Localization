@@ -1,0 +1,717 @@
+msgid ""
+msgstr ""
+"Language: ru\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain\n"
+"Content-Transfer-Encoding: 8bit; charset=UTF-8\n"
+
+msgid "ActionMessage_ONS.Messages[0]"
+msgstr "Добро пожаловать в обучение режима 'Натиск'."
+
+msgid "ActionMessage_ONS.Messages[1]"
+msgstr "В вашем распоряжении множество видов транспорта."
+
+msgid "ActionMessage_ONS.Messages[2]"
+msgstr "Клавиша взаимодействия используется для входа и выхода из техники."
+
+msgid "ActionMessage_ONS.Messages[3]"
+msgstr "Некоторый транспорт может перевозить пассажиров."
+
+msgid "ActionMessage_ONS.Messages[4]"
+msgstr "У каждой команды в режиме 'Натиск' есть Энергоядро."
+
+msgid "ActionMessage_ONS.Messages[5]"
+msgstr "Энергоядра соединены друг с другом через энергетические узлы."
+
+msgid "ActionMessage_ONS.Messages[6]"
+msgstr "Вы можете увидеть сеть энергетических узлов на тактической карте."
+
+msgid "ActionMessage_ONS.Messages[7]"
+msgstr "Цель - уничтожить Энергоядро команды противника."
+
+msgid "ActionMessage_ONS.Messages[8]"
+msgstr "Вы можете атаковать только те Узлы и Ядра, которые связаны с подконтрольными вам точками."
+
+msgid "ActionMessage_ONS.Messages[9]"
+msgstr "Чтобы захватить Узел связи, уничтожьте его, если он контролируется противником."
+
+msgid "ActionMessage_ONS.Messages[10]"
+msgstr "Коснитесь нейтральной Точки доступа энергии, чтобы создать союзный Узел связи."
+
+msgid "ActionMessage_ONS.Messages[11]"
+msgstr "Техника появляется рядом с союзными Узлами связи и вашим Энергоядром."
+
+msgid "ActionMessage_ONS.Messages[12]"
+msgstr "До тех пор, пока техника не сдвинется, она заблокирована для вражеской команды."
+
+msgid "ActionMessage_ONS.Messages[13]"
+msgstr "Связующая пушка - ваш единственный способ восстановить повреждённую технику и укрепить истощённые Узлы."
+
+msgid "ActionMessage_ONS.Messages[14]"
+msgstr "Поврежденные Энергоядра НЕЛЬЗЯ восстановить."
+
+msgid "ActionMessage_ONS.Messages[15]"
+msgstr "Постройте сеть Узлов, чтобы получить доступ к Энергоядру противника,"
+
+msgid "ActionMessage_ONS.Messages[16]"
+msgstr "а затем уничтожьте его."
+
+msgid "ActionMessage_ONS.Messages[17]"
+msgstr "На этом обучение режиму 'Натиск' завершено. Удачи."
+
+msgid "DamTypeAttackCraftMissle.DeathString"
+msgstr "%o не сумел уклониться от ракеты 'воздух-воздух', выпущенной %k."
+
+msgid "DamTypeAttackCraftMissle.FemaleSuicide"
+msgstr "%o эффектно разнесла себя на куски в небесах."
+
+msgid "DamTypeAttackCraftMissle.MaleSuicide"
+msgstr "%o эффектно разнёс себя на куски в небесах."
+
+msgid "DamTypeAttackCraftPlasma.DeathString"
+msgstr "%k напичкал %o плазмой из Раптора."
+
+msgid "DamTypeAttackCraftPlasma.FemaleSuicide"
+msgstr "%o поджарила себя собственным залпом плазмы."
+
+msgid "DamTypeAttackCraftPlasma.MaleSuicide"
+msgstr "%o поджарил себя собственным залпом плазмы."
+
+msgid "DamTypeChargingBeam.DeathString"
+msgstr "%o превратился в пепел под воздействием сдвоенных лучей %k."
+
+msgid "DamTypeChargingBeam.FemaleSuicide"
+msgstr "%o забыла, что нельзя скрещивать лучи."
+
+msgid "DamTypeChargingBeam.MaleSuicide"
+msgstr "%o забыл, что нельзя скрещивать лучи."
+
+msgid "DamTypeDestroyedVehicleRoadKill.DeathString"
+msgstr "Транспорт %k раздавил %o в лепёшку."
+
+msgid "DamTypeDestroyedVehicleRoadKill.FemaleSuicide"
+msgstr "%o стала жертвой техники, которую только что уничтожила."
+
+msgid "DamTypeDestroyedVehicleRoadKill.MaleSuicide"
+msgstr "%o стал жертвой техники, которую только что уничтожил."
+
+msgid "DamTypeHoverBikeHeadshot.DeathString"
+msgstr "%k снёс голову %o."
+
+msgid "DamTypeHoverBikePlasma.DeathString"
+msgstr "%k напичкал %o плазмой из Манты."
+
+msgid "DamTypeHoverBikePlasma.FemaleSuicide"
+msgstr "%o поджарила себя собственным залпом плазмы."
+
+msgid "DamTypeHoverBikePlasma.MaleSuicide"
+msgstr "%o поджарила себя собственным залпом плазмы."
+
+msgid "DamTypeONSAVRiLRocket.DeathString"
+msgstr "%k подорвал %o с помощью AVRiL."
+
+msgid "DamTypeONSAVRiLRocket.FemaleSuicide"
+msgstr "%o стреляла совсем не туда."
+
+msgid "DamTypeONSAVRiLRocket.MaleSuicide"
+msgstr "%o стрелял совсем не туда."
+
+msgid "DamTypeONSChainGun.DeathString"
+msgstr "%o превратился в дуршлаг под шквалом пуль из минигана %k."
+
+msgid "DamTypeONSChainGun.FemaleSuicide"
+msgstr "%o оказалась под шквальным огнём собственного минигана."
+
+msgid "DamTypeONSChainGun.MaleSuicide"
+msgstr "%o оказался под шквальным огнём собственного минигана."
+
+msgid "DamTypeONSGrenade.DeathString"
+msgstr "%o превратился в кровавое облако, пытаясь поиграть с 'шариком' %k..."
+
+msgid "DamTypeONSGrenade.FemaleSuicide"
+msgstr "%o, ну какая же ты недотёпа, гранаты нужно кидать во врагов..."
+
+msgid "DamTypeONSGrenade.MaleSuicide"
+msgstr "%o, ну какой же ты недотёпа, гранаты нужно кидать во врагов..."
+
+msgid "DamTypeONSMine.DeathString"
+msgstr "%o нарушил частную собственность %k."
+
+msgid "DamTypeONSMine.FemaleSuicide"
+msgstr "%o не удалось миновать свою смерть."
+
+msgid "DamTypeONSMine.MaleSuicide"
+msgstr "%o не удалось миновать свою смерть."
+
+msgid "DamTypeONSRVBlade.DeathString"
+msgstr "%o укоротился."
+
+msgid "DamTypeONSRVBlade.FemaleSuicide"
+msgstr "%o укоротилась."
+
+msgid "DamTypeONSRVBlade.MaleSuicide"
+msgstr "%o укоротился."
+
+msgid "DamTypeONSVehicle.DeathString"
+msgstr "%o попал в аварию."
+
+msgid "DamTypeONSVehicle.FemaleSuicide"
+msgstr "%o попала в аварию."
+
+msgid "DamTypeONSVehicle.MaleSuicide"
+msgstr "%o попал в аварию."
+
+msgid "DamTypeONSVehicleExplosion.DeathString"
+msgstr "%k решил, что его техника эффективнее в виде взрыва. %o согласен (посмертно)."
+
+msgid "DamTypeONSVehicleExplosion.FemaleSuicide"
+msgstr "%o не рассчитала радиус подрыва техники."
+
+msgid "DamTypeONSVehicleExplosion.MaleSuicide"
+msgstr "%o не рассчитал радиус подрыва техники."
+
+msgid "DamTypeONSWeb.DeathString"
+msgstr "%o оказался в плену пут %k."
+
+msgid "DamTypeONSWeb.FemaleSuicide"
+msgstr "%o пришла к липкому финалу."
+
+msgid "DamTypeONSWeb.MaleSuicide"
+msgstr "%o пришёл к липкому финалу."
+
+msgid "DamTypePRVCombo.DeathString"
+msgstr "%o не удалось сбежать от сокрушительной мощи 'небесного' комбо игрока %k."
+
+msgid "DamTypePRVCombo.FemaleSuicide"
+msgstr "Поспешность в детонации небесных мин стоила %o жизни."
+
+msgid "DamTypePRVCombo.MaleSuicide"
+msgstr "Поспешность в детонации небесных мин стоила %o жизни."
+
+msgid "DamTypePRVLaser.DeathString"
+msgstr "%k поджарил %o лазером."
+
+msgid "DamTypePRVLaser.FemaleSuicide"
+msgstr "%o обратила мощь своего лазера против самой себя."
+
+msgid "DamTypePRVLaser.MaleSuicide"
+msgstr "%o обратил мощь своего лазера против самого себя."
+
+msgid "DamTypePancake.DeathString"
+msgstr "%k раздавил %o в лепёшку."
+
+msgid "DamTypePancake.FemaleSuicide"
+msgstr "%o была раздавлена."
+
+msgid "DamTypePancake.MaleSuicide"
+msgstr "%o был раздавлен."
+
+msgid "DamTypeRoadkill.DeathString"
+msgstr "%k не заметил %o у себя под колёсами."
+
+msgid "DamTypeRoadkill.FemaleSuicide"
+msgstr "%o не уследила за своей машиной и попала под колёса."
+
+msgid "DamTypeRoadkill.MaleSuicide"
+msgstr "%o не уследил за своей машиной и попала под колёса."
+
+msgid "DamTypeSkyMine.DeathString"
+msgstr "%o налетел на мину %k. Кто-то сегодня был не очень внимателен."
+
+msgid "DamTypeSkyMine.FemaleSuicide"
+msgstr "%o протестировала свою мину. Результат: полное соответствие техническим характеристикам!."
+
+msgid "DamTypeSkyMine.MaleSuicide"
+msgstr "%o протестировал свою мину. Результат: полное соответствие техническим характеристикам!."
+
+msgid "DamTypeTankShell.DeathString"
+msgstr "%k не поскупился на снаряд, оставив от %o лишь горстку тлеющих ошмётков."
+
+msgid "DamTypeTankShell.FemaleSuicide"
+msgstr "%o произвела преждевременный запуск ракеты."
+
+msgid "DamTypeTankShell.MaleSuicide"
+msgstr "%o произвёл преждевременный запуск ракеты."
+
+msgid "DamTypeTurretBeam.DeathString"
+msgstr "%o отличным проводником для турели %k."
+
+msgid "DamTypeTurretBeam.FemaleSuicide"
+msgstr "%o совершила невероятное: умудрилась подстрелить себя из собственной турели."
+
+msgid "DamTypeTurretBeam.MaleSuicide"
+msgstr "%o совершил невероятное: умудрился подстрелить себя из собственной турели."
+
+msgid "MutBigWheels.FriendlyName"
+msgstr "Большие колёса"
+
+msgid "MutBigWheels.Description"
+msgstr "Размер колёс транспортного средства зависит от вашей эффективности в игре."
+
+msgid "MutLightweightVehicles.DisplayText"
+msgstr "Множитель импульса"
+
+msgid "MutLightweightVehicles.DescText"
+msgstr "От получаемого урона транспортные средства приобретают импульс, кратный этому значению."
+
+msgid "MutLightweightVehicles.FriendlyName"
+msgstr "Легковесный транспорт"
+
+msgid "MutLightweightVehicles.Description"
+msgstr "Транспортные средства сильнее отлетают при попадании по ним."
+
+msgid "MutOnslaughtWeapons.ONSWeaponDisplayText[0]"
+msgstr "Разрешить AVRiL"
+
+msgid "MutOnslaughtWeapons.ONSWeaponDisplayText[1]"
+msgstr "Заменить на AVRiL"
+
+msgid "MutOnslaughtWeapons.ONSWeaponDisplayText[2]"
+msgstr "Разрешить Миноукладчик"
+
+msgid "MutOnslaughtWeapons.ONSWeaponDisplayText[3]"
+msgstr "Заменить на Миноукладчик"
+
+msgid "MutOnslaughtWeapons.ONSWeaponDisplayText[4]"
+msgstr "Разрешить Гранатомёт"
+
+msgid "MutOnslaughtWeapons.ONSWeaponDisplayText[5]"
+msgstr "Заменить на Гранатомёт"
+
+msgid "MutOnslaughtWeapons.ONSWeaponDescText[0]"
+msgstr "Определяет наличие AVRiL в составе доступного вооружения."
+
+msgid "MutOnslaughtWeapons.ONSWeaponDescText[1]"
+msgstr "Заменить это оружие на AVRiL."
+
+msgid "MutOnslaughtWeapons.ONSWeaponDescText[2]"
+msgstr "Определяет наличие Миноукладчика в составе доступного вооружения."
+
+msgid "MutOnslaughtWeapons.ONSWeaponDescText[3]"
+msgstr "Заменить это оружие на Миноукладчик."
+
+msgid "MutOnslaughtWeapons.ONSWeaponDescText[4]"
+msgstr "Определяет наличие Гранатомёта в составе доступного вооружения"
+
+msgid "MutOnslaughtWeapons.ONSWeaponDescText[5]"
+msgstr "Заменить это оружие на Гранатомёт."
+
+msgid "MutOnslaughtWeapons.FriendlyName"
+msgstr "Орудия 'Натиска'"
+
+msgid "MutOnslaughtWeapons.Description"
+msgstr "Включить вооружение из режима 'Натиск' в другие игровые режимы."
+
+msgid "MutWheeledVehicleStunts.FriendlyName"
+msgstr "Каскадёрский транспорт"
+
+msgid "MutWheeledVehicleStunts.Description"
+msgstr "Игроки могут совершать прыжки на колёсном транспорте. Удерживайте клавишу приседания для зарядки прыжка, затем отпустите её для совершения прыжка. Транспортом также можно управлять в полете.."
+
+msgid "ONSAVRiL.Description"
+msgstr "AVRiL, или же противотранспортный ракетный комплекс, поражает цели самонаводящимися ракетами, которые наносят сокрушительный урон."
+
+msgid "ONSAVRiL.ItemName"
+msgstr "AVRiL"
+
+msgid "ONSAVRiLAmmo.ItemName"
+msgstr "Противотранспортные ракеты"
+
+msgid "ONSAVRiLAmmoPickup.PickupMessage"
+msgstr "Вы подобрали противотранспортные ракеты"
+
+msgid "ONSAVRiLPickup.PickupMessage"
+msgstr "Вы подобрали AVRiL."
+
+msgid "ONSAttackCraft.VehiclePositionString"
+msgstr "в Рапторе"
+
+msgid "ONSAttackCraft.VehicleNameString"
+msgstr "Раптор"
+
+msgid "ONSCrosshairs.Crosshair<0>.FriendlyName"
+msgstr "Круглый (3)"
+
+msgid "ONSCrosshairs.Crosshair<1>.FriendlyName"
+msgstr "Круглый (4)"
+
+msgid "ONSCrosshairs.Crosshair<2>.FriendlyName"
+msgstr "Круглый (5)"
+
+msgid "ONSDaredevilMessage.StuntInfoString1"
+msgstr "Сорвиголова! Уровень "
+
+msgid "ONSDaredevilMessage.StuntInfoString2"
+msgstr ", "
+
+msgid "ONSDaredevilMessage.StuntInfoString3"
+msgstr "м"
+
+msgid "ONSDaredevilMessage.StuntInfoString4"
+msgstr "Вращение: "
+
+msgid "ONSDaredevilMessage.StuntInfoString5"
+msgstr "Переворот: "
+
+msgid "ONSDaredevilMessage.StuntInfoString6"
+msgstr "Бочка: "
+
+msgid "ONSDaredevilMessage.StuntInfoString7"
+msgstr ", "
+
+msgid "ONSDaredevilMessage.StuntInfoString8"
+msgstr " cек."
+
+msgid "ONSDaredevilMessage.StuntDegrees"
+msgstr "°"
+
+msgid "ONSGrenadeAmmo.ItemName"
+msgstr "Гранаты"
+
+msgid "ONSGrenadeAmmoPickup.PickupMessage"
+msgstr "Вы подобрали несколько гранат"
+
+msgid "ONSGrenadeLauncher.Description"
+msgstr "Гранатомёт MGG (Magnetic Grenade Gun) поражает цели магнитными гранатами, прочно закрепляющимися на вражеских бойцах и технике."
+
+msgid "ONSGrenadeLauncher.ItemName"
+msgstr "Гранатомёт (Grenade Launcher)"
+
+msgid "ONSGrenadePickup.PickupMessage"
+msgstr "Вы подобрали Гранатомёт."
+
+msgid "ONSHoverBike.VehiclePositionString"
+msgstr "в Манте"
+
+msgid "ONSHoverBike.VehicleNameString"
+msgstr "Манта"
+
+msgid "ONSHoverTank.VehiclePositionString"
+msgstr "в Голиафе"
+
+msgid "ONSHoverTank.VehicleNameString"
+msgstr "Голиаф"
+
+msgid "ONSLinkDesignMessage.SaveSetupString"
+msgstr "Схема узлов связи успешно сохранена."
+
+msgid "ONSLinkDesignMessage.LoadSetupString"
+msgstr "Схема узлов связи успешно загружена."
+
+msgid "ONSLinkDesignMessage.SaveFailedString"
+msgstr "Невозможно перезаписать официальную конфигурацию узлов."
+
+msgid "ONSLinkDesignMessage.LoadFailedString"
+msgstr "Не удалось загрузить конфигурацию узлов связи, так как схемы с таким именем не существует."
+
+msgid "ONSLinkDesignMessage.DeleteSetupString"
+msgstr "Конфигурация узлов связи успешно удалена."
+
+msgid "ONSLinkDesignMessage.DeleteOfficialFailedString"
+msgstr "Невозможно удалить официальную конфигурацию узлов связи!"
+
+msgid "ONSLinkDesignMessage.DeleteNothingString"
+msgstr "Ошибка удаления схемы связи: конфигурация с указанным именем не найдена."
+
+msgid "ONSLinkDesignMessage.NoPathToPowerCoreString"
+msgstr "Невозможно сохранить конфигурацию узлов: между Энергоядрами должна быть выстроена непрерывная цепочка связей."
+
+msgid "ONSLinkDesignMessage.LoadFailedNoPathToCoreString"
+msgstr "Невозможно загрузить конфигурацию узлов: между Энергоядрами должна быть выстроена непрерывная цепочка связей."
+
+msgid "ONSMineAmmo.ItemName"
+msgstr "Мины-паразиты"
+
+msgid "ONSMineAmmoPickup.PickupMessage"
+msgstr "Вы подбрали несколько мин-паразитов"
+
+msgid "ONSMineLayer.Description"
+msgstr "Паучий миноукладчик используется для размещения паучьих мин-паразитов - автономных мобильных мин, эффективных против пехоты и техники."
+
+msgid "ONSMineLayer.ItemName"
+msgstr "Миноукладчик (Mine Layer)"
+
+msgid "ONSMineLayerPickup.PickupMessage"
+msgstr "Вы подобрали Миноукладчик."
+
+msgid "ONSOnslaughtGame.ONSPropsDisplayText[0]"
+msgstr "Распад ядра в овертайме"
+
+msgid "ONSOnslaughtGame.ONSPropsDisplayText[1]"
+msgstr "Случайная сеть связей при перезагрузке"
+
+msgid "ONSOnslaughtGame.ONSPropsDisplayText[2]"
+msgstr "Команды меняются сторонами после сброса"
+
+msgid "ONSOnslaughtGame.ONSPropDescText[0]"
+msgstr "В дополнительное время Энергоядра теряют не более этого количества здоровья каждую секунду."
+
+msgid "ONSOnslaughtGame.ONSPropDescText[1]"
+msgstr "После сброса новая схема узлов будет выбрана случайным образом."
+
+msgid "ONSOnslaughtGame.ONSPropDescText[2]"
+msgstr "После сброса команды поменяются сторонами и будут защищать то силовое ядро, которое до этого атаковали."
+
+msgid "ONSOnslaughtGame.ONSHints<0>"
+msgstr "Если вы получили предупреждение о наведении ракеты, постарайтесь поскорее скрыться из виду!"
+
+msgid "ONSOnslaughtGame.ONSHints<1>"
+msgstr "Ракеты 'Раптора' автоматически наводятся на 'Мант' и других 'Рапторов'."
+
+msgid "ONSOnslaughtGame.ONSHints<2>"
+msgstr "Управляя 'Раптором' нажмите %JUMP%, чтобы взлететь выше, и %DUCK%, чтобы опуститься ниже."
+
+msgid "ONSOnslaughtGame.ONSHints<3>"
+msgstr "'Манта' может резко прижиматься к земле, чтобы давить врагов; для этого нажмите %DUCK% или %ALTFIRE%."
+
+msgid "ONSOnslaughtGame.ONSHints<4>"
+msgstr "Нажмите %JUMP%, чтобы выполнить разворот на 180° на 'Хеллбендере' или 'Скорпионе'."
+
+msgid "ONSOnslaughtGame.ONSHints<5>"
+msgstr "'Манта' - единственный транспорт, способный подпрыгивать."
+
+msgid "ONSOnslaughtGame.ONSHints<6>"
+msgstr "В развернутом состоянии 'Левиафан' крайне уязвим для атак с воздуха."
+
+msgid "ONSOnslaughtGame.ONSHints<7>"
+msgstr "Вы можете чинить союзную технику с помощью альтернативного режима стрельбы Связующей пушки."
+
+msgid "ONSOnslaughtGame.ONSHints<8>"
+msgstr "Вы можете восстанавливать союзный узел связи с помощью альтернативного режима стрельбы Связующей пушки."
+
+msgid "ONSOnslaughtGame.ONSHints<9>"
+msgstr "Целостность главного Энергоядра невозможно восстановить, так что защищайте его любой ценой!"
+
+msgid "ONSOnslaughtGame.ONSHints<10>"
+msgstr "Нажмите %TOGGLERADARMAP%, чтобы показать или скрыть радар."
+
+msgid "ONSOnslaughtGame.ONSHints<11>"
+msgstr "Взрыв техники поблизости может ранить или убить вас."
+
+msgid "ONSOnslaughtGame.ONSHints<12>"
+msgstr "Вражеские мины-пауки можно уничтожить любыми средствами, но некоторые виды оружия справляются с ними лучше других."
+
+msgid "ONSOnslaughtGame.ONSHints<13>"
+msgstr "Нажатие %USE% на узле связи позволяет телепортироваться к любому другому узлу, подконтрольному вашей команде."
+
+msgid "ONSOnslaughtGame.ONSHints<14>"
+msgstr "Вы не сможете возродиться на узле, который находится под атакой, даже если ваша команда его контролирует."
+
+msgid "ONSOnslaughtGame.ONSHints<15>"
+msgstr "В случае вашей смерти все выпущенные вами мины-пауки и гранаты взорвутся."
+
+msgid "ONSOnslaughtGame.ONSHints<16>"
+msgstr "Нажмите %VOICETALK% для использования голосовой связи с командой."
+
+msgid "ONSOnslaughtGame.ONSHints<17>"
+msgstr "%BASEPATH 0% укажет путь к ближайшему узлу или ядру, который может атаковать красная команда, а %BASEPATH 1% сделает то же самое для синей."
+
+msgid "ONSOnslaughtGame.ONSHints<18>"
+msgstr "Нажмите %TOGGLEBEHINDVIEW%, чтобы переключить вид от первого или третьего лица в технике."
+
+msgid "ONSOnslaughtGame.ONSHints<19>"
+msgstr "Ракеты AVRiL будут наводиться на занятую вражескую технику, пока вы удерживаете на ней перекрестие прицела."
+
+msgid "ONSOnslaughtGame.ONSHints<20>"
+msgstr "Обнаружив цель с помощью AVRiL, нажмите альтернативный огонь, чтобы увеличить кратность прицела и зафиксироваться на этой цели."
+
+msgid "ONSOnslaughtGame.ONSHints<21>"
+msgstr "Зелёный индикатор над оружейной стойкой означает, что в ней доступны дополнительные боеприпасы."
+
+msgid "ONSOnslaughtGame.ONSHints<22>"
+msgstr "Атакуйте те узлы, над которыми в небо бьют лучи цвета вражеской команды."
+
+msgid "ONSOnslaughtGame.ONSHints<23>"
+msgstr "Вы не можете атаковать ядро или узлы, пока они защищены щитом. Снимите щит, захватив связанный с ним узел."
+
+msgid "ONSOnslaughtGame.ONSHints<24>"
+msgstr "Гранатомёт стреляет липучими гранатами, которые крепятся к технике и игрокам. Вы должны взрывать их самостоятельно альтернативным режимом стрельбы (нажмите %ALTFIRE%)."
+
+msgid "ONSOnslaughtGame.ONSHints<25>"
+msgstr "Бомбардировщик, вызванный Целеуказателем, может быть сбит вражеским огнём."
+
+msgid "ONSOnslaughtGame.ONSHints<26>"
+msgstr "В режиме 'Натиск' команда получает 2 очка за победу в основное время и 1 очко за победу в овертайме."
+
+msgid "ONSOnslaughtGame.GameName"
+msgstr "Натиск"
+
+msgid "ONSOnslaughtGame.Description"
+msgstr "Чтобы добраться до вражеского Энергоядраядра, вашей команде нужно захватывать узлы, выстраивая из них цепочку. Установив связь со следующим узлом в цепи, вы получите возможность отбить его у противника. Просто коснитесь узла, чтобы начать захват, и не забудьте про Связующую пушку - её альтернативный режим стрельбы значительно ускоряет этот процесс. Как только путь к вражескому Энергоядру будет открыт, бросайте все силы на его уничтожение!"
+
+msgid "ONSOnslaughtMessage.RedTeamDominatesString"
+msgstr "Красная команда одержала победу!"
+
+msgid "ONSOnslaughtMessage.BlueTeamDominatesString"
+msgstr "Синяя команда одержала победу!"
+
+msgid "ONSOnslaughtMessage.RedTeamPowerCoreString"
+msgstr "Узел связи Красной команды построен!"
+
+msgid "ONSOnslaughtMessage.BlueTeamPowerCoreString"
+msgstr "Узел связи Синей команды построен!"
+
+msgid "ONSOnslaughtMessage.VehicleLockedString"
+msgstr "Транспорт заблокирован!"
+
+msgid "ONSOnslaughtMessage.InvincibleCoreString"
+msgstr "Невозможно повредить узел, не имеющий связи!"
+
+msgid "ONSOnslaughtMessage.UnattainableNodeString"
+msgstr "Невозможно захватить узел, не имеющий связи!"
+
+msgid "ONSOnslaughtMessage.RedPowerCoreAttackedString"
+msgstr "Энергоядро Красной команды атаковано!"
+
+msgid "ONSOnslaughtMessage.BluePowerCoreAttackedString"
+msgstr "Энергоядро Синей команды атаковано!"
+
+msgid "ONSOnslaughtMessage.RedPowerNodeAttackedString"
+msgstr "Узел связи Красной команды атакован!"
+
+msgid "ONSOnslaughtMessage.BluePowerNodeAttackedString"
+msgstr "Узел связи Синей команды атакован!"
+
+msgid "ONSOnslaughtMessage.InWayOfVehicleSpawnString"
+msgstr "Вы препятствуете появлению транспорта!"
+
+msgid "ONSOnslaughtMessage.MissileLockOnString"
+msgstr "Ракета наведена!"
+
+msgid "ONSOnslaughtMessage.UnpoweredString"
+msgstr "Турель обесточена!"
+
+msgid "ONSOnslaughtMessage.RedPowerCoreDestroyedString"
+msgstr "Энергоядро Красной команды уничтожено"
+
+msgid "ONSOnslaughtMessage.BluePowerCoreDestroyedString"
+msgstr "Энергоядро Синей команды уничтожено"
+
+msgid "ONSOnslaughtMessage.RedPowerNodeDestroyedString"
+msgstr "Узел связи Красной команды уничтожен"
+
+msgid "ONSOnslaughtMessage.BluePowerNodeDestroyedString"
+msgstr "Узел связи Синей команды уничтожен"
+
+msgid "ONSOnslaughtMessage.RedPowerCoreCriticalString"
+msgstr "Красное ядро на грани уничтожения!"
+
+msgid "ONSOnslaughtMessage.BluePowerCoreCriticalString"
+msgstr "Синее ядро на грани уничтожения!"
+
+msgid "ONSOnslaughtMessage.PressUseToTeleportString"
+msgstr "Нажмите 'Использовать' для телепортации к другому узлу"
+
+msgid "ONSOnslaughtMessage.RedPowerCoreVulnerableString"
+msgstr "Красное Энергоядро уязвимо!"
+
+msgid "ONSOnslaughtMessage.BluePowerCoreVulnerableString"
+msgstr "Синее Энергоядро уязвимо!"
+
+msgid "ONSOnslaughtMessage.RedPowerNodeUnderConstructionString"
+msgstr "Красные возводят Узел связи!"
+
+msgid "ONSOnslaughtMessage.BluePowerNodeUnderConstructionString"
+msgstr "Синие возводят Узел связи!"
+
+msgid "ONSOnslaughtMessage.RedPowerCoreDamagedString"
+msgstr "Прочность Красного Энергоядра: 50%!"
+
+msgid "ONSOnslaughtMessage.BluePowerCoreDamagedString"
+msgstr "Прочность Синего Энергоядра: 50%!"
+
+msgid "ONSOnslaughtMessage.RedPowerNodeSeveredString"
+msgstr "Узел связи Красной команды изолирован!"
+
+msgid "ONSOnslaughtMessage.BluePowerNodeSeveredString"
+msgstr "Узел связи Синей команды изолирован!"
+
+msgid "ONSOnslaughtMessage.PowerCoresAreDrainingString"
+msgstr "Энергоядро разрушается!"
+
+msgid "ONSOnslaughtMessage.UnhealablePowerCoreString"
+msgstr "Вы не можете восстанавливать целостность Энергоядра!"
+
+msgid "ONSOnslaughtMessage.AvrilLockOnString"
+msgstr "Ракета с тепловым наведением приближается!"
+
+msgid "ONSOnslaughtMessage.CameraDeploy"
+msgstr "Нажмите кнопку альтернативного режима стрельбы для размещения камеры!"
+
+msgid "ONSOnslaughtMessage.MoveReticle"
+msgstr "Используйте клавиши движения вперед и стрейфа (бокового движения) для наведения прицела."
+
+msgid "ONSOnslaughtMessage.SPMAAcquiredString"
+msgstr "Артиллерийская установка SPMA под вашим контролем"
+
+msgid "ONSPRV.VehiclePositionString"
+msgstr "в Хеллбендере"
+
+msgid "ONSPRV.VehicleNameString"
+msgstr "Хеллбендер"
+
+msgid "ONSPRVRearGunPawn.VehiclePositionString"
+msgstr "за передней турелью Хеллбендера"
+
+msgid "ONSPRVRearGunPawn.VehicleNameString"
+msgstr "Передняя турель Хеллбендера"
+
+msgid "ONSPRVSideGunPawn.VehiclePositionString"
+msgstr "за боковой турелью Хеллбендера"
+
+msgid "ONSPRVSideGunPawn.VehicleNameString"
+msgstr "Боковая турель Хеллбендера"
+
+msgid "ONSPowerCore.ObjectiveStringSuffix"
+msgstr " Энергоядро"
+
+msgid "ONSPowerNode.NeutralString"
+msgstr "Нейтральный Узел связи"
+
+msgid "ONSPowerNode.ConstructingString"
+msgstr " возводит Узел связи"
+
+msgid "ONSPowerNode.ObjectiveStringSuffix"
+msgstr " Узел связи"
+
+msgid "ONSRV.VehiclePositionString"
+msgstr "в Скорпионе"
+
+msgid "ONSRV.VehicleNameString"
+msgstr "Скорпион"
+
+msgid "ONSStationaryWeaponPawn.VehiclePositionString"
+msgstr "управляет Энергетической турелью"
+
+msgid "ONSStationaryWeaponPawn.VehicleNameString"
+msgstr "Энергетическая турель"
+
+msgid "ONSTankSecondaryTurretPawn.VehiclePositionString"
+msgstr "за Миниган-турелью Голиафа"
+
+msgid "ONSTankSecondaryTurretPawn.VehicleNameString"
+msgstr "Миниган-турель Голиафа"
+
+msgid "ONSVehicleKillMessage.KillString[0]"
+msgstr "Дорожное убийство!"
+
+msgid "ONSVehicleKillMessage.KillString[1]"
+msgstr "Сбил и смылся!"
+
+msgid "ONSVehicleKillMessage.KillString[2]"
+msgstr "Дорожная ярость!"
+
+msgid "ONSVehicleKillMessage.KillString[3]"
+msgstr "Бойня на колёсах!"
+
+msgid "ONSVehicleKillMessage.KillString[4]"
+msgstr "В лепёшку!"
+
+msgid "ONSVehicleKillMessage.KillString[5]"
+msgstr "Зоркий глаз!"
+
+msgid "ONSVehicleKillMessage.KillString[6]"
+msgstr "Ас!"
+
+msgid "ONSVehicleKillMessage.KillString[7]"
+msgstr "Бампер в бампер!"

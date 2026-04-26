@@ -1,0 +1,51 @@
+msgid ""
+msgstr ""
+"Language: ru\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain\n"
+"Content-Transfer-Encoding: 8bit; charset=UTF-8\n"
+
+msgid "LevelInfo0.Title"
+msgstr "Osiris 2"
+
+msgid "LevelSummary.Title"
+msgstr "Osiris 2"
+
+msgid "LevelSummary.Description"
+msgstr "Песок смешивается с потом, образуя зернистый слой на коже, от которого зудит под доспехами. Воздух пропитан озоном от разрядов и запахом запёкшейся крови. Из тьмы гробниц внизу доносится нечеловеческий крик, возвещающий о смерти одного из твоих бесчисленных врагов. Твоё единственное сожаление, что это не ты нанёс последний удар. Время сражаться."
+
+msgid "ZoneInfo0.LocationName"
+msgstr "Подземный храм"
+
+msgid "ZoneInfo1.LocationName"
+msgstr "Верхние коридоры"
+
+msgid "ZoneInfo10.LocationName"
+msgstr "Помещение с Осколочной пушкой"
+
+msgid "ZoneInfo11.LocationName"
+msgstr "Нижний коридор"
+
+msgid "ZoneInfo2.LocationName"
+msgstr "Верхние коридоры"
+
+msgid "ZoneInfo3.LocationName"
+msgstr "Внутренний двор"
+
+msgid "ZoneInfo4.LocationName"
+msgstr "Точка появления Суперщита"
+
+msgid "ZoneInfo5.LocationName"
+msgstr "Верхние коридоры"
+
+msgid "ZoneInfo6.LocationName"
+msgstr "Верхние коридоры"
+
+msgid "ZoneInfo7.LocationName"
+msgstr "Нижний коридор"
+
+msgid "ZoneInfo8.LocationName"
+msgstr "Комната Шоковой винтовки"
+
+msgid "ZoneInfo9.LocationName"
+msgstr "Гробница с Ракетной установкой"

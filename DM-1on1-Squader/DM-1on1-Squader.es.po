@@ -1,0 +1,51 @@
+msgid ""
+msgstr ""
+"Language: es\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain\n"
+"Content-Transfer-Encoding: 8bit; charset=UTF-8\n"
+
+msgid "LevelInfo0.Title"
+msgstr "Squader"
+
+msgid "LevelSummary.Title"
+msgstr "Squader"
+
+msgid "LevelSummary.Description"
+msgstr "En tiempos parte de un complejo secreto de investigación militar, esta fría estructura acoge ahora algunos de los 1 contra 1 del Torneo. La presión es abrumadora... ¿podrás soportar los focos?"
+
+msgid "ZoneInfo0.LocationName"
+msgstr "Zona de Superescudo"
+
+msgid "ZoneInfo10.LocationName"
+msgstr "Salas de Daño Doble"
+
+msgid "ZoneInfo11.LocationName"
+msgstr "Salas de Daño Doble"
+
+msgid "ZoneInfo12.LocationName"
+msgstr "Zona de Superescudo"
+
+msgid "ZoneInfo2.LocationName"
+msgstr "Ascensor de Ametralladora"
+
+msgid "ZoneInfo3.LocationName"
+msgstr "Cámara de Antiaéreo"
+
+msgid "ZoneInfo4.LocationName"
+msgstr "Cámara de Antiaéreo"
+
+msgid "ZoneInfo5.LocationName"
+msgstr "Doble Salud"
+
+msgid "ZoneInfo6.LocationName"
+msgstr "Esquina del Bio Rifle"
+
+msgid "ZoneInfo7.LocationName"
+msgstr "Zona de Gran Ventana"
+
+msgid "ZoneInfo8.LocationName"
+msgstr "Zona de Gran Ventana"
+
+msgid "ZoneInfo9.LocationName"
+msgstr "Salas de Daño Doble"

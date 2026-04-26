@@ -1,0 +1,21 @@
+msgid ""
+msgstr ""
+"Language: ru\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain\n"
+"Content-Transfer-Encoding: 8bit; charset=UTF-8\n"
+
+msgid "General.Start"
+msgstr "Unreal Tournament 2003 (Запускается)"
+
+msgid "General.Exit"
+msgstr "Unreal Tournament 2003 (Закрывается)"
+
+msgid "General.Run"
+msgstr "Unreal Tournament 2003 (Запущен)"
+
+msgid "General.Product"
+msgstr "Unreal Tournament 2003"
+
+msgid "General.Abbreviation"
+msgstr "UT2003"

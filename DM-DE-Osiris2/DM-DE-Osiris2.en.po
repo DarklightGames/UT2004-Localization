@@ -1,0 +1,51 @@
+msgid ""
+msgstr ""
+"Language: en\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain\n"
+"Content-Transfer-Encoding: 8bit; charset=UTF-8\n"
+
+msgid "LevelInfo0.Title"
+msgstr "Osiris 2"
+
+msgid "LevelSummary.Title"
+msgstr "Osiris 2"
+
+msgid "LevelSummary.Description"
+msgstr "The sand mixes with your sweat, forming a gritty layer on your skin that makes you itch under your armor. The air reeks of electrostatic discharge and dried blood. From the darkness of the tombs below an inhuman scream marks the death of one of your countless enemies. Your only regret is that you're not the one who got the frag. Time to fight."
+
+msgid "ZoneInfo0.LocationName"
+msgstr "Underground Temple"
+
+msgid "ZoneInfo1.LocationName"
+msgstr "Upper Hallways"
+
+msgid "ZoneInfo10.LocationName"
+msgstr "Flak Cannon Room"
+
+msgid "ZoneInfo11.LocationName"
+msgstr "Lower Hallway"
+
+msgid "ZoneInfo2.LocationName"
+msgstr "Upper Hallways"
+
+msgid "ZoneInfo3.LocationName"
+msgstr "Main Courtyard"
+
+msgid "ZoneInfo4.LocationName"
+msgstr "Super Shield Room"
+
+msgid "ZoneInfo5.LocationName"
+msgstr "Upper Hallways"
+
+msgid "ZoneInfo6.LocationName"
+msgstr "Upper Hallways"
+
+msgid "ZoneInfo7.LocationName"
+msgstr "Lower Hallway"
+
+msgid "ZoneInfo8.LocationName"
+msgstr "Shock Rifle Room"
+
+msgid "ZoneInfo9.LocationName"
+msgstr "Rocket Launcher Tomb"

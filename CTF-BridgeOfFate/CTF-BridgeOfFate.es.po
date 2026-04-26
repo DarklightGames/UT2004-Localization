@@ -1,0 +1,132 @@
+msgid ""
+msgstr ""
+"Language: es\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain\n"
+"Content-Transfer-Encoding: 8bit; charset=UTF-8\n"
+
+msgid "LevelInfo0.Title"
+msgstr "Puente del Destino"
+
+msgid "LevelSummary.Title"
+msgstr "Puente del Destino"
+
+msgid "LevelSummary.Description"
+msgstr "Dos bandos, una gran caverna que los separa, un puente que une cada lado, cruzando el vacío que los separa, el vacío que une la esperanza y la desesperación."
+
+msgid "ZoneInfo0.LocationName"
+msgstr "Caverna Central"
+
+msgid "ZoneInfo1.LocationName"
+msgstr "Entrada de Escudo Azul"
+
+msgid "ZoneInfo10.LocationName"
+msgstr "Sala de Pilares Azul"
+
+msgid "ZoneInfo11.LocationName"
+msgstr "Sala de Bandera Azul"
+
+msgid "ZoneInfo12.LocationName"
+msgstr "Lado Trasero de Cohete Azul"
+
+msgid "ZoneInfo13.LocationName"
+msgstr "Entrada de Rifle Bio. Azul"
+
+msgid "ZoneInfo14.LocationName"
+msgstr "Sala de Bandera Roja"
+
+msgid "ZoneInfo15.LocationName"
+msgstr "Entrada de Rifle Bio. Rojo"
+
+msgid "ZoneInfo16.LocationName"
+msgstr "Entrada de Escudo Rojo"
+
+msgid "ZoneInfo17.LocationName"
+msgstr "Entrada de Escudo Rojo"
+
+msgid "ZoneInfo18.LocationName"
+msgstr "Entrada de Rifle Bio. Rojo"
+
+msgid "ZoneInfo19.LocationName"
+msgstr "Sala de Pilares Roja"
+
+msgid "ZoneInfo2.LocationName"
+msgstr "Entrada de Rifle Bio. Azul"
+
+msgid "ZoneInfo20.LocationName"
+msgstr "Entrada de Rifle Bio. Rojo"
+
+msgid "ZoneInfo21.LocationName"
+msgstr "Sala de Bandera Roja"
+
+msgid "ZoneInfo22.LocationName"
+msgstr "Lado Delantero Antiaéreo Rojo"
+
+msgid "ZoneInfo23.LocationName"
+msgstr "Entrada de Escudo Rojo"
+
+msgid "ZoneInfo24.LocationName"
+msgstr "Entrada de Escudo Azul"
+
+msgid "ZoneInfo25.LocationName"
+msgstr "Entrada de Escudo Azul"
+
+msgid "ZoneInfo26.LocationName"
+msgstr "Entrada de Rifle Bio. Azul"
+
+msgid "ZoneInfo27.LocationName"
+msgstr "Sala de Bandera Azul"
+
+msgid "ZoneInfo28.LocationName"
+msgstr "Sala de Bandera Azul"
+
+msgid "ZoneInfo29.LocationName"
+msgstr "Sala de Bandera Roja"
+
+msgid "ZoneInfo3.LocationName"
+msgstr "Lado Trasero Antiaéreo Azul"
+
+msgid "ZoneInfo30.LocationName"
+msgstr "Lado Trasero Antiaéreo Rojo"
+
+msgid "ZoneInfo31.LocationName"
+msgstr "Lado Trasero de Cohete Rojo"
+
+msgid "ZoneInfo32.LocationName"
+msgstr "Lado Delantero Antiaéreo Rojo"
+
+msgid "ZoneInfo33.LocationName"
+msgstr "Lado Delantero de Cohete Rojo"
+
+msgid "ZoneInfo34.LocationName"
+msgstr "Lado Delantero Antiaéreo Rojo"
+
+msgid "ZoneInfo35.LocationName"
+msgstr "Lado Delantero de Cohete Azul"
+
+msgid "ZoneInfo36.LocationName"
+msgstr "Lado Delantero Antiaéreo Azul"
+
+msgid "ZoneInfo38.LocationName"
+msgstr "Entrada de Rifle Bio. Rojo"
+
+msgid "ZoneInfo39.LocationName"
+msgstr "Entrada de Escudo Rojo"
+
+msgid "ZoneInfo4.LocationName"
+msgstr "Sala de Pilares Azul"
+
+msgid "ZoneInfo5.LocationName"
+msgstr "Lado Delantero Antiaéreo Azul"
+
+msgid "ZoneInfo6.LocationName"
+msgstr "Lado Delantero de Cohete Azul"
+
+msgid "ZoneInfo7.LocationName"
+msgstr "Sala de Pilares Roja"
+
+msgid "ZoneInfo8.LocationName"
+msgstr "Entrada de Escudo Azul"
+
+msgid "ZoneInfo9.LocationName"
+msgstr "Entrada de Rifle Bio. Azul"

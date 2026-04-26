@@ -1,0 +1,510 @@
+msgid ""
+msgstr ""
+"Language: es\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain\n"
+"Content-Transfer-Encoding: 8bit; charset=UTF-8\n"
+
+msgid "Action_DISPLAYMESSAGE5.Message"
+msgstr "5..."
+
+msgid "Action_DISPLAYMESSAGE6.Message"
+msgstr "4..."
+
+msgid "Action_DISPLAYMESSAGE7.Message"
+msgstr "3..."
+
+msgid "Action_DISPLAYMESSAGE8.Message"
+msgstr "2..."
+
+msgid "Action_DISPLAYMESSAGE9.Message"
+msgstr "1..."
+
+msgid "Counter0.CompleteMessage"
+msgstr "¡Respiradores del Núcleo abiertos!"
+
+msgid "Counter2.CompleteMessage"
+msgstr "¡¡¡Escudo de Energía Desactivado!!!"
+
+msgid "Counter3.CompleteMessage"
+msgstr "Puertas y campo de fuerza inferior desactivados"
+
+msgid "Counter4.CompleteMessage"
+msgstr "¡¡¡Conductores del núcleo destruidos!!!"
+
+msgid "Counter5.CompleteMessage"
+msgstr "¡Campo de fuerza de la zona de carga desactivado!"
+
+msgid "Counter6.CompleteMessage"
+msgstr "¡Campos de fuerza de zona superior desactivados!"
+
+msgid "DestroyVehicleObjective0.ObjectiveName"
+msgstr "Torretas centinelas"
+
+msgid "DestroyVehicleObjective0.DestructionMessage"
+msgstr "¡Centinela destruido!"
+
+msgid "DestroyVehicleObjective0.ObjectiveDescription"
+msgstr "Destruye las torretas centinelas"
+
+msgid "DestroyVehicleObjective0.Objective_Info_Attacker"
+msgstr "Destruye la torreta centinela"
+
+msgid "DestroyVehicleObjective0.Objective_Info_Defender"
+msgstr "Defiende la torreta centinela"
+
+msgid "DestroyVehicleObjective1.ObjectiveName"
+msgstr "Torretas centinelas"
+
+msgid "DestroyVehicleObjective1.DestructionMessage"
+msgstr "¡Centinela destruido!"
+
+msgid "DestroyVehicleObjective1.LocationPrefix"
+msgstr "casco inferior"
+
+msgid "DestroyVehicleObjective1.ObjectiveDescription"
+msgstr "Destruye las torretas centinelas"
+
+msgid "DestroyVehicleObjective1.Objective_Info_Attacker"
+msgstr "Destruye la torreta centinela"
+
+msgid "DestroyVehicleObjective1.Objective_Info_Defender"
+msgstr "Defiende la torreta centinela"
+
+msgid "DestroyVehicleObjective2.ObjectiveName"
+msgstr "Torretas centinelas"
+
+msgid "DestroyVehicleObjective2.DestructionMessage"
+msgstr "¡Centinela destruido!"
+
+msgid "DestroyVehicleObjective2.ObjectiveDescription"
+msgstr "Destruye las torretas centinelas"
+
+msgid "DestroyVehicleObjective2.Objective_Info_Attacker"
+msgstr "Destruye la torreta centinela"
+
+msgid "DestroyVehicleObjective2.Objective_Info_Defender"
+msgstr "Defiende la torreta centinela"
+
+msgid "DestroyableObjective_SM0.ObjectiveName"
+msgstr "Desvío de energía"
+
+msgid "DestroyableObjective_SM0.DestructionMessage"
+msgstr "Desvío de energía destruido..."
+
+msgid "DestroyableObjective_SM0.ObjectiveDescription"
+msgstr "Destruye el desvío del campo láser"
+
+msgid "DestroyableObjective_SM0.Objective_Info_Attacker"
+msgstr "Destruye el desvío de energía"
+
+msgid "DestroyableObjective_SM0.Objective_Info_Defender"
+msgstr "Defiende el desvío de energía"
+
+msgid "DestroyableObjective_SM1.ObjectiveName"
+msgstr "Generador de escudo superior"
+
+msgid "DestroyableObjective_SM1.DestructionMessage"
+msgstr "Generador de Escudo Destruido"
+
+msgid "DestroyableObjective_SM1.ObjectiveDescription"
+msgstr "Destruye los generadores de escudos"
+
+msgid "DestroyableObjective_SM1.Objective_Info_Attacker"
+msgstr "Destruye el generador de escudo superior"
+
+msgid "DestroyableObjective_SM1.Objective_Info_Defender"
+msgstr "Defiende el generador de escudo superior"
+
+msgid "DestroyableObjective_SM2.ObjectiveName"
+msgstr "Generador de escudo superior"
+
+msgid "DestroyableObjective_SM2.DestructionMessage"
+msgstr "Generador de Escudo Destruido"
+
+msgid "DestroyableObjective_SM2.ObjectiveDescription"
+msgstr "Destruye los generadores de escudos"
+
+msgid "DestroyableObjective_SM2.Objective_Info_Attacker"
+msgstr "Destruye el generador de escudo superior"
+
+msgid "DestroyableObjective_SM2.Objective_Info_Defender"
+msgstr "Defiende el generador de escudo superior"
+
+msgid "DestroyableObjective_SM3.ObjectiveName"
+msgstr "Generador de escudo inferior"
+
+msgid "DestroyableObjective_SM3.DestructionMessage"
+msgstr "Generador de Escudo Destruido"
+
+msgid "DestroyableObjective_SM3.ObjectiveDescription"
+msgstr "Destruye el generador de escudo inferior"
+
+msgid "DestroyableObjective_SM3.Objective_Info_Attacker"
+msgstr "Destruye el generador de escudo inferior"
+
+msgid "DestroyableObjective_SM3.Objective_Info_Defender"
+msgstr "Defiende el generador de escudo inferior "
+
+msgid "DestroyableObjective_SM4.ObjectiveName"
+msgstr "Conductores del núcleo..."
+
+msgid "DestroyableObjective_SM4.DestructionMessage"
+msgstr "¡¡¡Conductor destruido!!!"
+
+msgid "DestroyableObjective_SM4.ObjectiveDescription"
+msgstr "Destruye el conductor del núcleo"
+
+msgid "DestroyableObjective_SM4.Objective_Info_Attacker"
+msgstr "Destruye el conductor"
+
+msgid "DestroyableObjective_SM4.Objective_Info_Defender"
+msgstr "Defiende el conductor"
+
+msgid "DestroyableObjective_SM5.ObjectiveName"
+msgstr "Desvío de energía"
+
+msgid "DestroyableObjective_SM5.DestructionMessage"
+msgstr "Desvío de energía destruido..."
+
+msgid "DestroyableObjective_SM5.ObjectiveDescription"
+msgstr "Destruye el desvío del campo láser"
+
+msgid "DestroyableObjective_SM5.Objective_Info_Attacker"
+msgstr "Destruye el desvío de energía"
+
+msgid "DestroyableObjective_SM5.Objective_Info_Defender"
+msgstr "Defiende el desvío de energía"
+
+msgid "DestroyableObjective_SM6.ObjectiveName"
+msgstr "Conductores del núcleo..."
+
+msgid "DestroyableObjective_SM6.DestructionMessage"
+msgstr "¡¡¡Conductor destruido!!!"
+
+msgid "DestroyableObjective_SM6.ObjectiveDescription"
+msgstr "Destruye el conductor del núcleo"
+
+msgid "DestroyableObjective_SM6.Objective_Info_Attacker"
+msgstr "Destruye el conductor"
+
+msgid "DestroyableObjective_SM6.Objective_Info_Defender"
+msgstr "Defiende el conductor"
+
+msgid "HoldObjective0.ObjectiveName"
+msgstr "Paneles del Núcleo."
+
+msgid "HoldObjective0.DestructionMessage"
+msgstr "¡Cerradura de escotilla Nº1 abierta!"
+
+msgid "HoldObjective0.ObjectiveDescription"
+msgstr "Paneles del núcleo"
+
+msgid "HoldObjective0.Objective_Info_Attacker"
+msgstr "Utiliza el panel para abrir la escotilla del núcleo"
+
+msgid "HoldObjective0.Objective_Info_Defender"
+msgstr "Evita que se usen los paneles del núcleo"
+
+msgid "HoldObjective1.ObjectiveName"
+msgstr "Paneles del Núcleo."
+
+msgid "HoldObjective1.DestructionMessage"
+msgstr "¡Cerradura de escotilla Nº2 abierta!"
+
+msgid "HoldObjective1.ObjectiveDescription"
+msgstr "Paneles del núcleo"
+
+msgid "HoldObjective1.Objective_Info_Attacker"
+msgstr "Utiliza el panel para abrir la escotilla del núcleo"
+
+msgid "HoldObjective1.Objective_Info_Defender"
+msgstr "Evita que se usen los paneles del núcleo"
+
+msgid "InfoPod2.POD_Message"
+msgstr "Torretas Internas Inferiores"
+
+msgid "InfoPod3.POD_Message"
+msgstr "Cañón de Enlace"
+
+msgid "InfoPod4.POD_Message"
+msgstr "Torretas de Bahía de Aterrizaje"
+
+msgid "InfoPod5.POD_Message"
+msgstr "Torretas Internas Superiores"
+
+msgid "InfoPod6.POD_Message"
+msgstr "Torretas Externas Superiores"
+
+msgid "InfoPod7.POD_Message"
+msgstr "Torretas Externas Inferiores"
+
+msgid "InfoPod8.POD_Message"
+msgstr "Cañón de Enlace"
+
+msgid "LevelInfo0.Title"
+msgstr "Asalto a la Nave Nodriza"
+
+msgid "LevelSummary.Title"
+msgstr "Asalto a la Nave Nodriza"
+
+msgid "LevelSummary.Description"
+msgstr "El primer contacto con los Skaarj se produjo durante la recuperación del transporte de prisión Vortex Rikers en Na Pali. En un año los Skaarj habían llevado a la humanidad al borde de su destrucción. Este escenario reproduce la batalla final por la Tierra y la asombrosa victoria de unos humanos que estaban casi derrotados. Una nave nodriza Skaarj estaba en órbita sobre la Tierra, desencadenando la destrucción sobre el planeta como preparativo para el desembarco final. En una arriesgada misión suicida, los humanos atacaron la nave nodriza de los Skaarj con cazas monoplazas, esperando poder aprovechar un defecto en las defensas que habían revelado los análisis."
+
+msgid "MessageTrigger15.Message"
+msgstr "¡¡¡Prepárate para el ataque!!!"
+
+msgid "MessageTrigger17.Message"
+msgstr "¡¡¡Prepárate para la defensa!!!"
+
+msgid "ProximityObjective0.ObjectiveName"
+msgstr "Bahía de Aterrizaje"
+
+msgid "ProximityObjective0.DestructionMessage"
+msgstr "¡Los atacantes han entrado en la Nave Nodriza!"
+
+msgid "ProximityObjective0.ObjectiveDescription"
+msgstr "Entra en la nave Skaarj por la Bahía de Aterrizaje"
+
+msgid "ProximityObjective0.Objective_Info_Attacker"
+msgstr "Ve a la Bahía de Aterrizaje"
+
+msgid "ProximityObjective0.Objective_Info_Defender"
+msgstr "Evita que los humanos aterricen"
+
+msgid "SceneSubtitles0.SubTitles<0>"
+msgstr "El primer contacto con los Skaarj se produjo durante la recuperación del transporte de prisión Vortex Rikers en Na Pali."
+
+msgid "SceneSubtitles0.SubTitles<1>"
+msgstr "En un año los Skaarj habían llevado a la humanidad al borde de su destrucción."
+
+msgid "SceneSubtitles0.SubTitles<2>"
+msgstr "Este escenario reproduce la batalla final por la Tierra y la asombrosa victoria de unos humanos que estaban casi derrotados."
+
+msgid "SceneSubtitles0.SubTitles<3>"
+msgstr "Una nave nodriza Skaarj estaba en órbita sobre la Tierra, desencadenando la destrucción sobre el planeta como preparativo para el desembarco final."
+
+msgid "SceneSubtitles0.SubTitles<4>"
+msgstr "En una arriesgada misión suicida, los humanos atacaron la nave nodriza de los skaarj con cazas monoplazas, esperando poder aprovechar un defecto en las defensas que habían revelado los análisis."
+
+msgid "SceneSubtitles0.SubTitles<5>"
+msgstr "Destruye los generadores de la sección inferior de la nave nodriza Skaarj para desactivar los escudos superiores."
+
+msgid "SceneSubtitles0.SubTitles<6>"
+msgstr "Una vez hecho esto, procede al cuerpo principal de la nave nodriza Skaarj."
+
+msgid "SceneSubtitles0.SubTitles<7>"
+msgstr "Destruye los dos generadores finales para desactivar los escudos de la plataforma de embarque."
+
+msgid "SceneSubtitles0.SubTitles<8>"
+msgstr "Procede y aterriza en la plataforma de embarque de la nave nodriza."
+
+msgid "SceneSubtitles0.SubTitles<9>"
+msgstr "Cuando vuelvas a ir a pie, ve a la siguiente sección."
+
+msgid "SceneSubtitles0.SubTitles<10>"
+msgstr "Destruye los dos desvíos de energía para desactivar los escudos de la bodega de carga."
+
+msgid "SceneSubtitles0.SubTitles<11>"
+msgstr "Llega hasta la bodega de carga."
+
+msgid "SceneSubtitles0.SubTitles<12>"
+msgstr "En la bodega de carga esperan tres centinelas."
+
+msgid "SceneSubtitles0.SubTitles<13>"
+msgstr "Solo se puede seguir avanzando destruyendo los centinelas."
+
+msgid "SceneSubtitles0.SubTitles<14>"
+msgstr "Los escudos de fuerza se desactivan una vez que se han destruido los tres centinelas."
+
+msgid "SceneSubtitles0.SubTitles<15>"
+msgstr "Pasando el puente, el núcleo espera."
+
+msgid "SceneSubtitles0.SubTitles<16>"
+msgstr "Acciona los paneles para abrir las escotillas conductoras de ventilación."
+
+msgid "SceneSubtitles0.SubTitles<17>"
+msgstr "Una vez que los paneles han sido activados dispara los dos nodos de energía para desestibilizar el núcleo."
+
+msgid "Trigger_ASMessageTrigger14.Message"
+msgstr "Campo de fuerza desactivado..."
+
+msgid "Trigger_ASMessageTrigger15.Message"
+msgstr "¡Desbloquea el Núcleo!"
+
+msgid "Trigger_ASMessageTrigger3.Message"
+msgstr "Se han abierto las escotillas del núcleo..."
+
+msgid "Trigger_ASMessageTrigger4.Message"
+msgstr "Campos de fuerzas superiores desactivados..."
+
+msgid "Trigger_ASMessageTrigger5.Message"
+msgstr "¡¡¡Los atacantes han aterrizado!!!"
+
+msgid "Trigger_ASMessageTrigger7.Message"
+msgstr "¡¡¡Los atacantes han entrado en el núcleo!!!"
+
+msgid "Trigger_ASMessageTrigger8.Message"
+msgstr "¡El núcleo se ha vuelto inestable!"
+
+msgid "Trigger_ASMessageTrigger9.Message"
+msgstr "Campo de fuerza de bahía de aterrizaje desactivado"
+
+msgid "ZoneInfo1.LocationName"
+msgstr "Pasillo derecho del generador de gravedad"
+
+msgid "ZoneInfo10.LocationName"
+msgstr "Generador de energía Nº2"
+
+msgid "ZoneInfo12.LocationName"
+msgstr "El núcleo"
+
+msgid "ZoneInfo13.LocationName"
+msgstr "Conducto derecho"
+
+msgid "ZoneInfo14.LocationName"
+msgstr "Conducto principal central"
+
+msgid "ZoneInfo16.LocationName"
+msgstr "Exterior del núcleo"
+
+msgid "ZoneInfo17.LocationName"
+msgstr "Exterior del núcleo"
+
+msgid "ZoneInfo18.LocationName"
+msgstr "Conducto interno superior"
+
+msgid "ZoneInfo19.LocationName"
+msgstr "Exterior del núcleo"
+
+msgid "ZoneInfo2.LocationName"
+msgstr "En el espacio"
+
+msgid "ZoneInfo20.LocationName"
+msgstr "Cruce inferior"
+
+msgid "ZoneInfo21.LocationName"
+msgstr "Sala de aparición de defensores del desvío"
+
+msgid "ZoneInfo22.LocationName"
+msgstr "Sala de aparición de defensores del desvío"
+
+msgid "ZoneInfo23.LocationName"
+msgstr "Bodega de carga"
+
+msgid "ZoneInfo24.LocationName"
+msgstr "Bodega de carga"
+
+msgid "ZoneInfo25.LocationName"
+msgstr "Bodega de carga"
+
+msgid "ZoneInfo26.LocationName"
+msgstr "Bodega de carga"
+
+msgid "ZoneInfo27.LocationName"
+msgstr "Sala de aparición de defensores del desvío"
+
+msgid "ZoneInfo28.LocationName"
+msgstr "Bahía de naves espaciales."
+
+msgid "ZoneInfo29.LocationName"
+msgstr "Pasillo de la bodega de carga"
+
+msgid "ZoneInfo3.LocationName"
+msgstr "Conducto de generador de sección inferior"
+
+msgid "ZoneInfo30.LocationName"
+msgstr "Hueco del ascensor"
+
+msgid "ZoneInfo31.LocationName"
+msgstr "Pasadizo de ascensor"
+
+msgid "ZoneInfo32.LocationName"
+msgstr "Puente superior izquierdo de carga"
+
+msgid "ZoneInfo33.LocationName"
+msgstr "Puente superior derecho de carga"
+
+msgid "ZoneInfo34.LocationName"
+msgstr "Pasadizo del ascensor"
+
+msgid "ZoneInfo35.LocationName"
+msgstr "Sala de desvío de energía"
+
+msgid "ZoneInfo36.LocationName"
+msgstr "Pasillo izquierdo"
+
+msgid "ZoneInfo37.LocationName"
+msgstr "Bahía de aterrizaje de atacantes"
+
+msgid "ZoneInfo38.LocationName"
+msgstr "Pasillo derecho"
+
+msgid "ZoneInfo39.LocationName"
+msgstr "Entrada superior a desvío de energía"
+
+msgid "ZoneInfo4.LocationName"
+msgstr "Bahía de desembarco de los defensores"
+
+msgid "ZoneInfo40.LocationName"
+msgstr "Entrada al núcleo"
+
+msgid "ZoneInfo41.LocationName"
+msgstr "Exterior del núcleo"
+
+msgid "ZoneInfo42.LocationName"
+msgstr "Pasaje izquierdo del puente al núcleo"
+
+msgid "ZoneInfo43.LocationName"
+msgstr "Sala de generador de gravedad Nº1"
+
+msgid "ZoneInfo44.LocationName"
+msgstr "Pasillo izquierdo del motor de gravedad"
+
+msgid "ZoneInfo45.LocationName"
+msgstr "Pasillo derecho del motor de gravedad"
+
+msgid "ZoneInfo46.LocationName"
+msgstr "Sala de generador de gravedad Nº2"
+
+msgid "ZoneInfo47.LocationName"
+msgstr "Pasaje derecho del puente al núcleo"
+
+msgid "ZoneInfo48.LocationName"
+msgstr "Pasaje derecho del puente al núcleo"
+
+msgid "ZoneInfo49.LocationName"
+msgstr "Bodega de carga"
+
+msgid "ZoneInfo5.LocationName"
+msgstr "Generador de energía Nº1"
+
+msgid "ZoneInfo50.LocationName"
+msgstr "Pasillo de la bodega de carga"
+
+msgid "ZoneInfo51.LocationName"
+msgstr "Pasillo derecho del motor de gravedad"
+
+msgid "ZoneInfo52.LocationName"
+msgstr "Pasaje izquierdo del puente al núcleo"
+
+msgid "ZoneInfo53.LocationName"
+msgstr "Pasillo derecho del motor de gravedad"
+
+msgid "ZoneInfo54.LocationName"
+msgstr "Pasillo derecho del motor de gravedad"
+
+msgid "ZoneInfo55.LocationName"
+msgstr "Pasillo de la bodega de carga"
+
+msgid "ZoneInfo6.LocationName"
+msgstr "Bahía de aterrizaje"
+
+msgid "ZoneInfo7.LocationName"
+msgstr "Bahía de aterrizaje"
+
+msgid "ZoneInfo8.LocationName"
+msgstr "Bahía de desembarco de los defensores"
+
+msgid "ZoneInfo9.LocationName"
+msgstr "Conducto izquierdo"

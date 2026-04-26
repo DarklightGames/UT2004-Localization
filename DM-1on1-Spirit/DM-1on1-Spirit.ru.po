@@ -1,0 +1,27 @@
+msgid ""
+msgstr ""
+"Language: ru\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain\n"
+"Content-Transfer-Encoding: 8bit; charset=UTF-8\n"
+
+msgid "LevelInfo0.Title"
+msgstr "Spirit"
+
+msgid "LevelSummary.Title"
+msgstr "Spirit"
+
+msgid "LevelSummary.Description"
+msgstr "Некогда эта древняя постройка имела огромное религиозное значение для своих обитателей. Но после их ухода дух этого старого храма очерствел. Теперь здесь слышны лишь души павших бойцов... присоединишься ли ты к ним?"
+
+msgid "ZoneInfo0.LocationName"
+msgstr "Зал связующей пушки"
+
+msgid "ZoneInfo2.LocationName"
+msgstr "Зал Ракетницы"
+
+msgid "ZoneInfo3.LocationName"
+msgstr "Зона двух мостов"
+
+msgid "ZoneInfo4.LocationName"
+msgstr "Зона с Осколочной пушкой"

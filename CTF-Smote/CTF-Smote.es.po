@@ -1,0 +1,177 @@
+msgid ""
+msgstr ""
+"Language: es\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain\n"
+"Content-Transfer-Encoding: 8bit; charset=UTF-8\n"
+
+msgid "LavaVolume10.LocationName"
+msgstr "¡En lava!"
+
+msgid "LavaVolume12.LocationName"
+msgstr "¡En lava!"
+
+msgid "LavaVolume13.LocationName"
+msgstr "¡En lava!"
+
+msgid "LavaVolume15.LocationName"
+msgstr "¡En lava!"
+
+msgid "LavaVolume16.LocationName"
+msgstr "¡En lava!"
+
+msgid "LavaVolume2.LocationName"
+msgstr "¡En lava!"
+
+msgid "LavaVolume23.LocationName"
+msgstr "¡En lava!"
+
+msgid "LavaVolume24.LocationName"
+msgstr "¡En lava!"
+
+msgid "LavaVolume25.LocationName"
+msgstr "¡En lava!"
+
+msgid "LavaVolume26.LocationName"
+msgstr "¡En lava!"
+
+msgid "LavaVolume5.LocationName"
+msgstr "¡En lava!"
+
+msgid "LavaVolume7.LocationName"
+msgstr "¡En lava!"
+
+msgid "LavaVolume9.LocationName"
+msgstr "¡En lava!"
+
+msgid "LevelInfo0.Title"
+msgstr "Smote"
+
+msgid "LevelSummary.Title"
+msgstr "Smote"
+
+msgid "LevelSummary.Description"
+msgstr "La tierra tiembla bajo tus pies y del cielo llueven fuego y cenizas. El camino hasta la victoria es traicionero y mortal, como los enemigos que encontrarás en el campo de batalla... y menos misericordioso."
+
+msgid "Volume10.LocationName"
+msgstr "Caminos Principales de Base Roja"
+
+msgid "Volume11.LocationName"
+msgstr "Caminos Superiores de Base Roja"
+
+msgid "Volume12.LocationName"
+msgstr "Caminos Principales de Base Roja"
+
+msgid "Volume13.LocationName"
+msgstr "Caminos Superiores de Base Azul"
+
+msgid "Volume14.LocationName"
+msgstr "Caminos Principales de Base Azul"
+
+msgid "Volume16.LocationName"
+msgstr "Fortificaciones de Base Azul"
+
+msgid "Volume17.LocationName"
+msgstr "Caminos Principales de Base Azul"
+
+msgid "Volume20.LocationName"
+msgstr "Lado del Volcán"
+
+msgid "Volume21.LocationName"
+msgstr "Caminos Inferiores de Base Azul"
+
+msgid "Volume22.LocationName"
+msgstr "Caminos Inferiores de Base Azul"
+
+msgid "Volume23.LocationName"
+msgstr "Cavernas Volcánicas"
+
+msgid "Volume5.LocationName"
+msgstr "Caminos Inferiores de Base Roja"
+
+msgid "Volume6.LocationName"
+msgstr "Caminos Inferiores de Base Roja"
+
+msgid "Volume7.LocationName"
+msgstr "Caminos Inferiores de Base Roja"
+
+msgid "Volume8.LocationName"
+msgstr "Caminos Inferiores de Base Azul"
+
+msgid "Volume9.LocationName"
+msgstr "Fortificaciones de Base Roja"
+
+msgid "ZoneInfo0.LocationName"
+msgstr "Entrada a Sótano de Base Roja"
+
+msgid "ZoneInfo1.LocationName"
+msgstr "¡Fuera de los Límites!"
+
+msgid "ZoneInfo11.LocationName"
+msgstr "Entrada Principal de Base Azul"
+
+msgid "ZoneInfo12.LocationName"
+msgstr "Entrada a Sótano de Base Azul"
+
+msgid "ZoneInfo13.LocationName"
+msgstr "Sala de Bandera Azul"
+
+msgid "ZoneInfo14.LocationName"
+msgstr "Cavernas Volcánicas"
+
+msgid "ZoneInfo15.LocationName"
+msgstr "Cavernas Volcánicas"
+
+msgid "ZoneInfo16.LocationName"
+msgstr "Entrada Principal de Base Azul"
+
+msgid "ZoneInfo17.LocationName"
+msgstr "Acceso a Sótano de Base Azul"
+
+msgid "ZoneInfo18.LocationName"
+msgstr "Entrada Principal de Base Roja"
+
+msgid "ZoneInfo19.LocationName"
+msgstr "Acceso a Sótano de Base Roja"
+
+msgid "ZoneInfo2.LocationName"
+msgstr "Sótano de Base Roja"
+
+msgid "ZoneInfo20.LocationName"
+msgstr "Sala de Bandera Roja"
+
+msgid "ZoneInfo21.LocationName"
+msgstr "Torre de Base Azul"
+
+msgid "ZoneInfo22.LocationName"
+msgstr "Torre de Base Roja"
+
+msgid "ZoneInfo23.LocationName"
+msgstr "Sótano de Base Azul"
+
+msgid "ZoneInfo24.LocationName"
+msgstr "Entrada a Sótano de Base Azul"
+
+msgid "ZoneInfo25.LocationName"
+msgstr "Sótano de Base Azul"
+
+msgid "ZoneInfo26.LocationName"
+msgstr "Sótano de Base Azul"
+
+msgid "ZoneInfo3.LocationName"
+msgstr "Sótano de Base Roja"
+
+msgid "ZoneInfo4.LocationName"
+msgstr "Sótano de Base Roja"
+
+msgid "ZoneInfo5.LocationName"
+msgstr "Entrada a Sótano de Base Roja"
+
+msgid "ZoneInfo6.LocationName"
+msgstr "Entrada Principal de Base Roja"
+
+msgid "ZoneInfo8.LocationName"
+msgstr "Entrada a Torre de Base Roja"
+
+msgid "ZoneInfo9.LocationName"
+msgstr "Entrada a Torre de Base Azul"

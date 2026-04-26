@@ -1,0 +1,21 @@
+msgid ""
+msgstr ""
+"Language: ru\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain\n"
+"Content-Transfer-Encoding: 8bit; charset=UTF-8\n"
+
+msgid "LevelInfo0.Title"
+msgstr "Training Day"
+
+msgid "LevelSummary.Title"
+msgstr "Training Day"
+
+msgid "ZoneInfo12.LocationName"
+msgstr "Центральный зал"
+
+msgid "ZoneInfo13.LocationName"
+msgstr "Северо-Восточная петля"
+
+msgid "ZoneInfo74.LocationName"
+msgstr "Юго-Западная петля"

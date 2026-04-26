@@ -1,0 +1,378 @@
+msgid ""
+msgstr ""
+"Language: ru\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain\n"
+"Content-Transfer-Encoding: 8bit; charset=UTF-8\n"
+
+msgid "DestroyableObjective1.ObjectiveName"
+msgstr "Вспомогательный контур управления плотиной"
+
+msgid "DestroyableObjective1.DestructionMessage"
+msgstr "Выключатель вспомогательного контура плотины"
+
+msgid "DestroyableObjective1.ObjectiveDescription"
+msgstr "Уничтожить узлы управления плотиной"
+
+msgid "DestroyableObjective1.Objective_Info_Attacker"
+msgstr "Отключите вспомогательный контур"
+
+msgid "DestroyableObjective1.Objective_Info_Defender"
+msgstr "Защищайте вспомогательный контур"
+
+msgid "DestroyableObjective5.ObjectiveName"
+msgstr "Основной контур управления плотиной"
+
+msgid "DestroyableObjective5.DestructionMessage"
+msgstr "Выключатель основного контура плотины"
+
+msgid "DestroyableObjective5.ObjectiveDescription"
+msgstr "Уничтожить узлы управления плотиной"
+
+msgid "DestroyableObjective5.Objective_Info_Attacker"
+msgstr "Отключите основной контур"
+
+msgid "DestroyableObjective5.Objective_Info_Defender"
+msgstr "Защищайте основной контур"
+
+msgid "DestroyableObjective_SM1.ObjectiveName"
+msgstr "Дверь депо"
+
+msgid "DestroyableObjective_SM1.DestructionMessage"
+msgstr "Дверь депо уничтожена"
+
+msgid "DestroyableObjective_SM1.ObjectiveDescription"
+msgstr "Уничтожить дверь, стоящую у вас на пути"
+
+msgid "DestroyableObjective_SM1.Objective_Info_Attacker"
+msgstr "Уничтожьте дверь"
+
+msgid "DestroyableObjective_SM1.Objective_Info_Defender"
+msgstr "Защищайте дверь"
+
+msgid "DestroyableObjective_SM2.ObjectiveName"
+msgstr "Гермоворота"
+
+msgid "DestroyableObjective_SM2.DestructionMessage"
+msgstr "Прорыв гермоворот!"
+
+msgid "DestroyableObjective_SM2.ObjectiveDescription"
+msgstr "Уничтожить гермоворота, блокирующие выход с базы"
+
+msgid "DestroyableObjective_SM2.Objective_Info_Attacker"
+msgstr "Уничтожьте гермоворота"
+
+msgid "DestroyableObjective_SM2.Objective_Info_Defender"
+msgstr "Защищайте гермоворота"
+
+msgid "DestroyableObjective_SM3.ObjectiveName"
+msgstr "Проход в технический тоннель"
+
+msgid "DestroyableObjective_SM3.DestructionMessage"
+msgstr "Проход в технический тоннель уничтожен"
+
+msgid "DestroyableObjective_SM3.ObjectiveDescription"
+msgstr "Используйте ионный танк для разрушения входа на электростанцию"
+
+msgid "DestroyableObjective_SM3.Objective_Info_Attacker"
+msgstr "Уничтожьте проход"
+
+msgid "DestroyableObjective_SM3.Objective_Info_Defender"
+msgstr "Защищайте проход"
+
+msgid "HoldObjective0.ObjectiveName"
+msgstr "Переключатель ионного ядра"
+
+msgid "HoldObjective0.DestructionMessage"
+msgstr "Ионное ядро активировано"
+
+msgid "HoldObjective0.ObjectiveDescription"
+msgstr "Активируйте рычаги питания для активации ионного ядра"
+
+msgid "HoldObjective0.Objective_Info_Attacker"
+msgstr "Активируйте ионное ядро"
+
+msgid "HoldObjective0.Objective_Info_Defender"
+msgstr "Защищайте ионное ядро"
+
+msgid "HoldObjective2.ObjectiveName"
+msgstr "Пульт управления охранными воротами"
+
+msgid "HoldObjective2.DestructionMessage"
+msgstr "Ворота открыты"
+
+msgid "HoldObjective2.ObjectiveDescription"
+msgstr "Потяните рычаг питания, чтобы открыть ворота"
+
+msgid "HoldObjective2.Objective_Info_Attacker"
+msgstr "Откройте ворота"
+
+msgid "HoldObjective2.Objective_Info_Defender"
+msgstr "Защищайте электростанцию"
+
+msgid "HoldObjective4.ObjectiveName"
+msgstr "Управление мостом"
+
+msgid "HoldObjective4.DestructionMessage"
+msgstr "Мост поднят"
+
+msgid "HoldObjective4.ObjectiveDescription"
+msgstr "Используйте панель управления, чтобы поднять мост"
+
+msgid "HoldObjective4.Objective_Info_Attacker"
+msgstr "Активируйте ионное ядро"
+
+msgid "HoldObjective4.Objective_Info_Defender"
+msgstr "Защищайте ионное ядро"
+
+msgid "HoldObjective5.ObjectiveName"
+msgstr "Переключатель ионного ядра"
+
+msgid "HoldObjective5.DestructionMessage"
+msgstr "Переключатель ядра активирован"
+
+msgid "HoldObjective5.ObjectiveDescription"
+msgstr "Потяните рычаги, чтобы активировать ионное ядро"
+
+msgid "HoldObjective5.Objective_Info_Attacker"
+msgstr "Активируйте ионное ядро"
+
+msgid "HoldObjective5.Objective_Info_Defender"
+msgstr "Защищайте ионное ядро"
+
+msgid "LevelInfo0.Title"
+msgstr "Glacier"
+
+msgid "LevelSummary.Title"
+msgstr "Glacier"
+
+msgid "LevelSummary.Description"
+msgstr "Во время одной из самых дерзких операций в ходе преимущественно скрытых Корпоративных войн исследовательский комплекс Izanagi Corporation на планете Ламдон 3 был атакован и уничтожен ударной группой Axon Research Corporation, несмотря на оборону, обеспечиваемую элитным отрядом N.E.G. Thunder Crash. Данный сценарий воссоздаёт ту миссию. Axon удалось не только уничтожить объект, но и захватить новейший плазменный ионный танк, находившийся там в разработке. Ваша задача: проникнуть на объект, украсть плазменный ионный танк и уничтожить комплекс целиком."
+
+msgid "ProximityObjective0.ObjectiveName"
+msgstr "Проникновение на базу"
+
+msgid "ProximityObjective0.DestructionMessage"
+msgstr "Проникновение на базу"
+
+msgid "ProximityObjective0.ObjectiveDescription"
+msgstr "Проникните на базу через главный вход"
+
+msgid "ProximityObjective0.Objective_Info_Attacker"
+msgstr "Проникните на базу"
+
+msgid "ProximityObjective0.Objective_Info_Defender"
+msgstr "Защищайте базу"
+
+msgid "ProximityObjective1.ObjectiveName"
+msgstr "Проникновение на базу"
+
+msgid "ProximityObjective1.DestructionMessage"
+msgstr "Проникновение на базу"
+
+msgid "ProximityObjective1.ObjectiveDescription"
+msgstr "Проникните на базу через главный вход"
+
+msgid "ProximityObjective1.Objective_Info_Attacker"
+msgstr "Проникните на базу"
+
+msgid "ProximityObjective1.Objective_Info_Defender"
+msgstr "Защищайте базу"
+
+msgid "ProximityObjective9.ObjectiveName"
+msgstr "Выход с базы"
+
+msgid "ProximityObjective9.DestructionMessage"
+msgstr "Танк украден"
+
+msgid "ProximityObjective9.ObjectiveDescription"
+msgstr "Вывезите танк с базы"
+
+msgid "ProximityObjective9.Objective_Info_Attacker"
+msgstr "Сбегите с базы"
+
+msgid "ProximityObjective9.Objective_Info_Defender"
+msgstr "Не дайте противнику украсть танк"
+
+msgid "SceneSubtitles0.SubTitles<0>"
+msgstr "В ходе одной из самых дерзких операций секретных Корпоративных войн исследовательский комплекс Izanagi Corporation на Ламдоне 3 был атакован и уничтожен"
+
+msgid "SceneSubtitles0.SubTitles<1>"
+msgstr "ударной группой Axon Research Corporation, несмотря на охрану элитного подразделения N.E.G. Thunder Crash."
+
+msgid "SceneSubtitles0.SubTitles<2>"
+msgstr "Данный сценарий воссоздаёт ту миссию.  Axon удалось не только уничтожить объект, но и захватить перспективный плазменный ионный танк, проходивший там испытания."
+
+msgid "SceneSubtitles0.SubTitles<3>"
+msgstr "Ваша задача: проникнуть на объект, угнать плазменный ионный танк и уничтожить комплекс."
+
+msgid "SceneSubtitles0.SubTitles<4>"
+msgstr "Для проникновения на базу первым делом пересеките замёрзшее озеро. Учтите, что управление мостом доступа находится в непосредственной близости от входа."
+
+msgid "SceneSubtitles0.SubTitles<5>"
+msgstr "Поднятие моста значительно сократит путь для ваших союзников."
+
+msgid "SceneSubtitles0.SubTitles<6>"
+msgstr "Оказавшись внутри, переведите ионное ядро в режим перегрузки, активировав два переключателя. "
+
+msgid "SceneSubtitles0.SubTitles<7>"
+msgstr "Это запустит первый аварийный протокол, открыв все выходы и позволив похитить ионный танк."
+
+msgid "SceneSubtitles0.SubTitles<8>"
+msgstr "Получив танк, двигайтесь по служебному тоннелю к электростанции. Электростанция питает ионное ядро напрямую от двух гидроэлектрических плотин."
+
+msgid "SceneSubtitles0.SubTitles<9>"
+msgstr "Чтобы попасть к ним, необходимо открыть ворота безопасности, управление которыми находится на электростанции."
+
+msgid "SceneSubtitles0.SubTitles<10>"
+msgstr "Также нужно открыть задвижки на обеих плотинах."
+
+msgid "SceneSubtitles0.SubTitles<11>"
+msgstr "Это вызовет скачок напряжения, достаточный для цепной реакции в ионном ядре."
+
+msgid "SceneSubtitles0.SubTitles<12>"
+msgstr "Открытие задвижек запустит второй аварийный протокол, открывающий выходы с базы."
+
+msgid "SceneSubtitles0.SubTitles<13>"
+msgstr "Остается последняя цель: побег через внешнюю стену."
+
+msgid "SceneSubtitles0.SubTitles<14>"
+msgstr "В стене установлены бронированные гермоворота, устойчивые к любому урону. Однако они не являются неуязвимыми."
+
+msgid "SceneSubtitles0.SubTitles<15>"
+msgstr "Благодаря колоссальной огневой мощи ионной пушки танка, нескольких прямых попаданий хватит, чтобы их разрушить. Как только ворота падут, прорывайтесь на танке к свободе."
+
+msgid "TriggeredObjective2.ObjectiveName"
+msgstr "Ионный танк"
+
+msgid "TriggeredObjective2.DestructionMessage"
+msgstr "Танк захвачен"
+
+msgid "TriggeredObjective2.Objective_Info_Attacker"
+msgstr "Захватите танк"
+
+msgid "TriggeredObjective2.Objective_Info_Defender"
+msgstr "Защищайте танк"
+
+msgid "Volume0.LocationName"
+msgstr "Ангарный шлюз"
+
+msgid "Volume1.LocationName"
+msgstr "Левый фланг базы"
+
+msgid "Volume10.LocationName"
+msgstr "Правый фланг базы"
+
+msgid "Volume11.LocationName"
+msgstr "Ионное ядро"
+
+msgid "Volume12.LocationName"
+msgstr "Электростанция (внутри)"
+
+msgid "Volume13.LocationName"
+msgstr "Внутри второстепенной плотины"
+
+msgid "Volume14.LocationName"
+msgstr "Внутри второстепенной плотины"
+
+msgid "Volume15.LocationName"
+msgstr "Внутри основной плотины"
+
+msgid "Volume16.LocationName"
+msgstr "Внутри основной плотины"
+
+msgid "Volume2.LocationName"
+msgstr "Стена второстепенной плотины"
+
+msgid "Volume3.LocationName"
+msgstr "Левый фланг базы"
+
+msgid "Volume4.LocationName"
+msgstr "Правый фланг базы"
+
+msgid "Volume6.LocationName"
+msgstr "Стена основной плотины"
+
+msgid "Volume7.LocationName"
+msgstr "Выход с базы"
+
+msgid "Volume8.LocationName"
+msgstr "Вход на базу"
+
+msgid "Volume9.LocationName"
+msgstr "Мост"
+
+msgid "ZoneInfo0.LocationName"
+msgstr "Снаружи"
+
+msgid "ZoneInfo1.LocationName"
+msgstr "Складская зона"
+
+msgid "ZoneInfo10.LocationName"
+msgstr "Вход в левую башню"
+
+msgid "ZoneInfo11.LocationName"
+msgstr "Коридор левой башни"
+
+msgid "ZoneInfo12.LocationName"
+msgstr "Танковый ангар"
+
+msgid "ZoneInfo13.LocationName"
+msgstr "Тоннель ко входу базы"
+
+msgid "ZoneInfo14.LocationName"
+msgstr "Танковый ангар"
+
+msgid "ZoneInfo15.LocationName"
+msgstr "Ионное ядро"
+
+msgid "ZoneInfo16.LocationName"
+msgstr "Технический тоннель"
+
+msgid "ZoneInfo17.LocationName"
+msgstr "Комната управления электростанцией"
+
+msgid "ZoneInfo18.LocationName"
+msgstr "Комната управления проходом на базу"
+
+msgid "ZoneInfo19.LocationName"
+msgstr "Коридор электростанции"
+
+msgid "ZoneInfo2.LocationName"
+msgstr "Вход в правую башню"
+
+msgid "ZoneInfo20.LocationName"
+msgstr "Нижняя электростанция"
+
+msgid "ZoneInfo21.LocationName"
+msgstr "Депо"
+
+msgid "ZoneInfo22.LocationName"
+msgstr "Комната управления вспомогательной плотиной"
+
+msgid "ZoneInfo23.LocationName"
+msgstr "Комната управления основной плотиной"
+
+msgid "ZoneInfo24.LocationName"
+msgstr "Комната наблюдения основной плотины"
+
+msgid "ZoneInfo25.LocationName"
+msgstr "Ионное ядро"
+
+msgid "ZoneInfo26.LocationName"
+msgstr "Комната наблюдения вспомогательной плотины"
+
+msgid "ZoneInfo27.LocationName"
+msgstr "Комната управления проходом на базу"
+
+msgid "ZoneInfo3.LocationName"
+msgstr "Ионное ядро"
+
+msgid "ZoneInfo4.LocationName"
+msgstr "Левый коридор башни"
+
+msgid "ZoneInfo5.LocationName"
+msgstr "Верхняя электростанция"
+
+msgid "ZoneInfo8.LocationName"
+msgstr "Правый коридор башни"

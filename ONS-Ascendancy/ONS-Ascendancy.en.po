@@ -1,0 +1,42 @@
+msgid ""
+msgstr ""
+"Language: en\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain\n"
+"Content-Transfer-Encoding: 8bit; charset=UTF-8\n"
+
+msgid "LevelInfo0.Title"
+msgstr "Ascendancy"
+
+msgid "LevelSummary.Title"
+msgstr "Ascendancy"
+
+msgid "LevelSummary.Description"
+msgstr "Battle over Tarydium crystal mines on the Second Moon of Kaldor Prime."
+
+msgid "Volume0.LocationName"
+msgstr "Red Base"
+
+msgid "Volume1.LocationName"
+msgstr "Blue Base"
+
+msgid "Volume2.LocationName"
+msgstr "Northwest Wing (6)"
+
+msgid "Volume3.LocationName"
+msgstr "Blue Prime Base (4)"
+
+msgid "Volume4.LocationName"
+msgstr "Center Base (5)"
+
+msgid "Volume5.LocationName"
+msgstr "Hub (1)"
+
+msgid "Volume6.LocationName"
+msgstr "Southeast Wing (2)"
+
+msgid "Volume7.LocationName"
+msgstr "Red Prime Base (3)"
+
+msgid "ZoneInfo0.LocationName"
+msgstr "Outdoors"

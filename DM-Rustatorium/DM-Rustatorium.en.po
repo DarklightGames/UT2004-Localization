@@ -1,0 +1,18 @@
+msgid ""
+msgstr ""
+"Language: en\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain\n"
+"Content-Transfer-Encoding: 8bit; charset=UTF-8\n"
+
+msgid "LevelInfo0.Title"
+msgstr "Rustatorium"
+
+msgid "LevelSummary.Title"
+msgstr "Rustatorium"
+
+msgid "LevelSummary.Description"
+msgstr "The graveyard of civilization's dreams, this bleak and blasted place has claimed more lives than can be imagined.  Will you be next, or will you rise from the Rustatorium victorious?"
+
+msgid "ZoneInfo0.LocationName"
+msgstr "Outside"

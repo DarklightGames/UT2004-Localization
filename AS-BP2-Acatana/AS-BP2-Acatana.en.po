@@ -1,0 +1,303 @@
+msgid ""
+msgstr ""
+"Language: en\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain\n"
+"Content-Transfer-Encoding: 8bit; charset=UTF-8\n"
+
+msgid "ASCriticalObjectiveVolume1.LocationName"
+msgstr "Facility Entrance"
+
+msgid "ASCriticalObjectiveVolume4.LocationName"
+msgstr "Weapons Lab Control Room"
+
+msgid "ASOBJ_EnergyCore_Delivery1.ObjectiveName"
+msgstr "Escape Point"
+
+msgid "ASOBJ_EnergyCore_Delivery1.DestructionMessage"
+msgstr "Blueprints stolen!"
+
+msgid "ASOBJ_EnergyCore_Delivery1.ObjectiveDescription"
+msgstr "Escape to the waiting ships with the Blueprints."
+
+msgid "ASOBJ_EnergyCore_Delivery1.Objective_Info_Attacker"
+msgstr "Escape with the Blueprints."
+
+msgid "ASOBJ_EnergyCore_Delivery1.Objective_Info_Defender"
+msgstr "Defend with the Blueprints."
+
+msgid "ASOBJ_EnergyCore_Spawn0.PlayerDroppedMessage"
+msgstr " dropped the Blueprints!"
+
+msgid "ASOBJ_EnergyCore_Spawn0.DroppedMessage"
+msgstr "Blueprints dropped!"
+
+msgid "ASOBJ_EnergyCore_Spawn0.EnergyCorePickedUp"
+msgstr "Blueprints picked up!"
+
+msgid "ASOBJ_EnergyCore_Spawn0.PlayerPickedUpEnergyCore"
+msgstr " picked up the Blueprints!"
+
+msgid "ASOBJ_EnergyCore_Spawn0.PlayerCoreReset"
+msgstr "Blueprints reset!!"
+
+msgid "ASOBJ_EnergyCore_Spawn0.ObjectiveName"
+msgstr "Weapons Data"
+
+msgid "ASOBJ_EnergyCore_Spawn0.DestructionMessage"
+msgstr "Data Stolen!"
+
+msgid "ASOBJ_EnergyCore_Spawn0.ObjectiveDescription"
+msgstr "Steal the Weapon Blueprints and escape to the ships."
+
+msgid "ASOBJ_EnergyCore_Spawn0.Objective_Info_Attacker"
+msgstr "Steal the Weapon Blueprints."
+
+msgid "ASOBJ_EnergyCore_Spawn0.Objective_Info_Defender"
+msgstr "Defend the Weapon Blueprints."
+
+msgid "Action_DISPLAYMESSAGE0.Message"
+msgstr "Ship Disabled!"
+
+msgid "Action_DISPLAYMESSAGE2.Message"
+msgstr "Ship Disabled!"
+
+msgid "DestroyableObjective_SM1.ObjectiveName"
+msgstr "Upper Reactor"
+
+msgid "DestroyableObjective_SM1.DestructionMessage"
+msgstr "Upper Reactor Destroyed!"
+
+msgid "DestroyableObjective_SM1.ObjectiveDescription"
+msgstr "Shoot out the Upper Reactor Core."
+
+msgid "DestroyableObjective_SM1.Objective_Info_Attacker"
+msgstr "Destroy the Reactor Core."
+
+msgid "DestroyableObjective_SM1.Objective_Info_Defender"
+msgstr "Defend the Reactor Core."
+
+msgid "DestroyableObjective_SM2.ObjectiveName"
+msgstr "Ship Engine"
+
+msgid "DestroyableObjective_SM2.DestructionMessage"
+msgstr "Engine Destroyed!"
+
+msgid "DestroyableObjective_SM2.ObjectiveDescription"
+msgstr "Disable the Battle Cruisers by destroying their engines."
+
+msgid "DestroyableObjective_SM2.Objective_Info_Attacker"
+msgstr "Destroy the Ship Engines."
+
+msgid "DestroyableObjective_SM2.Objective_Info_Defender"
+msgstr "Defend the Ship Engines."
+
+msgid "DestroyableObjective_SM3.ObjectiveName"
+msgstr "Lower Reactor"
+
+msgid "DestroyableObjective_SM3.DestructionMessage"
+msgstr "Lower Reactor Destroyed!"
+
+msgid "DestroyableObjective_SM3.ObjectiveDescription"
+msgstr "Shoot out the Lower Reactor Core."
+
+msgid "DestroyableObjective_SM3.Objective_Info_Attacker"
+msgstr "Destroy the Reactor Core."
+
+msgid "DestroyableObjective_SM3.Objective_Info_Defender"
+msgstr "Defend the Reactor Core."
+
+msgid "DestroyableObjective_SM7.ObjectiveName"
+msgstr "Ship Engine"
+
+msgid "DestroyableObjective_SM7.DestructionMessage"
+msgstr "Engine Destroyed!"
+
+msgid "DestroyableObjective_SM7.ObjectiveDescription"
+msgstr "Disable the Battle Cruisers by destroying their engines."
+
+msgid "DestroyableObjective_SM7.Objective_Info_Attacker"
+msgstr "Destroy the Ship Engines."
+
+msgid "DestroyableObjective_SM7.Objective_Info_Defender"
+msgstr "Defend the Ship Engines."
+
+msgid "DestroyableObjective_SM8.ObjectiveName"
+msgstr "Ship Engine"
+
+msgid "DestroyableObjective_SM8.DestructionMessage"
+msgstr "Engine Destroyed!"
+
+msgid "DestroyableObjective_SM8.ObjectiveDescription"
+msgstr "Disable the Battle Cruisers by destroying their engines."
+
+msgid "DestroyableObjective_SM8.Objective_Info_Attacker"
+msgstr "Destroy the Ship Engines."
+
+msgid "DestroyableObjective_SM8.Objective_Info_Defender"
+msgstr "Defend the Ship Engines."
+
+msgid "DestroyableObjective_SM9.ObjectiveName"
+msgstr "Ship Engine"
+
+msgid "DestroyableObjective_SM9.DestructionMessage"
+msgstr "Engine Destroyed!"
+
+msgid "DestroyableObjective_SM9.ObjectiveDescription"
+msgstr "Disable the Battle Cruisers by destroying their engines."
+
+msgid "DestroyableObjective_SM9.Objective_Info_Attacker"
+msgstr "Destroy the Ship Engines."
+
+msgid "DestroyableObjective_SM9.Objective_Info_Defender"
+msgstr "Defend the Ship Engines."
+
+msgid "HoldObjective1.ObjectiveName"
+msgstr "Bunker Doors"
+
+msgid "HoldObjective1.DestructionMessage"
+msgstr "Bunker Doors Blown!"
+
+msgid "HoldObjective1.ObjectiveDescription"
+msgstr "Place Explosives to blow open the main doors."
+
+msgid "HoldObjective1.Objective_Info_Attacker"
+msgstr "Blow up the Main Doors."
+
+msgid "HoldObjective1.Objective_Info_Defender"
+msgstr "Defend the Main Doors."
+
+msgid "HoldObjective2.ObjectiveName"
+msgstr "Main Gates"
+
+msgid "HoldObjective2.DestructionMessage"
+msgstr "Main Gates Opening!"
+
+msgid "HoldObjective2.ObjectiveDescription"
+msgstr "Use the switch to open the Security Gate."
+
+msgid "HoldObjective2.Objective_Info_Attacker"
+msgstr "Open the Security Gate."
+
+msgid "HoldObjective2.Objective_Info_Defender"
+msgstr "Defend the Security Gate."
+
+msgid "InfoPod0.POD_Message"
+msgstr "Cruiser 2 Left Wing"
+
+msgid "InfoPod1.POD_Message"
+msgstr "Cruiser 2 Upper"
+
+msgid "InfoPod2.POD_Message"
+msgstr "Cruiser 2 Right Wing"
+
+msgid "InfoPod3.POD_Message"
+msgstr "Cruiser 1 Left Wing"
+
+msgid "InfoPod4.POD_Message"
+msgstr "Cruiser 1 Upper"
+
+msgid "InfoPod5.POD_Message"
+msgstr "Cruiser 1 Right Wing"
+
+msgid "LevelInfo0.Title"
+msgstr "Invasion of Acatana"
+
+msgid "LevelSummary.Title"
+msgstr "Invasion of Acatana"
+
+msgid "LevelSummary.Description"
+msgstr "Due to the treacherous asteroid field and the advanced defense systems surrounding the Acatana research facility, no intruders had been near the planet for years.  When the Skaarj Marauders heard rumors of a highly lucrative technology hidden there, they decided to make it their own.  This scenario recreates the Skaarj attack on the Acatana research facility, and the battle to penetrate the planet's asteroid field."
+
+msgid "MultiSkyZoneInfo0.LocationName"
+msgstr "Base Entrance"
+
+msgid "MultiSkyZoneInfo1.LocationName"
+msgstr "Space"
+
+msgid "MultiSkyZoneInfo18.LocationName"
+msgstr "Space"
+
+msgid "MultiSkyZoneInfo19.LocationName"
+msgstr "Planet Surface"
+
+msgid "MultiSkyZoneInfo2.LocationName"
+msgstr "Hangar 2"
+
+msgid "MultiSkyZoneInfo20.LocationName"
+msgstr "Weapons Lab Spawn Room"
+
+msgid "MultiSkyZoneInfo21.LocationName"
+msgstr "Hangar 1"
+
+msgid "MultiSkyZoneInfo22.LocationName"
+msgstr "Defender Spawn Exit"
+
+msgid "MultiSkyZoneInfo23.LocationName"
+msgstr "Defender Inside Spawn"
+
+msgid "MultiSkyZoneInfo24.LocationName"
+msgstr "Defender Spawn Exit"
+
+msgid "MultiSkyZoneInfo25.LocationName"
+msgstr "Defender Spawn Exit"
+
+msgid "MultiSkyZoneInfo27.LocationName"
+msgstr "Reactor Core Entrance"
+
+msgid "MultiSkyZoneInfo28.LocationName"
+msgstr "Reactor Core"
+
+msgid "MultiSkyZoneInfo29.LocationName"
+msgstr "Base Entrance"
+
+msgid "MultiSkyZoneInfo30.LocationName"
+msgstr "Weapons Lab Entrance"
+
+msgid "MultiSkyZoneInfo31.LocationName"
+msgstr "Weapons Lab Control Room"
+
+msgid "MultiSkyZoneInfo32.LocationName"
+msgstr "Weapons Lab Control Room"
+
+msgid "MultiSkyZoneInfo33.LocationName"
+msgstr "Weapons Lab Spawn Room"
+
+msgid "PhysicsVolume26.LocationName"
+msgstr "In Lava"
+
+msgid "SceneSubtitles0.SubTitles<0>"
+msgstr "This scenario recreates the Skaarj attack on the Acatana asteroid belt."
+
+msgid "SceneSubtitles0.SubTitles<1>"
+msgstr "Acatana had long been a forgotten planet, uninhabitable to most species, and known only to a secret scientific division of the N.E.G."
+
+msgid "SceneSubtitles0.SubTitles<2>"
+msgstr "Hidden away on an asteroid orbiting the barren planet was a secret facility, created with the sole purpose of researching advanced weapons technology."
+
+msgid "SceneSubtitles0.SubTitles<3>"
+msgstr "Due to the treacherous asteroid field and the advanced planetary defense systems, no other race had been near the planet for years."
+
+msgid "SceneSubtitles0.SubTitles<4>"
+msgstr "In fact, the barrier had never even been challenged until the Skaarj Marauders heard rumors of the highly lucrative technology ripe for the taking."
+
+msgid "SceneSubtitles0.SubTitles<5>"
+msgstr "First, you must navigate the asteroid field and attack the Battle Cruiser Blockade.  Disable the Cruisers by destroying their engines, allowing the Skaarj ships to land the asteroid's surface."
+
+msgid "SceneSubtitles0.SubTitles<6>"
+msgstr "After successful deployment to the surface, make your way to the facility's entrance and use this switch to open the security gate."
+
+msgid "SceneSubtitles0.SubTitles<7>"
+msgstr "Once inside the gate, place explosives to blow open the main facility doors."
+
+msgid "SceneSubtitles0.SubTitles<8>"
+msgstr "Infiltrate the complex and destroy both sections of the facility's main reactor core. This will activate the evacuation protocol and release the locks on the doors to the weapons lab."
+
+msgid "SceneSubtitles0.SubTitles<9>"
+msgstr "Next, make your way into the weapons lab and steal the weapon blueprints from the central computer station."
+
+msgid "SceneSubtitles0.SubTitles<10>"
+msgstr "Finally, your team must transport the blueprints back to the main entrance where a squad of fighters will cover your escape."
+
+msgid "Volume0.LocationName"
+msgstr "Weapons Lab Access Tunnel"

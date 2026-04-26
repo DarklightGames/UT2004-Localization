@@ -1,0 +1,177 @@
+msgid ""
+msgstr ""
+"Language: en\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain\n"
+"Content-Transfer-Encoding: 8bit; charset=UTF-8\n"
+
+msgid "Errors.Critical"
+msgstr "Critical Error"
+
+msgid "Errors.FailedConfigLoad"
+msgstr "%s (failed load)"
+
+msgid "General.BrowseButton"
+msgstr "..."
+
+msgid "General.UseButton"
+msgstr "Use"
+
+msgid "General.ClearButton"
+msgstr "Clear"
+
+msgid "General.ColorButton"
+msgstr "Color"
+
+msgid "General.PickButton"
+msgstr "Pick"
+
+msgid "General.FindButton"
+msgstr "Find"
+
+msgid "General.OkButton"
+msgstr "Ok"
+
+msgid "General.AddButton"
+msgstr "Add"
+
+msgid "General.EmptyButton"
+msgstr "Empty"
+
+msgid "General.InsertButton"
+msgstr "Insert"
+
+msgid "General.DeleteButton"
+msgstr "Delete"
+
+msgid "General.DefaultsButton"
+msgstr "Reset To Defaults"
+
+msgid "General.BackButton"
+msgstr "< &Back"
+
+msgid "General.NextButton"
+msgstr "&Next >"
+
+msgid "General.FinishButton"
+msgstr "&Finish"
+
+msgid "General.CancelButton"
+msgstr "Cancel"
+
+msgid "General.InstallButton"
+msgstr "&Install"
+
+msgid "General.YesButton"
+msgstr "&Yes"
+
+msgid "General.NoButton"
+msgstr "&No"
+
+msgid "General.AgreeButton"
+msgstr "I &Agree"
+
+msgid "General.LanguagePrompt"
+msgstr "Language:"
+
+msgid "General.LanguageWindow"
+msgstr "Language Selection"
+
+msgid "General.LogWindow"
+msgstr "%s Log Window"
+
+msgid "General.PropNone"
+msgstr "Nothing Selected"
+
+msgid "General.PropSingle"
+msgstr "%s Properties"
+
+msgid "General.PropMulti"
+msgstr "%s Properties (%i selected)"
+
+msgid "General.InsertCdText"
+msgstr "Please insert the Unreal CD-Rom into your drive and press OK to continue, or Cancel to exit."
+
+msgid "General.InsertCdTitle"
+msgstr "Cd Required At Startup"
+
+msgid "General.AdvancedOptionsTitle"
+msgstr "Advanced Options"
+
+msgid "General.Low"
+msgstr "Low"
+
+msgid "General.High"
+msgstr "High"
+
+msgid "General.New"
+msgstr "New"
+
+msgid "FirstRun.Caption"
+msgstr "Initial Configuration"
+
+msgid "FirstRun.LowMemory"
+msgstr "Unreal has detected that you have %i megabytes of memory available. To improve performance, the 'Low Detail Textures' and 'Low Sound Quality' options have been enabled.  You may change this settings in the 'Performance Settings' menu."
+
+msgid "FirstRun.NonMMX"
+msgstr "Unreal has detected that you're using a non-MMX PC. Based on this, the sound playback rate has been set to use the least CPU power. You may change this settings in the 'Advanced Options / Audio' menu."
+
+msgid "FirstRun.Starting"
+msgstr "Unreal is starting up with new settings. If you experience any problems, please read the Troubleshooting section of the Release Notes in the 'Start' menu."
+
+msgid "IDDIALOG_Directory.IDC_Directory"
+msgstr "Installation Folder"
+
+msgid "IDDIALOG_Directory.IDC_ChoosePrompt"
+msgstr "Please choose the installation folder."
+
+msgid "IDDIALOG_Directory.IDC_PathTitle"
+msgstr "&Path:"
+
+msgid "IDDIALOG_Directory.IDC_DirectoryTitle"
+msgstr "&Directories:"
+
+msgid "IDDIALOG_Directory.IDC_DrivesTitle"
+msgstr "Dri&ves:"
+
+msgid "IDDIALOG_Directory.IDC_NetworkButton"
+msgstr "&Network"
+
+msgid "IDDIALOG_Password.IDC_Password"
+msgstr "&Password:"
+
+msgid "IDDIALOG_Password.IDC_Prompt"
+msgstr "Please enter your name and password."
+
+msgid "IDDIALOG_Password.IDC_Name"
+msgstr "&Name:"
+
+msgid "IDMENU_NotifyIcon.ID_NotifyIcon"
+msgstr "Menu"
+
+msgid "IDMENU_NotifyIcon.ID_NotifyShowLog"
+msgstr "&UnrealServer Console"
+
+msgid "IDMENU_NotifyIcon.ID_NotifyAdvancedOptions"
+msgstr "&Advanced Options"
+
+msgid "IDMENU_NotifyIcon.ID_NotifyExit"
+msgstr "E&xit UnrealServer"
+
+msgid "IDMENU_Log.ID_LogFile"
+msgstr "&File"
+
+msgid "IDMENU_Log.ID_LogAdvancedOptions"
+msgstr "&Advanced Options"
+
+msgid "IDMENU_Log.ID_LogFileExit"
+msgstr "E&xit"
+
+msgid "IDDIALOG_CrashBox.IDC_Copy"
+msgstr "Copy"
+
+msgid "IDDIALOG_CrashBox.IDC_BugReport"
+msgstr "Submit Bug Report"
+
+msgid "IDDIALOG_CrashBox.BugReportURL"
+msgstr "http://mail1.epicgames.com/utbugreport.php3"

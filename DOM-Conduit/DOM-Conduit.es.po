@@ -1,0 +1,33 @@
+msgid ""
+msgstr ""
+"Language: es\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain\n"
+"Content-Transfer-Encoding: 8bit; charset=UTF-8\n"
+
+msgid "LevelInfo0.Title"
+msgstr "Conducto"
+
+msgid "LevelSummary.Title"
+msgstr "Conducto"
+
+msgid "LevelSummary.Description"
+msgstr "Los altibajos de la carga estática del Conducto, controlados para saciar las necesidades energéticas de una sociedad hambrienta. Los altibajos de una batalla en equipo en el Conducto, retransmitidos para saciar las necesidades de una depravada sociedad sedienta de sangre."
+
+msgid "ZoneInfo0.LocationName"
+msgstr "Base Central"
+
+msgid "ZoneInfo1.LocationName"
+msgstr "Vestuario Azul"
+
+msgid "ZoneInfo3.LocationName"
+msgstr "Vestuario Rojo"
+
+msgid "ZoneInfo4.LocationName"
+msgstr "Punto B"
+
+msgid "ZoneInfo5.LocationName"
+msgstr "Conducto Central"
+
+msgid "ZoneInfo6.LocationName"
+msgstr "Punto A"

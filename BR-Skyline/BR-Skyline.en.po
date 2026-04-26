@@ -1,0 +1,30 @@
+msgid ""
+msgstr ""
+"Language: en\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain\n"
+"Content-Transfer-Encoding: 8bit; charset=UTF-8\n"
+
+msgid "LevelInfo0.Title"
+msgstr "Skyline"
+
+msgid "LevelSummary.Title"
+msgstr "Skyline"
+
+msgid "MessageTextureClient0.ScrollingMessage"
+msgstr "%lp IS WINNING WITH A SCORE OF %lf"
+
+msgid "Volume2.LocationName"
+msgstr "Inside Blue Tower"
+
+msgid "Volume3.LocationName"
+msgstr "Central Tower"
+
+msgid "Volume4.LocationName"
+msgstr "Inside Red Tower"
+
+msgid "Volume5.LocationName"
+msgstr "Red Tower"
+
+msgid "Volume6.LocationName"
+msgstr "Blue Tower"

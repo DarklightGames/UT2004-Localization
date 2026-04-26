@@ -1,0 +1,27 @@
+msgid ""
+msgstr ""
+"Language: es\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain\n"
+"Content-Transfer-Encoding: 8bit; charset=UTF-8\n"
+
+msgid "AdrenalinePickup.PickupMessage"
+msgstr "Adrenalina "
+
+msgid "MiniHealthPack.PickupMessage"
+msgstr "Has recogido un Frasco de Salud +"
+
+msgid "ShieldPickup.PickupMessage"
+msgstr "Has recogido un Paquete de Escudo +"
+
+msgid "SuperHealthPack.PickupMessage"
+msgstr "Has recogido una Gran Mochila de Salud +"
+
+msgid "SuperShieldPack.PickupMessage"
+msgstr "Has recogido un Paquete de Superescudo +"
+
+msgid "TournamentHealth.PickupMessage"
+msgstr "Has recogido un Botiquín de Salud +"
+
+msgid "UDamagePack.PickupMessage"
+msgstr "¡DOBLE DAÑO!"

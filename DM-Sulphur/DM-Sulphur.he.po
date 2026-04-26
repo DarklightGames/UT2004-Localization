@@ -1,0 +1,21 @@
+msgid ""
+msgstr ""
+"Language: he\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain\n"
+"Content-Transfer-Encoding: 8bit; charset=UTF-8\n"
+
+msgid "LevelInfo0.Title"
+msgstr "Sulphur"
+
+msgid "LevelSummary.Title"
+msgstr "Sulphur"
+
+msgid "LevelSummary.Description"
+msgstr ".עיקרה וקב תוטלושה תודולח תואטורגל ןתוא ךפהו תיגולונכט המדיק לש וללה תואגה תואמגודה תא בקיר הלעמלמ ףילצמה תיתרפוג הצמוח לש יפוסניא םשג .תוזע תוחורלו עבק תופוסל תיבל ךפה הזה ריוואה גזמ תרקב תונחת םחתמ ,O-Zone-ה תבכש ןדבוא זאמ .אלש הארנכ ?ןאכ תייהש יאוולה"
+
+msgid "PhysicsVolume3.LocationName"
+msgstr "םיה ינפ לעמ ליימ השיש"
+
+msgid "ZoneInfo3.LocationName"
+msgstr "םיה ינפ לעמ ליימ 6"

@@ -1,0 +1,33 @@
+msgid ""
+msgstr ""
+"Language: he\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain\n"
+"Content-Transfer-Encoding: 8bit; charset=UTF-8\n"
+
+msgid "LevelInfo0.Title"
+msgstr "Desolation"
+
+msgid "LevelSummary.Title"
+msgstr "Desolation"
+
+msgid "LevelSummary.Description"
+msgstr ".Tower of Desolation םשב עדונ אוה זאמ ךא ,רתויב םישרמה וא הובגה םיקחשה דרוג וניא רבכ אוה .תונמאה דצל םייחב ול התייהש הדיחיה האנהה ,רינרוטה רובע דחא-לע-דחא תריזל ולש ןואיזומה תא ךופהל ןמאה שקיב ,הביקרמה ותפוג דצל האצמנש ,ותאווצב .יגארטה ותומ דע רוביצה יניעל הדעונ אל םלועלש תונמא — ולש יטרפה תונמאה ןואיזומ בצינ ותיב שארב .היצזיליוויצה ןמ טלמיהל היה לוכי ובש םוצע םיקחש דרוג לע שדחה ותיב תא הנב ןמא ,תודידבב ןוצר ךותמ"
+
+msgid "ZoneInfo0.LocationName"
+msgstr "ןולחה תוקרזמ"
+
+msgid "ZoneInfo1.LocationName"
+msgstr "השיאה לספ"
+
+msgid "ZoneInfo2.LocationName"
+msgstr "Shock Rifle-ה םלוא"
+
+msgid "ZoneInfo3.LocationName"
+msgstr "לודגה ןולחה רוזא"
+
+msgid "ZoneInfo4.LocationName"
+msgstr "Flak-ה םלוא"
+
+msgid "ZoneInfo5.LocationName"
+msgstr "ןוילעה רויצה"

@@ -1,0 +1,717 @@
+msgid ""
+msgstr ""
+"Language: ru\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain\n"
+"Content-Transfer-Encoding: 8bit; charset=UTF-8\n"
+
+msgid "ACTION_DisableObjective.ActionString"
+msgstr "уничтожить цель"
+
+msgid "ACTION_DisableThisScript.ActionString"
+msgstr "деактивировать скрипт"
+
+msgid "ACTION_SetObjectiveActiveStatus.ActionString"
+msgstr "Изменить текущий статус цели"
+
+msgid "Action_ChangeObjectiveTeam.ActionString"
+msgstr "Изменить команду цели"
+
+msgid "BombTargetMessage.TargetMessage"
+msgstr "Принимай пас"
+
+msgid "CTFGame.CTFHints<0>"
+msgstr "Вы можете использовать %BASEPATH 0%, чтобы увидеть путь к базе Красной команды, и %BASEPATH 1%, чтобы проложить маршрут к базе Синей команды."
+
+msgid "CTFGame.CTFHints<1>"
+msgstr "Выстрел из Транслокатора выпускает маячок.  Повторное нажатие %FIRE% вернёт маячок назад, а нажатие %ALTFIRE% мгновенно телепортирует вас к нему (если в конечной точке достаточно места)."
+
+msgid "CTFGame.CTFHints<2>"
+msgstr "Вы уроните флаг, если воспользуетесь Транслокатором."
+
+msgid "CTFGame.CTFHints<3>"
+msgstr "Нажатие %SWITCHWEAPON 10% после броска маячка позволит вам переключиться на вид из его встроенной камеры."
+
+msgid "CTFGame.CTFHints<4>"
+msgstr "Если после телепортации вы нажмёте %FIRE%, всё ещё удерживая %ALTFIRE%, вы мгновенно переключитесь на своё предыдущее оружие."
+
+msgid "CTFGame.Description"
+msgstr "Ваша команда должна захватывать флаги, забирая их с вражеской базы и доставляя к своему флагу.  Если несущий флаг игрок погибает, флаг падает на землю, и его может подобрать любой участник.  Если ваш флаг украден, его необходимо вернуть (коснувшись его после того, как он будет брошен), прежде чем ваша команда сможет заработать очко."
+
+msgid "CTFHUDMessage.YouHaveFlagString"
+msgstr "Флаг у вас, возвращайтесь на базу!"
+
+msgid "CTFHUDMessage.EnemyHasFlagString"
+msgstr "Противник захватил ваш флаг, верните его!"
+
+msgid "CTFMessage.ReturnBlue"
+msgstr "возвращает Синий флаг!"
+
+msgid "CTFMessage.ReturnRed"
+msgstr "возвращает Красный флаг!"
+
+msgid "CTFMessage.ReturnedBlue"
+msgstr "Синий флаг возвращён!"
+
+msgid "CTFMessage.ReturnedRed"
+msgstr "Красный флаг возвращён!!"
+
+msgid "CTFMessage.CaptureBlue"
+msgstr "захватывает Синий флаг!"
+
+msgid "CTFMessage.CaptureRed"
+msgstr "захватывает Красный флаг!"
+
+msgid "CTFMessage.DroppedBlue"
+msgstr "теряет Синий флаг!"
+
+msgid "CTFMessage.DroppedRed"
+msgstr "теряет Красный флаг!"
+
+msgid "CTFMessage.HasBlue"
+msgstr "подбирает Синий флаг!"
+
+msgid "CTFMessage.HasRed"
+msgstr "подбирает Красный флаг!"
+
+msgid "CinematicHud.FontArrayNames[0]"
+msgstr "UT2003Fonts.jFontLarge1024x768"
+
+msgid "CinematicHud.FontArrayNames[1]"
+msgstr "UT2003Fonts.jFontLarge800x600"
+
+msgid "CinematicHud.FontArrayNames[2]"
+msgstr "UT2003Fonts.jFontLarge"
+
+msgid "CinematicHud.FontArrayNames[3]"
+msgstr "UT2003Fonts.jFontMedium1024x768"
+
+msgid "CinematicHud.FontArrayNames[4]"
+msgstr "UT2003Fonts.jFontMedium800x600"
+
+msgid "CinematicHud.FontArrayNames[5]"
+msgstr "UT2003Fonts.jFontMedium"
+
+msgid "CinematicHud.FontArrayNames[6]"
+msgstr "UT2003Fonts.jFontSmall"
+
+msgid "CinematicHud.FontArrayNames[7]"
+msgstr "UT2003Fonts.jFontSmallText800x600"
+
+msgid "CinematicHud.FontArrayNames[8]"
+msgstr "UT2003Fonts.FontSmallText"
+
+msgid "ClassicAnnouncer.AnnouncerName"
+msgstr "UT2003"
+
+msgid "ConvoyGibbed.DeathString"
+msgstr "%k столкнул %o в пропасть."
+
+msgid "CustomBotConfig.FavoriteWeapon"
+msgstr "Предпочитаемое оружие:"
+
+msgid "CustomBotConfig.NoPreference"
+msgstr "Без предпочтений"
+
+msgid "DMMutator.DMMutPropsDisplayText[0]"
+msgstr "Мегаскорость"
+
+msgid "DMMutator.DMMutPropsDisplayText[1]"
+msgstr "Управляемость в воздухе"
+
+msgid "DMMutator.DMMutDescText[0]"
+msgstr "Значительно повышает скорость игры."
+
+msgid "DMMutator.DMMutDescText[1]"
+msgstr "Определяет, насколько сильно можно менять траекторию движения в прыжке."
+
+msgid "DMStatsScreen.StatsString"
+msgstr "ПЕРСОНАЛЬНАЯ СТАТИСТИКА ДЛЯ"
+
+msgid "DMStatsScreen.AwardsString"
+msgstr "НАГРАДЫ"
+
+msgid "DMStatsScreen.FirstBloodString"
+msgstr "Первая кровь!"
+
+msgid "DMStatsScreen.FlakMonkey"
+msgstr "Осколочная пушка-макака!"
+
+msgid "DMStatsScreen.Combowhore"
+msgstr "Комбо-маньяк!"
+
+msgid "DMStatsScreen.Headhunter"
+msgstr "Охотник за головами!"
+
+msgid "DMStatsScreen.RoadRampage"
+msgstr "Лихач!"
+
+msgid "DMStatsScreen.DaredevilString"
+msgstr "Сорвиголова:"
+
+msgid "DMStatsScreen.FlagTouches"
+msgstr "Касаний флага"
+
+msgid "DMStatsScreen.FlagReturns"
+msgstr "Возвращений флага"
+
+msgid "DMStatsScreen.GoalsScored"
+msgstr "Забито голов:"
+
+msgid "DMStatsScreen.HatTrick"
+msgstr "Хет-трик!"
+
+msgid "DMStatsScreen.KillString[0]"
+msgstr "Двойное убийство!"
+
+msgid "DMStatsScreen.KillString[1]"
+msgstr "Мульти-убийство!"
+
+msgid "DMStatsScreen.KillString[2]"
+msgstr "Мега-убийство!"
+
+msgid "DMStatsScreen.KillString[3]"
+msgstr "Ультранасилие!"
+
+msgid "DMStatsScreen.KillString[4]"
+msgstr "МОНСТРУОЗНО!"
+
+msgid "DMStatsScreen.KillString[5]"
+msgstr "НЕМЫСЛИМО!"
+
+msgid "DMStatsScreen.KillString[6]"
+msgstr "СРАНЬ ГОСПОДЯ!"
+
+msgid "DMStatsScreen.AdrenalineCombos"
+msgstr "АДРЕНАЛИНОВЫЕ КОМБО"
+
+msgid "DMStatsScreen.ComboNames[0]"
+msgstr "Скорость"
+
+msgid "DMStatsScreen.ComboNames[1]"
+msgstr "Берсерк"
+
+msgid "DMStatsScreen.ComboNames[2]"
+msgstr "Регенерация"
+
+msgid "DMStatsScreen.ComboNames[3]"
+msgstr "Невидимость"
+
+msgid "DMStatsScreen.ComboNames[4]"
+msgstr "Другое"
+
+msgid "DMStatsScreen.KillsByWeapon"
+msgstr "ОРУЖЕЙНАЯ СТАТИСТИКА"
+
+msgid "DMStatsScreen.CombatResults"
+msgstr "ИТОГИ БОЯ"
+
+msgid "DMStatsScreen.Kills"
+msgstr "Убийств"
+
+msgid "DMStatsScreen.Deaths"
+msgstr "Смертей"
+
+msgid "DMStatsScreen.Suicides"
+msgstr "Самоубийств"
+
+msgid "DMStatsScreen.NextStatsString"
+msgstr "Нажмите F8 для перехода к следующему игроку"
+
+msgid "DMStatsScreen.WeaponString"
+msgstr "Оружие"
+
+msgid "DMStatsScreen.DeathsBy"
+msgstr "Убит"
+
+msgid "DMStatsScreen.deathsholding"
+msgstr "Смертей с объектом"
+
+msgid "DMStatsScreen.EfficiencyString"
+msgstr "Эффективность"
+
+msgid "DMStatsScreen.WaitingForStats"
+msgstr "Ожидание получения статистики с сервера. Нажмите F3 чтобы вернуться к стандартному интерфейсу (HUD)."
+
+msgid "DMStatsScreen.KillsByVehicle"
+msgstr "СТАТИСТИКА ТЕХНИКИ"
+
+msgid "DMStatsScreen.VehicleString"
+msgstr "Транспорт"
+
+msgid "DeathMatch.DMPropsDisplayText[0]"
+msgstr "Задержка начала матча"
+
+msgid "DeathMatch.DMPropsDisplayText[1]"
+msgstr "Мин. игроков для начала"
+
+msgid "DeathMatch.DMPropsDisplayText[2]"
+msgstr "Задержка перезапуска"
+
+msgid "DeathMatch.DMPropsDisplayText[3]"
+msgstr "Турнирный режим"
+
+msgid "DeathMatch.DMPropsDisplayText[4]"
+msgstr "Ожидание готовности игроков"
+
+msgid "DeathMatch.DMPropsDisplayText[5]"
+msgstr "Принудительное возрождение"
+
+msgid "DeathMatch.DMPropsDisplayText[6]"
+msgstr "Автоподстройка навыка ботов"
+
+msgid "DeathMatch.DMPropsDisplayText[7]"
+msgstr "Разрешить насмешки"
+
+msgid "DeathMatch.DMPropsDisplayText[8]"
+msgstr "Время защиты при возрождении"
+
+msgid "DeathMatch.DMPropsDisplayText[9]"
+msgstr "Разрешить Транслокатор"
+
+msgid "DeathMatch.DMPropsDisplayText[10]"
+msgstr "Использовать командные облики"
+
+msgid "DeathMatch.DMPropsDisplayText[11]"
+msgstr "Использовать базовые настройки карты"
+
+msgid "DeathMatch.DMPropsDisplayText[12]"
+msgstr "Запрет поздних подключений"
+
+msgid "DeathMatch.DMPropsDisplayText[13]"
+msgstr "Улучшенный контраст игроков"
+
+msgid "DeathMatch.DMPropDescText[0]"
+msgstr "Время ожидания перед началом матча для подключения всех игроков."
+
+msgid "DeathMatch.DMPropDescText[1]"
+msgstr "Минимум игроков, необходимых для начала сетевого матча."
+
+msgid "DeathMatch.DMPropDescText[2]"
+msgstr "Время ожидания перед началом матча для подключения всех игроков."
+
+msgid "DeathMatch.DMPropDescText[3]"
+msgstr "Матч начнется только после того, как все игроки подтвердят готовность."
+
+msgid "DeathMatch.DMPropDescText[4]"
+msgstr "Для начала игры каждый игрок обязан подтвердить готовность нажатием кнопки 'ОГОНЬ'."
+
+msgid "DeathMatch.DMPropDescText[5]"
+msgstr "Игроки будут автоматически возрождаться через несколько секунд после гибели."
+
+msgid "DeathMatch.DMPropDescText[6]"
+msgstr "Автоматически менять сложность ботов в зависимости от ваших успехов."
+
+msgid "DeathMatch.DMPropDescText[7]"
+msgstr "Позволяет игрокам использовать насмешки."
+
+msgid "DeathMatch.DMPropDescText[8]"
+msgstr "Длительность неуязвимости игрока сразу после возрождения (до тех пор, пока игрок не выстрелит)."
+
+msgid "DeathMatch.DMPropDescText[9]"
+msgstr "Игроки начинают матч с Транслокатором в инвентаре."
+
+msgid "DeathMatch.DMPropDescText[10]"
+msgstr "Модели игроков будут окрашены в ярко-Красный или Синий цвет."
+
+msgid "DeathMatch.DMPropDescText[11]"
+msgstr "Автоматически устанавливать количество ботов согласно настройкам по умолчанию для выбранной карты."
+
+msgid "DeathMatch.DMPropDescText[12]"
+msgstr "Определяет количество потерянных жизней, после которого новые игроки не смогут вступить в игру."
+
+msgid "DeathMatch.DMPropDescText[13]"
+msgstr "Фигуры игроков становятся заметнее на дистанции, благодаря более ярким расцветкам команд на дистанции."
+
+msgid "DeathMatch.YouDestroyed"
+msgstr "Вы уничтожили"
+
+msgid "DeathMatch.DMHints<0>"
+msgstr "У каждого оружия есть два режима: основной при нажатии %FIRE% и альтернативный при нажатии %ALTFIRE%."
+
+msgid "DeathMatch.DMHints<1>"
+msgstr "Нажмите кнопку прыжка ещё раз в высшей точке прыжка, чтобы получить дополнительное ускорение (двойной прыжок)."
+
+msgid "DeathMatch.DMHints<2>"
+msgstr "Быстрое двойное нажатие клавиши передвижения заставит вашего персонажа совершить рывок в этом направлении."
+
+msgid "DeathMatch.DMHints<3>"
+msgstr "Вы также можете отталкиваться от стен, находясь в воздухе."
+
+msgid "DeathMatch.DMHints<4>"
+msgstr "Вы можете менять оружие цифрами или переключаться между ними с помощью %NEXTWEAPON% и %PREVWEAPON%."
+
+msgid "DeathMatch.DMHints<5>"
+msgstr "Шоковое комбо - это мощный взрыв, создаваемый шоковой винтовкой при попадании лучом в выпущенную энергетическую сферу."
+
+msgid "DeathMatch.DMHints<6>"
+msgstr "Заряжая ракеты альтернативным режимом стрельбы, нажмите кнопку основной стрельбы, чтобы выпустить их закрученной спиралью."
+
+msgid "DeathMatch.DMHints<7>"
+msgstr "Вы можете в любой момент включить или выключить таблицу счёта, нажав %SHOWSCORES%."
+
+msgid "DeathMatch.DMHints<8>"
+msgstr "Вы получаете адреналин за убийство врагов и другие достижения. Набрав 100 единиц, вы сможете активировать комбо, используя комбинацию клавиш движения."
+
+msgid "DeathMatch.DMHints<9>"
+msgstr "Нажатие %SHOWSTATS% выведет на экран вашу личную статистику."
+
+msgid "DeathMatch.DMHints<10>"
+msgstr "Метким выстрелом можно сбить летящую ракету 'Искупителя' (Redeemer)."
+
+msgid "DeathMatch.DMHints<11>"
+msgstr "Нажмите %TALK% и введите сообщение, чтобы отправить его другим игрокам."
+
+msgid "DeathMatch.DMHints<12>"
+msgstr "Вы можете использовать насмешки или голосовые команды через меню связи, нажав %SPEECHMENUTOGGLE%."
+
+msgid "DeathMatch.DMHints<13>"
+msgstr "Удерживая клавишу приседа (%DUCK%), вы защищены от случайного падения с края."
+
+msgid "DeathMatch.Description"
+msgstr "Каждый сам за себя - убей или будешь убит.  Побеждает игрок, набравший наибольшее количество убийств."
+
+msgid "DestroyableObjective.ObjectiveName"
+msgstr "Разрушаемая цель"
+
+msgid "DestroyableObjective.ObjectiveDescription"
+msgstr "Эту цель необходимо уничтожить для выполнения задачи."
+
+msgid "DestroyableObjective.Objective_Info_Attacker"
+msgstr "Уничтожьте цель"
+
+msgid "DestroyableObjective.Objective_Info_Defender"
+msgstr "Защищайте цель"
+
+msgid "FemaleAnnouncer.AnnouncerName"
+msgstr "Женский"
+
+msgid "FirstBloodMessage.FirstBloodString"
+msgstr "проливает первую кровь!"
+
+msgid "GameObjective.DestructionMessage"
+msgstr "Цель выведена из строя!"
+
+msgid "GameObjective.LocationPrefix"
+msgstr "Рядом с"
+
+msgid "GameObjective.ObjectiveStringSuffix"
+msgstr " базой команды"
+
+msgid "GameObjective.ObjectiveDescription"
+msgstr "Выведите цель из строя."
+
+msgid "GameObjective.Objective_Info_Attacker"
+msgstr "Атакуйте цель"
+
+msgid "GameObjective.Objective_Info_Defender"
+msgstr "Защищайте цель"
+
+msgid "GameObjective.UseDescription"
+msgstr "ИСПОЛЬЗОВАТЬ"
+
+msgid "HoldObjective.ObjectiveName"
+msgstr "Удерживать цель"
+
+msgid "HoldObjective.ObjectiveDescription"
+msgstr "Удерживайте цель для её нейтрализации."
+
+msgid "HoldObjective.Objective_Info_Attacker"
+msgstr "Удерживайте цель"
+
+msgid "KeyPickup.PickupMessage"
+msgstr "Вы подобрали ключ."
+
+msgid "KillingSpreeMessage.EndSpreeNote"
+msgstr " серия убийств была прервана"
+
+msgid "KillingSpreeMessage.EndSelfSpree"
+msgstr "неплохо шёл, пока себя не прикончил!"
+
+msgid "KillingSpreeMessage.EndFemaleSpree"
+msgstr "неплохо шла, пока себя не прикончила!"
+
+msgid "KillingSpreeMessage.SpreeNote[0]"
+msgstr "совершает серию убийств!"
+
+msgid "KillingSpreeMessage.SpreeNote[1]"
+msgstr "буйствует!"
+
+msgid "KillingSpreeMessage.SpreeNote[2]"
+msgstr "доминирует!"
+
+msgid "KillingSpreeMessage.SpreeNote[3]"
+msgstr "неудержим!"
+
+msgid "KillingSpreeMessage.SpreeNote[4]"
+msgstr "Богоподобен!"
+
+msgid "KillingSpreeMessage.SpreeNote[5]"
+msgstr "ОБЕЗУМЕЛ!"
+
+msgid "KillingSpreeMessage.SelfSpreeNote[0]"
+msgstr "Серия убийств!"
+
+msgid "KillingSpreeMessage.SelfSpreeNote[1]"
+msgstr "Буйство!"
+
+msgid "KillingSpreeMessage.SelfSpreeNote[2]"
+msgstr "Доминирование!"
+
+msgid "KillingSpreeMessage.SelfSpreeNote[3]"
+msgstr "Неудержимость!"
+
+msgid "KillingSpreeMessage.SelfSpreeNote[4]"
+msgstr "Богоподобен!"
+
+msgid "KillingSpreeMessage.SelfSpreeNote[5]"
+msgstr "ЧИСТОЕ БЕЗУМИЕ"
+
+msgid "LastSecondMessage.LastSecondRed"
+msgstr "Красные вырывают победу в последний миг!"
+
+msgid "LastSecondMessage.LastSecondBlue"
+msgstr "Синие вырывают победу в последний миг!"
+
+msgid "MaleAnnouncer.AnnouncerName"
+msgstr "Мужской"
+
+msgid "MessageTrigger.Message"
+msgstr "Моё сообщение"
+
+msgid "MutBerserk.FriendlyName"
+msgstr "Супер Берсерк"
+
+msgid "MutBerserk.Description"
+msgstr "Оружие становится невероятно скорострельным и мощным."
+
+msgid "MutBigHead.FriendlyName"
+msgstr "Головастик"
+
+msgid "MutBigHead.Description"
+msgstr "Размер головы зависит от количества убийств."
+
+msgid "MutGameSpeed.FriendlyName"
+msgstr "Скорость игры"
+
+msgid "MutGameSpeed.Description"
+msgstr "Изменяет скорость игры."
+
+msgid "MutLowGrav.FriendlyName"
+msgstr "Низкая гравитация"
+
+msgid "MutLowGrav.Description"
+msgstr "Снижает всю гравитацию в матче."
+
+msgid "MutMovementModifier.FriendlyName"
+msgstr "Управляемость в воздухе"
+
+msgid "MutMovementModifier.Description"
+msgstr "Определяет, насколько сильно можно менять траекторию движения в прыжке."
+
+msgid "ProximityObjective.ObjectiveName"
+msgstr "Точка нейтрализации"
+
+msgid "ProximityObjective.ObjectiveDescription"
+msgstr "Коснитесь цели, чтобы нейтрализовать её."
+
+msgid "ProximityObjective.Objective_Info_Attacker"
+msgstr "Коснитесь цели"
+
+msgid "SexyFemaleAnnouncer.AnnouncerName"
+msgstr "Секси"
+
+msgid "SquadAI.SupportString"
+msgstr "прикрываю"
+
+msgid "SquadAI.DefendString"
+msgstr "защищаю"
+
+msgid "SquadAI.AttackString"
+msgstr "атакую"
+
+msgid "SquadAI.HoldString"
+msgstr "удерживаю"
+
+msgid "SquadAI.FreelanceString"
+msgstr "Зачищаю"
+
+msgid "StartupMessage.Stage[0]"
+msgstr "Ожидание других игроков."
+
+msgid "StartupMessage.Stage[1]"
+msgstr "Ожидание готовности игроков. Вы ГОТОВЫ."
+
+msgid "StartupMessage.Stage[2]"
+msgstr "Матч начнётся через... 3"
+
+msgid "StartupMessage.Stage[3]"
+msgstr "Матч начнётся через... 2"
+
+msgid "StartupMessage.Stage[4]"
+msgstr "Матч начнётся через... 1"
+
+msgid "StartupMessage.Stage[5]"
+msgstr "Матч начался!"
+
+msgid "StartupMessage.Stage[6]"
+msgstr "Матч начался!"
+
+msgid "StartupMessage.Stage[7]"
+msgstr "ОВЕРТАЙМ!"
+
+msgid "StartupMessage.NotReady"
+msgstr "Вы НЕ ГОТОВЫ. Нажмите клавишу стрельбы!"
+
+msgid "StartupMessage.SinglePlayer"
+msgstr "Нажмите клавишу стрельбы, чтобы начать!"
+
+msgid "TeamGame.NearString"
+msgstr "Рядом с"
+
+msgid "TeamGame.BareHanded"
+msgstr "Голыми руками"
+
+msgid "TeamGame.TGPropsDisplayText[0]"
+msgstr "Сбалансировать команды ботами"
+
+msgid "TeamGame.TGPropsDisplayText[1]"
+msgstr "Сбалансировать команды игроками"
+
+msgid "TeamGame.TGPropsDisplayText[2]"
+msgstr "Множитель огня по своим"
+
+msgid "TeamGame.TGPropsDisplayText[3]"
+msgstr "Приватный чат (все команды)"
+
+msgid "TeamGame.TGPropsDisplayText[4]"
+msgstr "Макс. размер команды"
+
+msgid "TeamGame.TGPropDescText[0]"
+msgstr "Боты распределяются между командами автоматически для соблюдения баланса."
+
+msgid "TeamGame.TGPropDescText[1]"
+msgstr "Принудительное распределение игроков в меньшую команду."
+
+msgid "TeamGame.TGPropDescText[2]"
+msgstr "Определяет, насколько сильный урон игроки одной команды могут наносить друг другу."
+
+msgid "TeamGame.TGPropDescText[3]"
+msgstr "Разрешает участникам противоборствующих команд совместный доступ к приватным чатам."
+
+msgid "TeamGame.TGPropDescText[4]"
+msgstr "Максимально количество игроков в каждой команде."
+
+msgid "TeamGame.TGHints<0>"
+msgstr "Пропустили сообщение? Нажмите %INGAMECHAT%, чтобы увидеть всю историю чата."
+
+msgid "TeamGame.TGHints<1>"
+msgstr "Используйте луч альтернативного огня (Link Gun), чтобы соединиться с союзником. чтобы соединиться с союзниками, несущими такое же оружие. Пока вы связаны, мощность Связующей пушки (Link Gun) вашего товарища будет значительно увеличена."
+
+msgid "TeamGame.TGHints<2>"
+msgstr "Вы можете бросить своё текущее оружие товарищу по команде, нажав %THROWWEAPON%."
+
+msgid "TeamGame.TGHints<3>"
+msgstr "У товарищей по команде, выбравших цепную пушку (Link Gun), над головой будет отображаться зелёный маркер вместо стандартного жёлтого."
+
+msgid "TeamGame.TGHints<4>"
+msgstr "Нажмите %VOICETALK% для голосовой связи со своей командой."
+
+msgid "TeamGame.TGHints<5>"
+msgstr "Нажмите %TEAMTALK% и введите текст, чтобы отправить сообщение своей команде."
+
+msgid "TeamGame.TGHints<6>"
+msgstr "Функцию озвучивания текста (Текст в речь), позволяющую игре зачитывать сообщения вслух, можно включить в меню настроек звука."
+
+msgid "TeamGame.Description"
+msgstr "Две команды сражаются за господство на арене.  Побеждает команда, набравшая наибольшее количество убийств."
+
+msgid "TeamVoiceReplicationInfo.PublicChannelNames<0>"
+msgstr "Публичный"
+
+msgid "TeamVoiceReplicationInfo.PublicChannelNames<1>"
+msgstr "Локальный"
+
+msgid "TeamVoiceReplicationInfo.PublicChannelNames<2>"
+msgstr "Командный"
+
+msgid "TimerMessage.CountDownTrailer"
+msgstr "..."
+
+msgid "TriggeredObjective.ObjectiveName"
+msgstr "Активировать цель"
+
+msgid "TriggeredObjective.ObjectiveDescription"
+msgstr "Используйте переключатель, чтобы вывести объект из строя."
+
+msgid "TriggeredObjective.Objective_Info_Attacker"
+msgstr "Активируйте цель"
+
+msgid "TriggeredObjective.Objective_Info_Defender"
+msgstr "Не дайте противнику активировать цель"
+
+msgid "UTClassicAnnouncer.AnnouncerName"
+msgstr "Классический UT"
+
+msgid "UnrealMPGameInfo.MPGIPropsDisplayText[0]"
+msgstr "Мин. игроков"
+
+msgid "UnrealMPGameInfo.MPGIPropsDisplayText[1]"
+msgstr "Пауза после матча"
+
+msgid "UnrealMPGameInfo.MPGIPropsDisplayText[2]"
+msgstr "Использование ботов"
+
+msgid "UnrealMPGameInfo.MPGIPropsDisplayText[3]"
+msgstr "Разрешить приватный чаты"
+
+msgid "UnrealMPGameInfo.MPGIPropDescText[0]"
+msgstr "Боты восполняют нехватку игроков до заданного минимума."
+
+msgid "UnrealMPGameInfo.MPGIPropDescText[1]"
+msgstr "Задержка перед автоматическим переходом на следующую карту."
+
+msgid "UnrealMPGameInfo.MPGIPropDescText[2]"
+msgstr "Укажите, как определяется количество ботов в матче."
+
+msgid "UnrealMPGameInfo.MPGIPropDescText[3]"
+msgstr "Определяет, разрешено ли игрокам создавать отдельные приватные чат-комнаты на этом сервере и входить в них."
+
+msgid "UnrealMPGameInfo.BotModeText"
+msgstr "0;Укажите число;1;Использовать базовые настройки карты;2;Сформировать состав ботов"
+
+msgid "UnrealMPGameInfo.SPBotText"
+msgstr "Количество ботов"
+
+msgid "UnrealMPGameInfo.MPBotText"
+msgstr "Мин. игроков"
+
+msgid "UnrealMPGameInfo.SPBotDesc"
+msgstr "Укажите количество ботов, которые должны участвовать в матче."
+
+msgid "UnrealMPGameInfo.MPBotDesc"
+msgstr "Боты восполняют нехватку игроков до заданного минимума."
+
+msgid "UnrealMPGameInfo.BotOptions[0]"
+msgstr "Укажите число"
+
+msgid "UnrealMPGameInfo.BotOptions[1]"
+msgstr "Использовать базовые настройки карты"
+
+msgid "UnrealMPGameInfo.BotOptions[2]"
+msgstr "Сформировать состав ботов"
+
+msgid "UnrealMPGameInfo.BotOptions[3]"
+msgstr "Игроки против ботов"
+
+msgid "UseObjective.ObjectiveName"
+msgstr "Используйте цель"
+
+msgid "UseObjective.ObjectiveDescription"
+msgstr "Доберитесь до цели и взаимодействуйте с ней для нейтрализации."
+
+msgid "UseObjective.Objective_Info_Attacker"
+msgstr "Взаимодействуйте с целью"
+
+msgid "UseObjective.Objective_Info_Defender"
+msgstr "Не дайте противнику взаимодействовать с целью"

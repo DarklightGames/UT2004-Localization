@@ -1,0 +1,33 @@
+msgid ""
+msgstr ""
+"Language: he\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain\n"
+"Content-Transfer-Encoding: 8bit; charset=UTF-8\n"
+
+msgid "LevelInfo0.Title"
+msgstr "Conduit"
+
+msgid "LevelSummary.Title"
+msgstr "Conduit"
+
+msgid "LevelSummary.Description"
+msgstr ".םד תאמצו תתחשומ הרבח לש היתושירד תא עיבשהל ידכ םירדושמ Conduit-ב יתצובק ברק לש לפשהו תואגה .היגרנאל הבער הרבח לש היתושירד תא עיבשהל ידכ םימתרנ Conduit-ב יטטסה ןעטמה לש לפשהו תואגה"
+
+msgid "ZoneInfo0.LocationName"
+msgstr "יזכרמה סיסבה"
+
+msgid "ZoneInfo1.LocationName"
+msgstr "לוחכה השבלהה רדח"
+
+msgid "ZoneInfo3.LocationName"
+msgstr "םודאה השבלהה רדח"
+
+msgid "ZoneInfo4.LocationName"
+msgstr "B הטילשה תדוקנ"
+
+msgid "ZoneInfo5.LocationName"
+msgstr "יזכרמה ךילומה"
+
+msgid "ZoneInfo6.LocationName"
+msgstr "A הטילשה תדוקנ"

@@ -1,0 +1,18 @@
+msgid ""
+msgstr ""
+"Language: he\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain\n"
+"Content-Transfer-Encoding: 8bit; charset=UTF-8\n"
+
+msgid "LevelInfo0.Title"
+msgstr "Asbestos"
+
+msgid "LevelSummary.Title"
+msgstr "Asbestos"
+
+msgid "Trigger0.Message"
+msgstr "0wnage"
+
+msgid "Trigger1.Message"
+msgstr "0wnage"

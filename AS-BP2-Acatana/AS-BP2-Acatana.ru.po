@@ -1,0 +1,303 @@
+msgid ""
+msgstr ""
+"Language: ru\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain\n"
+"Content-Transfer-Encoding: 8bit; charset=UTF-8\n"
+
+msgid "ASCriticalObjectiveVolume1.LocationName"
+msgstr "Вход в комплекс"
+
+msgid "ASCriticalObjectiveVolume4.LocationName"
+msgstr "Комната управления оружейной лаборатории"
+
+msgid "ASOBJ_EnergyCore_Delivery1.ObjectiveName"
+msgstr "Точка эвакуации"
+
+msgid "ASOBJ_EnergyCore_Delivery1.DestructionMessage"
+msgstr "Чертежи украдены!"
+
+msgid "ASOBJ_EnergyCore_Delivery1.ObjectiveDescription"
+msgstr "Доберитесь с чертежами до спасательных челноков."
+
+msgid "ASOBJ_EnergyCore_Delivery1.Objective_Info_Attacker"
+msgstr "Сбегите с чертежами."
+
+msgid "ASOBJ_EnergyCore_Delivery1.Objective_Info_Defender"
+msgstr "Охраняйте чертежи."
+
+msgid "ASOBJ_EnergyCore_Spawn0.PlayerDroppedMessage"
+msgstr " потерял чертежи!"
+
+msgid "ASOBJ_EnergyCore_Spawn0.DroppedMessage"
+msgstr "Чертежи потеряны!"
+
+msgid "ASOBJ_EnergyCore_Spawn0.EnergyCorePickedUp"
+msgstr "Чертежи подобраны!"
+
+msgid "ASOBJ_EnergyCore_Spawn0.PlayerPickedUpEnergyCore"
+msgstr " подобрал чертежи!"
+
+msgid "ASOBJ_EnergyCore_Spawn0.PlayerCoreReset"
+msgstr "Чертежи возвращены!!"
+
+msgid "ASOBJ_EnergyCore_Spawn0.ObjectiveName"
+msgstr "Информация об оружии"
+
+msgid "ASOBJ_EnergyCore_Spawn0.DestructionMessage"
+msgstr "Данные украдены!"
+
+msgid "ASOBJ_EnergyCore_Spawn0.ObjectiveDescription"
+msgstr "Украдите оружейные чертежи и доберитесь до спасательных челноков."
+
+msgid "ASOBJ_EnergyCore_Spawn0.Objective_Info_Attacker"
+msgstr "Украдите оружейные чертежи."
+
+msgid "ASOBJ_EnergyCore_Spawn0.Objective_Info_Defender"
+msgstr "Защищайте оружейные чертежи."
+
+msgid "Action_DISPLAYMESSAGE0.Message"
+msgstr "Корабль выведен из строя!"
+
+msgid "Action_DISPLAYMESSAGE2.Message"
+msgstr "Корабль выведен из строя!"
+
+msgid "DestroyableObjective_SM1.ObjectiveName"
+msgstr "Верхний реактор"
+
+msgid "DestroyableObjective_SM1.DestructionMessage"
+msgstr "Верхний реактор уничтожен!"
+
+msgid "DestroyableObjective_SM1.ObjectiveDescription"
+msgstr "Уничтожьте ядро верхнего реактора."
+
+msgid "DestroyableObjective_SM1.Objective_Info_Attacker"
+msgstr "Уничтожьте ядро реактора."
+
+msgid "DestroyableObjective_SM1.Objective_Info_Defender"
+msgstr "Защищайте ядро реактора."
+
+msgid "DestroyableObjective_SM2.ObjectiveName"
+msgstr "Двигатель корабля"
+
+msgid "DestroyableObjective_SM2.DestructionMessage"
+msgstr "Двигатель уничтожен!"
+
+msgid "DestroyableObjective_SM2.ObjectiveDescription"
+msgstr "Нейтрализуйте боевые крейсеры, уничтожив их двигатели."
+
+msgid "DestroyableObjective_SM2.Objective_Info_Attacker"
+msgstr "Уничтожьте корабельные двигатели."
+
+msgid "DestroyableObjective_SM2.Objective_Info_Defender"
+msgstr "Защищайте корабельные двигатели."
+
+msgid "DestroyableObjective_SM3.ObjectiveName"
+msgstr "Нижний реактор"
+
+msgid "DestroyableObjective_SM3.DestructionMessage"
+msgstr "Нижний реактор уничтожен!"
+
+msgid "DestroyableObjective_SM3.ObjectiveDescription"
+msgstr "Уничтожьте ядро нижнего реактора."
+
+msgid "DestroyableObjective_SM3.Objective_Info_Attacker"
+msgstr "Уничтожьте ядро реактора."
+
+msgid "DestroyableObjective_SM3.Objective_Info_Defender"
+msgstr "Защищайте ядро реактора."
+
+msgid "DestroyableObjective_SM7.ObjectiveName"
+msgstr "Двигатель корабля"
+
+msgid "DestroyableObjective_SM7.DestructionMessage"
+msgstr "Двигатель уничтожен!"
+
+msgid "DestroyableObjective_SM7.ObjectiveDescription"
+msgstr "Нейтрализуйте боевые крейсеры, уничтожив их двигатели."
+
+msgid "DestroyableObjective_SM7.Objective_Info_Attacker"
+msgstr "Уничтожьте корабельные двигатели."
+
+msgid "DestroyableObjective_SM7.Objective_Info_Defender"
+msgstr "Защищайте корабельные двигатели."
+
+msgid "DestroyableObjective_SM8.ObjectiveName"
+msgstr "Двигатель корабля"
+
+msgid "DestroyableObjective_SM8.DestructionMessage"
+msgstr "Двигатель уничтожен!"
+
+msgid "DestroyableObjective_SM8.ObjectiveDescription"
+msgstr "Нейтрализуйте боевые крейсеры, уничтожив их двигатели."
+
+msgid "DestroyableObjective_SM8.Objective_Info_Attacker"
+msgstr "Уничтожьте корабельные двигатели."
+
+msgid "DestroyableObjective_SM8.Objective_Info_Defender"
+msgstr "Защищайте корабельные двигатели."
+
+msgid "DestroyableObjective_SM9.ObjectiveName"
+msgstr "Двигатель корабля"
+
+msgid "DestroyableObjective_SM9.DestructionMessage"
+msgstr "Двигатель уничтожен!"
+
+msgid "DestroyableObjective_SM9.ObjectiveDescription"
+msgstr "Нейтрализуйте боевые крейсеры, уничтожив их двигатели."
+
+msgid "DestroyableObjective_SM9.Objective_Info_Attacker"
+msgstr "Уничтожьте корабельные двигатели."
+
+msgid "DestroyableObjective_SM9.Objective_Info_Defender"
+msgstr "Защищайте корабельные двигатели."
+
+msgid "HoldObjective1.ObjectiveName"
+msgstr "Двери бункера"
+
+msgid "HoldObjective1.DestructionMessage"
+msgstr "Двери бункера уничтожены!"
+
+msgid "HoldObjective1.ObjectiveDescription"
+msgstr "Установите взрывчатку, чтобы уничтожить двери."
+
+msgid "HoldObjective1.Objective_Info_Attacker"
+msgstr "Уничтожьте главные двери."
+
+msgid "HoldObjective1.Objective_Info_Defender"
+msgstr "Защищайте главные двери."
+
+msgid "HoldObjective2.ObjectiveName"
+msgstr "Главные ворота"
+
+msgid "HoldObjective2.DestructionMessage"
+msgstr "Главные ворота открываются!"
+
+msgid "HoldObjective2.ObjectiveDescription"
+msgstr "Используйте переключатель для открытия врат."
+
+msgid "HoldObjective2.Objective_Info_Attacker"
+msgstr "Откройте ворота."
+
+msgid "HoldObjective2.Objective_Info_Defender"
+msgstr "Защищайте ворота."
+
+msgid "InfoPod0.POD_Message"
+msgstr "Крейсер 2 (Левое крыло)"
+
+msgid "InfoPod1.POD_Message"
+msgstr "Крейсер 2 (Верхняя палуба)"
+
+msgid "InfoPod2.POD_Message"
+msgstr "Крейсер 2 (Правое крыло)"
+
+msgid "InfoPod3.POD_Message"
+msgstr "Крейсер 1 (Левое крыло)"
+
+msgid "InfoPod4.POD_Message"
+msgstr "Крейсер 1 (Верхняя палуба)"
+
+msgid "InfoPod5.POD_Message"
+msgstr "Крейсер 1 (Правое крыло)"
+
+msgid "LevelInfo0.Title"
+msgstr "Вторжение в Акатан"
+
+msgid "LevelSummary.Title"
+msgstr "Вторжение в Акатан"
+
+msgid "LevelSummary.Description"
+msgstr "Коварное астероидное поле и передовые оборонительные системы, окружающие исследовательский комплекс Акатана, долгие годы не подпускали к планете ни одного захватчика. Когда мародёры Скаарджей прознали о чрезвычайно прибыльной технологии, скрытой там, они решили присвоить её себе. Этот сценарий воссоздаёт нападение Скаарджей на комплекс Акатана и сражение за прорыв сквозь астероидное поле планеты."
+
+msgid "MultiSkyZoneInfo0.LocationName"
+msgstr "Вход на базу"
+
+msgid "MultiSkyZoneInfo1.LocationName"
+msgstr "Космос"
+
+msgid "MultiSkyZoneInfo18.LocationName"
+msgstr "Космос"
+
+msgid "MultiSkyZoneInfo19.LocationName"
+msgstr "Поверхность планеты"
+
+msgid "MultiSkyZoneInfo2.LocationName"
+msgstr "Ангар 2"
+
+msgid "MultiSkyZoneInfo20.LocationName"
+msgstr "Зона возрождения оружейной лаборатории"
+
+msgid "MultiSkyZoneInfo21.LocationName"
+msgstr "Ангар 1"
+
+msgid "MultiSkyZoneInfo22.LocationName"
+msgstr "Выход из зоны возрождения команды защитников"
+
+msgid "MultiSkyZoneInfo23.LocationName"
+msgstr "Зона возрождения команды защитников"
+
+msgid "MultiSkyZoneInfo24.LocationName"
+msgstr "Выход из зоны возрождения команды защитников"
+
+msgid "MultiSkyZoneInfo25.LocationName"
+msgstr "Выход из зоны возрождения команды защитников"
+
+msgid "MultiSkyZoneInfo27.LocationName"
+msgstr "Вход в ядро реактора"
+
+msgid "MultiSkyZoneInfo28.LocationName"
+msgstr "Ядро реактора"
+
+msgid "MultiSkyZoneInfo29.LocationName"
+msgstr "Вход на базу"
+
+msgid "MultiSkyZoneInfo30.LocationName"
+msgstr "Вход в оружейную лабораторию"
+
+msgid "MultiSkyZoneInfo31.LocationName"
+msgstr "Комната управления оружейной лаборатории"
+
+msgid "MultiSkyZoneInfo32.LocationName"
+msgstr "Комната управления оружейной лаборатории"
+
+msgid "MultiSkyZoneInfo33.LocationName"
+msgstr "Зона возрождения оружейной лаборатории"
+
+msgid "PhysicsVolume26.LocationName"
+msgstr "В лаве"
+
+msgid "SceneSubtitles0.SubTitles<0>"
+msgstr "Этот сценарий воссоздаёт атаку Скаарджей на астероидный пояс Акатаны."
+
+msgid "SceneSubtitles0.SubTitles<1>"
+msgstr "Акатана долгое время оставалась забытой планетой, непригодной для жизни большинства рас и известной лишь секретному научному подразделению N.E.G."
+
+msgid "SceneSubtitles0.SubTitles<2>"
+msgstr "На астероиде, вращающемся вокруг безжизненной планеты, был скрыт секретный комплекс, созданный исключительно для исследований передовых оружейных технологий."
+
+msgid "SceneSubtitles0.SubTitles<3>"
+msgstr "Из-за коварного астероидного поля и продвинутых планетарных оборонительных систем ни одна раса не приближалась к планете долгие годы."
+
+msgid "SceneSubtitles0.SubTitles<4>"
+msgstr "Более того, этот барьер ни разу не подвергался испытанию, пока мародёры Скаарджей не услышали слухи о чрезвычайно прибыльной технологии, готовой попасть в чужие руки."
+
+msgid "SceneSubtitles0.SubTitles<5>"
+msgstr "Сначала вам предстоит проложить путь через астероидное поле и атаковать блокаду боевых крейсеров. Выведите крейсеры из строя, уничтожив их двигатели, чтобы корабли Скаарджей смогли высадиться на поверхность астероида."
+
+msgid "SceneSubtitles0.SubTitles<6>"
+msgstr "После успешной высадки продвигайтесь к входу в комплекс и используйте этот переключатель, чтобы открыть защитные ворота."
+
+msgid "SceneSubtitles0.SubTitles<7>"
+msgstr "Оказавшись внутри, заложите взрывчатку, чтобы взорвать главные двери комплекса."
+
+msgid "SceneSubtitles0.SubTitles<8>"
+msgstr "Проникните внутрь и уничтожьте обе секции главного реактора комплекса. Это активирует протокол эвакуации и разблокирует двери в оружейную лабораторию."
+
+msgid "SceneSubtitles0.SubTitles<9>"
+msgstr "Затем проберитесь в оружейную лабораторию и похитьте чертежи оружия с центрального компьютерного терминала."
+
+msgid "SceneSubtitles0.SubTitles<10>"
+msgstr "Наконец, ваша команда должна доставить чертежи обратно к главному входу, где эскадрилья истребителей прикроет ваше отступление."
+
+msgid "Volume0.LocationName"
+msgstr "Тоннель в оружейную лабораторию"

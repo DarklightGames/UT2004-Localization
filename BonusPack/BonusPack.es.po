@@ -1,0 +1,183 @@
+msgid ""
+msgstr ""
+"Language: es\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain\n"
+"Content-Transfer-Encoding: 8bit; charset=UTF-8\n"
+
+msgid "ComboCrate.ExecMessage"
+msgstr "¡Camuflado!"
+
+msgid "ComboMiniMe.ExecMessage"
+msgstr "¡Miniatura!"
+
+msgid "DamTypeMutant.DeathString"
+msgstr "¡%o ha sufrido una mutación fatal!"
+
+msgid "DamTypeMutant.FemaleSuicide"
+msgstr "¡%o ha sufrido una mutación fatal!"
+
+msgid "DamTypeMutant.MaleSuicide"
+msgstr "¡%o ha sufrido una mutación fatal!"
+
+msgid "HudLMS.LivesRemainingString"
+msgstr "Vidas restantes"
+
+msgid "HudLMS.PlayersRemainString"
+msgstr "Jugadores Restantes: "
+
+msgid "HudMutant.MutantRangeFontName"
+msgstr "UT2003Fonts.FontMono"
+
+msgid "HudMutant.BottomFeederText"
+msgstr "PRESA FÁCIL"
+
+msgid "LMSMessage.YouAreCamperMessage"
+msgstr "¡Estás Acampando!"
+
+msgid "LMSMessage.SomeoneIsCamperMessage"
+msgstr "¡"
+
+msgid "LMSMessage.SomeoneIsCamperMessageTrailer"
+msgstr "Está Acampando!"
+
+msgid "MutCrateCombo.CamoDisplayText"
+msgstr "Combo de Camuflaje"
+
+msgid "MutCrateCombo.MiniDisplayText"
+msgstr "Combo de Miniatura"
+
+msgid "MutCrateCombo.CamoDescText"
+msgstr "Si se activa, este combo de adrenalina te recubre con una proyección holográfica de una roca o parte de un edificio "
+
+msgid "MutCrateCombo.MiniDescText"
+msgstr "Si se activa, este combo de adrenalina te hace parecer más pequeño"
+
+msgid "MutCrateCombo.FriendlyName"
+msgstr "Combos de Bonificación"
+
+msgid "MutCrateCombo.Description"
+msgstr "Añade el Combo de Miniatura (IIII) y el Combo de Camuflaje (DDDD)."
+
+msgid "MutantMessage.YouAreMutantMessage"
+msgstr "¡Has mutado!"
+
+msgid "MutantMessage.SomeoneIsMutantMessage"
+msgstr "¡"
+
+msgid "MutantMessage.SomeoneIsMutantMessageTrailer"
+msgstr "Ha mutado!"
+
+msgid "MutantMessage.FFAMessage"
+msgstr "¡El primero en verter sangre muta!"
+
+msgid "MutantMessage.BottomFeederMessage"
+msgstr "¡Eres la Presa Fácil!"
+
+msgid "MutantMessage.NotBottomFeederMessage"
+msgstr "¡Ya no eres más la Presa Fácil!"
+
+msgid "MutantNameMessage.BottomFeederMesg"
+msgstr "(PRESA FÁCIL)"
+
+msgid "ScoreBoardLMS.LivesText"
+msgstr "VIDAS"
+
+msgid "Tab_IALastManStanding.IARulesExtraLives.Caption"
+msgstr "Matar Restaura Salud"
+
+msgid "Tab_IALastManStanding.IARulesExtraLives.Hint"
+msgstr "Si se activa, un jugador ganará salud después de matar a otro jugador."
+
+msgid "Tab_IALastManStanding.IARulesLMSAllowAdrenaline.Caption"
+msgstr "Permitir Adrenalina"
+
+msgid "Tab_IALastManStanding.IARulesLMSAllowAdrenaline.Hint"
+msgstr "Si se activa, los jugadores podrán utilizar combos de Adrenalina."
+
+msgid "Tab_IALastManStanding.IARulesLMSAllowPickups.Caption"
+msgstr "Permitir Recogidas"
+
+msgid "Tab_IALastManStanding.IARulesLMSAllowPickups.Hint"
+msgstr "Si se activa, se permiten las recogidas normales."
+
+msgid "Tab_IALastManStanding.IARulesSuperWeaps.Caption"
+msgstr "Permitir Superarmas"
+
+msgid "Tab_IALastManStanding.IARulesSuperWeaps.Hint"
+msgstr "Si se activa, se permite recoger superarmas."
+
+msgid "Tab_IAMutant.TargetScoreString"
+msgstr "Límite de Puntuación"
+
+msgid "Tab_IAMutant.IARulesBottomFeeders.Caption"
+msgstr "Presa Fácil"
+
+msgid "Tab_IAMutant.IARulesBottomFeeders.Hint"
+msgstr "Si se activa, permite que los jugadores de menor rango puedan matar a cualquiera."
+
+msgid "xLastManStandingGame.LMSPropsDisplayText[0]"
+msgstr "Límite de Acampe"
+
+msgid "xLastManStandingGame.LMSPropsDisplayText[1]"
+msgstr "Intervalo de Aviso de Acampe"
+
+msgid "xLastManStandingGame.LMSPropsDisplayText[2]"
+msgstr "Matar Restaura Salud"
+
+msgid "xLastManStandingGame.LMSPropsDisplayText[3]"
+msgstr "Permitir Superarmas"
+
+msgid "xLastManStandingGame.LMSPropsDisplayText[4]"
+msgstr "Alarma de Acampe"
+
+msgid "xLastManStandingGame.LMSPropsDisplayText[5]"
+msgstr "Permitir Recogidas"
+
+msgid "xLastManStandingGame.LMSPropsDisplayText[6]"
+msgstr "Permitir Adrenalina"
+
+msgid "xLastManStandingGame.LMSPropsDisplayText[7]"
+msgstr "Munición a Tope"
+
+msgid "xLastManStandingGame.LMSPropDescText[0]"
+msgstr "Determina el tiempo que un jugador puede estar en un sitio antes de activar el aviso de acampe."
+
+msgid "xLastManStandingGame.LMSPropDescText[1]"
+msgstr "Especifica la frecuencia con la que se reproduce la advertencia de acampe."
+
+msgid "xLastManStandingGame.LMSPropDescText[2]"
+msgstr "Si se activa, un jugador ganará salud después de matar a otro jugador."
+
+msgid "xLastManStandingGame.LMSPropDescText[3]"
+msgstr "Si se activa, incorpora superarmas al inventario del jugador."
+
+msgid "xLastManStandingGame.LMSPropDescText[4]"
+msgstr "Si se activa, una alarma sonará si un jugador permanece en un lugar por mucho tiempo."
+
+msgid "xLastManStandingGame.LMSPropDescText[5]"
+msgstr "Si se activa, se permiten las recogidas normales."
+
+msgid "xLastManStandingGame.LMSPropDescText[6]"
+msgstr "Si se activa, los jugadores podrán utilizar combos de Adrenalina."
+
+msgid "xLastManStandingGame.LMSPropDescText[7]"
+msgstr "Si se activa, los jugadores comenzarán con la munición al máximo para todas las armas."
+
+msgid "xLastManStandingGame.GameName"
+msgstr "Último Hombre en Pie"
+
+msgid "xLastManStandingGame.Description"
+msgstr "Cada jugador empezará con un número limitado de vidas. El objetivo es ser el último que quede en pie cuando se disipe el humo."
+
+msgid "xMutantGame.MutPropText"
+msgstr "Activar Presa Fácil"
+
+msgid "xMutantGame.MutDescText"
+msgstr "Si se activa, el jugador con el marcador más bajo es la Presa fácil y puede matar a otros jugadores."
+
+msgid "xMutantGame.GameName"
+msgstr "Mutante"
+
+msgid "xMutantGame.Description"
+msgstr "El primer jugador que consigue una muerte se convierte en el Mutante. Cualquiera podrá cazar al Mutante y, al matarlo, se convertirá en el mutante, con poderes sobrehumanos. El jugador con el marcador más bajo será la Presa Fácil, y también podrá matar a los demás jugadores."

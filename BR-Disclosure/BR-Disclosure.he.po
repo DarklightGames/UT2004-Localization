@@ -1,0 +1,165 @@
+msgid ""
+msgstr ""
+"Language: he\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain\n"
+"Content-Transfer-Encoding: 8bit; charset=UTF-8\n"
+
+msgid "LevelInfo0.Title"
+msgstr "Disclosure"
+
+msgid "LevelSummary.Title"
+msgstr "Disclosure"
+
+msgid "ZoneInfo0.LocationName"
+msgstr "םודאה שדחמ העפוהה ןורדסמ"
+
+msgid "ZoneInfo1.LocationName"
+msgstr "םודאה שדחמ העפוהה ןורדסמ"
+
+msgid "ZoneInfo2.LocationName"
+msgstr "םודאה שדחמ העפוהה ןורדסמ"
+
+msgid "ZoneInfo3.LocationName"
+msgstr "ררוואמה ירוחאמ"
+
+msgid "ZoneInfo33.LocationName"
+msgstr "םודאה שדחמ העפוהה ןורדסמ"
+
+msgid "ZoneInfo34.LocationName"
+msgstr "םודאה שדחמ העפוהה ןורדסמ"
+
+msgid "ZoneInfo35.LocationName"
+msgstr "םודאה שדחמ העפוהה ןורדסמ"
+
+msgid "ZoneInfo36.LocationName"
+msgstr "ררוואמה ירוחאמ"
+
+msgid "ZoneInfo37.LocationName"
+msgstr "םודאה םיפלצה ןורדסמ"
+
+msgid "ZoneInfo38.LocationName"
+msgstr "םודאה םיפלצה ןורדסמ"
+
+msgid "ZoneInfo39.LocationName"
+msgstr "םודאה םיפלצה ןורדסמ"
+
+msgid "ZoneInfo4.LocationName"
+msgstr "לוחכה שדחמ העפוהה ןורדסמ"
+
+msgid "ZoneInfo40.LocationName"
+msgstr "םודאה םיפלצה ןק"
+
+msgid "ZoneInfo41.LocationName"
+msgstr "הצצפה רדח"
+
+msgid "ZoneInfo42.LocationName"
+msgstr "הצצפה רדח לעמש יעצמאה רוזאה"
+
+msgid "ZoneInfo43.LocationName"
+msgstr "ירוחאה ןורדסמה"
+
+msgid "ZoneInfo44.LocationName"
+msgstr "לוחכה דצב ירוחאה ןורדסמה"
+
+msgid "ZoneInfo45.LocationName"
+msgstr "םודאה דצב ירוחאה ןורדסמה"
+
+msgid "ZoneInfo46.LocationName"
+msgstr "םודאה Minigun-ה רדח"
+
+msgid "ZoneInfo47.LocationName"
+msgstr "םודאה העקבהה רעש ןורדסמ"
+
+msgid "ZoneInfo48.LocationName"
+msgstr "םודאה העקבהה רעש ןורדסמ"
+
+msgid "ZoneInfo49.LocationName"
+msgstr "םודאה העקבהה רעש רדח"
+
+msgid "ZoneInfo5.LocationName"
+msgstr "לוחכה שדחמ העפוהה ןורדסמ"
+
+msgid "ZoneInfo50.LocationName"
+msgstr "םודאה העקבהה רעש ןורדסמ"
+
+msgid "ZoneInfo51.LocationName"
+msgstr "םודאה העקבהה רעש ןורדסמ"
+
+msgid "ZoneInfo52.LocationName"
+msgstr "םודאה העקבהה רעש ןורדסמ"
+
+msgid "ZoneInfo53.LocationName"
+msgstr "לוחכה העקבהה רעש ןורדסמ"
+
+msgid "ZoneInfo54.LocationName"
+msgstr "לוחכה העקבהה רעש ןורדסמ"
+
+msgid "ZoneInfo55.LocationName"
+msgstr "לוחכה העקבהה רעש ןורדסמ"
+
+msgid "ZoneInfo56.LocationName"
+msgstr "לוחכה העקבהה רעש ןורדסמ"
+
+msgid "ZoneInfo57.LocationName"
+msgstr "לוחכה העקבהה רעש ןורדסמ"
+
+msgid "ZoneInfo58.LocationName"
+msgstr "לוחכה העקבהה רעש רדח"
+
+msgid "ZoneInfo59.LocationName"
+msgstr "לוחכה Minigun-ה רדח"
+
+msgid "ZoneInfo6.LocationName"
+msgstr "םודאה שדחמ העפוהה ןורדסמ"
+
+msgid "ZoneInfo60.LocationName"
+msgstr "לוחכה שדחמ העפוהה רדח"
+
+msgid "ZoneInfo61.LocationName"
+msgstr "לוחכה שדחמ העפוהה ןורדסמ"
+
+msgid "ZoneInfo62.LocationName"
+msgstr "לוחכה שדחמ העפוהה ןורדסמ"
+
+msgid "ZoneInfo63.LocationName"
+msgstr "לוחכה שדחמ העפוהה ןורדסמ"
+
+msgid "ZoneInfo64.LocationName"
+msgstr "לוחכה שדחמ העפוהה ןורדסמ"
+
+msgid "ZoneInfo65.LocationName"
+msgstr "לוחכה םיפלצה ןורדסמ"
+
+msgid "ZoneInfo66.LocationName"
+msgstr "לוחכה םיפלצה ןורדסמ"
+
+msgid "ZoneInfo67.LocationName"
+msgstr "לוחכה םיפלצה ןורדסמ"
+
+msgid "ZoneInfo68.LocationName"
+msgstr "לוחכה םיפלצה ןק"
+
+msgid "ZoneInfo69.LocationName"
+msgstr "לוחכה שדחמ העפוהה ןורדסמ"
+
+msgid "ZoneInfo70.LocationName"
+msgstr "לוחכה Rocket Launcher-ה ןורדסמ"
+
+msgid "ZoneInfo71.LocationName"
+msgstr "לוחכה Rocket Launcher-ה ןורדסמ"
+
+msgid "ZoneInfo72.LocationName"
+msgstr "לוחכה Rocket Launcher-ה ןורדסמ"
+
+msgid "ZoneInfo73.LocationName"
+msgstr "םודאה Rocket Launcher-ה ןורדסמ"
+
+msgid "ZoneInfo74.LocationName"
+msgstr "םודאה Rocket Launcher-ה ןורדסמ"
+
+msgid "ZoneInfo75.LocationName"
+msgstr "םודאה Rocket Launcher-ה ןורדסמ"
+
+msgid "ZoneInfo76.LocationName"
+msgstr "םודאה שדחמ העפוהה ןורדסמ"

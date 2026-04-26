@@ -1,0 +1,234 @@
+msgid ""
+msgstr ""
+"Language: es\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain\n"
+"Content-Transfer-Encoding: 8bit; charset=UTF-8\n"
+
+msgid "Public.Object"
+msgstr "(Name=Core.HelloWorldCommandlet,Class=Class,MetaClass=Core.Commandlet)"
+
+msgid "Public.Preferences"
+msgstr "(Caption=\"File System\",Parent=\"Advanced\",Class=Core.System,Immediate=True)"
+
+msgid "Errors.Unknown"
+msgstr "Error Desconocido"
+
+msgid "Errors.Aborted"
+msgstr "Interrumpido"
+
+msgid "Errors.ExportOpen"
+msgstr "Error exportando %s: imposible abrir el archivo %s"
+
+msgid "Errors.ExportWrite"
+msgstr "Error exportando %s: imposible escribir en archivo %s"
+
+msgid "Errors.FileNotFound"
+msgstr "Imposible encontrar archivo %s"
+
+msgid "Errors.ObjectNotFound"
+msgstr "Imposible encontrar objeto '%s %s.%s'"
+
+msgid "Errors.PackageNotFound"
+msgstr "Imposible encontrar archivo para paquete %s"
+
+msgid "Errors.PackageResolveFailed"
+msgstr "Imposible resolver nombre de paquete"
+
+msgid "Errors.FilenameToPackage"
+msgstr "Imposible convertir nombre de archivo %s a nombre de paquete"
+
+msgid "Errors.Sandbox"
+msgstr "Paquete %s no accesible en este entorno de pruebas"
+
+msgid "Errors.PackageVersion"
+msgstr "Versión del paquete %s no coincidente"
+
+msgid "Errors.FailedLoad"
+msgstr "Imposible cargar %s: %s"
+
+msgid "Errors.ConfigNotFound"
+msgstr "Imposible hallar %s en archivo de configuración"
+
+msgid "Errors.LoadClassMismatch"
+msgstr "%s no es una clase descendiente de %s.%s"
+
+msgid "Errors.NotDll"
+msgstr "%s no es un paquete DLL; imposible hallar exportación %s"
+
+msgid "Errors.NotInDll"
+msgstr "Imposible hallar %s en '%s.dll'"
+
+msgid "Errors.FailedLoadPackage"
+msgstr "Error cargando paquete: %s"
+
+msgid "Errors.FailedLoadObject"
+msgstr "Error cargando '%s %s.%s': %s"
+
+msgid "Errors.TransientImport"
+msgstr "Objeto temporal importado: %s"
+
+msgid "Errors.FailedSavePrivate"
+msgstr "Imposible guardar %s: gráfico vinculado a objeto privado externo %s"
+
+msgid "Errors.FailedImportPrivate"
+msgstr "No es posible importar objeto privado %s %s"
+
+msgid "Errors.FailedCreate"
+msgstr "%s %s no hallado para creación"
+
+msgid "Errors.FailedImport"
+msgstr "Imposible hallar %s en archivo %s"
+
+msgid "Errors.FailedSaveFile"
+msgstr "Error guardando archivo %s: %s"
+
+msgid "Errors.SaveWarning"
+msgstr "Error guardando %s"
+
+msgid "Errors.NotPackaged"
+msgstr "Objeto no empaquetado: %s %s"
+
+msgid "Errors.NotWithin"
+msgstr "Objeto %s %s creado en %s en lugar de %s"
+
+msgid "Errors.Abstract"
+msgstr "Imposible crear objeto %s: clase %s es abstracta"
+
+msgid "Errors.NoReplace"
+msgstr "Imposible reemplazar %s con %s"
+
+msgid "Errors.NoFindImport"
+msgstr "Imposible hallar archivo %s para importación"
+
+msgid "Errors.ReadFileFailed"
+msgstr "Fallo al leer archivo %s para importación"
+
+msgid "Errors.SeekFailed"
+msgstr "Error buscando archivo"
+
+msgid "Errors.OpenFailed"
+msgstr "Error abriendo archivo"
+
+msgid "Errors.WriteFailed"
+msgstr "Error escribiendo en archivo"
+
+msgid "Errors.ReadEof"
+msgstr "Leer más allá de fin de archivo"
+
+msgid "Errors.IniReadOnly"
+msgstr "El archivo %s está protegido contra escritura; la configuración no se puede guardar"
+
+msgid "Errors.UrlFailed"
+msgstr "Fallo al acceder a URL"
+
+msgid "Errors.Warning"
+msgstr "Aviso"
+
+msgid "Errors.Question"
+msgstr "Pregunta"
+
+msgid "Errors.OutOfMemory"
+msgstr "Agotada memoria virtual. Para impedir esta condición, has de liberar más espacio en tu disco duro principal."
+
+msgid "Errors.History"
+msgstr "Historia"
+
+msgid "Errors.Assert"
+msgstr "Requerimiento fallido: %s [Archivo:%s] [Línea: %i]"
+
+msgid "Errors.Debug"
+msgstr "Requerimiento de depuración fallido: %s [Archivo:%s] [Línea: %i]"
+
+msgid "Errors.LinkerExists"
+msgstr "El enlace hacia %s ya existe"
+
+msgid "Errors.BinaryFormat"
+msgstr "El archivo %s contiene datos irreconocibles"
+
+msgid "Errors.SerialSize"
+msgstr "%s: Tamaño del número de serie no coincidente: Got %i, Expected %i"
+
+msgid "Errors.ExportIndex"
+msgstr "Índice de exportación defectuoso %i/%i"
+
+msgid "Errors.ImportIndex"
+msgstr "Índice de importación defectuoso %i/%i"
+
+msgid "Errors.Password"
+msgstr "Contraseña no reconocida"
+
+msgid "Errors.Exec"
+msgstr "Comando desconocido"
+
+msgid "Errors.BadProperty"
+msgstr "%s': propiedad no encontrada o defectuosa %s"
+
+msgid "Errors.MisingIni"
+msgstr "Archivo .ini no encontrado: %s"
+
+msgid "General.Product"
+msgstr "Unreal"
+
+msgid "General.Engine"
+msgstr "Unreal Engine"
+
+msgid "General.Copyright"
+msgstr "Copyright 2004 Epic Games, Inc."
+
+msgid "General.True"
+msgstr "Ver."
+
+msgid "General.False"
+msgstr "Falso"
+
+msgid "General.None"
+msgstr "Nin."
+
+msgid "General.Yes"
+msgstr "Sí"
+
+msgid "General.No"
+msgstr "No"
+
+msgid "Language.Language"
+msgstr "Español"
+
+msgid "Language.LangId"
+msgstr "10"
+
+msgid "Language.SubLangId"
+msgstr "0"
+
+msgid "Progress.Saving"
+msgstr "Guardando archivo %s..."
+
+msgid "Progress.Loading"
+msgstr "Cargando archivo %s..."
+
+msgid "Progress.Closing"
+msgstr "Cerrando"
+
+msgid "Query.OldVersion"
+msgstr "El archivo %s ha sido guardado desde una versión anterior que no es compatible con ésta. Probablemente no funcione y puede producir una caída del sistema. ¿Quieres probar de todas maneras?"
+
+msgid "Query.Name"
+msgstr "Nombre:"
+
+msgid "Query.Password"
+msgstr "Contraseña:"
+
+msgid "Query.PassPrompt"
+msgstr "Introduce tu nombre y contraseña:"
+
+msgid "Query.PassDlg"
+msgstr "Comprobación de identidad"
+
+msgid "Query.Overwrite"
+msgstr "El archivo %s necesita actualizarse.  ¿Quieres escribir encima de la versión anterior?"
+
+msgid "Query.OverwriteReadOnly"
+msgstr "%s' es de solo lectura. ¿Quieres intentar escribir encima de él de todas maneras?"
+
+msgid "Query.CheckoutPerforce"
+msgstr "%s' es de solo lectura. ¿Debería intentar forzar la comprobación?"

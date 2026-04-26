@@ -1,0 +1,372 @@
+msgid ""
+msgstr ""
+"Language: he\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain\n"
+"Content-Transfer-Encoding: 8bit; charset=UTF-8\n"
+
+msgid "AssaultAmmo.ItemName"
+msgstr "םירודכ"
+
+msgid "AssaultAmmoPickup.PickupMessage"
+msgstr ".םירודכו םינומיר לש הספוק תלביק"
+
+msgid "AssaultRifle.Description"
+msgstr ".ךלש שאה חוכ תא ליפכהל ידכ ףסונ Assault Rifle ףוסא  .ןוירש ידבכ םיביוא דגנ םג ליעיל קשנה תא תכפוהש העיגפה תמצוע תא קפסמ M355 ילנויצפואה םינומירה רגשמ|.לק הכימת קשנ לש דיקפתל דחוימב םיאתמ הזה הבורה ,ןוירשל תינוניב דע הכומנ הרידח תלוכי םע .םינגוממ אל םיביוא דגנ רתויב ליעיה ,מ״מ 56.5 רטוקב לקשמ לק יברק ןורתפ קפסמ AR770-ה ,רוצייל לקו לוז"
+
+msgid "AssaultRifle.ItemName"
+msgstr "Assault Rifle"
+
+msgid "AssaultRiflePickup.PickupMessage"
+msgstr ".Assault Rifle-ה תא תלביק"
+
+msgid "BallAmmo.ItemName"
+msgstr "רודכה תשומחת"
+
+msgid "BallLauncher.ItemName"
+msgstr "רודכה רגשמ"
+
+msgid "BioAmmo.ItemName"
+msgstr "Bio-Rifle לש הפי׳ג"
+
+msgid "BioAmmoPickup.PickupMessage"
+msgstr "Bio-Rifle-ל תשומחת תפסא"
+
+msgid "BioRifle.Description"
+msgstr ".הרטמה רבעל דחא לודג םתכ רגשל וא ,םינטק Biosludge ימתכב םלש רוזא רזפל רשפא :תוטושפ םילימב .ינשמה יריב הנתשמ ןעטמו ,ישארה יריב בחרו ריהמ יוסיכ קפסמ קשנה ,חוכיווה ףרח|.םייתנגה םימחול לש תויטקטה תולוכיה תא ביחרמ אוהש םינעוט םירחא .ינדחפ םישקומ הדש םצעב והזש םינעוטש רינרוט ינרהט שי||.ולש תוישומישה תדימ לע חוכיווה זכרמב בר ןמז הז אצמנ BioRifle-ה — םירחא לע אונש ,קלח לע בוהא .רינרוטב תקולחמב רתויב םייונשה קשנה ילכמ דחא תויהל ךישממ GES BioRifle-ה"
+
+msgid "BioRifle.ItemName"
+msgstr "Bio-Rifle"
+
+msgid "BioRiflePickup.PickupMessage"
+msgstr "Bio-Rifle-ה תא תלביק"
+
+msgid "DamTypeAssaultBullet.DeathString"
+msgstr ".%k לש Assault Rifle-ה ידיב ררוח %o"
+
+msgid "DamTypeAssaultBullet.FemaleSuicide"
+msgstr ".המצע תא הפקת %o"
+
+msgid "DamTypeAssaultBullet.MaleSuicide"
+msgstr ".ומצע תא ףקת %o"
+
+msgid "DamTypeAssaultGrenade.DeathString"
+msgstr ".%k לש ןומירה םע טטהלל הסינ %o"
+
+msgid "DamTypeAssaultGrenade.FemaleSuicide"
+msgstr ".המצע לש ןומירה לע הצפק %o"
+
+msgid "DamTypeAssaultGrenade.MaleSuicide"
+msgstr ".ומצע לש ןומירה לע ץפק %o"
+
+msgid "DamTypeBioGlob.DeathString"
+msgstr ".%k לש Bio-Rifle-ה ידיב שפרב הסוכ %o"
+
+msgid "DamTypeBioGlob.FemaleSuicide"
+msgstr ".המצע לש הפי׳גב המצע תא התסיכ %o"
+
+msgid "DamTypeBioGlob.MaleSuicide"
+msgstr ".ומצע לש הפי׳גב ומצע תא הסיכ %o"
+
+msgid "DamTypeFlakChunk.DeathString"
+msgstr ".%k לש Flak Cannon-ה ידיב סרגנ %o"
+
+msgid "DamTypeFlakChunk.FemaleSuicide"
+msgstr ".המצע לש Flak-ה ידיב הבקונ %o"
+
+msgid "DamTypeFlakChunk.MaleSuicide"
+msgstr ".ומצע לש Flak-ה ידיב בקונ %o"
+
+msgid "DamTypeFlakShell.DeathString"
+msgstr ".%k לש ססרה ידיב םירזגל ערקנ %o"
+
+msgid "DamTypeFlakShell.FemaleSuicide"
+msgstr ".Flak זגפ םע המצע תא הצצופ %o"
+
+msgid "DamTypeFlakShell.MaleSuicide"
+msgstr ".Flak זגפ םע ומצע תא ץצופ %o"
+
+msgid "DamTypeIonBlast.DeathString"
+msgstr "!%k ידיב לילכ דמשוה %o"
+
+msgid "DamTypeIonBlast.FemaleSuicide"
+msgstr "לילכ הדמשוה %o"
+
+msgid "DamTypeIonBlast.MaleSuicide"
+msgstr "לילכ דמשוה %o"
+
+msgid "DamTypeLinkPlasma.DeathString"
+msgstr ".%k לש המזלפה ןמ תפסונ הנמ לביק %o"
+
+msgid "DamTypeLinkPlasma.FemaleSuicide"
+msgstr ".הלש המזלפה ץוציפב המצע תא הנגיט %o"
+
+msgid "DamTypeLinkPlasma.MaleSuicide"
+msgstr ".ולש המזלפה ץוציפב ומצע תא ןגיט %o"
+
+msgid "DamTypeLinkShaft.DeathString"
+msgstr ".%k לש הקוריה ןרקה ידיב ךתחנ %o"
+
+msgid "DamTypeLinkShaft.FemaleSuicide"
+msgstr ".המצע תא הרריח %o"
+
+msgid "DamTypeLinkShaft.MaleSuicide"
+msgstr ".ומצע תא רריח %o"
+
+msgid "DamTypeMinigunBullet.DeathString"
+msgstr ".%k לש Minigun-ה ידיב רצקנ %o"
+
+msgid "DamTypeMinigunBullet.FemaleSuicide"
+msgstr ".המצע לא Minigun-ה תא התנפה %o"
+
+msgid "DamTypeMinigunBullet.MaleSuicide"
+msgstr ".ומצע לא Minigun-ה תא הנפה %o"
+
+msgid "DamTypeRedeemer.DeathString"
+msgstr "!%k ידיב קבאל ךעמנ %o"
+
+msgid "DamTypeRedeemer.FemaleSuicide"
+msgstr "!קבאל הכעמנ %o"
+
+msgid "DamTypeRedeemer.MaleSuicide"
+msgstr "!קבאל ךעמנ %o"
+
+msgid "DamTypeRocket.DeathString"
+msgstr ".החכשה לא %k לש הטקרה לע בכר %o"
+
+msgid "DamTypeRocket.FemaleSuicide"
+msgstr ".ידמ םדקומ הלש הטקרה תא התרי %o"
+
+msgid "DamTypeRocket.MaleSuicide"
+msgstr ".ידמ םדקומ ולש הטקרה תא הרי %o"
+
+msgid "DamTypeShieldImpact.DeathString"
+msgstr ".%k לש Shield Gun-ה ידיב ץחמנ %o"
+
+msgid "DamTypeShieldImpact.FemaleSuicide"
+msgstr ".ידמ רתוי תחא םעפ הלש לקשמב השמתשה %o"
+
+msgid "DamTypeShieldImpact.MaleSuicide"
+msgstr ".ידמ רתוי תחא םעפ ולש לקשמב שמתשה %o"
+
+msgid "DamTypeShockBall.DeathString"
+msgstr ".%k לש Shock-ה תביל ידיב סבוה %o"
+
+msgid "DamTypeShockBall.FemaleSuicide"
+msgstr ".Shock-ה תביל םע המצע תא התביכ %o"
+
+msgid "DamTypeShockBall.MaleSuicide"
+msgstr ".Shock-ה תביל םע ומצע תא הביכ %o"
+
+msgid "DamTypeShockBeam.DeathString"
+msgstr ".%k לש Shock-ה ןרק ידיב תינלטק הראהל הכז %o"
+
+msgid "DamTypeShockBeam.FemaleSuicide"
+msgstr ".Shock Rifle-ה םע המצעב תוריל החילצה והשכיא %o"
+
+msgid "DamTypeShockBeam.MaleSuicide"
+msgstr ".Shock Rifle-ה םע ומצעב תוריל חילצה והשכיא %o"
+
+msgid "DamTypeShockCombo.DeathString"
+msgstr ".%k לש Shock-ה ובמוק לש ץוציפה ןמ קמחתהל חילצה אל %o"
+
+msgid "DamTypeShockCombo.FemaleSuicide"
+msgstr ".הלש Shock-ה ובמוק םע תיטקט תועט התשע %o"
+
+msgid "DamTypeShockCombo.MaleSuicide"
+msgstr ".ולש Shock-ה ובמוק םע תיטקט תועט השע %o"
+
+msgid "DamTypeSniperHeadShot.DeathString"
+msgstr ".%k לש Lightning Gun-ה ןמ דחוימב הכירפ תלוגלוג לביק %o"
+
+msgid "DamTypeSniperHeadShot.FemaleSuicide"
+msgstr ".הפילצב המצעב התריו ןמז-בחרמה יקוח תא הרפה %o"
+
+msgid "DamTypeSniperHeadShot.MaleSuicide"
+msgstr ".הפילצב ומצעב הריו ןמז-בחרמה יקוח תא רפה %o"
+
+msgid "DamTypeSniperShot.DeathString"
+msgstr ".%k לש קרבה לע בכר %o"
+
+msgid "DamTypeSniperShot.FemaleSuicide"
+msgstr ".תלמשחמ היווח התווח %o"
+
+msgid "DamTypeSniperShot.MaleSuicide"
+msgstr ".תלמשחמ היווח הווח %o"
+
+msgid "DamTypeTeleFrag.DeathString"
+msgstr ".%k ידיב םימוטאל רזופ %o"
+
+msgid "DamTypeTeleFrag.FemaleSuicide"
+msgstr ".םדוק וילא העיגה אל השיא ףאש םוקמל עיגהל התסינ %o"
+
+msgid "DamTypeTeleFrag.MaleSuicide"
+msgstr ".םדוק וילא עיגה אל רבג ףאש םוקמל עיגהל הסינ %o"
+
+msgid "FlakAmmo.ItemName"
+msgstr "Flak יזגפ"
+
+msgid "FlakAmmoPickup.PickupMessage"
+msgstr ".Flak יזגפ 10 תפסא"
+
+msgid "FlakCannon.Description"
+msgstr ".םינוויכה לכל flechettes םירזפמו עגמב םיצצופתמש ססר ינומיר וא ,הנקה ןמ תורישי רוזיפ תינבתב םירונה םיננוימ : flechettesםיכרד יתשמ תחאב עצבתמ ןעטמה רוגיש||.עצפה תא דימ בורצלו תינגרוא המקרב תישילשו היינש הגרדמ תויווכל םורגל םילגוסמ םיננוימה Flechettes-ה .״Negotiator״ Mk3-ה רוציי םע תינויצולובא הגרדמ הלע Trident Defensive Technologies לש 7 הרדסמ Flechette-ה חתות"
+
+msgid "FlakCannon.ItemName"
+msgstr "Flak Cannon"
+
+msgid "FlakCannonPickup.PickupMessage"
+msgstr ".Flak Cannon-ה תא תלביק"
+
+msgid "GrenadeAmmo.ItemName"
+msgstr "םינומיר"
+
+msgid "LinkAmmo.ItemName"
+msgstr "Link תשומחת"
+
+msgid "LinkAmmoPickup.PickupMessage"
+msgstr ".Link ינעטמ תפסא"
+
+msgid "LinkGun.Description"
+msgstr ".הפקתה ינפמ םמצע לע ןגהל םילגוסמ םניא םה ,הצובקל רבח םיקזחמ םינקחש דועבש ןייצל בושח|.Link-ב אוה םג שמתשמש דקוממ ןקחש לכ לש המצועה תא ריבגמו קשנה יבג לעש חוכה יאתמ היגרנא ריבעמש ,קיזמ יתלב האישנ םרזל תכפוה איה ,הצובקל רבח םע עגמ תרצוי איה רשאכ .תפלחתמ היגרנא תצירטמב ףלחוה ינשמה ךותיחה דיפל ,המזלפ הרויה ומדוק לש הזל המוד רתונ Link-ה לש ישארה יריה בצמש דועב|.Link Gun-כ רתוי עודיה ,Advanced Plasma Rifle v23-ב קשנה ילכ ןונכת בטימ תא תבלשמ Riordan Dynamic Weapon Systems"
+
+msgid "LinkGun.ItemName"
+msgstr "Link Gun"
+
+msgid "LinkGunPickup.PickupMessage"
+msgstr ".Link Gun-ה תא תלביק"
+
+msgid "Minigun.Description"
+msgstr ".הנחבאה לעב םחולה לע ףדעומה בוביסה חתות אוה T23-A-ה|.תילנויצפואה האישנה תעוצר תרזעב בגה לע תולקב ותוא תאשל ןתינו ,ןורמתל לקו דיינ T23-ה ,דבלב םימרגוליק הנומש לש קיר לקשמב .לימרת םע םירודכ םגו ההובג תוריהמב לימרת תרסח תשומחת םג תוריל לגוסמ Schultz-Metzger לש מ״מ 23 רטוקב T23-A בוביסה חתות"
+
+msgid "Minigun.ItemName"
+msgstr "Minigun"
+
+msgid "MinigunAmmo.ItemName"
+msgstr "םירודכ"
+
+msgid "MinigunAmmoPickup.PickupMessage"
+msgstr ".םירודכ 50 תפסא"
+
+msgid "MinigunPickup.PickupMessage"
+msgstr ".Minigun-ה תא תלביק"
+
+msgid "MutArena.ArenaDisplayText"
+msgstr "הריזה קשנ"
+
+msgid "MutArena.ArenaDescText"
+msgstr "הריזה ברקב שמשי קשנ הזיא עבוק"
+
+msgid "MutArena.FriendlyName"
+msgstr "קשנ תריז"
+
+msgid "MutArena.Description"
+msgstr ".הפמב תשומחתהו קשנה ילכ תא ףלחה"
+
+msgid "MutNoSuperWeapon.FriendlyName"
+msgstr "לע-יקשנ אלל"
+
+msgid "MutNoSuperWeapon.Description"
+msgstr ".הפמה ןמ תורסומ לעה-יקשנ לש ףוסיאה תודוקנ"
+
+msgid "Painter.Description"
+msgstr ".קשנה לש העפשהה רוזא ןיבל ךניב יתועמשמ קחרמ רוציל דואמ ץלמומ ,Ion Painter-ה םע הרטמ תנמיסש רחאל|.קשנה לש ינשמה יריב תולקב ליעפהל ןתינש ,תיפוקסלט תנווכ תועצמאב רפושמ קויד עיצמ Ion Painter-ה .VAPOR Ion Cannon-ה חתות תלעפהלו ןוויכל שמשמה קוחרמ ןומיס רישכמ אוה Ion Painter-ה||.התברקב אצמנה םחול לכ לרטנמו הרטמה רבעל םיטאווגי׳ג-בר ילולסמ םינוי חתות הרוי ןכמ רחאל תוינש המכ .הקיזמ יתלבו השלח רזייל ןרק טלופ אוה ,לעפומ ישארה יריה בצמ רשאכ ;ןושאר טבמב ידמל םימת הארנ Ion Painter-ה"
+
+msgid "Painter.ItemName"
+msgstr "Ion Painter"
+
+msgid "PainterPickup.PickupMessage"
+msgstr ".Ion Painter-ה תא תלביק"
+
+msgid "Redeemer.Description"
+msgstr ".דבלב תחא היירי רחאל ןקורתמ Redeemer-ה ,ולש תשומחתה לש ינוציקה חפנה לשב .Redeemer-ה לש עילקב טלוש התאש ןמזב הפיקתל עיגפ התאש רוכז ,תאז םע||.׳ליטה יניע׳ תגוצת ךרד ךמצעב הצצפה תא תוחנהל ךל רשפאמ ינשמה יריה .עגופ אוהש ינפל Redeemer-ה לש םישרמה ץוציפה סוידרל ץוחמ אצמנ התאש אדו קר ;ישארה יריב ןיטולחל ינסרה ךא יטיא ליט רגש|.רינרוטב רתויב קזחה קשנה והזש םיכסת ,הלועפב הזה ריעזה יניערגה רישכמה תא הארת הבש הנושארה םעפב"
+
+msgid "Redeemer.ItemName"
+msgstr "Redeemer"
+
+msgid "RedeemerAmmo.ItemName"
+msgstr "Redeemer תשומחת"
+
+msgid "RedeemerPickup.PickupMessage"
+msgstr ".Redeemer-ה תא תלביק"
+
+msgid "RocketAmmo.ItemName"
+msgstr "תוטקר"
+
+msgid "RocketAmmoPickup.PickupMessage"
+msgstr ".תוטקר זראמ תפסא"
+
+msgid "RocketLauncher.Description"
+msgstr ".ץוציפה תעב הביבסלו הרטמל יברמ ףדה חוכ קפסל וננכות ברקה ישאר|.הרטמה לע dumbfire תוטקר שולש דע חינהל ךל רשפאמו ,ברק ישאר הבורמ ירי םגו דדוב ברק שאר לש ירי םג רשפאמ בבותסמה ירוחאה הנקה הנבמ|.םהלש ףסכה ליבשב ץוציפ רתוי לבקל םיבהואש םירחתמ ברקב דחוימב ירלופופ Trident לש ינק-תלתה תוטקרה רגשמ"
+
+msgid "RocketLauncher.ItemName"
+msgstr "Rocket Launcher"
+
+msgid "RocketLauncherPickup.PickupMessage"
+msgstr ".Rocket Launcher-ה תא תלביק"
+
+msgid "ShieldAmmo.ItemName"
+msgstr "ןגמ"
+
+msgid "ShieldGun.Description"
+msgstr ".ךלש לנסראב רחא המיחל יעצמא לכ ומכ ןכוסמ קשנ וב תוארל שי ,ןוכנ וב םישמתשמ רשאכ ךא ,בורק חווטמ המיחלל דעוימ הזה קשנהש ןכתיי||.תונכוסמ זג תועובב םדה רוזחמ תא ףיצמו םירביא קסרמ ,תומקר ערוק ,רידא קזנ םרוג ולש המזלפה לג .תוסנכנ היגרנא ינרקו םיעילק ריזחהלו דגנתהל לגוסמ Kemphler DD280 Riot Control Device-ה"
+
+msgid "ShieldGun.ItemName"
+msgstr "Shield Gun"
+
+msgid "ShieldGunPickup.PickupMessage"
+msgstr ".Shield Gun-ה תא תלביק"
+
+msgid "ShockAmmo.ItemName"
+msgstr "Shock תביל"
+
+msgid "ShockAmmoPickup.PickupMessage"
+msgstr ".Shock תביל תפסא"
+
+msgid "ShockRifle.Description"
+msgstr ".הלש יטנגמורטקלאה הדשב םיאולכה םינוטופ-יטנאה לש הציפנה היגרנאה תא ררחשלו המזלפה תביל ךותל םינוטופ ןרק תוריל רשפא ,חווטב אצמנ יטיאה המזלפה ןעטמש עגרב|.הרטמה רבעל תערזומ המזלפ לש ןעטמ ריבעהל ידכ ינשמה יריב שמתשמ קשנה ליעפמ רשאכ תעצבתמ וזה בולישה תפקתמ||.ינסרה םלה לגב םיבירי לרטנל ידכ דחי לועפל םילוכיש ירי יבצמ ינש עיצמ ASMD-ה .םירינרוטב בלושש זאמ הנתשה אלש טעמכ ASMD Shock-ה הבור"
+
+msgid "ShockRifle.ItemName"
+msgstr "Shock Rifle"
+
+msgid "ShockRiflePickup.PickupMessage"
+msgstr ".Shock Rifle-ה תא תלביק"
+
+msgid "SniperAmmo.ItemName"
+msgstr "קרב ינעטמ"
+
+msgid "SniperAmmoPickup.PickupMessage"
+msgstr ".קרב תשומחת תפסא"
+
+msgid "SniperRifle.Description"
+msgstr ".הרטמה תא הדימשמו ןעטמה שרפה תא תרתאמש ,הובג חתמב תילמשח תשק הבורה טלופ ןכמ רחאל היינש תויפלא .הרטמה לע םינוטורפ ׳יאלט׳ רייצמו קדהה לע ץחול ליעפמה ,השכרנ הרטמהש רחאל .קשנה לש הדימלה תמוקע תא תיתועמשמ םצמצמ תיטפואה תכרעמה לש anti-jitter טקפא ךא ,הביצי די תשרוד ךורא חווטמ הרטמ תשיכר .רתויב דבכה סאפרקה ןוירש תא וליפא תודאל לגוסמש המצוע-בר היגרנא הבור אוה Lightning Gun-ה"
+
+msgid "SniperRifle.ItemName"
+msgstr "Lightning Gun"
+
+msgid "SniperRiflePickup.PickupMessage"
+msgstr ".Lightning Gun-ה תא תלביק"
+
+msgid "SuperShockRifle.ItemName"
+msgstr "Super Shock Rifle"
+
+msgid "SuperShockRiflePickup.PickupMessage"
+msgstr ".Super Shock Rifle-ה תא תלביק"
+
+msgid "TransAmmo.ItemName"
+msgstr "Translocator תשומחת"
+
+msgid "Translauncher.Description"
+msgstr ".תידיימה ותביבסל לעופב רוויע שמתשמה ,המלצמה לש בקעמה טלפב הייפצ תעבש ןייצל בושח|.תקולחמב םייונש םירוזאב רויס תעב דחוימב הליעי ,קוחרמ תטלשנ המלצמ תללוכ Translocator-ה לש הנורחאה הסרגה .תוכומנה תוגילב Translocator-ב שומישה לע תולבגמ ולטוה ,םויכ םידדומתמה לש תוריירקה תא ךיראהל ידכ||.היונרפבו תויביסרגאב היילע ללוכ ,תויוצר אל תועפשה רפסמל םורגל םילולע םיריהמ שדחמ הבכרהו קוריפ ,תאז םע .תורהנמ תוסירק תעב םירוכ לש ריהמ ץוליח רשפאל ידכ Liandri Corporation לש חותיפהו רקחמה תקלחמ ידי-לע רוקמב ןנכות Translocator-ה"
+
+msgid "Translauncher.ItemName"
+msgstr "Translocator"
+
+msgid "Transpickup.PickupMessage"
+msgstr ".Translocator-ה תא תלביק"
+
+msgid "WeaponLocker.LockerString"
+msgstr "קשנ ןורא"
+
+msgid "WeaponLocker.PickupMessage"
+msgstr ".קשנ ןוראב תדייטצה"

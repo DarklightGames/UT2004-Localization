@@ -1,0 +1,126 @@
+msgid ""
+msgstr ""
+"Language: he\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain\n"
+"Content-Transfer-Encoding: 8bit; charset=UTF-8\n"
+
+msgid "LevelInfo0.Title"
+msgstr "Temple Of Anubis"
+
+msgid "LevelInfo6.Title"
+msgstr "Temple Of Anubis"
+
+msgid "LevelSummary.Title"
+msgstr "Temple Of Anubis"
+
+msgid "ZoneInfo0.LocationName"
+msgstr "Redeemer-ה רוזא"
+
+msgid "ZoneInfo1.LocationName"
+msgstr "Super Shield-ה תנויד"
+
+msgid "ZoneInfo10.LocationName"
+msgstr "לוחכה שדחמ העפוהה רוזא"
+
+msgid "ZoneInfo12.LocationName"
+msgstr "לוחכה שדחמ העפוהה רוזא"
+
+msgid "ZoneInfo13.LocationName"
+msgstr "לוחכה שדחמ העפוהה רוזא"
+
+msgid "ZoneInfo14.LocationName"
+msgstr "הלוחכה הנוילעה הסינכה"
+
+msgid "ZoneInfo15.LocationName"
+msgstr "םודאה סיסבה"
+
+msgid "ZoneInfo16.LocationName"
+msgstr "םודאה סיסבה"
+
+msgid "ZoneInfo17.LocationName"
+msgstr "םודאה שדחמ העפוהה רוזא"
+
+msgid "ZoneInfo18.LocationName"
+msgstr "לוחכה שדחמ העפוהה רוזא"
+
+msgid "ZoneInfo19.LocationName"
+msgstr "םודאה שדחמ העפוהה רוזא"
+
+msgid "ZoneInfo2.LocationName"
+msgstr "Rocket Launcher-ה רוזא"
+
+msgid "ZoneInfo20.LocationName"
+msgstr "םודאה שדחמ העפוהה רוזא"
+
+msgid "ZoneInfo21.LocationName"
+msgstr "םודאה שדחמ העפוהה רוזא"
+
+msgid "ZoneInfo22.LocationName"
+msgstr "םודאה שדחמ העפוהה רוזא"
+
+msgid "ZoneInfo23.LocationName"
+msgstr "לוחכה שדחמ העפוהה רוזא"
+
+msgid "ZoneInfo24.LocationName"
+msgstr "לוחכה שדחמ העפוהה רוזא"
+
+msgid "ZoneInfo25.LocationName"
+msgstr "זכרמה"
+
+msgid "ZoneInfo26.LocationName"
+msgstr "Flak Cannon-ה רדח"
+
+msgid "ZoneInfo27.LocationName"
+msgstr "Flak Cannon-ה רוזא"
+
+msgid "ZoneInfo28.LocationName"
+msgstr "Rocket Launcher-ה רדח"
+
+msgid "ZoneInfo29.LocationName"
+msgstr "זכרמה"
+
+msgid "ZoneInfo3.LocationName"
+msgstr "םודאה שדחמ העפוהה רוזא"
+
+msgid "ZoneInfo30.LocationName"
+msgstr "המודאה רצחה"
+
+msgid "ZoneInfo31.LocationName"
+msgstr "זכרמה"
+
+msgid "ZoneInfo32.LocationName"
+msgstr "המודאה רצחה"
+
+msgid "ZoneInfo33.LocationName"
+msgstr "הלוחכה הנוילעה הסינכה"
+
+msgid "ZoneInfo34.LocationName"
+msgstr "הלוחכה הנוילעה הסינכה"
+
+msgid "ZoneInfo35.LocationName"
+msgstr "המודאה הנוילעה הסינכה"
+
+msgid "ZoneInfo36.LocationName"
+msgstr "הלוחכה הנוילעה הסינכה"
+
+msgid "ZoneInfo37.LocationName"
+msgstr "המודאה הנוילעה הסינכה"
+
+msgid "ZoneInfo38.LocationName"
+msgstr "המודאה הנוילעה הסינכה"
+
+msgid "ZoneInfo39.LocationName"
+msgstr "המודאה הנוילעה הסינכה"
+
+msgid "ZoneInfo4.LocationName"
+msgstr "הלוחכה רצחה"
+
+msgid "ZoneInfo5.LocationName"
+msgstr "הלוחכה רצחה"
+
+msgid "ZoneInfo8.LocationName"
+msgstr "לוחכה סיסבה"
+
+msgid "ZoneInfo9.LocationName"
+msgstr "לוחכה סיסבה"

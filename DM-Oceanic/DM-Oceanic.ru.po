@@ -1,0 +1,51 @@
+msgid ""
+msgstr ""
+"Language: ru\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain\n"
+"Content-Transfer-Encoding: 8bit; charset=UTF-8\n"
+
+msgid "LevelInfo0.Title"
+msgstr "Oceanic"
+
+msgid "LevelSummary.Title"
+msgstr "Oceanic"
+
+msgid "ZoneInfo0.LocationName"
+msgstr "Центр (верх)"
+
+msgid "ZoneInfo1.LocationName"
+msgstr "Коридор L 1"
+
+msgid "ZoneInfo10.LocationName"
+msgstr "Шоковая винтовка"
+
+msgid "ZoneInfo11.LocationName"
+msgstr "Шоковая винтовка"
+
+msgid "ZoneInfo12.LocationName"
+msgstr "Осколочная пушка"
+
+msgid "ZoneInfo13.LocationName"
+msgstr "Комната с Ракетной установкой"
+
+msgid "ZoneInfo2.LocationName"
+msgstr "Центр (верх)"
+
+msgid "ZoneInfo3.LocationName"
+msgstr "Центр (низ)"
+
+msgid "ZoneInfo4.LocationName"
+msgstr "Центр (верх)"
+
+msgid "ZoneInfo6.LocationName"
+msgstr "Миниган"
+
+msgid "ZoneInfo7.LocationName"
+msgstr "Центральная комната"
+
+msgid "ZoneInfo8.LocationName"
+msgstr "Коридор L 2"
+
+msgid "ZoneInfo9.LocationName"
+msgstr "Центр (низ)"

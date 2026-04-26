@@ -1,0 +1,81 @@
+msgid ""
+msgstr ""
+"Language: es\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain\n"
+"Content-Transfer-Encoding: 8bit; charset=UTF-8\n"
+
+msgid "General.Run"
+msgstr "¡Ejecutar!"
+
+msgid "General.FirstTime"
+msgstr "Configuración Inicial de Unreal Tournament 2004"
+
+msgid "General.SafeMode"
+msgstr "Modo Seguro de Unreal Tournament 2004"
+
+msgid "General.RecoveryMode"
+msgstr "Modo de recuperación de Unreal Tournament 2004"
+
+msgid "General.WebPage"
+msgstr "http://unreal.epicgames.com/versions.htm"
+
+msgid "General.Detecting"
+msgstr "Detectando dispositivos de vídeo en 3D, espera..."
+
+msgid "IDDIALOG_ConfigPageDetail.IDC_ConfigPageDetail"
+msgstr ""
+
+msgid "IDDIALOG_ConfigPageDetail.IDC_DetailPrompt"
+msgstr "De acuerdo a la velocidad, memoria y la tarjeta de vídeo de tu ordenador, Unreal Tournament 2004 ha seleccionado las siguientes opciones con el fin de mejorar el rendimiento del juego."
+
+msgid "IDDIALOG_ConfigPageDetail.IDC_DetailNote"
+msgstr "Si quieres, puedes cambiar estas opciones desde el menú de 'Preferencias' del juego."
+
+msgid "IDDIALOG_ConfigPageFirstTime.IDC_ConfigPageFirstTime"
+msgstr ""
+
+msgid "IDDIALOG_ConfigPageFirstTime.IDC_Prompt"
+msgstr "Unreal Tournament 2004 está iniciándose por primera vez. Si te encuentras con algún problema, consulta las notas de la versión de Unreal Tournament en el directorio 'Help' de tu instalación de Unreal Tournament 2004."
+
+msgid "IDDIALOG_ConfigPageSafeMode.IDC_ConfigPageSafeMode"
+msgstr ""
+
+msgid "IDDIALOG_ConfigPageSafeMode.IDC_SafeModePrompt"
+msgstr "Unreal Tournament 2004 no fue cerrado correctamente la última vez que se ejecutó. En caso que el apagado fuera causado por un error, puedes usar las opciones de abajo para recuperación."
+
+msgid "IDDIALOG_ConfigPageSafeMode.IDC_SafeModePrompt2"
+msgstr "Opciones del modo seguro de Unreal Tournament 2004: Si experimentas problemas, puedes usar las opciones de abajo para recuperación."
+
+msgid "IDDIALOG_ConfigPageSafeMode.IDC_Run"
+msgstr "Ejecutar Unreal Tournament 2004"
+
+msgid "IDDIALOG_ConfigPageSafeMode.IDC_SafeMode"
+msgstr "Ejecutar Unreal Tournament 2004 en modo seguro - para detectar problemas"
+
+msgid "IDDIALOG_ConfigPageSafeMode.IDC_Web"
+msgstr "Visita nuestra página web para solucionar problemas"
+
+msgid "IDDIALOG_ConfigPageSafeOptions.IDC_ConfigPageSafeOptions"
+msgstr ""
+
+msgid "IDDIALOG_ConfigPageSafeOptions.IDC_SafeOptions"
+msgstr "Opciones de modo seguro, para diagnosticar problemas"
+
+msgid "IDDIALOG_ConfigPageSafeOptions.IDC_NoSound"
+msgstr "Desactivar el sonido"
+
+msgid "IDDIALOG_ConfigPageSafeOptions.IDC_Res"
+msgstr "Ejecutar en resolución estándar 640x480"
+
+msgid "IDDIALOG_ConfigPageSafeOptions.IDC_ResetConfig"
+msgstr "Restablecer todas las configuraciones a valores por defecto"
+
+msgid "IDDIALOG_ConfigPageSafeOptions.IDC_NoProcessor"
+msgstr "Desactivar las extensiones de procesador Pentium III/3DNow"
+
+msgid "IDDIALOG_ConfigPageSafeOptions.IDC_NoJoy"
+msgstr "Desactivar soporte de mando"
+
+msgid "IDDIALOG_ConfigPageSafeOptions.IDC_SoftwareRenderer"
+msgstr "Usar renderizado por software"

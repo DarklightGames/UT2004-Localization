@@ -1,0 +1,48 @@
+msgid ""
+msgstr ""
+"Language: ru\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain\n"
+"Content-Transfer-Encoding: 8bit; charset=UTF-8\n"
+
+msgid "LevelInfo0.Title"
+msgstr "Goliath"
+
+msgid "LevelSummary.Title"
+msgstr "Goliath"
+
+msgid "LevelSummary.Description"
+msgstr "Высоко над Калабаном VII орбитальные электростанции класса 'Голиаф снабжают процветающие колонии внизу энергией и защитой. Будучи практически неуязвимыми для лёгкого стрелкового оружия, эти платформы стали популярными аренами для проведения турниров. Периодические утечки радиации делают арены не только зрелищными, но и самоочищающимися..."
+
+msgid "Volume0.LocationName"
+msgstr "Секретная платформа на крыше"
+
+msgid "Volume1.LocationName"
+msgstr "Секретная точка для четырёхкратного прыжка"
+
+msgid "ZoneInfo0.LocationName"
+msgstr "Зал с Шоковой винтовкой"
+
+msgid "ZoneInfo1.LocationName"
+msgstr "Точка появления Двойного урона"
+
+msgid "ZoneInfo2.LocationName"
+msgstr "Комната с Миниганом"
+
+msgid "ZoneInfo3.LocationName"
+msgstr "Помещение с Флаконами здоровья "
+
+msgid "ZoneInfo4.LocationName"
+msgstr "Зал с Громобоем"
+
+msgid "ZoneInfo5.LocationName"
+msgstr "Точка появления Суперщита"
+
+msgid "ZoneInfo6.LocationName"
+msgstr "Зал с Громобоем"
+
+msgid "ZoneInfo7.LocationName"
+msgstr "Нижние центральные залы"
+
+msgid "ZoneInfo8.LocationName"
+msgstr "Верхние центральные залы"

@@ -1,0 +1,75 @@
+msgid ""
+msgstr ""
+"Language: en\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain\n"
+"Content-Transfer-Encoding: 8bit; charset=UTF-8\n"
+
+msgid "LevelInfo0.Title"
+msgstr "Corrugation"
+
+msgid "LevelSummary.Title"
+msgstr "Corrugation"
+
+msgid "LevelSummary.Description"
+msgstr "After many years of Tournament battles, this arena is slowly being eaten away by successive rocket and shock rifle blasts. Add your contribution to its destruction."
+
+msgid "ZoneInfo1.LocationName"
+msgstr "Furnace Area"
+
+msgid "ZoneInfo10.LocationName"
+msgstr "West Area"
+
+msgid "ZoneInfo11.LocationName"
+msgstr "Sewer Entrance"
+
+msgid "ZoneInfo12.LocationName"
+msgstr "East Sewer Area"
+
+msgid "ZoneInfo13.LocationName"
+msgstr "South Area"
+
+msgid "ZoneInfo14.LocationName"
+msgstr "East Sewer Area"
+
+msgid "ZoneInfo15.LocationName"
+msgstr "Atrium"
+
+msgid "ZoneInfo16.LocationName"
+msgstr "Furnace Area"
+
+msgid "ZoneInfo17.LocationName"
+msgstr "North Stairway"
+
+msgid "ZoneInfo18.LocationName"
+msgstr "East Corridor"
+
+msgid "ZoneInfo19.LocationName"
+msgstr "East Area"
+
+msgid "ZoneInfo2.LocationName"
+msgstr "Central Sewer"
+
+msgid "ZoneInfo20.LocationName"
+msgstr "South Sewer Area"
+
+msgid "ZoneInfo3.LocationName"
+msgstr "West Elevator Shaft"
+
+msgid "ZoneInfo4.LocationName"
+msgstr "South East Sewer"
+
+msgid "ZoneInfo5.LocationName"
+msgstr "Southwest Curved Corridor"
+
+msgid "ZoneInfo6.LocationName"
+msgstr "East Area"
+
+msgid "ZoneInfo7.LocationName"
+msgstr "Central Area"
+
+msgid "ZoneInfo8.LocationName"
+msgstr "East Curved Corridor"
+
+msgid "ZoneInfo9.LocationName"
+msgstr "Pump Area"

@@ -1,0 +1,27 @@
+msgid ""
+msgstr ""
+"Language: es\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain\n"
+"Content-Transfer-Encoding: 8bit; charset=UTF-8\n"
+
+msgid "LevelInfo0.Title"
+msgstr "Idoma"
+
+msgid "LevelSummary.Title"
+msgstr "Idoma"
+
+msgid "LevelSummary.Description"
+msgstr "Un atmosférico pequeño en un edificio construido a partir de montones de metal y madera."
+
+msgid "Volume0.LocationName"
+msgstr "Zona de Cohetes"
+
+msgid "Volume1.LocationName"
+msgstr "Zona de Escudo"
+
+msgid "Volume2.LocationName"
+msgstr "Medio"
+
+msgid "Volume3.LocationName"
+msgstr "Zona de Antiaéreo"

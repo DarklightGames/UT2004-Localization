@@ -1,0 +1,102 @@
+msgid ""
+msgstr ""
+"Language: en\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain\n"
+"Content-Transfer-Encoding: 8bit; charset=UTF-8\n"
+
+msgid "LevelInfo0.Title"
+msgstr "January"
+
+msgid "LevelSummary.Title"
+msgstr "January"
+
+msgid "LevelSummary.Description"
+msgstr "After a somewhat failed renovation attempt, the Liandri Corporation authorized the restructuring and repair of facility 32356.  Nearly 2 years later, the gates are open.  Welcome to facility 32356-a code-named January!"
+
+msgid "ZoneInfo0.LocationName"
+msgstr "Blue Entrance Hall"
+
+msgid "ZoneInfo10.LocationName"
+msgstr "Blue Pipe Exit"
+
+msgid "ZoneInfo11.LocationName"
+msgstr "Blue Flag Access"
+
+msgid "ZoneInfo12.LocationName"
+msgstr "Red Entrance Hall"
+
+msgid "ZoneInfo14.LocationName"
+msgstr "Red Entrance Stairs"
+
+msgid "ZoneInfo15.LocationName"
+msgstr "Red Foyer"
+
+msgid "ZoneInfo16.LocationName"
+msgstr "Blue Flag Base"
+
+msgid "ZoneInfo17.LocationName"
+msgstr "Blue Upper Flag Base"
+
+msgid "ZoneInfo18.LocationName"
+msgstr "Red Platform"
+
+msgid "ZoneInfo19.LocationName"
+msgstr "Red Doors (Left)"
+
+msgid "ZoneInfo2.LocationName"
+msgstr "Blue Platform"
+
+msgid "ZoneInfo20.LocationName"
+msgstr "Red Access Hall"
+
+msgid "ZoneInfo21.LocationName"
+msgstr "Red Pipe Exit"
+
+msgid "ZoneInfo22.LocationName"
+msgstr "Red Flag Access"
+
+msgid "ZoneInfo23.LocationName"
+msgstr "Red Bunker"
+
+msgid "ZoneInfo24.LocationName"
+msgstr "Red Flag Base"
+
+msgid "ZoneInfo25.LocationName"
+msgstr "Red Upper Flag Base"
+
+msgid "ZoneInfo26.LocationName"
+msgstr "Red Junction"
+
+msgid "ZoneInfo27.LocationName"
+msgstr "Blue Entrance Hall"
+
+msgid "ZoneInfo29.LocationName"
+msgstr "Red Upper Flag Base"
+
+msgid "ZoneInfo3.LocationName"
+msgstr "Blue Entrance Stairs"
+
+msgid "ZoneInfo30.LocationName"
+msgstr "Red Entrance Hall"
+
+msgid "ZoneInfo31.LocationName"
+msgstr "Middle"
+
+msgid "ZoneInfo4.LocationName"
+msgstr "Blue Foyer"
+
+msgid "ZoneInfo46.LocationName"
+msgstr "Blue Bunker"
+
+msgid "ZoneInfo6.LocationName"
+msgstr "Blue Junction"
+
+msgid "ZoneInfo7.LocationName"
+msgstr "Blue Doors (Left)"
+
+msgid "ZoneInfo8.LocationName"
+msgstr "Blue Access Hall"
+
+msgid "ZoneInfo9.LocationName"
+msgstr "Blue Upper Flag Base"

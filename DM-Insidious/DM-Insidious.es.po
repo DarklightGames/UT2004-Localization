@@ -1,0 +1,63 @@
+msgid ""
+msgstr ""
+"Language: es\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain\n"
+"Content-Transfer-Encoding: 8bit; charset=UTF-8\n"
+
+msgid "LevelInfo0.Title"
+msgstr "Insidioso"
+
+msgid "LevelInfo0.LevelEnterText"
+msgstr "DM-Insidioso"
+
+msgid "LevelSummary.Title"
+msgstr "Insidioso"
+
+msgid "LevelSummary.LevelEnterText"
+msgstr "DM-Insidioso"
+
+msgid "ZoneInfo0.LocationName"
+msgstr "Muro de Tanques"
+
+msgid "ZoneInfo1.LocationName"
+msgstr "Sala de Bio Rifle"
+
+msgid "ZoneInfo10.LocationName"
+msgstr "Salas Inferiores Este"
+
+msgid "ZoneInfo11.LocationName"
+msgstr "Sala de Cañón Antiaéreo"
+
+msgid "ZoneInfo12.LocationName"
+msgstr "Sala de Bio Rifle"
+
+msgid "ZoneInfo13.LocationName"
+msgstr "Tanques de Clonación"
+
+msgid "ZoneInfo14.LocationName"
+msgstr "Salas Superiores Norte"
+
+msgid "ZoneInfo15.LocationName"
+msgstr "Sala de Cañón Antiaéreo"
+
+msgid "ZoneInfo2.LocationName"
+msgstr "Tanques de Clonación"
+
+msgid "ZoneInfo3.LocationName"
+msgstr "Tanques de Clonación"
+
+msgid "ZoneInfo4.LocationName"
+msgstr "Salas Inferiores Oeste"
+
+msgid "ZoneInfo6.LocationName"
+msgstr "Salas Superiores Sur"
+
+msgid "ZoneInfo7.LocationName"
+msgstr "Muro de Tanques"
+
+msgid "ZoneInfo8.LocationName"
+msgstr "Muro de Tanques"
+
+msgid "ZoneInfo9.LocationName"
+msgstr "Sala del Ventilador"

@@ -1,0 +1,348 @@
+msgid ""
+msgstr ""
+"Language: fr\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain\n"
+"Content-Transfer-Encoding: 8bit; charset=UTF-8\n"
+
+msgid "Errors.MissingProductTitle"
+msgstr "%s ne peut pas être %s dans ce dossier"
+
+msgid "Errors.MissingProductInstalled"
+msgstr "installé"
+
+msgid "Errors.MissingProductPatched"
+msgstr "mis à jour"
+
+msgid "Errors.MissingProductThis"
+msgstr "Cette mise à jour"
+
+msgid "Errors.MissingProduct"
+msgstr "%s exige que %s soit installé au préalable dans le dossier. Localisez le dossier existant de %s ou quittez et installez-le maintenant.\n\nPour plus d'informations sur le produit, cliquez sur le lien web ci-dessous"
+
+msgid "Errors.OldVersion"
+msgstr "%s exige %s version %i ou ultérieure, mais la version installée est antérieure (vous détenez la version %i). Installez %s version %i ou ultérieure et réessayez. Pour plus d'informations, cliquez sur le lien web ci-dessous.\n\nLe programme d'installation va maintenant s'arrêter."
+
+msgid "Errors.FolderTitle"
+msgstr "Dossier '%s'"
+
+msgid "Errors.FolderFormat"
+msgstr "Le nom de dossier saisi, '%s', est incorrect. Réessayez."
+
+msgid "Errors.CDKeyTitle"
+msgstr "Clé de CD incorrecte"
+
+msgid "Errors.CDKeyFormat"
+msgstr "La clé de CD saisie n'est pas correcte.  Vérifiez la clé de CD imprimée au dos du manuel et réessayez."
+
+msgid "Errors.AlreadyRunningTitle"
+msgstr "Installation impossible en cours d'utilisation"
+
+msgid "Errors.AlreadyRunning"
+msgstr "Pour continuer la procédure d'installation, refermez tous les autres exemplaires ouverts et appuyez sur OK. Pour quittez, sélectionnez Annuler."
+
+msgid "Errors.WrongCdTitle"
+msgstr "Fichiers introuvables sur le CD-ROM"
+
+msgid "Errors.WrongCd"
+msgstr "La version attendue du fichier %s %s n'a pas été trouvée sur le lecteur de CD-ROM.\n\nVérifiez que le lecteur contient le bon CD-ROM."
+
+msgid "Errors.MissingInstallerFile"
+msgstr "Fichier d'installation introuvable"
+
+msgid "Errors.MissingReferenceFile"
+msgstr "Fichier de référence introuvable"
+
+msgid "Errors.MissingSourceFile"
+msgstr "Fichier source introuvable"
+
+msgid "Errors.FailedOpenSource"
+msgstr "Echec de l'ouverture du fichier source"
+
+msgid "Errors.FailedOpenDest"
+msgstr "Echec de l'ouverture du fichier destination"
+
+msgid "Errors.FailedReadingSource"
+msgstr "Echec de la lecture du fichier source"
+
+msgid "Errors.FailedWritingDest"
+msgstr "Echec de l'écriture du fichier destination"
+
+msgid "Errors.FailedLoadingUpdate"
+msgstr "Echec du chargement du fichier de mise à jour"
+
+msgid "Errors.FailedReadingReference"
+msgstr "Echec de la lecture du fichier de référence"
+
+msgid "Errors.FailedClosingSource"
+msgstr "Echec de la fermeture du fichier source"
+
+msgid "Errors.FailedClosingDest"
+msgstr "Echec de la fermeture du fichier destination"
+
+msgid "Errors.FailedMakeDir"
+msgstr "Echec de la création de dossier pour le fichier destination"
+
+msgid "Errors.AdviseBadMedia"
+msgstr "Le support source est peut-être défectueux. Si vous installez depuis un CD, essayez de le nettoyer, vérifiez le lecteur de CD-ROM et réessayez."
+
+msgid "Errors.AdviseBadDownload"
+msgstr "Les fichiers de mise à jour téléchargés sont peut-être endommagés."
+
+msgid "Errors.AdviseBadDest"
+msgstr "Le disque de destination est peut-être plein ou comporte des secteurs défectueux."
+
+msgid "Errors.PatchCorrupt"
+msgstr "Le fichier de patch %s est endommagé.\n\n%s"
+
+msgid "Errors.CdFileMismatch"
+msgstr "Le fichier %s du CD-ROM ne correspond pas à la version attendue. %s ne peut dont pas être patché."
+
+msgid "General.Space"
+msgstr "%i mégaoctets"
+
+msgid "General.Ready"
+msgstr "Le programme est prêt à installer %s.\nLe dossier de destination est : %s\n\nCliquez sur Installer pour commencer l'installation.\nCliquez sur Annuler pour quitter sans installer %s."
+
+msgid "General.InstallCancel"
+msgstr "Annuler l'installation"
+
+msgid "General.CancelPrompt"
+msgstr "Attention ! Annuler maintenant l'installation peut empêcher le bon fonctionnement de %s. Vraiment l'annuler ?"
+
+msgid "General.DidCancel"
+msgstr "Vous avez annulé l'installation. Le produit n'a pas été convenablement installé et ne fonctionnera pas correctement."
+
+msgid "General.CdDescription"
+msgstr "Pour installer la mise à jour de %s, certains fichiers doivent être copiés à partir du CD-ROM original de %s.\n\nInsérez le CD-ROM de %s dans le lecteur puis cliquez sur Suivant. Si la lettre de votre lecteur de CD-ROM n'est pas correcte, saisissez-la ci-dessous."
+
+msgid "General.CdDrive"
+msgstr "Lecteur de CD-ROM"
+
+msgid "General.NotEnoughSpaceTitle"
+msgstr "Installation impossible ici"
+
+msgid "General.NotEnoughSpace"
+msgstr "L'espace libre du disque %s est insuffisant pour installer %s. Choisissez un disque contenant davantage d'espace libre ou quittez, libérez de l'espace et réessayez."
+
+msgid "General.Finish"
+msgstr "&Terminer"
+
+msgid "General.RebootButton"
+msgstr "&Redémarrer"
+
+msgid "General.ExitButton"
+msgstr "&Quitter"
+
+msgid "General.Abbreviation"
+msgstr "Installation d'UT2004"
+
+msgid "General.CDPromptTitle"
+msgstr "En attente de CD"
+
+msgid "General.CDPromptMessage"
+msgstr "Insérez le CD d'Unreal Tournament 2004 numéro %d"
+
+msgid "General.LastCDPromptMessage"
+msgstr "Insérez le CD d'Unreal Tournament 2004 numéro 6"
+
+msgid "General.InstallQFE"
+msgstr "Le programme d'installation d'Unreal Tournament 2004 doit installer une mise à jour vers DirectX 8.1. Suivez les instructions figurant dans la boîte de dialogue ci-dessous."
+
+msgid "General.ECEPromptTitle"
+msgstr "En attente du CD ECE"
+
+msgid "General.ECEPromptMessage"
+msgstr "Veuillez insérer le disque 1 du Mod Editor Choice"
+
+msgid "IDDIALOG_FilerPageAutoPlay.IDC_Play"
+msgstr "&Jouer"
+
+msgid "IDDIALOG_FilerPageAutoPlay.IDC_Reinstall"
+msgstr "&Installer"
+
+msgid "IDDIALOG_FilerPageAutoPlay.IDC_Uninstall"
+msgstr "&Désinstaller"
+
+msgid "IDDIALOG_FilerPageAutoPlay.IDC_ReleaseNotes"
+msgstr "&Notes de diffusion"
+
+msgid "IDDIALOG_FilerPageAutoPlay.IDC_Web"
+msgstr "&Site web d'Unreal Tournament 2004"
+
+msgid "IDDIALOG_FilerPageAutoPlay.IDC_Complete"
+msgstr "Installation réussie !"
+
+msgid "IDDIALOG_FilerPageAutoPlay.IDC_CompleteReboot"
+msgstr "Installation réussie !\nAvant de jouer, vous devez redémarrer votre ordinateur."
+
+msgid "IDDIALOG_FilerPageWelcome.IDC_WelcomePrompt"
+msgstr "Vous êtes sur le point d'installer %s sur votre ordinateur.\n\nCliquez sur Suivant pour commencer l'installation ou cliquez à tout moment sur Annuler pour quitter.\n\nLes informations de la case ci-dessous contiennent des liens web sur lesquels vous pouvez cliquer pour obtenir plus de détails."
+
+msgid "IDDIALOG_FilerPageWelcome.IDC_WelcomePromptUpdate"
+msgstr "Ce programme va mettre à jour votre exemplaire de %s vers la version %s.\n\nCliquez sur Suivant pour commencer l'installation ou cliquez à tout moment sur Annuler pour quitter.\n\nLes informations de la case ci-dessous contiennent des liens web sur lesquels vous pouvez cliquer pour obtenir plus de détails."
+
+msgid "IDDIALOG_FilerPageWelcome.IDC_LanguagePrompt"
+msgstr "&Langue"
+
+msgid "IDDIALOG_FilerPageLicense.IDC_LicenseText"
+msgstr "Veuillez lire le contrat de licence suivant, qui remplace celui qui accompagnait le jeu. L'installation de ce programme nécessite votre accord préalable avec les termes du contrat de licence."
+
+msgid "IDDIALOG_FilerPageLicense.IDC_LicenseQuestion"
+msgstr "Acceptez-vous les termes de l'accord de licence ci-dessus ? Cliquez sur J'accepte ou sur Annuler."
+
+msgid "IDDIALOG_FilerPageComponents.IDC_ComponentsText"
+msgstr "Sélectionnez les éléments à installer."
+
+msgid "IDDIALOG_FilerPageComponents.IDC_ComponentsPrompt"
+msgstr "&Eléments :"
+
+msgid "IDDIALOG_FilerPageComponents.IDC_DiskSpaceFrame"
+msgstr "Espace disque"
+
+msgid "IDDIALOG_FilerPageComponents.IDC_DescriptionFrame"
+msgstr "Description"
+
+msgid "IDDIALOG_FilerPageComponents.IDC_SpaceRequiredMessage"
+msgstr "Requis :"
+
+msgid "IDDIALOG_FilerPageComponents.IDC_SpaceAvailableMessage"
+msgstr "Disponible :"
+
+msgid "IDDIALOG_FilerPageUninstallComponents.IDC_ComponentsText"
+msgstr "Sélectionnez les éléments à désinstaller."
+
+msgid "IDDIALOG_FilerPageUninstallComponents.IDC_ComponentsPrompt"
+msgstr "&Eléments :"
+
+msgid "IDDIALOG_FilerPageUninstallComponents.IDC_DependenciesFrame"
+msgstr "Accessoires"
+
+msgid "IDDIALOG_FilerPageUninstallComponents.IDC_DependenciesText"
+msgstr "Continuer désinstallera les éléments suivants : %s"
+
+msgid "IDDIALOG_FilerPageFolder.IDC_FolderDescription"
+msgstr "Le programme va installer %s dans le dossier suivant.\n\nPour installer dans ce dossier, cliquez sur Suivant.\n\nPour installer dans un autre dossier, tapez le nom complet de ce dossier, y compris la lettre du disque, par exemple : C:\\Nouvdossier"
+
+msgid "IDDIALOG_FilerPageFolder.IDC_FolderDescriptionPatch"
+msgstr "Le programme va mettre à jour l'installation actuelle de %s dans le dossier suivant.\n\nPour continuer, cliquez sur Suivant.\n\nSi plusieurs exemplaires sont installés, tapez le nom complet du dossier existant, y compris la lettre du disque, par exemple : C:\\Undossier"
+
+msgid "IDDIALOG_FilerPageFolder.IDC_FolderDescriptionMissing"
+msgstr "Le programme va mettre à jour une installation existante de %s.\n\nTapez le nom complet du dossier existant, y compris la lettre du disque, par exemple : C:\\Undossier"
+
+msgid "IDDIALOG_FilerPageFolder.IDC_FolderHolder"
+msgstr "Dossier destination"
+
+msgid "IDDIALOG_FilerPageFolder.IDC_Browse"
+msgstr "&Parcourir"
+
+msgid "IDDIALOG_FilerPageFolder.IDC_Default"
+msgstr "&Rétablir"
+
+msgid "IDDIALOG_FilerPageFolder.IDC_SpaceAvailableMessage"
+msgstr "Espace disponible sur le disque :"
+
+msgid "IDDIALOG_FilerPageFolder.IDC_FullSpaceRequiredMessage"
+msgstr "Espace requis pour l'installation par défaut :"
+
+msgid "IDDIALOG_FilerPageCDKey.IDC_CDKeyDescription"
+msgstr "Saisissez la clé de CD à 20 chiffres imprimée au dos du manuel. Tapez la clé exactement telle qu'elle est imprimée, y compris les tirets.\n\nLa clé de CD doit être saisie sous la forme XXXXX-XXXXX-XXXXX-XXXXX\n\nAprès avoir saisi la clé de CD, cliquez sur Suivant pour continuer."
+
+msgid "IDDIALOG_FilerPageCDKey.IDC_CDKeyHolder"
+msgstr "Clé de CD"
+
+msgid "IDDIALOG_FilerPageInstallProgress.IDC_InstallText"
+msgstr "Installation des fichiers..."
+
+msgid "IDDIALOG_FilerPageInstallProgress.IDC_InstallingText"
+msgstr "Installation de :"
+
+msgid "IDDIALOG_FilerPageInstallProgress.IDC_ProgressText"
+msgstr "Progression du fichier :"
+
+msgid "IDDIALOG_FilerPageInstallProgress.IDC_TotalText"
+msgstr "Progression totale :"
+
+msgid "IDDIALOG_FilerPageUninstallProgress.IDC_InstallText"
+msgstr "Désintallation des fichiers..."
+
+msgid "IDDIALOG_FilerPageUninstallProgress.IDC_InstallingText"
+msgstr "Traitement :"
+
+msgid "IDDIALOG_FilerPageUninstallProgress.IDC_ProgressText"
+msgstr "Progression du fichier :"
+
+msgid "IDDIALOG_FilerPageUninstallProgress.IDC_TotalText"
+msgstr "Progression totale :"
+
+msgid "IDDIALOG_Restart.IDC_Restart"
+msgstr "&Redémarrer Windows"
+
+msgid "IDDIALOG_Restart.IDC_RestartMessage"
+msgstr "Vous devez redémarrer Windows pour achever l'installation."
+
+msgid "IDDIALOG_Restart.IDC_RestartText"
+msgstr "Avant de redémarrer, fermez toutes les applications ouvertes, y compris les sessions MS-DOS, et sauvegardez tous les documents. Retirez toute disquette pouvant se trouver dans un lecteur. Cliquez ensuite sur le bouton Redémarrer Windows."
+
+msgid "IDDIALOG_Restart.IDC_Complete"
+msgstr "L'installation sera achevée après le redémarrage de Windows."
+
+msgid "IDDIALOG_Restart.IDC_Exit"
+msgstr "&Quitter l'installation"
+
+msgid "IDDIALOG_WizardDialog.IDC_WizardDialog"
+msgstr "Installation d'Unreal"
+
+msgid "IDDIALOG_FailedRequirement.IDC_FailedRequirement"
+msgstr "Ce produit ne peut pas être installé ici."
+
+msgid "IDDIALOG_FailedRequirement.IDC_FailedMessage"
+msgstr "Ce logiciel exige l'installation préalable du produit suivant dans le dossier. Localisez le dossier existant ou quittez et procédez maintenant à l'installation.\n\nPour plus de détails, cliquez sur le lien web ci-dessous."
+
+msgid "IDDIALOG_FailedRequirement.IDC_ProductHolder"
+msgstr "Produit requis"
+
+msgid "IDDIALOG_ProductInfo.IDC_ProductHolder"
+msgstr "Produit"
+
+msgid "IDDIALOG_ProductInfo.IDC_ProductText"
+msgstr "Produit :"
+
+msgid "IDDIALOG_ProductInfo.IDC_VersionText"
+msgstr "Version :"
+
+msgid "IDDIALOG_ProductInfo.IDC_DeveloperText"
+msgstr "Développeur :"
+
+msgid "IDDIALOG_FilerPageUninstall.IDC_UninstallPrompt"
+msgstr "Ceci désinstallera les éléments suivants :"
+
+msgid "IDDIALOG_FilerPageUninstall.IDC_UninstallQuestion"
+msgstr "Vraiment désinstaller ces éléments ?"
+
+msgid "IDDIALOG_AutopatchPageGo.IDC_AutoUpdateText"
+msgstr "Mise à jour automatique des fichiers..."
+
+msgid "IDDIALOG_AutopatchPageGo.IDC_UpdatingText"
+msgstr "Tentative de téléchargement..."
+
+msgid "IDDIALOG_AutopatchPageGo.IDC_ProgressText"
+msgstr "Progression du téléchargement"
+
+msgid "IDDIALOG_AutopatchPageGo.IDC_Manual"
+msgstr "Cliquez ici pour télécharger manuellement la page sur le web"
+
+msgid "IDDIALOG_AutopatchPageGo.ManualDownloadPage"
+msgstr "http://unreal.epicgames.com/ut2004versions.htm"
+
+msgid "IDDIALOG_AutopatchPageGo.CancelText"
+msgstr "Tant que la mise à jour automatique n'aura pas eu lieu, vous ne pourrez jouer qu'en solo ou en réseau local. Vraiment annuler cette mise à jour automatique ?"
+
+msgid "IDDIALOG_AutopatchPageGo.ContactingText"
+msgstr "Connexion au site :"
+
+msgid "IDDIALOG_AutopatchPageGo.DownloadingText"
+msgstr "Téléchargement du fichier :"
+
+msgid "IDDIALOG_AutopatchPageGo.SuccessText"
+msgstr "Fichiers téléchargés. Cliquez sur Terminer pour installer la mise à jour."

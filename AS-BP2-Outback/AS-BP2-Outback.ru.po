@@ -1,0 +1,354 @@
+msgid ""
+msgstr ""
+"Language: ru\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain\n"
+"Content-Transfer-Encoding: 8bit; charset=UTF-8\n"
+
+msgid "ASOBJ_EnergyCore_Delivery0.ObjectiveName"
+msgstr "Закладка хмеля"
+
+msgid "ASOBJ_EnergyCore_Delivery0.DestructionMessage"
+msgstr "Содержание хмеля - 3,2%"
+
+msgid "ASOBJ_EnergyCore_Delivery0.ObjectiveDescription"
+msgstr "Закладка хмеля"
+
+msgid "ASOBJ_EnergyCore_Delivery0.Objective_Info_Attacker"
+msgstr "Поместите Канистру с хмелем в модуль добавки"
+
+msgid "ASOBJ_EnergyCore_Delivery0.Objective_Info_Defender"
+msgstr "Предотвратите установку Канистры с хмелем"
+
+msgid "ASOBJ_EnergyCore_Spawn0.PlayerDroppedMessage"
+msgstr " теряет Канистру с хмелем!"
+
+msgid "ASOBJ_EnergyCore_Spawn0.DroppedMessage"
+msgstr "Канистра с хмелем потеряна!"
+
+msgid "ASOBJ_EnergyCore_Spawn0.EnergyCorePickedUp"
+msgstr "Канистра с хмелем подобрана!"
+
+msgid "ASOBJ_EnergyCore_Spawn0.PlayerPickedUpEnergyCore"
+msgstr " подобирает Канистру с хмелем!"
+
+msgid "ASOBJ_EnergyCore_Spawn0.PlayerCoreReset"
+msgstr "Канистра с хмелем возвращена!"
+
+msgid "ASOBJ_EnergyCore_Spawn0.ObjectiveName"
+msgstr "Канистра с хмелем"
+
+msgid "ASOBJ_EnergyCore_Spawn0.DestructionMessage"
+msgstr "Канистра с хмелем обнаружена"
+
+msgid "ASOBJ_EnergyCore_Spawn0.ObjectiveDescription"
+msgstr "Канистра с хмелем"
+
+msgid "ASOBJ_EnergyCore_Spawn0.Objective_Info_Attacker"
+msgstr "Найдите и доставьте пропавшую Канистра с хмелем."
+
+msgid "ASOBJ_EnergyCore_Spawn0.Objective_Info_Defender"
+msgstr "Защищайте Канистру с хмелем."
+
+msgid "Action_DISPLAYMESSAGE0.Message"
+msgstr "Ворота пивоварни открыты"
+
+msgid "Action_DISPLAYMESSAGE3.Message"
+msgstr "Прорыв в пивоварню...!"
+
+msgid "Action_DISPLAYMESSAGE4.Message"
+msgstr "Содержание хмеля - 9,8% (и держится)"
+
+msgid "Action_DISPLAYMESSAGE5.Message"
+msgstr "Все в паб - обмывать победу..."
+
+msgid "Action_DISPLAYMESSAGE7.Message"
+msgstr "и не пропустите выступление Bush Boys!"
+
+msgid "DestroyableObjective_SM0.ObjectiveName"
+msgstr "Рекламная кампания Zero Beer"
+
+msgid "DestroyableObjective_SM0.DestructionMessage"
+msgstr "Билборд уничтожен!"
+
+msgid "DestroyableObjective_SM0.ObjectiveDescription"
+msgstr "Билборд Zero Beer"
+
+msgid "DestroyableObjective_SM0.Objective_Info_Attacker"
+msgstr "Сверните рекламную кампанию Zero Beer."
+
+msgid "DestroyableObjective_SM0.Objective_Info_Defender"
+msgstr "Защищайте Билборды Zero Beer."
+
+msgid "DestroyableObjective_SM1.ObjectiveName"
+msgstr "Рекламная кампания Zero Beer"
+
+msgid "DestroyableObjective_SM1.DestructionMessage"
+msgstr "Билборд уничтожен!"
+
+msgid "DestroyableObjective_SM1.ObjectiveDescription"
+msgstr "Билборд Zero Beer"
+
+msgid "DestroyableObjective_SM1.Objective_Info_Attacker"
+msgstr "Сверните рекламную кампанию Zero Beer."
+
+msgid "DestroyableObjective_SM1.Objective_Info_Defender"
+msgstr "Защищайте Билборды Zero Beer."
+
+msgid "DestroyableObjective_SM10.ObjectiveName"
+msgstr "Затворы ворот пивоварни"
+
+msgid "DestroyableObjective_SM10.ObjectiveDescription"
+msgstr "Уничтожьте затворы ворот пивоварни."
+
+msgid "DestroyableObjective_SM10.Objective_Info_Attacker"
+msgstr "Уничтожьте затворы ворот пивоварни."
+
+msgid "DestroyableObjective_SM10.Objective_Info_Defender"
+msgstr "Защищайте затворы ворот пивоварни."
+
+msgid "DestroyableObjective_SM11.ObjectiveName"
+msgstr "Затворы ворот пивоварни"
+
+msgid "DestroyableObjective_SM11.Objective_Info_Attacker"
+msgstr "Уничтожьте затворы ворот пивоварни"
+
+msgid "DestroyableObjective_SM11.Objective_Info_Defender"
+msgstr "Защищайте затворы ворот пивоварни"
+
+msgid "DestroyableObjective_SM2.ObjectiveName"
+msgstr "Рекламная кампания Zero Beer"
+
+msgid "DestroyableObjective_SM2.DestructionMessage"
+msgstr "Билборд уничтожен!"
+
+msgid "DestroyableObjective_SM2.ObjectiveDescription"
+msgstr "Билборд Zero Beer"
+
+msgid "DestroyableObjective_SM2.Objective_Info_Attacker"
+msgstr "Сверните рекламную кампанию Zero Beer."
+
+msgid "DestroyableObjective_SM2.Objective_Info_Defender"
+msgstr "Защищайте Билборды Zero Beer."
+
+msgid "DestroyableObjective_SM4.ObjectiveName"
+msgstr "Рекламная кампания Zero Beer"
+
+msgid "DestroyableObjective_SM4.DestructionMessage"
+msgstr "Билборд уничтожен!"
+
+msgid "DestroyableObjective_SM4.ObjectiveDescription"
+msgstr "Билборд Zero Beer"
+
+msgid "DestroyableObjective_SM4.Objective_Info_Attacker"
+msgstr "Сверните рекламную кампанию Zero Beer."
+
+msgid "DestroyableObjective_SM4.Objective_Info_Defender"
+msgstr "Защищайте Билборды Zero Beer."
+
+msgid "DestroyableObjective_SM6.ObjectiveName"
+msgstr "Затворы ворот пивоварни"
+
+msgid "DestroyableObjective_SM6.Objective_Info_Attacker"
+msgstr "Уничтожьте затворы ворот пивоварни"
+
+msgid "DestroyableObjective_SM6.Objective_Info_Defender"
+msgstr "Защищайте затворы ворот пивоварни"
+
+msgid "DestroyableObjective_SM9.ObjectiveName"
+msgstr "Рекламная кампания Zero Beer"
+
+msgid "DestroyableObjective_SM9.DestructionMessage"
+msgstr "Билборд уничтожен!"
+
+msgid "DestroyableObjective_SM9.ObjectiveDescription"
+msgstr "Билборд Zero Beer"
+
+msgid "DestroyableObjective_SM9.Objective_Info_Attacker"
+msgstr "Сверните рекламную кампанию Zero Beer."
+
+msgid "DestroyableObjective_SM9.Objective_Info_Defender"
+msgstr "Защищайте Билборды Zero Beer."
+
+msgid "Energybeer.ObjectiveName"
+msgstr "Пивная канистра"
+
+msgid "HoldObjective1.ObjectiveName"
+msgstr "Главный вентиль паба"
+
+msgid "HoldObjective1.DestructionMessage"
+msgstr "Дренажный вентиль открыт!"
+
+msgid "HoldObjective1.ObjectiveDescription"
+msgstr "Главный вентиль паба"
+
+msgid "HoldObjective1.Objective_Info_Attacker"
+msgstr "Откройте Дренажный вентиль Zero Beer."
+
+msgid "HoldObjective1.Objective_Info_Defender"
+msgstr "Защищайте Дренажный вентиль Zero Beer."
+
+msgid "HoldObjective2.ObjectiveName"
+msgstr "Водный вентиль Биллабонга"
+
+msgid "HoldObjective2.DestructionMessage"
+msgstr "Перекачка воды из Биллабонга завершена!"
+
+msgid "HoldObjective2.ObjectiveDescription"
+msgstr "Вентиль пивоварни"
+
+msgid "HoldObjective2.Objective_Info_Attacker"
+msgstr "Закачайте пресную воду в систему пивоварни."
+
+msgid "HoldObjective2.Objective_Info_Defender"
+msgstr "Не дайте пресной воде попасть в систему пивоварни."
+
+msgid "HoldObjective3.ObjectiveName"
+msgstr "Последний вентиль"
+
+msgid "HoldObjective3.DestructionMessage"
+msgstr "Новая партия пива дистиллирована"
+
+msgid "HoldObjective3.ObjectiveDescription"
+msgstr "Бродильные чаны"
+
+msgid "HoldObjective3.Objective_Info_Attacker"
+msgstr "Направьте пиво в бродильные чаны."
+
+msgid "HoldObjective3.Objective_Info_Defender"
+msgstr "Не дайте пиву попасть в бродильные чаны."
+
+msgid "HoldObjective4.ObjectiveName"
+msgstr "Задвижка подачи воды из Биллабонга"
+
+msgid "HoldObjective4.DestructionMessage"
+msgstr "Вода из Биллабонга успешно закачена."
+
+msgid "HoldObjective4.ObjectiveDescription"
+msgstr "Вентиль пивоварни"
+
+msgid "HoldObjective4.Objective_Info_Attacker"
+msgstr "Активируйте подачу воды в варочный чан."
+
+msgid "HoldObjective4.Objective_Info_Defender"
+msgstr "Не допускайте подачу воды в варочный чан."
+
+msgid "LevelInfo0.Title"
+msgstr "Outback"
+
+msgid "LevelSummary.Title"
+msgstr "Outback"
+
+msgid "LevelSummary.Description"
+msgstr "Городские пижоны захватили лучшую пивоварню в глубинке.  Они вылили ваш любимый напиток, заменив его дрянным Zero Beer.|В этой бормотухе ни капли алкоголя, а на вкус - будто окурок сигары! Срочно дуйте туда и разберитесь с этим безобразием... пока оно не захватило всю Австралию!!"
+
+msgid "MyBurned.DeathString"
+msgstr "%o слишком близко подошёл к огню."
+
+msgid "MyBurned.FemaleSuicide"
+msgstr "%o играла с огнём (проиграла)."
+
+msgid "MyBurned.MaleSuicide"
+msgstr "%o играл с огнём (проиграл)."
+
+msgid "MyDrowned.DeathString"
+msgstr "%o отправился на встречу приключениям."
+
+msgid "MyDrowned.FemaleSuicide"
+msgstr "%o отправилась на встречу приключениям."
+
+msgid "MyDrowned.MaleSuicide"
+msgstr "%%o отправился на встречу приключениям."
+
+msgid "PhysicsVolume0.LocationName"
+msgstr "Конвеерные ленты"
+
+msgid "SceneSubtitles1.SubTitles<0>"
+msgstr "Где-то в глубинке Австралии..."
+
+msgid "SceneSubtitles1.SubTitles<2>"
+msgstr "заваривается нешуточная каша (а точнее пиво)."
+
+msgid "SceneSubtitles1.SubTitles<4>"
+msgstr "Сначала ваша команда должна открыть сливной клапан паба и удалить старое пиво Zero Beer."
+
+msgid "SceneSubtitles1.SubTitles<6>"
+msgstr "Затем разнесите рекламные щиты Zero Beer, чтобы похоронить их маркетинговую кампанию."
+
+msgid "SceneSubtitles1.SubTitles<8>"
+msgstr "Для производства нового пива необходимо запустить насосы на озере и восстановить подачу пресной воды на пивоварню."
+
+msgid "SceneSubtitles1.SubTitles<10>"
+msgstr "Как только вода пойдёт, штурмуйте главные ворота."
+
+msgid "SceneSubtitles1.SubTitles<12>"
+msgstr "Оказавшись внутри, откройте впускной клапан для подачи воды в варочные чаны."
+
+msgid "SceneSubtitles1.SubTitles<14>"
+msgstr "Найдите пропавшую канистру с хмелем и закиньте её в цикл варки."
+
+msgid "SceneSubtitles1.SubTitles<16>"
+msgstr "Активируйте главный рубильник, чтобы запустить мешалки в варочных котлах."
+
+msgid "SceneSubtitles1.SubTitles<18>"
+msgstr "В конце откройте главный вентиль, чтобы заполнить бродильные чаны свежим пивом."
+
+msgid "Trigger_ASMessageTrigger0.Message"
+msgstr "Рекламные щиты уничтожены, направляйтесь к Биллабонгу"
+
+msgid "TriggeredObjective2.ObjectiveName"
+msgstr "Рубильник мешалки"
+
+msgid "TriggeredObjective2.DestructionMessage"
+msgstr "Рубильник мешалки активирован."
+
+msgid "TriggeredObjective2.ObjectiveDescription"
+msgstr "Главный рубильник варочных котлов"
+
+msgid "TriggeredObjective2.Objective_Info_Attacker"
+msgstr "Запустите варочные котлы."
+
+msgid "TriggeredObjective2.Objective_Info_Defender"
+msgstr "Не дайте противнику запустить варочные котлы"
+
+msgid "Volume0.LocationName"
+msgstr "В пабе"
+
+msgid "WaterVolume0.LocationName"
+msgstr "Воды Биллабонга"
+
+msgid "WaterVolume1.LocationName"
+msgstr "Зона ферментации пива"
+
+msgid "WaterVolume2.LocationName"
+msgstr "Пивные чаны"
+
+msgid "WaterVolume3.LocationName"
+msgstr "Под водой Биллабонга"
+
+msgid "ZoneInfo0.LocationName"
+msgstr "В глуши"
+
+msgid "ZoneInfo1.LocationName"
+msgstr "Зона отправки готовой продукции"
+
+msgid "ZoneInfo2.LocationName"
+msgstr "Производство пива"
+
+msgid "ZoneInfo3.LocationName"
+msgstr "Снова в пабе"
+
+msgid "beercanister.PlayerDroppedMessage"
+msgstr " теряет Канистру с хмелем!"
+
+msgid "beercanister.DroppedMessage"
+msgstr "Канистра с хмелем потеряна!"
+
+msgid "beercanister.EnergyCorePickedUp"
+msgstr "Канистра с хмелем подобрана!"
+
+msgid "beercanister.PlayerPickedUpEnergyCore"
+msgstr " подбирает Канистру с хмелем!"
+
+msgid "beercanister.PlayerCoreReset"
+msgstr "Канистра с хмелем возвращена!"

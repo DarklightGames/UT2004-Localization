@@ -1,0 +1,333 @@
+msgid ""
+msgstr ""
+"Language: en\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain\n"
+"Content-Transfer-Encoding: 8bit; charset=UTF-8\n"
+
+msgid "ASCriticalObjectiveVolume1.LocationName"
+msgstr "Coolant Valve Control"
+
+msgid "ASCriticalObjectiveVolume2.LocationName"
+msgstr "Teleporter Console"
+
+msgid "ASCriticalObjectiveVolume3.LocationName"
+msgstr "Jump Engine A Control"
+
+msgid "ASCriticalObjectiveVolume4.LocationName"
+msgstr "Jump Engine B Control"
+
+msgid "ASCriticalObjectiveVolume5.LocationName"
+msgstr "Central Computer Console"
+
+msgid "DestroyableObjective_SM0.DestructionMessage"
+msgstr "Coolant Valve Control Destroyed!"
+
+msgid "DestroyableObjective_SM0.ObjectiveDescription"
+msgstr "Destroy Thermal Control Regulator to cool Jumpship engines."
+
+msgid "DestroyableObjective_SM0.Objective_Info_Attacker"
+msgstr "Destroy Thermal Control Regulator"
+
+msgid "DestroyableObjective_SM0.Objective_Info_Defender"
+msgstr "Protect Thermal Control Regulator"
+
+msgid "DestroyableObjective_SM1.ObjectiveName"
+msgstr "Pressure Valve"
+
+msgid "DestroyableObjective_SM1.DestructionMessage"
+msgstr "Pressure valve destroyed!"
+
+msgid "DestroyableObjective_SM1.ObjectiveDescription"
+msgstr "Destroy Hydraulic Pressure Valves to release the Jumpship"
+
+msgid "DestroyableObjective_SM1.Objective_Info_Attacker"
+msgstr "Destroy Hydraulic Valves"
+
+msgid "DestroyableObjective_SM1.Objective_Info_Defender"
+msgstr "Protect Hydraulic Valves"
+
+msgid "DestroyableObjective_SM2.ObjectiveName"
+msgstr "Pressure Valve"
+
+msgid "DestroyableObjective_SM2.DestructionMessage"
+msgstr "Pressure valve destroyed!"
+
+msgid "DestroyableObjective_SM2.ObjectiveDescription"
+msgstr "Destroy Hydraulic Pressure Valves to release the Jumpship"
+
+msgid "DestroyableObjective_SM2.Objective_Info_Attacker"
+msgstr "Destroy Hydraulic Valves"
+
+msgid "DestroyableObjective_SM2.Objective_Info_Defender"
+msgstr "Protect Hydraulic Valves"
+
+msgid "DestroyableObjective_SM3.ObjectiveName"
+msgstr "Pressure Valve"
+
+msgid "DestroyableObjective_SM3.DestructionMessage"
+msgstr "Pressure valve destroyed!"
+
+msgid "DestroyableObjective_SM3.ObjectiveDescription"
+msgstr "Destroy Hydraulic Pressure Valves to release the Jumpship"
+
+msgid "DestroyableObjective_SM3.Objective_Info_Attacker"
+msgstr "Destroy Hydraulic Valves"
+
+msgid "DestroyableObjective_SM3.Objective_Info_Defender"
+msgstr "Protect Hydraulic Valves"
+
+msgid "DestroyableObjective_SM4.ObjectiveName"
+msgstr "Pressure Valve"
+
+msgid "DestroyableObjective_SM4.DestructionMessage"
+msgstr "Pressure valve destroyed!"
+
+msgid "DestroyableObjective_SM4.ObjectiveDescription"
+msgstr "Destroy Hydraulic Pressure Valves to release the Jumpship"
+
+msgid "DestroyableObjective_SM4.Objective_Info_Attacker"
+msgstr "Destroy Hydraulic Valves"
+
+msgid "DestroyableObjective_SM4.Objective_Info_Defender"
+msgstr "Protect Hydraulic Valves"
+
+msgid "DestroyableObjective_SM5.ObjectiveName"
+msgstr "Computer Lock"
+
+msgid "DestroyableObjective_SM5.DestructionMessage"
+msgstr "Computer Lock Destroyed!"
+
+msgid "DestroyableObjective_SM5.ObjectiveDescription"
+msgstr "Destroy the computer Routers to gain navigation control of the Jumpship."
+
+msgid "DestroyableObjective_SM5.Objective_Info_Attacker"
+msgstr "Destroy Computer Routers"
+
+msgid "DestroyableObjective_SM5.Objective_Info_Defender"
+msgstr "Defend Computer Routers"
+
+msgid "DestroyableObjective_SM6.ObjectiveName"
+msgstr "Computer Lock"
+
+msgid "DestroyableObjective_SM6.DestructionMessage"
+msgstr "Computer Lock Destroyed!"
+
+msgid "DestroyableObjective_SM6.ObjectiveDescription"
+msgstr "Destroy the computer Routers to gain navigation control of the Jumpship."
+
+msgid "DestroyableObjective_SM6.Objective_Info_Attacker"
+msgstr "Destroy Computer Routers"
+
+msgid "DestroyableObjective_SM6.Objective_Info_Defender"
+msgstr "Defend Computer Routers"
+
+msgid "HoldObjective0.DestructionMessage"
+msgstr "Engine Activated!"
+
+msgid "HoldObjective0.ObjectiveDescription"
+msgstr "Hold  the switch to activate the Jump Engine."
+
+msgid "HoldObjective0.Objective_Info_Attacker"
+msgstr "Activate Jump Engines"
+
+msgid "HoldObjective0.Objective_Info_Defender"
+msgstr "Defend Jump Engines"
+
+msgid "HoldObjective1.DestructionMessage"
+msgstr "Engine Activated!"
+
+msgid "HoldObjective1.ObjectiveDescription"
+msgstr "Hold  the switch to activate the Jump Engine."
+
+msgid "HoldObjective1.Objective_Info_Attacker"
+msgstr "Activate Jump Engines"
+
+msgid "HoldObjective1.Objective_Info_Defender"
+msgstr "Defend Jump Engines"
+
+msgid "HoldObjective2.ObjectiveName"
+msgstr "Central Computer Terminal"
+
+msgid "HoldObjective2.DestructionMessage"
+msgstr "Computer Programmed!"
+
+msgid "HoldObjective2.ObjectiveDescription"
+msgstr "Touch and hold computer console to program jump coordinates."
+
+msgid "HoldObjective2.Objective_Info_Attacker"
+msgstr "Program Jump Coordinates"
+
+msgid "HoldObjective2.Objective_Info_Defender"
+msgstr "Prevent attackers from programming jump coordinates."
+
+msgid "LevelInfo0.Title"
+msgstr "Jumpship BP2"
+
+msgid "LevelSummary.Title"
+msgstr "Jumpship BP2"
+
+msgid "LevelSummary.Description"
+msgstr "During the height of the Corporation Wars, Liandri scientists created a prototype Warship capable of making its own jumps without the need for a jumpgate.  Shortly before its maiden voyage, Izanagi spies learned of the prototype Jumpship and launched an operation to steal it.  This scenario recreates the historic battle in which Izanagi forces infiltrated the prototype Liandri Jumpship, activated its engines, and made a successful jump to Izanagi space."
+
+msgid "ProximityObjective0.ObjectiveName"
+msgstr "Landing Bay"
+
+msgid "ProximityObjective0.DestructionMessage"
+msgstr "Attackers have entered the jumpship!"
+
+msgid "ProximityObjective0.ObjectiveDescription"
+msgstr "Fly into front bay to enter Jumpship."
+
+msgid "ProximityObjective0.Objective_Info_Attacker"
+msgstr "Enter Jumpship"
+
+msgid "ProximityObjective0.Objective_Info_Defender"
+msgstr "Prevent Attackers From Entering Jumpship"
+
+msgid "SceneSubtitles0.SubTitles<0>"
+msgstr "During the height of the Corporation Wars, Liandri scientists created a prototype warship capable of making its own jumps without the need for a jumpgate."
+
+msgid "SceneSubtitles0.SubTitles<1>"
+msgstr "Shortly before its maiden voyage, Izanagi spies learned of the prototype jumpship and launched an operation to steal it.  Success would give the Izanagi Corporation a significant advantage during the Wars."
+
+msgid "SceneSubtitles0.SubTitles<2>"
+msgstr "This scenario recreates the historic battle in which Izanagi forces infiltrated the prototype Liandri jumpship, activated its engines, and made a successful jump to Izanagi space."
+
+msgid "SceneSubtitles0.SubTitles<3>"
+msgstr "The jumpship is receiving power from the construction dock.  It is moored to the dock via four docking arms. "
+
+msgid "SceneSubtitles0.SubTitles<4>"
+msgstr "Destroy the hydraulic valves controlling each arm to place the jumpship under internal power and release it from the dock."
+
+msgid "SceneSubtitles0.SubTitles<5>"
+msgstr "After the four valves are destroyed, enter the jumpship through the docking bay."
+
+msgid "SceneSubtitles0.SubTitles<7>"
+msgstr "Destroy the Thermal Control Regulator to cool the jump engines.  This will allow them to be powered safely."
+
+msgid "SceneSubtitles0.SubTitles<9>"
+msgstr "Use this console to activate the ship's internal navigation systems."
+
+msgid "SceneSubtitles0.SubTitles<11>"
+msgstr "Use the levers to inject the engine coolant and disable the safety lock on both of the jump engines."
+
+msgid "SceneSubtitles0.SubTitles<13>"
+msgstr "The ship's bridge is too heavily defended for a direct attack, so your team will need to access the central computer deep within the ship's core."
+
+msgid "SceneSubtitles0.SubTitles<14>"
+msgstr "Once you have reached the computer, use this console to reroute power from the bridge and enter the new jump coordinates."
+
+msgid "SceneSubtitles0.SubTitles<15>"
+msgstr "Finally, destroy both computer routers.  This will disable all remaining safety protocols, activate the Jumpship, and end the match."
+
+msgid "TriggeredObjective0.ObjectiveName"
+msgstr "Teleporter Room Controls"
+
+msgid "TriggeredObjective0.DestructionMessage"
+msgstr "Teleporters Activated!"
+
+msgid "TriggeredObjective0.ObjectiveDescription"
+msgstr "Activate the ship's internal navigation systems."
+
+msgid "TriggeredObjective0.Objective_Info_Attacker"
+msgstr "Activate the Navigation Computer"
+
+msgid "TriggeredObjective0.Objective_Info_Defender"
+msgstr "Defend the Navigation Computer"
+
+msgid "ZoneInfo0.LocationName"
+msgstr "In Space"
+
+msgid "ZoneInfo1.LocationName"
+msgstr "Landing Bay 1 Hall"
+
+msgid "ZoneInfo10.LocationName"
+msgstr "Jump Engine A Hall"
+
+msgid "ZoneInfo11.LocationName"
+msgstr "Ship Bridge"
+
+msgid "ZoneInfo12.LocationName"
+msgstr "Landing Bay 1 Hall"
+
+msgid "ZoneInfo13.LocationName"
+msgstr "Landing Bay 2 Hall"
+
+msgid "ZoneInfo14.LocationName"
+msgstr "Landing Bay 2 Hall"
+
+msgid "ZoneInfo15.LocationName"
+msgstr "Coolant Control"
+
+msgid "ZoneInfo16.LocationName"
+msgstr "Teleporter Room"
+
+msgid "ZoneInfo17.LocationName"
+msgstr "Teleporter Room"
+
+msgid "ZoneInfo18.LocationName"
+msgstr "Jump Engine A Hall"
+
+msgid "ZoneInfo19.LocationName"
+msgstr "Jump Engine B Hall"
+
+msgid "ZoneInfo2.LocationName"
+msgstr "Hangar"
+
+msgid "ZoneInfo20.LocationName"
+msgstr "In Space"
+
+msgid "ZoneInfo22.LocationName"
+msgstr "Jump Engine B Hall"
+
+msgid "ZoneInfo24.LocationName"
+msgstr "Jump Engine A"
+
+msgid "ZoneInfo25.LocationName"
+msgstr "Jump Engine B"
+
+msgid "ZoneInfo27.LocationName"
+msgstr "Hangar"
+
+msgid "ZoneInfo28.LocationName"
+msgstr "Central Computer Hall"
+
+msgid "ZoneInfo29.LocationName"
+msgstr "Central Computer Core"
+
+msgid "ZoneInfo3.LocationName"
+msgstr "Hangar"
+
+msgid "ZoneInfo30.LocationName"
+msgstr "Central Computer Core"
+
+msgid "ZoneInfo31.LocationName"
+msgstr "Central Computer Core"
+
+msgid "ZoneInfo35.LocationName"
+msgstr "Coolant Control"
+
+msgid "ZoneInfo36.LocationName"
+msgstr "Central Computer Core"
+
+msgid "ZoneInfo37.LocationName"
+msgstr "Coolant Control"
+
+msgid "ZoneInfo4.LocationName"
+msgstr "Landing Bay 1"
+
+msgid "ZoneInfo5.LocationName"
+msgstr "Hangar"
+
+msgid "ZoneInfo6.LocationName"
+msgstr "Hangar"
+
+msgid "ZoneInfo7.LocationName"
+msgstr "Hangar"
+
+msgid "ZoneInfo8.LocationName"
+msgstr "Landing Bay 2"
+
+msgid "ZoneInfo9.LocationName"
+msgstr "Hangar"

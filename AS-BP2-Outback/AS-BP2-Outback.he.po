@@ -1,0 +1,354 @@
+msgid ""
+msgstr ""
+"Language: he\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain\n"
+"Content-Transfer-Encoding: 8bit; charset=UTF-8\n"
+
+msgid "ASOBJ_EnergyCore_Delivery0.ObjectiveName"
+msgstr "תושכ תפסוה"
+
+msgid "ASOBJ_EnergyCore_Delivery0.DestructionMessage"
+msgstr "%2.3 לע דמוע תושכה סלפמ"
+
+msgid "ASOBJ_EnergyCore_Delivery0.ObjectiveDescription"
+msgstr "תושכה תפסוה"
+
+msgid "ASOBJ_EnergyCore_Delivery0.Objective_Info_Attacker"
+msgstr "הפסוהה לודומ לא תושכה לכמ תא סנכה"
+
+msgid "ASOBJ_EnergyCore_Delivery0.Objective_Info_Defender"
+msgstr "תושכה לכמ תסנכה תא ענמ"
+
+msgid "ASOBJ_EnergyCore_Spawn0.PlayerDroppedMessage"
+msgstr "!תושכה לכמ תא ליפה "
+
+msgid "ASOBJ_EnergyCore_Spawn0.DroppedMessage"
+msgstr "!לפוה תושכה לכמ"
+
+msgid "ASOBJ_EnergyCore_Spawn0.EnergyCorePickedUp"
+msgstr "!ףסאנ תושכה לכמ"
+
+msgid "ASOBJ_EnergyCore_Spawn0.PlayerPickedUpEnergyCore"
+msgstr "!תושכה לכמ תא ףסא "
+
+msgid "ASOBJ_EnergyCore_Spawn0.PlayerCoreReset"
+msgstr "!ספוא תושכה לכמ"
+
+msgid "ASOBJ_EnergyCore_Spawn0.ObjectiveName"
+msgstr "תושכה לכמ"
+
+msgid "ASOBJ_EnergyCore_Spawn0.DestructionMessage"
+msgstr "רתוא תושכה לכמ"
+
+msgid "ASOBJ_EnergyCore_Spawn0.ObjectiveDescription"
+msgstr "תושכה לכמ"
+
+msgid "ASOBJ_EnergyCore_Spawn0.Objective_Info_Attacker"
+msgstr ".רסחה תושכה לכמ תא אבהו אצמ"
+
+msgid "ASOBJ_EnergyCore_Spawn0.Objective_Info_Defender"
+msgstr ".תושכה לכמ לע ןגה"
+
+msgid "Action_DISPLAYMESSAGE0.Message"
+msgstr "םיחותפ הלשבמה ירעש"
+
+msgid "Action_DISPLAYMESSAGE3.Message"
+msgstr "!...הצרפנ הלשבמה"
+
+msgid "Action_DISPLAYMESSAGE4.Message"
+msgstr "בצייתמו %8.9 לע דמוע תושכה סלפמ"
+
+msgid "Action_DISPLAYMESSAGE5.Message"
+msgstr "...ןוחצינה תא גוגחל ידכ באפה לא רוזח"
+
+msgid "Action_DISPLAYMESSAGE7.Message"
+msgstr "המבה לע היח העפוהב Bush Boys-ה תא סופתו"
+
+msgid "DestroyableObjective_SM0.ObjectiveName"
+msgstr "Zero Beer לש קווישה ןייפמק"
+
+msgid "DestroyableObjective_SM0.DestructionMessage"
+msgstr "!דמשוה םוסרפה טלש"
+
+msgid "DestroyableObjective_SM0.ObjectiveDescription"
+msgstr "Zero Beer לש םוסרפה טלש"
+
+msgid "DestroyableObjective_SM0.Objective_Info_Attacker"
+msgstr ".Zero Beer לש קווישה ןייפמק תא רוצע"
+
+msgid "DestroyableObjective_SM0.Objective_Info_Defender"
+msgstr ".Zero Beer לש םוסרפה יטלש לע ןגה"
+
+msgid "DestroyableObjective_SM1.ObjectiveName"
+msgstr "Zero Beer לש קווישה ןייפמק"
+
+msgid "DestroyableObjective_SM1.DestructionMessage"
+msgstr "!דמשוה םוסרפה טלש"
+
+msgid "DestroyableObjective_SM1.ObjectiveDescription"
+msgstr "Zero Beer לש םוסרפה טלש"
+
+msgid "DestroyableObjective_SM1.Objective_Info_Attacker"
+msgstr "!Zero Beer לש קווישה ןייפמק תא רוצע"
+
+msgid "DestroyableObjective_SM1.Objective_Info_Defender"
+msgstr ".Zero Beer לש םוסרפה יטלש לע ןגה"
+
+msgid "DestroyableObjective_SM10.ObjectiveName"
+msgstr "הלשבמה ירעש ילוענמ"
+
+msgid "DestroyableObjective_SM10.ObjectiveDescription"
+msgstr ".הלשבמה ירעש לעש םילוענמה תא דמשה"
+
+msgid "DestroyableObjective_SM10.Objective_Info_Attacker"
+msgstr ".הלשבמה ירעש ילוענמ תא דמשה"
+
+msgid "DestroyableObjective_SM10.Objective_Info_Defender"
+msgstr ".הלשבמה ירעש לע ןגה"
+
+msgid "DestroyableObjective_SM11.ObjectiveName"
+msgstr "הלשבמה ירעש ילוענמ"
+
+msgid "DestroyableObjective_SM11.Objective_Info_Attacker"
+msgstr "הלשבמה ירעש ילוענמ תא דמשה"
+
+msgid "DestroyableObjective_SM11.Objective_Info_Defender"
+msgstr "הלשבמה ירעש לע ןגה"
+
+msgid "DestroyableObjective_SM2.ObjectiveName"
+msgstr "Zero Beer לש קווישה ןייפמק"
+
+msgid "DestroyableObjective_SM2.DestructionMessage"
+msgstr "!דמשוה םוסרפה טלש"
+
+msgid "DestroyableObjective_SM2.ObjectiveDescription"
+msgstr "Zero Beer לש םוסרפה טלש"
+
+msgid "DestroyableObjective_SM2.Objective_Info_Attacker"
+msgstr "!Zero Beer לש קווישה ןייפמק תא רוצע"
+
+msgid "DestroyableObjective_SM2.Objective_Info_Defender"
+msgstr ".Zero Beer לש םוסרפה יטלש לע ןגה"
+
+msgid "DestroyableObjective_SM4.ObjectiveName"
+msgstr "Zero Beer לש קווישה ןייפמק"
+
+msgid "DestroyableObjective_SM4.DestructionMessage"
+msgstr "!דמשוה םוסרפה טלש"
+
+msgid "DestroyableObjective_SM4.ObjectiveDescription"
+msgstr "Zero Beer לש םוסרפה טלש"
+
+msgid "DestroyableObjective_SM4.Objective_Info_Attacker"
+msgstr "!Zero Beer לש קווישה ןייפמק תא רוצע"
+
+msgid "DestroyableObjective_SM4.Objective_Info_Defender"
+msgstr ".Zero Beer לש םוסרפה יטלש לע ןגה"
+
+msgid "DestroyableObjective_SM6.ObjectiveName"
+msgstr "הלשבמה ירעש ילוענמ"
+
+msgid "DestroyableObjective_SM6.Objective_Info_Attacker"
+msgstr "הלשבמה ירעש ילוענמ תא דמשה"
+
+msgid "DestroyableObjective_SM6.Objective_Info_Defender"
+msgstr "הלשבמה ירעש לע ןגה"
+
+msgid "DestroyableObjective_SM9.ObjectiveName"
+msgstr "Zero Beer לש קווישה ןייפמק"
+
+msgid "DestroyableObjective_SM9.DestructionMessage"
+msgstr "!דמשוה םוסרפה טלש"
+
+msgid "DestroyableObjective_SM9.ObjectiveDescription"
+msgstr "Zero Beer לש םוסרפה טלש"
+
+msgid "DestroyableObjective_SM9.Objective_Info_Attacker"
+msgstr "!Zero Beer לש קווישה ןייפמק תא רוצע"
+
+msgid "DestroyableObjective_SM9.Objective_Info_Defender"
+msgstr ".Zero Beer לש םוסרפה יטלש לע ןגה"
+
+msgid "Energybeer.ObjectiveName"
+msgstr "הריבה לכמ"
+
+msgid "HoldObjective1.ObjectiveName"
+msgstr "באפה לש ישארה םותסשה"
+
+msgid "HoldObjective1.DestructionMessage"
+msgstr "Drainage valve opened!"
+
+msgid "HoldObjective1.ObjectiveDescription"
+msgstr "Main Pub Valve"
+
+msgid "HoldObjective1.Objective_Info_Attacker"
+msgstr "Open the Pub's Zero Beer drainage valve."
+
+msgid "HoldObjective1.Objective_Info_Defender"
+msgstr "Protect the Pub's Zero Beer drainage valve."
+
+msgid "HoldObjective2.ObjectiveName"
+msgstr "Billabong-ה ימ םותסש"
+
+msgid "HoldObjective2.DestructionMessage"
+msgstr "Billabong water sucessfully pumped!"
+
+msgid "HoldObjective2.ObjectiveDescription"
+msgstr "Brewery Valve"
+
+msgid "HoldObjective2.Objective_Info_Attacker"
+msgstr "Pump the fresh water to the brewery system."
+
+msgid "HoldObjective2.Objective_Info_Defender"
+msgstr "Keep the fresh water out of the brewery."
+
+msgid "HoldObjective3.ObjectiveName"
+msgstr "יפוסה םותסשה"
+
+msgid "HoldObjective3.DestructionMessage"
+msgstr "New beer has been distilled"
+
+msgid "HoldObjective3.ObjectiveDescription"
+msgstr "Fermentation Tanks"
+
+msgid "HoldObjective3.Objective_Info_Attacker"
+msgstr "Get the new beer into the fermentation tanks."
+
+msgid "HoldObjective3.Objective_Info_Defender"
+msgstr "Keep the new beer out of the fermentation tanks."
+
+msgid "HoldObjective4.ObjectiveName"
+msgstr "Billabong-ה תמירז םותסש"
+
+msgid "HoldObjective4.DestructionMessage"
+msgstr "Billabong water sucessfully added."
+
+msgid "HoldObjective4.ObjectiveDescription"
+msgstr "Brewery Valve"
+
+msgid "HoldObjective4.Objective_Info_Attacker"
+msgstr "Open the Brew Tank water valve."
+
+msgid "HoldObjective4.Objective_Info_Defender"
+msgstr "Keep the Brew Tank Valve closed."
+
+msgid "LevelInfo0.Title"
+msgstr "קבטואאה"
+
+msgid "LevelSummary.Title"
+msgstr "קבטואאה"
+
+msgid "LevelSummary.Description"
+msgstr "!זוא לכ לע טלתשי הזש ינפל ...ןיינעה תא רדסתו וישכע םשל עס .Bondi לש רגיס ריכזמ ולש םעטהו ,לוהוכלא ןיא הזה הקשמל .הבולע Zero Beer-ב ותוא ופילחהו ךילע בוהאה הקשמה תא וכפש םה .קבטואאב רתויב הבוטה הלשבמה לע הטלתשה םיינוריע תרובח"
+
+msgid "MyBurned.DeathString"
+msgstr "%o got to close to the flamage."
+
+msgid "MyBurned.FemaleSuicide"
+msgstr "%o played with fire, and lost"
+
+msgid "MyBurned.MaleSuicide"
+msgstr "%o played with fire, and lost"
+
+msgid "MyDrowned.DeathString"
+msgstr "%o went looking for the swagman"
+
+msgid "MyDrowned.FemaleSuicide"
+msgstr "%o went looking for the swagman"
+
+msgid "MyDrowned.MaleSuicide"
+msgstr "%o went looking for the swagman"
+
+msgid "PhysicsVolume0.LocationName"
+msgstr "םיקובקבה יעוסמ"
+
+msgid "SceneSubtitles1.SubTitles<0>"
+msgstr "...ילרטסואה קבטואאב קומע םש יא"
+
+msgid "SceneSubtitles1.SubTitles<2>"
+msgstr ".תלשבתמ הרצ"
+
+msgid "SceneSubtitles1.SubTitles<4>"
+msgstr ".הנשיה Zero Beer-מה רטפיהלו באפה לש זוקינה םותסש תא חותפל ךרטצת ךלש הצובקה ,תישאר"
+
+msgid "SceneSubtitles1.SubTitles<6>"
+msgstr ".םהלש קווישה ןייפמקב לבחל ידכ Zero Beer לש םוסרפה יטלש תא ודימשה ןכמ רחאל"
+
+msgid "SceneSubtitles1.SubTitles<8>"
+msgstr ".הלשבמה לא םיירטה םימה תמירז תא ריזחהלו םגאה תובאשמ תא ליעפהל וכרטצת ,השדח הריב ןיכהל ידכ"
+
+msgid "SceneSubtitles1.SubTitles<10>"
+msgstr ".הלשבמה לש םיישארה םירעשה לע רעתסהל תבייח ךלש הצובקה ,םימרוז םימהש עגרב"
+
+msgid "SceneSubtitles1.SubTitles<12>"
+msgstr ".לושיבה ילכמ לא םיירטה םימה תא םירזהל ידכ הקיניה םותסש תא וחתפ ,םינפב ויהתש רחאל"
+
+msgid "SceneSubtitles1.SubTitles<14>"
+msgstr ".לושיבה רוזחמל ותוא ופיסוהו רסחה תושכה לכמ תא ואצמ"
+
+msgid "SceneSubtitles1.SubTitles<16>"
+msgstr ".לושיבה ידוד לש השיחבה ילברעמ תא ליחתהלו ישארה גתמה תא ליעפהל ךרטצי והשימ ,הסנכוה תושכהש רחאל"
+
+msgid "SceneSubtitles1.SubTitles<18>"
+msgstr ".היירט הריבב הססתהה ילכמ תא אלמל ידכ ישארה םותסשה תא וחתפ ,ףוסבלו"
+
+msgid "Trigger_ASMessageTrigger0.Message"
+msgstr "Billboards have been destroyed, proceed to the billabong"
+
+msgid "TriggeredObjective2.ObjectiveName"
+msgstr "השיחבה ילברעמ גתמ"
+
+msgid "TriggeredObjective2.DestructionMessage"
+msgstr ".ולעפוה השיחבה ילברעמ"
+
+msgid "TriggeredObjective2.ObjectiveDescription"
+msgstr "לושיבה ילכמ לש ישארה גתמה"
+
+msgid "TriggeredObjective2.Objective_Info_Attacker"
+msgstr ".לושיבה ילכמ תא לעפה"
+
+msgid "TriggeredObjective2.Objective_Info_Defender"
+msgstr "םיתבשומ לושיבה ילכמ תא ראשה"
+
+msgid "Volume0.LocationName"
+msgstr "באפה ךותב"
+
+msgid "WaterVolume0.LocationName"
+msgstr "Billabong-ה ימ"
+
+msgid "WaterVolume1.LocationName"
+msgstr "הסיסתב הריב"
+
+msgid "WaterVolume2.LocationName"
+msgstr "הריבה לכמ"
+
+msgid "WaterVolume3.LocationName"
+msgstr "Billabong-ב םימל תחתמ"
+
+msgid "ZoneInfo0.LocationName"
+msgstr "קבטואאה"
+
+msgid "ZoneInfo1.LocationName"
+msgstr "הלשבמה יחולשמ"
+
+msgid "ZoneInfo2.LocationName"
+msgstr "הלשבמה רוציי"
+
+msgid "ZoneInfo3.LocationName"
+msgstr "באפב הרזחב"
+
+msgid "beercanister.PlayerDroppedMessage"
+msgstr "!תושכה לכמ תא ליפה "
+
+msgid "beercanister.DroppedMessage"
+msgstr "!לפוה תושכה לכמ"
+
+msgid "beercanister.EnergyCorePickedUp"
+msgstr "!ףסאנ תושכה לכמ"
+
+msgid "beercanister.PlayerPickedUpEnergyCore"
+msgstr "!תושכה לכמ תא ףסא "
+
+msgid "beercanister.PlayerCoreReset"
+msgstr "!ספוא תושכה לכמ"

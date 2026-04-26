@@ -1,0 +1,63 @@
+msgid ""
+msgstr ""
+"Language: en\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain\n"
+"Content-Transfer-Encoding: 8bit; charset=UTF-8\n"
+
+msgid "LevelInfo0.Title"
+msgstr "Inferno"
+
+msgid "LevelSummary.Title"
+msgstr "Inferno"
+
+msgid "ZoneInfo0.LocationName"
+msgstr "minigun tower"
+
+msgid "ZoneInfo1.LocationName"
+msgstr "burning in hell"
+
+msgid "ZoneInfo10.LocationName"
+msgstr "shock tower"
+
+msgid "ZoneInfo11.LocationName"
+msgstr "middle tower"
+
+msgid "ZoneInfo12.LocationName"
+msgstr "shock tower"
+
+msgid "ZoneInfo13.LocationName"
+msgstr "shock tower"
+
+msgid "ZoneInfo14.LocationName"
+msgstr "burning in hell"
+
+msgid "ZoneInfo15.LocationName"
+msgstr "burning in hell"
+
+msgid "ZoneInfo16.LocationName"
+msgstr "burning in hell"
+
+msgid "ZoneInfo2.LocationName"
+msgstr "flak tower"
+
+msgid "ZoneInfo3.LocationName"
+msgstr "middle tower"
+
+msgid "ZoneInfo4.LocationName"
+msgstr "minigun tower"
+
+msgid "ZoneInfo5.LocationName"
+msgstr "minigun tower"
+
+msgid "ZoneInfo6.LocationName"
+msgstr "flak tower"
+
+msgid "ZoneInfo7.LocationName"
+msgstr "flak tower"
+
+msgid "ZoneInfo8.LocationName"
+msgstr "middle tower"
+
+msgid "ZoneInfo9.LocationName"
+msgstr "middle tower"

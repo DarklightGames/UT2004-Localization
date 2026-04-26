@@ -1,0 +1,303 @@
+msgid ""
+msgstr ""
+"Language: he\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain\n"
+"Content-Transfer-Encoding: 8bit; charset=UTF-8\n"
+
+msgid "ASCriticalObjectiveVolume1.LocationName"
+msgstr "ןקתמה תסינכ"
+
+msgid "ASCriticalObjectiveVolume4.LocationName"
+msgstr "קשנה תדבעמ לש הרקבה רדח"
+
+msgid "ASOBJ_EnergyCore_Delivery1.ObjectiveName"
+msgstr "טולימה תדוקנ"
+
+msgid "ASOBJ_EnergyCore_Delivery1.DestructionMessage"
+msgstr "!ובנגנ תוינכותה"
+
+msgid "ASOBJ_EnergyCore_Delivery1.ObjectiveDescription"
+msgstr ".תוינכותה םע תוניתממה תוניפסה לא טלמיה"
+
+msgid "ASOBJ_EnergyCore_Delivery1.Objective_Info_Attacker"
+msgstr ".תוינכותה םע טלמיה"
+
+msgid "ASOBJ_EnergyCore_Delivery1.Objective_Info_Defender"
+msgstr ".תוינכותה םע ןגה"
+
+msgid "ASOBJ_EnergyCore_Spawn0.PlayerDroppedMessage"
+msgstr "!תוינכותה תא ליפה "
+
+msgid "ASOBJ_EnergyCore_Spawn0.DroppedMessage"
+msgstr "!ולפוה תוינכותה"
+
+msgid "ASOBJ_EnergyCore_Spawn0.EnergyCorePickedUp"
+msgstr "!ופסאנ תוינכותה"
+
+msgid "ASOBJ_EnergyCore_Spawn0.PlayerPickedUpEnergyCore"
+msgstr "!תוינכותה תא ףסא "
+
+msgid "ASOBJ_EnergyCore_Spawn0.PlayerCoreReset"
+msgstr "!!וספוא תוינכותה"
+
+msgid "ASOBJ_EnergyCore_Spawn0.ObjectiveName"
+msgstr "קשנה ינותנ"
+
+msgid "ASOBJ_EnergyCore_Spawn0.DestructionMessage"
+msgstr "!ובנגנ םינותנה"
+
+msgid "ASOBJ_EnergyCore_Spawn0.ObjectiveDescription"
+msgstr ".תוניפסה לא טלמיהו קשנה תוינכות תא בונג"
+
+msgid "ASOBJ_EnergyCore_Spawn0.Objective_Info_Attacker"
+msgstr ".קשנה תוינכות תא בונג"
+
+msgid "ASOBJ_EnergyCore_Spawn0.Objective_Info_Defender"
+msgstr ".קשנה תוינכות לע ןגה"
+
+msgid "Action_DISPLAYMESSAGE0.Message"
+msgstr "!התבשוה הניפסה"
+
+msgid "Action_DISPLAYMESSAGE2.Message"
+msgstr "!התבשוה הניפסה"
+
+msgid "DestroyableObjective_SM1.ObjectiveName"
+msgstr "ןוילעה רוכה"
+
+msgid "DestroyableObjective_SM1.DestructionMessage"
+msgstr "!דמשוה ןוילעה רוכה"
+
+msgid "DestroyableObjective_SM1.ObjectiveDescription"
+msgstr ".הנוילעה רוכה תביל תא דמשה"
+
+msgid "DestroyableObjective_SM1.Objective_Info_Attacker"
+msgstr ".רוכה תביל תא דמשה"
+
+msgid "DestroyableObjective_SM1.Objective_Info_Defender"
+msgstr ".רוכה תביל לע ןגה"
+
+msgid "DestroyableObjective_SM2.ObjectiveName"
+msgstr "הניפסה עונמ"
+
+msgid "DestroyableObjective_SM2.DestructionMessage"
+msgstr "!דמשוה עונמה"
+
+msgid "DestroyableObjective_SM2.ObjectiveDescription"
+msgstr ".ןהיעונמ תדמשה ידי-לע ברקה תורייס תא תבשה"
+
+msgid "DestroyableObjective_SM2.Objective_Info_Attacker"
+msgstr ".הניפסה יעונמ תא דמשה"
+
+msgid "DestroyableObjective_SM2.Objective_Info_Defender"
+msgstr ".הניפסה יעונמ לע ןגה"
+
+msgid "DestroyableObjective_SM3.ObjectiveName"
+msgstr "ןותחתה רוכה"
+
+msgid "DestroyableObjective_SM3.DestructionMessage"
+msgstr "!דמשוה ןותחתה רוכה"
+
+msgid "DestroyableObjective_SM3.ObjectiveDescription"
+msgstr ".הנותחתה רוכה תביל תא דמשה"
+
+msgid "DestroyableObjective_SM3.Objective_Info_Attacker"
+msgstr ".רוכה תביל תא דמשה"
+
+msgid "DestroyableObjective_SM3.Objective_Info_Defender"
+msgstr ".רוכה תביל לע ןגה"
+
+msgid "DestroyableObjective_SM7.ObjectiveName"
+msgstr "הניפסה עונמ"
+
+msgid "DestroyableObjective_SM7.DestructionMessage"
+msgstr "!דמשוה עונמה"
+
+msgid "DestroyableObjective_SM7.ObjectiveDescription"
+msgstr ".ןהיעונמ תדמשה ידי-לע ברקה תורייס תא תבשה"
+
+msgid "DestroyableObjective_SM7.Objective_Info_Attacker"
+msgstr ".הניפסה יעונמ תא דמשה"
+
+msgid "DestroyableObjective_SM7.Objective_Info_Defender"
+msgstr ".הניפסה יעונמ לע ןגה"
+
+msgid "DestroyableObjective_SM8.ObjectiveName"
+msgstr "הניפסה עונמ"
+
+msgid "DestroyableObjective_SM8.DestructionMessage"
+msgstr "!דמשוה עונמה"
+
+msgid "DestroyableObjective_SM8.ObjectiveDescription"
+msgstr ".ןהיעונמ תדמשה ידי-לע ברקה תורייס תא תבשה"
+
+msgid "DestroyableObjective_SM8.Objective_Info_Attacker"
+msgstr ".הניפסה יעונמ תא דמשה"
+
+msgid "DestroyableObjective_SM8.Objective_Info_Defender"
+msgstr ".הניפסה יעונמ לע ןגה"
+
+msgid "DestroyableObjective_SM9.ObjectiveName"
+msgstr "הניפסה עונמ"
+
+msgid "DestroyableObjective_SM9.DestructionMessage"
+msgstr "!דמשוה עונמה"
+
+msgid "DestroyableObjective_SM9.ObjectiveDescription"
+msgstr ".ןהיעונמ תדמשה ידי-לע ברקה תורייס תא תבשה"
+
+msgid "DestroyableObjective_SM9.Objective_Info_Attacker"
+msgstr ".הניפסה יעונמ תא דמשה"
+
+msgid "DestroyableObjective_SM9.Objective_Info_Defender"
+msgstr ".הניפסה יעונמ לע ןגה"
+
+msgid "HoldObjective1.ObjectiveName"
+msgstr "רקנובה תותלד"
+
+msgid "HoldObjective1.DestructionMessage"
+msgstr "!וצצופ רקנובה תותלד"
+
+msgid "HoldObjective1.ObjectiveDescription"
+msgstr ".תוישארה תותלדה תא ץצופל ידכ ץפנ ירמוח חנה"
+
+msgid "HoldObjective1.Objective_Info_Attacker"
+msgstr ".תוישארה תותלדה תא ץצופ"
+
+msgid "HoldObjective1.Objective_Info_Defender"
+msgstr ".תוישארה תותלדה לע ןגה"
+
+msgid "HoldObjective2.ObjectiveName"
+msgstr "םיישארה םירעשה"
+
+msgid "HoldObjective2.DestructionMessage"
+msgstr "Main Gates Opening!"
+
+msgid "HoldObjective2.ObjectiveDescription"
+msgstr "Use the switch to open the Security Gate."
+
+msgid "HoldObjective2.Objective_Info_Attacker"
+msgstr ".החטבאה רעש תא חתפ"
+
+msgid "HoldObjective2.Objective_Info_Defender"
+msgstr ".החטבאה רעש לע ןגה"
+
+msgid "InfoPod0.POD_Message"
+msgstr "Cruiser 2 Left Wing"
+
+msgid "InfoPod1.POD_Message"
+msgstr "Cruiser 2 Upper"
+
+msgid "InfoPod2.POD_Message"
+msgstr "Cruiser 2 Right Wing"
+
+msgid "InfoPod3.POD_Message"
+msgstr "Cruiser 1 Left Wing"
+
+msgid "InfoPod4.POD_Message"
+msgstr "Cruiser 1 Upper"
+
+msgid "InfoPod5.POD_Message"
+msgstr "Cruiser 1 Right Wing"
+
+msgid "LevelInfo0.Title"
+msgstr "Acatana-ל השילפה"
+
+msgid "LevelSummary.Title"
+msgstr "Acatana-ל השילפה"
+
+msgid "LevelSummary.Description"
+msgstr ".ןקתמה לא םידיאורטסאה הדש ךרד רודחל ברקה תאו Acatana לש רקחמה ןקתמ לע Skaarj-ה תפקתמ תא רזחשמ הז שיחרת .םמצעל התוא תחקל וטילחה םה ,םש תרתסומה ךרע-תרקי היגולונכט לע תועומש ועמש Skaarj-ה ידדוששכ .םינש ךשמב בכוכה לא ברקתה אל שיא ,Acatana לש רקחמה ןקתמ תא תובבוסש תומדקתמה הנגהה תוכרעמו ןכוסמה םידיאורטסאה הדש לשב"
+
+msgid "MultiSkyZoneInfo0.LocationName"
+msgstr "סיסבה תסינכ"
+
+msgid "MultiSkyZoneInfo1.LocationName"
+msgstr "ללח"
+
+msgid "MultiSkyZoneInfo18.LocationName"
+msgstr "ללח"
+
+msgid "MultiSkyZoneInfo19.LocationName"
+msgstr "בכוכה ינפ"
+
+msgid "MultiSkyZoneInfo2.LocationName"
+msgstr "2 רגנאה"
+
+msgid "MultiSkyZoneInfo20.LocationName"
+msgstr "קשנה תדבעמ לש העפוהה רדח"
+
+msgid "MultiSkyZoneInfo21.LocationName"
+msgstr "1 רגנאה"
+
+msgid "MultiSkyZoneInfo22.LocationName"
+msgstr "םיניגמה לש העפוהה תדוקנ תאיצי"
+
+msgid "MultiSkyZoneInfo23.LocationName"
+msgstr "םיניגמה לש תימינפה העפוהה תדוקנ"
+
+msgid "MultiSkyZoneInfo24.LocationName"
+msgstr "םיניגמה לש העפוהה תדוקנ תאיצי"
+
+msgid "MultiSkyZoneInfo25.LocationName"
+msgstr "םיניגמה לש העפוהה תדוקנ תאיצי"
+
+msgid "MultiSkyZoneInfo27.LocationName"
+msgstr "רוכה תבילל הסינכ"
+
+msgid "MultiSkyZoneInfo28.LocationName"
+msgstr "רוכה תביל"
+
+msgid "MultiSkyZoneInfo29.LocationName"
+msgstr "סיסבה תסינכ"
+
+msgid "MultiSkyZoneInfo30.LocationName"
+msgstr "קשנה תדבעמ תסינכ"
+
+msgid "MultiSkyZoneInfo31.LocationName"
+msgstr "קשנה תדבעמ לש הרקבה רדח"
+
+msgid "MultiSkyZoneInfo32.LocationName"
+msgstr "קשנה תדבעמ לש הרקבה רדח"
+
+msgid "MultiSkyZoneInfo33.LocationName"
+msgstr "קשנה תדבעמ לש העפוהה רדח"
+
+msgid "PhysicsVolume26.LocationName"
+msgstr "הבלה ךותב"
+
+msgid "SceneSubtitles0.SubTitles<0>"
+msgstr ".Acatana לש םידיאורטסאה תרוגח לע Skaarj-ה תפקתמ תא רזחשמ הז שיחרת"
+
+msgid "SceneSubtitles0.SubTitles<1>"
+msgstr ".NEG-ה לש תידוס תיעדמ הביטחל קר רכומו ,םינימה בור רובע בושייל ןתינ יתלב ,חכשנ בכוכ םינש ךשמב היה Acatana"
+
+msgid "SceneSubtitles0.SubTitles<2>"
+msgstr ".תמדקתמ קשנ תייגולונכט רוקחל תידעלבה הרטמב הנבנש ,ידוס ןקתמ רתסוה םמושה בכוכה תא ףיקהש דיאורטסא לע"
+
+msgid "SceneSubtitles0.SubTitles<3>"
+msgstr ".םינש ךשמב בכוכה לא ברקתה אל רחא עזג םוש ,תומדקתמה תוירטנלפה הנגהה תוכרעמו ינדגובה םידיאורטסאה הדש לשב"
+
+msgid "SceneSubtitles0.SubTitles<4>"
+msgstr ".חקליהל הכחמש ךרע-תרקי היגולונכט לע תועומש ועמש Skaarj-ה ידדושש דע יתימא ןחבמב דמע אל ללכ הזה םוסחמה ,השעמל"
+
+msgid "SceneSubtitles0.SubTitles<5>"
+msgstr ".דיאורטסאה ינפ לע תוחנל Skaarj-ה תוניפסל רשפא ךכו ,ןהיעונמ תדמשה ידי-לע תורייסה תא תבשה .ברקה תורייס תמיסח תא ףוקתלו םידיאורטסאה הדש ךרד טוונל ךילע תישאר"
+
+msgid "SceneSubtitles0.SubTitles<6>"
+msgstr ".החטבאה רעש תא חותפל ידכ הז גתמב שמתשהו ןקתמה תסינכ לא םדקתה ,חטשה ינפ לע תחלצומ התיחנ רחאל"
+
+msgid "SceneSubtitles0.SubTitles<7>"
+msgstr ".ןקתמה לש תוישארה תותלדה תא ץצופל ידכ ץפנ ירמוח חנה ,רעשה תא רובעתש רחאל"
+
+msgid "SceneSubtitles0.SubTitles<8>"
+msgstr ".קשנה תדבעמ תותלד לעש םילוענמה תא ררחשיו יוניפה לוקוטורפ תא ליעפי רבדה .ןקתמה לש תישארה רוכה תביל יקלח ינש תא דמשהו םחתמה לא רודח"
+
+msgid "SceneSubtitles0.SubTitles<9>"
+msgstr ".תיזכרמה בשחמה תנחתמ קשנה תוינכות תא בונגו קשנה תדבעמ לא סנכיה ןכמ רחאל"
+
+msgid "SceneSubtitles0.SubTitles<10>"
+msgstr ".םכתחירב תא ברק יסוטמ תיילוח הסכת םש ,תישארה הסינכה לא הרזחב תוינכותה תא ליבוהל תבייח ךלש הצובקה ,ףוסבלו"
+
+msgid "Volume0.LocationName"
+msgstr "קשנה תדבעמ לא השיגה תרהנמ"

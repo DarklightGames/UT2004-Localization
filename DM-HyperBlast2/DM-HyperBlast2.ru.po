@@ -1,0 +1,57 @@
+msgid ""
+msgstr ""
+"Language: ru\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain\n"
+"Content-Transfer-Encoding: 8bit; charset=UTF-8\n"
+
+msgid "LevelInfo0.Title"
+msgstr "HyperBlast2"
+
+msgid "LevelSummary.Title"
+msgstr "HyperBlast2"
+
+msgid "LevelSummary.Description"
+msgstr "Благодаря технологии магнитного антивакуумного резонанса бойцы могут сражаться снаружи корабля-арены Кзана 'HyperBlast' в течение долгого времени. Но будьте предельно осторожны: одна ошибка - и вы отправитесь в свободный полет в открытом космосе"
+
+msgid "ZoneInfo0.LocationName"
+msgstr "Нижняя камера"
+
+msgid "ZoneInfo1.LocationName"
+msgstr "Трап (левый борт)"
+
+msgid "ZoneInfo10.LocationName"
+msgstr "Верхний атриум"
+
+msgid "ZoneInfo11.LocationName"
+msgstr "Внутреннее помещение (левый борт)"
+
+msgid "ZoneInfo12.LocationName"
+msgstr "Снаружи"
+
+msgid "ZoneInfo13.LocationName"
+msgstr "Лунный коридор (правый борт)"
+
+msgid "ZoneInfo14.LocationName"
+msgstr "Кормовой отсек"
+
+msgid "ZoneInfo2.LocationName"
+msgstr "Трап (правый борт)"
+
+msgid "ZoneInfo4.LocationName"
+msgstr "Верхняя камера"
+
+msgid "ZoneInfo5.LocationName"
+msgstr "Нижний атриум"
+
+msgid "ZoneInfo6.LocationName"
+msgstr "Внутреннее помещение (правый борт)"
+
+msgid "ZoneInfo7.LocationName"
+msgstr "Лунный коридор (левый борт)"
+
+msgid "ZoneInfo8.LocationName"
+msgstr "Правое крыло"
+
+msgid "ZoneInfo9.LocationName"
+msgstr "Левое крыло"

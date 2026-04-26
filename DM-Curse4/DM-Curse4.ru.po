@@ -1,0 +1,102 @@
+msgid ""
+msgstr ""
+"Language: ru\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain\n"
+"Content-Transfer-Encoding: 8bit; charset=UTF-8\n"
+
+msgid "LevelInfo0.Title"
+msgstr "Curse4"
+
+msgid "LevelSummary.Title"
+msgstr "Curse4"
+
+msgid "LevelSummary.Description"
+msgstr "Чувствуешь, как стены смыкаются вокруг тебя? Накатывает клаустрофобия? Когда осколки начинают летать повсюду, а воздух заполняется шоковыми комбо, и ты оказываешься загнан в угол неумолимым преследователем - тогда ты и поймёшь истинное значение слова 'проклятый'."
+
+msgid "ZoneInfo0.LocationName"
+msgstr "Точка появления Двойного урона"
+
+msgid "ZoneInfo1.LocationName"
+msgstr "Подвальный коридор"
+
+msgid "ZoneInfo10.LocationName"
+msgstr "Верхний атриум"
+
+msgid "ZoneInfo11.LocationName"
+msgstr "Помещение с Осколочной пушкой"
+
+msgid "ZoneInfo13.LocationName"
+msgstr "Верхний атриум"
+
+msgid "ZoneInfo14.LocationName"
+msgstr "Верхний атриум"
+
+msgid "ZoneInfo15.LocationName"
+msgstr "Верхний атриум"
+
+msgid "ZoneInfo16.LocationName"
+msgstr "Комната с Миниганом"
+
+msgid "ZoneInfo17.LocationName"
+msgstr "Комната с Миниганом"
+
+msgid "ZoneInfo18.LocationName"
+msgstr "Верхний атриум"
+
+msgid "ZoneInfo19.LocationName"
+msgstr "Лофт с Ракетной установкой"
+
+msgid "ZoneInfo2.LocationName"
+msgstr "Подвальный коридор"
+
+msgid "ZoneInfo20.LocationName"
+msgstr "Верхний атриум"
+
+msgid "ZoneInfo21.LocationName"
+msgstr "Помещение с Осколочной пушкой"
+
+msgid "ZoneInfo22.LocationName"
+msgstr "Помещение с Осколочной пушкой"
+
+msgid "ZoneInfo23.LocationName"
+msgstr "Точка появления Двойного урона"
+
+msgid "ZoneInfo24.LocationName"
+msgstr "Точка появления Двойного урона"
+
+msgid "ZoneInfo25.LocationName"
+msgstr "Снайперский коридор"
+
+msgid "ZoneInfo26.LocationName"
+msgstr "Снайперский коридор"
+
+msgid "ZoneInfo27.LocationName"
+msgstr "Снайперский коридор"
+
+msgid "ZoneInfo28.LocationName"
+msgstr "Снайперский коридор"
+
+msgid "ZoneInfo29.LocationName"
+msgstr "Точка появления Двойного урона"
+
+msgid "ZoneInfo3.LocationName"
+msgstr "Зона Драконьих голов"
+
+msgid "ZoneInfo4.LocationName"
+msgstr "Снайперский коридор"
+
+msgid "ZoneInfo5.LocationName"
+msgstr "Боковой коридор"
+
+msgid "ZoneInfo6.LocationName"
+msgstr "Снайперский коридор"
+
+msgid "ZoneInfo7.LocationName"
+msgstr "Помещение с Осколочной пушкой"
+
+msgid "ZoneInfo8.LocationName"
+msgstr "Снайперский коридор"
+
+msgid "ZoneInfo9.LocationName"
+msgstr "Центральный зал"

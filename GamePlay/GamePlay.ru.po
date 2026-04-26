@@ -1,0 +1,531 @@
+msgid ""
+msgstr ""
+"Language: ru\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain\n"
+"Content-Transfer-Encoding: 8bit; charset=UTF-8\n"
+
+msgid "ACTION_DamageActor.ActionString"
+msgstr "Нанести урон объекту"
+
+msgid "ACTION_DestroyActor.ActionString"
+msgstr "Уничтожить объект"
+
+msgid "ACTION_FinishRotation.ActionString"
+msgstr "Завершить вращение"
+
+msgid "ACTION_FireWeapon.ActionString"
+msgstr "открыть огонь"
+
+msgid "ACTION_FireWeaponAt.ActionString"
+msgstr "открыть огонь по"
+
+msgid "ACTION_Freeze.ActionString"
+msgstr "Замирание"
+
+msgid "ACTION_HealActor.ActionString"
+msgstr "Вылечить объект"
+
+msgid "ACTION_Jump.ActionString"
+msgstr "Прыжок"
+
+msgid "ACTION_LocalizedMessage.ActionString"
+msgstr "Локализованное сообщение"
+
+msgid "ACTION_PlayLIPSinc.ActionString"
+msgstr "Воспроизвести синхронизацию губ (LIPSinc)"
+
+msgid "ACTION_SetPhysics.ActionString"
+msgstr "изменить физику на "
+
+msgid "ACTION_ShootTarget.ActionString"
+msgstr "стрельба по цели"
+
+msgid "ACTION_SpawnActor.ActionString"
+msgstr "Разместить объекта"
+
+msgid "ACTION_SubTitles.ActionString"
+msgstr "Субтитры"
+
+msgid "ACTION_ThrowWeapon.ActionString"
+msgstr "выбросить оружие"
+
+msgid "ACTION_WaitForLIPSincAnimEnd.ActionString"
+msgstr "Ожидать LIPSincAnimEnd"
+
+msgid "ActionMessage_BR.Messages[0]"
+msgstr "Бомбовый забег"
+
+msgid "ActionMessage_BR.Messages[1]"
+msgstr "Сфера в центре"
+
+msgid "ActionMessage_BR.Messages[2]"
+msgstr "Коснитесь сферы для подбора"
+
+msgid "ActionMessage_BR.Messages[3]"
+msgstr "Игрок со сферой не может атаковать"
+
+msgid "ActionMessage_BR.Messages[4]"
+msgstr "Основной режим стрельбы выстреливает сферу"
+
+msgid "ActionMessage_BR.Messages[5]"
+msgstr "Альтернативный режим стрельбы прицеливается в союзников"
+
+msgid "ActionMessage_BR.Messages[6]"
+msgstr "Передавайте пас игрокам из вашей команды"
+
+msgid "ActionMessage_BR.Messages[7]"
+msgstr "У каждой команды есть цель на раунд"
+
+msgid "ActionMessage_BR.Messages[8]"
+msgstr "Бросок сферы в ворота = 3 очка"
+
+msgid "ActionMessage_BR.Messages[9]"
+msgstr "Пронос сферы в ворота = 7 очков"
+
+msgid "ActionMessage_BR.Messages[10]"
+msgstr "Удачи!"
+
+msgid "ActionMessage_CTF.Messages[0]"
+msgstr "Захват флага"
+
+msgid "ActionMessage_CTF.Messages[1]"
+msgstr "Две базы: Красная и Синяя"
+
+msgid "ActionMessage_CTF.Messages[2]"
+msgstr "Коснитесь вражеского флага, чтобы взять его"
+
+msgid "ActionMessage_CTF.Messages[3]"
+msgstr "Принесите вражеский флаг на вашу базу"
+
+msgid "ActionMessage_CTF.Messages[4]"
+msgstr "Коснитесь флага, чтобы заработать очко"
+
+msgid "ActionMessage_CTF.Messages[5]"
+msgstr "Вы уроните флаг, если переместитесь с Транслокатором."
+
+msgid "ActionMessage_CTF.Messages[6]"
+msgstr "Лимит по умолчанию: 3 очка"
+
+msgid "ActionMessage_CTF.Messages[7]"
+msgstr "Удачи!"
+
+msgid "ActionMessage_DM.Messages[0]"
+msgstr "Бой насмерть"
+
+msgid "ActionMessage_DM.Messages[1]"
+msgstr "Нажмите клавишу стрельбы для возрождения"
+
+msgid "ActionMessage_DM.Messages[2]"
+msgstr "У каждого оружия два режима стрельбы"
+
+msgid "ActionMessage_DM.Messages[3]"
+msgstr "Основной и альтернативный"
+
+msgid "ActionMessage_DM.Messages[4]"
+msgstr "Штурмовая винтовка"
+
+msgid "ActionMessage_DM.Messages[5]"
+msgstr "Стреляет пулями и гранатами"
+
+msgid "ActionMessage_DM.Messages[6]"
+msgstr "Щитовая пушка"
+
+msgid "ActionMessage_DM.Messages[7]"
+msgstr "Ближний бой"
+
+msgid "ActionMessage_DM.Messages[8]"
+msgstr "Щит"
+
+msgid "ActionMessage_DM.Messages[9]"
+msgstr "Исследуйте карту для поиска новых видов оружия"
+
+msgid "ActionMessage_DM.Messages[10]"
+msgstr "Осколочная пушка"
+
+msgid "ActionMessage_DM.Messages[11]"
+msgstr "Биовинтовка"
+
+msgid "ActionMessage_DM.Messages[12]"
+msgstr "Миниган"
+
+msgid "ActionMessage_DM.Messages[13]"
+msgstr "Передвижение"
+
+msgid "ActionMessage_DM.Messages[14]"
+msgstr "WASD = клавиши передвижения по умолчанию"
+
+msgid "ActionMessage_DM.Messages[15]"
+msgstr "Двойное нажатие на клавишу позволяет уклониться"
+
+msgid "ActionMessage_DM.Messages[16]"
+msgstr "Прыжок"
+
+msgid "ActionMessage_DM.Messages[17]"
+msgstr "Двойной прыжок"
+
+msgid "ActionMessage_DM.Messages[18]"
+msgstr "Усиления"
+
+msgid "ActionMessage_DM.Messages[19]"
+msgstr "Флаконы здоровья"
+
+msgid "ActionMessage_DM.Messages[20]"
+msgstr "Аптечка"
+
+msgid "ActionMessage_DM.Messages[21]"
+msgstr "Большой бочонок здоровья"
+
+msgid "ActionMessage_DM.Messages[22]"
+msgstr "Броня"
+
+msgid "ActionMessage_DM.Messages[23]"
+msgstr "Щит"
+
+msgid "ActionMessage_DM.Messages[24]"
+msgstr "Суперщит"
+
+msgid "ActionMessage_DM.Messages[25]"
+msgstr "Адреналин"
+
+msgid "ActionMessage_DM.Messages[26]"
+msgstr "Адреналин может использоваться для комбо"
+
+msgid "ActionMessage_DM.Messages[27]"
+msgstr "Множитель урона"
+
+msgid "ActionMessage_DM.Messages[28]"
+msgstr "Достигните лимита очков первым!"
+
+msgid "ActionMessage_DM.Messages[29]"
+msgstr "Самоубийства считаются не в вашу пользу"
+
+msgid "ActionMessage_DM.Messages[30]"
+msgstr "Удачи!"
+
+msgid "ActionMessage_DOM.Messages[0]"
+msgstr "Двойное доминирование"
+
+msgid "ActionMessage_DOM.Messages[1]"
+msgstr "Контрольные точки: A и B"
+
+msgid "ActionMessage_DOM.Messages[2]"
+msgstr "Удерживайте точки 10 секунд"
+
+msgid "ActionMessage_DOM.Messages[3]"
+msgstr "Коснитесь точки для захвата"
+
+msgid "ActionMessage_DOM.Messages[4]"
+msgstr "Удачи!"
+
+msgid "ActionMessage_SubTitle.Delays[0]"
+msgstr "4.000000"
+
+msgid "ActionMessage_SubTitle.Delays[1]"
+msgstr "4.000000"
+
+msgid "ActionMessage_SubTitle.Delays[2]"
+msgstr "8.000000"
+
+msgid "ActionMessage_SubTitle.Delays[3]"
+msgstr "8.000000"
+
+msgid "ActionMessage_SubTitle.Delays[4]"
+msgstr "8.000000"
+
+msgid "ActionMessage_SubTitle.Delays[5]"
+msgstr "8.000000"
+
+msgid "ActionMessage_SubTitle.Delays[6]"
+msgstr "8.000000"
+
+msgid "ActionMessage_SubTitle.Delays[7]"
+msgstr "8.000000"
+
+msgid "ActionMessage_SubTitle.Delays[8]"
+msgstr "8.000000"
+
+msgid "ActionMessage_SubTitle.Delays[9]"
+msgstr "8.000000"
+
+msgid "ActionMessage_SubTitle.Delays[10]"
+msgstr "8.000000"
+
+msgid "ActionMessage_SubTitle.Delays[11]"
+msgstr "8.000000"
+
+msgid "ActionMessage_SubTitle.Delays[12]"
+msgstr "8.000000"
+
+msgid "ActionMessage_SubTitle.Delays[13]"
+msgstr "8.000000"
+
+msgid "ActionMessage_SubTitle.Delays[14]"
+msgstr "8.000000"
+
+msgid "ActionMessage_SubTitle.Delays[15]"
+msgstr "8.000000"
+
+msgid "ActionMessage_SubTitle.Delays[16]"
+msgstr "8.000000"
+
+msgid "ActionMessage_SubTitle.Delays[17]"
+msgstr "8.000000"
+
+msgid "ActionMessage_SubTitle.Delays[18]"
+msgstr "8.000000"
+
+msgid "ActionMessage_SubTitle.Delays[19]"
+msgstr "8.000000"
+
+msgid "ActionMessage_SubTitle.Delays[20]"
+msgstr "8.000000"
+
+msgid "ActionMessage_SubTitle.Delays[21]"
+msgstr "8.000000"
+
+msgid "ActionMessage_SubTitle.Delays[22]"
+msgstr "0.000000"
+
+msgid "ActionMessage_SubTitle.Delays[23]"
+msgstr "0.000000"
+
+msgid "ActionMessage_SubTitle.Delays[24]"
+msgstr "0.000000"
+
+msgid "ActionMessage_SubTitle.Delays[25]"
+msgstr "0.000000"
+
+msgid "ActionMessage_SubTitle.Delays[26]"
+msgstr "0.000000"
+
+msgid "ActionMessage_SubTitle.Delays[27]"
+msgstr "0.000000"
+
+msgid "ActionMessage_SubTitle.Delays[28]"
+msgstr "0.000000"
+
+msgid "ActionMessage_SubTitle.Delays[29]"
+msgstr "0.000000"
+
+msgid "ActionMessage_SubTitle.Delays[30]"
+msgstr "0.000000"
+
+msgid "ActionMessage_SubTitle.Delays[31]"
+msgstr "0.000000"
+
+msgid "ActionMessage_SubTitle.Messages[0]"
+msgstr "Как я выгляжу?"
+
+msgid "ActionMessage_SubTitle.Messages[1]"
+msgstr "Не так хорошо как я, пупсик..."
+
+msgid "ActionMessage_SubTitle.Messages[2]"
+msgstr "Что ж, фанаты, мы снова здесь, на очередном выпуске самого кровавого спорта в Галактике. Турнира, где победители становятся богами, а проигравшие платят высшую цену!"
+
+msgid "ActionMessage_SubTitle.Messages[3]"
+msgstr "А вот и они! Бывшие соперники, но ныне одна из самых грозных команд на арене."
+
+msgid "ActionMessage_SubTitle.Messages[4]"
+msgstr "Точно! Опыт - штука незаменимая, и каждый из этой тройки принёс с собой его целый багаж."
+
+msgid "ActionMessage_SubTitle.Messages[5]"
+msgstr "Только посмотрите на Малкольма! Вот уж кто действительно умеет сохранять хладнокровие в пылу перестрелки."
+
+msgid "ActionMessage_SubTitle.Messages[6]"
+msgstr "А вот и Брок. Он так же опасен для дам ВНЕ ринга, как и для своих врагов ВНУТРИ него!"
+
+msgid "ActionMessage_SubTitle.Messages[7]"
+msgstr "Обожаю наблюдать за Лорен. Она такой маленький....ураган энергии."
+
+msgid "ActionMessage_SubTitle.Messages[8]"
+msgstr "Ну-ну.....именно поэтому и ты и наблюдаешь за Лорен."
+
+msgid "ActionMessage_SubTitle.Messages[9]"
+msgstr "На этот раз он МОЙ!"
+
+msgid "ActionMessage_SubTitle.Messages[10]"
+msgstr "АААААААААРРРРРР"
+
+msgid "ActionMessage_SubTitle.Messages[11]"
+msgstr "Ты чумовой, Гордж! Ты ваще блин! Да, детка, давай. Ты ваще отвал башки, чел!"
+
+msgid "ActionMessage_SubTitle.Messages[12]"
+msgstr "МАААААЛЛЛЛКООООООЛЬМММ!"
+
+msgid "ActionMessage_SubTitle.Messages[13]"
+msgstr "Уф, обалдеть, ты видел это?"
+
+msgid "ActionMessage_SubTitle.Messages[14]"
+msgstr "Говорю тебе, Джим, Горджу плевать на своих фанатов. Ни капли уважения."
+
+msgid "ActionMessage_SubTitle.Messages[15]"
+msgstr "Полагаю, он всё ещё злится из-за того нового шрама на лице - 'подарочек' от Малкольма c их последней встречи."
+
+msgid "ActionMessage_SubTitle.Messages[16]"
+msgstr "Да, похоже, он жаждет небольшой РАСПЛАТЫ."
+
+msgid "ActionMessage_SubTitle.Messages[17]"
+msgstr "Ага, похоже, сегодня будет жарко."
+
+msgid "ActionMessage_SubTitle.Messages[18]"
+msgstr "Поскольку команда Малкольма удерживает чемпионский титул, право выбора арены на этот матч остаётся за ними."
+
+msgid "ActionMessage_SubTitle.Messages[19]"
+msgstr "Похоже, это будет... Ледяная пустошь Календры!"
+
+msgid "ActionMessage_SubTitle.Messages[20]"
+msgstr "О-о, да! Обожаю эту арену, Малкольм здесь чувствует себя как рыба в воде."
+
+msgid "ActionMessage_SubTitle.Messages[21]"
+msgstr "Сегодняшний матч обещает стать настоящей кровавой баней."
+
+msgid "Action_CHANGELEVEL.ActionString"
+msgstr "Смена уровня"
+
+msgid "Action_CHANGESCRIPT.ActionString"
+msgstr "Смена сценария"
+
+msgid "Action_CHANGETEAM.ActionString"
+msgstr "Смена команды"
+
+msgid "Action_CROUCH.ActionString"
+msgstr "присесть"
+
+msgid "Action_ConsoleCommand.ActionString"
+msgstr "консольная команда"
+
+msgid "Action_DAMAGEINSTIGATOR.ActionString"
+msgstr "Инициатор урона"
+
+msgid "Action_DESTROYPAWN.ActionString"
+msgstr "уничтожить пешку"
+
+msgid "Action_DISPLAYMESSAGE.ActionString"
+msgstr "отобразить сообщение"
+
+msgid "Action_DrawHUDMaterial.ActionString"
+msgstr "отображать текстуру интрефейса (HUD)"
+
+msgid "Action_ENDSECTION.ActionString"
+msgstr "завершить секцию"
+
+msgid "Action_FADEVIEW.ActionString"
+msgstr "затемнение экрана"
+
+msgid "Action_GOTOACTION.ActionString"
+msgstr "перейти к действию"
+
+msgid "Action_IFCONDITION.ActionString"
+msgstr "условие 'Если'"
+
+msgid "Action_KILLINSTIGATOR.ActionString"
+msgstr "Уничтожить инициатора"
+
+msgid "Action_LEAVESEQUENCE.ActionString"
+msgstr "прервать последовательностьь"
+
+msgid "Action_MOVETOPLAYER.ActionString"
+msgstr "Переместиться к игроку"
+
+msgid "Action_MOVETOPOINT.ActionString"
+msgstr "Переместиться к точке"
+
+msgid "Action_PLAYAMBIENTSOUND.ActionString"
+msgstr "проиграть звук окружения"
+
+msgid "Action_PLAYANIM.ActionString"
+msgstr "проиграть анимацию"
+
+msgid "Action_PLAYANNOUNCEMENT.ActionString"
+msgstr "проиграть анонс"
+
+msgid "Action_PLAYLOCALSOUND.ActionString"
+msgstr "проиграть локальный звук"
+
+msgid "Action_PLAYMUSIC.ActionString"
+msgstr "проиграть мелодию"
+
+msgid "Action_PLAYSOUND.ActionString"
+msgstr "проиграть звук"
+
+msgid "Action_RUN.ActionString"
+msgstr "Бег"
+
+msgid "Action_SETALERTNESS.ActionString"
+msgstr "установить тревожность"
+
+msgid "Action_SETVIEWTARGET.ActionString"
+msgstr "установить цель камеры"
+
+msgid "Action_STOPANIMATION.ActionString"
+msgstr "остановить анимацию"
+
+msgid "Action_TRIGGEREVENT.ActionString"
+msgstr "запустить событие"
+
+msgid "Action_TURNTOWARDPLAYER.ActionString"
+msgstr "Повернуться к игроку"
+
+msgid "Action_WAITFORANIMEND.ActionString"
+msgstr "Ожидать завершения анимации"
+
+msgid "Action_WAITFOREVENT.ActionString"
+msgstr "Ожидать внешнее событие"
+
+msgid "Action_WAITFORPLAYER.ActionString"
+msgstr "Ожидать игрока"
+
+msgid "Action_WAITFORTIMER.ActionString"
+msgstr "Ожидать таймер"
+
+msgid "Action_WALK.ActionString"
+msgstr "ходьба"
+
+msgid "Burned.DeathString"
+msgstr "%o был поджарен."
+
+msgid "Corroded.DeathString"
+msgstr "%k растворил %o."
+
+msgid "Corroded.FemaleSuicide"
+msgstr "%o растворилась в слизи."
+
+msgid "Corroded.MaleSuicide"
+msgstr "%o растворился в слизи."
+
+msgid "Counter.CountMessage"
+msgstr "До конца осталось лишь %i..."
+
+msgid "Counter.CompleteMessage"
+msgstr "Завершено!"
+
+msgid "Depressurized.DeathString"
+msgstr "%o был разгерметизирован игроком %k."
+
+msgid "Depressurized.FemaleSuicide"
+msgstr "%o погибла от разгерметизации."
+
+msgid "Depressurized.MaleSuicide"
+msgstr "%o погиб от разгерметизации."
+
+msgid "Drowned.DeathString"
+msgstr "%o забыл, что он не водоплавающее."
+
+msgid "Drowned.FemaleSuicide"
+msgstr "%o забыла, что она не водоплавающее."
+
+msgid "Drowned.MaleSuicide"
+msgstr "%o забыл, что он не водоплавающее."
+
+msgid "MessageTextureClient.HisMessage"
+msgstr "его"
+
+msgid "MessageTextureClient.HerMessage"
+msgstr "её"
+
+msgid "ScriptedAction.ActionString"
+msgstr "неопределённое действие"
+
+msgid "WaterVolume.LocationName"
+msgstr "под водой"

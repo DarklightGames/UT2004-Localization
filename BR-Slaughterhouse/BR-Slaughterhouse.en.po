@@ -1,0 +1,129 @@
+msgid ""
+msgstr ""
+"Language: en\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain\n"
+"Content-Transfer-Encoding: 8bit; charset=UTF-8\n"
+
+msgid "LevelInfo0.Title"
+msgstr "Slaughterhouse"
+
+msgid "LevelInfo0.LevelEnterText"
+msgstr "The Slaughterhouse"
+
+msgid "LevelSummary.Title"
+msgstr "Slaughterhouse"
+
+msgid "LevelSummary.LevelEnterText"
+msgstr "The Slaughterhouse"
+
+msgid "ZoneInfo0.LocationName"
+msgstr "Blue Meat Storage"
+
+msgid "ZoneInfo1.LocationName"
+msgstr "Blue Spawnroom Beta"
+
+msgid "ZoneInfo10.LocationName"
+msgstr "Blue Drain Room"
+
+msgid "ZoneInfo11.LocationName"
+msgstr "Blue Meat Storage Entrance"
+
+msgid "ZoneInfo12.LocationName"
+msgstr "Red Freezer"
+
+msgid "ZoneInfo13.LocationName"
+msgstr "Red Bomb Gate"
+
+msgid "ZoneInfo14.LocationName"
+msgstr "Red Spawnroom Beta"
+
+msgid "ZoneInfo15.LocationName"
+msgstr "Red Back Hallway"
+
+msgid "ZoneInfo16.LocationName"
+msgstr "Red Fountains"
+
+msgid "ZoneInfo17.LocationName"
+msgstr "Blue Spawnroom Alpha"
+
+msgid "ZoneInfo18.LocationName"
+msgstr "Red Chapel"
+
+msgid "ZoneInfo19.LocationName"
+msgstr "Red Drainage"
+
+msgid "ZoneInfo2.LocationName"
+msgstr "Blue Bomb Gate"
+
+msgid "ZoneInfo20.LocationName"
+msgstr "This guy's Chuck.  Ground Chuck in the Blue room"
+
+msgid "ZoneInfo21.LocationName"
+msgstr "Red Spawnroom Alpha"
+
+msgid "ZoneInfo22.LocationName"
+msgstr "Red Saw Hallway"
+
+msgid "ZoneInfo23.LocationName"
+msgstr "Blue Courtyard"
+
+msgid "ZoneInfo24.LocationName"
+msgstr "OOoh, he's dead in the Red"
+
+msgid "ZoneInfo25.LocationName"
+msgstr "Blue Courtyard"
+
+msgid "ZoneInfo26.LocationName"
+msgstr "Blue Main Hall"
+
+msgid "ZoneInfo27.LocationName"
+msgstr "Blue Saw Hallway"
+
+msgid "ZoneInfo28.LocationName"
+msgstr "Blue Meat Storage"
+
+msgid "ZoneInfo29.LocationName"
+msgstr "Red Saw Hallway"
+
+msgid "ZoneInfo3.LocationName"
+msgstr "Blue Saw Hallway"
+
+msgid "ZoneInfo30.LocationName"
+msgstr "Red Main Hall"
+
+msgid "ZoneInfo35.LocationName"
+msgstr "Red Pipe"
+
+msgid "ZoneInfo36.LocationName"
+msgstr "Red Courtyard"
+
+msgid "ZoneInfo37.LocationName"
+msgstr "Blue Pipe"
+
+msgid "ZoneInfo38.LocationName"
+msgstr "Red Freezer Entrance"
+
+msgid "ZoneInfo4.LocationName"
+msgstr "Blue Chapel"
+
+msgid "ZoneInfo5.LocationName"
+msgstr "Blue Fountains"
+
+msgid "ZoneInfo6.LocationName"
+msgstr "Blue Back Hallway"
+
+msgid "ZoneInfo7.LocationName"
+msgstr "Bomb Courtyard"
+
+msgid "ZoneInfo8.LocationName"
+msgstr "Red Courtyard"
+
+msgid "ZoneInfo9.LocationName"
+msgstr "Red Freezer"
+
+msgid "xBombDelivery0.ObjectiveName"
+msgstr "Blue Bombgoal"
+
+msgid "xBombDelivery2.ObjectiveName"
+msgstr "Red Bombgoal"

@@ -1,0 +1,60 @@
+msgid ""
+msgstr ""
+"Language: en\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain\n"
+"Content-Transfer-Encoding: 8bit; charset=UTF-8\n"
+
+msgid "LevelInfo0.Title"
+msgstr "Dria"
+
+msgid "LevelSummary.Title"
+msgstr "Dria"
+
+msgid "LevelSummary.Description"
+msgstr "Set among the crumbling ruins of the last Nali fortress, these icefields were the final stand of the Nali against the Skaarj. Driving their Stone Giants before them, the Skaarj lay siege to the city for three weeks, at last breaking down the perimeter wall and wiping out all within for their effrontery. Now an arena of Onslaught, the vast range of this location will test the teamwork and focus of the very best."
+
+msgid "Volume10.LocationName"
+msgstr "North Bridge Tower"
+
+msgid "Volume11.LocationName"
+msgstr "South Bridge Tower"
+
+msgid "Volume14.LocationName"
+msgstr "North Node (6)"
+
+msgid "Volume15.LocationName"
+msgstr "Northwest Node (5)"
+
+msgid "Volume16.LocationName"
+msgstr "Red Base"
+
+msgid "Volume17.LocationName"
+msgstr "Blue Base"
+
+msgid "Volume2.LocationName"
+msgstr "Midwest Node (8)"
+
+msgid "Volume3.LocationName"
+msgstr "Southeast Node (2)"
+
+msgid "Volume4.LocationName"
+msgstr "Northeast Node (4)"
+
+msgid "Volume5.LocationName"
+msgstr "South Node (1)"
+
+msgid "Volume6.LocationName"
+msgstr "Southwest Node (7)"
+
+msgid "Volume7.LocationName"
+msgstr "Mideast Node (3)"
+
+msgid "Volume8.LocationName"
+msgstr "North Bridge"
+
+msgid "Volume9.LocationName"
+msgstr "South Bridge"
+
+msgid "ZoneInfo0.LocationName"
+msgstr "Outside"

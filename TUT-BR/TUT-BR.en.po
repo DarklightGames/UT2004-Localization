@@ -1,0 +1,126 @@
+msgid ""
+msgstr ""
+"Language: en\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain\n"
+"Content-Transfer-Encoding: 8bit; charset=UTF-8\n"
+
+msgid "LevelInfo0.Title"
+msgstr "Bombing Run Tutorial"
+
+msgid "LevelInfo6.Title"
+msgstr "Temple Of Anubis"
+
+msgid "LevelSummary.Title"
+msgstr "Bombing Run Tutorial"
+
+msgid "ZoneInfo0.LocationName"
+msgstr "Painter sand dune"
+
+msgid "ZoneInfo1.LocationName"
+msgstr "Super shield sand dune"
+
+msgid "ZoneInfo10.LocationName"
+msgstr "Blue respawn room"
+
+msgid "ZoneInfo12.LocationName"
+msgstr "Blue respawn room"
+
+msgid "ZoneInfo13.LocationName"
+msgstr "Blue respawn room"
+
+msgid "ZoneInfo14.LocationName"
+msgstr "Red court yard"
+
+msgid "ZoneInfo15.LocationName"
+msgstr "Red base"
+
+msgid "ZoneInfo16.LocationName"
+msgstr "Red base"
+
+msgid "ZoneInfo17.LocationName"
+msgstr "Red respawn room"
+
+msgid "ZoneInfo18.LocationName"
+msgstr "Blue respawn room"
+
+msgid "ZoneInfo19.LocationName"
+msgstr "Red respawn room"
+
+msgid "ZoneInfo2.LocationName"
+msgstr "Flakk cannon room"
+
+msgid "ZoneInfo20.LocationName"
+msgstr "Red respawn room"
+
+msgid "ZoneInfo21.LocationName"
+msgstr "Red respawn room"
+
+msgid "ZoneInfo22.LocationName"
+msgstr "Red respawn room"
+
+msgid "ZoneInfo23.LocationName"
+msgstr "Blue Respawn room"
+
+msgid "ZoneInfo24.LocationName"
+msgstr "Blue repawn room"
+
+msgid "ZoneInfo25.LocationName"
+msgstr "Bomb respawn room"
+
+msgid "ZoneInfo26.LocationName"
+msgstr "Rocket launcher room"
+
+msgid "ZoneInfo27.LocationName"
+msgstr "Rocket launcher room"
+
+msgid "ZoneInfo28.LocationName"
+msgstr "Flakk cannon room"
+
+msgid "ZoneInfo29.LocationName"
+msgstr "Bomb respawn room"
+
+msgid "ZoneInfo3.LocationName"
+msgstr "Red respawn room"
+
+msgid "ZoneInfo30.LocationName"
+msgstr "Red court yard"
+
+msgid "ZoneInfo31.LocationName"
+msgstr "Bomb respawn room"
+
+msgid "ZoneInfo32.LocationName"
+msgstr "Red court yard"
+
+msgid "ZoneInfo33.LocationName"
+msgstr "Red court yard"
+
+msgid "ZoneInfo34.LocationName"
+msgstr "Red court yard"
+
+msgid "ZoneInfo35.LocationName"
+msgstr "Red court yard"
+
+msgid "ZoneInfo36.LocationName"
+msgstr "Red court yard"
+
+msgid "ZoneInfo37.LocationName"
+msgstr "Red court yard"
+
+msgid "ZoneInfo38.LocationName"
+msgstr "Red court yard"
+
+msgid "ZoneInfo39.LocationName"
+msgstr "Red court yard"
+
+msgid "ZoneInfo4.LocationName"
+msgstr "Blue court yard"
+
+msgid "ZoneInfo5.LocationName"
+msgstr "Blue court yard"
+
+msgid "ZoneInfo8.LocationName"
+msgstr "Blue base"
+
+msgid "ZoneInfo9.LocationName"
+msgstr "Blue base"

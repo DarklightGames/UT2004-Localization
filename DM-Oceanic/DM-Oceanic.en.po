@@ -1,0 +1,51 @@
+msgid ""
+msgstr ""
+"Language: en\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain\n"
+"Content-Transfer-Encoding: 8bit; charset=UTF-8\n"
+
+msgid "LevelInfo0.Title"
+msgstr "Oceanic"
+
+msgid "LevelSummary.Title"
+msgstr "Oceanic"
+
+msgid "ZoneInfo0.LocationName"
+msgstr "Middle Up"
+
+msgid "ZoneInfo1.LocationName"
+msgstr "L Hallway 1"
+
+msgid "ZoneInfo10.LocationName"
+msgstr "Shock Rifle"
+
+msgid "ZoneInfo11.LocationName"
+msgstr "Shock Rifle"
+
+msgid "ZoneInfo12.LocationName"
+msgstr "Flak Cannon"
+
+msgid "ZoneInfo13.LocationName"
+msgstr "Rocket Room"
+
+msgid "ZoneInfo2.LocationName"
+msgstr "Middle Up"
+
+msgid "ZoneInfo3.LocationName"
+msgstr "Middle Low"
+
+msgid "ZoneInfo4.LocationName"
+msgstr "Middle Up"
+
+msgid "ZoneInfo6.LocationName"
+msgstr "Mini gun"
+
+msgid "ZoneInfo7.LocationName"
+msgstr "Middle Room"
+
+msgid "ZoneInfo8.LocationName"
+msgstr "L Hallway 2"
+
+msgid "ZoneInfo9.LocationName"
+msgstr "Middle Low"

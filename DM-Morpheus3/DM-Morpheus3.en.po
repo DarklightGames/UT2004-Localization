@@ -1,0 +1,42 @@
+msgid ""
+msgstr ""
+"Language: en\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain\n"
+"Content-Transfer-Encoding: 8bit; charset=UTF-8\n"
+
+msgid "LevelInfo0.Title"
+msgstr "Morpheus3"
+
+msgid "LevelSummary.Title"
+msgstr "Morpheus3"
+
+msgid "LevelSummary.Description"
+msgstr "LMC knew they had found an excellent arena at the very top of a newly constructed Galaxyscraper Superstructure. Thanks to the modern miracle of super tensile solids, these three buildings reach a staggering 12 miles high at their pinnacle. The thin atmosphere and reduced influence of Earth's gravity provide an interesting test of the Tournament athlete's ability to adapt and conquer in extreme environments."
+
+msgid "MessageTextureClient4.ScrollingMessage"
+msgstr "%lp leads the match with %lf frags"
+
+msgid "PhysicsVolume1.LocationName"
+msgstr "12 Miles High"
+
+msgid "ZoneInfo0.LocationName"
+msgstr "YELLOW Tower Interior"
+
+msgid "ZoneInfo1.LocationName"
+msgstr "BLUE Tower Interior"
+
+msgid "ZoneInfo2.LocationName"
+msgstr "12 Miles High"
+
+msgid "ZoneInfo3.LocationName"
+msgstr "BLUE Tower Interior"
+
+msgid "ZoneInfo4.LocationName"
+msgstr "YELLOW Tower Interior"
+
+msgid "ZoneInfo5.LocationName"
+msgstr "RED Tower Interior"
+
+msgid "ZoneInfo6.LocationName"
+msgstr "RED Tower Interior"

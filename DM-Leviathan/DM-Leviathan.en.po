@@ -1,0 +1,45 @@
+msgid ""
+msgstr ""
+"Language: en\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain\n"
+"Content-Transfer-Encoding: 8bit; charset=UTF-8\n"
+
+msgid "LevelInfo0.Title"
+msgstr "Leviathan"
+
+msgid "LevelSummary.Title"
+msgstr "Leviathan"
+
+msgid "ZoneInfo0.LocationName"
+msgstr "North-East Upper Hallway"
+
+msgid "ZoneInfo1.LocationName"
+msgstr "Main Room"
+
+msgid "ZoneInfo10.LocationName"
+msgstr "North-East Hallway"
+
+msgid "ZoneInfo2.LocationName"
+msgstr "North-West Upper Hallway"
+
+msgid "ZoneInfo3.LocationName"
+msgstr "North-West Hallway"
+
+msgid "ZoneInfo4.LocationName"
+msgstr "Western Chamber"
+
+msgid "ZoneInfo5.LocationName"
+msgstr "South-West Hallway"
+
+msgid "ZoneInfo6.LocationName"
+msgstr "South-West Upper Hallway"
+
+msgid "ZoneInfo7.LocationName"
+msgstr "South-East Upper Hallway"
+
+msgid "ZoneInfo8.LocationName"
+msgstr "South-East Hallway"
+
+msgid "ZoneInfo9.LocationName"
+msgstr "Eastern Chamber"

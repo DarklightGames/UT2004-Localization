@@ -1,0 +1,81 @@
+msgid ""
+msgstr ""
+"Language: he\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain\n"
+"Content-Transfer-Encoding: 8bit; charset=UTF-8\n"
+
+msgid "LevelInfo0.Title"
+msgstr "Arctic Stronghold"
+
+msgid "LevelSummary.Title"
+msgstr "Arctic Stronghold"
+
+msgid "LevelSummary.Description"
+msgstr ".םיריהז יתלבה וא םישפיטה רובע תוומה לא םיביתנ רופסניאו ,ךלש ביואה לא םיביתנ המכ העיצמ תאזה הריזה ,Onslaught-ל בסוהש רחאל .Skaarj-ה דגנ םירשואמ יתלב םייאבצ םייוסינל םלשומה םוקמה תא קפיס יטקראה זועמה ,קסופ יתלב גלשו רוונסמ לפרע ירוחאמ רתסומו לגר 000,24 הבוגב בצומ"
+
+msgid "Volume0.LocationName"
+msgstr "םודאה סיסבה"
+
+msgid "Volume1.LocationName"
+msgstr "םודאה סיסבה"
+
+msgid "Volume10.LocationName"
+msgstr "לוחכה סיסבה"
+
+msgid "Volume11.LocationName"
+msgstr "לוחכה סיסבה"
+
+msgid "Volume12.LocationName"
+msgstr "לוחכה סיסבה"
+
+msgid "Volume13.LocationName"
+msgstr "יחרזמה רשגל תחתמ"
+
+msgid "Volume14.LocationName"
+msgstr "לוחכה סיסבה"
+
+msgid "Volume15.LocationName"
+msgstr "(4) ינופצה תמוצה"
+
+msgid "Volume16.LocationName"
+msgstr "(2) יחרזמה תמוצה"
+
+msgid "Volume17.LocationName"
+msgstr "(5) יזכרמה תמוצה"
+
+msgid "Volume18.LocationName"
+msgstr "(1) ימורדה תמוצה"
+
+msgid "Volume19.LocationName"
+msgstr "(3) יברעמה תמוצה"
+
+msgid "Volume2.LocationName"
+msgstr "םודאה סיסבה"
+
+msgid "Volume20.LocationName"
+msgstr "רשגה"
+
+msgid "Volume3.LocationName"
+msgstr "םודאה סיסבה"
+
+msgid "Volume4.LocationName"
+msgstr "םודאה סיסבה"
+
+msgid "Volume5.LocationName"
+msgstr "םודאה סיסבה"
+
+msgid "Volume6.LocationName"
+msgstr "םודאה סיסבה"
+
+msgid "Volume7.LocationName"
+msgstr "לוחכה סיסבה"
+
+msgid "Volume8.LocationName"
+msgstr "לוחכה סיסבה"
+
+msgid "Volume9.LocationName"
+msgstr "לוחכה סיסבה"
+
+msgid "ZoneInfo0.LocationName"
+msgstr "ץוחב"

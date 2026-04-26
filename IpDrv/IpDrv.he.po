@@ -1,0 +1,81 @@
+msgid ""
+msgstr ""
+"Language: he\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain\n"
+"Content-Transfer-Encoding: 8bit; charset=UTF-8\n"
+
+msgid "Public.Object.Name"
+msgstr "IpDrv.UdpBeacon"
+
+msgid "Public.Object.Class"
+msgstr "Class"
+
+msgid "Public.Object.MetaClass"
+msgstr "Engine.Actor"
+
+msgid "Public.Preferences.Caption"
+msgstr "תרש תאושמ"
+
+msgid "Public.Preferences.Parent"
+msgstr "Networking"
+
+msgid "Public.Preferences.Class"
+msgstr "IpDrv.UdpBeacon"
+
+msgid "Public.Preferences.Immediate"
+msgstr "True"
+
+msgid "TcpNetDriver.ClassCaption"
+msgstr "משחק רשת TCP/IP"
+
+msgid "UdpBeacon.ClassCaption"
+msgstr "משואת LAN של השרת"
+
+msgid "DecompressCommandlet.HelpCmd"
+msgstr "decompress"
+
+msgid "DecompressCommandlet.HelpOneLiner"
+msgstr "פריסת קובץ שנדחס באמצעות ucc compress."
+
+msgid "DecompressCommandlet.HelpUsage"
+msgstr "decompress CompressedFile"
+
+msgid "DecompressCommandlet.HelpParm[0]"
+msgstr "CompressedFile"
+
+msgid "DecompressCommandlet.HelpDesc[0]"
+msgstr "The .uz file to decompress."
+
+msgid "CompressCommandlet.HelpCmd"
+msgstr "compress"
+
+msgid "CompressCommandlet.HelpOneLiner"
+msgstr "Compress an Unreal package for auto-downloading.  A file with extension .uz will be created."
+
+msgid "CompressCommandlet.HelpUsage"
+msgstr "compress File1 [File2 [File3 ...]]"
+
+msgid "CompressCommandlet.HelpParm[0]"
+msgstr "Files"
+
+msgid "CompressCommandlet.HelpDesc[0]"
+msgstr "The wildcard or file names to compress."
+
+msgid "MasterServerUplink.MSUPropText[0]"
+msgstr "Advertise Server"
+
+msgid "MasterServerUplink.MSUPropText[1]"
+msgstr "Process Stats"
+
+msgid "MasterServerUplink.MSUPropText[2]"
+msgstr "Ignore UTAN Bans"
+
+msgid "MasterServerUplink.MSUPropDesc[0]"
+msgstr "if true, your server is advertised on the internet server browser."
+
+msgid "MasterServerUplink.MSUPropDesc[1]"
+msgstr "Publishes player stats from your server on the UT2004 stats website."
+
+msgid "MasterServerUplink.MSUPropDesc[2]"
+msgstr "If true, your server will ignore UTAN based bans coming from the master server."

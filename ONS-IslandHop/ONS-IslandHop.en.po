@@ -1,0 +1,87 @@
+msgid ""
+msgstr ""
+"Language: en\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain\n"
+"Content-Transfer-Encoding: 8bit; charset=UTF-8\n"
+
+msgid "LevelInfo0.Title"
+msgstr "Island Hop"
+
+msgid "LevelSummary.Title"
+msgstr "Island Hop"
+
+msgid "LevelSummary.Description"
+msgstr "This volcanic archipelago served once as a gateway in the human wars of the 21st century. Transformed for tournament use, a series of bridges now connects the islands. These bridges, though excellent use for ground based vehicles, do not provide a direct path to battle. Mantas will be the primary choice for transportation."
+
+msgid "Volume0.LocationName"
+msgstr "Southwest Island"
+
+msgid "Volume1.LocationName"
+msgstr "Southwest Island"
+
+msgid "Volume10.LocationName"
+msgstr "Red Base"
+
+msgid "Volume11.LocationName"
+msgstr "West Island"
+
+msgid "Volume12.LocationName"
+msgstr "Northwest Island"
+
+msgid "Volume13.LocationName"
+msgstr "Northwest Node (1)"
+
+msgid "Volume14.LocationName"
+msgstr "Northwest Island"
+
+msgid "Volume15.LocationName"
+msgstr "Northeast Island"
+
+msgid "Volume16.LocationName"
+msgstr "Northeast Island"
+
+msgid "Volume17.LocationName"
+msgstr "Northeast Island"
+
+msgid "Volume18.LocationName"
+msgstr "Blue Prime Node (4)"
+
+msgid "Volume19.LocationName"
+msgstr "East Island"
+
+msgid "Volume2.LocationName"
+msgstr "Southwest Island"
+
+msgid "Volume20.LocationName"
+msgstr "Small Northeast Island"
+
+msgid "Volume21.LocationName"
+msgstr "Blue Base"
+
+msgid "Volume22.LocationName"
+msgstr "East Island"
+
+msgid "Volume23.LocationName"
+msgstr "Southeast Island"
+
+msgid "Volume24.LocationName"
+msgstr "Southeast Node (3)"
+
+msgid "Volume25.LocationName"
+msgstr "Southeast Island"
+
+msgid "Volume26.LocationName"
+msgstr "Volcano"
+
+msgid "Volume3.LocationName"
+msgstr "Red Prime Node (2)"
+
+msgid "Volume5.LocationName"
+msgstr "West Island"
+
+msgid "Volume9.LocationName"
+msgstr "Small Southwest Island"
+
+msgid "ZoneInfo1.LocationName"
+msgstr "Outside"

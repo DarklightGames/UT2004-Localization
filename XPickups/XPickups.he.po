@@ -1,0 +1,27 @@
+msgid ""
+msgstr ""
+"Language: he\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain\n"
+"Content-Transfer-Encoding: 8bit; charset=UTF-8\n"
+
+msgid "AdrenalinePickup.PickupMessage"
+msgstr "ןילנרדא +"
+
+msgid "MiniHealthPack.PickupMessage"
+msgstr "+ תואירב תנחבמ תפסא"
+
+msgid "ShieldPickup.PickupMessage"
+msgstr "+ ןגמ תליבח תפסא"
+
+msgid "SuperHealthPack.PickupMessage"
+msgstr "+ הלודג תואירב תיבח תפסא"
+
+msgid "SuperShieldPack.PickupMessage"
+msgstr "+ לע־ןגמ תליבח תפסא"
+
+msgid "TournamentHealth.PickupMessage"
+msgstr "+ תואירב תליבח תפסא"
+
+msgid "UDamagePack.PickupMessage"
+msgstr "!לופכ קזנ"

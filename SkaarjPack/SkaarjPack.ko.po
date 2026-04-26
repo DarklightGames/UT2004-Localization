@@ -1,0 +1,270 @@
+msgid ""
+msgstr ""
+"Language: ko\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain\n"
+"Content-Transfer-Encoding: 8bit; charset=UTF-8\n"
+
+msgid "Public.Object.Class"
+msgstr "Class"
+
+msgid "Public.Object.MetaClass"
+msgstr "Engine.GameInfo"
+
+msgid "Public.Object.Name"
+msgstr "SkaarjPack.Invasion"
+
+msgid "Public.Object.Description"
+msgstr "DM|Invasion|SkaarjPack.Tab_IAInvasion|BonusPack.MapListMutant|false"
+
+msgid "DamTypeBelch.DeathString"
+msgstr "%o 님이 가스통 폭발에 바짝 구워졌습니다"
+
+msgid "DamTypeBelch.FemaleSuicide"
+msgstr "가스통과 함께 폭팔했습니다."
+
+msgid "DamTypeBelch.MaleSuicide"
+msgstr "가스통과 함께 폭팔했습니다."
+
+msgid "DamTypeBruteRocket.DeathString"
+msgstr "%o 님이 로켓 난사에 당했습니다"
+
+msgid "DamTypeBruteRocket.FemaleSuicide"
+msgstr "로켓을 바로 발 아래에 난사했습니다"
+
+msgid "DamTypeBruteRocket.MaleSuicide"
+msgstr "로켓을 바로 발 아래에 난사했습니다"
+
+msgid "DamTypeKrallBolt.DeathString"
+msgstr "%o 님이 크랄의 강력한 공격에 당했습니다"
+
+msgid "DamTypeSkaarjProj.DeathString"
+msgstr "%o 님이 스카즈에 의해 초토화 당했습니다"
+
+msgid "DamTypeWarlordRocket.DeathString"
+msgstr "%o 님이 워로드에게 완전히 박살 났습니다"
+
+msgid "DamTypeWarlordRocket.FemaleSuicide"
+msgstr "워로드를 너무 조급하게 로켓을 발사했습니다"
+
+msgid "DamTypeWarlordRocket.MaleSuicide"
+msgstr "워로드를 너무 조급하게 로켓을 발사했습니다"
+
+msgid "HUDInvasion.YouveLostTheMatch"
+msgstr "침략이 계속되고 있습니다"
+
+msgid "Invasion.InvasionPropText[0]"
+msgstr "최초의 파상 공격"
+
+msgid "Invasion.InvasionPropText[1]"
+msgstr "최후의 파상 공격"
+
+msgid "Invasion.InvasionPropText[2]"
+msgstr "파상 공격 설정"
+
+msgid "Invasion.InvasionPropText[3]"
+msgstr "침략자들"
+
+msgid "Invasion.InvasionPropText[4]"
+msgstr "파상 공격 넘버"
+
+msgid "Invasion.InvasionPropText[5]"
+msgstr "최대 침략자"
+
+msgid "Invasion.InvasionPropText[6]"
+msgstr "지속 기간"
+
+msgid "Invasion.InvasionPropText[7]"
+msgstr "난이도"
+
+msgid "Invasion.InvasionDescText[0]"
+msgstr "첫번째 파상 공격에 들장할 몬스터들을 나타냅니다."
+
+msgid "Invasion.InvasionDescText[1]"
+msgstr "마지막 파상 공격에서 막아내야 할 것들을 나타냅니다."
+
+msgid "Invasion.InvasionDescText[2]"
+msgstr "각 파상 공격의 속성을 설정합니다."
+
+msgid "Invasion.InvasionDescText[3]"
+msgstr "설정된 파상 공격을 선택합니다."
+
+msgid "Invasion.InvasionDescText[4]"
+msgstr "각 파상 공격에 들어갈 몬스터를 체크하세요"
+
+msgid "Invasion.InvasionDescText[5]"
+msgstr "한번에 맵에 등장할 몬스터의 최대 숫자"
+
+msgid "Invasion.InvasionDescText[6]"
+msgstr "파상 공격이 끝날때 까지의 시간(초)"
+
+msgid "Invasion.InvasionDescText[7]"
+msgstr "침략자 들의 지능을 설정합니다"
+
+msgid "Invasion.SPBotDesc"
+msgstr "참가할 봇의 숫자(최대 2)를 나타냅니다."
+
+msgid "Invasion.GameName"
+msgstr "인베이션"
+
+msgid "Invasion.Description"
+msgstr "다른 플레이어들과 함께, 당신은 가능한 한 오래 괴물들의 침략으로부터 버텨내야 합니다."
+
+msgid "Invasion.GIPropsDisplayText[0]"
+msgstr "몬스터 스킬"
+
+msgid "Invasion.GIPropDescText[0]"
+msgstr "침략자들의 스킬을 설정합니다."
+
+msgid "InvasionDeathMessage.SomeoneString"
+msgstr "몬스터"
+
+msgid "InvasionMessage.OutMessage"
+msgstr "이(가) 나타났습니다!"
+
+msgid "InvasionWaveConfig.WCFGClose.Caption"
+msgstr "닫기"
+
+msgid "InvasionWaveConfig.WCFGLabel1.Caption"
+msgstr "각각의 파상 공격을 설정합니다..."
+
+msgid "InvasionWaveConfig.WCFGLabel2.Caption"
+msgstr "난이도"
+
+msgid "InvasionWaveConfig.WCFGDifficulty.Hint"
+msgstr "파상 공격의 몬스터들이 강력한 정도"
+
+msgid "InvasionWaveConfig.WCFGCreat01.Caption"
+msgstr "번데기"
+
+msgid "InvasionWaveConfig.WCFGCreat01.Hint"
+msgstr "스카즈 번데기입니다."
+
+msgid "InvasionWaveConfig.WCFGCreat02.Caption"
+msgstr "날카롭게 공격하는 파리"
+
+msgid "InvasionWaveConfig.WCFGCreat02.Hint"
+msgstr "날카롭게 공격하는 파리입니다."
+
+msgid "InvasionWaveConfig.WCFGCreat03.Caption"
+msgstr "만타"
+
+msgid "InvasionWaveConfig.WCFGCreat03.Hint"
+msgstr "만타입니다."
+
+msgid "InvasionWaveConfig.WCFGCreat04.Caption"
+msgstr "크랄"
+
+msgid "InvasionWaveConfig.WCFGCreat04.Hint"
+msgstr "크랄입니다."
+
+msgid "InvasionWaveConfig.WCFGCreat05.Caption"
+msgstr "엘리트 크랄"
+
+msgid "InvasionWaveConfig.WCFGCreat05.Hint"
+msgstr "엘리트 크랄입니다."
+
+msgid "InvasionWaveConfig.WCFGCreat06.Caption"
+msgstr "가스백"
+
+msgid "InvasionWaveConfig.WCFGCreat06.Hint"
+msgstr "가스백입니다."
+
+msgid "InvasionWaveConfig.WCFGCreat07.Caption"
+msgstr "브루트"
+
+msgid "InvasionWaveConfig.WCFGCreat07.Hint"
+msgstr "브루트입니다."
+
+msgid "InvasionWaveConfig.WCFGCreat08.Caption"
+msgstr "스카즈"
+
+msgid "InvasionWaveConfig.WCFGCreat08.Hint"
+msgstr "스카즈입니다."
+
+msgid "InvasionWaveConfig.WCFGCreat09.Caption"
+msgstr "베헤모스"
+
+msgid "InvasionWaveConfig.WCFGCreat09.Hint"
+msgstr "베헤모스입니다."
+
+msgid "InvasionWaveConfig.WCFGCreat10.Caption"
+msgstr "아이스 스카즈"
+
+msgid "InvasionWaveConfig.WCFGCreat10.Hint"
+msgstr "아이스 스카즈입니다."
+
+msgid "InvasionWaveConfig.WCFGCreat11.Caption"
+msgstr "파이어 스카즈"
+
+msgid "InvasionWaveConfig.WCFGCreat11.Hint"
+msgstr "파이어 스카즈입니다."
+
+msgid "InvasionWaveConfig.WCFGCreat12.Caption"
+msgstr "워로드"
+
+msgid "InvasionWaveConfig.WCFGCreat12.Hint"
+msgstr "워로드입."
+
+msgid "InvasionWaveConfig.WCFGCreat13.Caption"
+msgstr "번데기"
+
+msgid "InvasionWaveConfig.WCFGCreat13.Hint"
+msgstr "스카즈 번데기입니다."
+
+msgid "InvasionWaveConfig.WCFGCreat14.Caption"
+msgstr "번데기"
+
+msgid "InvasionWaveConfig.WCFGCreat14.Hint"
+msgstr "스카즈 번데기입니다."
+
+msgid "InvasionWaveConfig.WCFGCreat15.Caption"
+msgstr "날카롭게 공격하는 파리"
+
+msgid "InvasionWaveConfig.WCFGCreat15.Hint"
+msgstr "날카롭게 공격하는 파리입니다."
+
+msgid "InvasionWaveConfig.WCFGCreat16.Caption"
+msgstr "날카롭게 공격하는 파리"
+
+msgid "InvasionWaveConfig.WCFGCreat16.Hint"
+msgstr "날카롭게 공격하는 파리입니다."
+
+msgid "InvasionWaveConfig.WCFGDuration.Caption"
+msgstr "지속"
+
+msgid "InvasionWaveConfig.WCFGDuration.Hint"
+msgstr "각 파상 공격이 얼마나 지속될지 지정합니다."
+
+msgid "InvasionWaveConfig.WCFGReset.Caption"
+msgstr "재설정"
+
+msgid "InvasionWaveConfig.WCFGWaveNo.Caption"
+msgstr "파상 공격 번호"
+
+msgid "InvasionWaveConfig.WCFGWaveNo.Hint"
+msgstr "조절할 파상 공격 번호를 선택하세요."
+
+msgid "MeleeDamage.DeathString"
+msgstr "%o 님의 내장이 튀어나왔습니다"
+
+msgid "MeleeDamage.FemaleSuicide"
+msgstr "%o 님이 조각났습니다"
+
+msgid "MeleeDamage.MaleSuicide"
+msgstr "%o 님이 조각났습니다"
+
+msgid "ScoreboardInvasion.TeamScoreString"
+msgstr "팀 점수"
+
+msgid "ScoreboardInvasion.WaveString"
+msgstr "파상 공격"
+
+msgid "TAB_IAInvasion.IAInvasionWaveConfig.Caption"
+msgstr "파상 공격 설정"
+
+msgid "TAB_IAInvasion.IAInvasionInitialWave.Caption"
+msgstr "최초 공격"
+
+msgid "TAB_IAInvasion.IAInvasionInitialWave.Hint"
+msgstr "최초의 공격을 지정합니다"

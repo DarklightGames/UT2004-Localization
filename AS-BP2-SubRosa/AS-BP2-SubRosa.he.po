@@ -1,0 +1,228 @@
+msgid ""
+msgstr ""
+"Language: he\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain\n"
+"Content-Transfer-Encoding: 8bit; charset=UTF-8\n"
+
+msgid "ASCriticalObjectiveVolume0.LocationName"
+msgstr "יזכרמה דרשמה"
+
+msgid "ASCriticalObjectiveVolume1.LocationName"
+msgstr "ינמיה לוענמה"
+
+msgid "ASCriticalObjectiveVolume2.LocationName"
+msgstr "ילאמשה לוענמה"
+
+msgid "ASCriticalObjectiveVolume3.LocationName"
+msgstr "ילאמשה לוענמה"
+
+msgid "ASCriticalObjectiveVolume4.LocationName"
+msgstr "ינמיה לוענמה"
+
+msgid "ASCriticalObjectiveVolume5.LocationName"
+msgstr "תפסכה ךותב"
+
+msgid "ASCriticalObjectiveVolume6.LocationName"
+msgstr "וידרה ףוסמ"
+
+msgid "ASOBJ_EnergyCore_Delivery0.Objective_Info_Attacker"
+msgstr "בשחמה ףוסמב םינותנה לקמ תא הלעה"
+
+msgid "ASOBJ_EnergyCore_Delivery0.Objective_Info_Defender"
+msgstr ".בשחמה ףוסמ לע ןגה"
+
+msgid "ASOBJ_EnergyCore_Delivery1.DestructionMessage"
+msgstr "!שדחמ הרשוי הנטנאה"
+
+msgid "ASOBJ_EnergyCore_Delivery1.Objective_Info_Attacker"
+msgstr ".הנטנאה תא שדחמ רשיי"
+
+msgid "ASOBJ_EnergyCore_Delivery1.Objective_Info_Defender"
+msgstr ".הנטנאה לע ןגה"
+
+msgid "ASOBJ_EnergyCore_Spawn0.PlayerDroppedMessage"
+msgstr "!םינותנה לקמ תא ליפה "
+
+msgid "ASOBJ_EnergyCore_Spawn0.DroppedMessage"
+msgstr "!לפוה םינותנה לקמ"
+
+msgid "ASOBJ_EnergyCore_Spawn0.EnergyCorePickedUp"
+msgstr "!ףסאנ םינותנה לקמ"
+
+msgid "ASOBJ_EnergyCore_Spawn0.PlayerPickedUpEnergyCore"
+msgstr "!םינותנה לקמ תא ףסא "
+
+msgid "ASOBJ_EnergyCore_Spawn0.PlayerCoreReset"
+msgstr "!ספוא םינותנה לקמ"
+
+msgid "ASOBJ_EnergyCore_Spawn0.ObjectiveName"
+msgstr "םינותנה לקמ"
+
+msgid "ASOBJ_EnergyCore_Spawn0.DestructionMessage"
+msgstr "!בנגנ םינותנה לקמ"
+
+msgid "ASOBJ_EnergyCore_Spawn0.ObjectiveDescription"
+msgstr "םינותנה לקמ"
+
+msgid "ASOBJ_EnergyCore_Spawn0.Objective_Info_Attacker"
+msgstr "!םינותנה לקמ תא חק"
+
+msgid "ASOBJ_EnergyCore_Spawn0.Objective_Info_Defender"
+msgstr "!םינותנה לקמ לע ןגה"
+
+msgid "ASOBJ_EnergyCore_Spawn1.PlayerDroppedMessage"
+msgstr "!םינותנה לקמ תא ליפה "
+
+msgid "ASOBJ_EnergyCore_Spawn1.DroppedMessage"
+msgstr "!לפוה םינותנה לקמ"
+
+msgid "ASOBJ_EnergyCore_Spawn1.EnergyCorePickedUp"
+msgstr "!ףסאנ םינותנה לקמ"
+
+msgid "ASOBJ_EnergyCore_Spawn1.PlayerPickedUpEnergyCore"
+msgstr "!םינותנה לקמ תא ףסא "
+
+msgid "ASOBJ_EnergyCore_Spawn1.ObjectiveName"
+msgstr "םינותנה לקמ"
+
+msgid "ASOBJ_EnergyCore_Spawn1.DestructionMessage"
+msgstr "!בנגנ םינותנה לקמ"
+
+msgid "ASOBJ_EnergyCore_Spawn1.ObjectiveDescription"
+msgstr "םינותנה לקמ"
+
+msgid "ASOBJ_EnergyCore_Spawn1.Objective_Info_Attacker"
+msgstr "!םינותנה לקמ תא חק"
+
+msgid "ASOBJ_EnergyCore_Spawn1.Objective_Info_Defender"
+msgstr "!םינותנה לקמ לע ןגה"
+
+msgid "DestroyableObjective_SM0.DestructionMessage"
+msgstr "!דמשוה תלדה לוענמ"
+
+msgid "DestroyableObjective_SM0.Objective_Info_Attacker"
+msgstr ".תימדקה תלדה ירקב תא דמשה"
+
+msgid "DestroyableObjective_SM0.Objective_Info_Defender"
+msgstr ".תימדקה תלדה ירקב לע ןגה"
+
+msgid "DestroyableObjective_SM1.ObjectiveName"
+msgstr "םינותנה ןגמ"
+
+msgid "DestroyableObjective_SM1.DestructionMessage"
+msgstr "!דמשוה םינותנה ןגמ"
+
+msgid "DestroyableObjective_SM1.ObjectiveDescription"
+msgstr ".םינותנה ןגמ תא דמשה"
+
+msgid "DestroyableObjective_SM1.Objective_Info_Attacker"
+msgstr ".םינותנה ןגמ תא דמשה"
+
+msgid "DestroyableObjective_SM1.Objective_Info_Defender"
+msgstr ".םינותנה ןגמ לע ןגה"
+
+msgid "DestroyableObjective_SM2.DestructionMessage"
+msgstr "!דמשוה תלדה לוענמ"
+
+msgid "DestroyableObjective_SM2.Objective_Info_Attacker"
+msgstr ".תימדקה תלדה ירקב תא דמשה"
+
+msgid "DestroyableObjective_SM2.Objective_Info_Defender"
+msgstr ".תימדקה תלדה ירקב לע ןגה"
+
+msgid "DestroyableObjective_SM4.DestructionMessage"
+msgstr "!דמשוה ימדקה רעשה"
+
+msgid "DestroyableObjective_SM4.Objective_Info_Attacker"
+msgstr ".ישארה רעשה תא דמשה"
+
+msgid "DestroyableObjective_SM4.Objective_Info_Defender"
+msgstr ".ישארה רעשה לע ןגה"
+
+msgid "HoldObjective1.DestructionMessage"
+msgstr "!החתפנ תפסכה תליענ"
+
+msgid "HoldObjective1.Objective_Info_Attacker"
+msgstr ".תפסכה תא חותפל ידכ תוחתפמב שמתשה"
+
+msgid "HoldObjective1.Objective_Info_Defender"
+msgstr ".תפסכה לא הסינכה לע ןגה"
+
+msgid "HoldObjective2.DestructionMessage"
+msgstr "!החתפנ תפסכה תליענ"
+
+msgid "HoldObjective2.Objective_Info_Attacker"
+msgstr ".תפסכה תא חותפל ידכ תוחתפמב שמתשה"
+
+msgid "HoldObjective2.Objective_Info_Defender"
+msgstr ".תפסכה לא הסינכה לע ןגה"
+
+msgid "HoldObjective3.DestructionMessage"
+msgstr "!ובנגנ תוחתפמה"
+
+msgid "HoldObjective3.Objective_Info_Attacker"
+msgstr ".יזכרמה דרשמה ןמ תוחתפמה תא חק"
+
+msgid "HoldObjective3.Objective_Info_Defender"
+msgstr ".יזכרמה דרשמה לע ןגה"
+
+msgid "LevelInfo0.Title"
+msgstr "Sub Rosa"
+
+msgid "LevelSummary.Title"
+msgstr "Sub Rosa"
+
+msgid "LevelSummary.Description"
+msgstr ".תולפא תונווכ ריתסהל םילגוסמ םימלשומו םירוהט םיארנש תומלוע םגו ,םיצוק שי דרו לכל"
+
+msgid "SceneSubtitles0.SubTitles<0>"
+msgstr ".Liandri לש יזכרמה עדימה םחתמ לא NEG-ה תוחוכ תשילפ תא רזחשמ הז שיחרת"
+
+msgid "SceneSubtitles0.SubTitles<1>"
+msgstr ".רקחמה תא גישהל ידכ תיליע תיילוח החלשו ,םיינויסינ קשנ ינותנ ןקתמה ךרד הריבעמ Liandri-ש התליג השדחה ץראה רודכ תלשממ"
+
+msgid "SceneSubtitles0.SubTitles<2>"
+msgstr ".רצחה לא סנכיהל ידכ ישארה רעשה תא דימשהלו םחתמה לא הליחת עיגהל םיפקותה לע"
+
+msgid "SceneSubtitles0.SubTitles<4>"
+msgstr ".ישארה הנבמה לא השיג לבקל ידכ תימדקה תלדה ירקב תא דימשהל ךילע ןכמ רחאל"
+
+msgid "SceneSubtitles0.SubTitles<6>"
+msgstr ".תפסכל תוחתפמה תא גישהל ידכ יזכרמה דרשמה לא עיגהל םכילע ,םינפב ויהתש רחאל"
+
+msgid "SceneSubtitles0.SubTitles<8>"
+msgstr ".תפסכה תותלד תא חותפל ידכ תוחתפמב ושמתשה ןכמ רחאל"
+
+msgid "SceneSubtitles0.SubTitles<10>"
+msgstr ".םינותנה לקמ לע ןגמה ןגמה תא דימשהל םכילע ,תפסכה לא הסינכה רחאל"
+
+msgid "SceneSubtitles0.SubTitles<11>"
+msgstr ".הנטנאה תא שדחמ רשייל ידכ השיגה תנחת לא םינותנה לקמ תא רוסמל םכילע ןכמ רחאל"
+
+msgid "SceneSubtitles0.SubTitles<13>"
+msgstr ".NEG-ה לא קשנה ינותנ תא רדשלו ףוסמה לא הנטנאה ןמ םינכדועמה םינותנה תא ריבעהל םכילע ,ףוסבלו"
+
+msgid "ZoneInfo0.LocationName"
+msgstr "ץוחב"
+
+msgid "ZoneInfo1.LocationName"
+msgstr "ישארה םלואה"
+
+msgid "ZoneInfo2.LocationName"
+msgstr "דרשמה"
+
+msgid "ZoneInfo3.LocationName"
+msgstr "תפסכה ילוענמ"
+
+msgid "ZoneInfo4.LocationName"
+msgstr "תפסכה ילוענמ"
+
+msgid "ZoneInfo5.LocationName"
+msgstr "תפסכה ילוענמ"
+
+msgid "ZoneInfo6.LocationName"
+msgstr "תפסכה ךותב"
+
+msgid "ZoneInfo7.LocationName"
+msgstr "וידרה ףוסמ"

@@ -1,0 +1,15 @@
+msgid ""
+msgstr ""
+"Language: ru\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain\n"
+"Content-Transfer-Encoding: 8bit; charset=UTF-8\n"
+
+msgid "LevelInfo0.Title"
+msgstr "Пристанище культа Бога слизи"
+
+msgid "LevelSummary.Title"
+msgstr "Пристанище культа Бога слизи"
+
+msgid "LevelSummary.Description"
+msgstr "Долгие годы монахи Нали скрывали это священное место погребения от мародёрствующих орд Скаарджей.  Однако, им не удалось укрыть его от взора Liandri: храм был обнаружен в ходе планового спутникового сканирования в поисках месторождений таридиума.  Здесь развернули добычу ресурсов, а остатки строений приспособили под арену Турнира, не пощадив даже прах усопших."

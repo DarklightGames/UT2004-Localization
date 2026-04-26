@@ -1,0 +1,72 @@
+msgid ""
+msgstr ""
+"Language: ru\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain\n"
+"Content-Transfer-Encoding: 8bit; charset=UTF-8\n"
+
+msgid "LevelInfo0.Title"
+msgstr "Sun Temple"
+
+msgid "LevelSummary.Title"
+msgstr "Sun Temple"
+
+msgid "ZoneInfo0.LocationName"
+msgstr "Открытая зона"
+
+msgid "ZoneInfo10.LocationName"
+msgstr "Точка Б (Коридоры)"
+
+msgid "ZoneInfo11.LocationName"
+msgstr "Точка Б (Верхний зал)"
+
+msgid "ZoneInfo12.LocationName"
+msgstr "Точка Б"
+
+msgid "ZoneInfo13.LocationName"
+msgstr "Точка А (Коридоры)"
+
+msgid "ZoneInfo14.LocationName"
+msgstr "Точка А (Коридоры)"
+
+msgid "ZoneInfo15.LocationName"
+msgstr "Точка А (Проход)"
+
+msgid "ZoneInfo16.LocationName"
+msgstr "Точка А (Верхний зал)"
+
+msgid "ZoneInfo17.LocationName"
+msgstr "Точка А (Верхний зал)"
+
+msgid "ZoneInfo18.LocationName"
+msgstr "Точка А (Внутренний двор)"
+
+msgid "ZoneInfo2.LocationName"
+msgstr "Точка Б (Проход)"
+
+msgid "ZoneInfo23.LocationName"
+msgstr "Точка А"
+
+msgid "ZoneInfo24.LocationName"
+msgstr "Точка Б (Верхний зал)"
+
+msgid "ZoneInfo3.LocationName"
+msgstr "Центральный прыжковый зал"
+
+msgid "ZoneInfo4.LocationName"
+msgstr "Точка Б (Внутренний двор)"
+
+msgid "ZoneInfo5.LocationName"
+msgstr "Точка Б (Коридоры)"
+
+msgid "ZoneInfo6.LocationName"
+msgstr "Точка Б (Коридоры)"
+
+msgid "ZoneInfo7.LocationName"
+msgstr "Точка А (Коридоры)"
+
+msgid "ZoneInfo8.LocationName"
+msgstr "Точка А (Коридоры)"
+
+msgid "ZoneInfo9.LocationName"
+msgstr "Точка Б (Коридоры)"

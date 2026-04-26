@@ -1,0 +1,99 @@
+msgid ""
+msgstr ""
+"Language: en\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain\n"
+"Content-Transfer-Encoding: 8bit; charset=UTF-8\n"
+
+msgid "LevelInfo0.Title"
+msgstr "Phobos Moon 2"
+
+msgid "LevelSummary.Title"
+msgstr "Phobos Moon 2"
+
+msgid "Volume1.LocationName"
+msgstr "Link Gun Room"
+
+msgid "Volume2.LocationName"
+msgstr "Tower"
+
+msgid "ZoneInfo0.LocationName"
+msgstr "Space"
+
+msgid "ZoneInfo1.LocationName"
+msgstr "Minigun Corridor"
+
+msgid "ZoneInfo10.LocationName"
+msgstr "Rocket Launcher Room"
+
+msgid "ZoneInfo11.LocationName"
+msgstr "Minigun Corridor"
+
+msgid "ZoneInfo12.LocationName"
+msgstr "Bio Rifle Corridor"
+
+msgid "ZoneInfo13.LocationName"
+msgstr "Minigun Corridor"
+
+msgid "ZoneInfo14.LocationName"
+msgstr "Shock Rifle Corridor"
+
+msgid "ZoneInfo15.LocationName"
+msgstr "Central"
+
+msgid "ZoneInfo16.LocationName"
+msgstr "Sniper Room"
+
+msgid "ZoneInfo17.LocationName"
+msgstr "Super Health Room"
+
+msgid "ZoneInfo18.LocationName"
+msgstr "Sniper Corridor"
+
+msgid "ZoneInfo19.LocationName"
+msgstr "Central"
+
+msgid "ZoneInfo2.LocationName"
+msgstr "Super Health Room"
+
+msgid "ZoneInfo20.LocationName"
+msgstr "Flak Corridor"
+
+msgid "ZoneInfo21.LocationName"
+msgstr "Flak Corridor"
+
+msgid "ZoneInfo22.LocationName"
+msgstr "Flak Corridor"
+
+msgid "ZoneInfo23.LocationName"
+msgstr "Shock Rifle Corridor"
+
+msgid "ZoneInfo24.LocationName"
+msgstr "Central"
+
+msgid "ZoneInfo25.LocationName"
+msgstr "Shield Corridor"
+
+msgid "ZoneInfo26.LocationName"
+msgstr "Bio Rifle Corridor"
+
+msgid "ZoneInfo3.LocationName"
+msgstr "Super Health Room"
+
+msgid "ZoneInfo4.LocationName"
+msgstr "Super Health Room"
+
+msgid "ZoneInfo5.LocationName"
+msgstr "Bio Rifle Corridor"
+
+msgid "ZoneInfo6.LocationName"
+msgstr "Link Gun Room"
+
+msgid "ZoneInfo7.LocationName"
+msgstr "Central"
+
+msgid "ZoneInfo8.LocationName"
+msgstr "Shock Rifle Corridor"
+
+msgid "ZoneInfo9.LocationName"
+msgstr "Flak Corridor"

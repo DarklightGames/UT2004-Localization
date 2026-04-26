@@ -1,0 +1,33 @@
+msgid ""
+msgstr ""
+"Language: ru\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain\n"
+"Content-Transfer-Encoding: 8bit; charset=UTF-8\n"
+
+msgid "LevelInfo0.Title"
+msgstr "Primeval"
+
+msgid "LevelSummary.Title"
+msgstr "Primeval"
+
+msgid "LevelSummary.Description"
+msgstr "Спрятанная во тьме Первобытного леса, эта арена для режима 'Натиск' излюбленное место как лесорубов, так и защитников природы."
+
+msgid "Volume0.LocationName"
+msgstr "База Красных"
+
+msgid "Volume2.LocationName"
+msgstr "База Красных (в стороне) (1)"
+
+msgid "Volume3.LocationName"
+msgstr "Центральный узел (3)"
+
+msgid "Volume4.LocationName"
+msgstr "База Синих (в стороне) (2)"
+
+msgid "Volume5.LocationName"
+msgstr "База Синих"
+
+msgid "ZoneInfo0.LocationName"
+msgstr "Блуждает в лесу"

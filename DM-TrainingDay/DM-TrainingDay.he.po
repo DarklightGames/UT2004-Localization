@@ -1,0 +1,21 @@
+msgid ""
+msgstr ""
+"Language: he\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain\n"
+"Content-Transfer-Encoding: 8bit; charset=UTF-8\n"
+
+msgid "LevelInfo0.Title"
+msgstr "Training Day"
+
+msgid "LevelSummary.Title"
+msgstr "Training Day"
+
+msgid "ZoneInfo12.LocationName"
+msgstr "יזכרמה ןורדסמה"
+
+msgid "ZoneInfo13.LocationName"
+msgstr "תיחרזמ-ןופצה האלולה"
+
+msgid "ZoneInfo74.LocationName"
+msgstr "תיברעמ-םורדה האלולה"

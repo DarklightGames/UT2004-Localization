@@ -1,0 +1,72 @@
+msgid ""
+msgstr ""
+"Language: ru\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain\n"
+"Content-Transfer-Encoding: 8bit; charset=UTF-8\n"
+
+msgid "LevelInfo0.Title"
+msgstr "Grendelkeep"
+
+msgid "LevelInfo6.Title"
+msgstr "Grendelkeep"
+
+msgid "LevelSummary.Title"
+msgstr "Grendelkeep"
+
+msgid "LevelSummary.Description"
+msgstr "Приет Каллас был жёстким, жестоким человеком, обожавшим пытать врагов перед тем, как отправить их на тот свет. Он выращивал чудовищ огромных размеров и невероятной ярости, стравливая их с пленниками на аренах собственного сочинения. Гренделл-Кип - последнее из его дьявольских творений, пришедшее в упадок после того, как Калласа стащили с крепостных стен его же люди и скормили тварям, которых он разводил в темных псарнях внизу. Дождь смыл кровь, но зло, порождённое здесь, оставило куда более глубокий след."
+
+msgid "ZoneInfo0.LocationName"
+msgstr "Точка появления Суперщита"
+
+msgid "ZoneInfo1.LocationName"
+msgstr "Большой зал"
+
+msgid "ZoneInfo10.LocationName"
+msgstr "Снайперское гнездо"
+
+msgid "ZoneInfo11.LocationName"
+msgstr "Коридор большого зала"
+
+msgid "ZoneInfo12.LocationName"
+msgstr "Нижний зал с Осколочной пушкой"
+
+msgid "ZoneInfo13.LocationName"
+msgstr "Нижний зал с Осколочной пушкой"
+
+msgid "ZoneInfo14.LocationName"
+msgstr "Коридор большого зала"
+
+msgid "ZoneInfo2.LocationName"
+msgstr "Зал Усилителя"
+
+msgid "ZoneInfo28.LocationName"
+msgstr "Верхний ракетный зал"
+
+msgid "ZoneInfo3.LocationName"
+msgstr "Верхний ракетный зал"
+
+msgid "ZoneInfo30.LocationName"
+msgstr "Большой зал"
+
+msgid "ZoneInfo31.LocationName"
+msgstr "Большой зал"
+
+msgid "ZoneInfo4.LocationName"
+msgstr "Большой зал"
+
+msgid "ZoneInfo5.LocationName"
+msgstr "Верхний ракетный зал"
+
+msgid "ZoneInfo6.LocationName"
+msgstr "Маленький зал"
+
+msgid "ZoneInfo7.LocationName"
+msgstr "Маленький зал"
+
+msgid "ZoneInfo8.LocationName"
+msgstr "Великая башня"
+
+msgid "ZoneInfo9.LocationName"
+msgstr "Снайперское гнездо"

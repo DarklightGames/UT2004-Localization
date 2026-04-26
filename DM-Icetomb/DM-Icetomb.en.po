@@ -1,0 +1,66 @@
+msgid ""
+msgstr ""
+"Language: en\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain\n"
+"Content-Transfer-Encoding: 8bit; charset=UTF-8\n"
+
+msgid "LevelInfo0.Title"
+msgstr "Ice Tomb"
+
+msgid "LevelSummary.Title"
+msgstr "Ice Tomb"
+
+msgid "LevelSummary.Description"
+msgstr "Bring your mittens and hide your kittens, because it is about to get very frigid and very bloody in this tight arena."
+
+msgid "ZoneInfo0.LocationName"
+msgstr "BioRifle Cavern"
+
+msgid "ZoneInfo1.LocationName"
+msgstr "Ramp"
+
+msgid "ZoneInfo10.LocationName"
+msgstr "Four Waterfalls"
+
+msgid "ZoneInfo11.LocationName"
+msgstr "Four Waterfalls"
+
+msgid "ZoneInfo12.LocationName"
+msgstr "BioRifle Cavern"
+
+msgid "ZoneInfo14.LocationName"
+msgstr "IceTomb"
+
+msgid "ZoneInfo15.LocationName"
+msgstr "IceTomb"
+
+msgid "ZoneInfo16.LocationName"
+msgstr "Lightning Gun"
+
+msgid "ZoneInfo17.LocationName"
+msgstr "Lightning Gun"
+
+msgid "ZoneInfo2.LocationName"
+msgstr "IceTomb"
+
+msgid "ZoneInfo3.LocationName"
+msgstr "Dual Waterfalls"
+
+msgid "ZoneInfo4.LocationName"
+msgstr "Lightning Gun"
+
+msgid "ZoneInfo5.LocationName"
+msgstr "IceTomb"
+
+msgid "ZoneInfo6.LocationName"
+msgstr "IceTomb"
+
+msgid "ZoneInfo7.LocationName"
+msgstr "Atrium"
+
+msgid "ZoneInfo8.LocationName"
+msgstr "Ramp"
+
+msgid "ZoneInfo9.LocationName"
+msgstr "Four Waterfalls"

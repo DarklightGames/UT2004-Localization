@@ -1,0 +1,66 @@
+msgid ""
+msgstr ""
+"Language: es\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain\n"
+"Content-Transfer-Encoding: 8bit; charset=UTF-8\n"
+
+msgid "utvPrimaryMenu.Label1.Caption"
+msgstr "Total Clientes"
+
+msgid "utvPrimaryMenu.LabelD.Caption"
+msgstr "Demora"
+
+msgid "utvPrimaryMenu.LabelJP.Caption"
+msgstr "Contraseña Ingreso"
+
+msgid "utvPrimaryMenu.LabelLP.Caption"
+msgstr "Puerto Escucha"
+
+msgid "utvPrimaryMenu.LabelMC.Caption"
+msgstr "Máx. Clientes"
+
+msgid "utvPrimaryMenu.LabelMute.Caption"
+msgstr "Mostrar Chat UTV"
+
+msgid "utvPrimaryMenu.LabelNP.Caption"
+msgstr "Contraseña Normal"
+
+msgid "utvPrimaryMenu.LabelPP.Caption"
+msgstr "Contraseña Primaria"
+
+msgid "utvPrimaryMenu.LabelSA.Caption"
+msgstr "Dirección Servidor"
+
+msgid "utvPrimaryMenu.LabelSP.Caption"
+msgstr "Puerto Servicio"
+
+msgid "utvPrimaryMenu.LabelTC.Caption"
+msgstr "tc"
+
+msgid "utvPrimaryMenu.LabelVP.Caption"
+msgstr "Contraseña VIP"
+
+msgid "utvPrimaryMenu.OkButton.Caption"
+msgstr "ACEPTAR"
+
+msgid "utvPrimaryMenu.ResetButton.Caption"
+msgstr "Restablecer"
+
+msgid "utvPrimaryMenu.TitleText.Caption"
+msgstr "Configuración Primaria de UTV2004"
+
+msgid "utvWatcherMenu.Label1.Caption"
+msgstr "Rotación de Vista"
+
+msgid "utvWatcherMenu.Label2.Caption"
+msgstr "Seguir Primaria"
+
+msgid "utvWatcherMenu.Label3.Caption"
+msgstr "Mostrar Chat de UTV"
+
+msgid "utvWatcherMenu.OkButton.Caption"
+msgstr "ACEPTAR"
+
+msgid "utvWatcherMenu.TitleText.Caption"
+msgstr "Configuración de Espectador de UTV2004"

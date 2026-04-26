@@ -1,0 +1,60 @@
+msgid ""
+msgstr ""
+"Language: he\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain\n"
+"Content-Transfer-Encoding: 8bit; charset=UTF-8\n"
+
+msgid "Public.Class.Class"
+msgstr "WinDrv.WindowsClient"
+
+msgid "Public.Class.SuperClass"
+msgstr "Engine.Client"
+
+msgid "Public.Preferences.Caption"
+msgstr "Windows"
+
+msgid "Public.Preferences.Parent"
+msgstr "Joystick"
+
+msgid "Public.Preferences.Class"
+msgstr "WinDrv.WindowsClient"
+
+msgid "Public.Preferences.Immediate"
+msgstr "True"
+
+msgid "Public.Preferences.Category"
+msgstr "Joystick"
+
+msgid "Errors.Failed3D"
+msgstr "לשכנ דממ־תלתה תרמוח לוחתא"
+
+msgid "Errors.DDrawMode"
+msgstr "שקובמה הגוצתה בצמ תא רידגהל חילצה אל DirectDraw"
+
+msgid "General.ViewPersp"
+msgstr "הביטקפסרפ תפמ"
+
+msgid "General.ViewXY"
+msgstr "תיליע הפמ"
+
+msgid "General.ViewXZ"
+msgstr "XZ תפמ"
+
+msgid "General.ViewYZ"
+msgstr "YZ תפמ"
+
+msgid "General.ViewOther"
+msgstr "הגוצת ןולח"
+
+msgid "General.Color16"
+msgstr "&bit-16‎ עבצ"
+
+msgid "General.Color32"
+msgstr "&bit-32‎ עבצ"
+
+msgid "General.AdvancedOptions"
+msgstr "תומדקתמ תויורשפא"
+
+msgid "WindowsClient.ClassCaption"
+msgstr "Standard Windows Manager"

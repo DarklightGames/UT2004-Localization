@@ -1,0 +1,66 @@
+msgid ""
+msgstr ""
+"Language: ru\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain\n"
+"Content-Transfer-Encoding: 8bit; charset=UTF-8\n"
+
+msgid "utvPrimaryMenu.Label1.Caption"
+msgstr "Всего клиентов"
+
+msgid "utvPrimaryMenu.LabelD.Caption"
+msgstr "Задержка"
+
+msgid "utvPrimaryMenu.LabelJP.Caption"
+msgstr "Пароль для присоединения"
+
+msgid "utvPrimaryMenu.LabelLP.Caption"
+msgstr "Входящий порт"
+
+msgid "utvPrimaryMenu.LabelMC.Caption"
+msgstr "Макс. клиентов"
+
+msgid "utvPrimaryMenu.LabelMute.Caption"
+msgstr "Отображать чат UTV"
+
+msgid "utvPrimaryMenu.LabelNP.Caption"
+msgstr "Обычный пароль"
+
+msgid "utvPrimaryMenu.LabelPP.Caption"
+msgstr "Основной пароль"
+
+msgid "utvPrimaryMenu.LabelSA.Caption"
+msgstr "Адрес сервера"
+
+msgid "utvPrimaryMenu.LabelSP.Caption"
+msgstr "Порт сервера"
+
+msgid "utvPrimaryMenu.LabelTC.Caption"
+msgstr "tc"
+
+msgid "utvPrimaryMenu.LabelVP.Caption"
+msgstr "VIP пароль"
+
+msgid "utvPrimaryMenu.OkButton.Caption"
+msgstr "ОК"
+
+msgid "utvPrimaryMenu.ResetButton.Caption"
+msgstr "Сброс"
+
+msgid "utvPrimaryMenu.TitleText.Caption"
+msgstr "Основные настройки UTV2004"
+
+msgid "utvWatcherMenu.Label1.Caption"
+msgstr "Поворот камеры"
+
+msgid "utvWatcherMenu.Label2.Caption"
+msgstr "Следовать за целью"
+
+msgid "utvWatcherMenu.Label3.Caption"
+msgstr "Отображать чат UTV"
+
+msgid "utvWatcherMenu.OkButton.Caption"
+msgstr "ОК"
+
+msgid "utvWatcherMenu.TitleText.Caption"
+msgstr "Настройки зрителя UTV2004"

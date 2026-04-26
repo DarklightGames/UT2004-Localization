@@ -1,0 +1,138 @@
+msgid ""
+msgstr ""
+"Language: es\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain\n"
+"Content-Transfer-Encoding: 8bit; charset=UTF-8\n"
+
+msgid "LevelInfo0.Title"
+msgstr "December"
+
+msgid "LevelSummary.Title"
+msgstr "December"
+
+msgid "ZoneInfo0.LocationName"
+msgstr "Acceso Inferior Azul"
+
+msgid "ZoneInfo1.LocationName"
+msgstr "Plataforma Azul"
+
+msgid "ZoneInfo10.LocationName"
+msgstr "Salida de Tubería Roja"
+
+msgid "ZoneInfo11.LocationName"
+msgstr "Acceso de Bandera Rojo"
+
+msgid "ZoneInfo12.LocationName"
+msgstr "Puertas Rojas (Derecha)"
+
+msgid "ZoneInfo13.LocationName"
+msgstr "Ascensor 2 Rojo"
+
+msgid "ZoneInfo14.LocationName"
+msgstr "Cámara Soporte de Búnker Azul"
+
+msgid "ZoneInfo16.LocationName"
+msgstr "Base de Bandera Roja"
+
+msgid "ZoneInfo17.LocationName"
+msgstr "Base Superior de Bandera Roja"
+
+msgid "ZoneInfo18.LocationName"
+msgstr "Corredor de Entrada Azul"
+
+msgid "ZoneInfo19.LocationName"
+msgstr "Escaleras de Entrada Base Azul"
+
+msgid "ZoneInfo20.LocationName"
+msgstr "Vestíbulo Azul"
+
+msgid "ZoneInfo21.LocationName"
+msgstr "Acceso Inferior Rojo"
+
+msgid "ZoneInfo22.LocationName"
+msgstr "Cruce Azul"
+
+msgid "ZoneInfo23.LocationName"
+msgstr "Corredor de Acceso Azul"
+
+msgid "ZoneInfo24.LocationName"
+msgstr "Puertas Azules (Izquierda)"
+
+msgid "ZoneInfo25.LocationName"
+msgstr "Salida de Tubería Azul"
+
+msgid "ZoneInfo26.LocationName"
+msgstr "Acceso de Bandera Azul"
+
+msgid "ZoneInfo27.LocationName"
+msgstr "Corredor de Entrada Rojo"
+
+msgid "ZoneInfo28.LocationName"
+msgstr "Puertas Azules (Derecha)"
+
+msgid "ZoneInfo29.LocationName"
+msgstr "Ascensor 2 Azul"
+
+msgid "ZoneInfo3.LocationName"
+msgstr "Escaleras de Entrada Base Roja"
+
+msgid "ZoneInfo31.LocationName"
+msgstr "Base de Bandera Azul"
+
+msgid "ZoneInfo32.LocationName"
+msgstr "Base Superior de Bandera Azul"
+
+msgid "ZoneInfo34.LocationName"
+msgstr "Búnker Azul"
+
+msgid "ZoneInfo35.LocationName"
+msgstr "Búnker Azul"
+
+msgid "ZoneInfo36.LocationName"
+msgstr "Corredor Inferior Rojo"
+
+msgid "ZoneInfo38.LocationName"
+msgstr "Muelles"
+
+msgid "ZoneInfo39.LocationName"
+msgstr "Sala de Ascensor Base Roja"
+
+msgid "ZoneInfo4.LocationName"
+msgstr "Vestíbulo Rojo"
+
+msgid "ZoneInfo40.LocationName"
+msgstr "Corredor Inferior Azul"
+
+msgid "ZoneInfo41.LocationName"
+msgstr "Sala Auxiliar Base Roja"
+
+msgid "ZoneInfo42.LocationName"
+msgstr "Sala de Ascensor Base Azul"
+
+msgid "ZoneInfo43.LocationName"
+msgstr "Sala Auxiliar Base Azul"
+
+msgid "ZoneInfo44.LocationName"
+msgstr "Ascensor 1 Rojo"
+
+msgid "ZoneInfo45.LocationName"
+msgstr "Ascensor 1 Azul"
+
+msgid "ZoneInfo46.LocationName"
+msgstr "Búnker Rojo"
+
+msgid "ZoneInfo47.LocationName"
+msgstr "Cámara Soporte de Búnker Roja"
+
+msgid "ZoneInfo5.LocationName"
+msgstr "Plataforma Roja"
+
+msgid "ZoneInfo6.LocationName"
+msgstr "Cruce Rojo"
+
+msgid "ZoneInfo7.LocationName"
+msgstr "Puertas Rojas (Izquierda)"
+
+msgid "ZoneInfo8.LocationName"
+msgstr "Corredor de Acceso Rojo"

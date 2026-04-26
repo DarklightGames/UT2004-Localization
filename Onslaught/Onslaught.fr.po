@@ -1,0 +1,714 @@
+msgid ""
+msgstr ""
+"Language: fr\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain\n"
+"Content-Transfer-Encoding: 8bit; charset=UTF-8\n"
+
+msgid "ActionMessage_ONS.Messages[0]"
+msgstr "Bienvenue à l'entraînement du mode Attaque"
+
+msgid "ActionMessage_ONS.Messages[1]"
+msgstr "Différents types de véhicules sont disponibles."
+
+msgid "ActionMessage_ONS.Messages[2]"
+msgstr "UTILISER vous permet d'entrer dans les véhicules ou d'en sortir."
+
+msgid "ActionMessage_ONS.Messages[3]"
+msgstr "Certains véhicules peuvent transporter des passagers."
+
+msgid "ActionMessage_ONS.Messages[4]"
+msgstr "Chaque équipe dans ce mode a un générateur."
+
+msgid "ActionMessage_ONS.Messages[5]"
+msgstr "Ces générateurs sont connectés l'un à l'autre par des relais."
+
+msgid "ActionMessage_ONS.Messages[6]"
+msgstr "Vous pouvez voir le réseau de relais sur la carte aérienne."
+
+msgid "ActionMessage_ONS.Messages[7]"
+msgstr "L'objectif est de détruire le générateur d'énergie de l'autre équipe."
+
+msgid "ActionMessage_ONS.Messages[8]"
+msgstr " Seuls les relais ou générateurs adjacents à un des vôtres."
+
+msgid "ActionMessage_ONS.Messages[9]"
+msgstr "Vous devez tout d'abord détruire le relais."
+
+msgid "ActionMessage_ONS.Messages[10]"
+msgstr "Passez sur le point d'accès pour déclencher la construction."
+
+msgid "ActionMessage_ONS.Messages[11]"
+msgstr "Des véhicules apparaissent."
+
+msgid "ActionMessage_ONS.Messages[12]"
+msgstr "Ils seront tout d'abord verrouillés par l'équipe adverse"
+
+msgid "ActionMessage_ONS.Messages[13]"
+msgstr "Le Link Gun peut réparer les véhicules et relais abîmés."
+
+msgid "ActionMessage_ONS.Messages[14]"
+msgstr "Les générateurs endommagés ne peuvent être réparés."
+
+msgid "ActionMessage_ONS.Messages[15]"
+msgstr "Construisez un réseau entre les relais énergétiques"
+
+msgid "ActionMessage_ONS.Messages[16]"
+msgstr "pour atteindre le générateur ennemi et détruisez-le."
+
+msgid "ActionMessage_ONS.Messages[17]"
+msgstr "Fin du didacticiel Attaque. Bonne chance !"
+
+msgid "DamTypeAttackCraftMissle.DeathString"
+msgstr "%o n'a pas su éviter le missile air-air de %k."
+
+msgid "DamTypeAttackCraftMissle.FemaleSuicide"
+msgstr "%o s'est évaporée toute seule dans le ciel."
+
+msgid "DamTypeAttackCraftMissle.MaleSuicide"
+msgstr "%o s'est évaporé tout seul dans le ciel."
+
+msgid "DamTypeAttackCraftPlasma.DeathString"
+msgstr "Le Raptor de %k a aspergé %o de plasma."
+
+msgid "DamTypeAttackCraftPlasma.FemaleSuicide"
+msgstr "%o s'est faite frire avec son plasma."
+
+msgid "DamTypeAttackCraftPlasma.MaleSuicide"
+msgstr "%o s'est fait frire avec son plasma."
+
+msgid "DamTypeChargingBeam.DeathString"
+msgstr "%o a été incinéré(e) par les faisceaux jumelés de %k."
+
+msgid "DamTypeChargingBeam.FemaleSuicide"
+msgstr "%o a réussi à se tuer avec une tourelle."
+
+msgid "DamTypeChargingBeam.MaleSuicide"
+msgstr "%o a réussi à se tuer avec une tourelle."
+
+msgid "DamTypeDestroyedVehicleRoadKill.DeathString"
+msgstr "Un engin de %k a écrabouillé %o"
+
+msgid "DamTypeDestroyedVehicleRoadKill.FemaleSuicide"
+msgstr "%o n'a pas pu éviter l'engin qu'elle a détruit."
+
+msgid "DamTypeDestroyedVehicleRoadKill.MaleSuicide"
+msgstr "%o n'a pas pu éviter l'engin qu'il a détruit."
+
+msgid "DamTypeHoverBikeHeadshot.DeathString"
+msgstr "%k a explosé la tête de %o."
+
+msgid "DamTypeHoverBikePlasma.DeathString"
+msgstr "Le Manta de %k a aspergé %o de plasma."
+
+msgid "DamTypeHoverBikePlasma.FemaleSuicide"
+msgstr "%o s'est faite frire avec son plasma."
+
+msgid "DamTypeHoverBikePlasma.MaleSuicide"
+msgstr "%o s'est fait frire avec son plasma."
+
+msgid "DamTypeONSAVRiLRocket.DeathString"
+msgstr "%k a explosé %o avec un AVRiL."
+
+msgid "DamTypeONSAVRiLRocket.FemaleSuicide"
+msgstr "%o a tenu son arme à l'envers."
+
+msgid "DamTypeONSAVRiLRocket.MaleSuicide"
+msgstr "%o a tenu son arme à l'envers."
+
+msgid "DamTypeONSChainGun.DeathString"
+msgstr "%o a été découpé(e) par le minigun de %k."
+
+msgid "DamTypeONSChainGun.FemaleSuicide"
+msgstr "%o a retourné son minigun contre elle."
+
+msgid "DamTypeONSChainGun.MaleSuicide"
+msgstr "%o a retourné son minigun contre lui."
+
+msgid "DamTypeONSGrenade.DeathString"
+msgstr "%o a joué avec la baballe de %k..."
+
+msgid "DamTypeONSGrenade.FemaleSuicide"
+msgstr "Eh, %o, les grenades sont pour les ennemis..."
+
+msgid "DamTypeONSGrenade.MaleSuicide"
+msgstr "Eh, %o, les grenades sont pour les ennemis..."
+
+msgid "DamTypeONSMine.DeathString"
+msgstr "%o est entré(e) chez %k"
+
+msgid "DamTypeONSMine.FemaleSuicide"
+msgstr "%o a essayé une de ses mines... Elles marchent !"
+
+msgid "DamTypeONSMine.MaleSuicide"
+msgstr "%o a essayé une de ses mines... Elles marchent !"
+
+msgid "DamTypeONSRVBlade.DeathString"
+msgstr "%o a été tranché(e)."
+
+msgid "DamTypeONSRVBlade.FemaleSuicide"
+msgstr "%o a été tranchée."
+
+msgid "DamTypeONSRVBlade.MaleSuicide"
+msgstr "%o a été tranché."
+
+msgid "DamTypeONSVehicle.DeathString"
+msgstr "%o a eu un accident."
+
+msgid "DamTypeONSVehicle.FemaleSuicide"
+msgstr "%o a eu un accident."
+
+msgid "DamTypeONSVehicle.MaleSuicide"
+msgstr "%o a eu un accident."
+
+msgid "DamTypeONSVehicleExplosion.DeathString"
+msgstr "%k a tué %o grâce à une explosion de véhicule."
+
+msgid "DamTypeONSVehicleExplosion.FemaleSuicide"
+msgstr "%o était un peu trop près de l'engin qu'elle a explosé."
+
+msgid "DamTypeONSVehicleExplosion.MaleSuicide"
+msgstr "%o était un peu trop près de l'engin qu'il a explosé."
+
+msgid "DamTypeONSWeb.DeathString"
+msgstr "%o a été englué(e) par %k."
+
+msgid "DamTypeONSWeb.FemaleSuicide"
+msgstr "%o a eu une fin gluante."
+
+msgid "DamTypeONSWeb.MaleSuicide"
+msgstr "%o a eu une fin gluante."
+
+msgid "DamTypePRVCombo.DeathString"
+msgstr "%o n'a pas pu échapper à la puissance de la mine volante de %k."
+
+msgid "DamTypePRVCombo.FemaleSuicide"
+msgstr "%o a fait péter un peu trop tôt ses mines volantes."
+
+msgid "DamTypePRVCombo.MaleSuicide"
+msgstr "%o a fait péter un peu trop tôt ses mines volantes."
+
+msgid "DamTypePRVLaser.DeathString"
+msgstr "Le laser de %k a grillé %o."
+
+msgid "DamTypePRVLaser.FemaleSuicide"
+msgstr "%o s'est rôtie avec son laser."
+
+msgid "DamTypePRVLaser.MaleSuicide"
+msgstr "%o s'est rôti avec son laser."
+
+msgid "DamTypePancake.DeathString"
+msgstr "%o écrasé(e) par %k."
+
+msgid "DamTypePancake.FemaleSuicide"
+msgstr "%o écrasée."
+
+msgid "DamTypePancake.MaleSuicide"
+msgstr "%o écrasé."
+
+msgid "DamTypeRoadkill.DeathString"
+msgstr "%k a renversé %o"
+
+msgid "DamTypeRoadkill.FemaleSuicide"
+msgstr "%o s'est renversée"
+
+msgid "DamTypeRoadkill.MaleSuicide"
+msgstr "%o s'est renversé"
+
+msgid "DamTypeSkyMine.DeathString"
+msgstr "%o est passé(e) sur une mine volante de %k."
+
+msgid "DamTypeSkyMine.FemaleSuicide"
+msgstr "%o est passée sur sa mine volante."
+
+msgid "DamTypeSkyMine.MaleSuicide"
+msgstr "%o est passé sur sa mine volante."
+
+msgid "DamTypeTankShell.DeathString"
+msgstr "La roquette de %k a fait des étincelles de %o."
+
+msgid "DamTypeTankShell.FemaleSuicide"
+msgstr "%o a tiré trop vite sa roquette."
+
+msgid "DamTypeTankShell.MaleSuicide"
+msgstr "%o a tiré trop vite sa roquette."
+
+msgid "DamTypeTurretBeam.DeathString"
+msgstr "La tourelle de %k a électrocuté %o."
+
+msgid "DamTypeTurretBeam.FemaleSuicide"
+msgstr "%o a réussi à se tuer avec une tourelle."
+
+msgid "DamTypeTurretBeam.MaleSuicide"
+msgstr "%o a réussi à se tuer avec une tourelle."
+
+msgid "MutBigWheels.FriendlyName"
+msgstr "Grosses roues"
+
+msgid "MutBigWheels.Description"
+msgstr "La taille des roues dépend de vos performances."
+
+msgid "MutLightweightVehicles.DisplayText"
+msgstr "Multiplicateur de moment"
+
+msgid "MutLightweightVehicles.DescText"
+msgstr "Le moment appliqué aux véhicules par les dégâts est multiplié d'autant. "
+
+msgid "MutLightweightVehicles.FriendlyName"
+msgstr "Véhicules légers"
+
+msgid "MutLightweightVehicles.Description"
+msgstr "Les véhicules volent plus loin lorsqu'on les frappe."
+
+msgid "MutOnslaughtWeapons.ONSWeaponDisplayText[0]"
+msgstr "Inclure AVRiL"
+
+msgid "MutOnslaughtWeapons.ONSWeaponDisplayText[1]"
+msgstr "Remplacer par AVRiL"
+
+msgid "MutOnslaughtWeapons.ONSWeaponDisplayText[2]"
+msgstr "Inclure poseur de mines"
+
+msgid "MutOnslaughtWeapons.ONSWeaponDisplayText[3]"
+msgstr "Remplacer par poseur de mines"
+
+msgid "MutOnslaughtWeapons.ONSWeaponDisplayText[4]"
+msgstr "Inclure lance-grenades"
+
+msgid "MutOnslaughtWeapons.ONSWeaponDisplayText[5]"
+msgstr "Remplacer par lance-grenades"
+
+msgid "MutOnslaughtWeapons.ONSWeaponDescText[0]"
+msgstr "Choisir si l'AVRiL sera ajouté à la partie"
+
+msgid "MutOnslaughtWeapons.ONSWeaponDescText[1]"
+msgstr "Remplacer arme par AVRiL"
+
+msgid "MutOnslaughtWeapons.ONSWeaponDescText[2]"
+msgstr "Choisir si le poseur de mines sera ajouté à la partie"
+
+msgid "MutOnslaughtWeapons.ONSWeaponDescText[3]"
+msgstr "Remplacer arme par poseur de mines"
+
+msgid "MutOnslaughtWeapons.ONSWeaponDescText[4]"
+msgstr "Choisir si le lance-grenades sera ajouté à la partie"
+
+msgid "MutOnslaughtWeapons.ONSWeaponDescText[5]"
+msgstr "Remplacer arme par lance-grenades"
+
+msgid "MutOnslaughtWeapons.FriendlyName"
+msgstr "Armes d'Attaque"
+
+msgid "MutOnslaughtWeapons.Description"
+msgstr "Ajouter les armes du mode Attaque aux autres parties"
+
+msgid "MutWheeledVehicleStunts.FriendlyName"
+msgstr "Acrobaties véhic."
+
+msgid "MutWheeledVehicleStunts.Description"
+msgstr "Les joueurs peuvent faire sauter le véhicules sur roues. Maintenez la touche 's'accroupir' appuyée puis relâchez-la pour sauter. Les joueurs peuvent aussi contrôler les véhicules sur roues en vol."
+
+msgid "ONSAVRiL.Description"
+msgstr "Le lance-roquettes anti-engins AVRiL tire des missiles guidés très puissants."
+
+msgid "ONSAVRiL.ItemName"
+msgstr "AVRiL"
+
+msgid "ONSAVRiLAmmo.ItemName"
+msgstr "Roquettes anti-engins"
+
+msgid "ONSAVRiLAmmoPickup.PickupMessage"
+msgstr "Vous avez des roquettes anti-engins"
+
+msgid "ONSAVRiLPickup.PickupMessage"
+msgstr "Vous avez l'AVRiL."
+
+msgid "ONSAttackCraft.VehiclePositionString"
+msgstr "dans un Raptor"
+
+msgid "ONSAttackCraft.VehicleNameString"
+msgstr "Raptor"
+
+msgid "ONSCrosshairs.Crosshair<0>.FriendlyName"
+msgstr "Cercle (3)"
+
+msgid "ONSCrosshairs.Crosshair<1>.FriendlyName"
+msgstr "Cercle (4)"
+
+msgid "ONSCrosshairs.Crosshair<2>.FriendlyName"
+msgstr "Cercle (5)"
+
+msgid "ONSDaredevilMessage.StuntInfoString1"
+msgstr "Casse-cou !"
+
+msgid "ONSDaredevilMessage.StuntInfoString2"
+msgstr "Classement,"
+
+msgid "ONSDaredevilMessage.StuntInfoString3"
+msgstr "m"
+
+msgid "ONSDaredevilMessage.StuntInfoString4"
+msgstr "Rotation :"
+
+msgid "ONSDaredevilMessage.StuntInfoString5"
+msgstr "Retournement :"
+
+msgid "ONSDaredevilMessage.StuntInfoString6"
+msgstr "Roulis :"
+
+msgid "ONSDaredevilMessage.StuntInfoString7"
+msgstr ","
+
+msgid "ONSDaredevilMessage.StuntInfoString8"
+msgstr "sec"
+
+msgid "ONSDaredevilMessage.StuntDegrees"
+msgstr "°"
+
+msgid "ONSGrenadeAmmo.ItemName"
+msgstr "Grenades"
+
+msgid "ONSGrenadeAmmoPickup.PickupMessage"
+msgstr "Vous avez des grenades"
+
+msgid "ONSGrenadeLauncher.Description"
+msgstr "Le lance-grenades MGG tire des grenades à accrochage magnétique qui s'agrippent aux joueurs et aux véhicules."
+
+msgid "ONSGrenadeLauncher.ItemName"
+msgstr "Lance-grenades"
+
+msgid "ONSGrenadePickup.PickupMessage"
+msgstr "Vous avez le lance-grenades."
+
+msgid "ONSHoverBike.VehiclePositionString"
+msgstr "dans un Manta"
+
+msgid "ONSHoverBike.VehicleNameString"
+msgstr "Manta"
+
+msgid "ONSHoverTank.VehiclePositionString"
+msgstr "dans un Goliath"
+
+msgid "ONSHoverTank.VehicleNameString"
+msgstr "Goliath"
+
+msgid "ONSLinkDesignMessage.SaveSetupString"
+msgstr "Config. connexions sauvegardée."
+
+msgid "ONSLinkDesignMessage.LoadSetupString"
+msgstr "Config. connexions chargée."
+
+msgid "ONSLinkDesignMessage.SaveFailedString"
+msgstr "Impossible d'écraser les config. connexions officielles !"
+
+msgid "ONSLinkDesignMessage.LoadFailedString"
+msgstr "Aucune config. connexions de ce nom. Chargement impossible."
+
+msgid "ONSLinkDesignMessage.DeleteSetupString"
+msgstr "Config. connexions effacée."
+
+msgid "ONSLinkDesignMessage.DeleteOfficialFailedString"
+msgstr "Impossible d'effacer les config. connexions officielles !"
+
+msgid "ONSLinkDesignMessage.DeleteNothingString"
+msgstr "Aucune config. connexions de ce nom. Effacement impossible."
+
+msgid "ONSLinkDesignMessage.NoPathToPowerCoreString"
+msgstr "Impossible de sauvegarder la config.  de liaison : il doit exister un chemin complet entre générateurs."
+
+msgid "ONSLinkDesignMessage.LoadFailedNoPathToCoreString"
+msgstr "Echec du chargement de config. de connexions car le chemin entre les deux générateurs n'est pas complet ."
+
+msgid "ONSMineAmmo.ItemName"
+msgstr "Mines parasites"
+
+msgid "ONSMineAmmoPickup.PickupMessage"
+msgstr "Vous avez des mines parasites"
+
+msgid "ONSMineLayer.Description"
+msgstr "Le poseur de mines Spider dépose des mines araignées autonomes très efficaces contre les fantassins et les véhicules."
+
+msgid "ONSMineLayer.ItemName"
+msgstr "Poseur de mines"
+
+msgid "ONSMineLayerPickup.PickupMessage"
+msgstr "Vous avez le poseur de mines."
+
+msgid "ONSOnslaughtGame.ONSPropsDisplayText[0]"
+msgstr "Drainage de gén. en prolong."
+
+msgid "ONSOnslaughtGame.ONSPropsDisplayText[1]"
+msgstr "Config. aléatoire"
+
+msgid "ONSOnslaughtGame.ONSPropsDisplayText[2]"
+msgstr "Les équipes changent de côté après réinitialisation"
+
+msgid "ONSOnslaughtGame.ONSPropDescText[0]"
+msgstr "En prolongation, les générateurs perdent au maximum cette quantité de santé chaque seconde."
+
+msgid "ONSOnslaughtGame.ONSPropDescText[1]"
+msgstr "Après réinitialisation, une nouvelle config. connexions sera choisie au hasard."
+
+msgid "ONSOnslaughtGame.ONSPropDescText[2]"
+msgstr "Après réinitialisation, les équipes changent de côté pour défendre le Générateur qu'elles attaquaient auparavant."
+
+msgid "ONSOnslaughtGame.ONSHints<0>"
+msgstr "Si vous recevez un avertissement de verrouillage missile, tâchez de disparaître rapidement !"
+
+msgid "ONSOnslaughtGame.ONSHints<1>"
+msgstr "Les missiles du Raptor se verrouillent automatiquement sur les Manta et les autres Raptor."
+
+msgid "ONSOnslaughtGame.ONSHints<2>"
+msgstr "A bord du Raptor, appuyez sur %JUMP% pour monter et sur %DUCK% pour descendre."
+
+msgid "ONSOnslaughtGame.ONSHints<3>"
+msgstr "Le Manta peut descendre rapidement pour frapper l'ennemi en appuyant sur %DUCK% ou %ALTFIRE%."
+
+msgid "ONSOnslaughtGame.ONSHints<4>"
+msgstr "Appuyez sur %JUMP% pour faire un 180 à bord du Hellbender ou du Scorpion."
+
+msgid "ONSOnslaughtGame.ONSHints<5>"
+msgstr "Le Manta est le seul véhicule capable de sauter."
+
+msgid "ONSOnslaughtGame.ONSHints<6>"
+msgstr "Déployé, le Leviathan est très vulnérable aux attaques aériennes."
+
+msgid "ONSOnslaughtGame.ONSHints<7>"
+msgstr "Il est possible de remettre en état un engin ami à l'aide du tir secondaire du link gun."
+
+msgid "ONSOnslaughtGame.ONSHints<8>"
+msgstr "Il est possible de remettre en état un relais ami à l'aide du tir secondaire du link gun."
+
+msgid "ONSOnslaughtGame.ONSHints<9>"
+msgstr "Il est impossible de remettre en état le générateur : protégez-le à tout prix !"
+
+msgid "ONSOnslaughtGame.ONSHints<10>"
+msgstr "Appuyez sur %TOGGLERADARMAP% pour afficher/masquer la carte radar."
+
+msgid "ONSOnslaughtGame.ONSHints<11>"
+msgstr "Vous risquez d'être blessé ou tué par l'explosion d'un véhicule."
+
+msgid "ONSOnslaughtGame.ONSHints<12>"
+msgstr "Il est possible de détruire les mines spider ennemies, mais toutes les armes ne sont pas aussi efficaces."
+
+msgid "ONSOnslaughtGame.ONSHints<13>"
+msgstr "Appuyer sur %USE% à un relais permet de se téléporter vers tout relais contrôlé par votre équipe."
+
+msgid "ONSOnslaughtGame.ONSHints<14>"
+msgstr "Il est impossible de réapparaître dans un relais attaqué, même s'il est contrôlé par votre équipe."
+
+msgid "ONSOnslaughtGame.ONSHints<15>"
+msgstr "Si vous mourez, toutes les grenades et mines Spider que vous aurez lancées exploseront."
+
+msgid "ONSOnslaughtGame.ONSHints<16>"
+msgstr "Appuyez sur %VOICETALK% pour discuter oralement avec votre équipe."
+
+msgid "ONSOnslaughtGame.ONSHints<17>"
+msgstr "%BASEPATH 0% indique le chemin vers le plus proche relais ou générateur que peut attaquer l'équipe rouge, tandis que %BASEPATH 1% remplit la même fonction pour l'équipe bleue."
+
+msgid "ONSOnslaughtGame.ONSHints<18>"
+msgstr "Appuyez sur %TOGGLEBEHINDVIEW% pour basculer entre la vue subjective et la vue extérieure depuis un véhicule."
+
+msgid "ONSOnslaughtGame.ONSHints<19>"
+msgstr "Les roquettes AVRiL resteront verrouillées sur un engin occupé par l'ennemi tant que vous maintiendrez le réticule sur cet engin."
+
+msgid "ONSOnslaughtGame.ONSHints<20>"
+msgstr "Lorsque vous trouverez une cible avec l'AVRiL, utilisez le tir secondaire pour zoomer et verrouiller votre visée sur cette cible."
+
+msgid "ONSOnslaughtGame.ONSHints<21>"
+msgstr "Une lumière verte au-dessus de casiers à munitions indique qu'ils contiennent des munitions supplémentaires."
+
+msgid "ONSOnslaughtGame.ONSHints<22>"
+msgstr "Attaquez les relais surplombés par un faisceau lumineux de la couleur de l'équipe adverse."
+
+msgid "ONSOnslaughtGame.ONSHints<23>"
+msgstr "Il est impossible d'attaquer le générateur ou un relais en cas de présence d'un bouclier énergétique. Supprimez le bouclier en contrôlant un relais auquel il est relié."
+
+msgid "ONSOnslaughtGame.ONSHints<24>"
+msgstr "Le lance-grenades tire des grenades adhésives qui se fixent aux véhicules et aux joueurs. Vous devrez les faire exploser à l'aide du tir secondaire (appuyez sur %ALTFIRE%)"
+
+msgid "ONSOnslaughtGame.ONSHints<25>"
+msgstr "Le bombardier appelé par l'illuminateur de cible peut être abattu par l'ennemi."
+
+msgid "ONSOnslaughtGame.GameName"
+msgstr "Attaque"
+
+msgid "ONSOnslaughtGame.Description"
+msgstr "Votre équipe doit contrôler les relais en \"reliant les points\" afin d'établir une ligne menant au générateur ennemi. Après avoir établi un lien vers le relais suivant, vous pourrez le détruire s'il est contrôlé par l'ennemi. Prenez le contrôle d'un relais en le touchant afin de lancer le processus de construction (utilisez le tir secondaire du link gun pour accélérer la construction). Lorsque votre équipe aura une connexion au générateur ennemi, attaquez et détruisez-le."
+
+msgid "ONSOnslaughtMessage.RedTeamDominatesString"
+msgstr "L'équipe rouge a gagné !"
+
+msgid "ONSOnslaughtMessage.BlueTeamDominatesString"
+msgstr "L'équipe bleue a gagné !"
+
+msgid "ONSOnslaughtMessage.RedTeamPowerCoreString"
+msgstr "Relais équipe rouge construit !"
+
+msgid "ONSOnslaughtMessage.BlueTeamPowerCoreString"
+msgstr "Relais équipe bleue construit !"
+
+msgid "ONSOnslaughtMessage.VehicleLockedString"
+msgstr "Engin verrouillé !"
+
+msgid "ONSOnslaughtMessage.InvincibleCoreString"
+msgstr "Impossible d'endommager des relais non connectés !"
+
+msgid "ONSOnslaughtMessage.UnattainableNodeString"
+msgstr "Impossible d'obtenir des relais non connectés !"
+
+msgid "ONSOnslaughtMessage.RedPowerCoreAttackedString"
+msgstr "Générateur équipe rouge attaqué !"
+
+msgid "ONSOnslaughtMessage.BluePowerCoreAttackedString"
+msgstr "Générateur équipe bleue attaqué !"
+
+msgid "ONSOnslaughtMessage.RedPowerNodeAttackedString"
+msgstr "Relais équipe rouge attaqué !"
+
+msgid "ONSOnslaughtMessage.BluePowerNodeAttackedString"
+msgstr "Relais équipe bleue attaqué !"
+
+msgid "ONSOnslaughtMessage.InWayOfVehicleSpawnString"
+msgstr "Vous génez l'apparition d'un véhicule !"
+
+msgid "ONSOnslaughtMessage.MissileLockOnString"
+msgstr "Missile verrouillé !"
+
+msgid "ONSOnslaughtMessage.UnpoweredString"
+msgstr "Tourelle non alimentée !"
+
+msgid "ONSOnslaughtMessage.RedPowerCoreDestroyedString"
+msgstr "Générateur rouge détruit"
+
+msgid "ONSOnslaughtMessage.BluePowerCoreDestroyedString"
+msgstr "Générateur bleu détruit"
+
+msgid "ONSOnslaughtMessage.RedPowerNodeDestroyedString"
+msgstr "Relais rouge détruit"
+
+msgid "ONSOnslaughtMessage.BluePowerNodeDestroyedString"
+msgstr "Relais bleu détruit"
+
+msgid "ONSOnslaughtMessage.RedPowerCoreCriticalString"
+msgstr "Générateur rouge critique !"
+
+msgid "ONSOnslaughtMessage.BluePowerCoreCriticalString"
+msgstr "Générateur bleu critique !"
+
+msgid "ONSOnslaughtMessage.PressUseToTeleportString"
+msgstr "Touche UTILISER : se téléporter vers autre relais"
+
+msgid "ONSOnslaughtMessage.RedPowerCoreVulnerableString"
+msgstr "Générateur rouge vulnérable !"
+
+msgid "ONSOnslaughtMessage.BluePowerCoreVulnerableString"
+msgstr "Générateur bleu vulnérable !"
+
+msgid "ONSOnslaughtMessage.RedPowerNodeUnderConstructionString"
+msgstr "Relais rouge en construction !"
+
+msgid "ONSOnslaughtMessage.BluePowerNodeUnderConstructionString"
+msgstr "Relais bleu en construction !"
+
+msgid "ONSOnslaughtMessage.RedPowerCoreDamagedString"
+msgstr "Générateur rouge à 50% !"
+
+msgid "ONSOnslaughtMessage.BluePowerCoreDamagedString"
+msgstr "Générateur bleu à 50% !"
+
+msgid "ONSOnslaughtMessage.RedPowerNodeSeveredString"
+msgstr "Relais rouge isolé !"
+
+msgid "ONSOnslaughtMessage.BluePowerNodeSeveredString"
+msgstr "Relais bleu isolé !"
+
+msgid "ONSOnslaughtMessage.PowerCoresAreDrainingString"
+msgstr "Les générateurs consomment !"
+
+msgid "ONSOnslaughtMessage.UnhealablePowerCoreString"
+msgstr "Impossible de remettre en état votre générateur"
+
+msgid "ONSOnslaughtMessage.AvrilLockOnString"
+msgstr "Missile à guidage IR en approche"
+
+msgid "ONSOnslaughtMessage.CameraDeploy"
+msgstr "Utilisez le tir secondaire pour déployer la caméra"
+
+msgid "ONSOnslaughtMessage.MoveReticle"
+msgstr ""
+
+msgid "ONSOnslaughtMessage.SPMAAcquiredString"
+msgstr "Acquisition Artillerie motorisée"
+
+msgid "ONSPRV.VehiclePositionString"
+msgstr "dans un HellBender"
+
+msgid "ONSPRV.VehicleNameString"
+msgstr "HellBender"
+
+msgid "ONSPRVRearGunPawn.VehiclePositionString"
+msgstr "dans une tourelle arrière de Hellbender"
+
+msgid "ONSPRVRearGunPawn.VehicleNameString"
+msgstr "Tourelle arrière Hellbender"
+
+msgid "ONSPRVSideGunPawn.VehiclePositionString"
+msgstr "dans une tourelle latérale de Hellbender"
+
+msgid "ONSPRVSideGunPawn.VehicleNameString"
+msgstr "Tourelle latérale Hellbender"
+
+msgid "ONSPowerCore.ObjectiveStringSuffix"
+msgstr " Générateur équipe"
+
+msgid "ONSPowerNode.NeutralString"
+msgstr "Relais neutre"
+
+msgid "ONSPowerNode.ConstructingString"
+msgstr " Relais équipe en construction"
+
+msgid "ONSPowerNode.ObjectiveStringSuffix"
+msgstr " Relais équipe"
+
+msgid "ONSRV.VehiclePositionString"
+msgstr "dans un Scorpion"
+
+msgid "ONSRV.VehicleNameString"
+msgstr "Scorpion"
+
+msgid "ONSStationaryWeaponPawn.VehiclePositionString"
+msgstr "servant une tourelle"
+
+msgid "ONSStationaryWeaponPawn.VehicleNameString"
+msgstr "Tourelle à énergie"
+
+msgid "ONSTankSecondaryTurretPawn.VehiclePositionString"
+msgstr "dans une tourelle de Goliath"
+
+msgid "ONSTankSecondaryTurretPawn.VehicleNameString"
+msgstr "Tourelle minigun de Goliath"
+
+msgid "ONSVehicleKillMessage.KillString[0]"
+msgstr "Frag en roulant !"
+
+msgid "ONSVehicleKillMessage.KillString[1]"
+msgstr "Frappe et fuite !"
+
+msgid "ONSVehicleKillMessage.KillString[2]"
+msgstr "Rage routière !"
+
+msgid "ONSVehicleKillMessage.KillString[3]"
+msgstr "Massacre motorisé !"
+
+msgid "ONSVehicleKillMessage.KillString[4]"
+msgstr "Galette !"
+
+msgid "ONSVehicleKillMessage.KillString[5]"
+msgstr "Oeil de lynx !"
+
+msgid "ONSVehicleKillMessage.KillString[6]"
+msgstr "Top gun !"
+
+msgid "ONSVehicleKillMessage.KillString[7]"
+msgstr "Plieur de tôle !"

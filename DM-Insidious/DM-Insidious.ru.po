@@ -1,0 +1,63 @@
+msgid ""
+msgstr ""
+"Language: ru\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain\n"
+"Content-Transfer-Encoding: 8bit; charset=UTF-8\n"
+
+msgid "LevelInfo0.Title"
+msgstr "Insidious"
+
+msgid "LevelInfo0.LevelEnterText"
+msgstr "DM-Insidious"
+
+msgid "LevelSummary.Title"
+msgstr "Insidious"
+
+msgid "LevelSummary.LevelEnterText"
+msgstr "DM-Insidious"
+
+msgid "ZoneInfo0.LocationName"
+msgstr "Настенные танки"
+
+msgid "ZoneInfo1.LocationName"
+msgstr "Комната с Биовинтовкой"
+
+msgid "ZoneInfo10.LocationName"
+msgstr "Восточные нижние залы"
+
+msgid "ZoneInfo11.LocationName"
+msgstr "Помещение с Осколочной пушкой"
+
+msgid "ZoneInfo12.LocationName"
+msgstr "Комната с Биовинтовкой"
+
+msgid "ZoneInfo13.LocationName"
+msgstr "Клонирующиеся танки"
+
+msgid "ZoneInfo14.LocationName"
+msgstr "Северные верхние залы"
+
+msgid "ZoneInfo15.LocationName"
+msgstr "Помещение с Осколочной пушкой"
+
+msgid "ZoneInfo2.LocationName"
+msgstr "Клонирующиеся танки"
+
+msgid "ZoneInfo3.LocationName"
+msgstr "Клонирующиеся танки"
+
+msgid "ZoneInfo4.LocationName"
+msgstr "Западные нижние залы"
+
+msgid "ZoneInfo6.LocationName"
+msgstr "Южные верхние залы"
+
+msgid "ZoneInfo7.LocationName"
+msgstr "Настенные танки"
+
+msgid "ZoneInfo8.LocationName"
+msgstr "Настенные танки"
+
+msgid "ZoneInfo9.LocationName"
+msgstr "Комната с вентилятором"

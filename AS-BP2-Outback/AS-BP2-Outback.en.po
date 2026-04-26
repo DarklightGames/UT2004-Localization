@@ -1,0 +1,354 @@
+msgid ""
+msgstr ""
+"Language: en\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain\n"
+"Content-Transfer-Encoding: 8bit; charset=UTF-8\n"
+
+msgid "ASOBJ_EnergyCore_Delivery0.ObjectiveName"
+msgstr "Hops addition"
+
+msgid "ASOBJ_EnergyCore_Delivery0.DestructionMessage"
+msgstr "Hops level at 3.2 %"
+
+msgid "ASOBJ_EnergyCore_Delivery0.ObjectiveDescription"
+msgstr "Hops addition"
+
+msgid "ASOBJ_EnergyCore_Delivery0.Objective_Info_Attacker"
+msgstr "Insert the Hops canister into the addition module"
+
+msgid "ASOBJ_EnergyCore_Delivery0.Objective_Info_Defender"
+msgstr "Stop the Hops canister from being inserted"
+
+msgid "ASOBJ_EnergyCore_Spawn0.PlayerDroppedMessage"
+msgstr " dropped the Hops Canister!"
+
+msgid "ASOBJ_EnergyCore_Spawn0.DroppedMessage"
+msgstr "Hops Canister dropped!"
+
+msgid "ASOBJ_EnergyCore_Spawn0.EnergyCorePickedUp"
+msgstr "Hops Canister picked up!"
+
+msgid "ASOBJ_EnergyCore_Spawn0.PlayerPickedUpEnergyCore"
+msgstr " picked up the Hops Canister!"
+
+msgid "ASOBJ_EnergyCore_Spawn0.PlayerCoreReset"
+msgstr "Hops Canister reset!"
+
+msgid "ASOBJ_EnergyCore_Spawn0.ObjectiveName"
+msgstr "Hops canister"
+
+msgid "ASOBJ_EnergyCore_Spawn0.DestructionMessage"
+msgstr "Hops canister located"
+
+msgid "ASOBJ_EnergyCore_Spawn0.ObjectiveDescription"
+msgstr "Hops canister"
+
+msgid "ASOBJ_EnergyCore_Spawn0.Objective_Info_Attacker"
+msgstr "Find and deliver the missing Hops canister."
+
+msgid "ASOBJ_EnergyCore_Spawn0.Objective_Info_Defender"
+msgstr "Defend the Hops canister."
+
+msgid "Action_DISPLAYMESSAGE0.Message"
+msgstr "Brewery gates are open"
+
+msgid "Action_DISPLAYMESSAGE3.Message"
+msgstr "The brewery has been breached...!"
+
+msgid "Action_DISPLAYMESSAGE4.Message"
+msgstr "Hops level at 9.8 % and holding"
+
+msgid "Action_DISPLAYMESSAGE5.Message"
+msgstr "Return to the pub to celebrate your victory..."
+
+msgid "Action_DISPLAYMESSAGE7.Message"
+msgstr "and catch the Bush Boys live on stage"
+
+msgid "DestroyableObjective_SM0.ObjectiveName"
+msgstr "Zero Beer Marketing Campaign"
+
+msgid "DestroyableObjective_SM0.DestructionMessage"
+msgstr "Billboard Destroyed!"
+
+msgid "DestroyableObjective_SM0.ObjectiveDescription"
+msgstr "Zero Beer Billboard"
+
+msgid "DestroyableObjective_SM0.Objective_Info_Attacker"
+msgstr "Stop the Zero Beer marketing campaign."
+
+msgid "DestroyableObjective_SM0.Objective_Info_Defender"
+msgstr "Protect the Zero Beer Billboards."
+
+msgid "DestroyableObjective_SM1.ObjectiveName"
+msgstr "Zero Beer Marketing Campaign"
+
+msgid "DestroyableObjective_SM1.DestructionMessage"
+msgstr "Billboard Destroyed!"
+
+msgid "DestroyableObjective_SM1.ObjectiveDescription"
+msgstr "Zero Beer Billboard"
+
+msgid "DestroyableObjective_SM1.Objective_Info_Attacker"
+msgstr "Stop the Zero Beer marketing campaign!"
+
+msgid "DestroyableObjective_SM1.Objective_Info_Defender"
+msgstr "Protect the Zero Beer Billboards."
+
+msgid "DestroyableObjective_SM10.ObjectiveName"
+msgstr "Brewery gate locks"
+
+msgid "DestroyableObjective_SM10.ObjectiveDescription"
+msgstr "Destroy Locks on Brewery gates."
+
+msgid "DestroyableObjective_SM10.Objective_Info_Attacker"
+msgstr "Destroy the Brewery gate locks."
+
+msgid "DestroyableObjective_SM10.Objective_Info_Defender"
+msgstr "Protect the Brewery gates."
+
+msgid "DestroyableObjective_SM11.ObjectiveName"
+msgstr "Brewery gate locks"
+
+msgid "DestroyableObjective_SM11.Objective_Info_Attacker"
+msgstr "Destroy the brewery gate locks"
+
+msgid "DestroyableObjective_SM11.Objective_Info_Defender"
+msgstr "Protect the brewery gates"
+
+msgid "DestroyableObjective_SM2.ObjectiveName"
+msgstr "Zero Beer Marketing Campaign"
+
+msgid "DestroyableObjective_SM2.DestructionMessage"
+msgstr "Billboard Destroyed!"
+
+msgid "DestroyableObjective_SM2.ObjectiveDescription"
+msgstr "Zero Beer Billboard"
+
+msgid "DestroyableObjective_SM2.Objective_Info_Attacker"
+msgstr "Stop the Zero Beer marketing campaign!"
+
+msgid "DestroyableObjective_SM2.Objective_Info_Defender"
+msgstr "Protect the Zero Beer Billboards."
+
+msgid "DestroyableObjective_SM4.ObjectiveName"
+msgstr "Zero Beer Marketing Campaign"
+
+msgid "DestroyableObjective_SM4.DestructionMessage"
+msgstr "Billboard Destroyed!"
+
+msgid "DestroyableObjective_SM4.ObjectiveDescription"
+msgstr "Zero Beer Billboard"
+
+msgid "DestroyableObjective_SM4.Objective_Info_Attacker"
+msgstr "Stop the Zero Beer marketing campaign!"
+
+msgid "DestroyableObjective_SM4.Objective_Info_Defender"
+msgstr "Protect the Zero Beer Billboards."
+
+msgid "DestroyableObjective_SM6.ObjectiveName"
+msgstr "Brewery gate locks"
+
+msgid "DestroyableObjective_SM6.Objective_Info_Attacker"
+msgstr "Destroy the brewery gate locks"
+
+msgid "DestroyableObjective_SM6.Objective_Info_Defender"
+msgstr "Protect the brewery gates"
+
+msgid "DestroyableObjective_SM9.ObjectiveName"
+msgstr "Zero Beer Marketing Campaign"
+
+msgid "DestroyableObjective_SM9.DestructionMessage"
+msgstr "Billboard Destroyed!"
+
+msgid "DestroyableObjective_SM9.ObjectiveDescription"
+msgstr "Zero Beer Billboard"
+
+msgid "DestroyableObjective_SM9.Objective_Info_Attacker"
+msgstr "Stop the Zero Beer marketing campaign!"
+
+msgid "DestroyableObjective_SM9.Objective_Info_Defender"
+msgstr "Protect the Zero Beer Billboards."
+
+msgid "Energybeer.ObjectiveName"
+msgstr "Beer canister"
+
+msgid "HoldObjective1.ObjectiveName"
+msgstr "The Pubs Main Valve"
+
+msgid "HoldObjective1.DestructionMessage"
+msgstr "Drainage valve opened!"
+
+msgid "HoldObjective1.ObjectiveDescription"
+msgstr "Main Pub Valve"
+
+msgid "HoldObjective1.Objective_Info_Attacker"
+msgstr "Open the Pub's Zero Beer drainage valve."
+
+msgid "HoldObjective1.Objective_Info_Defender"
+msgstr "Protect the Pub's Zero Beer drainage valve."
+
+msgid "HoldObjective2.ObjectiveName"
+msgstr "The Billabong Water Valve"
+
+msgid "HoldObjective2.DestructionMessage"
+msgstr "Billabong water sucessfully pumped!"
+
+msgid "HoldObjective2.ObjectiveDescription"
+msgstr "Brewery Valve"
+
+msgid "HoldObjective2.Objective_Info_Attacker"
+msgstr "Pump the fresh water to the brewery system."
+
+msgid "HoldObjective2.Objective_Info_Defender"
+msgstr "Keep the fresh water out of the brewery."
+
+msgid "HoldObjective3.ObjectiveName"
+msgstr "The Final Valve"
+
+msgid "HoldObjective3.DestructionMessage"
+msgstr "New beer has been distilled"
+
+msgid "HoldObjective3.ObjectiveDescription"
+msgstr "Fermentation Tanks"
+
+msgid "HoldObjective3.Objective_Info_Attacker"
+msgstr "Get the new beer into the fermentation tanks."
+
+msgid "HoldObjective3.Objective_Info_Defender"
+msgstr "Keep the new beer out of the fermentation tanks."
+
+msgid "HoldObjective4.ObjectiveName"
+msgstr "Billabong Flow Valve"
+
+msgid "HoldObjective4.DestructionMessage"
+msgstr "Billabong water sucessfully added."
+
+msgid "HoldObjective4.ObjectiveDescription"
+msgstr "Brewery Valve"
+
+msgid "HoldObjective4.Objective_Info_Attacker"
+msgstr "Open the Brew Tank water valve."
+
+msgid "HoldObjective4.Objective_Info_Defender"
+msgstr "Keep the Brew Tank Valve closed."
+
+msgid "LevelInfo0.Title"
+msgstr "AS-BP2-Outback"
+
+msgid "LevelSummary.Title"
+msgstr "AS-BP2-Outback"
+
+msgid "LevelSummary.Description"
+msgstr "City slickers just took over the outback's top brewery.  They've dumped your favorite beverage, replacing it with piss poor Zero Beer.|The grog's got no alcohol and tastes like a Bondi cigar!  Get over there pronto and sort this thing out...  before it takes over OZ!!"
+
+msgid "MyBurned.DeathString"
+msgstr "%o got to close to the flamage."
+
+msgid "MyBurned.FemaleSuicide"
+msgstr "%o played with fire, and lost"
+
+msgid "MyBurned.MaleSuicide"
+msgstr "%o played with fire, and lost"
+
+msgid "MyDrowned.DeathString"
+msgstr "%o went looking for the swagman"
+
+msgid "MyDrowned.FemaleSuicide"
+msgstr "%o went looking for the swagman"
+
+msgid "MyDrowned.MaleSuicide"
+msgstr "%o went looking for the swagman"
+
+msgid "PhysicsVolume0.LocationName"
+msgstr "Conveyor blets"
+
+msgid "SceneSubtitles1.SubTitles<0>"
+msgstr "Somewhere deep in the Australian outback..."
+
+msgid "SceneSubtitles1.SubTitles<2>"
+msgstr "trouble is brewing."
+
+msgid "SceneSubtitles1.SubTitles<4>"
+msgstr "First, your team will need to open the Pub's drainage valve and get rid of the old Zero Beer."
+
+msgid "SceneSubtitles1.SubTitles<6>"
+msgstr "Next, destroy the Zero Beer billboards to ruin their marketing campaign."
+
+msgid "SceneSubtitles1.SubTitles<8>"
+msgstr "In order to make new beer, you'll need to engage the lake's pumps and restore the flow of fresh water into the Brewery."
+
+msgid "SceneSubtitles1.SubTitles<10>"
+msgstr "Once the water is flowing, your team must storm the Brewery's main gates."
+
+msgid "SceneSubtitles1.SubTitles<12>"
+msgstr "When you're inside, open the intake valve to pump the fresh water into the brewing tanks."
+
+msgid "SceneSubtitles1.SubTitles<14>"
+msgstr "Find the missing Hops canister and add it to the Brew cycle."
+
+msgid "SceneSubtitles1.SubTitles<16>"
+msgstr "Once the hops are in, someone will need to activate the main switch and start the stirring paddles of the brew kettles."
+
+msgid "SceneSubtitles1.SubTitles<18>"
+msgstr "Finally, open the main valve to fill up the fermentation tanks with fresh beer."
+
+msgid "Trigger_ASMessageTrigger0.Message"
+msgstr "Billboards have been destroyed, proceed to the billabong"
+
+msgid "TriggeredObjective2.ObjectiveName"
+msgstr "Stirring Paddle Switch"
+
+msgid "TriggeredObjective2.DestructionMessage"
+msgstr "Stirring paddles activated."
+
+msgid "TriggeredObjective2.ObjectiveDescription"
+msgstr "Brew Kettles Main Switch"
+
+msgid "TriggeredObjective2.Objective_Info_Attacker"
+msgstr "Activate the Brew Kettles."
+
+msgid "TriggeredObjective2.Objective_Info_Defender"
+msgstr "Keep the Brew Kettles shut down"
+
+msgid "Volume0.LocationName"
+msgstr "In the Pub"
+
+msgid "WaterVolume0.LocationName"
+msgstr "Billabong water"
+
+msgid "WaterVolume1.LocationName"
+msgstr "Fermenting beer"
+
+msgid "WaterVolume2.LocationName"
+msgstr "Beer tank"
+
+msgid "WaterVolume3.LocationName"
+msgstr "Under Water in Billiabong"
+
+msgid "ZoneInfo0.LocationName"
+msgstr "Outback"
+
+msgid "ZoneInfo1.LocationName"
+msgstr "Brewery Shipping"
+
+msgid "ZoneInfo2.LocationName"
+msgstr "Brewery Production"
+
+msgid "ZoneInfo3.LocationName"
+msgstr "Back at the Pub"
+
+msgid "beercanister.PlayerDroppedMessage"
+msgstr " dropped the Hops canister!"
+
+msgid "beercanister.DroppedMessage"
+msgstr "Hops canister dropped!"
+
+msgid "beercanister.EnergyCorePickedUp"
+msgstr "Hops canister picked up!"
+
+msgid "beercanister.PlayerPickedUpEnergyCore"
+msgstr " picked up the Hops canister!"
+
+msgid "beercanister.PlayerCoreReset"
+msgstr "Hops canister reset!"

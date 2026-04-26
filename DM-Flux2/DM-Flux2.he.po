@@ -1,0 +1,33 @@
+msgid ""
+msgstr ""
+"Language: he\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain\n"
+"Content-Transfer-Encoding: 8bit; charset=UTF-8\n"
+
+msgid "LevelInfo0.Title"
+msgstr "Flux 2"
+
+msgid "LevelSummary.Title"
+msgstr "Flux 2"
+
+msgid "Volume5.LocationName"
+msgstr "תירוחאה הטמסה"
+
+msgid "Volume6.LocationName"
+msgstr "הכוראה הפמרה רוזא"
+
+msgid "Volume7.LocationName"
+msgstr "הכוראה הפמרה רוזא"
+
+msgid "Volume8.LocationName"
+msgstr "ימדקה רוזאה"
+
+msgid "Volume9.LocationName"
+msgstr "רבעמה רוזא"
+
+msgid "ZoneInfo0.LocationName"
+msgstr "םינפב"
+
+msgid "ZoneInfo1.LocationName"
+msgstr "ץוחב"

@@ -1,0 +1,48 @@
+msgid ""
+msgstr ""
+"Language: he\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain\n"
+"Content-Transfer-Encoding: 8bit; charset=UTF-8\n"
+
+msgid "LevelInfo0.Title"
+msgstr "Pistola Battle Grounds"
+
+msgid "LevelSummary.Title"
+msgstr "Pistola Battle Grounds"
+
+msgid "LevelSummary.Description"
+msgstr "?ילש Pistola-ה הפיא .הזע ברק תריז רוציל ידכ תיתיישעתה תולכירדאה לש םיחושקה םיווקה םע עבטה לש ויפוי תא בלשמ תכתמו ןוטבמ הזה םואתה םחתמה"
+
+msgid "ZoneInfo0.LocationName"
+msgstr "ץוחב"
+
+msgid "ZoneInfo1.LocationName"
+msgstr "לוחכה לגדה רדח"
+
+msgid "ZoneInfo11.LocationName"
+msgstr "םודאה לגדה רדח"
+
+msgid "ZoneInfo12.LocationName"
+msgstr "A םודאה ימינפה ףגאה"
+
+msgid "ZoneInfo13.LocationName"
+msgstr "B םודאה ימינפה ףגאה"
+
+msgid "ZoneInfo14.LocationName"
+msgstr "המודאה Flak-ה תאובמ"
+
+msgid "ZoneInfo15.LocationName"
+msgstr "A המודאה האובמה"
+
+msgid "ZoneInfo2.LocationName"
+msgstr "A לוחכה ימינפה ףגאה"
+
+msgid "ZoneInfo3.LocationName"
+msgstr "B לוחכה ימינפה ףגאה"
+
+msgid "ZoneInfo4.LocationName"
+msgstr "הלוחכה Flak-ה תאובמ"
+
+msgid "ZoneInfo5.LocationName"
+msgstr "A הלוחכה האובמה"

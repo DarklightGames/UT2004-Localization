@@ -1,0 +1,57 @@
+msgid ""
+msgstr ""
+"Language: es\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain\n"
+"Content-Transfer-Encoding: 8bit; charset=UTF-8\n"
+
+msgid "LevelInfo0.Title"
+msgstr "Dragón Lunar"
+
+msgid "LevelSummary.Title"
+msgstr "Dragón Lunar"
+
+msgid "LevelSummary.Description"
+msgstr "En las profundidades de la antigua Corea, escondida en lo alto de la montaña del Dragón lunar, arrecia la batalla entre valientes guerreros."
+
+msgid "Volume10.LocationName"
+msgstr "Sala de Bandera Roja"
+
+msgid "Volume11.LocationName"
+msgstr "Entradas de Base Roja"
+
+msgid "Volume12.LocationName"
+msgstr "Cueva Central"
+
+msgid "Volume14.LocationName"
+msgstr "Lado de Escudo Azul"
+
+msgid "Volume17.LocationName"
+msgstr "Entradas de Base Azul"
+
+msgid "Volume18.LocationName"
+msgstr "Centro Azul"
+
+msgid "Volume19.LocationName"
+msgstr "Zona Fortificada Azul"
+
+msgid "Volume20.LocationName"
+msgstr "Zona Fortificada Roja"
+
+msgid "Volume21.LocationName"
+msgstr "Cueva Central"
+
+msgid "Volume3.LocationName"
+msgstr "Centro Rojo"
+
+msgid "Volume6.LocationName"
+msgstr "Lado de Escudo Rojo"
+
+msgid "Volume7.LocationName"
+msgstr "Ruta Lateral Roja"
+
+msgid "Volume8.LocationName"
+msgstr "Ruta Lateral Azul"
+
+msgid "Volume9.LocationName"
+msgstr "Sala de Bandera Azul"

@@ -1,0 +1,27 @@
+msgid ""
+msgstr ""
+"Language: he\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain\n"
+"Content-Transfer-Encoding: 8bit; charset=UTF-8\n"
+
+msgid "LevelInfo0.Title"
+msgstr "The Junkyard"
+
+msgid "LevelInfo0.LevelEnterText"
+msgstr "תואטורגה בכוכל אבה ךורב"
+
+msgid "LevelSummary.Title"
+msgstr "The Junkyard"
+
+msgid "LevelSummary.Description"
+msgstr ".המרעל דוע ופיסות קר ךירבחו התא .תומלש תויצזיליוויצ לש תלוספה התחונמ ןאכ האצמ םינדיע ךרואל"
+
+msgid "LevelSummary.LevelEnterText"
+msgstr "תואטורגה בכוכל אבה ךורב"
+
+msgid "ZoneInfo0.LocationName"
+msgstr "תואטורגב םידובא"
+
+msgid "ZoneInfo1.LocationName"
+msgstr "תואטורגב םידובא"

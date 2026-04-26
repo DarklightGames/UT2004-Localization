@@ -1,0 +1,18 @@
+msgid ""
+msgstr ""
+"Language: en\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain\n"
+"Content-Transfer-Encoding: 8bit; charset=UTF-8\n"
+
+msgid "Public.Preferences.Caption"
+msgstr "Webserver"
+
+msgid "Public.Preferences.Parent"
+msgstr "Networking"
+
+msgid "Public.Preferences.Class"
+msgstr "UWeb.WebServer"
+
+msgid "WebResponse.CharSet"
+msgstr "iso-8859-1"

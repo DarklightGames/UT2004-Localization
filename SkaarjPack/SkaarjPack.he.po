@@ -1,0 +1,258 @@
+msgid ""
+msgstr ""
+"Language: he\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain\n"
+"Content-Transfer-Encoding: 8bit; charset=UTF-8\n"
+
+msgid "DamTypeBelch.DeathString"
+msgstr ".Gasbag ידיב הלצנ %o"
+
+msgid "DamTypeBelch.FemaleSuicide"
+msgstr ".ומצע תא ץצופ Gasbag"
+
+msgid "DamTypeBelch.MaleSuicide"
+msgstr ".ומצע תא ץצופ Gasbag"
+
+msgid "DamTypeBruteRocket.DeathString"
+msgstr ".Brute-מ הטקר ףטח %o"
+
+msgid "DamTypeBruteRocket.FemaleSuicide"
+msgstr ".ידמ םדקומ ולש הטקרה תא הרי Brute"
+
+msgid "DamTypeBruteRocket.MaleSuicide"
+msgstr ".ידמ םדקומ ולש הטקרה תא הרי Brute"
+
+msgid "DamTypeKrallBolt.DeathString"
+msgstr ".Krall-מ םרז ףטח %o"
+
+msgid "DamTypeSkaarjProj.DeathString"
+msgstr ".Skaarj ידיב ךרחנ %o"
+
+msgid "DamTypeWarlordRocket.DeathString"
+msgstr ".Warlord ידיב ןיטולחל דמשוה %o"
+
+msgid "DamTypeWarlordRocket.FemaleSuicide"
+msgstr ".ידמ םדקומ ולש הטקרה תא הרי Warlord"
+
+msgid "DamTypeWarlordRocket.MaleSuicide"
+msgstr ".ידמ םדקומ ולש הטקרה תא הרי Warlord"
+
+msgid "HUDInvasion.YouveLostTheMatch"
+msgstr "תכשמנ השילפה"
+
+msgid "Invasion.InvasionPropText[0]"
+msgstr "החיתפ לג"
+
+msgid "Invasion.InvasionPropText[1]"
+msgstr "םויס לג"
+
+msgid "Invasion.InvasionPropText[2]"
+msgstr "םילג תרוצת"
+
+msgid "Invasion.InvasionPropText[3]"
+msgstr "םישלופ"
+
+msgid "Invasion.InvasionPropText[4]"
+msgstr "לגה רפסמ"
+
+msgid "Invasion.InvasionPropText[5]"
+msgstr "יברמ םישלופ רפסמ"
+
+msgid "Invasion.InvasionPropText[6]"
+msgstr "ךשמ"
+
+msgid "Invasion.InvasionPropText[7]"
+msgstr "ישוק תמר"
+
+msgid "Invasion.InvasionDescText[0]"
+msgstr ".הפמל עיגיש ןושארה תוצלפמה לג תא ןייצ"
+
+msgid "Invasion.InvasionDescText[1]"
+msgstr ".הפמה תא םילשהל ידכ סיבהל שיש ןורחאה לגה תא ןייצ"
+
+msgid "Invasion.InvasionDescText[2]"
+msgstr ".לג לכ לש םינייפאמה תא רדגה"
+
+msgid "Invasion.InvasionDescText[3]"
+msgstr "הרדגהל לגה תא רחב"
+
+msgid "Invasion.InvasionDescText[4]"
+msgstr ".הזה לגהמ קלח תויהל הרומאש תצלפמ לכ דיל ןמס"
+
+msgid "Invasion.InvasionDescText[5]"
+msgstr ".תינמז-וב הפמב תויהל תולוכיש תוצלפמ לש תיברמה תומכה"
+
+msgid "Invasion.InvasionDescText[6]"
+msgstr ".ךשמיהל רומא לגהש )תוינשב( ןמזה ךשמ"
+
+msgid "Invasion.InvasionDescText[7]"
+msgstr "םישלופה לש תיסחיה היצנגילטניאה תמר תא ןווכמ"
+
+msgid "Invasion.SPBotDesc"
+msgstr ".ףרטצהל םיכירצש 2 Invasion)-ב םומיסקמ( םיטובה רפסמ תא ןייצ"
+
+msgid "Invasion.GameName"
+msgstr "Invasion"
+
+msgid "Invasion.Description"
+msgstr ".תופקותה תוצלפמה ילג לומ רשפאה לככ בר ןמז דמעמ קיזחהל ךילע ,םינקחשה ראש םע דחי"
+
+msgid "Invasion.GIPropsDisplayText[0]"
+msgstr "תוצלפמה תונמוימ"
+
+msgid "Invasion.GIPropDescText[0]"
+msgstr ".תושלופה תוצלפמה לש תונמוימה תמר תא עבק"
+
+msgid "InvasionDeathMessage.SomeoneString"
+msgstr "תצלפמ"
+
+msgid "InvasionMessage.OutMessage"
+msgstr "!ץוחב"
+
+msgid "InvasionWaveConfig.WCFGClose.Caption"
+msgstr "רוגס"
+
+msgid "InvasionWaveConfig.WCFGCreat01.Caption"
+msgstr "Pupae"
+
+msgid "InvasionWaveConfig.WCFGCreat01.Hint"
+msgstr "Skaarj Pupae."
+
+msgid "InvasionWaveConfig.WCFGCreat02.Caption"
+msgstr "Razor Fly"
+
+msgid "InvasionWaveConfig.WCFGCreat02.Hint"
+msgstr "Razor Fly."
+
+msgid "InvasionWaveConfig.WCFGCreat03.Caption"
+msgstr "Manta"
+
+msgid "InvasionWaveConfig.WCFGCreat03.Hint"
+msgstr "Manta."
+
+msgid "InvasionWaveConfig.WCFGCreat04.Caption"
+msgstr "Krall"
+
+msgid "InvasionWaveConfig.WCFGCreat04.Hint"
+msgstr "Krall."
+
+msgid "InvasionWaveConfig.WCFGCreat05.Caption"
+msgstr "Elite Krall"
+
+msgid "InvasionWaveConfig.WCFGCreat05.Hint"
+msgstr "Elite Krall."
+
+msgid "InvasionWaveConfig.WCFGCreat06.Caption"
+msgstr "Gasbag"
+
+msgid "InvasionWaveConfig.WCFGCreat06.Hint"
+msgstr "Gasbag."
+
+msgid "InvasionWaveConfig.WCFGCreat07.Caption"
+msgstr "Brute"
+
+msgid "InvasionWaveConfig.WCFGCreat07.Hint"
+msgstr "Brute."
+
+msgid "InvasionWaveConfig.WCFGCreat08.Caption"
+msgstr "Skaarj"
+
+msgid "InvasionWaveConfig.WCFGCreat08.Hint"
+msgstr "Skaarj."
+
+msgid "InvasionWaveConfig.WCFGCreat09.Caption"
+msgstr "Behemoth"
+
+msgid "InvasionWaveConfig.WCFGCreat09.Hint"
+msgstr "Behemoth."
+
+msgid "InvasionWaveConfig.WCFGCreat10.Caption"
+msgstr "Ice Skaarj"
+
+msgid "InvasionWaveConfig.WCFGCreat10.Hint"
+msgstr "Ice Skaarj."
+
+msgid "InvasionWaveConfig.WCFGCreat11.Caption"
+msgstr "Fire Skaarj"
+
+msgid "InvasionWaveConfig.WCFGCreat11.Hint"
+msgstr "Fire Skaarj."
+
+msgid "InvasionWaveConfig.WCFGCreat12.Caption"
+msgstr "Warlord"
+
+msgid "InvasionWaveConfig.WCFGCreat12.Hint"
+msgstr "Warlord."
+
+msgid "InvasionWaveConfig.WCFGCreat13.Caption"
+msgstr "Pupae"
+
+msgid "InvasionWaveConfig.WCFGCreat13.Hint"
+msgstr "Skaarj Pupae."
+
+msgid "InvasionWaveConfig.WCFGCreat14.Caption"
+msgstr "Pupae"
+
+msgid "InvasionWaveConfig.WCFGCreat14.Hint"
+msgstr "Skaarj Pupae."
+
+msgid "InvasionWaveConfig.WCFGCreat15.Caption"
+msgstr "Razor Fly"
+
+msgid "InvasionWaveConfig.WCFGCreat15.Hint"
+msgstr "Razor Fly."
+
+msgid "InvasionWaveConfig.WCFGCreat16.Caption"
+msgstr "Razor Fly"
+
+msgid "InvasionWaveConfig.WCFGCreat16.Hint"
+msgstr "Razor Fly."
+
+msgid "InvasionWaveConfig.WCFGDifficulty.Hint"
+msgstr ".הזה לגב תוצלפמה תויהל תוכירצ םישק המכ"
+
+msgid "InvasionWaveConfig.WCFGDuration.Caption"
+msgstr "ךשמ"
+
+msgid "InvasionWaveConfig.WCFGDuration.Hint"
+msgstr ".לג לכ ךשמיהל רומא ןמז המכ"
+
+msgid "InvasionWaveConfig.WCFGLabel1.Caption"
+msgstr "...לג לכ רדגה"
+
+msgid "InvasionWaveConfig.WCFGLabel2.Caption"
+msgstr "ישוק תמר"
+
+msgid "InvasionWaveConfig.WCFGReset.Caption"
+msgstr "ספא"
+
+msgid "InvasionWaveConfig.WCFGWaveNo.Caption"
+msgstr "לג ׳סמ"
+
+msgid "InvasionWaveConfig.WCFGWaveNo.Hint"
+msgstr ".םיאתהל לג הזיא רחב"
+
+msgid "MeleeDamage.DeathString"
+msgstr ".רתוב %o"
+
+msgid "MeleeDamage.FemaleSuicide"
+msgstr ".הכתחנ %o"
+
+msgid "MeleeDamage.MaleSuicide"
+msgstr ".ךתחנ %o"
+
+msgid "ScoreboardInvasion.TeamScoreString"
+msgstr "הצובקה דוקינ"
+
+msgid "ScoreboardInvasion.WaveString"
+msgstr "לג"
+
+msgid "TAB_IAInvasion.IAInvasionInitialWave.Caption"
+msgstr "החיתפ לג"
+
+msgid "TAB_IAInvasion.IAInvasionInitialWave.Hint"
+msgstr ".החיתפה לג תא רחב"
+
+msgid "TAB_IAInvasion.IAInvasionWaveConfig.Caption"
+msgstr "םילג רדגה"

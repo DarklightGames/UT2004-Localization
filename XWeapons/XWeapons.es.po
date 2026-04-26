@@ -1,0 +1,372 @@
+msgid ""
+msgstr ""
+"Language: es\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain\n"
+"Content-Transfer-Encoding: 8bit; charset=UTF-8\n"
+
+msgid "AssaultAmmo.ItemName"
+msgstr "Balas"
+
+msgid "AssaultAmmoPickup.PickupMessage"
+msgstr "Has recogido una caja de granadas y balas."
+
+msgid "AssaultRifle.Description"
+msgstr "Barato y fácil de producir en la mayoría de las colonias, el AR770 proporciona una solución de combate del calibre 5,56 mm, ligera y muy efectiva contra enemigos sin armadura. Con una penetración de armadura moderada tirando a pobre, el mejor papel para este rifle es como arma de apoyo ligero. El accesorio opcional, el Lanzagraandas M355, aporta la potencia de fuego suficiente como para que sea efectiva contra enemigos que lleven armadura pesada. Recoge un segundo Rifle de Asalto para duplicar tu potencia de fuego."
+
+msgid "AssaultRifle.ItemName"
+msgstr "Rifle de Asalto"
+
+msgid "AssaultRiflePickup.PickupMessage"
+msgstr "Has recogido el Rifle de Asalto."
+
+msgid "BallAmmo.ItemName"
+msgstr "Munición de Bolas"
+
+msgid "BallLauncher.ItemName"
+msgstr "Lanzador de Bolas"
+
+msgid "BioAmmo.ItemName"
+msgstr "Cieno para Bio Rifle"
+
+msgid "BioAmmoPickup.PickupMessage"
+msgstr "Has recogido munición de Bio Rifle"
+
+msgid "BioRifle.Description"
+msgstr "El Bio Rifle GES sigue siendo una de las armas más controvertidas del Torneo. Amada por algunos, denostada por otros, el Bio Rifle ha sido objeto de un largo debate acerca de su utilidad. Algunos puristas del Torneo argumentan que es el equivalente de un cobarde campo de minas. Otros señalan que mejora las capacidades tácticas de los combatientes defensivos. A pesar del debate, el arma proporciona fuego rápido en una zona amplia con su disparo primario y un disparo sencillo, con diferentes posibilidades con el secundario. En términos comunes, viene a ser como acribillar una zona con pequeños globos de biocieno o lanzar un enorme globo hacia el objetivo."
+
+msgid "BioRifle.ItemName"
+msgstr "Bio Rifle"
+
+msgid "BioRiflePickup.PickupMessage"
+msgstr "Has recogido el Bio Rifle"
+
+msgid "DamTypeAssaultBullet.DeathString"
+msgstr "%k ha ventilado con su Rifle de Asalto a %o."
+
+msgid "DamTypeAssaultBullet.FemaleSuicide"
+msgstr "%o se ha asaltado a sí misma."
+
+msgid "DamTypeAssaultBullet.MaleSuicide"
+msgstr "%o se ha asaltado a sí mismo."
+
+msgid "DamTypeAssaultGrenade.DeathString"
+msgstr "%o ha tratado de comerse la granada de %k."
+
+msgid "DamTypeAssaultGrenade.FemaleSuicide"
+msgstr "%o ha saltado sobre su propia granada."
+
+msgid "DamTypeAssaultGrenade.MaleSuicide"
+msgstr "%o ha saltado sobre su propia granada."
+
+msgid "DamTypeBioGlob.DeathString"
+msgstr "%k ha disuelto a %o con su Bio Rifle."
+
+msgid "DamTypeBioGlob.FemaleSuicide"
+msgstr "%o se ha bañado con su propio limo."
+
+msgid "DamTypeBioGlob.MaleSuicide"
+msgstr "%o se ha bañado con su propio limo."
+
+msgid "DamTypeFlakChunk.DeathString"
+msgstr "%k ha convertido en jirones a %o con su Cañón Antiaéreo."
+
+msgid "DamTypeFlakChunk.FemaleSuicide"
+msgstr "%o se ha perforado con su propia metralla."
+
+msgid "DamTypeFlakChunk.MaleSuicide"
+msgstr "%o se ha perforado con su propia metralla."
+
+msgid "DamTypeFlakShell.DeathString"
+msgstr "La metralla de %k ha destripado a %o."
+
+msgid "DamTypeFlakShell.FemaleSuicide"
+msgstr "%o se ha hecho volar en pedazos con su propia metralla."
+
+msgid "DamTypeFlakShell.MaleSuicide"
+msgstr "%o se ha hecho volar en pedazos con su propia metralla."
+
+msgid "DamTypeIonBlast.DeathString"
+msgstr "¡%k ha ANIQUILADO a %o!"
+
+msgid "DamTypeIonBlast.FemaleSuicide"
+msgstr "¡%o ha sido ANIQUILADA!"
+
+msgid "DamTypeIonBlast.MaleSuicide"
+msgstr "¡%o ha sido ANIQUILADO!"
+
+msgid "DamTypeLinkPlasma.DeathString"
+msgstr "%k le ha servido a %o una ración extra de plasma."
+
+msgid "DamTypeLinkPlasma.FemaleSuicide"
+msgstr "%o se ha frito en su propio jugo gracias a su habilidad con el plasma."
+
+msgid "DamTypeLinkPlasma.MaleSuicide"
+msgstr "%o se ha frito en su propio jugo gracias a su habilidad con el plasma."
+
+msgid "DamTypeLinkShaft.DeathString"
+msgstr "%k ha empalado a %o con su rayo verde."
+
+msgid "DamTypeLinkShaft.FemaleSuicide"
+msgstr "%o ha logrado empalarse ella solita."
+
+msgid "DamTypeLinkShaft.MaleSuicide"
+msgstr "%o ha logrado empalarse él solito."
+
+msgid "DamTypeMinigunBullet.DeathString"
+msgstr "%k ha barrido a %o con su Ametralladora."
+
+msgid "DamTypeMinigunBullet.FemaleSuicide"
+msgstr "%o ha apuntado su Ametralladora donde no debía."
+
+msgid "DamTypeMinigunBullet.MaleSuicide"
+msgstr "%o ha apuntado su Ametralladora donde no debía."
+
+msgid "DamTypeRedeemer.DeathString"
+msgstr "¡%k ha PULVERIZADO a %o!"
+
+msgid "DamTypeRedeemer.FemaleSuicide"
+msgstr "¡%o ha sido PULVERIZADA!"
+
+msgid "DamTypeRedeemer.MaleSuicide"
+msgstr "¡%o ha sido PULVERIZADO!"
+
+msgid "DamTypeRocket.DeathString"
+msgstr "%o se ha montado en el cohete de %k al infinito y más allá."
+
+msgid "DamTypeRocket.FemaleSuicide"
+msgstr "%o ha disparado su cohete demasiado pronto."
+
+msgid "DamTypeRocket.MaleSuicide"
+msgstr "%o ha disparado su cohete demasiado pronto."
+
+msgid "DamTypeShieldImpact.DeathString"
+msgstr "%k ha pulverizado a %o con su Cañón Protector."
+
+msgid "DamTypeShieldImpact.FemaleSuicide"
+msgstr "%o se ha esparcido demasiado."
+
+msgid "DamTypeShieldImpact.MaleSuicide"
+msgstr "%o se ha esparcido demasiado."
+
+msgid "DamTypeShockBall.DeathString"
+msgstr "%k ha aniquilado a %o con su Núcleo de Choque."
+
+msgid "DamTypeShockBall.FemaleSuicide"
+msgstr "%o ha estirado la pata gracias a su propio Núcleo de Choque."
+
+msgid "DamTypeShockBall.MaleSuicide"
+msgstr "%o ha estirado la pata gracias a su propio Núcleo de Choque."
+
+msgid "DamTypeShockBeam.DeathString"
+msgstr "%o ha alcanzado de manera trágica la iluminación gracias al Haz de Choque de %k."
+
+msgid "DamTypeShockBeam.FemaleSuicide"
+msgstr "%o ha conseguido, de alguna manera, dispararse con su propio Rifle de Choque."
+
+msgid "DamTypeShockBeam.MaleSuicide"
+msgstr "%o ha conseguido, de alguna manera, dispararse con su propio Rifle de Choque."
+
+msgid "DamTypeShockCombo.DeathString"
+msgstr "%o no ha podido evitar el impacto del Combo de Choque de %k."
+
+msgid "DamTypeShockCombo.FemaleSuicide"
+msgstr "%o ha cometido un error táctico con su Combo de Choque."
+
+msgid "DamTypeShockCombo.MaleSuicide"
+msgstr "%o ha cometido un error táctico con su Combo de Choque."
+
+msgid "DamTypeSniperHeadShot.DeathString"
+msgstr "El cráneo de %o ha sido churruscado por el Arma Eléctrica de %k."
+
+msgid "DamTypeSniperHeadShot.FemaleSuicide"
+msgstr "%o ha violado las leyes del espacio tiempo para abatirse a sí misma."
+
+msgid "DamTypeSniperHeadShot.MaleSuicide"
+msgstr "%o ha violado las leyes del espacio tiempo para abatirse a sí mismo."
+
+msgid "DamTypeSniperShot.DeathString"
+msgstr "%o ha cabalgado el relámpago de %k."
+
+msgid "DamTypeSniperShot.FemaleSuicide"
+msgstr "%o ha tenido una experiencia electrificante."
+
+msgid "DamTypeSniperShot.MaleSuicide"
+msgstr "%o ha tenido una experiencia electrificante."
+
+msgid "DamTypeTeleFrag.DeathString"
+msgstr "%k ha esparcido los átomos de %o."
+
+msgid "DamTypeTeleFrag.FemaleSuicide"
+msgstr "%o intentó llegar donde nadie había ido antes."
+
+msgid "DamTypeTeleFrag.MaleSuicide"
+msgstr "%o intentó llegar donde nadie había ido antes."
+
+msgid "FlakAmmo.ItemName"
+msgstr "Proyectiles Antiaéreos"
+
+msgid "FlakAmmoPickup.PickupMessage"
+msgstr "Has recogido 10 Proyectiles Antiaéreos."
+
+msgid "FlakCannon.Description"
+msgstr "La serie 7 de cañones de dardos de Trident Defensive Technologies ha evolucionado en su nueva versión, el MK3 \"Negociador\". Los dardos ionizados son capaces de producir quemaduras de segundo y tercer grado en tejidos orgánicos, cauterizando la herida de manera instantánea.||Las cargas explosivas se pueden liberar de dos maneras diferentes: una rociada de dardos ionizados que sale del cañón o en forma de granadas de fragmentación que explotan por impacto sembrando los alrededores con una lluvia de dardos."
+
+msgid "FlakCannon.ItemName"
+msgstr "Cañón Antiaéreo"
+
+msgid "FlakCannonPickup.PickupMessage"
+msgstr "Has recogido el Cañón Antiaéreo."
+
+msgid "GrenadeAmmo.ItemName"
+msgstr "Granadas"
+
+msgid "LinkAmmo.ItemName"
+msgstr "Munición de Enlazadora"
+
+msgid "LinkAmmoPickup.PickupMessage"
+msgstr "Has recogido Cargas de Enlazadora."
+
+msgid "LinkGun.Description"
+msgstr "Los sistemas de Armas Dinámicas Riordan combinan los mejores diseños de armas imperiales y humanos en el Rifle de Plasma Avanzado v23, conocido como la Enlazadora.|Aunque el modo primario de disparo sigue siendo el mismo que en el anterior proyector de plasma, el modo secundario (antorcha de plasma) ha sido sustituido por un escáner activo y conmutable de matriz energética. Cuando contacta con un compañero de equipo se convierte en un haz inofensivo de transporte.|El haz de transporte descarga energía de las células del arma, potenciando la salida del arma del jugador apuntado. Debe advertirse que los jugadores que estén potenciando a un compañero son incapaces de defenderse a sí mismos."
+
+msgid "LinkGun.ItemName"
+msgstr "Arma Enlazadora"
+
+msgid "LinkGunPickup.PickupMessage"
+msgstr "Has recogido el Arma Enlazadora."
+
+msgid "Minigun.Description"
+msgstr "El cañón rotatorio Schultz-Metzger T23-A 23mm es capaz de disparar tanto munición de alta velocidad sin casquillo como con casquillo. Con un peso en vacío de 8 kilogramos, el T23 es portátil y manejable, pudiéndose llevar a la espalda si viene equipada con la correa de transporte.|El T23-A es el cañón rotatorio preferido del soldado bien informado."
+
+msgid "Minigun.ItemName"
+msgstr "Ametralladora"
+
+msgid "MinigunAmmo.ItemName"
+msgstr "Balas"
+
+msgid "MinigunAmmoPickup.PickupMessage"
+msgstr "Has recogido 50 balas."
+
+msgid "MinigunPickup.PickupMessage"
+msgstr "Has recogido la Ametralladora."
+
+msgid "MutArena.ArenaDisplayText"
+msgstr "Arma de Estadio"
+
+msgid "MutArena.ArenaDescText"
+msgstr "Determina qué arma se usará durante el encuentro en el estadio"
+
+msgid "MutArena.FriendlyName"
+msgstr "Estadio"
+
+msgid "MutArena.Description"
+msgstr "Reemplazar armas y munición en mapa."
+
+msgid "MutNoSuperWeapon.FriendlyName"
+msgstr "Sin Superarmas"
+
+msgid "MutNoSuperWeapon.Description"
+msgstr "Elimina las Superarmas de la partida."
+
+msgid "Painter.Description"
+msgstr "El Emisor de Iones parece inofensivo a primera vista, ya que su disparo primario emite un haz de láser de baja energía que no causa daños. Pocos segundos después, un gigantesco Cañón Orbital de Iones, de varios gigawatios, disparará contra el objetivo, neutralizando a todos los combatientes de los alrededores.||El emisor es un dispositivo de puntería a distancia que se usa para apuntar y disparar el Cañón de Iones VAPOR. El emisor de iones proporciona más precisión mediante una mira telescópica que se activa de manera sencilla, con el modo secundario de disparo del arma.|Una vez que el emisor de iones se ha usado para designar un blanco, es muy recomendable que el usuario ponga toda la distancia posible entre él y el área de efecto del arma."
+
+msgid "Painter.ItemName"
+msgstr "Emisor de Iones"
+
+msgid "PainterPickup.PickupMessage"
+msgstr "Has recogido el Emisor de Iones."
+
+msgid "Redeemer.Description"
+msgstr "La primera vez que veas en acción este dispositivo nuclear en miniatura, estarás de acuerdo en que es el arma más poderosa del Torneo.|Con el disparo primario, lanza un misil lento pero tremendamente devastador; y ten cuidado de estar fuera del impresionante radio de acción del Redentor antes de que impacte. El disparo secundario te permite guiar el cohete personalmente, con una vista desde el mismo.||De todas maneras, no olvides que mientras apuntas el proyectil del Redentor, eres vulnerable. Debido al enorme volumen de su munición, se queda sin cargas después de un disparo."
+
+msgid "Redeemer.ItemName"
+msgstr "Redentor"
+
+msgid "RedeemerAmmo.ItemName"
+msgstr "Munición de Redentor"
+
+msgid "RedeemerPickup.PickupMessage"
+msgstr "Has recogido el Redentor."
+
+msgid "RocketAmmo.ItemName"
+msgstr "Cohetes"
+
+msgid "RocketAmmoPickup.PickupMessage"
+msgstr "Has recogido un Paquete de Cohetes."
+
+msgid "RocketLauncher.Description"
+msgstr "El Lanzacohetes de Triple Cañón Trident es muy popular entre los competidores que buscan una buena relación poder destructivo-precio. El sistema rotatorio de carga trasera está diseñado para disparos simples o múltiples, permitiendo disparar hasta tres cohetes no guiados hacia el objetivo.|Los proyectiles están diseñados para producir la mayor cantidad de daños de impacto en el objetivo y en los alrededores."
+
+msgid "RocketLauncher.ItemName"
+msgstr "Lanzacohetes"
+
+msgid "RocketLauncherPickup.PickupMessage"
+msgstr "Has recogido el Lanzacohetes."
+
+msgid "ShieldAmmo.ItemName"
+msgstr "Carga Protectora"
+
+msgid "ShieldGun.Description"
+msgstr "El Dispositivo de Control de Motines Kemphler DD280 tiene la capacidad de resistir y reflejar proyectiles y haces de energía. El plasma inflinge daños masivos, desgarrando tejidos, pulverizando órganos y llenando el flujo sanguíneo de peligrosas burbujas de gas.||Este arma está pensada para combates en distancias cortas, pero si se usa con habilidad es tan peligrosa como cualquier otra."
+
+msgid "ShieldGun.ItemName"
+msgstr "Cañón Protector"
+
+msgid "ShieldGunPickup.PickupMessage"
+msgstr "Has recogido el Cañón Protector."
+
+msgid "ShockAmmo.ItemName"
+msgstr "Núcleo de Choque"
+
+msgid "ShockAmmoPickup.PickupMessage"
+msgstr "Has recogido un Núcleo de Choque."
+
+msgid "ShockRifle.Description"
+msgstr "El rifle de choque ASMD ha cambiado muy poco desde su incorporación a los Torneos. El ASMD proporciona dos modos de disparo diferentes capaces de actuar en sintonía para neutralizar oponentes en una onda devastadora.||Esta combinación de ataques se logra cuando el operador del arma utiliza el modo secundario para enviar una carga de plasma al objetivo.|Una vez que el lento plasma está cerca del objetivo, el operador utiliza el rayo de fotones sobre el núcleo de plasma, desencadenando la energía de los antifotones contenidos en el campo electromagnético del plasma."
+
+msgid "ShockRifle.ItemName"
+msgstr "Rifle de Choque"
+
+msgid "ShockRiflePickup.PickupMessage"
+msgstr "Has recogido el Rifle de Choque."
+
+msgid "SniperAmmo.ItemName"
+msgstr "Cargas Eléctricas"
+
+msgid "SniperAmmoPickup.PickupMessage"
+msgstr "Has recogido Munición Eléctrica."
+
+msgid "SniperRifle.Description"
+msgstr "El Arma Eléctrica es un rifle de energía de gran poder capaz de vaporizar incluso las armaduras más pesadas. Apuntar a un objetivo a largas distancias requiere una mano firme, pero el efecto antitemblores del sistema óptico reduce de manera significativa la curva de aprendizaje con el arma. Una vez que se ha fijado el blanco el operador presiona el gatillo, pintando un \"parche\" de protones en el objetivo. Milisegundos después, el rifle descarga un arco voltaico de electricidad que busca el diferencial de carga y aniquila el objetivo."
+
+msgid "SniperRifle.ItemName"
+msgstr "Arma Eléctrica"
+
+msgid "SniperRiflePickup.PickupMessage"
+msgstr "Has recogido el Arma Eléctrica."
+
+msgid "SuperShockRifle.ItemName"
+msgstr "Super Rifle de Choque"
+
+msgid "SuperShockRiflePickup.PickupMessage"
+msgstr "Has recogido el Super Rifle de Choque."
+
+msgid "TransAmmo.ItemName"
+msgstr "Translocalizador"
+
+msgid "Translauncher.Description"
+msgstr "El Translocalizador ha sido diseñado originalmente por la división de I+D de la Corporación Liandri para facilitar la evacuación rápida de los mineros durante derrumbamientos y otro tipo de accidentes. Sin embargo, la disolución y reconstitución rápida de un organismo tiene algunos efectos secundarios, entre los que destacan un incremento de la agresividad y la paranoia.||Para prolongar la carrera de los contendientes, hoy en día hay límites en el uso de transportadores en las ligas de menor rango.|La última versión del Translocalizador incorpora una cámara de control remoto, excepcionalmente útil cuando se explora áreas de contención. No debe olvidarse que mientras se utiliza la cámara de vigilancia el usuario queda efectivamente ciego a su entorno."
+
+msgid "Translauncher.ItemName"
+msgstr "Translocalizador"
+
+msgid "Transpickup.PickupMessage"
+msgstr "Has recogido el Translocalizador."
+
+msgid "WeaponLocker.LockerString"
+msgstr "Armario de Armas"
+
+msgid "WeaponLocker.PickupMessage"
+msgstr "Te has cargado en un Armario de Armas."

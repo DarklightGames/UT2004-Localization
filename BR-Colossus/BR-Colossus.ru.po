@@ -1,0 +1,36 @@
+msgid ""
+msgstr ""
+"Language: ru\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain\n"
+"Content-Transfer-Encoding: 8bit; charset=UTF-8\n"
+
+msgid "LevelInfo0.Title"
+msgstr "Colossus"
+
+msgid "LevelSummary.Title"
+msgstr "Colossus"
+
+msgid "LevelSummary.Description"
+msgstr "При атаке по земле или через воздушные туннели ускорения готовьтесь к мощному сопротивлению. Противник использует особенности ландшафта и технологии для блокирования пути. Для тех, кто вечно теряется, предусмотрены карты."
+
+msgid "Volume0.LocationName"
+msgstr "Задняя часть базы Синих"
+
+msgid "Volume1.LocationName"
+msgstr "Передняя часть базы Синих"
+
+msgid "Volume2.LocationName"
+msgstr "Нейтральная зона"
+
+msgid "Volume3.LocationName"
+msgstr "Передняя часть базы Красных"
+
+msgid "Volume4.LocationName"
+msgstr "Задняя часть базы Красных"
+
+msgid "ZoneInfo1.LocationName"
+msgstr "Бункер Красных"
+
+msgid "ZoneInfo2.LocationName"
+msgstr "Бункер Синих"

@@ -1,0 +1,3600 @@
+msgid ""
+msgstr ""
+"Language: de\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain\n"
+"Content-Transfer-Encoding: 8bit; charset=UTF-8\n"
+
+msgid "AdminPlayerList.ColumnHeadings<0>"
+msgstr "Spielername"
+
+msgid "AdminPlayerList.ColumnHeadings<1>"
+msgstr "Eindeutige ID"
+
+msgid "AdminPlayerList.ColumnHeadings<2>"
+msgstr "IP"
+
+msgid "Browser_AddBuddy.CancelButton.Caption"
+msgstr "ABBR."
+
+msgid "Browser_AddBuddy.OkButton.Caption"
+msgstr "OK"
+
+msgid "Browser_AddBuddy.AddBuddyDesc.Caption"
+msgstr "Freund hinzufügen"
+
+msgid "Browser_AddBuddy.BuddyEntryBox.Caption"
+msgstr "Name des Freundes:"
+
+msgid "Browser_BuddyList.ColumnHeadings<0>"
+msgstr "Freundname"
+
+msgid "Browser_IRC.SystemLabel"
+msgstr "System"
+
+msgid "Browser_IRC.LeaveChannelCaption"
+msgstr "KANAL VERLASSEN"
+
+msgid "Browser_IRC.LeavePrivateCaptionHead"
+msgstr "SCHL."
+
+msgid "Browser_IRC.ChooseNewNickText"
+msgstr "Neuen Chat-Benutzernamen auswählen"
+
+msgid "Browser_IRC.MyBackButton.Caption"
+msgstr "ZURÜCK"
+
+msgid "Browser_IRC.MyChangeNickButton.Caption"
+msgstr "BENUTZERNAMEN ÄNDERN"
+
+msgid "Browser_IconKey.OkButton.Caption"
+msgstr "OK"
+
+msgid "Browser_IconKey.DialogText.Caption"
+msgstr "Server-Symboltaste"
+
+msgid "Browser_MOTD.VersionString"
+msgstr "Ver."
+
+msgid "Browser_MOTD.MyBackButton.Caption"
+msgstr "ZURÜCK"
+
+msgid "Browser_MOTD.MyRefreshButton.Caption"
+msgstr "AKTUALISIEREN"
+
+msgid "Browser_MOTD.MyUpgradeButton.Caption"
+msgstr "UPGRADE"
+
+msgid "Browser_OpenIP.CancelButton.Caption"
+msgstr "ABBR."
+
+msgid "Browser_OpenIP.OkButton.Caption"
+msgstr "OK"
+
+msgid "Browser_OpenIP.OpenIPDesc.Caption"
+msgstr "Neue IP-Adresse eingeben"
+
+msgid "Browser_OpenIP.IpEntryBox.Caption"
+msgstr "IP-Adresse: "
+
+msgid "Browser_Page.StartQueryString"
+msgstr "Abfrage Master-Server"
+
+msgid "Browser_Page.AuthFailString"
+msgstr "Authentifizierung fehlgeschlagen"
+
+msgid "Browser_Page.ConnFailString"
+msgstr "Verbindungsaufbau fehlgeschlagen - neuer Versuch"
+
+msgid "Browser_Page.ConnTimeoutString"
+msgstr "Verbindung abgelaufen"
+
+msgid "Browser_Page.QueryCompleteString"
+msgstr "Abfrage abgeschlossen!"
+
+msgid "Browser_Page.RefreshCompleteString"
+msgstr "Aktualisierung abgeschlossen!"
+
+msgid "Browser_Page.ReadyString"
+msgstr "Fertig"
+
+msgid "Browser_PlayersList.ColumnHeadings<0>"
+msgstr "Spielerame"
+
+msgid "Browser_PlayersList.ColumnHeadings<1>"
+msgstr "Punkte"
+
+msgid "Browser_PlayersList.ColumnHeadings<2>"
+msgstr "Statistik-ID"
+
+msgid "Browser_PlayersList.ColumnHeadings<3>"
+msgstr "Ping"
+
+msgid "Browser_Prefs.ViewStatsStrings[0]"
+msgstr "Beliebige Server"
+
+msgid "Browser_Prefs.ViewStatsStrings[1]"
+msgstr "Nur Statistik-Server"
+
+msgid "Browser_Prefs.ViewStatsStrings[2]"
+msgstr "Keine Statistik-Server"
+
+msgid "Browser_Prefs.MutatorModeStrings[0]"
+msgstr "Beliebige Mutatoren"
+
+msgid "Browser_Prefs.MutatorModeStrings[1]"
+msgstr "Keine Mutatoren"
+
+msgid "Browser_Prefs.MutatorModeStrings[2]"
+msgstr "Dieser Mutator"
+
+msgid "Browser_Prefs.MutatorModeStrings[3]"
+msgstr "Nicht dieser Mutator"
+
+msgid "Browser_Prefs.WeaponStayStrings[0]"
+msgstr "Beliebige Server"
+
+msgid "Browser_Prefs.WeaponStayStrings[1]"
+msgstr "Nur Server mit bleibenden Waffen"
+
+msgid "Browser_Prefs.WeaponStayStrings[2]"
+msgstr "Keine Server mit bleibenden Waffen"
+
+msgid "Browser_Prefs.TranslocatorStrings[0]"
+msgstr "Beliebige Server"
+
+msgid "Browser_Prefs.TranslocatorStrings[1]"
+msgstr "Nur Translocator-Server"
+
+msgid "Browser_Prefs.TranslocatorStrings[2]"
+msgstr "Keine Translocator-Server"
+
+msgid "Browser_Prefs.MyBackButton.Caption"
+msgstr "ZURÜCK"
+
+msgid "Browser_Prefs.MyKeyButton.Caption"
+msgstr "SYMBOL-TASTE"
+
+msgid "Browser_Prefs.FilterTitle.Caption"
+msgstr "Server-Filteroptionen:"
+
+msgid "Browser_Prefs.NoBotServersCheckBox.Caption"
+msgstr "Keine Server mit Bots"
+
+msgid "Browser_Prefs.NoEmptyCheckBox.Caption"
+msgstr "Keine leeren Server"
+
+msgid "Browser_Prefs.NoFullCheckBox.Caption"
+msgstr "Keine vollen Server"
+
+msgid "Browser_Prefs.NoPasswdCheckBox.Caption"
+msgstr "Keine Server mit Passwortschutz"
+
+msgid "Browser_Prefs.OnlyStandardCheckBox.Caption"
+msgstr "Nur Standardserver"
+
+msgid "Browser_Prefs.MutatorModeCombo.Caption"
+msgstr "Mutatoren"
+
+msgid "Browser_Prefs.StatsViewCombo.Caption"
+msgstr "Statistik-Server"
+
+msgid "Browser_Prefs.TranslocatorCombo.Caption"
+msgstr "Translocator"
+
+msgid "Browser_Prefs.WeaponStayCombo.Caption"
+msgstr "Waffen bleiben"
+
+msgid "Browser_Prefs.CustomQuery.Caption"
+msgstr "Benutzerdefinierte Abfrage"
+
+msgid "Browser_Prefs.MaxGamespeed.Caption"
+msgstr "Max."
+
+msgid "Browser_Prefs.MinGamespeed.Caption"
+msgstr "Spieltempo Min."
+
+msgid "Browser_RulesList.TrueString"
+msgstr "Aktiviert"
+
+msgid "Browser_RulesList.FalseString"
+msgstr "Deaktiviert"
+
+msgid "Browser_RulesList.ServerModeString"
+msgstr "Servermodus"
+
+msgid "Browser_RulesList.DedicatedString"
+msgstr "Dediziert"
+
+msgid "Browser_RulesList.NonDedicatedString"
+msgstr "Nicht dediziert"
+
+msgid "Browser_RulesList.AdminNameString"
+msgstr "Server-Admin"
+
+msgid "Browser_RulesList.AdminEmailString"
+msgstr "Admin-E-Mail"
+
+msgid "Browser_RulesList.PasswordString"
+msgstr "Kennwort erforderlich"
+
+msgid "Browser_RulesList.GameStatsString"
+msgstr "UT2003 Statistiken"
+
+msgid "Browser_RulesList.GameSpeedString"
+msgstr "Spieltempo"
+
+msgid "Browser_RulesList.MutatorString"
+msgstr "Mutator"
+
+msgid "Browser_RulesList.BalanceTeamsString"
+msgstr "Bots gleichen Teams aus"
+
+msgid "Browser_RulesList.PlayersBalanceTeamsString"
+msgstr "Teams ausgleichen"
+
+msgid "Browser_RulesList.FriendlyFireString"
+msgstr "Beschuss eigener Kameraden"
+
+msgid "Browser_RulesList.GoalScoreString"
+msgstr "Torpunktestand"
+
+msgid "Browser_RulesList.TimeLimitString"
+msgstr "Zeitlimit"
+
+msgid "Browser_RulesList.MinPlayersString"
+msgstr "Mindestanzahl an Spielern (Bots)"
+
+msgid "Browser_RulesList.TranslocatorString"
+msgstr "Translocator"
+
+msgid "Browser_RulesList.WeaponStayString"
+msgstr "Waffen bleiben"
+
+msgid "Browser_RulesList.ColumnHeadings<0>"
+msgstr "Einstellung"
+
+msgid "Browser_RulesList.ColumnHeadings<1>"
+msgstr "Wert"
+
+msgid "Browser_ServerListPageBase.AddFavoriteButton.Caption"
+msgstr "FAVORIT HINZUFÜGEN"
+
+msgid "Browser_ServerListPageBase.BackButton.Caption"
+msgstr "ZURÜCK"
+
+msgid "Browser_ServerListPageBase.JoinButton.Caption"
+msgstr "TEILNEHMEN"
+
+msgid "Browser_ServerListPageBase.RefreshButton.Caption"
+msgstr "LISTE AKTUALISIEREN"
+
+msgid "Browser_ServerListPageBase.SpectateButton.Caption"
+msgstr "ZUSCHAUEN"
+
+msgid "Browser_ServerListPageBuddy.AddBuddyCaption"
+msgstr "FREUND HINZUFÜGEN"
+
+msgid "Browser_ServerListPageBuddy.RemoveBuddyCaption"
+msgstr "FREUND ENTFERNEN"
+
+msgid "Browser_ServerListPageFavorites.RemoveFavoriteCaption"
+msgstr "FAVORIT ENTFERNEN"
+
+msgid "Browser_ServerListPageFavorites.AddIPCaption"
+msgstr "IP HINZUFÜGEN"
+
+msgid "Browser_ServerListPageFavorites.RePingCaption"
+msgstr "RE-PING LISTE"
+
+msgid "Browser_ServerListPageMS.QueryFinHead"
+msgstr "Abfrage abgeschlossen! Erhalten:"
+
+msgid "Browser_ServerListPageMS.QueryFinTail"
+msgstr " Server"
+
+msgid "Browser_ServerListPageMS.PingRecvString"
+msgstr "Ping-Server"
+
+msgid "Browser_ServerListPageMS.MustUpgradeString"
+msgstr "Upgrade verfügbar. Bitte aktualisieren Sie die Seite mit den Neuigkeiten."
+
+msgid "Browser_ServerListPageMS.RefreshFinHead"
+msgstr "Ping abgeschlossen!"
+
+msgid "Browser_ServerListPageMS.RefreshFinMid"
+msgstr " Server, "
+
+msgid "Browser_ServerListPageMS.RefreshFinTail"
+msgstr " Spieler"
+
+msgid "Browser_ServerListPageMS.RePingServersCaption"
+msgstr "RE-PING LISTE"
+
+msgid "Browser_ServerListPageMS.RefreshCaption"
+msgstr "LISTE AKTUALISIEREN"
+
+msgid "Browser_ServerListPageMSCustom.MyGameTypeLabel.Caption"
+msgstr "Spielart"
+
+msgid "Browser_ServersList.IconDescriptions<0>"
+msgstr "Mit Passwort geschützt"
+
+msgid "Browser_ServersList.IconDescriptions<1>"
+msgstr "Statistik aktiviert"
+
+msgid "Browser_ServersList.IconDescriptions<2>"
+msgstr "Neueste Version"
+
+msgid "Browser_ServersList.IconDescriptions<3>"
+msgstr "Listen-Server"
+
+msgid "Browser_ServersList.IconDescriptions<4>"
+msgstr "InstaGib"
+
+msgid "Browser_ServersList.IconDescriptions<5>"
+msgstr "Standard-Server"
+
+msgid "Browser_ServersList.IconDescriptions<6>"
+msgstr "UT Classic"
+
+msgid "Browser_ServersList.ColumnHeadings<1>"
+msgstr "Servername"
+
+msgid "Browser_ServersList.ColumnHeadings<2>"
+msgstr "Map"
+
+msgid "Browser_ServersList.ColumnHeadings<3>"
+msgstr "Spieler"
+
+msgid "Browser_ServersList.ColumnHeadings<4>"
+msgstr "Ping"
+
+msgid "DefaultCrosshairs.Crosshair<0>.FriendlyName"
+msgstr "Kreuz (1)"
+
+msgid "DefaultCrosshairs.Crosshair<1>.FriendlyName"
+msgstr "Kreuz (2)"
+
+msgid "DefaultCrosshairs.Crosshair<2>.FriendlyName"
+msgstr "Kreuz (3)"
+
+msgid "DefaultCrosshairs.Crosshair<3>.FriendlyName"
+msgstr "Kreuz (4)"
+
+msgid "DefaultCrosshairs.Crosshair<4>.FriendlyName"
+msgstr "Kreuz (5)"
+
+msgid "DefaultCrosshairs.Crosshair<5>.FriendlyName"
+msgstr "Punkt"
+
+msgid "DefaultCrosshairs.Crosshair<6>.FriendlyName"
+msgstr "Zeiger"
+
+msgid "DefaultCrosshairs.Crosshair<7>.FriendlyName"
+msgstr "Dreieck (1)"
+
+msgid "DefaultCrosshairs.Crosshair<8>.FriendlyName"
+msgstr "Dreieck (2)"
+
+msgid "DefaultCrosshairs.Crosshair<9>.FriendlyName"
+msgstr "Dreieck (3)"
+
+msgid "DefaultCrosshairs.Crosshair<10>.FriendlyName"
+msgstr "Klammer (1)"
+
+msgid "DefaultCrosshairs.Crosshair<11>.FriendlyName"
+msgstr "Klammer (2)"
+
+msgid "DefaultCrosshairs.Crosshair<12>.FriendlyName"
+msgstr "Kreis (1)"
+
+msgid "DefaultCrosshairs.Crosshair<13>.FriendlyName"
+msgstr "Kreis (2)"
+
+msgid "ExtendedConsole.AddedCurrentHead"
+msgstr "Hinzugefügter Server:"
+
+msgid "ExtendedConsole.AddedCurrentTail"
+msgstr "Zu den Favoriten!"
+
+msgid "ExtendedConsole.SMStateName[0]"
+msgstr "Sprachmenü"
+
+msgid "ExtendedConsole.SMStateName[1]"
+msgstr "Sprach-Chat"
+
+msgid "ExtendedConsole.SMStateName[2]"
+msgstr "Bestätigen"
+
+msgid "ExtendedConsole.SMStateName[3]"
+msgstr "Eigenbeschuss"
+
+msgid "ExtendedConsole.SMStateName[4]"
+msgstr "Befehl"
+
+msgid "ExtendedConsole.SMStateName[5]"
+msgstr "Sonstige"
+
+msgid "ExtendedConsole.SMStateName[6]"
+msgstr "Spotten"
+
+msgid "ExtendedConsole.SMStateName[7]"
+msgstr "Spott-Anim."
+
+msgid "ExtendedConsole.SMStateName[8]"
+msgstr "Spielerauswahl"
+
+msgid "ExtendedConsole.SMChannelOptions[0]"
+msgstr "Teilnehmen"
+
+msgid "ExtendedConsole.SMChannelOptions[1]"
+msgstr "Verlassen"
+
+msgid "ExtendedConsole.SMChannelOptions[2]"
+msgstr "Sprechen"
+
+msgid "ExtendedConsole.SMAllString"
+msgstr "[ALLE]"
+
+msgid "ExtendedConsole.SMMoreString"
+msgstr "[MEHR]"
+
+msgid "GUIController.DesignModeHints<0>.Key"
+msgstr " Taste"
+
+msgid "GUIController.DesignModeHints<0>.Description"
+msgstr "                                Beschreibung"
+
+msgid "GUIController.DesignModeHints<1>.Key"
+msgstr " (F1)"
+
+msgid "GUIController.DesignModeHints<1>.Description"
+msgstr "                                Diesen Hilfebildschirm aufrufen"
+
+msgid "GUIController.DesignModeHints<2>.Key"
+msgstr " Strg + Alt + D"
+
+msgid "GUIController.DesignModeHints<2>.Description"
+msgstr "                      Design-Modus an/aus"
+
+msgid "GUIController.DesignModeHints<3>.Key"
+msgstr " Strg + Alt + E"
+
+msgid "GUIController.DesignModeHints<3>.Description"
+msgstr "                      Eigenschaftseditormodus an/aus"
+
+msgid "GUIController.DesignModeHints<4>.Key"
+msgstr " [Strg +] H"
+
+msgid "GUIController.DesignModeHints<4>.Description"
+msgstr "                          Aktive/Konzentrierte Info"
+
+msgid "GUIController.DesignModeHints<5>.Key"
+msgstr " [Strg +] I"
+
+msgid "GUIController.DesignModeHints<5>.Description"
+msgstr "                          Interaktiven Modus an/aus"
+
+msgid "GUIController.DesignModeHints<6>.Key"
+msgstr " [Strg +] P"
+
+msgid "GUIController.DesignModeHints<6>.Description"
+msgstr "                         Volle Menübesitzer-Ketten für aktiv/konzentriert an/aus"
+
+msgid "GUIController.DesignModeHints<7>.Key"
+msgstr " [Strg +] C"
+
+msgid "GUIController.DesignModeHints<7>.Description"
+msgstr "                          Bewegungssteuerungsposition in Zwischenablage kopieren"
+
+msgid "GUIController.DesignModeHints<8>.Key"
+msgstr " [Strg +] X"
+
+msgid "GUIController.DesignModeHints<8>.Description"
+msgstr "                          Bewegungssteuerung in Zwischenablage exportieren"
+
+msgid "GUIController.DesignModeHints<9>.Key"
+msgstr " [Strg +] U"
+
+msgid "GUIController.DesignModeHints<9>.Description"
+msgstr "                          Eigenschaftsfenster im Designer aktualisieren"
+
+msgid "GUIController.DesignModeHints<10>.Key"
+msgstr " [Strg +] Oben/Unten/Links/Rechts"
+
+msgid "GUIController.DesignModeHints<10>.Description"
+msgstr "         Bewegungssteuerung mit Pfeiltasten neu positionieren"
+
+msgid "GUIController.DesignModeHints<11>.Key"
+msgstr " [Strg +] +/-"
+
+msgid "GUIController.DesignModeHints<11>.Description"
+msgstr "                        Bewegungssteuerung vertikal skalieren"
+
+msgid "GUIController.DesignModeHints<12>.Key"
+msgstr " [Strg +] Num+/Num-"
+
+msgid "GUIController.DesignModeHints<12>.Description"
+msgstr "                  Ausgewählte Komponente horizontal skalieren"
+
+msgid "GUIController.DesignModeHints<13>.Key"
+msgstr " [Strg +] Rad nach oben"
+
+msgid "GUIController.DesignModeHints<13>.Description"
+msgstr "                    Bewegungssteuerung auf Menübesitzer einstellen"
+
+msgid "GUIController.DesignModeHints<14>.Key"
+msgstr " [Strg +] Rad nach unten"
+
+msgid "GUIController.DesignModeHints<14>.Description"
+msgstr "                  Bewegungssteuerung auf konzentrierte Steuerung einstellen"
+
+msgid "GUIController.DesignModeHints<15>.Key"
+msgstr " [(Strg + Alt) +] MausX/Y+LMaus"
+
+msgid "GUIController.DesignModeHints<15>.Description"
+msgstr "    Bewegungssteuerung mittels Maus neu positionieren"
+
+msgid "GUIController.DesignModeHints<16>.Key"
+msgstr " (Umschalt)"
+
+msgid "GUIController.DesignModeHints<16>.Description"
+msgstr "                             Blendet alle Design-Modus-Anzeigen aus"
+
+msgid "GUIController.DesignModeHints<17>.Key"
+msgstr " (Strg + Alt)"
+
+msgid "GUIController.DesignModeHints<17>.Description"
+msgstr "                        Fokuskette anzeigen"
+
+msgid "GUIController.DesignModeHints<18>.Key"
+msgstr " [Strg +] Tab"
+
+msgid "GUIController.DesignModeHints<18>.Description"
+msgstr "                        Neue Bewegungssteuerung auswählen"
+
+msgid "GUIController.DesignModeHints<19>.Key"
+msgstr " [Strg +] LMaus"
+
+msgid "GUIController.DesignModeHints<19>.Description"
+msgstr "                     Neue Bewegungssteuerung auswählen"
+
+msgid "GUIQuestionPage.ButtonNames<0>"
+msgstr "Ok"
+
+msgid "GUIQuestionPage.ButtonNames<1>"
+msgstr "Abbrechen"
+
+msgid "GUIQuestionPage.ButtonNames<2>"
+msgstr "Wiederholen"
+
+msgid "GUIQuestionPage.ButtonNames<3>"
+msgstr "Weiter"
+
+msgid "GUIQuestionPage.ButtonNames<4>"
+msgstr "Ja"
+
+msgid "GUIQuestionPage.ButtonNames<5>"
+msgstr "Nein"
+
+msgid "GUIQuestionPage.ButtonNames<6>"
+msgstr "Beenden"
+
+msgid "GUIQuestionPage.ButtonNames<7>"
+msgstr "Ignorieren"
+
+msgid "HudBTeamDeathMatch.LinkEstablishedMessage"
+msgstr "LINK EINGERICHTET"
+
+msgid "HudBase.InstructionFontName"
+msgstr "UT2003Fonts.jFontMono800x600"
+
+msgid "HudBase.LevelActionLoading"
+msgstr "LÄDT ..."
+
+msgid "HudBase.LevelActionPaused"
+msgstr "PAUSE"
+
+msgid "HudBase.LevelActionFontName"
+msgstr "UT2003Fonts.FontMedium"
+
+msgid "HudBase.WonMatchPostFix"
+msgstr " hat das Spiel gewonnen!"
+
+msgid "HudBase.WaitingToSpawn"
+msgstr "Feuer drücken, um beim Spiel mitzumachen!"
+
+msgid "HudBase.AtMenus"
+msgstr "[ESC] drücken, um das Menü zu schließen."
+
+msgid "HudBase.YouveWonTheMatch"
+msgstr "Sie haben das Spiel gewonnen!"
+
+msgid "HudBase.YouveLostTheMatch"
+msgstr "Sie haben das Spiel verloren."
+
+msgid "HudBase.NowViewing"
+msgstr "Ansicht"
+
+msgid "HudBase.ScoreText"
+msgstr "Punkte"
+
+msgid "HudBase.InitialViewingString"
+msgstr "Feuer drü., um einen and. Spieler zu beobachten."
+
+msgid "HudBase.ProgressFontName"
+msgstr "UT2003Fonts.FontMedium"
+
+msgid "HudBase.FontArrayNames[0]"
+msgstr "UT2003Fonts.FontEurostile37"
+
+msgid "HudBase.FontArrayNames[1]"
+msgstr "UT2003Fonts.FontEurostile29"
+
+msgid "HudBase.FontArrayNames[2]"
+msgstr "UT2003Fonts.FontEurostile24"
+
+msgid "HudBase.FontArrayNames[3]"
+msgstr "UT2003Fonts.FontEurostile21"
+
+msgid "HudBase.FontArrayNames[4]"
+msgstr "UT2003Fonts.jFontMedium800x600"
+
+msgid "HudBase.FontArrayNames[5]"
+msgstr "UT2003Fonts.jFontMedium"
+
+msgid "HudBase.FontArrayNames[6]"
+msgstr "UT2003Fonts.FontEurostile12"
+
+msgid "HudBase.FontArrayNames[7]"
+msgstr "UT2003Fonts.jFontSmallText800x600"
+
+msgid "HudBase.FontArrayNames[8]"
+msgstr "UT2003Fonts.FontSmallText"
+
+msgid "HudCTeamDeathMatch.LinkEstablishedMessage"
+msgstr "LINK EINGERICHTET"
+
+msgid "IRCLink.InvalidAddressText"
+msgstr "Ungültige Serveradresse; Abbruch."
+
+msgid "IRCLink.ErrorBindingText"
+msgstr "Fehler b. Verb. d. lok. Ports; Abbr."
+
+msgid "IRCLink.ResolveFailedText"
+msgstr "Serveradresse nicht gefunden; Abbruch."
+
+msgid "IRCLink.ConnectedText"
+msgstr "Verbunden."
+
+msgid "IRCLink.ConnectingToText"
+msgstr "Verbinden mit"
+
+msgid "IRCLink.TimeOutError"
+msgstr "Zeit f. Verbindungsaufbau abgelaufen"
+
+msgid "IRCLink.InviteString"
+msgstr "lädt Sie ein"
+
+msgid "IRCLink.NickInUseText"
+msgstr "Spielername wird bereits verwendet."
+
+msgid "IRCLink.NickInvalidText"
+msgstr "Spielername ist ungültig"
+
+msgid "IRC_NewNick.OkButton.Caption"
+msgstr "OK"
+
+msgid "IRC_NewNick.NewNickEntry.Caption"
+msgstr "Neuer Benutzername:"
+
+msgid "IRC_Page.HasLeftText"
+msgstr "ist gegangen"
+
+msgid "IRC_Page.HasJoinedText"
+msgstr "ist beigetreten"
+
+msgid "IRC_Page.WasKickedByText"
+msgstr "wurde rausgeworfen von"
+
+msgid "IRC_Page.NowKnownAsText"
+msgstr "ist jetzt bekannt als"
+
+msgid "IRC_Page.QuitText"
+msgstr "Beenden"
+
+msgid "IRC_Page.SetsModeText"
+msgstr "stellt Modus ein"
+
+msgid "IRC_Page.NewTopicText"
+msgstr "Thema"
+
+msgid "IRC_System.NotInAChannelText"
+msgstr "In keinem Kanal!"
+
+msgid "IRC_System.KickedFromText"
+msgstr "Sie wurde rausgeworfen aus"
+
+msgid "IRC_System.ByText"
+msgstr "von"
+
+msgid "IRC_System.IsAwayText"
+msgstr "ist weg"
+
+msgid "IRC_System.ConnectText"
+msgstr "VERBINDEN"
+
+msgid "IRC_System.DisconnectText"
+msgstr "TRENNEN"
+
+msgid "IRC_System.MyJoinChannelButton.Caption"
+msgstr "KANAL BEITRETEN"
+
+msgid "IRC_System.MyRemoveChannelButton.Caption"
+msgstr "KANAL ENTFERNEN"
+
+msgid "IRC_System.MyRemoveServerButton.Caption"
+msgstr "SERVER ENTFERNEN"
+
+msgid "IRC_System.MyChannelLabel.Caption"
+msgstr "Kanal"
+
+msgid "IRC_System.MyServerLabel.Caption"
+msgstr "Server"
+
+msgid "JoeTest.TestButton1.Caption"
+msgstr "Fenster schließen"
+
+msgid "JoeTest.TitleText.Caption"
+msgstr "Joes aufregende Testoberfläche"
+
+msgid "JoeTestPanelA.TestButtonA.Caption"
+msgstr "Wow"
+
+msgid "JoeTestPanelA.TestButtonB.Caption"
+msgstr "Verdammt"
+
+msgid "ScoreBoardDeathMatch.RankText"
+msgstr "RANG"
+
+msgid "ScoreBoardDeathMatch.PlayerText"
+msgstr "SPIELER"
+
+msgid "ScoreBoardDeathMatch.PointsText"
+msgstr "PUNKTE"
+
+msgid "ScoreBoardDeathMatch.TimeText"
+msgstr "ZEIT:"
+
+msgid "ScoreBoardDeathMatch.PingText"
+msgstr "PING:"
+
+msgid "ScoreBoardDeathMatch.PLText"
+msgstr "P/L:"
+
+msgid "ScoreBoardDeathMatch.DeathsText"
+msgstr "TODE"
+
+msgid "ScoreBoardDeathMatch.AdminText"
+msgstr "ADMIN"
+
+msgid "ScoreBoardDeathMatch.NetText"
+msgstr "NETZ"
+
+msgid "ScoreBoardDeathMatch.FooterText"
+msgstr "Abgelaufene Zeit:"
+
+msgid "ScoreBoardDeathMatch.MatchIDText"
+msgstr "UT2003 Statistik-Spiel-ID"
+
+msgid "ScoreBoardDeathMatch.OutText"
+msgstr "DRAUSSEN"
+
+msgid "ScoreBoardDeathMatch.OutFireText"
+msgstr "   Sie sind DRAUSSEN. Feuer drü., um and. Spieler zu beobach."
+
+msgid "ScoreBoardDeathMatch.ReadyText"
+msgstr "BEREIT"
+
+msgid "ScoreBoardDeathMatch.NotReadyText"
+msgstr "NICHT BEREIT"
+
+msgid "ScoreBoardDeathMatch.SkillLevel[0]"
+msgstr "ANFÄNGER"
+
+msgid "ScoreBoardDeathMatch.SkillLevel[1]"
+msgstr "NORMAL"
+
+msgid "ScoreBoardDeathMatch.SkillLevel[2]"
+msgstr "ERFAHREN"
+
+msgid "ScoreBoardDeathMatch.SkillLevel[3]"
+msgstr "BEGABT"
+
+msgid "ScoreBoardDeathMatch.SkillLevel[4]"
+msgstr "KENNER"
+
+msgid "ScoreBoardDeathMatch.SkillLevel[5]"
+msgstr "MEISTER"
+
+msgid "ScoreBoardDeathMatch.SkillLevel[6]"
+msgstr "UNMENSCHLICH"
+
+msgid "ScoreBoardDeathMatch.SkillLevel[7]"
+msgstr "GÖTTERGLEICH"
+
+msgid "ScoreBoardDeathMatch.MaxLives"
+msgstr "MAX. LEBEN:"
+
+msgid "ScoreBoardDeathMatch.FragLimit"
+msgstr "FRAG-LIMIT:"
+
+msgid "ScoreBoardDeathMatch.FPH"
+msgstr "PPH"
+
+msgid "ScoreBoardDeathMatch.GameType"
+msgstr "SPIEL"
+
+msgid "ScoreBoardDeathMatch.MapName"
+msgstr " in "
+
+msgid "ScoreBoardDeathMatch.Restart"
+msgstr "Sie wurden getötet. Feuer drü. für Wiedereinstieg!"
+
+msgid "ScoreBoardDeathMatch.Continue"
+msgstr " Feuer drücken, um fortzufahren!"
+
+msgid "ScoreBoardDeathMatch.Ended"
+msgstr "Das Spiel ist zu Ende."
+
+msgid "ScoreBoardDeathMatch.TimeLimit"
+msgstr "RESTLICHE ZEIT:"
+
+msgid "ScoreBoardDeathMatch.Spacer"
+msgstr " "
+
+msgid "ScoreBoardTeamDeathMatch.FragLimit"
+msgstr "PUNKTELIMIT:"
+
+msgid "ServerBrowser.MutantTypeName"
+msgstr "Mutant"
+
+msgid "ServerBrowser.InvasionTypeName"
+msgstr "Invasion"
+
+msgid "ServerBrowser.LMSTypeName"
+msgstr "Last Man Standing"
+
+msgid "ServerBrowser.MutantType"
+msgstr "xMutantGame"
+
+msgid "ServerBrowser.InvasionType"
+msgstr "Invasion"
+
+msgid "ServerBrowser.LMSType"
+msgstr "xLastManStanding"
+
+msgid "ServerBrowser.MyBRServerListPage.PageCaption"
+msgstr "Bombing Run"
+
+msgid "ServerBrowser.MyBuddiesPage.PageCaption"
+msgstr "Freunde"
+
+msgid "ServerBrowser.MyCTFServerListPage.PageCaption"
+msgstr "CTF"
+
+msgid "ServerBrowser.MyCustomServerListPage.PageCaption"
+msgstr "Benutzerdefiniert"
+
+msgid "ServerBrowser.MyDMServerListPage.PageCaption"
+msgstr "DM"
+
+msgid "ServerBrowser.MyDomServerListPage.PageCaption"
+msgstr "Double Dom"
+
+msgid "ServerBrowser.MyFavoritesPage.PageCaption"
+msgstr "Favoriten"
+
+msgid "ServerBrowser.MyIRCPage.PageCaption"
+msgstr "Chat"
+
+msgid "ServerBrowser.MyLANPage.PageCaption"
+msgstr "LAN"
+
+msgid "ServerBrowser.MyMOTDPage.PageCaption"
+msgstr "Neuigkeiten"
+
+msgid "ServerBrowser.MyPrefsPage.PageCaption"
+msgstr "Filter"
+
+msgid "ServerBrowser.MyTDMServerListPage.PageCaption"
+msgstr "Team-DM"
+
+msgid "ServerBrowser.ServerBrowserHeader.Caption"
+msgstr "Server-Browser"
+
+msgid "Tab_AdminPlayerList.AdminPlayerBan.Caption"
+msgstr "Sperren"
+
+msgid "Tab_AdminPlayerList.AdminPlayerBan.Hint"
+msgstr "Diesen Spieler sperren"
+
+msgid "Tab_AdminPlayerList.AdminPlayerKick.Caption"
+msgstr "Rauswerfen"
+
+msgid "Tab_AdminPlayerList.AdminPlayerKick.Hint"
+msgstr "Diesen Spieler rauswerfen"
+
+msgid "Tab_AudioSettings.AudioModes[0]"
+msgstr "Software 3D Audio"
+
+msgid "Tab_AudioSettings.AudioModes[1]"
+msgstr "Hardware 3D Audio"
+
+msgid "Tab_AudioSettings.AudioModes[2]"
+msgstr "Hardware 3D Audio + EAX"
+
+msgid "Tab_AudioSettings.AudioModes[3]"
+msgstr "Sicherer Modus"
+
+msgid "Tab_AudioSettings.VoiceModes[0]"
+msgstr "Alle"
+
+msgid "Tab_AudioSettings.VoiceModes[1]"
+msgstr "Kein autom. Spott"
+
+msgid "Tab_AudioSettings.VoiceModes[2]"
+msgstr "Kein Spott"
+
+msgid "Tab_AudioSettings.VoiceModes[3]"
+msgstr "Keine"
+
+msgid "Tab_AudioSettings.AnnounceModes[0]"
+msgstr "Keine"
+
+msgid "Tab_AudioSettings.AnnounceModes[1]"
+msgstr "Minimal"
+
+msgid "Tab_AudioSettings.AnnounceModes[2]"
+msgstr "Alle"
+
+msgid "Tab_AudioSettings.AudioEffectsVolumeLabel.Caption"
+msgstr "Effektlautstärke"
+
+msgid "Tab_AudioSettings.AudioMusicVolumeLabel.Caption"
+msgstr "Musiklautstärke"
+
+msgid "Tab_AudioSettings.AudioVoiceVolumeLabel.Caption"
+msgstr "Ansagerlautstärke"
+
+msgid "Tab_AudioSettings.AudioEffectsVolumeSlider.Hint"
+msgstr "Anpassen der Lautstärke aller Soundeffekte im Spiel."
+
+msgid "Tab_AudioSettings.AudioMusicVolumeSlider.Hint"
+msgstr "Ändert die Lautstärke der Hintergrundmusik."
+
+msgid "Tab_AudioSettings.AudioVoiceVolumeSlider.Hint"
+msgstr "Ändert die Lautstärke aller Sprach-Meldungen im Spiel."
+
+msgid "Tab_AudioSettings.AudioAutoTaunt.Caption"
+msgstr "Autom. Spott"
+
+msgid "Tab_AudioSettings.AudioAutoTaunt.Hint"
+msgstr "Aktiviert, dass Ihre Spielfigur automatisch die Gegner verspottet."
+
+msgid "Tab_AudioSettings.AudioLowDetail.Caption"
+msgstr "Reduzierter Sound"
+
+msgid "Tab_AudioSettings.AudioLowDetail.Hint"
+msgstr "Verringert die Soundqualität"
+
+msgid "Tab_AudioSettings.AudioMatureTaunts.Caption"
+msgstr "Derber Spott"
+
+msgid "Tab_AudioSettings.AudioMatureTaunts.Hint"
+msgstr "Aktiviert derbe Kommentare"
+
+msgid "Tab_AudioSettings.AudioMessageBeep.Caption"
+msgstr "Meldungssignalton"
+
+msgid "Tab_AudioSettings.AudioMessageBeep.Hint"
+msgstr "Aktiviert einen Signalton, der zu hören ist, wenn eine Textnachricht von anderen Spielern eingeht."
+
+msgid "Tab_AudioSettings.AudioReverseStereo.Caption"
+msgstr "Umgekehrtes Stereo"
+
+msgid "Tab_AudioSettings.AudioReverseStereo.Hint"
+msgstr "Vertauscht den linken Audio-Kanal mit dem rechten."
+
+msgid "Tab_AudioSettings.AudioAnnounce.Caption"
+msgstr "Ankündigungen"
+
+msgid "Tab_AudioSettings.AudioAnnounce.Hint"
+msgstr "Passt die Menge an Ankündigungen im Spiel an."
+
+msgid "Tab_AudioSettings.AudioAnnouncerPack.Caption"
+msgstr "Ansagerstimme"
+
+msgid "Tab_AudioSettings.AudioAnnouncerPack.Hint"
+msgstr "Wählen Sie den Ansager für das heutige Spiel aus."
+
+msgid "Tab_AudioSettings.AudioMode.Caption"
+msgstr "Audio-Modus"
+
+msgid "Tab_AudioSettings.AudioMode.Hint"
+msgstr "Ändert den Modus des Audio-Systems."
+
+msgid "Tab_AudioSettings.AudioPlayVoices.Caption"
+msgstr "Sprache wiedergeben"
+
+msgid "Tab_AudioSettings.AudioPlayVoices.Hint"
+msgstr "Bestimmt die Sprachmitteilungsarten, die wiedergegeben werden."
+
+msgid "Tab_ControlSettings.Bindings<0>.KeyLabel"
+msgstr "Bewegung"
+
+msgid "Tab_ControlSettings.Bindings<1>.KeyLabel"
+msgstr "Nach vorne"
+
+msgid "Tab_ControlSettings.Bindings<2>.KeyLabel"
+msgstr "Nach hinten"
+
+msgid "Tab_ControlSettings.Bindings<3>.KeyLabel"
+msgstr "Schritt nach links"
+
+msgid "Tab_ControlSettings.Bindings<4>.KeyLabel"
+msgstr "Schritt nach rechts"
+
+msgid "Tab_ControlSettings.Bindings<5>.KeyLabel"
+msgstr "Springen"
+
+msgid "Tab_ControlSettings.Bindings<6>.KeyLabel"
+msgstr "Gehen"
+
+msgid "Tab_ControlSettings.Bindings<7>.KeyLabel"
+msgstr "Ducken"
+
+msgid "Tab_ControlSettings.Bindings<8>.KeyLabel"
+msgstr "Seitwärtsbewegung umschalten"
+
+msgid "Tab_ControlSettings.Bindings<9>.KeyLabel"
+msgstr "Umschauen"
+
+msgid "Tab_ControlSettings.Bindings<10>.KeyLabel"
+msgstr "Nach links drehen"
+
+msgid "Tab_ControlSettings.Bindings<11>.KeyLabel"
+msgstr "Nach rechts drehen"
+
+msgid "Tab_ControlSettings.Bindings<12>.KeyLabel"
+msgstr "Nach oben schauen"
+
+msgid "Tab_ControlSettings.Bindings<13>.KeyLabel"
+msgstr "Nach unten schauen"
+
+msgid "Tab_ControlSettings.Bindings<14>.KeyLabel"
+msgstr "Ansicht zentrieren"
+
+msgid "Tab_ControlSettings.Bindings<15>.KeyLabel"
+msgstr "Waffen"
+
+msgid "Tab_ControlSettings.Bindings<16>.KeyLabel"
+msgstr "Feuer"
+
+msgid "Tab_ControlSettings.Bindings<17>.KeyLabel"
+msgstr "Sekundärfeuer"
+
+msgid "Tab_ControlSettings.Bindings<18>.KeyLabel"
+msgstr "Waffe werfen"
+
+msgid "Tab_ControlSettings.Bindings<19>.KeyLabel"
+msgstr "Beste Waffe"
+
+msgid "Tab_ControlSettings.Bindings<20>.KeyLabel"
+msgstr "Nächste Waffe"
+
+msgid "Tab_ControlSettings.Bindings<21>.KeyLabel"
+msgstr "Vorherige Waffe"
+
+msgid "Tab_ControlSettings.Bindings<22>.KeyLabel"
+msgstr "Letzte Waffe"
+
+msgid "Tab_ControlSettings.Bindings<23>.KeyLabel"
+msgstr "Waffenauswahl"
+
+msgid "Tab_ControlSettings.Bindings<24>.KeyLabel"
+msgstr "Superwaffe"
+
+msgid "Tab_ControlSettings.Bindings<25>.KeyLabel"
+msgstr "Shield Gun"
+
+msgid "Tab_ControlSettings.Bindings<26>.KeyLabel"
+msgstr "Assault Rifle"
+
+msgid "Tab_ControlSettings.Bindings<27>.KeyLabel"
+msgstr "Bio Rifle"
+
+msgid "Tab_ControlSettings.Bindings<28>.KeyLabel"
+msgstr "Shock Rifle"
+
+msgid "Tab_ControlSettings.Bindings<29>.KeyLabel"
+msgstr "Link Gun"
+
+msgid "Tab_ControlSettings.Bindings<30>.KeyLabel"
+msgstr "Minigun"
+
+msgid "Tab_ControlSettings.Bindings<31>.KeyLabel"
+msgstr "Flak Cannon"
+
+msgid "Tab_ControlSettings.Bindings<32>.KeyLabel"
+msgstr "Rocket Launcher"
+
+msgid "Tab_ControlSettings.Bindings<33>.KeyLabel"
+msgstr "Lightning Rifle"
+
+msgid "Tab_ControlSettings.Bindings<34>.KeyLabel"
+msgstr "Translocator"
+
+msgid "Tab_ControlSettings.Bindings<35>.KeyLabel"
+msgstr "Kommunikation"
+
+msgid "Tab_ControlSettings.Bindings<36>.KeyLabel"
+msgstr "An alle"
+
+msgid "Tab_ControlSettings.Bindings<37>.KeyLabel"
+msgstr "Ans Team"
+
+msgid "Tab_ControlSettings.Bindings<38>.KeyLabel"
+msgstr "Sprachmenü"
+
+msgid "Tab_ControlSettings.Bindings<39>.KeyLabel"
+msgstr "Spott"
+
+msgid "Tab_ControlSettings.Bindings<40>.KeyLabel"
+msgstr "Beckenstoß"
+
+msgid "Tab_ControlSettings.Bindings<41>.KeyLabel"
+msgstr "Hinternklapps"
+
+msgid "Tab_ControlSettings.Bindings<42>.KeyLabel"
+msgstr "Kehle durchschneiden"
+
+msgid "Tab_ControlSettings.Bindings<43>.KeyLabel"
+msgstr "Hud"
+
+msgid "Tab_ControlSettings.Bindings<44>.KeyLabel"
+msgstr "Hud vergrößern"
+
+msgid "Tab_ControlSettings.Bindings<45>.KeyLabel"
+msgstr "Hud verkleinern"
+
+msgid "Tab_ControlSettings.Bindings<46>.KeyLabel"
+msgstr "Sonstiges"
+
+msgid "Tab_ControlSettings.Bindings<47>.KeyLabel"
+msgstr "Pause"
+
+msgid "Tab_ControlSettings.Bindings<48>.KeyLabel"
+msgstr "Screenshot"
+
+msgid "Tab_ControlSettings.Bindings<49>.KeyLabel"
+msgstr "Menü"
+
+msgid "Tab_ControlSettings.Bindings<50>.KeyLabel"
+msgstr "Punktetafel"
+
+msgid "Tab_ControlSettings.Bindings<51>.KeyLabel"
+msgstr "Punktetafel umschalten"
+
+msgid "Tab_ControlSettings.Bindings<52>.KeyLabel"
+msgstr "Chat im Spiel"
+
+msgid "Tab_ControlSettings.Bindings<53>.KeyLabel"
+msgstr "Serverinfo"
+
+msgid "Tab_ControlSettings.Labels<0>"
+msgstr "Bewegung"
+
+msgid "Tab_ControlSettings.Labels<1>"
+msgstr "Nach vorne"
+
+msgid "Tab_ControlSettings.Labels<2>"
+msgstr "Nach hinten"
+
+msgid "Tab_ControlSettings.Labels<3>"
+msgstr "Schritt nach links"
+
+msgid "Tab_ControlSettings.Labels<4>"
+msgstr "Schritt nach rechts"
+
+msgid "Tab_ControlSettings.Labels<5>"
+msgstr "Springen"
+
+msgid "Tab_ControlSettings.Labels<6>"
+msgstr "Gehen"
+
+msgid "Tab_ControlSettings.Labels<7>"
+msgstr "Ducken"
+
+msgid "Tab_ControlSettings.Labels<8>"
+msgstr "Seitwärtsbewegung umschalten"
+
+msgid "Tab_ControlSettings.Labels<9>"
+msgstr "Umschauen"
+
+msgid "Tab_ControlSettings.Labels<10>"
+msgstr "Nach links drehen"
+
+msgid "Tab_ControlSettings.Labels<11>"
+msgstr "Nach rechts drehen"
+
+msgid "Tab_ControlSettings.Labels<12>"
+msgstr "Nach oben schauen"
+
+msgid "Tab_ControlSettings.Labels<13>"
+msgstr "Nach unten schauen"
+
+msgid "Tab_ControlSettings.Labels<14>"
+msgstr "Ansicht zentrieren"
+
+msgid "Tab_ControlSettings.Labels<15>"
+msgstr "Waffen"
+
+msgid "Tab_ControlSettings.Labels<16>"
+msgstr "Feuer"
+
+msgid "Tab_ControlSettings.Labels<17>"
+msgstr "Sekundärfeuer"
+
+msgid "Tab_ControlSettings.Labels<18>"
+msgstr "Waffe werfen"
+
+msgid "Tab_ControlSettings.Labels<19>"
+msgstr "Beste Waffe"
+
+msgid "Tab_ControlSettings.Labels<20>"
+msgstr "Nächste Waffe"
+
+msgid "Tab_ControlSettings.Labels<21>"
+msgstr "Vorherige Waffe"
+
+msgid "Tab_ControlSettings.Labels<22>"
+msgstr "Letzte Waffe"
+
+msgid "Tab_ControlSettings.Labels<23>"
+msgstr "Waffenauswahl"
+
+msgid "Tab_ControlSettings.Labels<24>"
+msgstr "Superwaffe"
+
+msgid "Tab_ControlSettings.Labels<25>"
+msgstr "Shield Gun"
+
+msgid "Tab_ControlSettings.Labels<26>"
+msgstr "Assault Rifle"
+
+msgid "Tab_ControlSettings.Labels<27>"
+msgstr "Bio Rifle"
+
+msgid "Tab_ControlSettings.Labels<28>"
+msgstr "Shock Rifle"
+
+msgid "Tab_ControlSettings.Labels<29>"
+msgstr "Link Gun"
+
+msgid "Tab_ControlSettings.Labels<30>"
+msgstr "Minigun"
+
+msgid "Tab_ControlSettings.Labels<31>"
+msgstr "Flak Cannon"
+
+msgid "Tab_ControlSettings.Labels<32>"
+msgstr "Rocket Launcher"
+
+msgid "Tab_ControlSettings.Labels<33>"
+msgstr "Lightning Rifle"
+
+msgid "Tab_ControlSettings.Labels<34>"
+msgstr "Translocator"
+
+msgid "Tab_ControlSettings.Labels<35>"
+msgstr "Kommunikation"
+
+msgid "Tab_ControlSettings.Labels<36>"
+msgstr "An alle"
+
+msgid "Tab_ControlSettings.Labels<37>"
+msgstr "Ans Team"
+
+msgid "Tab_ControlSettings.Labels<38>"
+msgstr "Sprachmenü"
+
+msgid "Tab_ControlSettings.Labels<39>"
+msgstr "Spott"
+
+msgid "Tab_ControlSettings.Labels<40>"
+msgstr "Beckenstoß"
+
+msgid "Tab_ControlSettings.Labels<41>"
+msgstr "Hinternklapps"
+
+msgid "Tab_ControlSettings.Labels<42>"
+msgstr "Kehle durchschneiden"
+
+msgid "Tab_ControlSettings.Labels<43>"
+msgstr "Hud"
+
+msgid "Tab_ControlSettings.Labels<44>"
+msgstr "Hud vergrößern"
+
+msgid "Tab_ControlSettings.Labels<45>"
+msgstr "Hud verkleinern"
+
+msgid "Tab_ControlSettings.Labels<46>"
+msgstr "Sonstiges"
+
+msgid "Tab_ControlSettings.Labels<47>"
+msgstr "Pause"
+
+msgid "Tab_ControlSettings.Labels<48>"
+msgstr "Screenshot"
+
+msgid "Tab_ControlSettings.Labels<49>"
+msgstr "Menü"
+
+msgid "Tab_ControlSettings.Labels<50>"
+msgstr "Punktetafel"
+
+msgid "Tab_ControlSettings.Labels<51>"
+msgstr "Punktetafel umschalten"
+
+msgid "Tab_ControlSettings.Labels<52>"
+msgstr "Chat im Spiel"
+
+msgid "Tab_ControlSettings.Labels<53>"
+msgstr "Serverinfo"
+
+msgid "Tab_ControlSettings.Header"
+msgstr "["
+
+msgid "Tab_ControlSettings.Footer"
+msgstr "] Diese Aktion durchführen "
+
+msgid "Tab_ControlSettings.KeyResetButton.Caption"
+msgstr "ZURÜCKSETZEN"
+
+msgid "Tab_ControlSettings.KeyResetButton.Hint"
+msgstr "Tasten auf Standardwerte zurücksetzen."
+
+msgid "Tab_ControlSettings.KeyConfigAliasLabel.Caption"
+msgstr "Aktion"
+
+msgid "Tab_ControlSettings.KeyConfigAliasLabel2.Caption"
+msgstr "Taste 1"
+
+msgid "Tab_ControlSettings.KeyConfigAliasLabel3.Caption"
+msgstr "Taste 2"
+
+msgid "Tab_ControlSettings.KeyConfigKeyList.Hint"
+msgstr "Zu konfigurierende Steuerung auswählen"
+
+msgid "Tab_DetailSettings.DetailLevels[0]"
+msgstr "Am niedrigsten"
+
+msgid "Tab_DetailSettings.DetailLevels[1]"
+msgstr "Niedriger"
+
+msgid "Tab_DetailSettings.DetailLevels[2]"
+msgstr "Niedrig"
+
+msgid "Tab_DetailSettings.DetailLevels[3]"
+msgstr "Normal"
+
+msgid "Tab_DetailSettings.DetailLevels[4]"
+msgstr "Hoch"
+
+msgid "Tab_DetailSettings.DetailLevels[5]"
+msgstr "Höher"
+
+msgid "Tab_DetailSettings.DetailLevels[6]"
+msgstr "Am höchsten"
+
+msgid "Tab_DetailSettings.DetailBlob.Caption"
+msgstr "Blob-Schatten verwenden"
+
+msgid "Tab_DetailSettings.DetailBlob.Hint"
+msgstr "Blob-Schatten aktivieren. Empfohlen für langsamere PCs."
+
+msgid "Tab_DetailSettings.DetailCharacterShadows.Caption"
+msgstr "Spielfigurschatten"
+
+msgid "Tab_DetailSettings.DetailCharacterShadows.Hint"
+msgstr "Aktiviert Spielfigurschatten."
+
+msgid "Tab_DetailSettings.DetailCoronas.Caption"
+msgstr "Koronas aktivieren"
+
+msgid "Tab_DetailSettings.DetailCoronas.Hint"
+msgstr "Aktiviert Koronas"
+
+msgid "Tab_DetailSettings.DetailDecals.Caption"
+msgstr "Spuren"
+
+msgid "Tab_DetailSettings.DetailDecals.Hint"
+msgstr "Aktiviert Spuren, die durch Waffen verursacht wurden."
+
+msgid "Tab_DetailSettings.DetailDecoLayers.Caption"
+msgstr "Blätter und Gräser"
+
+msgid "Tab_DetailSettings.DetailDecoLayers.Hint"
+msgstr "Aktiviert Gras und anderes schmückendes Beiwerk."
+
+msgid "Tab_DetailSettings.DetailDetailTextures.Caption"
+msgstr "Detailtexturen"
+
+msgid "Tab_DetailSettings.DetailDetailTextures.Hint"
+msgstr "Aktiviert detaillierte Texturen."
+
+msgid "Tab_DetailSettings.DetailDynamicLighting.Caption"
+msgstr "Dynamische Beleuchtung"
+
+msgid "Tab_DetailSettings.DetailDynamicLighting.Hint"
+msgstr "Aktiviert dynamische Lichter."
+
+msgid "Tab_DetailSettings.DetailProjectors.Caption"
+msgstr "Projektoren"
+
+msgid "Tab_DetailSettings.DetailProjectors.Hint"
+msgstr "Aktiviert Projektoren."
+
+msgid "Tab_DetailSettings.DetailTrilinear.Caption"
+msgstr "Trilineare Filterung"
+
+msgid "Tab_DetailSettings.DetailTrilinear.Hint"
+msgstr "Aktiviert trilineare Filterung. Empfohlen für schnelle PCs."
+
+msgid "Tab_DetailSettings.DetailActorDetail.Caption"
+msgstr "Weltdetails"
+
+msgid "Tab_DetailSettings.DetailActorDetail.Hint"
+msgstr "Bestimmt den Detailgrad, der für optionale Geometrie und Effekte angewandt wird."
+
+msgid "Tab_DetailSettings.DetailCharacterDetail.Caption"
+msgstr "Spielfigurdetail"
+
+msgid "Tab_DetailSettings.DetailCharacterDetail.Hint"
+msgstr "Bestimmt, wie viele Spielfigurdetails angezeigt werden."
+
+msgid "Tab_DetailSettings.DetailDecalStay.Caption"
+msgstr "Spurdauer"
+
+msgid "Tab_DetailSettings.DetailDecalStay.Hint"
+msgstr "Bestimmt, wie lange Waffenspuren bleiben."
+
+msgid "Tab_DetailSettings.DetailPhysics.Caption"
+msgstr "Physikdetails"
+
+msgid "Tab_DetailSettings.DetailPhysics.Hint"
+msgstr "Bestimmt den Simulationsdetailgrad der Physik"
+
+msgid "Tab_DetailSettings.DetailWorldDetail.Caption"
+msgstr "Texturdetails"
+
+msgid "Tab_DetailSettings.DetailWorldDetail.Hint"
+msgstr "Bestimmt, wie viele Details der Welt angezeigt werden."
+
+msgid "Tab_GameSettings.CrosshairNames[0]"
+msgstr "Versteckt"
+
+msgid "Tab_GameSettings.CrosshairNames[1]"
+msgstr "Kreuz (1)"
+
+msgid "Tab_GameSettings.CrosshairNames[2]"
+msgstr "Kreuz (2)"
+
+msgid "Tab_GameSettings.CrosshairNames[3]"
+msgstr "Kreuz (3)"
+
+msgid "Tab_GameSettings.CrosshairNames[4]"
+msgstr "Kreuz (4)"
+
+msgid "Tab_GameSettings.CrosshairNames[5]"
+msgstr "Kreuz (5)"
+
+msgid "Tab_GameSettings.CrosshairNames[6]"
+msgstr "Punkt"
+
+msgid "Tab_GameSettings.CrosshairNames[7]"
+msgstr "Zeiger"
+
+msgid "Tab_GameSettings.CrosshairNames[8]"
+msgstr "Dreieck (1)"
+
+msgid "Tab_GameSettings.CrosshairNames[9]"
+msgstr "Dreieck (2)"
+
+msgid "Tab_GameSettings.CrosshairNames[10]"
+msgstr "Dreieck (3)"
+
+msgid "Tab_GameSettings.CrosshairNames[11]"
+msgstr "Klammer (1)"
+
+msgid "Tab_GameSettings.CrosshairNames[12]"
+msgstr "Klammer (2)"
+
+msgid "Tab_GameSettings.CrosshairNames[13]"
+msgstr "Kreis (1)"
+
+msgid "Tab_GameSettings.CrosshairNames[14]"
+msgstr "Kreis (2)"
+
+msgid "Tab_GameSettings.GameHudCrossHairALabel.Caption"
+msgstr "Transparenz:"
+
+msgid "Tab_GameSettings.GameHudCrossHairBLabel.Caption"
+msgstr "Blau:"
+
+msgid "Tab_GameSettings.GameHudCrossHairGLabel.Caption"
+msgstr "Grün:"
+
+msgid "Tab_GameSettings.GameHudCrossHairRLabel.Caption"
+msgstr "Rot:"
+
+msgid "Tab_GameSettings.GameHudCrossHairA.Hint"
+msgstr "Ändert die Farbe Ihres Fadenkreuzes."
+
+msgid "Tab_GameSettings.GameHudCrossHairB.Hint"
+msgstr "Ändert die Farbe Ihres Fadenkreuzes."
+
+msgid "Tab_GameSettings.GameHudCrossHairG.Hint"
+msgstr "Ändert die Farbe Ihres Fadenkreuzes."
+
+msgid "Tab_GameSettings.GameHudCrossHairR.Hint"
+msgstr "Ändert die Farbe Ihres Fadenkreuzes."
+
+msgid "Tab_GameSettings.GameAutoAim.Caption"
+msgstr "Autom. Zielen"
+
+msgid "Tab_GameSettings.GameAutoAim.Hint"
+msgstr "Bei Auswahl dieser Option wird die computergestützte UT2003-Zielerfassung in Einzelspieler-Matches aktiviert."
+
+msgid "Tab_GameSettings.GameDeathMsgs.Caption"
+msgstr "Keine Konsolen-Todesmeldungen"
+
+msgid "Tab_GameSettings.GameDeathMsgs.Hint"
+msgstr "Abschalten der Mitteilung von Todesmeldungen bei Konsolen."
+
+msgid "Tab_GameSettings.GameDodging.Caption"
+msgstr "Ausweichen"
+
+msgid "Tab_GameSettings.GameDodging.Hint"
+msgstr "Schalten Sie diese Option aus, um spezielle Ausweichbewegungen zu deaktivieren."
+
+msgid "Tab_GameSettings.GameReduceGore.Caption"
+msgstr "Blut-Level reduzieren"
+
+msgid "Tab_GameSettings.GameReduceGore.Hint"
+msgstr "Schalten Sie diese Option ein, um das Blut und die herumfliegenden Körperteile, die im Spiel zu sehen sind, zu reduzieren."
+
+msgid "Tab_GameSettings.GameScreenFlashes.Caption"
+msgstr "Bildschirmblinken"
+
+msgid "Tab_GameSettings.GameScreenFlashes.Hint"
+msgstr "Schalten Sie diese Option aus, um das Blinken des Bildschirms zu deaktivieren, wenn Sie Schaden nehmen."
+
+msgid "Tab_GameSettings.GameWeaponBob.Caption"
+msgstr "Waffenwippen"
+
+msgid "Tab_GameSettings.GameWeaponBob.Hint"
+msgstr "Verhindern, dass die Waffe beim Bewegen nach oben und unten wippt."
+
+msgid "Tab_GameSettings.GameCrossHair.Caption"
+msgstr "Fadenkreuz"
+
+msgid "Tab_GameSettings.GameCrossHair.Hint"
+msgstr "Bitte wählen Sie Ihr Fadenkreuz aus."
+
+msgid "Tab_HudSettings.CrosshairNames[0]"
+msgstr "Versteckt"
+
+msgid "Tab_HudSettings.CrosshairNames[1]"
+msgstr "Kreuz (1)"
+
+msgid "Tab_HudSettings.CrosshairNames[2]"
+msgstr "Kreuz (2)"
+
+msgid "Tab_HudSettings.CrosshairNames[3]"
+msgstr "Kreuz (3)"
+
+msgid "Tab_HudSettings.CrosshairNames[4]"
+msgstr "Kreuz (4)"
+
+msgid "Tab_HudSettings.CrosshairNames[5]"
+msgstr "Kreuz (5)"
+
+msgid "Tab_HudSettings.CrosshairNames[6]"
+msgstr "Punkt"
+
+msgid "Tab_HudSettings.CrosshairNames[7]"
+msgstr "Zeiger"
+
+msgid "Tab_HudSettings.CrosshairNames[8]"
+msgstr "Dreieck (1)"
+
+msgid "Tab_HudSettings.CrosshairNames[9]"
+msgstr "Dreieck (2)"
+
+msgid "Tab_HudSettings.CrosshairNames[10]"
+msgstr "Dreieck (3)"
+
+msgid "Tab_HudSettings.CrosshairNames[11]"
+msgstr "Klammer (1)"
+
+msgid "Tab_HudSettings.CrosshairNames[12]"
+msgstr "Klammer (2)"
+
+msgid "Tab_HudSettings.CrosshairNames[13]"
+msgstr "Kreis (1)"
+
+msgid "Tab_HudSettings.CrosshairNames[14]"
+msgstr "Kreis (2)"
+
+msgid "Tab_HudSettings.GameHudOpacityLabel.Caption"
+msgstr "HUD-Transparenz"
+
+msgid "Tab_HudSettings.GameHudScaleLabel.Caption"
+msgstr "HUD-Skalierung"
+
+msgid "Tab_HudSettings.GameHudOpacity.Hint"
+msgstr "Anpassen der Transparenz des HUD."
+
+msgid "Tab_HudSettings.GameHudScale.Hint"
+msgstr "Anpassen der Transparenz des HUD."
+
+msgid "Tab_HudSettings.GameHudShowEnemyNames.Caption"
+msgstr "Namen der Feinde anzeigen"
+
+msgid "Tab_HudSettings.GameHudShowPersonalInfo.Caption"
+msgstr "Persönliche Infos anzeigen"
+
+msgid "Tab_HudSettings.GameHudShowPortraits.Caption"
+msgstr "Portraits anzeigen"
+
+msgid "Tab_HudSettings.GameHudShowScore.Caption"
+msgstr "Punktestand anzeigen"
+
+msgid "Tab_HudSettings.GameHudShowWeaponBar.Caption"
+msgstr "Waffenleiste anzeigen"
+
+msgid "Tab_HudSettings.GameHudShowWeaponInfo.Caption"
+msgstr "Waffeninfos anzeigen"
+
+msgid "Tab_HudSettings.GameHudVisible.Caption"
+msgstr "HUD ausblenden"
+
+msgid "Tab_HudSettings.GameHudVisible.Hint"
+msgstr "Mit dieser Option wird die Anzeige des HUD umgeschaltet."
+
+msgid "Tab_HudSettings.GameHudMessageCount.Caption"
+msgstr "Max. Chat-Zeilen"
+
+msgid "Tab_HudSettings.GameHudMessageOffset.Caption"
+msgstr "Mitteilungs-Schriftgröße"
+
+msgid "Tab_HudSettings.GameHudMessageScale.Caption"
+msgstr "Chat-Schriftgröße"
+
+msgid "Tab_IABombingRun.GoalScoreText"
+msgstr "Punktelimit"
+
+msgid "Tab_IACaptureTheFlag.GoalScoreText"
+msgstr "Einnahmegrenze"
+
+msgid "Tab_IADeathMatch.GoalScoreText"
+msgstr "Frag-Limit"
+
+msgid "Tab_IADeathMatch.IARulesAutoAdjustSkill.Caption"
+msgstr "Autom. Anpassen der Geschicklichkeit"
+
+msgid "Tab_IADeathMatch.IARulesAutoAdjustSkill.Hint"
+msgstr "Bei Aktivierung passen Bots ihre Geschicklichkeit an die Ihre an."
+
+msgid "Tab_IADoubleDomination.GoalScoreText"
+msgstr "Punktelimit"
+
+msgid "Tab_IForceSettings.InputIForceLabel.Caption"
+msgstr "TouchSense Force Feedback"
+
+msgid "Tab_IForceSettings.InputSliderLabel1.Caption"
+msgstr "Mausempfindlichkeit (im Spiel)"
+
+msgid "Tab_IForceSettings.InputSliderLabel2.Caption"
+msgstr "Mausempfindlichkeit (in Menüs)"
+
+msgid "Tab_IForceSettings.InputAutoAim.Caption"
+msgstr "Autom. Zielen"
+
+msgid "Tab_IForceSettings.InputAutoAim.Hint"
+msgstr "Bei Auswahl dieser Option wird die computergestützte Zielerfassung in Einzelspieler-Matches aktiviert."
+
+msgid "Tab_IForceSettings.InputAutoSlope.Caption"
+msgstr "Autom. Gefälle"
+
+msgid "Tab_IForceSettings.InputAutoSlope.Hint"
+msgstr "Bei Aktivierung wird die Ansicht bei einem Gefälle automatisch nach oben/unten geneigt."
+
+msgid "Tab_IForceSettings.InputIFDamageEffects.Caption"
+msgstr "Schadenseffekte"
+
+msgid "Tab_IForceSettings.InputIFDamageEffects.Hint"
+msgstr "Schalten Sie diese Option ein/aus, um den erlittenen Schaden zu spüren."
+
+msgid "Tab_IForceSettings.InputIFGUIEffects.Caption"
+msgstr "GUI-Effekte"
+
+msgid "Tab_IForceSettings.InputIFGUIEffects.Hint"
+msgstr "Schalten Sie diese Option ein/aus, um die GUI zu spüren."
+
+msgid "Tab_IForceSettings.InputIFPickupEffects.Caption"
+msgstr "Aufsammeleffekte"
+
+msgid "Tab_IForceSettings.InputIFPickupEffects.Hint"
+msgstr "Schalten Sie diese Option ein/aus, um die Objekte zu spüren, die Sie aufsammeln."
+
+msgid "Tab_IForceSettings.InputIFWeaponEffects.Caption"
+msgstr "Waffeneffekte"
+
+msgid "Tab_IForceSettings.InputIFWeaponEffects.Hint"
+msgstr "Schalten Sie diese Option ein/aus, um die Waffen zu spüren, die Sie abfeuern."
+
+msgid "Tab_IForceSettings.InputInvertMouse.Caption"
+msgstr "Umgekehrte Maus"
+
+msgid "Tab_IForceSettings.InputInvertMouse.Hint"
+msgstr "Bei Aktivierung ist die Y-Achse Ihrer Maus invertiert."
+
+msgid "Tab_IForceSettings.InputMouseLag.Caption"
+msgstr "Mausverzög. reduzieren"
+
+msgid "Tab_IForceSettings.InputMouseLag.Hint"
+msgstr "Bei Aktivierung dieser Option wird die Mausverzögerung reduziert."
+
+msgid "Tab_IForceSettings.InputMouseSmoothing.Caption"
+msgstr "Mausausgleich"
+
+msgid "Tab_IForceSettings.InputMouseSmoothing.Hint"
+msgstr "Bei Aktivierung dieser Option werden Bewegungen in Ihrer Maus automatisch ausgeglichen."
+
+msgid "Tab_IForceSettings.InputUseJoystick.Caption"
+msgstr "Joystick aktivieren"
+
+msgid "Tab_IForceSettings.InputUseJoystick.Hint"
+msgstr "Bei Auswahl dieser Option wird die Joystick-Unterstützung aktiviert."
+
+msgid "Tab_IForceSettings.InputDodgeTime.Caption"
+msgstr "Ausweich-Doppelklickzeit"
+
+msgid "Tab_IForceSettings.InputDodgeTime.Hint"
+msgstr "Bestimmt, wie schnell Sie doppelklicken müssen, um auszuweichen."
+
+msgid "Tab_IForceSettings.InputMenuSensitivity.Caption"
+msgstr "Mausempfindlichkeit (Menüs)"
+
+msgid "Tab_IForceSettings.InputMenuSensitivity.Hint"
+msgstr "Anpassen der Mausgeschwindigkeit in den Menüs."
+
+msgid "Tab_IForceSettings.InputMouseAccel.Caption"
+msgstr "Mausbeschl.-Schwelle"
+
+msgid "Tab_IForceSettings.InputMouseAccel.Hint"
+msgstr "Bestimmen der erforderlichen Bewegung, bevor eine Beschleunigung angewandt wird."
+
+msgid "Tab_IForceSettings.InputMouseSensitivity.Caption"
+msgstr "Mausempfindlichkeit (im Spiel)"
+
+msgid "Tab_IForceSettings.InputMouseSensitivity.Hint"
+msgstr "Anpassen der Mausempfindlichkeit."
+
+msgid "Tab_IForceSettings.InputMouseSmoothStr.Caption"
+msgstr "Mausausgleichsstärke"
+
+msgid "Tab_IForceSettings.InputMouseSmoothStr.Hint"
+msgstr "Einstellen des Ausgleichs, der bei den Mausbewegungen angewandt wird."
+
+msgid "Tab_InstantActionBaseRules.PercentText"
+msgstr "Prozent"
+
+msgid "Tab_InstantActionBaseRules.IARulesFriendlyFireLabel.Caption"
+msgstr "Eigenbeschuss"
+
+msgid "Tab_InstantActionBaseRules.IARulesGameSpeedLabel.Caption"
+msgstr "Spieltempo"
+
+msgid "Tab_InstantActionBaseRules.IARulesFriendlyFireSlider.Hint"
+msgstr "Mit dieser Option wird festgelegt, wieviel Schaden man seinen Teamkameraden zufügen kann."
+
+msgid "Tab_InstantActionBaseRules.IARulesGameSpeedSlider.Hint"
+msgstr "Mit dieser Option wird das Tempo des Spiels bestimmt."
+
+msgid "Tab_InstantActionBaseRules.IARulesAllowWeaponThrow.Caption"
+msgstr "Wegwerfen von Waffen erlauben"
+
+msgid "Tab_InstantActionBaseRules.IARulesAllowWeaponThrow.Hint"
+msgstr "Bei Aktivierung hat ein Spieler die Möglichkeit, seine aktuelle Waffe wegzuwerfen."
+
+msgid "Tab_InstantActionBaseRules.IARulesBrightSkins.Caption"
+msgstr "Helle Skins"
+
+msgid "Tab_InstantActionBaseRules.IARulesBrightSkins.Hint"
+msgstr "Bei Aktivierung lässt der Server die Skins heller darstellen als normal."
+
+msgid "Tab_InstantActionBaseRules.IARulesTranslocator.Caption"
+msgstr "Translocator erlauben"
+
+msgid "Tab_InstantActionBaseRules.IARulesTranslocator.Hint"
+msgstr "Aktivieren Sie diese Option, um Translocatoren zu erlauben."
+
+msgid "Tab_InstantActionBaseRules.IARulesWeaponStay.Caption"
+msgstr "Waffen bleiben"
+
+msgid "Tab_InstantActionBaseRules.IARulesWeaponStay.Hint"
+msgstr "Bei Aktivierung sind die Waffen immer zum Aufsammeln verfügbar."
+
+msgid "Tab_InstantActionBaseRules.IARulesGoalScore.Caption"
+msgstr "Torpunktestand"
+
+msgid "Tab_InstantActionBaseRules.IARulesGoalScore.Hint"
+msgstr "Das Spiel wird beendet, wenn dieser Schwellenwert erreicht wird."
+
+msgid "Tab_InstantActionBaseRules.IARulesMaxLives.Caption"
+msgstr "Max. Leben"
+
+msgid "Tab_InstantActionBaseRules.IARulesMaxLives.Hint"
+msgstr "Wenn dieser Wert nicht 0 beträgt, werden Sie nur so häufig erneut wiedereinsteigen können, wie hier angegeben."
+
+msgid "Tab_InstantActionBaseRules.IARulesTimeLimit.Caption"
+msgstr "Zeitlimit"
+
+msgid "Tab_InstantActionBaseRules.IARulesTimeLimit.Hint"
+msgstr "Das Spiel wird nach dieser Zeitspanne (in Minuten) beendet."
+
+msgid "Tab_InstantActionBotConfig.IABotConfigConfig.Caption"
+msgstr "Weitere Infos"
+
+msgid "Tab_InstantActionBotConfig.IABotConfigConfig.Hint"
+msgstr "Weitere Informationen zu diesem Bot"
+
+msgid "Tab_InstantActionBotConfig.IABotConfigDoConfig.Caption"
+msgstr "Anpassen"
+
+msgid "Tab_InstantActionBotConfig.IABotConfigDoConfig.Hint"
+msgstr "KI-Eigenschaften für diesen Bot ändern"
+
+msgid "Tab_InstantActionBotConfig.IABotConfigCharList.Hint"
+msgstr "Wählen Sie einen Bot für ein Team aus."
+
+msgid "Tab_InstantActionBotConfig.IABotConfigBlueAdd.Hint"
+msgstr "Bot blauem Team hinzufügen"
+
+msgid "Tab_InstantActionBotConfig.IABotConfigBlueRemove.Hint"
+msgstr "Bot aus blauem Team entfernen"
+
+msgid "Tab_InstantActionBotConfig.IABotConfigRedAdd.Hint"
+msgstr "Bot rotem Team hinzufügen"
+
+msgid "Tab_InstantActionBotConfig.IABotConfigRedRemove.Hint"
+msgstr "Bot aus rotem Team entfernen"
+
+msgid "Tab_InstantActionBotConfig.IABotConfigBlueName.Caption"
+msgstr "BLAUES Team"
+
+msgid "Tab_InstantActionBotConfig.IABotConfigDMName.Caption"
+msgstr "Death Match"
+
+msgid "Tab_InstantActionBotConfig.IABotConfigRedName.Caption"
+msgstr "ROTES Team"
+
+msgid "Tab_InstantActionBotConfig.IABotConfigBlueList.Hint"
+msgstr "Der Spielplan des blauen Teams."
+
+msgid "Tab_InstantActionBotConfig.IABotConfigRedList.Hint"
+msgstr "Der Spielplan des roten Teams."
+
+msgid "Tab_InstantActionMain.DifficultyLevels[0]"
+msgstr "Anfänger"
+
+msgid "Tab_InstantActionMain.DifficultyLevels[1]"
+msgstr "Normal"
+
+msgid "Tab_InstantActionMain.DifficultyLevels[2]"
+msgstr "Erfahren"
+
+msgid "Tab_InstantActionMain.DifficultyLevels[3]"
+msgstr "Begabt"
+
+msgid "Tab_InstantActionMain.DifficultyLevels[4]"
+msgstr "Kenner"
+
+msgid "Tab_InstantActionMain.DifficultyLevels[5]"
+msgstr "Meister"
+
+msgid "Tab_InstantActionMain.DifficultyLevels[6]"
+msgstr "Unmenschlich"
+
+msgid "Tab_InstantActionMain.DifficultyLevels[7]"
+msgstr "Göttergleich"
+
+msgid "Tab_InstantActionMain.MessageNoInfo"
+msgstr "Keine Informationen verfügbar!"
+
+msgid "Tab_InstantActionMain.IAMain_MapAuthor.Caption"
+msgstr "Testet"
+
+msgid "Tab_InstantActionMain.IAMain_MapName.Caption"
+msgstr "Testet"
+
+msgid "Tab_InstantActionMain.IAMain_MapPlayers.Caption"
+msgstr "Am besten für 4 bis 8 Spieler"
+
+msgid "Tab_InstantActionMain.IAMain_MapList.Hint"
+msgstr "Wählen Sie die Map für das Spiel aus."
+
+msgid "Tab_InstantActionMain.IAMain_UseCustomBots.Caption"
+msgstr "Benutzerdefinierte Bots verwenden"
+
+msgid "Tab_InstantActionMain.IAMain_UseCustomBots.Hint"
+msgstr "Bei Aktivierung können Sie auswählen, mit welchen Bots Sie spielen möchten."
+
+msgid "Tab_InstantActionMain.IAMain_UseMapBots.Caption"
+msgstr "Bot-Anzahl für Map verwenden"
+
+msgid "Tab_InstantActionMain.IAMain_UseMapBots.Hint"
+msgstr "Bei Aktivierung wird eine passende Anzahl an Bots für die Map verwendet."
+
+msgid "Tab_InstantActionMain.IAMain_BotSkill.Caption"
+msgstr "Bot-Können"
+
+msgid "Tab_InstantActionMain.IAMain_BotSkill.Hint"
+msgstr "Wählen Sie die Geschicklichkeit der Bots aus, mit denen Sie spielen wollen."
+
+msgid "Tab_InstantActionMain.IAMain_GameType.Caption"
+msgstr "Spielart:"
+
+msgid "Tab_InstantActionMain.IAMain_GameType.Hint"
+msgstr "Wählen Sie die gewünschte Spielart aus."
+
+msgid "Tab_InstantActionMain.IAMain_BotCount.Caption"
+msgstr "Anzahl Bots"
+
+msgid "Tab_InstantActionMain.IAMain_BotCount.Hint"
+msgstr "Geben Sie die Anzahl der Bots an, die bei Ihrem Spiel teilnehmen sollen."
+
+msgid "Tab_InstantActionMapList.IAMapListAdd.Caption"
+msgstr "Hinzufügen"
+
+msgid "Tab_InstantActionMapList.IAMapListAdd.Hint"
+msgstr "Fügen Sie diese Map Ihrer Mapliste hinzu."
+
+msgid "Tab_InstantActionMapList.IAMapListAll.Caption"
+msgstr "Alle hinzufügen"
+
+msgid "Tab_InstantActionMapList.IAMapListAll.Hint"
+msgstr "Fügen Sie alle Map Ihrer Mapliste hinzu."
+
+msgid "Tab_InstantActionMapList.IAMapListClear.Caption"
+msgstr "Alle entfernen"
+
+msgid "Tab_InstantActionMapList.IAMapListClear.Hint"
+msgstr "Entfernen Sie alle Map von Ihrer Mapliste."
+
+msgid "Tab_InstantActionMapList.IAMapListDown.Caption"
+msgstr "Nach unten"
+
+msgid "Tab_InstantActionMapList.IAMapListDown.Hint"
+msgstr "Diese Map in der Liste nach unten verschieben"
+
+msgid "Tab_InstantActionMapList.IAMapListRemove.Caption"
+msgstr "Entfernen"
+
+msgid "Tab_InstantActionMapList.IAMapListRemove.Hint"
+msgstr "Diese Map aus der Mapliste entfernen"
+
+msgid "Tab_InstantActionMapList.IAMapListUp.Caption"
+msgstr "Nach oben"
+
+msgid "Tab_InstantActionMapList.IAMapListUp.Hint"
+msgstr "Diese Map in der Liste nach oben verschieben"
+
+msgid "Tab_InstantActionMapList.IAMapListAvilLabel.Caption"
+msgstr "Verfügbare Mapliste"
+
+msgid "Tab_InstantActionMapList.IAMapListSelectedLabel.Caption"
+msgstr "Ausgewählte Mapliste"
+
+msgid "Tab_InstantActionMapList.IAMapListCurMapList.Hint"
+msgstr "Ausgewählte Mapliste"
+
+msgid "Tab_InstantActionMapList.IAMapListFullMapList.Hint"
+msgstr "Verfügbare Maps"
+
+msgid "Tab_InstantActionMutators.IAMutatorAdd.Caption"
+msgstr "Hinzufügen"
+
+msgid "Tab_InstantActionMutators.IAMutatorAdd.Hint"
+msgstr "Fügt die Auswahl der Mutatoren-Liste für das Spiel hinzu."
+
+msgid "Tab_InstantActionMutators.IAMutatorAll.Caption"
+msgstr "Alle hinzufügen"
+
+msgid "Tab_InstantActionMutators.IAMutatorAll.Hint"
+msgstr "Fügt alle Mutatoren der Mutatoren-Liste für das Spiel hinzu."
+
+msgid "Tab_InstantActionMutators.IAMutatorClear.Caption"
+msgstr "Alle entfernen"
+
+msgid "Tab_InstantActionMutators.IAMutatorClear.Hint"
+msgstr "Entfernt alle Mutatoren aus der Mutatoren-Liste für das Spiel."
+
+msgid "Tab_InstantActionMutators.IAMutatorConfig.Caption"
+msgstr "Mutator konfigurieren"
+
+msgid "Tab_InstantActionMutators.IAMutatorConfig.Hint"
+msgstr "Konfigurieren des ausgewählten Mutators."
+
+msgid "Tab_InstantActionMutators.IAMutatorRemove.Caption"
+msgstr "Entfernen"
+
+msgid "Tab_InstantActionMutators.IAMutatorRemove.Hint"
+msgstr "Entfernt die Auswahl aus der Mutatoren-Liste für das Spiel."
+
+msgid "Tab_InstantActionMutators.IAMutatorAvilLabel.Caption"
+msgstr "Verfügbare Mutatoren"
+
+msgid "Tab_InstantActionMutators.IAMutatorSelectedLabel.Caption"
+msgstr "Aktive Mutatoren"
+
+msgid "Tab_InstantActionMutators.IAMutatorAvailList.Hint"
+msgstr "Dies sind die Mutatoren, die verfügbar sind."
+
+msgid "Tab_InstantActionMutators.IAMutatorSelectedList.Hint"
+msgstr "Mit diesen Mutatoren werden Sie spielen."
+
+msgid "Tab_MultiplayerHostMain.MessageNoInfo"
+msgstr "Keine Informationen verfügbar!"
+
+msgid "Tab_MultiplayerHostMain.MPHostListAdd.Caption"
+msgstr "Hinzufügen"
+
+msgid "Tab_MultiplayerHostMain.MPHostListAdd.Hint"
+msgstr "Fügen Sie diese Map Ihrer Mapliste hinzu."
+
+msgid "Tab_MultiplayerHostMain.MPHostListAll.Caption"
+msgstr "Alle hinzufügen"
+
+msgid "Tab_MultiplayerHostMain.MPHostListAll.Hint"
+msgstr "Fügen Sie alle Maps Ihrer Mapliste hinzu."
+
+msgid "Tab_MultiplayerHostMain.MPHostListClear.Caption"
+msgstr "Alle entfernen"
+
+msgid "Tab_MultiplayerHostMain.MPHostListClear.Hint"
+msgstr "Entfernen Sie alle Maps von Ihrer Mapliste."
+
+msgid "Tab_MultiplayerHostMain.MPHostListDown.Caption"
+msgstr "Nach unten"
+
+msgid "Tab_MultiplayerHostMain.MPHostListDown.Hint"
+msgstr "Diese Map in der Liste nach unten verschieben"
+
+msgid "Tab_MultiplayerHostMain.MPHostListRemove.Caption"
+msgstr "Entfernen"
+
+msgid "Tab_MultiplayerHostMain.MPHostListRemove.Hint"
+msgstr "Diese Map aus der Mapliste entfernen"
+
+msgid "Tab_MultiplayerHostMain.MPHostListUp.Caption"
+msgstr "Nach oben"
+
+msgid "Tab_MultiplayerHostMain.MPHostListUp.Hint"
+msgstr "Diese Map in der Liste nach oben verschieben"
+
+msgid "Tab_MultiplayerHostMain.IAMain_MapAuthor.Caption"
+msgstr "Testet"
+
+msgid "Tab_MultiplayerHostMain.IAMain_MapPlayers.Caption"
+msgstr "Am besten für 4 bis 8 Spieler"
+
+msgid "Tab_MultiplayerHostMain.MPHostMapName.Caption"
+msgstr "Testet"
+
+msgid "Tab_MultiplayerHostMain.MPHostListCurMapList.Hint"
+msgstr "Wählen Sie die Map für das Spiel aus."
+
+msgid "Tab_MultiplayerHostMain.MPHostListFullMapList.Hint"
+msgstr "Wählen Sie die Map für das Spiel aus."
+
+msgid "Tab_MultiplayerHostMain.MPHost_GameType.Caption"
+msgstr "Spielart:"
+
+msgid "Tab_MultiplayerHostMain.MPHost_GameType.Hint"
+msgstr "Wählen Sie die gewünschte Spielart aus."
+
+msgid "Tab_MultiplayerHostServerSettings.MPServerAdvertise.Caption"
+msgstr "Server bekannt machen"
+
+msgid "Tab_MultiplayerHostServerSettings.MPServerAdvertise.Hint"
+msgstr "Macht Ihren Server beim Internet-Server-Browser bekannt."
+
+msgid "Tab_MultiplayerHostServerSettings.MPServerAllowBehindView.Caption"
+msgstr "Rückansicht erlauben"
+
+msgid "Tab_MultiplayerHostServerSettings.MPServerAllowBehindView.Hint"
+msgstr "Bei Aktivierung erlaubt der Server den Konsolenbefehl 'behindview 1' (Rückansicht 1)."
+
+msgid "Tab_MultiplayerHostServerSettings.MPServerBalanceTeams.Caption"
+msgstr "Teams ausgleichen"
+
+msgid "Tab_MultiplayerHostServerSettings.MPServerBalanceTeams.Hint"
+msgstr "Weist Spielern, die beim Server angemeldet werden, automatisch Teams zu."
+
+msgid "Tab_MultiplayerHostServerSettings.MPServerCollectStats.Caption"
+msgstr "Spielerstatistiken sammeln"
+
+msgid "Tab_MultiplayerHostServerSettings.MPServerCollectStats.Hint"
+msgstr "Veröffentlicht Spielerstatistiken Ihres Servers auf der UT2003-Statistik-Website."
+
+msgid "Tab_MultiplayerHostServerSettings.MPServerDedicated.Caption"
+msgstr "Dedizierter Server"
+
+msgid "Tab_MultiplayerHostServerSettings.MPServerDedicated.Hint"
+msgstr "Bei Aktivierung dieser Option starten Sie einen dedizierten Server."
+
+msgid "Tab_MultiplayerHostServerSettings.MPServerLanGame.Caption"
+msgstr "LAN-Spiel"
+
+msgid "Tab_MultiplayerHostServerSettings.MPServerLanGame.Hint"
+msgstr "Optimiert die Netzwerknutzung für Spieler in einem lokalen Netzwerk (LAN)."
+
+msgid "Tab_MultiplayerHostServerSettings.MPServerPlayersMustBeReady.Caption"
+msgstr "Spieler müssen bereit sein"
+
+msgid "Tab_MultiplayerHostServerSettings.MPServerPlayersMustBeReady.Hint"
+msgstr "Bei Aktivierung müssen alle Spieler die Feuertaste drücken, damit das Spiel beginnt."
+
+msgid "Tab_MultiplayerHostServerSettings.MPServerUseCustomBots.Caption"
+msgstr "Benutzerdefinierte Bots verwenden"
+
+msgid "Tab_MultiplayerHostServerSettings.MPServerUseCustomBots.Hint"
+msgstr "Bei Aktivierung können Sie auswählen, mit welchen Bots Sie spielen möchten."
+
+msgid "Tab_MultiplayerHostServerSettings.MPServerUseDefaults.Caption"
+msgstr "Map-Standardeinstellungen verwenden"
+
+msgid "Tab_MultiplayerHostServerSettings.MPServerUseDefaults.Hint"
+msgstr "Verwendet die standardmäßigen Einstellungen für die Mindest- und Maximalzahl von Spielern."
+
+msgid "Tab_MultiplayerHostServerSettings.MPServerUseWebAdmin.Caption"
+msgstr "Web-Admin"
+
+msgid "Tab_MultiplayerHostServerSettings.MPServerUseWebAdmin.Hint"
+msgstr "Ermöglicht eine ferne Administration über das Internet."
+
+msgid "Tab_MultiplayerHostServerSettings.MPServer_BotSkill.Caption"
+msgstr "Bot-Können"
+
+msgid "Tab_MultiplayerHostServerSettings.MPServer_BotSkill.Hint"
+msgstr "Wählen Sie die Geschicklichkeit der Bots aus, mit denen Sie spielen wollen."
+
+msgid "Tab_MultiplayerHostServerSettings.MPServerAdminEmail.Caption"
+msgstr "Admin-E-Mail"
+
+msgid "Tab_MultiplayerHostServerSettings.MPServerAdminEmail.Hint"
+msgstr "Die E-Mail-Adresse des Admin wird im Server-Browser angezeigt."
+
+msgid "Tab_MultiplayerHostServerSettings.MPServerAdminName.Caption"
+msgstr "Admin-Name"
+
+msgid "Tab_MultiplayerHostServerSettings.MPServerAdminName.Hint"
+msgstr "Der Admin-Name wird im Server-Browser angezeigt."
+
+msgid "Tab_MultiplayerHostServerSettings.MPServerAdminPW.Caption"
+msgstr "Admin-Passwort"
+
+msgid "Tab_MultiplayerHostServerSettings.MPServerAdminPW.Hint"
+msgstr "Mit dem Admin-Passwort wird eine Verbindung zum Server als Admin aufgebaut."
+
+msgid "Tab_MultiplayerHostServerSettings.MPServerMOTD1.Caption"
+msgstr "NDT 1"
+
+msgid "Tab_MultiplayerHostServerSettings.MPServerMOTD1.Hint"
+msgstr "Wenn Spieler beim Server angemeldet werden, erhalten sie die Nachricht des Tages."
+
+msgid "Tab_MultiplayerHostServerSettings.MPServerMOTD2.Caption"
+msgstr "NDT 2"
+
+msgid "Tab_MultiplayerHostServerSettings.MPServerMOTD2.Hint"
+msgstr "Wenn Spieler beim Server angemeldet werden, erhalten sie die Nachricht des Tages."
+
+msgid "Tab_MultiplayerHostServerSettings.MPServerMOTD3.Caption"
+msgstr "NDT 3"
+
+msgid "Tab_MultiplayerHostServerSettings.MPServerMOTD3.Hint"
+msgstr "Wenn Spieler beim Server angemeldet werden, erhalten sie die Nachricht des Tages."
+
+msgid "Tab_MultiplayerHostServerSettings.MPServerMOTD4.Caption"
+msgstr "NDT 4"
+
+msgid "Tab_MultiplayerHostServerSettings.MPServerMOTD4.Hint"
+msgstr "Wenn Spieler beim Server angemeldet werden, erhalten sie die Nachricht des Tages."
+
+msgid "Tab_MultiplayerHostServerSettings.MPServerName.Caption"
+msgstr "Server-Name"
+
+msgid "Tab_MultiplayerHostServerSettings.MPServerName.Hint"
+msgstr "Der Server-Name wird im Server-Browser angezeigt."
+
+msgid "Tab_MultiplayerHostServerSettings.MPServerPW.Caption"
+msgstr "Spielkennwort"
+
+msgid "Tab_MultiplayerHostServerSettings.MPServerPW.Hint"
+msgstr "Spieler müssen das Spielkennwort eingeben, um sich bei Ihrem Server anmelden zu können."
+
+msgid "Tab_MultiplayerHostServerSettings.MPServerMaxPlayers.Caption"
+msgstr "Max. Spielerzahl"
+
+msgid "Tab_MultiplayerHostServerSettings.MPServerMaxPlayers.Hint"
+msgstr "Begrenzt die Anzahl der Spieler, die sich gleichzeitig bei Ihrem Server anmelden können."
+
+msgid "Tab_MultiplayerHostServerSettings.MPServerMaxSpecs.Caption"
+msgstr "Max. Zuschauerzahl"
+
+msgid "Tab_MultiplayerHostServerSettings.MPServerMaxSpecs.Hint"
+msgstr "Begrenzt die Anzahl der Zuschauer, die sich gleichzeitig bei Ihrem Server anmelden können."
+
+msgid "Tab_MultiplayerHostServerSettings.MPServerMinPlayers.Caption"
+msgstr "Min. Spielerzahl"
+
+msgid "Tab_MultiplayerHostServerSettings.MPServerMinPlayers.Hint"
+msgstr "Wenn weniger Spieler vorhanden sind als die Mindestzahl, nehmen Bots am Spiel teil."
+
+msgid "Tab_MultiplayerHostServerSettings.MPServerWebPort.Caption"
+msgstr "Web-Admin-Port"
+
+msgid "Tab_MultiplayerHostServerSettings.MPServerWebPort.Hint"
+msgstr "Der Port, der zur Verbindung zur Web-Admin-Site verwendet wird."
+
+msgid "Tab_NetworkSettings.NetSpeedText[0]"
+msgstr "Modem"
+
+msgid "Tab_NetworkSettings.NetSpeedText[1]"
+msgstr "ISDN"
+
+msgid "Tab_NetworkSettings.NetSpeedText[2]"
+msgstr "Kabel/ADSL"
+
+msgid "Tab_NetworkSettings.NetSpeedText[3]"
+msgstr "LAN/T1"
+
+msgid "Tab_NetworkSettings.StatsURL"
+msgstr "http://ut2003stats.epicgames.com/"
+
+msgid "Tab_NetworkSettings.EpicIDMsg"
+msgstr "Ihre eindeutige ID ist:"
+
+msgid "Tab_NetworkSettings.ViewOnlineStats.Caption"
+msgstr "Statistik anzeigen"
+
+msgid "Tab_NetworkSettings.ViewOnlineStats.Hint"
+msgstr "Klicken Sie hierauf, um die UT-Statistik-Website aufzurufen."
+
+msgid "Tab_NetworkSettings.EpicID.Caption"
+msgstr "Ihre eindeutige ID ist:"
+
+msgid "Tab_NetworkSettings.InvalidWarning.Caption"
+msgstr "Ihr Statistik-Benutzername oder -Kennwort ist ungültig. Ihr Benutzername muss mindestens 4 Zeichen und das Kennwort 6 Zeichen lang sein."
+
+msgid "Tab_NetworkSettings.OnlineStatDesc.Caption"
+msgstr "UT2003 Globale Statistik"
+
+msgid "Tab_NetworkSettings.NetworkDynamicNetspeed.Caption"
+msgstr "Dynamische Netzgeschwindigkeit"
+
+msgid "Tab_NetworkSettings.NetworkDynamicNetspeed.Hint"
+msgstr "Die Netzgeschwindigkeit wird automatisch an die Geschwindigkeit Ihrer Netzwerkverbindung angepasst."
+
+msgid "Tab_NetworkSettings.OnlineTrackStats.Caption"
+msgstr "Statist. Aufzeich."
+
+msgid "Tab_NetworkSettings.OnlineTrackStats.Hint"
+msgstr "Aktivieren Sie diese Option, um am Online-Rangsystem teilzunehmen."
+
+msgid "Tab_NetworkSettings.OnlineNetSpeed.Caption"
+msgstr "Verbindung"
+
+msgid "Tab_NetworkSettings.OnlineNetSpeed.Hint"
+msgstr "Wie schnell ist Ihre Verbindung?"
+
+msgid "Tab_NetworkSettings.OnlineStatsName.Caption"
+msgstr "Statistik-Benutzername"
+
+msgid "Tab_NetworkSettings.OnlineStatsName.Hint"
+msgstr "Wählen Sie einen Namen aus, der für die UT-Statistiken verwendet werden soll."
+
+msgid "Tab_NetworkSettings.OnlineStatsPW.Caption"
+msgstr "Statistik-Kennwort"
+
+msgid "Tab_NetworkSettings.OnlineStatsPW.Hint"
+msgstr "Wählen Sie ein Kennwort aus, das Ihre UT-Statistiken sichert."
+
+msgid "Tab_PlayerSettings.HandNames[0]"
+msgstr "Rechts"
+
+msgid "Tab_PlayerSettings.HandNames[1]"
+msgstr "Versteckt"
+
+msgid "Tab_PlayerSettings.HandNames[2]"
+msgstr "Links"
+
+msgid "Tab_PlayerSettings.HandNames[3]"
+msgstr "Mitte"
+
+msgid "Tab_PlayerSettings.TeamNames[0]"
+msgstr "Rot"
+
+msgid "Tab_PlayerSettings.TeamNames[1]"
+msgstr "Blau"
+
+msgid "Tab_PlayerSettings.ShowBioCaption"
+msgstr "Bio"
+
+msgid "Tab_PlayerSettings.Show3DViewCaption"
+msgstr "3D-Ansicht"
+
+msgid "Tab_PlayerSettings.Player3DView.Caption"
+msgstr "3D-Ansicht"
+
+msgid "Tab_PlayerSettings.Player3DView.Hint"
+msgstr "Zwischen 3D-Ansicht und Biografie der Spielfigur umschalten."
+
+msgid "Tab_PlayerSettings.PlayerOGG.Caption"
+msgstr "Wiedergabeliste"
+
+msgid "Tab_PlayerSettings.PlayerOGG.Hint"
+msgstr "OGG-Wiedergabeliste konfigurieren."
+
+msgid "Tab_PlayerSettings.PlayerCharList.Hint"
+msgstr "Ändert die Spielfigur, mit der Sie spielen."
+
+msgid "Tab_PlayerSettings.PlayerSmallWeap.Caption"
+msgstr "Kleine Waffen"
+
+msgid "Tab_PlayerSettings.PlayerSmallWeap.Hint"
+msgstr "Stellt Ihre Waffe in der Egoperspektive kleiner dar."
+
+msgid "Tab_PlayerSettings.PlayerHand.Caption"
+msgstr "Waffe"
+
+msgid "Tab_PlayerSettings.PlayerHand.Hint"
+msgstr "Bestimmt, ob Ihre Waffe sichtbar ist."
+
+msgid "Tab_PlayerSettings.PlayerTeam.Caption"
+msgstr "Bevorzugtes Team"
+
+msgid "Tab_PlayerSettings.PlayerTeam.Hint"
+msgstr "Bestimmt, bei welchem Team Sie standardmäßig mitspielen."
+
+msgid "Tab_PlayerSettings.PlayerName.Caption"
+msgstr "Name"
+
+msgid "Tab_PlayerSettings.PlayerName.Hint"
+msgstr "Ändert Ihren Alias-Namen."
+
+msgid "Tab_PlayerSettings.PlayerFOV.Caption"
+msgstr "Standardsichtfeld"
+
+msgid "Tab_PlayerSettings.PlayerFOV.Hint"
+msgstr "Dieser Wert ändert Ihr Sichtfeld während des Spielens."
+
+msgid "Tab_SPLadderQualify.DMLabel0.Caption"
+msgstr "Tutorial"
+
+msgid "Tab_SPLadderQualify.DMLabel1.Caption"
+msgstr "Zweikampf"
+
+msgid "Tab_SPLadderQualify.DMLabel2.Caption"
+msgstr "Zweikampf"
+
+msgid "Tab_SPLadderQualify.DMLabel3a.Caption"
+msgstr "Gnadenloses"
+
+msgid "Tab_SPLadderQualify.DMLabel3b.Caption"
+msgstr "Death Match"
+
+msgid "Tab_SPLadderQualify.DMLabel4a.Caption"
+msgstr "Fünffach-"
+
+msgid "Tab_SPLadderQualify.DMLabel4b.Caption"
+msgstr "Death Match"
+
+msgid "Tab_SPLadderQualify.DMLabel5a.Caption"
+msgstr "Stellen Sie Ihr Team zusammen,"
+
+msgid "Tab_SPLadderQualify.DMLabel5b.Caption"
+msgstr "und besiegen Sie dann Ihren Gegner."
+
+msgid "Tab_SPLadderQualify.MapInfoName.Caption"
+msgstr "Kein Spiel ausgewählt"
+
+msgid "Tab_SPLadderTeam.BRLabel.Caption"
+msgstr "BOMBING RUN"
+
+msgid "Tab_SPLadderTeam.CTFLabel.Caption"
+msgstr "CAPTURE THE FLAG"
+
+msgid "Tab_SPLadderTeam.DOMLabel.Caption"
+msgstr "DOMINATION"
+
+msgid "Tab_SPLadderTeam.MapInfoName.Caption"
+msgstr "Kein Spiel ausgewählt"
+
+msgid "Tab_SPLadderTeam.TDMLabel.Caption"
+msgstr "TEAM DEATH MATCH"
+
+msgid "Tab_SPProfileLoad.Difficulties[0]"
+msgstr "Anfänger"
+
+msgid "Tab_SPProfileLoad.Difficulties[1]"
+msgstr "Normal"
+
+msgid "Tab_SPProfileLoad.Difficulties[2]"
+msgstr "Erfahren"
+
+msgid "Tab_SPProfileLoad.Difficulties[3]"
+msgstr "Begabt"
+
+msgid "Tab_SPProfileLoad.Difficulties[4]"
+msgstr "Kenner"
+
+msgid "Tab_SPProfileLoad.Difficulties[5]"
+msgstr "Meister"
+
+msgid "Tab_SPProfileLoad.Difficulties[6]"
+msgstr "Unmenschlich"
+
+msgid "Tab_SPProfileLoad.Difficulties[7]"
+msgstr "Göttergleich"
+
+msgid "Tab_SPProfileLoad.DeleteMessage"
+msgstr "Sie sind dabei, das Profil für '%profile%' zu löschen.||Möchten Sie dieses Profil wirklich löschen?"
+
+msgid "Tab_SPProfileLoad.btnDelete.Caption"
+msgstr "PROFIL LÖSCHEN"
+
+msgid "Tab_SPProfileLoad.btnDelete.Hint"
+msgstr "Das aktuell ausgewählte Profil löschen"
+
+msgid "Tab_SPProfileLoad.btnLoad.Caption"
+msgstr "PROFIL LADEN"
+
+msgid "Tab_SPProfileLoad.btnLoad.Hint"
+msgstr "Das ausgewählte Profil laden"
+
+msgid "Tab_SPProfileLoad.btnNew.Caption"
+msgstr "NEUES PROFIL"
+
+msgid "Tab_SPProfileLoad.btnNew.Hint"
+msgstr "Gehen Sie zum Profilerstellungsmenü."
+
+msgid "Tab_SPProfileLoad.imagePlayerSkin.Hint"
+msgstr "Aussehen Ihrer Spielfigur"
+
+msgid "Tab_SPProfileLoad.imageTeamSymbol.Hint"
+msgstr "Ihr Teamsymbol"
+
+msgid "Tab_SPProfileLoad.SPPLLblProfiles.Caption"
+msgstr "PROFIL-LISTE"
+
+msgid "Tab_SPProfileLoad.SPPLLblStats.Caption"
+msgstr "PROFIL-STATISTIK"
+
+msgid "Tab_SPProfileLoad.lboxProfile.Hint"
+msgstr "Wählen Sie ein Profil aus."
+
+msgid "Tab_SPProfileLoad.moebDeaths.Caption"
+msgstr "Tode:"
+
+msgid "Tab_SPProfileLoad.moebDeaths.Hint"
+msgstr "Wie häufig diese Spielfigur ums Leben gekommen ist"
+
+msgid "Tab_SPProfileLoad.moebDifficulty.Caption"
+msgstr "Schwierigkeit:"
+
+msgid "Tab_SPProfileLoad.moebDifficulty.Hint"
+msgstr "Schwierigkeitsstufe dieses Tournaments"
+
+msgid "Tab_SPProfileLoad.moebGoals.Caption"
+msgstr "Tore:"
+
+msgid "Tab_SPProfileLoad.moebGoals.Hint"
+msgstr "Anzahl der Tore, die diese Spielfigur erzielt hat"
+
+msgid "Tab_SPProfileLoad.moebKills.Caption"
+msgstr "Kills: "
+
+msgid "Tab_SPProfileLoad.moebKills.Hint"
+msgstr "Anzahl der Kills, die diese Spielfigur erreicht hat"
+
+msgid "Tab_SPProfileLoad.moebMatches.Caption"
+msgstr "Spiele:"
+
+msgid "Tab_SPProfileLoad.moebMatches.Hint"
+msgstr "Anzahl der von dieser Spielfigur durchgeführten Spiele"
+
+msgid "Tab_SPProfileLoad.moebPlayerName.Caption"
+msgstr "Spielername:"
+
+msgid "Tab_SPProfileLoad.moebPlayerName.Hint"
+msgstr "Der Name Ihrer Spielfigur"
+
+msgid "Tab_SPProfileLoad.moebTeamName.Caption"
+msgstr "Teamname:"
+
+msgid "Tab_SPProfileLoad.moebTeamName.Hint"
+msgstr "Der Name Ihres Teams"
+
+msgid "Tab_SPProfileLoad.moebWins.Caption"
+msgstr "Siege:"
+
+msgid "Tab_SPProfileLoad.moebWins.Hint"
+msgstr "Anzahl der Spiele, die diese Spielfigur gewonnen hat"
+
+msgid "Tab_SPProfileNew.DefaultName"
+msgstr "Spieler"
+
+msgid "Tab_SPProfileNew.DefaultTeamName"
+msgstr "Team"
+
+msgid "Tab_SPProfileNew.Err_ProfileExists"
+msgstr "Profil mit dem Namen '%profile%' existiert bereits!"
+
+msgid "Tab_SPProfileNew.Err_CantCreateProfile"
+msgstr "Erstellung des Profils fehlgeschlagen."
+
+msgid "Tab_SPProfileNew.btnBack.Caption"
+msgstr "ZURÜCK"
+
+msgid "Tab_SPProfileNew.btnBack.Hint"
+msgstr "Zum vorherigen Menü"
+
+msgid "Tab_SPProfileNew.btnDefaults.Caption"
+msgstr "AUF STANDARD SETZEN"
+
+msgid "Tab_SPProfileNew.btnDefaults.Hint"
+msgstr "Dieses Profil auf Standardwerte zurücksetzen"
+
+msgid "Tab_SPProfileNew.btnSaveProfile.Caption"
+msgstr "PROFIL ERSTELLEN"
+
+msgid "Tab_SPProfileNew.btnSaveProfile.Hint"
+msgstr "Ein Profil mit diesen Einstellungen erstellen"
+
+msgid "Tab_SPProfileNew.clistPlayerSkins.Hint"
+msgstr "Aussehen Ihrer Spielfigur; mit Pfeiltasten ändern"
+
+msgid "Tab_SPProfileNew.btnNextSkin.Hint"
+msgstr "Wählt ein neues Aussehen für Ihre Spielfigur aus"
+
+msgid "Tab_SPProfileNew.btnNextSymbol.Hint"
+msgstr "Wählt ein neues Symbol für Ihr Team aus"
+
+msgid "Tab_SPProfileNew.btnPrevSkin.Hint"
+msgstr "Wählt ein neues Aussehen für Ihre Spielfigur aus"
+
+msgid "Tab_SPProfileNew.btnPrevSymbol.Hint"
+msgstr "Wählt ein neues Symbol für Ihr Team aus"
+
+msgid "Tab_SPProfileNew.ilTeamSymbols.Hint"
+msgstr "Das Symbol Ihres Teams; mit den Pfeiltasten ändern"
+
+msgid "Tab_SPProfileNew.lblCharacter.Caption"
+msgstr "Auswählen|Spielfigur"
+
+msgid "Tab_SPProfileNew.lblTeamSymbol.Caption"
+msgstr "Auswählen|Teamsymbol"
+
+msgid "Tab_SPProfileNew.mocbDifficulty.Caption"
+msgstr "Schwierigkeit:"
+
+msgid "Tab_SPProfileNew.mocbDifficulty.Hint"
+msgstr "Anpassen Ihrer Herausforderung"
+
+msgid "Tab_SPProfileNew.moebPlayerName.Caption"
+msgstr "Spielername:"
+
+msgid "Tab_SPProfileNew.moebPlayerName.Hint"
+msgstr "Der Name Ihrer Spielfigur"
+
+msgid "Tab_SPProfileNew.moebTeamName.Caption"
+msgstr "Teamname:"
+
+msgid "Tab_SPProfileNew.moebTeamName.Hint"
+msgstr "Der Name Ihres Teams"
+
+msgid "Tab_SPRoster.MessageNoInfo"
+msgstr "Keine Informationen verfügbar!"
+
+msgid "Tab_SPRoster.PostStatsMessage"
+msgstr "Statistiken"
+
+msgid "Tab_SPRoster.SPCharData.Hint"
+msgstr "Profil der Teammitglieder"
+
+msgid "Tab_SPRoster.SPMatchData.Caption"
+msgstr "Kein Spielprofil => Keine Spieldaten"
+
+msgid "Tab_SPRoster.SPRosterCharList.Hint"
+msgstr "Wählen Sie einen Teamkameraden aus, mit dem Sie im nächsten Match spielen wollen."
+
+msgid "Tab_SPRoster.btnMate1.Hint"
+msgstr "Das ausgewählte Teammitglied diesem Spielplan zuweisen"
+
+msgid "Tab_SPRoster.btnMate2.Hint"
+msgstr "Das ausgewählte Teammitglied diesem Spielplan zuweisen"
+
+msgid "Tab_SPRoster.btnMate3.Hint"
+msgstr "Das ausgewählte Teammitglied diesem Spielplan zuweisen"
+
+msgid "Tab_SPRoster.btnMate4.Hint"
+msgstr "Das ausgewählte Teammitglied diesem Spielplan zuweisen"
+
+msgid "Tab_SPRoster.cboMate1.Hint"
+msgstr "Startposition festlegen - mit Sprachmenü während des Spiels ändern"
+
+msgid "Tab_SPRoster.cboMate2.Hint"
+msgstr "Startposition festlegen - mit Sprachmenü während des Spiels ändern"
+
+msgid "Tab_SPRoster.cboMate3.Hint"
+msgstr "Startposition festlegen - mit Sprachmenü während des Spiels ändern"
+
+msgid "Tab_SPRoster.cboMate4.Hint"
+msgstr "Startposition festlegen - mit Sprachmenü während des Spiels ändern"
+
+msgid "Tab_SPRoster.lblMate1.Caption"
+msgstr "Name"
+
+msgid "Tab_SPRoster.lblMate2.Caption"
+msgstr "Name"
+
+msgid "Tab_SPRoster.lblMate3.Caption"
+msgstr "Name"
+
+msgid "Tab_SPRoster.lblMate4.Caption"
+msgstr "Name"
+
+msgid "Tab_SPRoster.lblNA1.Caption"
+msgstr "SLOT NICHT VERFÜGBAR"
+
+msgid "Tab_SPRoster.lblNA2.Caption"
+msgstr "SLOT NICHT VERFÜGBAR"
+
+msgid "Tab_SPRoster.lblNA3.Caption"
+msgstr "SLOT NICHT VERFÜGBAR"
+
+msgid "Tab_SPRoster.lblNA4.Caption"
+msgstr "SLOT NICHT VERFÜGBAR"
+
+msgid "Tab_SPTutorials.SelectMessage"
+msgstr "Klicken Sie, um ein Tutorial aufzurufen für"
+
+msgid "Tab_ServerInfo.DefaultText"
+msgstr "Empfängt Regeln von Server ...||Dieses Feature erfordert, dass der Server den neuesten Patch installiert hat."
+
+msgid "Tab_ServerInfo.ServerInfoLabel.Caption"
+msgstr "Regeln"
+
+msgid "Tab_ServerMOTD.ServerMOTDLabel.Caption"
+msgstr "Nachricht des Tages"
+
+msgid "Tab_ServerMOTD.ServerAdminEmail.Caption"
+msgstr "      E-Mail:"
+
+msgid "Tab_ServerMOTD.ServerAdminEmail.Hint"
+msgstr "So kontaktieren Sie den Besitzer"
+
+msgid "Tab_ServerMOTD.ServerAdminName.Caption"
+msgstr "Admin-Name:"
+
+msgid "Tab_ServerMOTD.ServerAdminName.Hint"
+msgstr "Der Besitzer des Servers"
+
+msgid "Tab_ServerMapList.DefaultText"
+msgstr "Empfängt Maprotation von Server ...||Dieses Feature erfordert, dass der Server den neuesten Patch installiert hat."
+
+msgid "Tab_ServerMapList.ServerInfoLabel.Caption"
+msgstr "Maps"
+
+msgid "Tab_SpeechBinder.SpeechLabel"
+msgstr "Satz"
+
+msgid "Tab_VideoSettings.BitDepthText[0]"
+msgstr "16-Bit-Farbe"
+
+msgid "Tab_VideoSettings.BitDepthText[1]"
+msgstr "32-Bit-Farbe"
+
+msgid "Tab_VideoSettings.VideoApply.Caption"
+msgstr "Änderungen übernehmen"
+
+msgid "Tab_VideoSettings.VideoApply.Hint"
+msgstr "Alle Änderungen an den Grafikeinstellungen übernehmen."
+
+msgid "Tab_VideoSettings.BrightDesc1.Caption"
+msgstr "Gamma-Einstellung so abändern, dass das"
+
+msgid "Tab_VideoSettings.BrightDesc2.Caption"
+msgstr "Quadrat vollkommen schwarz ist."
+
+msgid "Tab_VideoSettings.BrightnessLabel.Caption"
+msgstr "Helligkeit"
+
+msgid "Tab_VideoSettings.ContrastLabel.Caption"
+msgstr "Kontrast"
+
+msgid "Tab_VideoSettings.GammaLabel.Caption"
+msgstr "Gamma"
+
+msgid "Tab_VideoSettings.BrightnessSlider.Hint"
+msgstr "Mit dem Schieberegler kann die Helligkeit Ihrem Monitor angepasst werden."
+
+msgid "Tab_VideoSettings.ContrastSlider.Hint"
+msgstr "Mit dem Schieberegler kann der Kontrast Ihrem Monitor angepasst werden."
+
+msgid "Tab_VideoSettings.GammaSlider.Hint"
+msgstr "Mit dem Schieberegler kann die Gamma-Einstellung Ihrem Monitor angepasst werden."
+
+msgid "Tab_VideoSettings.VideoFullScreen.Caption"
+msgstr "Vollbild"
+
+msgid "Tab_VideoSettings.VideoFullScreen.Hint"
+msgstr "Aktivieren Sie dieses Feld, um das Spiel im Vollbildmodus auszuführen."
+
+msgid "Tab_VideoSettings.VideoColorDepth.Caption"
+msgstr "Farbtiefe"
+
+msgid "Tab_VideoSettings.VideoColorDepth.Hint"
+msgstr "Auswählen der Höchstzahl an Farben, die gleichzeitig dargestellt werden."
+
+msgid "Tab_VideoSettings.VideoResolution.Caption"
+msgstr "Auflösung"
+
+msgid "Tab_VideoSettings.VideoResolution.Hint"
+msgstr "Auswählen der Grafik-Auflösung, mit der Sie spielen möchten."
+
+msgid "Tab_WeaponPref.WeaponDefaults.Caption"
+msgstr "Standards"
+
+msgid "Tab_WeaponPref.WeaponDefaults.Hint"
+msgstr "Waffenprioritäten auf Standard zurücksetzen"
+
+msgid "Tab_WeaponPref.WeaponPrefWeapDown.Caption"
+msgstr "Priorität reduzieren"
+
+msgid "Tab_WeaponPref.WeaponPrefWeapDown.Hint"
+msgstr "Reduzieren Sie die Priorität, die diese Waffe haben wird, wenn Sie Ihre beste Waffe aufsammeln."
+
+msgid "Tab_WeaponPref.WeaponPrefWeapUp.Caption"
+msgstr "Priorität erhöhen"
+
+msgid "Tab_WeaponPref.WeaponPrefWeapUp.Hint"
+msgstr "Erhöhen Sie die Priorität, die diese Waffe haben wird, wenn Sie Ihre beste Waffe aufsammeln."
+
+msgid "Tab_WeaponPref.WeaponPriorityLabel.Caption"
+msgstr "Waffenpriorität"
+
+msgid "Tab_WeaponPref.WeaponPrefWeapList.Hint"
+msgstr "Wählen Sie die Reihenfolge der Waffen aus."
+
+msgid "Tab_WeaponPref.WeaponAutoSwitch.Caption"
+msgstr "Waffenwechsel beim Aufsammeln"
+
+msgid "Tab_WeaponPref.WeaponAutoSwitch.Hint"
+msgstr "Wechselt automatisch die Waffen, wenn Sie eine bessere aufsammeln."
+
+msgid "Tab_WeaponPref.WeaponSwap.Caption"
+msgstr "Feuermodi tausch."
+
+msgid "Tab_WeaponPref.WeaponSwap.Hint"
+msgstr "Wählen Sie dieses Kästchen aus, um die Feuermodi bei der ausgewählten Waffe auszutauschen."
+
+msgid "TestGFXButtonPage.lblClientBound.Caption"
+msgstr "Client-gebunden?"
+
+msgid "TestGFXButtonPage.lblImgAlign.Caption"
+msgstr "Menüstatus"
+
+msgid "TestGFXButtonPage.lblImgSelect.Caption"
+msgstr "Bild auswählen"
+
+msgid "TestGFXButtonPage.lblImgStyle.Caption"
+msgstr "Bildstil"
+
+msgid "TestImagePage.AddImage.Caption"
+msgstr "Hinzufügen"
+
+msgid "TestImagePage.ImageAlign.Caption"
+msgstr "Ausrichten"
+
+msgid "TestImagePage.ImageRenderStyle.Caption"
+msgstr "Render-Stil"
+
+msgid "TestImagePage.ImageStyle.Caption"
+msgstr "Bildstil"
+
+msgid "TestImagePage.SelectImage.Caption"
+msgstr "Bild auswählen"
+
+msgid "TestVignette.LoadingFontName"
+msgstr "UT2003Fonts.FontLarge"
+
+msgid "TestVignette.LoadingString"
+msgstr ". . .  L Ä D T  . . ."
+
+msgid "UT2AdminMenu.AdminBackButton.Caption"
+msgstr "Schließen"
+
+msgid "UT2AdminMenu.AdminBackButton.Hint"
+msgstr "Dieses Menü schließen"
+
+msgid "UT2AdminMenu.AdminInfoHeader.Caption"
+msgstr "Admin-Menü im Spiel"
+
+msgid "UT2ArenaConfig.OkButton.Caption"
+msgstr "OK"
+
+msgid "UT2ArenaConfig.DialogText.Caption"
+msgstr "Waffen-Arena"
+
+msgid "UT2ArenaConfig.DialogText2.Caption"
+msgstr "Wählen Sie die Waffe für Ihre Arena aus."
+
+msgid "UT2ArenaConfig.WeaponSelect.Caption"
+msgstr "Waffe"
+
+msgid "UT2BadCDKeyMsg.BadCDOk.Caption"
+msgstr "OK"
+
+msgid "UT2BadCDKeyMsg.BadCDLabel.Caption"
+msgstr "CD-Key ist ungültig oder wird von einem anderen Spieler genutzt."
+
+msgid "UT2BotConfigPage.NoInformation"
+msgstr "Keine Informationen verfügbar!"
+
+msgid "UT2BotConfigPage.BotAccuracySlider.Caption"
+msgstr "Genauigkeit"
+
+msgid "UT2BotConfigPage.BotAccuracySlider.Hint"
+msgstr "Konfiguriert die Genauigkeit des Bots."
+
+msgid "UT2BotConfigPage.BotAggrSlider.Caption"
+msgstr "Aggressivität"
+
+msgid "UT2BotConfigPage.BotAggrSlider.Hint"
+msgstr "Konfiguriert die Aggressivität des Bots."
+
+msgid "UT2BotConfigPage.BotCStyleSlider.Caption"
+msgstr "Kampfstil"
+
+msgid "UT2BotConfigPage.BotCStyleSlider.Hint"
+msgstr "Stellt den Kampfstil des Bots ein."
+
+msgid "UT2BotConfigPage.BotCfgName.Caption"
+msgstr "Unbekannt"
+
+msgid "UT2BotConfigPage.BotJumpy.Caption"
+msgstr "Sprunghaftigkeit"
+
+msgid "UT2BotConfigPage.BotJumpy.Hint"
+msgstr "Steuert, ob der Bot im Spiel viele Sprünge macht."
+
+msgid "UT2BotConfigPage.BotReactionSlider.Caption"
+msgstr "Reaktionszeit"
+
+msgid "UT2BotConfigPage.BotReactionSlider.Hint"
+msgstr "Stellt die Reaktionsgeschwindigkeit des Bots ein."
+
+msgid "UT2BotConfigPage.BotStrafeSlider.Caption"
+msgstr "Schussfähigkeit"
+
+msgid "UT2BotConfigPage.BotStrafeSlider.Hint"
+msgstr "Stellt die Schussfähigkeit des Bots ein."
+
+msgid "UT2BotConfigPage.BotTacticsSlider.Caption"
+msgstr "Taktik"
+
+msgid "UT2BotConfigPage.BotTacticsSlider.Hint"
+msgstr "Stellt die Teamfähigkeit des Bots ein."
+
+msgid "UT2BotConfigPage.BotWeapon.Caption"
+msgstr "Lieblingswaffe"
+
+msgid "UT2BotConfigPage.BotWeapon.Hint"
+msgstr "Sucht die Lieblingswaffe des Bots aus."
+
+msgid "UT2BotConfigPage.OkButton.Caption"
+msgstr "OK"
+
+msgid "UT2BotConfigPage.ResetButton.Caption"
+msgstr "Zurücksetzen"
+
+msgid "UT2BotInfoPage.NoInformation"
+msgstr "Keine Informationen verfügbar!"
+
+msgid "UT2BotInfoPage.OkButton.Caption"
+msgstr "OK"
+
+msgid "UT2BotInfoPage.lblName.Caption"
+msgstr "Unbekannt"
+
+msgid "UT2BotInfoPage.lblRace.Caption"
+msgstr "Unbekannt"
+
+msgid "UT2BotInfoPage.myPB.Caption"
+msgstr "Genauigkeit"
+
+msgid "UT2BotInfoPage.myPB2.Caption"
+msgstr "Wendigkeit"
+
+msgid "UT2BotInfoPage.myPB3.Caption"
+msgstr "Taktik"
+
+msgid "UT2BotInfoPage.myPB4.Caption"
+msgstr "Aggressivität"
+
+msgid "UT2BotInfoPage.myPB5.Caption"
+msgstr "..."
+
+msgid "UT2Congratulations.BackButton.Caption"
+msgstr "Weiter"
+
+msgid "UT2Congratulations.CongratsHeader.Caption"
+msgstr "GLÜCKWUNSCH"
+
+msgid "UT2DefaultFont.FontArrayNames<0>"
+msgstr "UT2003Fonts.FontNeuzeit9"
+
+msgid "UT2DeferChangeRes.OkButton.Caption"
+msgstr "OK"
+
+msgid "UT2DeferChangeRes.DialogText.Caption"
+msgstr "Die von Ihnen gewählte Auflösung ist niedriger als die Mindestmenüauflösung."
+
+msgid "UT2DeferChangeRes.DialogText2.Caption"
+msgstr "Sie wird beim nächsten Spiel übernommen."
+
+msgid "UT2DemoQuitPage.BuyButton.Caption"
+msgstr "Kaufen"
+
+msgid "UT2DemoQuitPage.QuitButton.Caption"
+msgstr "Beenden"
+
+msgid "UT2DraftTeam.ClearConfirmMessage"
+msgstr "Dadurch wird Ihr aktueller Spielplan geleert. Sind Sie sicher?"
+
+msgid "UT2DraftTeam.EnterConfirmMessage"
+msgstr "Sind Sie bereit, am Tournament teilzunehmen?"
+
+msgid "UT2DraftTeam.StatsMessage"
+msgstr "Statistik"
+
+msgid "UT2DraftTeam.SPDTAuto.Caption"
+msgstr "AUTO-AUFFÜLLEN"
+
+msgid "UT2DraftTeam.SPDTAuto.Hint"
+msgstr "Füllen Sie automatisch Ihr Team auf."
+
+msgid "UT2DraftTeam.SPDTClear.Caption"
+msgstr "LEEREN"
+
+msgid "UT2DraftTeam.SPDTClear.Hint"
+msgstr "Leert Ihre Teamaufstellung"
+
+msgid "UT2DraftTeam.SPDTDraft.Caption"
+msgstr "ANHEUERN"
+
+msgid "UT2DraftTeam.SPDTDraft.Hint"
+msgstr "Fügt diese Spielfigur Ihrem Team hinzu"
+
+msgid "UT2DraftTeam.SPDTEnter.Caption"
+msgstr "SPIELEN"
+
+msgid "UT2DraftTeam.SPDTEnter.Hint"
+msgstr "Am Tournament mit diesem Team teilnehmen"
+
+msgid "UT2DraftTeam.SPDTRelease.Caption"
+msgstr "FREIGEBEN"
+
+msgid "UT2DraftTeam.SPDTRelease.Hint"
+msgstr "Diese Spielfigur aus Ihrem Team entfernen"
+
+msgid "UT2DraftTeam.SPDTPortrait.Hint"
+msgstr "Teamkamerad auswählen"
+
+msgid "UT2DraftTeam.SPDTRosterCharList.Hint"
+msgstr "Wählen Sie einen Teamkameraden aus, mit dem Sie im nächsten Match spielen wollen."
+
+msgid "UT2DraftTeam.SPDTPicLeft.Hint"
+msgstr "Teamkamerad auswählen"
+
+msgid "UT2DraftTeam.SPDTPicRight.Hint"
+msgstr "Teamkamerad auswählen"
+
+msgid "UT2DraftTeam.SPDTLblChoose.Caption"
+msgstr "Teamkamerad wählen"
+
+msgid "UT2DraftTeam.SPDTMatchData.Caption"
+msgstr "Kein Spielprofil => Keine Spieldaten"
+
+msgid "UT2DraftTeam.SPDTCharData.Hint"
+msgstr "Profil der Teammitglieder"
+
+msgid "UT2DraftTeam.SPDTHeader.Caption"
+msgstr "Einzelspiel | Team zusammenstellen"
+
+msgid "UT2GetPassword.GetPassFail.Caption"
+msgstr "Abbrechen"
+
+msgid "UT2GetPassword.GetPassRetry.Caption"
+msgstr "Wiederholen"
+
+msgid "UT2GetPassword.GetPassLabel.Caption"
+msgstr "Für das Spielen auf diesem Server wird ein Passwort benötigt."
+
+msgid "UT2GetPassword.GetPassPW.Caption"
+msgstr "Server-Passwort"
+
+msgid "UT2HeaderFont.FontArrayNames<0>"
+msgstr "UT2003Fonts.FontEurostile14"
+
+msgid "UT2HeaderFont.FontArrayNames<1>"
+msgstr "UT2003Fonts.FontEurostile17"
+
+msgid "UT2HeaderFont.FontArrayNames<2>"
+msgstr "UT2003Fonts.FontEurostile21"
+
+msgid "UT2IRCFont.FontArrayNames<0>"
+msgstr "UT2003Fonts.FontNeuzeit9"
+
+msgid "UT2IRCFont.FontArrayNames<1>"
+msgstr "UT2003Fonts.FontNeuzeit9"
+
+msgid "UT2IRCFont.FontArrayNames<2>"
+msgstr "UT2003Fonts.FontNeuzeit9"
+
+msgid "UT2IRCFont.FontArrayNames<3>"
+msgstr "UT2003Fonts.FontNeuzeit11"
+
+msgid "UT2InstantActionPage.MainTabLabel"
+msgstr "Map auswählen"
+
+msgid "UT2InstantActionPage.MainTabHint"
+msgstr "Startmap und Spielart auswählen ..."
+
+msgid "UT2InstantActionPage.RulesTabLabel"
+msgstr "Spielregeln"
+
+msgid "UT2InstantActionPage.RulesTabHint"
+msgstr "Aktuelle Spielart konfigurieren ..."
+
+msgid "UT2InstantActionPage.MutatorTabLabel"
+msgstr "Mutatoren"
+
+msgid "UT2InstantActionPage.MutatorTabHint"
+msgstr "Mutatoren auswählen und konfigurieren ..."
+
+msgid "UT2InstantActionPage.MapListTabLabel"
+msgstr "Mapliste"
+
+msgid "UT2InstantActionPage.MapListTabHint"
+msgstr "Zu spielende Mapliste konfigurieren ..."
+
+msgid "UT2InstantActionPage.BotConfigTabLabel"
+msgstr "Bot-Konfiguration"
+
+msgid "UT2InstantActionPage.BotConfigTabHint"
+msgstr "Bots konfigurieren, die teilnehmen sollen ..."
+
+msgid "UT2InstantActionPage.PlayerTabLabel"
+msgstr "Spieler"
+
+msgid "UT2InstantActionPage.PlayerTabHint"
+msgstr "Konfigurieren Sie Ihren UT2003-Avatar ..."
+
+msgid "UT2InstantActionPage.IAPageBackButton.Caption"
+msgstr "ZURÜCK"
+
+msgid "UT2InstantActionPage.IAPageBackButton.Hint"
+msgstr "Zum vorherigen Menü"
+
+msgid "UT2InstantActionPage.IAPagePlayButton.Caption"
+msgstr "SPIELEN"
+
+msgid "UT2InstantActionPage.IAPagePlayButton.Hint"
+msgstr "Match mit diesen Einstellungen beginnen"
+
+msgid "UT2InstantActionPage.IAPageSpecButton.Caption"
+msgstr "ZUSCHAUEN"
+
+msgid "UT2InstantActionPage.IAPageSpecButton.Hint"
+msgstr "Einem Match mit diesen Einstellungen zuschauen"
+
+msgid "UT2InstantActionPage.IAPageHeader.Caption"
+msgstr "Schnellstart"
+
+msgid "UT2LargeFont.FontArrayNames<0>"
+msgstr "UT2003Fonts.FontEurostile24"
+
+msgid "UT2LargeFont.FontArrayNames<1>"
+msgstr "UT2003Fonts.FontEurostile29"
+
+msgid "UT2LargeFont.FontArrayNames<2>"
+msgstr "UT2003Fonts.FontEurostile37"
+
+msgid "UT2LoadingWeapons.LoadWeapText.Caption"
+msgstr "Waffendatenbank wird geladen"
+
+msgid "UT2LoadingWeaponsArena.LoadWeapText.Caption"
+msgstr "Waffendatenbank wird geladen"
+
+msgid "UT2MainMenu.HostButton.Caption"
+msgstr "MEHRSPIELER-SPIEL HOSTEN"
+
+msgid "UT2MainMenu.HostButton.Hint"
+msgstr "Einen Server starten und andere zum Spiel einladen"
+
+msgid "UT2MainMenu.InstantActionButton.Caption"
+msgstr "SCHNELLSTART"
+
+msgid "UT2MainMenu.InstantActionButton.Hint"
+msgstr "Übungs-Match spielen"
+
+msgid "UT2MainMenu.MultiplayerButton.Caption"
+msgstr "ONLINE/LAN SPIELEN"
+
+msgid "UT2MainMenu.MultiplayerButton.Hint"
+msgstr "Mit menschlichen Gegnern über LAN oder das Internet spielen"
+
+msgid "UT2MainMenu.QuitButton.Caption"
+msgstr "BEENDEN"
+
+msgid "UT2MainMenu.QuitButton.Hint"
+msgstr "Unreal Tournament 2003 beenden"
+
+msgid "UT2MainMenu.SettingsButton.Caption"
+msgstr "EINSTELLUNGEN"
+
+msgid "UT2MainMenu.SettingsButton.Hint"
+msgstr "Steuerungen und Einstellungen ändern"
+
+msgid "UT2MainMenu.SinglePlayerButton.Caption"
+msgstr "EINZELSPIELER"
+
+msgid "UT2MainMenu.SinglePlayerButton.Hint"
+msgstr "Das Tournament durchspielen"
+
+msgid "UT2MenuFont.FontArrayNames<0>"
+msgstr "UT2003Fonts.FontNeuzeit9"
+
+msgid "UT2MenuFont.FontArrayNames<1>"
+msgstr "UT2003Fonts.FontNeuzeit11"
+
+msgid "UT2MenuFont.FontArrayNames<2>"
+msgstr "UT2003Fonts.FontNeuzeit11"
+
+msgid "UT2MenuFont.FontArrayNames<3>"
+msgstr "UT2003Fonts.FontNeuzeit14"
+
+msgid "UT2MidGameFont.FontArrayNames<0>"
+msgstr "UT2003Fonts.FontEurostile17"
+
+msgid "UT2MidGameFont.FontArrayNames<1>"
+msgstr "UT2003Fonts.FontEurostile14"
+
+msgid "UT2MidGameFont.FontArrayNames<2>"
+msgstr "UT2003Fonts.FontEurostile11"
+
+msgid "UT2MidGameFont.FontArrayNames<3>"
+msgstr "UT2003Fonts.FontEurostile11"
+
+msgid "UT2MidGameFont.FontArrayNames<4>"
+msgstr "UT2003Fonts.FontEurostile9"
+
+msgid "UT2MidGameFont.FontArrayNames<5>"
+msgstr "UT2003Fonts.FontNeuzeit9"
+
+msgid "UT2MidGameFont.FontArrayNames<6>"
+msgstr "UT2003Fonts.FontSmallText"
+
+msgid "UT2MidGameMenu.LeaveMPButtonText"
+msgstr "TRENNEN"
+
+msgid "UT2MidGameMenu.LeaveSPButtonText"
+msgstr "AUFGEBEN"
+
+msgid "UT2MidGameMenu.LeaveEntryButtonText"
+msgstr "SERVER-BROWSER"
+
+msgid "UT2MidGameMenu.AddFavoriteButton.Caption"
+msgstr "FAVORIT HINZUFÜGEN"
+
+msgid "UT2MidGameMenu.BrowserButton.Caption"
+msgstr "SERVER-BROWSER"
+
+msgid "UT2MidGameMenu.ChangeTeamButton.Caption"
+msgstr "TEAM WECHS."
+
+msgid "UT2MidGameMenu.ContMatchButton.Caption"
+msgstr "WEITER"
+
+msgid "UT2MidGameMenu.QuitGameButton.Caption"
+msgstr "UT2003 VERLASSEN"
+
+msgid "UT2MidGameMenu.SettingsButton.Caption"
+msgstr "EINSTELLUNGEN"
+
+msgid "UT2MultiplayerHostPage.MainTabLabel"
+msgstr "Spiel & Map"
+
+msgid "UT2MultiplayerHostPage.MainTabHint"
+msgstr "Startmap und Spielart auswählen ..."
+
+msgid "UT2MultiplayerHostPage.RulesTabLabel"
+msgstr "Spielregeln"
+
+msgid "UT2MultiplayerHostPage.RulesTabHint"
+msgstr "Aktuelle Spielart konfigurieren ..."
+
+msgid "UT2MultiplayerHostPage.MutatorsTabLabel"
+msgstr "Mutatoren"
+
+msgid "UT2MultiplayerHostPage.MutatorsTabHint"
+msgstr "Mutatoren auswählen und konfigurieren ..."
+
+msgid "UT2MultiplayerHostPage.ServerTabLabel"
+msgstr "Server"
+
+msgid "UT2MultiplayerHostPage.ServerTabHint"
+msgstr "Alle Server-spezifischen Einstellungen konfigurieren ..."
+
+msgid "UT2MultiplayerHostPage.BotTabLabel"
+msgstr "Bot-Konfiguration"
+
+msgid "UT2MultiplayerHostPage.BotTabHint"
+msgstr "Bots konfigurieren, die teilnehmen sollen ..."
+
+msgid "UT2MultiplayerHostPage.HostBackButton.Caption"
+msgstr "ZURÜCK"
+
+msgid "UT2MultiplayerHostPage.HostBackButton.Hint"
+msgstr "Änderungen abbrechen und zum vorherigen Menü zurückkehren"
+
+msgid "UT2MultiplayerHostPage.HostPlayButton.Caption"
+msgstr "START"
+
+msgid "UT2MultiplayerHostPage.HostPlayButton.Hint"
+msgstr "Server starten"
+
+msgid "UT2MultiplayerHostPage.HostHeader.Caption"
+msgstr "Mehrspieler-Spiel hosten"
+
+msgid "UT2NetworkStatusMsg.NetStatOk.Caption"
+msgstr "OK"
+
+msgid "UT2PerformWarn.OkButton.Caption"
+msgstr "OK"
+
+msgid "UT2PerformWarn.DialogText.Caption"
+msgstr "WARNUNG"
+
+msgid "UT2PerformWarn.DialogText2.Caption"
+msgstr "Die aktuellen Änderungen können sich negativ auf die Leistung auswirken."
+
+msgid "UT2QuitPage.NoButton.Caption"
+msgstr "NEIN"
+
+msgid "UT2QuitPage.YesButton.Caption"
+msgstr "JA"
+
+msgid "UT2QuitPage.QuitDesc.Caption"
+msgstr "Möchten Sie das Spiel wirklich beenden?"
+
+msgid "UT2SP_DraftEventPage.MessageDraft"
+msgstr "Sie haben Ihre Tapferkeit in der Qualifikationsrunde unter Beweis gestellt|und somit das Recht erhalten, Ihr eigenes Team für das Tournament zusammenzustellen.|Stellen Sie Ihr Team mit den verfügbaren freiwilligen Spielern zusammen,|und nehmen Sie dann an den Leitern des Team-Tournaments teil -|aber erst, wenn Sie bewiesen haben, dass Sie in der Lage sind, die Führungsrolle zu übernehmen."
+
+msgid "UT2SP_DraftEventPage.MessageDraftTitle"
+msgstr "Willkommen beim Tournament"
+
+msgid "UT2SP_LadderEventPage.SPLEPMap.Caption"
+msgstr "TUTORIAL ANZEIGEN"
+
+msgid "UT2SP_LadderEventPage.SPLEPOK.Caption"
+msgstr "WEITER"
+
+msgid "UT2SP_LadderEventPage.SPLEPtitle.Caption"
+msgstr "GLÜCKWUNSCH!"
+
+msgid "UT2SP_LadderLoading.StatNames[0]"
+msgstr "GG"
+
+msgid "UT2SP_LadderLoading.StatNames[1]"
+msgstr "Genauigkeit"
+
+msgid "UT2SP_LadderLoading.StatNames[2]"
+msgstr "Aggressivität"
+
+msgid "UT2SP_LadderLoading.StatNames[3]"
+msgstr "Wendigkeit"
+
+msgid "UT2SP_LadderLoading.StatNames[4]"
+msgstr "Taktik"
+
+msgid "UT2SP_LadderLoading.LoadingMessage"
+msgstr "Lädt ..."
+
+msgid "UT2SP_PlayerTradePage.MessageTitle"
+msgstr "Einzelspieler | Handelsgelegenheit"
+
+msgid "UT2SP_PlayerTradePage.MessageTradeConfirm"
+msgstr "Möchten Sie %old% wirklich gegen %new% eintauschen?"
+
+msgid "UT2SP_PlayerTradePage.MessageTradeInfo"
+msgstr "Es wurde Ihnen ein Handel für %player% angeboten."
+
+msgid "UT2SP_PlayerTradePage.MessageTradeCancel"
+msgstr "Möchten Sie den Handel wirklich abbrechen?"
+
+msgid "UT2SP_PlayerTradePage.CaptionBack"
+msgstr "ZURÜCK"
+
+msgid "UT2SP_PlayerTradePage.MessageTradePicHint"
+msgstr "Dieser Spieler kann eingetauscht werden."
+
+msgid "UT2SP_PlayerTradePage.SPPTSwap.Caption"
+msgstr "TAUSCHEN"
+
+msgid "UT2SP_PlayerTradePage.SPPTSwap.Hint"
+msgstr "Diese Spielfigur mit dem aktiven Teamkameraden austauschen."
+
+msgid "UT2ServerInfo.PanelCaption<0>"
+msgstr "NDT"
+
+msgid "UT2ServerInfo.PanelCaption<1>"
+msgstr "Regeln"
+
+msgid "UT2ServerInfo.PanelCaption<2>"
+msgstr "Maps"
+
+msgid "UT2ServerInfo.PanelHint<0>"
+msgstr "Nachricht des Tages"
+
+msgid "UT2ServerInfo.PanelHint<1>"
+msgstr "Spielregeln"
+
+msgid "UT2ServerInfo.PanelHint<2>"
+msgstr "Maprotation"
+
+msgid "UT2ServerInfo.ServerBackButton.Caption"
+msgstr "Schließen"
+
+msgid "UT2ServerInfo.ServerBackButton.Hint"
+msgstr "Dieses Menü schließen"
+
+msgid "UT2ServerListFont.FontArrayNames<0>"
+msgstr "UT2003Fonts.FontNeuzeit9"
+
+msgid "UT2ServerListFont.FontArrayNames<1>"
+msgstr "UT2003Fonts.FontNeuzeit9"
+
+msgid "UT2ServerListFont.FontArrayNames<2>"
+msgstr "UT2003Fonts.FontNeuzeit9"
+
+msgid "UT2ServerListFont.FontArrayNames<3>"
+msgstr "UT2003Fonts.FontNeuzeit11"
+
+msgid "UT2SettingsPage.VideoTabLabel"
+msgstr "Grafik"
+
+msgid "UT2SettingsPage.VideoTabHint"
+msgstr "Wählen Sie Ihre Auflösung aus, und ändern Sie die Helligkeitseinstellung ..."
+
+msgid "UT2SettingsPage.DetailsTabLabel"
+msgstr "Details"
+
+msgid "UT2SettingsPage.DetailsTabHint"
+msgstr "Ändern Sie die Detaileinstellungen für eine bessere Grafik oder eine schnellere Framerate ..."
+
+msgid "UT2SettingsPage.AudioTabLabel"
+msgstr "Audio"
+
+msgid "UT2SettingsPage.AudioTabHint"
+msgstr "Spielen Sie mit den akkustischen Optionen ..."
+
+msgid "UT2SettingsPage.PlayerTabLabel"
+msgstr "Spieler"
+
+msgid "UT2SettingsPage.PlayerTabHint"
+msgstr "Konfigurieren Sie Ihren UT2003-Avatar ..."
+
+msgid "UT2SettingsPage.NetworkTabLabel"
+msgstr "Netzwerk"
+
+msgid "UT2SettingsPage.NetworkTabHint"
+msgstr "UT2003 für Online- und LAN-Spiele konfigurieren ..."
+
+msgid "UT2SettingsPage.ControlsTabLabel"
+msgstr "Steuerung"
+
+msgid "UT2SettingsPage.ControlsTabHint"
+msgstr "Steuerung konfigurieren ..."
+
+msgid "UT2SettingsPage.IForceTabLabel"
+msgstr "Eingabe"
+
+msgid "UT2SettingsPage.IForceTabHint"
+msgstr "Konfigurieren Sie verschiedene Eingabeoptionen ..."
+
+msgid "UT2SettingsPage.WeaponsTabLabel"
+msgstr "Waffen"
+
+msgid "UT2SettingsPage.WeaponsTabHint"
+msgstr "Passen Sie Ihre Waffenprioritäten und Einstellungen an ..."
+
+msgid "UT2SettingsPage.GameTabLabel"
+msgstr "Spiel"
+
+msgid "UT2SettingsPage.GameTabHint"
+msgstr "Mehrere Spieleinstellungen ändern ..."
+
+msgid "UT2SettingsPage.HudTabLabel"
+msgstr "Hud"
+
+msgid "UT2SettingsPage.HudTabHint"
+msgstr "Passen Sie Ihr Hud an ..."
+
+msgid "UT2SettingsPage.SpeechBinderTabLabel"
+msgstr "Sprache"
+
+msgid "UT2SettingsPage.SpeechBinderTabHint"
+msgstr "Nachrichten mit Tasten verknüpfen ..."
+
+msgid "UT2SettingsPage.BackButton.Caption"
+msgstr "ZURÜCK"
+
+msgid "UT2SettingsPage.BackButton.Hint"
+msgstr "Zum vorherigen Menü"
+
+msgid "UT2SettingsPage.SettingHeader.Caption"
+msgstr "Einstellungen"
+
+msgid "UT2SinglePlayerMain.MessageLadderAvailable"
+msgstr "Leiter ist nun verfügbar."
+
+msgid "UT2SinglePlayerMain.MessageLadderComplete"
+msgstr "Leiter abgeschlossen."
+
+msgid "UT2SinglePlayerMain.MessageCreateProfileFirst"
+msgstr "Sie müssen ein Profil erstellen oder laden, bevor Sie mit dem Spielen anfangen."
+
+msgid "UT2SinglePlayerMain.TabNameProfileNew"
+msgstr "Profil erstellen"
+
+msgid "UT2SinglePlayerMain.TabNameProfileLoad"
+msgstr "Profile verwalten"
+
+msgid "UT2SinglePlayerMain.TabNameQualification"
+msgstr "Qualifikation"
+
+msgid "UT2SinglePlayerMain.TabNameLadder"
+msgstr "Leiter"
+
+msgid "UT2SinglePlayerMain.TabNameRoster"
+msgstr "Spielplan"
+
+msgid "UT2SinglePlayerMain.TabNameTutorials"
+msgstr "Tutorials"
+
+msgid "UT2SinglePlayerMain.TabHintProfileNew"
+msgstr "Neue Einzelspieler-Kampagne erstellen"
+
+msgid "UT2SinglePlayerMain.TabHintProfileLoad"
+msgstr "Vorhandene Einzelspieler-Kampagnen verwalten"
+
+msgid "UT2SinglePlayerMain.TabHintQualification"
+msgstr "Individueller Wettkampf zur Qualifikation für Unreal Tournament"
+
+msgid "UT2SinglePlayerMain.TabHintLadder"
+msgstr "Teamwettkampf im Unreal Tournament"
+
+msgid "UT2SinglePlayerMain.TabHintRoster"
+msgstr "Aufstellung für das nächste Spiel verwalten"
+
+msgid "UT2SinglePlayerMain.TabHintTutorials"
+msgstr "Tutorials für jede Spielart anzeigen"
+
+msgid "UT2SinglePlayerMain.SPBack.Caption"
+msgstr "MENÜ"
+
+msgid "UT2SinglePlayerMain.SPBack.Hint"
+msgstr "Zum Hauptmenü zurückkehren"
+
+msgid "UT2SinglePlayerMain.SPPlay.Caption"
+msgstr "SPIELEN"
+
+msgid "UT2SinglePlayerMain.SPPlay.Hint"
+msgstr "Am ausgewählten Spiel teilnehmen"
+
+msgid "UT2SinglePlayerMain.SPPageHeader.Caption"
+msgstr "Einzelspieler"
+
+msgid "UT2SmallFont.FontArrayNames<0>"
+msgstr "UT2003Fonts.FontNeuzeit9"
+
+msgid "UT2SmallFont.FontArrayNames<1>"
+msgstr "UT2003Fonts.FontNeuzeit11"
+
+msgid "UT2SmallFont.FontArrayNames<2>"
+msgstr "UT2003Fonts.FontNeuzeit11"
+
+msgid "UT2SmallFont.FontArrayNames<3>"
+msgstr "UT2003Fonts.FontNeuzeit14"
+
+msgid "UT2SmallHeaderFont.FontArrayNames<0>"
+msgstr "UT2003Fonts.FontNeuzeit8"
+
+msgid "UT2SmallHeaderFont.FontArrayNames<1>"
+msgstr "UT2003Fonts.FontEurostile9"
+
+msgid "UT2SmallHeaderFont.FontArrayNames<2>"
+msgstr "UT2003Fonts.FontEurostile12"
+
+msgid "UT2SmallHeaderFont.FontArrayNames<3>"
+msgstr "UT2003Fonts.FontEurostile14"
+
+msgid "UT2StatsPrompt.NoButton.Caption"
+msgstr "NEIN"
+
+msgid "UT2StatsPrompt.YesButton.Caption"
+msgstr "JA"
+
+msgid "UT2StatsPrompt.PromptDesc.Caption"
+msgstr "Sie können diesem Server nur beitreten, wenn Sie \"Statist. aufzeich.\" aktivieren und einen eindeutigen Statistik-Benutzernamen und ein Kennwort festlegen. Im Moment können Sie nur eine Verbindung zu Server herstellen, bei denen Statistiken DEAKTIVIERT sind.||Möchten Sie jetzt Ihren Statistik-Benutzernamen und das Kennwort konfigurieren?"
+
+msgid "UT2StatsPrompt.PromptHeader.Caption"
+msgstr "Auf diesem Server sind UT2003Stastiken AKTIVIERT!"
+
+msgid "UT2StatusMsg.NetStatOk.Caption"
+msgstr "OK"
+
+msgid "UT2VideoChangeOK.RestoreTextPre"
+msgstr "(Originaleinstellung wird in "
+
+msgid "UT2VideoChangeOK.RestoreTextPost"
+msgstr "Sekunden wiederhergestellt)"
+
+msgid "UT2VideoChangeOK.RestoreTextSingular"
+msgstr "(Originaleinstellung wird in 1"
+
+msgid "UT2VideoChangeOK.AcceptButton.Caption"
+msgstr "Sekunde wiederhergestellt)"
+
+msgid "UT2VideoChangeOK.BackButton.Caption"
+msgstr "Einstell. wiederherstellen"
+
+msgid "UT2VideoChangeOK.VideoOKDesc.Caption"
+msgstr "Diese Einstellungen annehmen?"
+
+msgid "UT2VideoChangeOK.VideoOkTimerDesc.Caption"
+msgstr "(Originaleinstellung wird in 15 Sekunden wiederhergestellt)"
+
+msgid "moButton.ButtonCaption"
+msgstr "Edit"

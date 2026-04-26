@@ -1,0 +1,177 @@
+msgid ""
+msgstr ""
+"Language: ru\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain\n"
+"Content-Transfer-Encoding: 8bit; charset=UTF-8\n"
+
+msgid "LavaVolume10.LocationName"
+msgstr "В лаве!"
+
+msgid "LavaVolume12.LocationName"
+msgstr "В лаве!"
+
+msgid "LavaVolume13.LocationName"
+msgstr "В лаве!"
+
+msgid "LavaVolume15.LocationName"
+msgstr "В лаве!"
+
+msgid "LavaVolume16.LocationName"
+msgstr "В лаве!"
+
+msgid "LavaVolume2.LocationName"
+msgstr "В лаве!"
+
+msgid "LavaVolume23.LocationName"
+msgstr "В лаве!"
+
+msgid "LavaVolume24.LocationName"
+msgstr "В лаве!"
+
+msgid "LavaVolume25.LocationName"
+msgstr "В лаве!"
+
+msgid "LavaVolume26.LocationName"
+msgstr "В лаве!"
+
+msgid "LavaVolume5.LocationName"
+msgstr "В лаве!"
+
+msgid "LavaVolume7.LocationName"
+msgstr "В лаве!"
+
+msgid "LavaVolume9.LocationName"
+msgstr "В лаве!"
+
+msgid "LevelInfo0.Title"
+msgstr "Smote"
+
+msgid "LevelSummary.Title"
+msgstr "Smote"
+
+msgid "LevelSummary.Description"
+msgstr "Земля дрожит под ногами, а с неба дождем падают огонь и пепел. Путь к победе здесь коварен и смертоносен - куда опаснее, чем сами враги на поле боя, и он не прощает ошибок."
+
+msgid "Volume10.LocationName"
+msgstr "Главный путь к базе Красных"
+
+msgid "Volume11.LocationName"
+msgstr "Верхние тропы к базе Красных"
+
+msgid "Volume12.LocationName"
+msgstr "Главный путь к базе Красных"
+
+msgid "Volume13.LocationName"
+msgstr "Верхние тропы к базе Синих"
+
+msgid "Volume14.LocationName"
+msgstr "Главный путь к базе Синих"
+
+msgid "Volume16.LocationName"
+msgstr "Укрепления базы Синих"
+
+msgid "Volume17.LocationName"
+msgstr "Главный путь к базе Синих"
+
+msgid "Volume20.LocationName"
+msgstr "У подножия вулкана"
+
+msgid "Volume21.LocationName"
+msgstr "Нижние тропы к базе Синих"
+
+msgid "Volume22.LocationName"
+msgstr "Нижние тропы к базе Синих"
+
+msgid "Volume23.LocationName"
+msgstr "Вулканические пещеры"
+
+msgid "Volume5.LocationName"
+msgstr "Нижние тропы к базе Красных"
+
+msgid "Volume6.LocationName"
+msgstr "Нижние тропы к базе Красных"
+
+msgid "Volume7.LocationName"
+msgstr "Нижние тропы к базе Красных"
+
+msgid "Volume8.LocationName"
+msgstr "Нижние тропы к базе Синих"
+
+msgid "Volume9.LocationName"
+msgstr "Укрепления базы Красных"
+
+msgid "ZoneInfo0.LocationName"
+msgstr "Нижний проход на базу Красных"
+
+msgid "ZoneInfo1.LocationName"
+msgstr "За границей!"
+
+msgid "ZoneInfo11.LocationName"
+msgstr "Главный проход на базу Синих"
+
+msgid "ZoneInfo12.LocationName"
+msgstr "Нижний проход на базу Синих"
+
+msgid "ZoneInfo13.LocationName"
+msgstr "Комната с Синим флагом"
+
+msgid "ZoneInfo14.LocationName"
+msgstr "Вулканические пещеры"
+
+msgid "ZoneInfo15.LocationName"
+msgstr "Вулканические пещеры"
+
+msgid "ZoneInfo16.LocationName"
+msgstr "Главный проход на базу Синих"
+
+msgid "ZoneInfo17.LocationName"
+msgstr "Нижний проход на базу Синих"
+
+msgid "ZoneInfo18.LocationName"
+msgstr "Главный проход на базу Красных"
+
+msgid "ZoneInfo19.LocationName"
+msgstr "Нижний проход на базу Красных"
+
+msgid "ZoneInfo2.LocationName"
+msgstr "Нижний уровень базы Красных"
+
+msgid "ZoneInfo20.LocationName"
+msgstr "Комната с Красным флагом"
+
+msgid "ZoneInfo21.LocationName"
+msgstr "Башня базы Синих"
+
+msgid "ZoneInfo22.LocationName"
+msgstr "Башня базы Красных"
+
+msgid "ZoneInfo23.LocationName"
+msgstr "Нижний уровень базы Синих"
+
+msgid "ZoneInfo24.LocationName"
+msgstr "Нижний проход на базу Синих"
+
+msgid "ZoneInfo25.LocationName"
+msgstr "Нижний уровень базы Синих"
+
+msgid "ZoneInfo26.LocationName"
+msgstr "Нижний уровень базы Синих"
+
+msgid "ZoneInfo3.LocationName"
+msgstr "Нижний уровень базы Красных"
+
+msgid "ZoneInfo4.LocationName"
+msgstr "Нижний уровень базы Красных"
+
+msgid "ZoneInfo5.LocationName"
+msgstr "Нижний проход на базу Красных"
+
+msgid "ZoneInfo6.LocationName"
+msgstr "Главный проход на базу Красных"
+
+msgid "ZoneInfo8.LocationName"
+msgstr "Проход через башню на базу Красных"
+
+msgid "ZoneInfo9.LocationName"
+msgstr "Проход через башню на базу Синих"

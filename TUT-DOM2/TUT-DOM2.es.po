@@ -1,0 +1,66 @@
+msgid ""
+msgstr ""
+"Language: es\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain\n"
+"Content-Transfer-Encoding: 8bit; charset=UTF-8\n"
+
+msgid "LevelInfo0.Title"
+msgstr "Tutorial de Dominación Doble"
+
+msgid "LevelSummary.Title"
+msgstr "Tutorial de Dominación Doble"
+
+msgid "PhysicsVolume0.LocationName"
+msgstr "Reaparición Azules"
+
+msgid "PhysicsVolume1.LocationName"
+msgstr "Reaparición Rojos"
+
+msgid "ZoneInfo0.LocationName"
+msgstr "Centro Interior"
+
+msgid "ZoneInfo1.LocationName"
+msgstr "Pasadizo Trasero B"
+
+msgid "ZoneInfo14.LocationName"
+msgstr "Exterior"
+
+msgid "ZoneInfo15.LocationName"
+msgstr "Centro Interior"
+
+msgid "ZoneInfo16.LocationName"
+msgstr "Reaparición Azules"
+
+msgid "ZoneInfo17.LocationName"
+msgstr "Pasadizo Frontal A"
+
+msgid "ZoneInfo18.LocationName"
+msgstr "Pasadizo Frontal A"
+
+msgid "ZoneInfo19.LocationName"
+msgstr "Sala A"
+
+msgid "ZoneInfo20.LocationName"
+msgstr "Pasadizo Trasero A"
+
+msgid "ZoneInfo3.LocationName"
+msgstr "Centro Interior"
+
+msgid "ZoneInfo4.LocationName"
+msgstr "Centro Interior"
+
+msgid "ZoneInfo5.LocationName"
+msgstr "Centro Interior"
+
+msgid "ZoneInfo6.LocationName"
+msgstr "Pasadizo Frontal B"
+
+msgid "ZoneInfo7.LocationName"
+msgstr "Reaparición Rojos"
+
+msgid "ZoneInfo8.LocationName"
+msgstr "Pasadizo Frontal B"
+
+msgid "ZoneInfo9.LocationName"
+msgstr "Sala B"

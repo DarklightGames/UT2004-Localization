@@ -1,0 +1,132 @@
+msgid ""
+msgstr ""
+"Language: he\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain\n"
+"Content-Transfer-Encoding: 8bit; charset=UTF-8\n"
+
+msgid "LevelInfo0.Title"
+msgstr "Bridge of Fate"
+
+msgid "LevelSummary.Title"
+msgstr "Bridge of Fate"
+
+msgid "LevelSummary.Description"
+msgstr ".שואייל הווקת ןיב ,תוצובק יתש ןיב רעפה לע םירשגמ — דצ לא דצמ םירבחמה םירשג השולשו םהיניב המוצע הרעמ ,םידדצ ינש"
+
+msgid "ZoneInfo0.LocationName"
+msgstr "תיזכרמה הרעמה"
+
+msgid "ZoneInfo1.LocationName"
+msgstr "הלוחכה ןגמה תסינכ"
+
+msgid "ZoneInfo10.LocationName"
+msgstr "לוחכה םידומעה רדח"
+
+msgid "ZoneInfo11.LocationName"
+msgstr "לוחכה לגדה רדח"
+
+msgid "ZoneInfo12.LocationName"
+msgstr "לוחכה Rocket Launcher-ה לש ירוחאה דצה"
+
+msgid "ZoneInfo13.LocationName"
+msgstr "הלוחכה Bio-Rifle-ה תסינכ"
+
+msgid "ZoneInfo14.LocationName"
+msgstr "םודאה לגדה רדח"
+
+msgid "ZoneInfo15.LocationName"
+msgstr "המודאה Bio-Rifle-ה תסינכ"
+
+msgid "ZoneInfo16.LocationName"
+msgstr "המודאה ןגמה תסינכ"
+
+msgid "ZoneInfo17.LocationName"
+msgstr "המודאה ןגמה תסינכ"
+
+msgid "ZoneInfo18.LocationName"
+msgstr "המודאה Bio-Rifle-ה תסינכ"
+
+msgid "ZoneInfo19.LocationName"
+msgstr "םודאה םידומעה רדח"
+
+msgid "ZoneInfo2.LocationName"
+msgstr "הלוחכה Bio-Rifle-ה תסינכ"
+
+msgid "ZoneInfo20.LocationName"
+msgstr "המודאה Bio-Rifle-ה תסינכ"
+
+msgid "ZoneInfo21.LocationName"
+msgstr "םודאה לגדה רדח"
+
+msgid "ZoneInfo22.LocationName"
+msgstr "םודאה Flak-ה לש ימדקה דצה"
+
+msgid "ZoneInfo23.LocationName"
+msgstr "המודאה ןגמה תסינכ"
+
+msgid "ZoneInfo24.LocationName"
+msgstr "הלוחכה ןגמה תסינכ"
+
+msgid "ZoneInfo25.LocationName"
+msgstr "הלוחכה ןגמה תסינכ"
+
+msgid "ZoneInfo26.LocationName"
+msgstr "הלוחכה Bio-Rifle-ה תסינכ"
+
+msgid "ZoneInfo27.LocationName"
+msgstr "לוחכה לגדה רדח"
+
+msgid "ZoneInfo28.LocationName"
+msgstr "לוחכה לגדה רדח"
+
+msgid "ZoneInfo29.LocationName"
+msgstr "םודאה לגדה רדח"
+
+msgid "ZoneInfo3.LocationName"
+msgstr "לוחכה Flak-ה לש ירוחאה דצה"
+
+msgid "ZoneInfo30.LocationName"
+msgstr "םודאה Flak-ה לש ירוחאה דצה"
+
+msgid "ZoneInfo31.LocationName"
+msgstr "םודאה Rocket Launcher-ה לש ירוחאה דצה"
+
+msgid "ZoneInfo32.LocationName"
+msgstr "םודאה Flak-ה לש ימדקה דצה"
+
+msgid "ZoneInfo33.LocationName"
+msgstr "םודאה Rocket Launcher-ה לש ימדקה דצה"
+
+msgid "ZoneInfo34.LocationName"
+msgstr "םודאה Flak-ה לש ימדקה דצה"
+
+msgid "ZoneInfo35.LocationName"
+msgstr "לוחכה Rocket Launcher-ה לש ימדקה דצה"
+
+msgid "ZoneInfo36.LocationName"
+msgstr "לוחכה Flak-ה לש ימדקה דצה"
+
+msgid "ZoneInfo38.LocationName"
+msgstr "המודאה Bio-Rifle-ה תסינכ"
+
+msgid "ZoneInfo39.LocationName"
+msgstr "המודאה ןגמה תסינכ"
+
+msgid "ZoneInfo4.LocationName"
+msgstr "לוחכה םידומעה רדח"
+
+msgid "ZoneInfo5.LocationName"
+msgstr "לוחכה Flak-ה לש ימדקה דצה"
+
+msgid "ZoneInfo6.LocationName"
+msgstr "לוחכה Rocket Launcher-ה לש ימדקה דצה"
+
+msgid "ZoneInfo7.LocationName"
+msgstr "םודאה םידומעה רדח"
+
+msgid "ZoneInfo8.LocationName"
+msgstr "הלוחכה ןגמה תסינכ"
+
+msgid "ZoneInfo9.LocationName"
+msgstr "הלוחכה Bio-Rifle-ה תסינכ"

@@ -1,0 +1,30 @@
+msgid ""
+msgstr ""
+"Language: en\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain\n"
+"Content-Transfer-Encoding: 8bit; charset=UTF-8\n"
+
+msgid "LevelInfo0.Title"
+msgstr "Aridoom"
+
+msgid "LevelSummary.Title"
+msgstr "Aridoom"
+
+msgid "LevelSummary.Description"
+msgstr "The road ends here.  Only the jutting spires of age old mesas guard you from the elements... and in this case the elements are tank shells."
+
+msgid "ZoneInfo0.LocationName"
+msgstr "Red Prime Garage"
+
+msgid "ZoneInfo1.LocationName"
+msgstr "Outdoors"
+
+msgid "ZoneInfo2.LocationName"
+msgstr "Red Prime Garage"
+
+msgid "ZoneInfo3.LocationName"
+msgstr "Blue Prime Garage"
+
+msgid "ZoneInfo4.LocationName"
+msgstr "Blue Prime Garage"

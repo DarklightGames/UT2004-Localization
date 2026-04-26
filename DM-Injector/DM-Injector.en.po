@@ -1,0 +1,57 @@
+msgid ""
+msgstr ""
+"Language: en\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain\n"
+"Content-Transfer-Encoding: 8bit; charset=UTF-8\n"
+
+msgid "LevelInfo0.Title"
+msgstr "Hot Iron Injector"
+
+msgid "LevelSummary.Title"
+msgstr "Hot Iron Injector"
+
+msgid "LevelSummary.Description"
+msgstr "A recent and complex addition to the tournament, Injector is a twisting maze of imposing architecture, duct work, and generators. Watch yourself in the tighter corridors and make sure you keep your eyes peeled when going for the super shield!"
+
+msgid "ZoneInfo0.LocationName"
+msgstr "Supershield"
+
+msgid "ZoneInfo10.LocationName"
+msgstr "Double Damage"
+
+msgid "ZoneInfo11.LocationName"
+msgstr "Hall O Death"
+
+msgid "ZoneInfo12.LocationName"
+msgstr "Elbow"
+
+msgid "ZoneInfo13.LocationName"
+msgstr "Small of Elbow"
+
+msgid "ZoneInfo14.LocationName"
+msgstr "Link Ammo"
+
+msgid "ZoneInfo15.LocationName"
+msgstr "Toilet"
+
+msgid "ZoneInfo2.LocationName"
+msgstr "Lightning Gun"
+
+msgid "ZoneInfo3.LocationName"
+msgstr "Electric Hall"
+
+msgid "ZoneInfo4.LocationName"
+msgstr "Shock and BioRifle"
+
+msgid "ZoneInfo5.LocationName"
+msgstr "RL and Link"
+
+msgid "ZoneInfo6.LocationName"
+msgstr "Closet"
+
+msgid "ZoneInfo8.LocationName"
+msgstr "Hangar"
+
+msgid "ZoneInfo9.LocationName"
+msgstr "Double Damage"

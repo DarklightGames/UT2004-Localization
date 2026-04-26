@@ -1,0 +1,51 @@
+msgid ""
+msgstr ""
+"Language: ko\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain\n"
+"Content-Transfer-Encoding: 8bit; charset=UTF-8\n"
+
+msgid "LevelInfo0.Title"
+msgstr "스쿠아더"
+
+msgid "LevelSummary.Title"
+msgstr "스쿠아더"
+
+msgid "LevelSummary.Description"
+msgstr "한때 군의 비밀 연구 시설이었던 이 차디찬 구조물에서 이제 토너먼트 최고의 일대일 결투가 일부 열리게 되었습니다. 문제는 바로... 어떻게 세인의 주목을 감당하느냐에 있겠죠?"
+
+msgid "ZoneInfo0.LocationName"
+msgstr "수퍼 쉴드 구역"
+
+msgid "ZoneInfo10.LocationName"
+msgstr "U-데미지 홀"
+
+msgid "ZoneInfo11.LocationName"
+msgstr "U-데미지 홀"
+
+msgid "ZoneInfo12.LocationName"
+msgstr "수퍼 쉴드 구역"
+
+msgid "ZoneInfo2.LocationName"
+msgstr "미니건 리프트"
+
+msgid "ZoneInfo3.LocationName"
+msgstr "대공 포화실"
+
+msgid "ZoneInfo4.LocationName"
+msgstr "대공 포화실"
+
+msgid "ZoneInfo5.LocationName"
+msgstr "더블 헬스"
+
+msgid "ZoneInfo6.LocationName"
+msgstr "바이오 라이플 코너"
+
+msgid "ZoneInfo7.LocationName"
+msgstr "대형 윈도우 구역"
+
+msgid "ZoneInfo8.LocationName"
+msgstr "대형 윈도우 구역"
+
+msgid "ZoneInfo9.LocationName"
+msgstr "U-데미지 홀"

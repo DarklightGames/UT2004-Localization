@@ -1,0 +1,87 @@
+msgid ""
+msgstr ""
+"Language: en\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain\n"
+"Content-Transfer-Encoding: 8bit; charset=UTF-8\n"
+
+msgid "LevelInfo0.Title"
+msgstr "Facing Worlds 3"
+
+msgid "LevelSummary.Title"
+msgstr "Facing Worlds 3"
+
+msgid "Volume0.LocationName"
+msgstr "Red Level 3"
+
+msgid "Volume1.LocationName"
+msgstr "Blue Level 3"
+
+msgid "Volume10.LocationName"
+msgstr "Red Shield"
+
+msgid "Volume11.LocationName"
+msgstr "Blue Shield"
+
+msgid "Volume12.LocationName"
+msgstr "Red Backdoor"
+
+msgid "Volume13.LocationName"
+msgstr "Blue Backdoor"
+
+msgid "Volume2.LocationName"
+msgstr "Blue Level 2"
+
+msgid "Volume3.LocationName"
+msgstr "Red Level2"
+
+msgid "Volume4.LocationName"
+msgstr "Blue Flak"
+
+msgid "Volume5.LocationName"
+msgstr "Red Flak"
+
+msgid "Volume6.LocationName"
+msgstr "Blue Flak"
+
+msgid "Volume7.LocationName"
+msgstr "Blue Flak"
+
+msgid "Volume8.LocationName"
+msgstr "Red Flak"
+
+msgid "Volume9.LocationName"
+msgstr "Red Flak"
+
+msgid "ZoneInfo1.LocationName"
+msgstr "Blue Base"
+
+msgid "ZoneInfo10.LocationName"
+msgstr "Red Minigun"
+
+msgid "ZoneInfo11.LocationName"
+msgstr "Red Pillars"
+
+msgid "ZoneInfo2.LocationName"
+msgstr "Blue Minigun"
+
+msgid "ZoneInfo3.LocationName"
+msgstr "Blue Minigun"
+
+msgid "ZoneInfo4.LocationName"
+msgstr "Blue Pillars"
+
+msgid "ZoneInfo5.LocationName"
+msgstr "Blue Minigun"
+
+msgid "ZoneInfo6.LocationName"
+msgstr "Outside"
+
+msgid "ZoneInfo7.LocationName"
+msgstr "Red Base"
+
+msgid "ZoneInfo8.LocationName"
+msgstr "Red Minigun"
+
+msgid "ZoneInfo9.LocationName"
+msgstr "Red Minigun"

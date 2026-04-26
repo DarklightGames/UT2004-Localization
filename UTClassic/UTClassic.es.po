@@ -1,0 +1,87 @@
+msgid ""
+msgstr ""
+"Language: es\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain\n"
+"Content-Transfer-Encoding: 8bit; charset=UTF-8\n"
+
+msgid "ClassicSniperAmmo.ItemName"
+msgstr "Balas de Precisión"
+
+msgid "ClassicSniperAmmoPickup.PickupMessage"
+msgstr "Has recogido Munición de Precisión"
+
+msgid "ClassicSniperRifle.Description"
+msgstr "Este rifle de precisión de gran velocidad de salida de proyectil, tiene una mira x10 y es letal a cualquier distancia, especialmente si consigues dar en la cabeza."
+
+msgid "ClassicSniperRifle.ItemName"
+msgstr "Rifle de Precisión"
+
+msgid "ClassicSniperRiflePickup.PickupMessage"
+msgstr "Has recogido el Rifle de Precisión"
+
+msgid "DamTypeClassicHeadshot.DeathString"
+msgstr "%k le ha puesto una bala en el cráneo a %o."
+
+msgid "DamTypeClassicHeadshot.FemaleSuicide"
+msgstr "%o se ha disparado solita en la cabeza."
+
+msgid "DamTypeClassicHeadshot.MaleSuicide"
+msgstr "%o se ha disparado solito en la cabeza."
+
+msgid "DamTypeClassicSniper.DeathString"
+msgstr "%k ha hecho un agujero en %o."
+
+msgid "DamTypeClassicSniper.FemaleSuicide"
+msgstr "%o se ha disparado en el pie."
+
+msgid "DamTypeClassicSniper.MaleSuicide"
+msgstr "%o se ha disparado en el pie."
+
+msgid "MutUTClassic.DJString"
+msgstr "Permitir Doble Salto"
+
+msgid "MutUTClassic.WDString"
+msgstr "Permitir Maniobra en Pared"
+
+msgid "MutUTClassic.DDJString"
+msgstr "Permitir Salto Doble Con Maniobra"
+
+msgid "MutUTClassic.DJHelp"
+msgstr "Si se activa, los jugadores podrán realizar un salto doble en el cenit de sus saltos."
+
+msgid "MutUTClassic.WDHelp"
+msgstr "Si se activa, los jugadores podrán hacer una maniobra desde una pared."
+
+msgid "MutUTClassic.DDJHelp"
+msgstr "Si se activa, los jugadores podrán realizar un salto doble en lo más alto de sus saltos de maniobra."
+
+msgid "MutUTClassic.WeapString"
+msgstr "Modificar Daño de Armas"
+
+msgid "MutUTClassic.WeapHelp"
+msgstr "Si se activa, las armas hacen más daño."
+
+msgid "MutUTClassic.TranslocString"
+msgstr "Modificar Translocalizador"
+
+msgid "MutUTClassic.TranslocHelp"
+msgstr "Si se activa, el Translocalizador se recarga más rápido."
+
+msgid "MutUTClassic.FriendlyName"
+msgstr "UT Clásico"
+
+msgid "MutUTClassic.Description"
+msgstr "Armas y opciones de movimiento al estilo UT clásico."
+
+msgid "MutUseLightning.FriendlyName"
+msgstr "Armas Eléctricas"
+
+msgid "MutUseLightning.Description"
+msgstr "Reemplaza todos los Rifles de Precisión por Armas Eléctricas."
+
+msgid "MutUseSniper.FriendlyName"
+msgstr "Rifles de Precisión"
+
+msgid "MutUseSniper.Description"
+msgstr "Reemplaza todas las Armas Eléctricas por Rifles de Precisión."

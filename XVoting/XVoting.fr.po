@@ -1,0 +1,654 @@
+msgid ""
+msgstr ""
+"Language: fr\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain\n"
+"Content-Transfer-Encoding: 8bit; charset=UTF-8\n"
+
+msgid "DefaultMapListLoader.UseMapListPropsDisplayText"
+msgstr "Util. Listes maps"
+
+msgid "DefaultMapListLoader.UserMapListPropDescription"
+msgstr "Si elles sont activées les listes de maps sont utilisées au lieu d'afficher tous les noms de maps."
+
+msgid "KickInfoPage.PingText"
+msgstr "Ping"
+
+msgid "KickInfoPage.ScoreText"
+msgstr "Scores"
+
+msgid "KickInfoPage.IDText"
+msgstr "ID joueur"
+
+msgid "KickInfoPage.IPText"
+msgstr "Adresse IP :"
+
+msgid "KickInfoPage.KillsText"
+msgstr "Frags"
+
+msgid "KickInfoPage.DeathsText"
+msgstr "Morts"
+
+msgid "KickInfoPage.SuicidesText"
+msgstr "Suicides"
+
+msgid "KickInfoPage.MultiKillsText"
+msgstr "Multifrags"
+
+msgid "KickInfoPage.SpreesText"
+msgstr "Furies"
+
+msgid "KickInfoPage.ExitButton.Caption"
+msgstr "Fermer"
+
+msgid "KickInfoPage.PlayerNameLabel.Caption"
+msgstr "Nom joueur"
+
+msgid "KickVoteMultiColumnList.ColumnHeadings<0>"
+msgstr "Nom joueur"
+
+msgid "KickVoteMultiColumnList.ColumnHeadings<1>"
+msgstr "Equipe"
+
+msgid "KickVoteMultiColumnList.ColumnHeadings<2>"
+msgstr "ID"
+
+msgid "KickVoteMultiColumnList.ColumnHeadings<3>"
+msgstr "Votes"
+
+msgid "KickVoteMultiColumnList.ColumnHeadingHints<0>"
+msgstr "Nom joueur"
+
+msgid "KickVoteMultiColumnList.ColumnHeadingHints<1>"
+msgstr "Equipe du joueur"
+
+msgid "KickVoteMultiColumnList.ColumnHeadingHints<2>"
+msgstr "ID joueur"
+
+msgid "KickVoteMultiColumnList.ColumnHeadingHints<3>"
+msgstr "Nombre de voix d'éjection contre ce joueur."
+
+msgid "KickVoteMultiColumnListBox.RCMenu.ContextItems<0>"
+msgstr "Voter pour éjecter ce joueur"
+
+msgid "KickVoteMultiColumnListBox.RCMenu.ContextItems<1>"
+msgstr "Voir infos joueur"
+
+msgid "KickVoteMultiColumnListBox.RCMenu.ContextItems<2>"
+msgstr "[Admin] Ejection du serveur"
+
+msgid "KickVoteMultiColumnListBox.RCMenu.ContextItems<3>"
+msgstr "[Admin] Bann. du serveur"
+
+msgid "KickVotingPage.lmsgKickVotingDisabled"
+msgstr "Désolé, vote d'éjection désactivé par l'administrateur de serveur !"
+
+msgid "KickVotingPage.WindowName"
+msgstr "Vote d'éjection"
+
+msgid "KickVotingPage.InfoButton.Caption"
+msgstr "Infos"
+
+msgid "KickVotingPage.KickButton.Caption"
+msgstr "Ejection"
+
+msgid "MapInfoPage.MessageNoInfo"
+msgstr "Pas d'infos disponibles !"
+
+msgid "MapInfoPage.AuthorText"
+msgstr "Auteur"
+
+msgid "MapInfoPage.PlayerText"
+msgstr "joueurs"
+
+msgid "MapInfoPage.lmsgLevelPreviewUnavailable"
+msgstr "Aperçu de niveau indisponible"
+
+msgid "MapInfoPage.MapAuthorLabel.Caption"
+msgstr "Auteur de la map"
+
+msgid "MapInfoPage.MapPlayersLabel.Caption"
+msgstr "Joueurs"
+
+msgid "MapInfoPage.NoPreview.Caption"
+msgstr "Pas d'aperçu disponible"
+
+msgid "MapVoteCountMultiColumnList.ColumnHeadings<0>"
+msgstr "Type partie"
+
+msgid "MapVoteCountMultiColumnList.ColumnHeadings<1>"
+msgstr "Nom map"
+
+msgid "MapVoteCountMultiColumnList.ColumnHeadings<2>"
+msgstr "Votes"
+
+msgid "MapVoteCountMultiColumnList.ColumnHeadingHints<0>"
+msgstr "Type partie"
+
+msgid "MapVoteCountMultiColumnList.ColumnHeadingHints<1>"
+msgstr "Nom map"
+
+msgid "MapVoteCountMultiColumnList.ColumnHeadingHints<2>"
+msgstr "Nombre de voix pour cette map."
+
+msgid "MapVoteCountMultiColumnListBox.RCMenu.ContextItems<0>"
+msgstr "Voter pour cette map"
+
+msgid "MapVoteCountMultiColumnListBox.RCMenu.ContextItems<1>"
+msgstr "Voir copie d'écran et description"
+
+msgid "MapVoteFooter.AcceptButton.Caption"
+msgstr "Accepter"
+
+msgid "MapVoteFooter.AcceptButton.Hint"
+msgstr "Cliquez une fois que les réglages vous satisfont et que vous ne désirez plus rien modifier"
+
+msgid "MapVoteFooter.ChatEditbox.Caption"
+msgstr "Message"
+
+msgid "MapVoteFooter.CloseButton.Caption"
+msgstr "Fermer"
+
+msgid "MapVoteFooter.MapvoteFooterBackground.Caption"
+msgstr "Disc."
+
+msgid "MapVoteFooter.SubmitButton.Caption"
+msgstr "Envoyer"
+
+msgid "MapVoteGameConfigPage.lmsgNew"
+msgstr "Nouv."
+
+msgid "MapVoteGameConfigPage.lmsgAdd"
+msgstr "Ajout."
+
+msgid "MapVoteGameConfigPage.WindowName"
+msgstr "Config. de jeu vote map"
+
+msgid "MapVoteGameConfigPage.AcronymEditBox.Caption"
+msgstr "Abréviation"
+
+msgid "MapVoteGameConfigPage.AcronymEditBox.Hint"
+msgstr "Bref acronyme, abréviation ou description identifiant cette config. de partie. Cela s'ajoutera au nom de map dans les messages de vote."
+
+msgid "MapVoteGameConfigPage.DefaultCheckBox.Caption"
+msgstr "Par déf."
+
+msgid "MapVoteGameConfigPage.DefaultCheckBox.Hint"
+msgstr "La config. de partie sélectionnée sera employée par défaut si tous les joueurs quittent le serveur."
+
+msgid "MapVoteGameConfigPage.DeleteButton.Caption"
+msgstr "Suppr."
+
+msgid "MapVoteGameConfigPage.DeleteButton.Hint"
+msgstr "Supprimer la configuration de partie sélectionnée."
+
+msgid "MapVoteGameConfigPage.GameClassComboBox.Caption"
+msgstr "Catégorie partie"
+
+msgid "MapVoteGameConfigPage.GameClassComboBox.Hint"
+msgstr "Sélectionner un type de partie pour la configuration de choix de partie."
+
+msgid "MapVoteGameConfigPage.GameConfigListBox.Hint"
+msgstr "Sélect. une config. de partie à modifier ou supprimer."
+
+msgid "MapVoteGameConfigPage.GameTitleEditBox.Caption"
+msgstr "Titre partie"
+
+msgid "MapVoteGameConfigPage.GameTitleEditBox.Hint"
+msgstr "Saisir un titre de config. de partie personnalisée."
+
+msgid "MapVoteGameConfigPage.MutatorListBox.Hint"
+msgstr "Sélectionner chaque variante à charger pour cette config. de partie."
+
+msgid "MapVoteGameConfigPage.NewButton.Caption"
+msgstr "Nouv."
+
+msgid "MapVoteGameConfigPage.NewButton.Hint"
+msgstr "Créer une nouvelle configuration."
+
+msgid "MapVoteGameConfigPage.ParameterEditBox.Caption"
+msgstr "Paramètres"
+
+msgid "MapVoteGameConfigPage.ParameterEditBox.Hint"
+msgstr "(Avancé) Liste des param. de partie et de leurs valeurs, séparés par une virgule (ex. :  GoalScore=4,MinPlayers=4)"
+
+msgid "MapVoteGameConfigPage.PrefixEditBox.Caption"
+msgstr "Préfixes map"
+
+msgid "MapVoteGameConfigPage.PrefixEditBox.Hint"
+msgstr "Liste des préfixes de nom de map. Séparer par des virgules."
+
+msgid "MapVoteGameConfigPage.SBList.Caption"
+msgstr "Types de jeu"
+
+msgid "MapVoteGameConfigPage.SBList2.Caption"
+msgstr "Mutators"
+
+msgid "MapVoteMapListConfigPage.sbCaption"
+msgstr "Liste défil. maps"
+
+msgid "MapVoteMapListConfigPage.WindowName"
+msgstr "Config. liste votes map"
+
+msgid "MapVoteMapListConfigPage.MapListCheckBox.Caption"
+msgstr "Util. liste défil. maps"
+
+msgid "MapVoteMapListConfigPage.MapListCheckBox.Hint"
+msgstr "Charger des noms de maps depuis les listes de maps indiquées ou à l'aide du préfixe."
+
+msgid "MapVoteMapListConfigPage.MapListListBox.Hint"
+msgstr "Sélectionner chaque type de liste de maps à partir desquels charger les noms de maps."
+
+msgid "MapVoteMapListConfigPage.MapListLoaderPrefixEditBox.Caption"
+msgstr "Préfixes map"
+
+msgid "MapVoteMapListConfigPage.MapListLoaderPrefixEditBox.Hint"
+msgstr "Liste des préfixes de noms de maps. Séparer par des virgules."
+
+msgid "MapVoteMultiColumnList.ColumnHeadings<0>"
+msgstr "Nom map"
+
+msgid "MapVoteMultiColumnList.ColumnHeadings<1>"
+msgstr "Joué"
+
+msgid "MapVoteMultiColumnList.ColumnHeadings<2>"
+msgstr "Séq."
+
+msgid "MapVoteMultiColumnList.ColumnHeadingHints<0>"
+msgstr "Nom map"
+
+msgid "MapVoteMultiColumnList.ColumnHeadingHints<1>"
+msgstr "Nombre de fois où la carte a été jouée."
+
+msgid "MapVoteMultiColumnList.ColumnHeadingHints<2>"
+msgstr "Séquence, nombre de parties jouées depuis la dernière utilisation de cette map."
+
+msgid "MapVoteMultiColumnListBox.RCMenu.ContextItems<0>"
+msgstr "Voter pour cette map"
+
+msgid "MapVoteMultiColumnListBox.RCMenu.ContextItems<1>"
+msgstr "Voir copie d'écran et description"
+
+msgid "MapVotingPage.lmsgMapVotingDisabled"
+msgstr "Désolé, vote de map désactivé par l'administrateur de serveur !"
+
+msgid "MapVotingPage.lmsgReplicationNotFinished"
+msgstr "Téléchargement de données de carte en cours. Réessayer plus tard."
+
+msgid "MapVotingPage.lmsgMapDisabled"
+msgstr "La map sélectionnée est désactivée."
+
+msgid "MapVotingPage.lmsgTotalMaps"
+msgstr "Total de maps : %mapcount%"
+
+msgid "MapVotingPage.lmsgMode[0]"
+msgstr "Mode majorité"
+
+msgid "MapVotingPage.lmsgMode[1]"
+msgstr "Mode majorité & élimination"
+
+msgid "MapVotingPage.lmsgMode[2]"
+msgstr "Mode score"
+
+msgid "MapVotingPage.lmsgMode[3]"
+msgstr "Mode score & élimination"
+
+msgid "MapVotingPage.lmsgMode[4]"
+msgstr "Mode majorité & accumulation"
+
+msgid "MapVotingPage.lmsgMode[5]"
+msgstr "Mode majorité & accumulation & élimination"
+
+msgid "MapVotingPage.lmsgMode[6]"
+msgstr "Mode score & accumulation"
+
+msgid "MapVotingPage.lmsgMode[7]"
+msgstr "Mode score & accumulation & élimination"
+
+msgid "MapVotingPage.WindowName"
+msgstr "Vote de map"
+
+msgid "MapVotingPage.GameTypeCombo.Caption"
+msgstr "Filtre de type de partie :"
+
+msgid "MatchConfig.lmsgLoadingMatchProfile"
+msgstr "Chargement des paramètres de match."
+
+msgid "MatchConfig.lmsgRestoringDefaultProfile"
+msgstr "Restauration du profil de serveur par défaut."
+
+msgid "MatchConfig.lmsgDefaultNotAvailable"
+msgstr "Profil par défaut indisponible."
+
+msgid "MatchSetupLoginPage.CancelButton.Caption"
+msgstr "Annul."
+
+msgid "MatchSetupLoginPage.LoginButton.Caption"
+msgstr "Identifiant"
+
+msgid "MatchSetupLoginPage.PasswordEditBox.Caption"
+msgstr "Code"
+
+msgid "MatchSetupLoginPage.TitleLabel.Caption"
+msgstr "Identifiant config match"
+
+msgid "MatchSetupLoginPage.UserIDEditBox.Caption"
+msgstr "ID utilisateur"
+
+msgid "MatchSetupLoginPanel.NoUsernameSpecified"
+msgstr "Pour vous connecter à une config. de match, vous devez fournir un nom d'utilisateur."
+
+msgid "MatchSetupLoginPanel.NoPasswordSpecified"
+msgstr "Pour vous connecter à une config. de match, vous devez fournir un nom d'utilisateur."
+
+msgid "MatchSetupLoginPanel.InvalidLoginText"
+msgstr "Echec de tentative de connexion - nom d'utilisateur ou code incorrect."
+
+msgid "MatchSetupLoginPanel.WaitingForLoginText"
+msgstr "Un instant, vérification de votre autorisation de connexion..."
+
+msgid "MatchSetupLoginPanel.LoggedText"
+msgstr "Connexion à la configuration de match effectuée !"
+
+msgid "MatchSetupLoginPanel.ButtonLoginText"
+msgstr "Identifiant"
+
+msgid "MatchSetupLoginPanel.ButtonLogoutText"
+msgstr "Déconnexion"
+
+msgid "MatchSetupLoginPanel.PleaseWaitText"
+msgstr "Le transfert de données complet réclamera quelques secondes..."
+
+msgid "MatchSetupLoginPanel.PanelCaption"
+msgstr "Identifiant"
+
+msgid "MatchSetupLoginPanel.CancelButton.Caption"
+msgstr "Annul."
+
+msgid "MatchSetupLoginPanel.LoginButton.Caption"
+msgstr "Identifiant"
+
+msgid "MatchSetupLoginPanel.PasswordEditBox.Caption"
+msgstr "Code"
+
+msgid "MatchSetupLoginPanel.UserIDEditBox.Caption"
+msgstr "ID utilisateur"
+
+msgid "MatchSetupMain.PanelCaption"
+msgstr "Général"
+
+msgid "MatchSetupMain.CommandLineParamsBox.Caption"
+msgstr "Paramètres de ligne de commande supplémentaire"
+
+msgid "MatchSetupMain.CommandLineParamsBox.Hint"
+msgstr "Indiquer les paramètres de ligne de commande supplémentaire (optionnel)"
+
+msgid "MatchSetupMain.DemoRecBox.Caption"
+msgstr "Nom de fichier"
+
+msgid "MatchSetupMain.DemoRecBox.Hint"
+msgstr "Saisir le nom de la démo que vous aimeriez enregistrer pour ce match"
+
+msgid "MatchSetupMain.DemoRecCheckbox.Caption"
+msgstr "Enregistrer démo"
+
+msgid "MatchSetupMain.DemoRecCheckbox.Hint"
+msgstr "Enregistrer une démo de ce match côté serveur"
+
+msgid "MatchSetupMain.GameTypeCombo.Caption"
+msgstr "Type partie"
+
+msgid "MatchSetupMain.GameTypeCombo.Hint"
+msgstr "Sélectionner le type de partie pour le match actuel"
+
+msgid "MatchSetupMain.TournamentCheckbox.Caption"
+msgstr "Mode tournoi"
+
+msgid "MatchSetupMain.TournamentCheckbox.Hint"
+msgstr "Tous les joueurs doivent être connectés pour que le match puisse débuter."
+
+msgid "MatchSetupMaps.PanelCaption"
+msgstr "Liste de maps"
+
+msgid "MatchSetupMaps.ActiveBackground.Caption"
+msgstr "Maps activées"
+
+msgid "MatchSetupMaps.AddAllButton.Caption"
+msgstr "Ajouter tout"
+
+msgid "MatchSetupMaps.AddAllButton.Hint"
+msgstr "Ajouter ttes maps à la liste"
+
+msgid "MatchSetupMaps.AddButton.Caption"
+msgstr "Ajout."
+
+msgid "MatchSetupMaps.AddButton.Hint"
+msgstr "Ajouter map(s) sélectionnée(s) à votre liste"
+
+msgid "MatchSetupMaps.InactiveBackground.Caption"
+msgstr "Maps désactivées"
+
+msgid "MatchSetupMaps.MoveDownButton.Caption"
+msgstr "Bas"
+
+msgid "MatchSetupMaps.MoveDownButton.Hint"
+msgstr "Descendre cette map dans la liste"
+
+msgid "MatchSetupMaps.MoveUpButton.Caption"
+msgstr "Haut"
+
+msgid "MatchSetupMaps.MoveUpButton.Hint"
+msgstr "Remonter cette map dans la liste"
+
+msgid "MatchSetupMaps.RemoveAllButton.Caption"
+msgstr "Retirer tout"
+
+msgid "MatchSetupMaps.RemoveAllButton.Hint"
+msgstr "Retirer ttes maps de la liste"
+
+msgid "MatchSetupMaps.RemoveButton.Caption"
+msgstr "Retirer"
+
+msgid "MatchSetupMaps.RemoveButton.Hint"
+msgstr "Retirer map(s) sélectionnée(s) de votre liste"
+
+msgid "MatchSetupMutator.PanelCaption"
+msgstr "Variantes"
+
+msgid "MatchSetupMutator.ActiveBackground.Caption"
+msgstr "Mutators activés"
+
+msgid "MatchSetupMutator.InactiveBackground.Caption"
+msgstr "Mutators désactivés"
+
+msgid "MatchSetupMutator.MutAddAllButton.Caption"
+msgstr "Ajouter tout"
+
+msgid "MatchSetupMutator.MutAddAllButton.Hint"
+msgstr "Ajouter ttes variantes à la liste"
+
+msgid "MatchSetupMutator.MutAddButton.Caption"
+msgstr "Ajout."
+
+msgid "MatchSetupMutator.MutAddButton.Hint"
+msgstr "Ajouter les variantes sélectionnées à la liste"
+
+msgid "MatchSetupMutator.MutRemoveAllButton.Caption"
+msgstr "Retirer tout"
+
+msgid "MatchSetupMutator.MutRemoveAllButton.Hint"
+msgstr "Retirer toutes les variantes de la liste"
+
+msgid "MatchSetupMutator.MutRemoveButton.Caption"
+msgstr "Retirer"
+
+msgid "MatchSetupMutator.MutRemoveButton.Hint"
+msgstr "Retirer variante(s) sélectionnée(s) de la liste"
+
+msgid "MatchSetupRules.PanelCaption"
+msgstr "Règles"
+
+msgid "PlayerInfoMultiColumnList.ColumnHeadings<0>"
+msgstr "-"
+
+msgid "PlayerInfoMultiColumnList.ColumnHeadings<1>"
+msgstr "-"
+
+msgid "VotingReplicationInfo.lmsgSavedAsDefaultSuccess"
+msgstr "Profil par défaut sauvegardé."
+
+msgid "VotingReplicationInfo.lmsgNotAllAccepted"
+msgstr "Vous avez accepté les paramètres actuels. Aux autres joueurs de les accepter."
+
+msgid "xVotingHandler.lmsgInvalidPassword"
+msgstr "Code saisi incorrect !"
+
+msgid "xVotingHandler.lmsgMatchSetupPermission"
+msgstr "Désolé, la config. de match ne vous est pas accessible !"
+
+msgid "xVotingHandler.lmsgKickVote"
+msgstr "%playername1% a émis un vote d'éjection contre %playername2%"
+
+msgid "xVotingHandler.lmsgAnonymousKickVote"
+msgstr "Vote d'éjection émis contre %playername%"
+
+msgid "xVotingHandler.lmsgKickVoteAdmin"
+msgstr "%playername% a tenté de lancer un vote d'éjection contre l'administrateur de serveur !"
+
+msgid "xVotingHandler.lmsgMapWon"
+msgstr "Victoire de %mapname% !"
+
+msgid "xVotingHandler.lmsgMidGameVote"
+msgstr "Vote de map en cours de partie lancé !"
+
+msgid "xVotingHandler.lmsgSpectatorsCantVote"
+msgstr "Désolé, les spectateurs ne votent pas."
+
+msgid "xVotingHandler.lmsgMapVotedFor"
+msgstr "%playername% a voté pour %mapname%"
+
+msgid "xVotingHandler.lmsgMapVotedForWithCount"
+msgstr "%playername% a émis %votecount% voix pour %mapname%"
+
+msgid "xVotingHandler.PropsDisplayText[0]"
+msgstr "Activer vote map"
+
+msgid "xVotingHandler.PropsDisplayText[1]"
+msgstr "Ouvert. auto GUI"
+
+msgid "xVotingHandler.PropsDisplayText[2]"
+msgstr "Délai tableau"
+
+msgid "xVotingHandler.PropsDisplayText[3]"
+msgstr "Mode score"
+
+msgid "xVotingHandler.PropsDisplayText[4]"
+msgstr "Mode accumulation"
+
+msgid "xVotingHandler.PropsDisplayText[5]"
+msgstr "Mode élimination"
+
+msgid "xVotingHandler.PropsDisplayText[6]"
+msgstr "Maps min."
+
+msgid "xVotingHandler.PropsDisplayText[7]"
+msgstr "Limite répétition"
+
+msgid "xVotingHandler.PropsDisplayText[8]"
+msgstr "Limite temps vote"
+
+msgid "xVotingHandler.PropsDisplayText[9]"
+msgstr "Pourcentage vote mi-partie"
+
+msgid "xVotingHandler.PropsDisplayText[10]"
+msgstr "Type partie actuel par déf."
+
+msgid "xVotingHandler.PropsDisplayText[11]"
+msgstr "Activer vote éjection"
+
+msgid "xVotingHandler.PropsDisplayText[12]"
+msgstr "Pourcentage vote éjection"
+
+msgid "xVotingHandler.PropsDisplayText[13]"
+msgstr "Vote éjection anonyme"
+
+msgid "xVotingHandler.PropsDisplayText[14]"
+msgstr "Autoriser config match"
+
+msgid "xVotingHandler.PropsDisplayText[15]"
+msgstr "Configuration de partie"
+
+msgid "xVotingHandler.PropsDisplayText[16]"
+msgstr "Configuration de liste de maps"
+
+msgid "xVotingHandler.PropDescription[0]"
+msgstr "Si activé, les joueurs votent pour les maps."
+
+msgid "xVotingHandler.PropDescription[1]"
+msgstr "Si activé, l'interface de vote pour les maps s'ouvre à la fin de chaque match."
+
+msgid "xVotingHandler.PropDescription[2]"
+msgstr "Ajuste le délai en secondes pour l'ouverture de l'interface de vote après la fin de chaque partie "
+
+msgid "xVotingHandler.PropDescription[3]"
+msgstr "Si activé, le poids du vote de chaque joueur dépend de son score."
+
+msgid "xVotingHandler.PropDescription[4]"
+msgstr "Si activé, chaque joueur augmente le poids de son vote à chaque partie jusqu'à ce qu'il gagne."
+
+msgid "xVotingHandler.PropDescription[5]"
+msgstr "Si activé, les maps disponibles sont désactivées lorsqu'elles sont jouées, jusqu'à ce qu'il reste X maps."
+
+msgid "xVotingHandler.PropDescription[6]"
+msgstr "Nombre de maps activées restant dans la liste (en mode Elimination) avant que celle-ci ne soit réinitialisée."
+
+msgid "xVotingHandler.PropDescription[7]"
+msgstr "Nombre de maps déjà jouées qui ne devraient pas être votables."
+
+msgid "xVotingHandler.PropDescription[8]"
+msgstr "Limite le temps alloué pour voter (en secondes)."
+
+msgid "xVotingHandler.PropDescription[9]"
+msgstr "Pourcentage de joueurs qui doivent voter pour déclencher un vote en cours de partie."
+
+msgid "xVotingHandler.PropDescription[10]"
+msgstr "Si activé et qu'il n'y a aucun joueur sur le serveur, le serveur reste sur le type de jeu actuel."
+
+msgid "xVotingHandler.PropDescription[11]"
+msgstr "Si activé, les joueurs peuvent éjecter d'autres joueurs."
+
+msgid "xVotingHandler.PropDescription[12]"
+msgstr "Le pourcentage de joueurs qui doivent voter contre un joueur pour qu'il soit éjecté du serveur."
+
+msgid "xVotingHandler.PropDescription[13]"
+msgstr "Si activé, les joueurs peuvent voter anonymement pour éjecter quelqu'un."
+
+msgid "xVotingHandler.PropDescription[14]"
+msgstr "Activer config. match sur le serveur - nom d'utilisateur et code admin requis pour utiliser cette fonction"
+
+msgid "xVotingHandler.PropDescription[15]"
+msgstr "Ouvrir l'écran de config. partie - vote map"
+
+msgid "xVotingHandler.PropDescription[16]"
+msgstr "Ouvrir l'écran de config. de liste de maps - vote map"
+
+msgid "xVotingHandler.lmsgAdminMapChange"
+msgstr "Admin a forcé un changement de map vers %mapname%"
+
+msgid "xVotingHandler.lmsgGameConfigColumnTitle[0]"
+msgstr "Type partie"
+
+msgid "xVotingHandler.lmsgGameConfigColumnTitle[1]"
+msgstr "Préfixes map"
+
+msgid "xVotingHandler.lmsgGameConfigColumnTitle[2]"
+msgstr "Abréviation"
+
+msgid "xVotingHandler.lmsgGameConfigColumnTitle[3]"
+msgstr "Nom"
+
+msgid "xVotingHandler.lmsgGameConfigColumnTitle[4]"
+msgstr "Variantes"
+
+msgid "xVotingHandler.lmsgGameConfigColumnTitle[5]"
+msgstr "Options"

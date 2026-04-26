@@ -1,0 +1,195 @@
+msgid ""
+msgstr ""
+"Language: en\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain\n"
+"Content-Transfer-Encoding: 8bit; charset=UTF-8\n"
+
+msgid "LevelInfo0.Title"
+msgstr "Double Dammage"
+
+msgid "LevelSummary.Title"
+msgstr "Double Dammage"
+
+msgid "LevelSummary.Description"
+msgstr "Some people would say you'd have to be insane to play atop a water dam in the middle of winter.  Around here, we call those people \"victims\"."
+
+msgid "PhysicsVolume1.LocationName"
+msgstr "Ice Field"
+
+msgid "ZoneInfo0.LocationName"
+msgstr "Blue Flag Room"
+
+msgid "ZoneInfo11.LocationName"
+msgstr "Blue Back Room"
+
+msgid "ZoneInfo20.LocationName"
+msgstr "Blue Back Room"
+
+msgid "ZoneInfo24.LocationName"
+msgstr "Red Flag Room"
+
+msgid "ZoneInfo29.LocationName"
+msgstr "Red Back Room"
+
+msgid "ZoneInfo30.LocationName"
+msgstr "Blue Entrance Hall"
+
+msgid "ZoneInfo37.LocationName"
+msgstr "Blue Foyer"
+
+msgid "ZoneInfo40.LocationName"
+msgstr "Blue Left Upper Hall"
+
+msgid "ZoneInfo41.LocationName"
+msgstr "Blue Left Upper Hall"
+
+msgid "ZoneInfo42.LocationName"
+msgstr "Blue Right Upper Hall"
+
+msgid "ZoneInfo43.LocationName"
+msgstr "Blue Right Upper Hall"
+
+msgid "ZoneInfo44.LocationName"
+msgstr "Red Sniper Lift"
+
+msgid "ZoneInfo45.LocationName"
+msgstr "Red Back Room"
+
+msgid "ZoneInfo46.LocationName"
+msgstr "Red Back Room"
+
+msgid "ZoneInfo47.LocationName"
+msgstr "Red Entrance Hall"
+
+msgid "ZoneInfo48.LocationName"
+msgstr "Red Foyer"
+
+msgid "ZoneInfo49.LocationName"
+msgstr "Red Left Upper Hall"
+
+msgid "ZoneInfo5.LocationName"
+msgstr "Blue Back Room"
+
+msgid "ZoneInfo50.LocationName"
+msgstr "Red Left Upper Hall"
+
+msgid "ZoneInfo51.LocationName"
+msgstr "Red Right Upper Hall"
+
+msgid "ZoneInfo52.LocationName"
+msgstr "Red Right Upper Hall"
+
+msgid "ZoneInfo53.LocationName"
+msgstr "Red Right Upper Hall"
+
+msgid "ZoneInfo54.LocationName"
+msgstr "Red Foyer"
+
+msgid "ZoneInfo56.LocationName"
+msgstr "Red Upper Foyer"
+
+msgid "ZoneInfo57.LocationName"
+msgstr "Red Upper Foyer"
+
+msgid "ZoneInfo58.LocationName"
+msgstr "Red Left Upper Hall"
+
+msgid "ZoneInfo59.LocationName"
+msgstr "Red Left Hallway"
+
+msgid "ZoneInfo6.LocationName"
+msgstr "Blue Sniper Lift"
+
+msgid "ZoneInfo60.LocationName"
+msgstr "Blue Right Upper Hall"
+
+msgid "ZoneInfo61.LocationName"
+msgstr "Red Foyer"
+
+msgid "ZoneInfo62.LocationName"
+msgstr "Red Foyer"
+
+msgid "ZoneInfo63.LocationName"
+msgstr "Red Left Hallway"
+
+msgid "ZoneInfo64.LocationName"
+msgstr "Red Left Hallway"
+
+msgid "ZoneInfo65.LocationName"
+msgstr "Red Left Hallway"
+
+msgid "ZoneInfo66.LocationName"
+msgstr "Blue Foyer"
+
+msgid "ZoneInfo67.LocationName"
+msgstr "Red Right Hallway"
+
+msgid "ZoneInfo68.LocationName"
+msgstr "Red Right Hallway"
+
+msgid "ZoneInfo69.LocationName"
+msgstr "Red Foyer"
+
+msgid "ZoneInfo7.LocationName"
+msgstr "Outside"
+
+msgid "ZoneInfo70.LocationName"
+msgstr "Blue Foyer"
+
+msgid "ZoneInfo71.LocationName"
+msgstr "Red Storage Room"
+
+msgid "ZoneInfo72.LocationName"
+msgstr "Red Storage Room"
+
+msgid "ZoneInfo73.LocationName"
+msgstr "Red Storage Room"
+
+msgid "ZoneInfo74.LocationName"
+msgstr "Red Right Hallway"
+
+msgid "ZoneInfo75.LocationName"
+msgstr "Blue Upper Foyer"
+
+msgid "ZoneInfo76.LocationName"
+msgstr "Blue Upper Foyer"
+
+msgid "ZoneInfo77.LocationName"
+msgstr "Blue Left Upper Hall"
+
+msgid "ZoneInfo78.LocationName"
+msgstr "Blue Left Hallway"
+
+msgid "ZoneInfo79.LocationName"
+msgstr "Blue Foyer"
+
+msgid "ZoneInfo80.LocationName"
+msgstr "Blue Foyer"
+
+msgid "ZoneInfo81.LocationName"
+msgstr "Blue Left Hallway"
+
+msgid "ZoneInfo82.LocationName"
+msgstr "Blue Left Hallway"
+
+msgid "ZoneInfo83.LocationName"
+msgstr "Blue Left Hallway"
+
+msgid "ZoneInfo84.LocationName"
+msgstr "Blue Right Hallway"
+
+msgid "ZoneInfo85.LocationName"
+msgstr "Blue Right Hallway"
+
+msgid "ZoneInfo87.LocationName"
+msgstr "Blue Storage Room"
+
+msgid "ZoneInfo88.LocationName"
+msgstr "Blue Storage Room"
+
+msgid "ZoneInfo89.LocationName"
+msgstr "Blue Storage Room"
+
+msgid "ZoneInfo90.LocationName"
+msgstr "Blue Right Hallway"

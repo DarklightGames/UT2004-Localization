@@ -1,0 +1,15 @@
+msgid ""
+msgstr ""
+"Language: ru\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain\n"
+"Content-Transfer-Encoding: 8bit; charset=UTF-8\n"
+
+msgid "LevelInfo0.Title"
+msgstr "Joust"
+
+msgid "LevelSummary.Title"
+msgstr "Joust"
+
+msgid "LevelSummary.Description"
+msgstr "Хаос и смерть ожидают тех, кто медлит. Не раздумывайте, не останавливайтесь и не моргайте. Добро пожаловать в футуристическую интерпретацию рыцарского турнира от лиги."

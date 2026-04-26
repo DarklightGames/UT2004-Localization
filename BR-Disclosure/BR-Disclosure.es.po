@@ -1,0 +1,165 @@
+msgid ""
+msgstr ""
+"Language: es\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain\n"
+"Content-Transfer-Encoding: 8bit; charset=UTF-8\n"
+
+msgid "LevelInfo0.Title"
+msgstr "Divulgación"
+
+msgid "LevelSummary.Title"
+msgstr "Divulgación"
+
+msgid "ZoneInfo0.LocationName"
+msgstr "Pasillo de Reaparición Rojo"
+
+msgid "ZoneInfo1.LocationName"
+msgstr "Pasillo de Reaparición Rojo"
+
+msgid "ZoneInfo2.LocationName"
+msgstr "Pasillo de Reaparición Rojo"
+
+msgid "ZoneInfo3.LocationName"
+msgstr "Detrás del Ventilador"
+
+msgid "ZoneInfo33.LocationName"
+msgstr "Pasillo de Reaparición Rojo"
+
+msgid "ZoneInfo34.LocationName"
+msgstr "Pasillo de Reaparición Rojo"
+
+msgid "ZoneInfo35.LocationName"
+msgstr "Pasillo de Reaparición Rojo"
+
+msgid "ZoneInfo36.LocationName"
+msgstr "Detrás del Ventilador"
+
+msgid "ZoneInfo37.LocationName"
+msgstr "Pasillo de Francotirador Rojo"
+
+msgid "ZoneInfo38.LocationName"
+msgstr "Pasillo de Francotirador Rojo"
+
+msgid "ZoneInfo39.LocationName"
+msgstr "Pasillo de Francotirador Rojo"
+
+msgid "ZoneInfo4.LocationName"
+msgstr "Pasillo de Reaparición Azul"
+
+msgid "ZoneInfo40.LocationName"
+msgstr "Nido de Francotiradores Rojo"
+
+msgid "ZoneInfo41.LocationName"
+msgstr "Sala de Bomba"
+
+msgid "ZoneInfo42.LocationName"
+msgstr "Sobre la Sala de Bomba"
+
+msgid "ZoneInfo43.LocationName"
+msgstr "Pasillo Trasero"
+
+msgid "ZoneInfo44.LocationName"
+msgstr "Pasillo Trasero Azul"
+
+msgid "ZoneInfo45.LocationName"
+msgstr "Pasillo Trasero Rojo"
+
+msgid "ZoneInfo46.LocationName"
+msgstr "Sala de Ametralladora Roja"
+
+msgid "ZoneInfo47.LocationName"
+msgstr "Pasillo a Portería Rojo"
+
+msgid "ZoneInfo48.LocationName"
+msgstr "Pasillo a Portería Rojo"
+
+msgid "ZoneInfo49.LocationName"
+msgstr "Sala de Portería Roja"
+
+msgid "ZoneInfo5.LocationName"
+msgstr "Pasillo de Reaparición Azul"
+
+msgid "ZoneInfo50.LocationName"
+msgstr "Pasillo a Portería Rojo"
+
+msgid "ZoneInfo51.LocationName"
+msgstr "Pasillo a Portería Rojo"
+
+msgid "ZoneInfo52.LocationName"
+msgstr "Pasillo a Portería Rojo"
+
+msgid "ZoneInfo53.LocationName"
+msgstr "Pasillo a Portería Azul"
+
+msgid "ZoneInfo54.LocationName"
+msgstr "Pasillo a Portería Azul"
+
+msgid "ZoneInfo55.LocationName"
+msgstr "Pasillo a Portería Azul"
+
+msgid "ZoneInfo56.LocationName"
+msgstr "Pasillo a Portería Azul"
+
+msgid "ZoneInfo57.LocationName"
+msgstr "Pasillo a Portería Azul"
+
+msgid "ZoneInfo58.LocationName"
+msgstr "Sala de Portería Azul"
+
+msgid "ZoneInfo59.LocationName"
+msgstr "Sala de Ametralladora Azul"
+
+msgid "ZoneInfo6.LocationName"
+msgstr "Pasillo de Reaparición Rojo"
+
+msgid "ZoneInfo60.LocationName"
+msgstr "Sala de Reaparición Azul"
+
+msgid "ZoneInfo61.LocationName"
+msgstr "Pasillo de Reaparición Azul"
+
+msgid "ZoneInfo62.LocationName"
+msgstr "Pasillo de Reaparición Azul"
+
+msgid "ZoneInfo63.LocationName"
+msgstr "Pasillo de Reaparición Azul"
+
+msgid "ZoneInfo64.LocationName"
+msgstr "Pasillo de Reaparición Azul"
+
+msgid "ZoneInfo65.LocationName"
+msgstr "Pasillo de Francotirador Azul"
+
+msgid "ZoneInfo66.LocationName"
+msgstr "Pasillo de Francotirador Azul"
+
+msgid "ZoneInfo67.LocationName"
+msgstr "Pasillo de Francotirador Azul"
+
+msgid "ZoneInfo68.LocationName"
+msgstr "Nido de Francotiradores Azul"
+
+msgid "ZoneInfo69.LocationName"
+msgstr "Pasillo de Reaparición Azul"
+
+msgid "ZoneInfo70.LocationName"
+msgstr "Pasillo de Lanzacohetes Azul"
+
+msgid "ZoneInfo71.LocationName"
+msgstr "Pasillo de Lanzacohetes Azul"
+
+msgid "ZoneInfo72.LocationName"
+msgstr "Pasillo de Lanzacohetes Azul"
+
+msgid "ZoneInfo73.LocationName"
+msgstr "Pasillo de Lanzacohetes Rojo"
+
+msgid "ZoneInfo74.LocationName"
+msgstr "Pasillo de Lanzacohetes Rojo"
+
+msgid "ZoneInfo75.LocationName"
+msgstr "Pasillo de Lanzacohetes Rojo"
+
+msgid "ZoneInfo76.LocationName"
+msgstr "Pasillo de Reaparición Rojo"

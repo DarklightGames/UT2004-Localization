@@ -1,0 +1,156 @@
+msgid ""
+msgstr ""
+"Language: en\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain\n"
+"Content-Transfer-Encoding: 8bit; charset=UTF-8\n"
+
+msgid "LevelInfo0.Title"
+msgstr "Urban"
+
+msgid "LevelSummary.Title"
+msgstr "Urban"
+
+msgid "LevelSummary.Description"
+msgstr "Once the pinnacle of modernized civilization, this dense urban center has since fallen victim to crime, corruption, and civil war. Now mostly vacant, it has become a haven for underground criminal activity and lawlessness. LMC organizers jumped at the opportunity to own this prime piece of real estate. Instead of leveling the area and constructing a new arena, they decided to let the combatants do the demolition work themselves."
+
+msgid "Volume0.LocationName"
+msgstr "Blue Base"
+
+msgid "Volume2.LocationName"
+msgstr "Center Node (5)"
+
+msgid "Volume3.LocationName"
+msgstr "Blue Prime Node (3)"
+
+msgid "Volume4.LocationName"
+msgstr "Blue Subway Node (2)"
+
+msgid "Volume5.LocationName"
+msgstr "Blue Leviathan Node (7)"
+
+msgid "Volume6.LocationName"
+msgstr "Red Base"
+
+msgid "Volume7.LocationName"
+msgstr "Red Prime Node (4)"
+
+msgid "Volume8.LocationName"
+msgstr "Red Subway Node (1)"
+
+msgid "Volume9.LocationName"
+msgstr "Red Leviathan Node (6)"
+
+msgid "ZoneInfo0.LocationName"
+msgstr "Sewers"
+
+msgid "ZoneInfo10.LocationName"
+msgstr "Caudle Ave. (West)"
+
+msgid "ZoneInfo11.LocationName"
+msgstr "Eastern Ruins"
+
+msgid "ZoneInfo12.LocationName"
+msgstr "Caudle Ave. (East)"
+
+msgid "ZoneInfo13.LocationName"
+msgstr "Caudle Ave. (East)"
+
+msgid "ZoneInfo14.LocationName"
+msgstr "Blezinski Blvd."
+
+msgid "ZoneInfo15.LocationName"
+msgstr "Blue Base Entrance"
+
+msgid "ZoneInfo16.LocationName"
+msgstr "Blue Base Entrance"
+
+msgid "ZoneInfo17.LocationName"
+msgstr "Blue Base Entrance"
+
+msgid "ZoneInfo18.LocationName"
+msgstr "Blue Base Entrance"
+
+msgid "ZoneInfo2.LocationName"
+msgstr "Blue Leviathan Courtyard"
+
+msgid "ZoneInfo20.LocationName"
+msgstr "Blezinski Blvd. (East)"
+
+msgid "ZoneInfo21.LocationName"
+msgstr "Western Ruins"
+
+msgid "ZoneInfo22.LocationName"
+msgstr "Blezinski Blvd. (West)"
+
+msgid "ZoneInfo23.LocationName"
+msgstr "Blezinski Blvd. (West)"
+
+msgid "ZoneInfo24.LocationName"
+msgstr "Red Leviathan Courtyard"
+
+msgid "ZoneInfo25.LocationName"
+msgstr "Red Subway Entrance"
+
+msgid "ZoneInfo26.LocationName"
+msgstr "Blue Subway"
+
+msgid "ZoneInfo27.LocationName"
+msgstr "Blue Subway"
+
+msgid "ZoneInfo28.LocationName"
+msgstr "Blue Forward Base"
+
+msgid "ZoneInfo29.LocationName"
+msgstr "Blue Power Core"
+
+msgid "ZoneInfo3.LocationName"
+msgstr "Raptor Launchpad"
+
+msgid "ZoneInfo30.LocationName"
+msgstr "Northwest Dropoff"
+
+msgid "ZoneInfo31.LocationName"
+msgstr "Southwest Dropoff"
+
+msgid "ZoneInfo32.LocationName"
+msgstr "Red Subway"
+
+msgid "ZoneInfo33.LocationName"
+msgstr "Red Subway"
+
+msgid "ZoneInfo34.LocationName"
+msgstr "Red Forward Base"
+
+msgid "ZoneInfo35.LocationName"
+msgstr "Red Power Core"
+
+msgid "ZoneInfo36.LocationName"
+msgstr "Southeast Dropoff"
+
+msgid "ZoneInfo37.LocationName"
+msgstr "Northeast Dropoff"
+
+msgid "ZoneInfo38.LocationName"
+msgstr "Sewers"
+
+msgid "ZoneInfo4.LocationName"
+msgstr "Caudle Ave."
+
+msgid "ZoneInfo40.LocationName"
+msgstr "Sewers"
+
+msgid "ZoneInfo5.LocationName"
+msgstr "Red Base Entrance"
+
+msgid "ZoneInfo6.LocationName"
+msgstr "Red Base Entrance"
+
+msgid "ZoneInfo7.LocationName"
+msgstr "Red Base Entrance"
+
+msgid "ZoneInfo8.LocationName"
+msgstr "Red Base Entrance"
+
+msgid "ZoneInfo9.LocationName"
+msgstr "Blue Subway Entrance"

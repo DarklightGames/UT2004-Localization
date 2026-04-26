@@ -1,0 +1,51 @@
+msgid ""
+msgstr ""
+"Language: en\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain\n"
+"Content-Transfer-Encoding: 8bit; charset=UTF-8\n"
+
+msgid "LevelInfo0.Title"
+msgstr "Albatross"
+
+msgid "LevelSummary.Title"
+msgstr "Albatross"
+
+msgid "LevelSummary.Description"
+msgstr "From the ancient days of the Tournament comes a classic 1-on-1 arena, renovated and redesigned to once again mediate in the fate of bloodshed. Do not be fooled by its ostensible simplicity.  Those who understand subtle design will always dominate in this arena."
+
+msgid "Volume1.LocationName"
+msgstr "Lower Stream"
+
+msgid "Volume2.LocationName"
+msgstr "Small Canyon"
+
+msgid "Volume3.LocationName"
+msgstr "Minigun Ruins"
+
+msgid "Volume4.LocationName"
+msgstr "Bridge Area"
+
+msgid "Volume5.LocationName"
+msgstr "Lower Courtyard"
+
+msgid "Volume6.LocationName"
+msgstr "Shock Rifle Lift"
+
+msgid "Volume7.LocationName"
+msgstr "Albatross Statue"
+
+msgid "ZoneInfo0.LocationName"
+msgstr "Outside"
+
+msgid "ZoneInfo1.LocationName"
+msgstr "Rocket Launcher Hall"
+
+msgid "ZoneInfo2.LocationName"
+msgstr "inside"
+
+msgid "ZoneInfo3.LocationName"
+msgstr "inside"
+
+msgid "ZoneInfo4.LocationName"
+msgstr "inside"

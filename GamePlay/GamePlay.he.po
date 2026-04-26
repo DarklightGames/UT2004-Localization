@@ -1,0 +1,528 @@
+msgid ""
+msgstr ""
+"Language: he\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain\n"
+"Content-Transfer-Encoding: 8bit; charset=UTF-8\n"
+
+msgid "ACTION_DamageActor.ActionString"
+msgstr "ןקחשב עגפ"
+
+msgid "ACTION_DestroyActor.ActionString"
+msgstr "ןקחש דמשה"
+
+msgid "ACTION_FinishRotation.ActionString"
+msgstr "בוביס םייס"
+
+msgid "ACTION_FireWeapon.ActionString"
+msgstr "קשנב הרי"
+
+msgid "ACTION_FireWeaponAt.ActionString"
+msgstr "קשנב הרי"
+
+msgid "ACTION_Freeze.ActionString"
+msgstr "אפקה"
+
+msgid "ACTION_HealActor.ActionString"
+msgstr "ןקחש אפר"
+
+msgid "ACTION_Jump.ActionString"
+msgstr "ץופק"
+
+msgid "ACTION_LocalizedMessage.ActionString"
+msgstr "תימוקמ העדוה"
+
+msgid "ACTION_PlayLIPSinc.ActionString"
+msgstr "LIPSync ןגנ"
+
+msgid "ACTION_SetPhysics.ActionString"
+msgstr "-ל הקיזיפ הנש"
+
+msgid "ACTION_ShootTarget.ActionString"
+msgstr "הרטמב הרי"
+
+msgid "ACTION_SpawnActor.ActionString"
+msgstr "ןקחש רוצ"
+
+msgid "ACTION_SubTitles.ActionString"
+msgstr "תויבותכ"
+
+msgid "ACTION_ThrowWeapon.ActionString"
+msgstr "קשנ קורז"
+
+msgid "ACTION_WaitForLIPSincAnimEnd.ActionString"
+msgstr "LIPSyncAnim םויסל ןתמה"
+
+msgid "ActionMessage_BR.Messages[0]"
+msgstr "Bombing Run"
+
+msgid "ActionMessage_BR.Messages[1]"
+msgstr "זכרמב אצמנ רודכה"
+
+msgid "ActionMessage_BR.Messages[2]"
+msgstr "ותוא םירהל ידכ רודכב עג"
+
+msgid "ActionMessage_BR.Messages[3]"
+msgstr "ףוקתל לוכי וניא רודכה אשונ"
+
+msgid "ActionMessage_BR.Messages[4]"
+msgstr "רודכה תא הרוי ישאר ירי"
+
+msgid "ActionMessage_BR.Messages[5]"
+msgstr "הצובקה ירבח לא ןווכמ ינשמ ירי"
+
+msgid "ActionMessage_BR.Messages[6]"
+msgstr "הצובקה ירבחל רודכה תא רוסמ"
+
+msgid "ActionMessage_BR.Messages[7]"
+msgstr "לוגע רעש שי הצובק לכל"
+
+msgid "ActionMessage_BR.Messages[8]"
+msgstr "תודוקנ 3 = רודכה תקירז"
+
+msgid "ActionMessage_BR.Messages[9]"
+msgstr "תודוקנ 7 = המינפ רודכה תאישנ"
+
+msgid "ActionMessage_BR.Messages[10]"
+msgstr "!החלצהב"
+
+msgid "ActionMessage_CTF.Messages[0]"
+msgstr "לגדה תדיכל"
+
+msgid "ActionMessage_CTF.Messages[1]"
+msgstr "לוחכו םודא :םיסיסב ינש"
+
+msgid "ActionMessage_CTF.Messages[2]"
+msgstr "ותוא תחקל ידכ ביואה לגדב עג"
+
+msgid "ActionMessage_CTF.Messages[3]"
+msgstr "ךלש סיסבל רוזח"
+
+msgid "ActionMessage_CTF.Messages[4]"
+msgstr "עיקבהל ידכ ךלש לגדב עג"
+
+msgid "ActionMessage_CTF.Messages[5]"
+msgstr "לגדה תא ליפהל ךל םורגי רוטקולסנרטב שומיש"
+
+msgid "ActionMessage_CTF.Messages[6]"
+msgstr "3 איה לדחמ תרירבכ תודיכלה תלבגמ"
+
+msgid "ActionMessage_CTF.Messages[7]"
+msgstr "!החלצהב"
+
+msgid "ActionMessage_DM.Messages[0]"
+msgstr "תוומ ברק"
+
+msgid "ActionMessage_DM.Messages[1]"
+msgstr "עיפוהל ידכ ירי לע ץחל"
+
+msgid "ActionMessage_DM.Messages[2]"
+msgstr "ירי יבצמ ינש שי קשנ לכל"
+
+msgid "ActionMessage_DM.Messages[3]"
+msgstr "יפולח יריו ליגר ירי"
+
+msgid "ActionMessage_DM.Messages[4]"
+msgstr "Assault Rifle"
+
+msgid "ActionMessage_DM.Messages[5]"
+msgstr "םינומירו םיעילק הרוי"
+
+msgid "ActionMessage_DM.Messages[6]"
+msgstr "Shield Gun"
+
+msgid "ActionMessage_DM.Messages[7]"
+msgstr "אפק תפקתמ"
+
+msgid "ActionMessage_DM.Messages[8]"
+msgstr "יתנגה ןגמ"
+
+msgid "ActionMessage_DM.Messages[9]"
+msgstr "םירחא קשנ ילכ אוצמל ידכ רוקח"
+
+msgid "ActionMessage_DM.Messages[10]"
+msgstr "Flak Cannon"
+
+msgid "ActionMessage_DM.Messages[11]"
+msgstr "Bio-Rifle"
+
+msgid "ActionMessage_DM.Messages[12]"
+msgstr "Minigun"
+
+msgid "ActionMessage_DM.Messages[13]"
+msgstr "העונת"
+
+msgid "ActionMessage_DM.Messages[14]"
+msgstr "לדחמ תרירבכ העונתה ישקמ = WASD"
+
+msgid "ActionMessage_DM.Messages[15]"
+msgstr "׳גדוד עצבל ידכ שקמ לע םיימעפ שקה"
+
+msgid "ActionMessage_DM.Messages[16]"
+msgstr "הציפק"
+
+msgid "ActionMessage_DM.Messages[17]"
+msgstr "הלופכ הציפק"
+
+msgid "ActionMessage_DM.Messages[18]"
+msgstr "חוכ ירופיש"
+
+msgid "ActionMessage_DM.Messages[19]"
+msgstr "תואירב ינוקובקב"
+
+msgid "ActionMessage_DM.Messages[20]"
+msgstr "תואירב תליבח"
+
+msgid "ActionMessage_DM.Messages[21]"
+msgstr "הלודגה תואירבה תיבח"
+
+msgid "ActionMessage_DM.Messages[22]"
+msgstr "ןוירש"
+
+msgid "ActionMessage_DM.Messages[23]"
+msgstr "Shield Pack"
+
+msgid "ActionMessage_DM.Messages[24]"
+msgstr "Super Shield Pack"
+
+msgid "ActionMessage_DM.Messages[25]"
+msgstr "ןילנרדא"
+
+msgid "ActionMessage_DM.Messages[26]"
+msgstr "םיאובמוק ליעפהל ידכ ןילנרדאב שמתשהל רשפא"
+
+msgid "ActionMessage_DM.Messages[27]"
+msgstr "קזנ רבגמ"
+
+msgid "ActionMessage_DM.Messages[28]"
+msgstr "!תוגירהה תלבגמל עיגהל ןושארה היה"
+
+msgid "ActionMessage_DM.Messages[29]"
+msgstr "ךדגנ תומשרנ תויודבאתה"
+
+msgid "ActionMessage_DM.Messages[30]"
+msgstr "!החלצהב"
+
+msgid "ActionMessage_DOM.Messages[0]"
+msgstr "הלופכ הטילש"
+
+msgid "ActionMessage_DOM.Messages[1]"
+msgstr ": A B-והטילש תודוקנ"
+
+msgid "ActionMessage_DOM.Messages[2]"
+msgstr "תוינש 10 ךשמב תודוקנב קזחה"
+
+msgid "ActionMessage_DOM.Messages[3]"
+msgstr "הילע טלתשהל ידכ הדוקנב עג"
+
+msgid "ActionMessage_DOM.Messages[4]"
+msgstr "!החלצהב"
+
+msgid "ActionMessage_SubTitle.Delays[0]"
+msgstr "4.000000"
+
+msgid "ActionMessage_SubTitle.Delays[1]"
+msgstr "4.000000"
+
+msgid "ActionMessage_SubTitle.Delays[2]"
+msgstr "8.000000"
+
+msgid "ActionMessage_SubTitle.Delays[3]"
+msgstr "8.000000"
+
+msgid "ActionMessage_SubTitle.Delays[4]"
+msgstr "8.000000"
+
+msgid "ActionMessage_SubTitle.Delays[5]"
+msgstr "8.000000"
+
+msgid "ActionMessage_SubTitle.Delays[6]"
+msgstr "8.000000"
+
+msgid "ActionMessage_SubTitle.Delays[7]"
+msgstr "8.000000"
+
+msgid "ActionMessage_SubTitle.Delays[8]"
+msgstr "8.000000"
+
+msgid "ActionMessage_SubTitle.Delays[9]"
+msgstr "8.000000"
+
+msgid "ActionMessage_SubTitle.Delays[10]"
+msgstr "8.000000"
+
+msgid "ActionMessage_SubTitle.Delays[11]"
+msgstr "8.000000"
+
+msgid "ActionMessage_SubTitle.Delays[12]"
+msgstr "8.000000"
+
+msgid "ActionMessage_SubTitle.Delays[13]"
+msgstr "8.000000"
+
+msgid "ActionMessage_SubTitle.Delays[14]"
+msgstr "8.000000"
+
+msgid "ActionMessage_SubTitle.Delays[15]"
+msgstr "8.000000"
+
+msgid "ActionMessage_SubTitle.Delays[16]"
+msgstr "8.000000"
+
+msgid "ActionMessage_SubTitle.Delays[17]"
+msgstr "8.000000"
+
+msgid "ActionMessage_SubTitle.Delays[18]"
+msgstr "8.000000"
+
+msgid "ActionMessage_SubTitle.Delays[19]"
+msgstr "8.000000"
+
+msgid "ActionMessage_SubTitle.Delays[20]"
+msgstr "8.000000"
+
+msgid "ActionMessage_SubTitle.Delays[21]"
+msgstr "8.000000"
+
+msgid "ActionMessage_SubTitle.Delays[22]"
+msgstr "0.000000"
+
+msgid "ActionMessage_SubTitle.Delays[23]"
+msgstr "0.000000"
+
+msgid "ActionMessage_SubTitle.Delays[24]"
+msgstr "0.000000"
+
+msgid "ActionMessage_SubTitle.Delays[25]"
+msgstr "0.000000"
+
+msgid "ActionMessage_SubTitle.Delays[26]"
+msgstr "0.000000"
+
+msgid "ActionMessage_SubTitle.Delays[27]"
+msgstr "0.000000"
+
+msgid "ActionMessage_SubTitle.Delays[28]"
+msgstr "0.000000"
+
+msgid "ActionMessage_SubTitle.Delays[29]"
+msgstr "0.000000"
+
+msgid "ActionMessage_SubTitle.Delays[30]"
+msgstr "0.000000"
+
+msgid "ActionMessage_SubTitle.Messages[0]"
+msgstr "?הארנ ינא ךיא"
+
+msgid "ActionMessage_SubTitle.Messages[1]"
+msgstr "...קתומ ,ינומכ בוט אל"
+
+msgid "ActionMessage_SubTitle.Messages[2]"
+msgstr "!יביטמיטלואה ריחמה תא םימלשמ םידיספמהו םילאל םיכפוה םיחצנמה ובש רינרוט .היסקלגב רתויב םמדמה טרופסה לש הרודהמ דועב ונחנא הנה ,םיצירעמ ןכבו"
+
+msgid "ActionMessage_SubTitle.Messages[3]"
+msgstr ".שיש רתויב תוינלטקה תוצובקה תחא םה וישכע לבא ,םיבירי ויה םעפ !םה הנה"
+
+msgid "ActionMessage_SubTitle.Messages[4]"
+msgstr ".ןומה ונממ שי הלאה השולשהמ דחא לכלו ,ןויסינל ףילחת ןיא .ןוכנ"
+
+msgid "ActionMessage_SubTitle.Messages[5]"
+msgstr ".שא תחת םג חור רוק לע רומשל עדויש רוחב הז !Malcolm לע ולכתסת"
+
+msgid "ActionMessage_SubTitle.Messages[6]"
+msgstr "!הכותב ויביואל ןכוסמ אוהש ומכ קוידב הריזל ץוחמ תורבגל ןכוסמ אוה .Brock הזו"
+
+msgid "ActionMessage_SubTitle.Messages[7]"
+msgstr ".היגרנא לש ןטק רורצ ...שממ איה .Lauren תא תוארל בהוא ינא"
+
+msgid "ActionMessage_SubTitle.Messages[8]"
+msgstr ".הלש היגרנאה ללגב Lauren תא תוארל בהוא התא ...חטב ,ןכ"
+
+msgid "ActionMessage_SubTitle.Messages[9]"
+msgstr "!!ילש אוה םעפה"
+
+msgid "ActionMessage_SubTitle.Messages[10]"
+msgstr "AAGGGHHHHRRRR"
+
+msgid "ActionMessage_SubTitle.Messages[11]"
+msgstr "!שיאה התא ,המידק ,קתומ ןכ !חתות התא !Gorge ,ךלמה התא"
+
+msgid "ActionMessage_SubTitle.Messages[12]"
+msgstr "MAAAALLLCOOOOOMMM!"
+
+msgid "ActionMessage_SubTitle.Messages[13]"
+msgstr "?הז תא תיאר ,יוא"
+
+msgid "ActionMessage_SubTitle.Messages[14]"
+msgstr ".ולש םיצירעמל דובכ םוש ןיא טושפ הזה Gorge-ל ,Jim ,ךל רמוא ינא"
+
+msgid "ActionMessage_SubTitle.Messages[15]"
+msgstr ".םהלש םדוקה ברקהמ Malcolm תובידאב ,ולש םינפה לעש השדחה תקלצה לע ינבצע ןיידע אוהש יל הארנ ,בוט"
+
+msgid "ActionMessage_SubTitle.Messages[16]"
+msgstr ".המקנ תצק שפחמ אוהש יל המדנ ,ןכ"
+
+msgid "ActionMessage_SubTitle.Messages[17]"
+msgstr ".הלילה בוט ברק תויהל רומא הז ,ןכ"
+
+msgid "ActionMessage_SubTitle.Messages[18]"
+msgstr ".ברעה לש הריזה תא רוחבל םיכוז םה ,תנהכמה הפולאה איה Malcolm לש הצובקהש רחאמ"
+
+msgid "ActionMessage_SubTitle.Messages[19]"
+msgstr ".Kalendra לש חרקה תודש ...תויהל ךלוה הזש הארנ"
+
+msgid "ActionMessage_SubTitle.Messages[20]"
+msgstr ".ןאכ בוט שממ Malcolm .תאזה הריזה תא בהוא ינא ,ןכ וווא"
+
+msgid "ActionMessage_SubTitle.Messages[21]"
+msgstr ".יתימא םימד ץחרמ תויהל רומא הלילה לש ברקה"
+
+msgid "Action_CHANGELEVEL.ActionString"
+msgstr "בלש ףלחה"
+
+msgid "Action_CHANGESCRIPT.ActionString"
+msgstr "טפירקס ףלחה"
+
+msgid "Action_CHANGETEAM.ActionString"
+msgstr "הצובק ףלחה"
+
+msgid "Action_CROUCH.ActionString"
+msgstr "ףפוכתה"
+
+msgid "Action_ConsoleCommand.ActionString"
+msgstr "ףוסמ תדוקפ"
+
+msgid "Action_DAMAGEINSTIGATOR.ActionString"
+msgstr "םזויב עגפ"
+
+msgid "Action_DESTROYPAWN.ActionString"
+msgstr "ןקחש דמשה"
+
+msgid "Action_DISPLAYMESSAGE.ActionString"
+msgstr "העדוה גצה"
+
+msgid "Action_DrawHUDMaterial.ActionString"
+msgstr "HUD תרוטסקט רייצ"
+
+msgid "Action_ENDSECTION.ActionString"
+msgstr "עטקמ םייס"
+
+msgid "Action_FADEVIEW.ActionString"
+msgstr "הגוצת םעמע"
+
+msgid "Action_GOTOACTION.ActionString"
+msgstr "הלועפל רובע"
+
+msgid "Action_IFCONDITION.ActionString"
+msgstr "יאנת םא"
+
+msgid "Action_KILLINSTIGATOR.ActionString"
+msgstr "םזויב עגפ"
+
+msgid "Action_LEAVESEQUENCE.ActionString"
+msgstr "ףצר בוזע"
+
+msgid "Action_MOVETOPLAYER.ActionString"
+msgstr "ןקחשה לא םדקתה"
+
+msgid "Action_MOVETOPOINT.ActionString"
+msgstr "הדוקנ לא םדקתה"
+
+msgid "Action_PLAYAMBIENTSOUND.ActionString"
+msgstr "הריווא לילצ ןגנ"
+
+msgid "Action_PLAYANIM.ActionString"
+msgstr "היצמינא ןגנ"
+
+msgid "Action_PLAYANNOUNCEMENT.ActionString"
+msgstr "הזרכה ןגנ"
+
+msgid "Action_PLAYLOCALSOUND.ActionString"
+msgstr "לילצ ןגנ"
+
+msgid "Action_PLAYMUSIC.ActionString"
+msgstr "הקיזומ ןגנ"
+
+msgid "Action_PLAYSOUND.ActionString"
+msgstr "לילצ ןגנ"
+
+msgid "Action_RUN.ActionString"
+msgstr "ץר"
+
+msgid "Action_SETALERTNESS.ActionString"
+msgstr "תונרע עבק"
+
+msgid "Action_SETVIEWTARGET.ActionString"
+msgstr "הגוצת דעי עבק"
+
+msgid "Action_STOPANIMATION.ActionString"
+msgstr "היצמינא רוצע"
+
+msgid "Action_TRIGGEREVENT.ActionString"
+msgstr "עוריא לעפה"
+
+msgid "Action_TURNTOWARDPLAYER.ActionString"
+msgstr "ןקחשה רבעל הנפ"
+
+msgid "Action_WAITFORANIMEND.ActionString"
+msgstr "היצמינא םויסל ןתמה"
+
+msgid "Action_WAITFOREVENT.ActionString"
+msgstr "ינוציח עוריאל ןתמה"
+
+msgid "Action_WAITFORPLAYER.ActionString"
+msgstr "ןקחשל ןתמה"
+
+msgid "Action_WAITFORTIMER.ActionString"
+msgstr "רמייטל ןתמה"
+
+msgid "Action_WALK.ActionString"
+msgstr "ךל"
+
+msgid "Burned.DeathString"
+msgstr ".הלצנ %o"
+
+msgid "Corroded.DeathString"
+msgstr ".%k ידיב סמוה %o"
+
+msgid "Corroded.FemaleSuicide"
+msgstr ".שפרב הססומתה %o"
+
+msgid "Corroded.MaleSuicide"
+msgstr ".שפרב ססומתה %o"
+
+msgid "Counter.CountMessage"
+msgstr "...%i דוע קר ורתונ"
+
+msgid "Counter.CompleteMessage"
+msgstr "!םלשוה"
+
+msgid "Depressurized.DeathString"
+msgstr ".%k ידיב ץחל דביא %o"
+
+msgid "Depressurized.FemaleSuicide"
+msgstr ".ץחל הדביא %o"
+
+msgid "Depressurized.MaleSuicide"
+msgstr ".ץחל דביא %o"
+
+msgid "Drowned.DeathString"
+msgstr ".םושנל תולעל חכש %o"
+
+msgid "Drowned.FemaleSuicide"
+msgstr ".םושנל תולעל החכש %o"
+
+msgid "Drowned.MaleSuicide"
+msgstr ".םושנל תולעל חכש %o"
+
+msgid "MessageTextureClient.HisMessage"
+msgstr "ולש"
+
+msgid "MessageTextureClient.HerMessage"
+msgstr "הלש"
+
+msgid "ScriptedAction.ActionString"
+msgstr "תרדגומ אל הלועפ"
+
+msgid "WaterVolume.LocationName"
+msgstr "םימל תחתמ"

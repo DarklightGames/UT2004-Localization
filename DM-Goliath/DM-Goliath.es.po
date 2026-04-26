@@ -1,0 +1,48 @@
+msgid ""
+msgstr ""
+"Language: es\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain\n"
+"Content-Transfer-Encoding: 8bit; charset=UTF-8\n"
+
+msgid "LevelInfo0.Title"
+msgstr "Goliat"
+
+msgid "LevelSummary.Title"
+msgstr "Goliat"
+
+msgid "LevelSummary.Description"
+msgstr "En las alturas de Calaban VII, las estaciones orbitales de clase Goliath proporcionan energía y protección a las prósperas colonias de la superficie. Al ser virtualmente inmunes a los disparos de las armas convencionales, estas plataformas se han convertido en populares escenarios de los torneos. Las ocasionales fugas de radiación hacen que estos estadios no solo sean entretenidos, sino también autolimpiables."
+
+msgid "Volume0.LocationName"
+msgstr "Plataforma Secreta del Techo"
+
+msgid "Volume1.LocationName"
+msgstr "Punto de Salto Cuádruple de Baja Gravedad"
+
+msgid "ZoneInfo0.LocationName"
+msgstr "Sala de Rifle de Choque"
+
+msgid "ZoneInfo1.LocationName"
+msgstr "Cámara de Reaparición de Doble Daño"
+
+msgid "ZoneInfo2.LocationName"
+msgstr "Sala de Ametralladora"
+
+msgid "ZoneInfo3.LocationName"
+msgstr "Cámara de Reparición de Frasco de Salud"
+
+msgid "ZoneInfo4.LocationName"
+msgstr "Sala Grande Arma Eléctrica"
+
+msgid "ZoneInfo5.LocationName"
+msgstr "Sala de Reaparición de Superescudo"
+
+msgid "ZoneInfo6.LocationName"
+msgstr "Sala Grande Arma Eléctrica"
+
+msgid "ZoneInfo7.LocationName"
+msgstr "Cámaras Inferiores Intermedias"
+
+msgid "ZoneInfo8.LocationName"
+msgstr "Cámaras Superiores Intermedias"

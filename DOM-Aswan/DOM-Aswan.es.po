@@ -1,0 +1,42 @@
+msgid ""
+msgstr ""
+"Language: es\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain\n"
+"Content-Transfer-Encoding: 8bit; charset=UTF-8\n"
+
+msgid "LevelInfo0.Title"
+msgstr "Aswan"
+
+msgid "LevelSummary.Title"
+msgstr "Aswan"
+
+msgid "LevelSummary.Description"
+msgstr "En el corazón del Océano de Dunas, un pequeño oasis de civilización dá la bienvenida a los cansados viajeros. Todos los que cruzan las puertas del templo de Aswan son bienvenidos, aunque nadie puede marcharse sin pasar por las pruebas. Los Anubans han usado las pruebas para evaluar a sus potenciales competidores durante cientos de años. El éxito supone fama y gloria, mientras que el fracaso te convierte en pasto para los carroñeros. ¿De verdad tienes tanta sed?"
+
+msgid "ZoneInfo0.LocationName"
+msgstr "Medio"
+
+msgid "ZoneInfo1.LocationName"
+msgstr "Sala Trasera B"
+
+msgid "ZoneInfo2.LocationName"
+msgstr "Sala Trasera A"
+
+msgid "ZoneInfo3.LocationName"
+msgstr "Cañón Antiaéreo A"
+
+msgid "ZoneInfo4.LocationName"
+msgstr "Lanzacohetes A"
+
+msgid "ZoneInfo5.LocationName"
+msgstr "Cañón Antiaéreo B"
+
+msgid "ZoneInfo6.LocationName"
+msgstr "Lanzacohetes B"
+
+msgid "ZoneInfo7.LocationName"
+msgstr "Sala de Reaparición Azul"
+
+msgid "ZoneInfo8.LocationName"
+msgstr "Sala de Reaparición Roja"

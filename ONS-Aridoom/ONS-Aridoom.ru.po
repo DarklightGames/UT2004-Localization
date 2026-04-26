@@ -1,0 +1,30 @@
+msgid ""
+msgstr ""
+"Language: ru\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain\n"
+"Content-Transfer-Encoding: 8bit; charset=UTF-8\n"
+
+msgid "LevelInfo0.Title"
+msgstr "Aridoom"
+
+msgid "LevelSummary.Title"
+msgstr "Aridoom"
+
+msgid "LevelSummary.Description"
+msgstr "Здесь дорога обрывается. Лишь скалистые пики древних гор укроют вас от непогоды... и от танковых снарядов, что прилетают с той же стороны."
+
+msgid "ZoneInfo0.LocationName"
+msgstr "Основной гараж Красных"
+
+msgid "ZoneInfo1.LocationName"
+msgstr "Снаружи"
+
+msgid "ZoneInfo2.LocationName"
+msgstr "Основной гараж Красных"
+
+msgid "ZoneInfo3.LocationName"
+msgstr "Основной гараж Синих"
+
+msgid "ZoneInfo4.LocationName"
+msgstr "Основной гараж Синих"

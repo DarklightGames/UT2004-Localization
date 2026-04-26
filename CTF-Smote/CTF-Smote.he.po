@@ -1,0 +1,177 @@
+msgid ""
+msgstr ""
+"Language: he\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain\n"
+"Content-Transfer-Encoding: 8bit; charset=UTF-8\n"
+
+msgid "LavaVolume10.LocationName"
+msgstr "!הבלה ךותב"
+
+msgid "LavaVolume12.LocationName"
+msgstr "!הבלה ךותב"
+
+msgid "LavaVolume13.LocationName"
+msgstr "!הבלה ךותב"
+
+msgid "LavaVolume15.LocationName"
+msgstr "!הבלה ךותב"
+
+msgid "LavaVolume16.LocationName"
+msgstr "!הבלה ךותב"
+
+msgid "LavaVolume2.LocationName"
+msgstr "!הבלה ךותב"
+
+msgid "LavaVolume23.LocationName"
+msgstr "!הבלה ךותב"
+
+msgid "LavaVolume24.LocationName"
+msgstr "!הבלה ךותב"
+
+msgid "LavaVolume25.LocationName"
+msgstr "!הבלה ךותב"
+
+msgid "LavaVolume26.LocationName"
+msgstr "!הבלה ךותב"
+
+msgid "LavaVolume5.LocationName"
+msgstr "!הבלה ךותב"
+
+msgid "LavaVolume7.LocationName"
+msgstr "!הבלה ךותב"
+
+msgid "LavaVolume9.LocationName"
+msgstr "!הבלה ךותב"
+
+msgid "LevelInfo0.Title"
+msgstr "Smote"
+
+msgid "LevelSummary.Title"
+msgstr "Smote"
+
+msgid "LevelSummary.Description"
+msgstr ".תינחלס תוחפ וליפאו — ברקה הדשב שגופ התאש םיביואה ומכ שממ תינלטקו תנכוסמ ןוחצינה לא ךרדה .הלעמלמ רפאו שא ךילע םיריטממ םיימשהו ,ךילגר תחת תדעור המדאה"
+
+msgid "Volume10.LocationName"
+msgstr "םודאה סיסבה לש םיישארה םיליבשה"
+
+msgid "Volume11.LocationName"
+msgstr "םודאה סיסבה לש םינוילעה םיליבשה"
+
+msgid "Volume12.LocationName"
+msgstr "םודאה סיסבה לש םיישארה םיליבשה"
+
+msgid "Volume13.LocationName"
+msgstr "לוחכה סיסבה לש םינוילעה םיליבשה"
+
+msgid "Volume14.LocationName"
+msgstr "לוחכה סיסבה לש םיישארה םיליבשה"
+
+msgid "Volume16.LocationName"
+msgstr "לוחכה סיסבה לש םירוציבה"
+
+msgid "Volume17.LocationName"
+msgstr "לוחכה סיסבה לש םיישארה םיליבשה"
+
+msgid "Volume20.LocationName"
+msgstr "שעגה רה דצ"
+
+msgid "Volume21.LocationName"
+msgstr "לוחכה סיסבה לש םינותחתה םיליבשה"
+
+msgid "Volume22.LocationName"
+msgstr "לוחכה סיסבה לש םינותחתה םיליבשה"
+
+msgid "Volume23.LocationName"
+msgstr "שעגה רה תורעמ"
+
+msgid "Volume5.LocationName"
+msgstr "םודאה סיסבה לש םינותחתה םיליבשה"
+
+msgid "Volume6.LocationName"
+msgstr "םודאה סיסבה לש םינותחתה םיליבשה"
+
+msgid "Volume7.LocationName"
+msgstr "םודאה סיסבה לש םינותחתה םיליבשה"
+
+msgid "Volume8.LocationName"
+msgstr "לוחכה סיסבה לש םינותחתה םיליבשה"
+
+msgid "Volume9.LocationName"
+msgstr "םודאה סיסבה לש םירוציבה"
+
+msgid "ZoneInfo0.LocationName"
+msgstr "םודאה סיסבה לש ףתרמה תסינכ"
+
+msgid "ZoneInfo1.LocationName"
+msgstr "!תולובגל ץוחמ"
+
+msgid "ZoneInfo11.LocationName"
+msgstr "לוחכה סיסבה לש תישארה הסינכה"
+
+msgid "ZoneInfo12.LocationName"
+msgstr "לוחכה סיסבה לש ףתרמה תסינכ"
+
+msgid "ZoneInfo13.LocationName"
+msgstr "לוחכה לגדה רדח"
+
+msgid "ZoneInfo14.LocationName"
+msgstr "שעגה רה תורעמ"
+
+msgid "ZoneInfo15.LocationName"
+msgstr "שעגה רה תורעמ"
+
+msgid "ZoneInfo16.LocationName"
+msgstr "לוחכה סיסבה לש תישארה הסינכה"
+
+msgid "ZoneInfo17.LocationName"
+msgstr "לוחכה סיסבה לש ףתרמל השיגה"
+
+msgid "ZoneInfo18.LocationName"
+msgstr "םודאה סיסבה לש תישארה הסינכה"
+
+msgid "ZoneInfo19.LocationName"
+msgstr "םודאה סיסבה לש ףתרמל השיגה"
+
+msgid "ZoneInfo2.LocationName"
+msgstr "םודאה סיסבה לש ףתרמה"
+
+msgid "ZoneInfo20.LocationName"
+msgstr "םודאה לגדה רדח"
+
+msgid "ZoneInfo21.LocationName"
+msgstr "לוחכה סיסבה לדגמ"
+
+msgid "ZoneInfo22.LocationName"
+msgstr "םודאה סיסבה לדגמ"
+
+msgid "ZoneInfo23.LocationName"
+msgstr "לוחכה סיסבה לש ףתרמה"
+
+msgid "ZoneInfo24.LocationName"
+msgstr "לוחכה סיסבה לש ףתרמה תסינכ"
+
+msgid "ZoneInfo25.LocationName"
+msgstr "לוחכה סיסבה לש ףתרמה"
+
+msgid "ZoneInfo26.LocationName"
+msgstr "לוחכה סיסבה לש ףתרמה"
+
+msgid "ZoneInfo3.LocationName"
+msgstr "םודאה סיסבה לש ףתרמה"
+
+msgid "ZoneInfo4.LocationName"
+msgstr "םודאה סיסבה לש ףתרמה"
+
+msgid "ZoneInfo5.LocationName"
+msgstr "םודאה סיסבה לש ףתרמה תסינכ"
+
+msgid "ZoneInfo6.LocationName"
+msgstr "םודאה סיסבה לש תישארה הסינכה"
+
+msgid "ZoneInfo8.LocationName"
+msgstr "םודאה סיסבה לדגמ תסינכ"
+
+msgid "ZoneInfo9.LocationName"
+msgstr "לוחכה סיסבה לדגמ תסינכ"

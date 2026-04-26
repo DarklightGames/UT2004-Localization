@@ -1,0 +1,177 @@
+msgid ""
+msgstr ""
+"Language: ru\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain\n"
+"Content-Transfer-Encoding: 8bit; charset=UTF-8\n"
+
+msgid "Errors.Critical"
+msgstr "Критическая ошибка"
+
+msgid "Errors.FailedConfigLoad"
+msgstr "%s (не удалось загрузить)"
+
+msgid "General.BrowseButton"
+msgstr "..."
+
+msgid "General.UseButton"
+msgstr "Использовать"
+
+msgid "General.ClearButton"
+msgstr "Очистить"
+
+msgid "General.ColorButton"
+msgstr "Цвет"
+
+msgid "General.PickButton"
+msgstr "Выбрать"
+
+msgid "General.FindButton"
+msgstr "Найти"
+
+msgid "General.OkButton"
+msgstr "ОК"
+
+msgid "General.AddButton"
+msgstr "Добавить"
+
+msgid "General.EmptyButton"
+msgstr "Пусто"
+
+msgid "General.InsertButton"
+msgstr "Вставить"
+
+msgid "General.DeleteButton"
+msgstr "Удалить"
+
+msgid "General.DefaultsButton"
+msgstr "Восстановить по умолчанию"
+
+msgid "General.BackButton"
+msgstr "< &Назад"
+
+msgid "General.NextButton"
+msgstr "&Далее >"
+
+msgid "General.FinishButton"
+msgstr "&Завершить"
+
+msgid "General.CancelButton"
+msgstr "Отмена"
+
+msgid "General.InstallButton"
+msgstr "&Установить"
+
+msgid "General.YesButton"
+msgstr "&Да"
+
+msgid "General.NoButton"
+msgstr "&Нет"
+
+msgid "General.AgreeButton"
+msgstr "&Соглашаюсь"
+
+msgid "General.LanguagePrompt"
+msgstr "Язык:"
+
+msgid "General.LanguageWindow"
+msgstr "Выбор языка"
+
+msgid "General.LogWindow"
+msgstr "Окно логов %s"
+
+msgid "General.PropNone"
+msgstr "Ничего не выбрано"
+
+msgid "General.PropSingle"
+msgstr "Свойства %s"
+
+msgid "General.PropMulti"
+msgstr "Свойства %s (%i выбрано)"
+
+msgid "General.InsertCdText"
+msgstr "Пожалуйста, вставьте компакт-диск Unreal Tournament 2004 в дисковод и нажмите ОК для продолжения или Отмена для выхода."
+
+msgid "General.InsertCdTitle"
+msgstr "Для запуска игры необходимо наличие диска в приводе"
+
+msgid "General.AdvancedOptionsTitle"
+msgstr "Расширенные опции"
+
+msgid "General.Low"
+msgstr "Низко"
+
+msgid "General.High"
+msgstr "Высоко"
+
+msgid "General.New"
+msgstr "Создать"
+
+msgid "FirstRun.Caption"
+msgstr "Начальная конфигурация"
+
+msgid "FirstRun.LowMemory"
+msgstr "Система обнаружила, что у вас доступно %i мегабайт памяти. Для улучшения производительности были включены параметры 'Низкая детализация текстур' и 'Низкое качество звука'. Вы можете изменить эти параметры в меню 'Настройки производительности'."
+
+msgid "FirstRun.NonMMX"
+msgstr "Обнаружена архитектура процессора без поддержки MMX. Частота обработки звука снижена для уменьшения нагрузки на CPU. Изменить параметры можно в разделе 'Дополнительные параметры / Аудио'."
+
+msgid "FirstRun.Starting"
+msgstr "Unreal Tournament 2004 запускается с новыми настройками. Если вы столкнётесь с какими-либо проблемами, пожалуйста, ознакомьтесь с разделом 'Устранение неполадок' в примечаниях к выпуску (Release Notes) в меню 'Пуск'."
+
+msgid "IDDIALOG_Directory.IDC_Directory"
+msgstr "Папка установки"
+
+msgid "IDDIALOG_Directory.IDC_ChoosePrompt"
+msgstr "Выберите путь установки."
+
+msgid "IDDIALOG_Directory.IDC_PathTitle"
+msgstr "&Путь:"
+
+msgid "IDDIALOG_Directory.IDC_DirectoryTitle"
+msgstr "&Директории:"
+
+msgid "IDDIALOG_Directory.IDC_DrivesTitle"
+msgstr "&Диски:"
+
+msgid "IDDIALOG_Directory.IDC_NetworkButton"
+msgstr "&Сеть"
+
+msgid "IDDIALOG_Password.IDC_Password"
+msgstr "&Пароль:"
+
+msgid "IDDIALOG_Password.IDC_Prompt"
+msgstr "Введите ваши имя и пароль."
+
+msgid "IDDIALOG_Password.IDC_Name"
+msgstr "&Имя:"
+
+msgid "IDMENU_NotifyIcon.ID_NotifyIcon"
+msgstr "Меню"
+
+msgid "IDMENU_NotifyIcon.ID_NotifyShowLog"
+msgstr "Консоль &UnrealServer"
+
+msgid "IDMENU_NotifyIcon.ID_NotifyAdvancedOptions"
+msgstr "&Расширенные опции"
+
+msgid "IDMENU_NotifyIcon.ID_NotifyExit"
+msgstr "&Выйти из UnrealServer)"
+
+msgid "IDMENU_Log.ID_LogFile"
+msgstr "&Файл"
+
+msgid "IDMENU_Log.ID_LogAdvancedOptions"
+msgstr "&Расширенные опции"
+
+msgid "IDMENU_Log.ID_LogFileExit"
+msgstr "&Выйти"
+
+msgid "IDDIALOG_CrashBox.IDC_Copy"
+msgstr "Скопировать"
+
+msgid "IDDIALOG_CrashBox.IDC_BugReport"
+msgstr "Отправить отчёт об ошибке"
+
+msgid "IDDIALOG_CrashBox.BugReportURL"
+msgstr "http://mail1.epicgames.com/utbugreport.php3"

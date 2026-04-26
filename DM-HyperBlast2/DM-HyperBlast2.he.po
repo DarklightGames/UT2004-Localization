@@ -1,0 +1,57 @@
+msgid ""
+msgstr ""
+"Language: he\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain\n"
+"Content-Transfer-Encoding: 8bit; charset=UTF-8\n"
+
+msgid "LevelInfo0.Title"
+msgstr "HyperBlast2"
+
+msgid "LevelSummary.Title"
+msgstr "HyperBlast2"
+
+msgid "LevelSummary.Description"
+msgstr ".ללחב ףחרמ ךמצע תא אצמת התאו תחא תועט — תינוציק תוריהזב גהנ ,תאז םע .םיכשוממ ןמז יקרפ ךשמב Xan לש 'HyperBlast' הריזה תניפסל ץוחמ םחליהל םילגוסמ םידדומתמה ,Magnetic Anti-Vacuum Resonance תייגולונכט תוכזב"
+
+msgid "ZoneInfo0.LocationName"
+msgstr "ןותחתה רדחה"
+
+msgid "ZoneInfo1.LocationName"
+msgstr "ילאמשה דצב הפמרה"
+
+msgid "ZoneInfo10.LocationName"
+msgstr "ןוילעה םוירטאה"
+
+msgid "ZoneInfo11.LocationName"
+msgstr "ילאמשה דצב םינפה"
+
+msgid "ZoneInfo12.LocationName"
+msgstr "ץוחה"
+
+msgid "ZoneInfo13.LocationName"
+msgstr "ינמיה חריה ןורדסמ"
+
+msgid "ZoneInfo14.LocationName"
+msgstr "ירוחאה רדחה"
+
+msgid "ZoneInfo2.LocationName"
+msgstr "ינמיה דצב הפמרה"
+
+msgid "ZoneInfo4.LocationName"
+msgstr "ןוילעה רדחה"
+
+msgid "ZoneInfo5.LocationName"
+msgstr "ןותחתה םוירטאה"
+
+msgid "ZoneInfo6.LocationName"
+msgstr "ינמיה דצב םינפה"
+
+msgid "ZoneInfo7.LocationName"
+msgstr "ילאמשה חריה ןורדסמ"
+
+msgid "ZoneInfo8.LocationName"
+msgstr "ינמיה ףגאה"
+
+msgid "ZoneInfo9.LocationName"
+msgstr "ילאמשה ףגאה"

@@ -1,0 +1,177 @@
+msgid ""
+msgstr ""
+"Language: ru\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain\n"
+"Content-Transfer-Encoding: 8bit; charset=UTF-8\n"
+
+msgid "ASOBJ_EnergyCore_Delivery0.DestructionMessage"
+msgstr "Транспорт восстановлен!"
+
+msgid "ASOBJ_EnergyCore_Delivery0.ObjectiveDescription"
+msgstr "Доставка энергоядра для ремонта транспорта."
+
+msgid "ASOBJ_EnergyCore_Delivery0.Objective_Info_Attacker"
+msgstr "Доставьте ядро к транспорту"
+
+msgid "ASOBJ_EnergyCore_Delivery0.Objective_Info_Defender"
+msgstr "Не дайте атакующим доставить ядро к транспорту"
+
+msgid "ASOBJ_EnergyCore_Spawn0.ObjectiveDescription"
+msgstr "Подберите энергетическое ядро и доставьте его к своему транспорту, чтобы починить его."
+
+msgid "ASOBJ_EnergyCore_Spawn0.Objective_Info_Attacker"
+msgstr "Найдите энергетическое ядро"
+
+msgid "ASOBJ_EnergyCore_Spawn0.Objective_Info_Defender"
+msgstr "Защищайте энергетическое ядро"
+
+msgid "HoldObjective0.DestructionMessage"
+msgstr "Ворота КПП открыты!"
+
+msgid "HoldObjective0.ObjectiveDescription"
+msgstr "Удерживайте позицию у переключателя для открытия ворот."
+
+msgid "HoldObjective0.Objective_Info_Attacker"
+msgstr "Откройте ворота"
+
+msgid "HoldObjective0.Objective_Info_Defender"
+msgstr "Защищайте переключатель"
+
+msgid "HoldObjective1.DestructionMessage"
+msgstr "Разводной мост опущен!"
+
+msgid "HoldObjective1.ObjectiveDescription"
+msgstr "Удерживайте позицию у переключателя, чтобы опустить мост."
+
+msgid "HoldObjective1.Objective_Info_Attacker"
+msgstr "Опустите мост"
+
+msgid "HoldObjective1.Objective_Info_Defender"
+msgstr "Защищайте переключатель"
+
+msgid "LevelInfo0.Title"
+msgstr "Junkyard Escape"
+
+msgid "LevelSummary.Title"
+msgstr "Junkyard Escape"
+
+msgid "LevelSummary.Description"
+msgstr "Данный сценарий основан на скандально известном эпизоде популярного головизионного шоу. В оригинальной передаче две команды механиков соревновались в починке техники для побега со Свалки. Неожиданный поворот произошёл, когда проигрывающая команда применила самодельное оружие и уничтожила соперников до того, как те успели покинуть зону. В отсутствие правил, запрещающих насилие в рамках соревнования, их объявили победителями, что положило начало новой турнирной классике."
+
+msgid "ProximityObjective0.DestructionMessage"
+msgstr "Атакующие сбежали со Свалки!"
+
+msgid "ProximityObjective0.ObjectiveDescription"
+msgstr "Сбежать со свалки."
+
+msgid "ProximityObjective0.Objective_Info_Attacker"
+msgstr "Направляйтесь к главным воротам"
+
+msgid "ProximityObjective0.Objective_Info_Defender"
+msgstr "Защищайте главные ворота"
+
+msgid "ProximityObjective2.DestructionMessage"
+msgstr "Мост пересечён!"
+
+msgid "ProximityObjective2.ObjectiveDescription"
+msgstr "Пересеките мост для продвижения."
+
+msgid "ProximityObjective2.Objective_Info_Attacker"
+msgstr "Пересеките мост"
+
+msgid "ProximityObjective2.Objective_Info_Defender"
+msgstr "Обороняйте мост"
+
+msgid "ProximityObjective3.DestructionMessage"
+msgstr "КПП под контролем!"
+
+msgid "ProximityObjective3.ObjectiveDescription"
+msgstr "Удерживайте КПП для продвижения."
+
+msgid "ProximityObjective3.Objective_Info_Attacker"
+msgstr "Удерживайте КПП"
+
+msgid "ProximityObjective3.Objective_Info_Defender"
+msgstr "Обороняйте КПП"
+
+msgid "SceneSubtitles0.SubTitles<0>"
+msgstr "Этот сценарий основан на скандально известном эпизоде популярного головизионного шоу"
+
+msgid "SceneSubtitles0.SubTitles<1>"
+msgstr "В оригинальной передаче две команды механиков соревновались в починке техники, чтобы вырваться со свалки."
+
+msgid "SceneSubtitles0.SubTitles<2>"
+msgstr "TНеожиданный поворот произошел, когда проигрывающая команда пустила в ход самодельное оружие и стерла соперников в порошок, не дав им сбежать."
+
+msgid "SceneSubtitles0.SubTitles<3>"
+msgstr "Поскольку правил, запрещающих насилие в соревновании не было, их объявили победителями - так родилась новая турнирная классика."
+
+msgid "SceneSubtitles0.SubTitles<4>"
+msgstr "Вы должны найти энергетическое ядро в глубине свалки и вернуть его в свой транспорт."
+
+msgid "SceneSubtitles0.SubTitles<5>"
+msgstr "Как только транспорт будет готов к работе, прорывайтесь через свалку и покиньте её через главные ворота."
+
+msgid "SceneSubtitles0.SubTitles<6>"
+msgstr "Чтобы пересечь разводной мост, опустите его, нажав на этот рычаг."
+
+msgid "SceneSubtitles0.SubTitles<7>"
+msgstr "Перебравшись через мост, доберитесь до контрольной точки."
+
+msgid "SceneSubtitles0.SubTitles<8>"
+msgstr "Вы можете сделать это, следуя по данному пути и открыв ворота контрольной точки."
+
+msgid "SceneSubtitles0.SubTitles<9>"
+msgstr "Также можно воспользоваться этим магнитом. Хотя это более короткий путь, он гораздо опаснее и вы будете на виду."
+
+msgid "SceneSubtitles0.SubTitles<10>"
+msgstr "Добравшись до контрольной точки, двигайтесь к главным воротам, чтобы совершить побег."
+
+msgid "Volume10.LocationName"
+msgstr "Магнитный холм"
+
+msgid "Volume11.LocationName"
+msgstr "Магнитный срез"
+
+msgid "Volume12.LocationName"
+msgstr "Штабель труб"
+
+msgid "Volume13.LocationName"
+msgstr "Тоннель под свалкой"
+
+msgid "Volume14.LocationName"
+msgstr "Пресс для автомобилей"
+
+msgid "Volume15.LocationName"
+msgstr "Заезд"
+
+msgid "Volume16.LocationName"
+msgstr "КПП"
+
+msgid "Volume17.LocationName"
+msgstr "Купальня"
+
+msgid "Volume18.LocationName"
+msgstr "Башня связи"
+
+msgid "Volume19.LocationName"
+msgstr "Главные ворота"
+
+msgid "Volume4.LocationName"
+msgstr "Башня энергоядра"
+
+msgid "Volume5.LocationName"
+msgstr "Оборонительный холм"
+
+msgid "Volume7.LocationName"
+msgstr "Мост"
+
+msgid "Volume8.LocationName"
+msgstr "Гараж"
+
+msgid "Volume9.LocationName"
+msgstr "Огненная яма"
+
+msgid "ZoneInfo1.LocationName"
+msgstr "Свалка"

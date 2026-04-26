@@ -1,0 +1,78 @@
+msgid ""
+msgstr ""
+"Language: he\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain\n"
+"Content-Transfer-Encoding: 8bit; charset=UTF-8\n"
+
+msgid "LevelInfo0.Title"
+msgstr "Magma"
+
+msgid "LevelSummary.Title"
+msgstr "Magma"
+
+msgid "Volume0.LocationName"
+msgstr "לוחכה סיסבה ךותב"
+
+msgid "Volume1.LocationName"
+msgstr "םודאה סיסבה ךותב"
+
+msgid "Volume10.LocationName"
+msgstr "םימודאה םירבעמה"
+
+msgid "Volume11.LocationName"
+msgstr "םילוחכה םירבעמה"
+
+msgid "Volume2.LocationName"
+msgstr "ןוילעה םודאה סיסבה"
+
+msgid "Volume3.LocationName"
+msgstr "ןוילעה לוחכה סיסבה"
+
+msgid "Volume4.LocationName"
+msgstr "םודאה לדגמה"
+
+msgid "Volume5.LocationName"
+msgstr "לוחכה לדגמה"
+
+msgid "Volume6.LocationName"
+msgstr "לוחכה לדגמה תיתחת"
+
+msgid "Volume7.LocationName"
+msgstr "םודאה לדגמה תיתחת"
+
+msgid "Volume8.LocationName"
+msgstr "םודאה סיסבל תחתמ"
+
+msgid "Volume9.LocationName"
+msgstr "לוחכה סיסבל תחתמ"
+
+msgid "WaterVolume0.LocationName"
+msgstr "הבלה רוב"
+
+msgid "ZoneInfo0.LocationName"
+msgstr "הרעמה"
+
+msgid "ZoneInfo1.LocationName"
+msgstr "לוחכה דצה"
+
+msgid "ZoneInfo2.LocationName"
+msgstr "הרעמה"
+
+msgid "ZoneInfo3.LocationName"
+msgstr "הרעמה"
+
+msgid "ZoneInfo4.LocationName"
+msgstr "הרעמה"
+
+msgid "ZoneInfo5.LocationName"
+msgstr "הרעמה"
+
+msgid "ZoneInfo6.LocationName"
+msgstr "הרעמה"
+
+msgid "ZoneInfo7.LocationName"
+msgstr "הרעמה"
+
+msgid "ZoneInfo8.LocationName"
+msgstr "םודאה דצה"

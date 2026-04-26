@@ -1,0 +1,5526 @@
+msgid ""
+msgstr ""
+"Language: ko\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain\n"
+"Content-Transfer-Encoding: 8bit; charset=UTF-8\n"
+
+msgid "AdminPanelLogin.WaitingForLoginText"
+msgstr "로그인을 인증할 때까지 잠시만 기다려주십시오..."
+
+msgid "AdminPanelLogin.PanelCaption"
+msgstr "로그인"
+
+msgid "AdminPanelLogin.LoginButton.Caption"
+msgstr "로그인"
+
+msgid "AdminPanelLogin.LoginNameEditbox.Caption"
+msgstr "로그인 이름: "
+
+msgid "AdminPanelLogin.LoginNameEditbox.Hint"
+msgstr "당신의 관리자 유저 이름을 입력하세요"
+
+msgid "AdminPanelLogin.LoginPasswordEditBox.Caption"
+msgstr "로그인 패스워드: "
+
+msgid "AdminPanelLogin.LoginPasswordEditBox.Hint"
+msgstr "당신의 관리자 패스워드를 입력하세요"
+
+msgid "AdminPanelLogin.LogoutButton.Caption"
+msgstr "로그아웃"
+
+msgid "AdminPanelMaps.PanelCaption"
+msgstr "맵"
+
+msgid "AdminPanelPlayers.PanelCaption"
+msgstr "플레이어"
+
+msgid "AdminPanelPlayers.BanButton.Caption"
+msgstr "차단"
+
+msgid "AdminPanelPlayers.BanButton.Hint"
+msgstr "선택한 플레이어가 서버에 접속하지 못하게 차단합니다"
+
+msgid "AdminPanelPlayers.KickButton.Caption"
+msgstr "추방"
+
+msgid "AdminPanelPlayers.KickButton.Hint"
+msgstr "선택한 플레이어를 서버에서 추방 합니다"
+
+msgid "ControlBinder.BindingLabel[0]"
+msgstr "움직임"
+
+msgid "ControlBinder.BindingLabel[1]"
+msgstr "앞으로 이동"
+
+msgid "ControlBinder.BindingLabel[2]"
+msgstr "뒤로 이동"
+
+msgid "ControlBinder.BindingLabel[3]"
+msgstr "좌로 이동"
+
+msgid "ControlBinder.BindingLabel[4]"
+msgstr "우로 이동"
+
+msgid "ControlBinder.BindingLabel[5]"
+msgstr "점프"
+
+msgid "ControlBinder.BindingLabel[6]"
+msgstr "걷기"
+
+msgid "ControlBinder.BindingLabel[7]"
+msgstr "웅크리기"
+
+msgid "ControlBinder.BindingLabel[8]"
+msgstr "시야 고정"
+
+msgid "ControlBinder.BindingLabel[9]"
+msgstr "보기"
+
+msgid "ControlBinder.BindingLabel[10]"
+msgstr "왼쪽 보기"
+
+msgid "ControlBinder.BindingLabel[11]"
+msgstr "오른쪽 보기"
+
+msgid "ControlBinder.BindingLabel[12]"
+msgstr "위쪽 보기"
+
+msgid "ControlBinder.BindingLabel[13]"
+msgstr "아래쪽 보기"
+
+msgid "ControlBinder.BindingLabel[14]"
+msgstr "중앙 보기"
+
+msgid "ControlBinder.BindingLabel[15]"
+msgstr "토글 \"3인칭 시점\""
+
+msgid "ControlBinder.BindingLabel[16]"
+msgstr "토글 카메라 모드"
+
+msgid "ControlBinder.BindingLabel[17]"
+msgstr "무기"
+
+msgid "ControlBinder.BindingLabel[18]"
+msgstr "발사"
+
+msgid "ControlBinder.BindingLabel[19]"
+msgstr "대체 발사"
+
+msgid "ControlBinder.BindingLabel[20]"
+msgstr "무기 버리기"
+
+msgid "ControlBinder.BindingLabel[21]"
+msgstr "가장 좋은 무기"
+
+msgid "ControlBinder.BindingLabel[22]"
+msgstr "다음 무기"
+
+msgid "ControlBinder.BindingLabel[23]"
+msgstr "이전 무기"
+
+msgid "ControlBinder.BindingLabel[24]"
+msgstr "마지막 무기"
+
+msgid "ControlBinder.BindingLabel[25]"
+msgstr "무기 선택"
+
+msgid "ControlBinder.BindingLabel[26]"
+msgstr "슈퍼 무기"
+
+msgid "ControlBinder.BindingLabel[27]"
+msgstr "쉴드 건"
+
+msgid "ControlBinder.BindingLabel[28]"
+msgstr "어썰트 라이플"
+
+msgid "ControlBinder.BindingLabel[29]"
+msgstr "바이오 라이플"
+
+msgid "ControlBinder.BindingLabel[30]"
+msgstr "쇼크 라이플"
+
+msgid "ControlBinder.BindingLabel[31]"
+msgstr "링크 건"
+
+msgid "ControlBinder.BindingLabel[32]"
+msgstr "미니건"
+
+msgid "ControlBinder.BindingLabel[33]"
+msgstr "플랙 캐논"
+
+msgid "ControlBinder.BindingLabel[34]"
+msgstr "로켓 런처"
+
+msgid "ControlBinder.BindingLabel[35]"
+msgstr "라이트닝 라이플"
+
+msgid "ControlBinder.BindingLabel[36]"
+msgstr "트랜스로케이터"
+
+msgid "ControlBinder.BindingLabel[37]"
+msgstr "커뮤니케이션"
+
+msgid "ControlBinder.BindingLabel[38]"
+msgstr "말하기"
+
+msgid "ControlBinder.BindingLabel[39]"
+msgstr "팀에게 말하기"
+
+msgid "ControlBinder.BindingLabel[40]"
+msgstr "게임안에서 채팅"
+
+msgid "ControlBinder.BindingLabel[41]"
+msgstr "말하기 메뉴"
+
+msgid "ControlBinder.BindingLabel[42]"
+msgstr "마이크로폰 사용"
+
+msgid "ControlBinder.BindingLabel[43]"
+msgstr "퍼블릭 채룸에서 말하기"
+
+msgid "ControlBinder.BindingLabel[44]"
+msgstr "로컬 채룸에서 말하기"
+
+msgid "ControlBinder.BindingLabel[45]"
+msgstr "팀 채룸에서 말하기"
+
+msgid "ControlBinder.BindingLabel[46]"
+msgstr "토글 퍼블릭 채널"
+
+msgid "ControlBinder.BindingLabel[47]"
+msgstr "토글 로컬 채널"
+
+msgid "ControlBinder.BindingLabel[48]"
+msgstr "토글 팀 채널"
+
+msgid "ControlBinder.BindingLabel[49]"
+msgstr "도발"
+
+msgid "ControlBinder.BindingLabel[50]"
+msgstr "하체 내밀기"
+
+msgid "ControlBinder.BindingLabel[51]"
+msgstr "엉덩이 흔들기"
+
+msgid "ControlBinder.BindingLabel[52]"
+msgstr "목 긋기"
+
+msgid "ControlBinder.BindingLabel[53]"
+msgstr "허풍"
+
+msgid "ControlBinder.BindingLabel[54]"
+msgstr "Hud 화면"
+
+msgid "ControlBinder.BindingLabel[55]"
+msgstr "Hud 화면 확장"
+
+msgid "ControlBinder.BindingLabel[56]"
+msgstr "Hud 화면 축소"
+
+msgid "ControlBinder.BindingLabel[57]"
+msgstr "레이더 맵 보기"
+
+msgid "ControlBinder.BindingLabel[58]"
+msgstr "스코어보드 토글"
+
+msgid "ControlBinder.BindingLabel[59]"
+msgstr "스코어보드"
+
+msgid "ControlBinder.BindingLabel[60]"
+msgstr "게임"
+
+msgid "ControlBinder.BindingLabel[61]"
+msgstr "사용"
+
+msgid "ControlBinder.BindingLabel[62]"
+msgstr "일시 멈춤"
+
+msgid "ControlBinder.BindingLabel[63]"
+msgstr "스크린샷"
+
+msgid "ControlBinder.BindingLabel[64]"
+msgstr "홍팀 기지 찾기"
+
+msgid "ControlBinder.BindingLabel[65]"
+msgstr "청팀 기지 찾기"
+
+msgid "ControlBinder.BindingLabel[66]"
+msgstr "다음 항목 목록"
+
+msgid "ControlBinder.BindingLabel[67]"
+msgstr "현재 항목 목록"
+
+msgid "ControlBinder.BindingLabel[68]"
+msgstr "현재 사용하는 항목 목록"
+
+msgid "ControlBinder.BindingLabel[69]"
+msgstr "개인 통계 보기"
+
+msgid "ControlBinder.BindingLabel[70]"
+msgstr "다음 플레이어 통계 보기"
+
+msgid "ControlBinder.BindingLabel[71]"
+msgstr "서버 정보"
+
+msgid "ControlBinder.BindingLabel[72]"
+msgstr "차량 경적"
+
+msgid "ControlBinder.BindingLabel[73]"
+msgstr "그 밖의"
+
+msgid "ControlBinder.BindingLabel[74]"
+msgstr "메뉴"
+
+msgid "ControlBinder.BindingLabel[75]"
+msgstr "사운드 플레이어"
+
+msgid "ControlBinder.BindingLabel[76]"
+msgstr "투표 메뉴"
+
+msgid "ControlBinder.BindingLabel[77]"
+msgstr "토글 콘솔"
+
+msgid "ControlBinder.BindingLabel[78]"
+msgstr "연결 상태 보기"
+
+msgid "ControlBinder.BindingLabel[79]"
+msgstr "연결하는 동안 취소 "
+
+msgid "ControlBinder.Headings[0]"
+msgstr "액션"
+
+msgid "ControlBinder.PageCaption"
+msgstr "키 설정"
+
+msgid "CustomHUDMenuAssault.WindowName"
+msgstr "어썰트 HUD 설정"
+
+msgid "CustomHUDMenuAssault.CancelButton.Caption"
+msgstr "취소"
+
+msgid "CustomHUDMenuAssault.CancelButton.Hint"
+msgstr "저장하지 않고 이 메뉴를 닫습니다."
+
+msgid "CustomHUDMenuAssault.DrawAllObjectives.Caption"
+msgstr "목표물 모두 표시"
+
+msgid "CustomHUDMenuAssault.DrawAllObjectives.Hint"
+msgstr "임무 목표물이 플레이어 뒤에 있을때에도 표시를 보입니다."
+
+msgid "CustomHUDMenuAssault.InfoPods.Caption"
+msgstr "인포메이션 포드 보기"
+
+msgid "CustomHUDMenuAssault.InfoPods.Hint"
+msgstr "인포메이션 포드에서는 더 많은 정보를 제공합니다."
+
+msgid "CustomHUDMenuAssault.MiscBackground.Caption"
+msgstr "그밖의."
+
+msgid "CustomHUDMenuAssault.ObjectiveBackground.Caption"
+msgstr "임무"
+
+msgid "CustomHUDMenuAssault.ObjectiveReminder.Caption"
+msgstr "임무설명 다시듣기"
+
+msgid "CustomHUDMenuAssault.ObjectiveReminder.Hint"
+msgstr "플레이어가 재생한 후, 진행해야 하는 임무에 대한 설명을 다시 듣습니다."
+
+msgid "CustomHUDMenuAssault.OkButton.Caption"
+msgstr "확인"
+
+msgid "CustomHUDMenuAssault.OkButton.Hint"
+msgstr "변경된 값을 저장하고 이 메뉴를 닫습니다."
+
+msgid "CustomHUDMenuAssault.PulseTime.Caption"
+msgstr "임무 업데이트 시간"
+
+msgid "CustomHUDMenuAssault.PulseTime.Hint"
+msgstr "임무가 하이라이트 되어있는 시간(초)을 설정합니다."
+
+msgid "CustomHUDMenuAssault.ResetButton.Caption"
+msgstr "초기설정"
+
+msgid "CustomHUDMenuAssault.ResetButton.Hint"
+msgstr "초기값으로 재설정합니다."
+
+msgid "CustomHUDMenuAssault.ReticleSize.Caption"
+msgstr "목표물 표시 크기"
+
+msgid "CustomHUDMenuAssault.ReticleSize.Hint"
+msgstr "임무 목표물 표시의 십자모양이 화면상에 나타나는 상대적인 크기를 결정합니다."
+
+msgid "CustomHUDMenuAssault.Reticles.Caption"
+msgstr "목표물 표식"
+
+msgid "CustomHUDMenuAssault.Reticles.Hint"
+msgstr "눈으로 보이는 목표물 주위에 십자모양을 그립니다."
+
+msgid "CustomHUDMenuAssault.Show3DArrow.Caption"
+msgstr "방향지시기 보이기"
+
+msgid "CustomHUDMenuAssault.Show3DArrow.Hint"
+msgstr "임무 목표물의 방향을 지시하는 방향지시기를 표시합니다."
+
+msgid "CustomHUDMenuAssault.ShowWillowWhisp.Caption"
+msgstr "윌로우 위스프 가능"
+
+msgid "CustomHUDMenuAssault.ShowWillowWhisp.Hint"
+msgstr "임무 목표물로 인도하는 윌로우 위스프를 표시합니다."
+
+msgid "CustomHUDMenuOnslaught.ShowRadarText"
+msgstr "레이더만 표시"
+
+msgid "CustomHUDMenuOnslaught.ShowScreenText"
+msgstr "전체 화면 표시"
+
+msgid "CustomHUDMenuOnslaught.CancelButton.Caption"
+msgstr "취소"
+
+msgid "CustomHUDMenuOnslaught.CancelButton.Hint"
+msgstr "변경된 사항을 저장하지 않고 메뉴를 닫습니다."
+
+msgid "CustomHUDMenuOnslaught.EnableMap.Caption"
+msgstr "레이더 맵 사용"
+
+msgid "CustomHUDMenuOnslaught.EnableMap.Hint"
+msgstr "레이더 맵은 현재 진행중인 레벨의 축소판입니다. 노드 위치를 표시하며 현재의 사항을 알수 있습니다."
+
+msgid "CustomHUDMenuOnslaught.IconScaleSlider.Caption"
+msgstr "레이더 맵 아이콘 크기"
+
+msgid "CustomHUDMenuOnslaught.IconScaleSlider.Hint"
+msgstr "레이더맵 아이콘의 크기를 조절합니다."
+
+msgid "CustomHUDMenuOnslaught.NodeBeamCheck.Caption"
+msgstr "노드 빔 보이기"
+
+msgid "CustomHUDMenuOnslaught.NodeBeamCheck.Hint"
+msgstr "공격이 되지 않는 노드위에 라이트 빔을 표시합니다."
+
+msgid "CustomHUDMenuOnslaught.OkButton.Caption"
+msgstr "확인"
+
+msgid "CustomHUDMenuOnslaught.OkButton.Hint"
+msgstr "변경사항을 저장한 후 메뉴를 닫습니다."
+
+msgid "CustomHUDMenuOnslaught.OptionBackground.Caption"
+msgstr "온슬롯 HUD 옵션"
+
+msgid "CustomHUDMenuOnslaught.PreviewBackground.Caption"
+msgstr "미리보기"
+
+msgid "CustomHUDMenuOnslaught.RadarPosXFloat.Caption"
+msgstr "X:"
+
+msgid "CustomHUDMenuOnslaught.RadarPosXFloat.Hint"
+msgstr "좌우로 레이더 맵의 위치를 조절합니다."
+
+msgid "CustomHUDMenuOnslaught.RadarPosYFloat.Caption"
+msgstr "Y:"
+
+msgid "CustomHUDMenuOnslaught.RadarPosYFloat.Hint"
+msgstr "위아래로 레이더 맵의 위치를 조절합니다."
+
+msgid "CustomHUDMenuOnslaught.RadarPositionBackground.Caption"
+msgstr "레이더 맵의 위치"
+
+msgid "CustomHUDMenuOnslaught.RadarScaleSlider.Caption"
+msgstr "레이더 맵 크기"
+
+msgid "CustomHUDMenuOnslaught.RadarScaleSlider.Hint"
+msgstr "HUD위의 레어더 맵 크기를 바꿉니다."
+
+msgid "CustomHUDMenuOnslaught.RadarTransparencySlider.Caption"
+msgstr "레이더 맵 투명도"
+
+msgid "CustomHUDMenuOnslaught.RadarTransparencySlider.Hint"
+msgstr "레이더 맵의 뒤배경 투명도를 바꿉니다."
+
+msgid "CustomHUDMenuOnslaught.ResetButton.Caption"
+msgstr "초기화"
+
+msgid "CustomHUDMenuOnslaught.ResetButton.Hint"
+msgstr "모든 설정을 재설정 합니다."
+
+msgid "EditFavoritePage.UnknownText"
+msgstr "알 수 없는 서버"
+
+msgid "EditFavoritePage.OKButtonHint"
+msgstr "새로운 IP를 즐겨찾기에 저장하고 이 페이지를 닫습니다."
+
+msgid "EditFavoritePage.CancelButtonHint"
+msgstr "이 페이지를 닫고 변경사항을 저장하지 않습니다."
+
+msgid "EditFavoritePage.EditBoxHint"
+msgstr "이 즐겨찾기를 위해 URL(IP : 포트)을 입력합니다."
+
+msgid "EditFavoritePage.IpEntryBox.Caption"
+msgstr "IP 주소: "
+
+msgid "FilterPageBase.SaveString"
+msgstr "설정이 성공적으로 저장되었습니다!"
+
+msgid "GUIDynArrayPage.NewText"
+msgstr "새 텍스트"
+
+msgid "GUIDynArrayPage.RemoveText"
+msgstr "삭제"
+
+msgid "IAMultiColumnRulesPanel.AdvancedButton.Caption"
+msgstr "고급 옵션 보기"
+
+msgid "IAMultiColumnRulesPanel.AdvancedButton.Hint"
+msgstr "고급 옵션을 설정하려면 선택하십시오."
+
+msgid "IAMultiColumnRulesPanel.SymbolButton.ButtonCaption"
+msgstr "설정"
+
+msgid "IAMultiColumnRulesPanel.SymbolButton.Caption"
+msgstr "팀 심벌"
+
+msgid "IAMultiColumnRulesPanel.SymbolButton.Hint"
+msgstr "각 팀의 로고를 선택합니다."
+
+msgid "ID3TagEditor.EditBoxHint"
+msgstr "편집하시려면 클릭하세요"
+
+msgid "ID3TagEditor.WindowName"
+msgstr "태그 에디터"
+
+msgid "KeyBindMenu.Headings[1]"
+msgstr "키 1"
+
+msgid "KeyBindMenu.Headings[2]"
+msgstr "키 2"
+
+msgid "KeyBindMenu.CloseCaption"
+msgstr "닫기"
+
+msgid "KeyBindMenu.ResetCaption"
+msgstr "재설정"
+
+msgid "KeyBindMenu.ClearCaption"
+msgstr "%keyname%에서 '%backspace%'를 눌러 %keybind%의 설정을 해제하기."
+
+msgid "KeyBindMenu.ActionText"
+msgstr "{%keybinds%} - 현재 이 키로 설정되어 있음."
+
+msgid "LockedFloatingWindow.LockedCancelButton.Caption"
+msgstr "취소"
+
+msgid "LockedFloatingWindow.LockedOKButton.Caption"
+msgstr "확인"
+
+msgid "MapListBox.RCMenu.ContextItems<0>"
+msgstr "선택한 맵 플레이"
+
+msgid "MapListBox.RCMenu.ContextItems<1>"
+msgstr "선택한 맵 관전"
+
+msgid "MapListBox.RCMenu.ContextItems<2>"
+msgstr "-"
+
+msgid "MapListBox.RCMenu.ContextItems<3>"
+msgstr "맵 리스트에 추가"
+
+msgid "MapListBox.RCMenu.ContextItems<4>"
+msgstr "맵 리스트에서 제거"
+
+msgid "MapListBox.RCMenu.ContextItems<5>"
+msgstr "맵리스트 필터"
+
+msgid "MaplistEditor.InvalidMaplistClassText"
+msgstr " %game%에 잘못된 맵리스트 클래스로 인해 커스텀 맵리스트 %name% (을)를 생성할 수 없습니다: '%mapclass%'!"
+
+msgid "MaplistEditor.NewMaplistPageCaption"
+msgstr "커스텀 맵리스트 만들기"
+
+msgid "MaplistEditor.MaplistEditCaption"
+msgstr "맵리스트 이름: "
+
+msgid "MaplistEditor.RenameMaplistPageCaption"
+msgstr "맵리스트 다른 이름으로 변경"
+
+msgid "MaplistEditor.LinkText"
+msgstr "링크 설정"
+
+msgid "MaplistEditor.AutoSelectText"
+msgstr "자동 선택"
+
+msgid "MaplistEditor.WindowName"
+msgstr "맵리스트 설정"
+
+msgid "MaplistEditor.ActiveBackground.Caption"
+msgstr "사용중인 맵"
+
+msgid "MaplistEditor.AddAllButton.Caption"
+msgstr "모두 추가"
+
+msgid "MaplistEditor.AddAllButton.Hint"
+msgstr "모든 맵을 맵리스트에 추가합니다."
+
+msgid "MaplistEditor.AddButton.Caption"
+msgstr "추가"
+
+msgid "MaplistEditor.AddButton.Hint"
+msgstr "선택하신 맵을 맵리스트에 추가합니다."
+
+msgid "MaplistEditor.DeleteMaplistButton.Caption"
+msgstr "맵리스트에서 제거"
+
+msgid "MaplistEditor.DeleteMaplistButton.Hint"
+msgstr "선택된 맵리스트를 제거합니다. 만약에 선택하신 맵리스트가 마지막 남은 맵리스트일 경우 새로운 디폴트 맵리스트가 자동적으로 생성됩니다."
+
+msgid "MaplistEditor.InactiveBackground.Caption"
+msgstr "사용중이지 않는 맵"
+
+msgid "MaplistEditor.MoveDownButton.Caption"
+msgstr "아래로"
+
+msgid "MaplistEditor.MoveDownButton.Hint"
+msgstr "선택한 맵을 리스트에서 한단계 아래로 내립니다."
+
+msgid "MaplistEditor.MoveUpButton.Caption"
+msgstr "위로"
+
+msgid "MaplistEditor.MoveUpButton.Hint"
+msgstr "선택한 맵을 리스트에서 한단계 위로 올립니다."
+
+msgid "MaplistEditor.NewMaplistButton.Caption"
+msgstr "새로 만들기"
+
+msgid "MaplistEditor.NewMaplistButton.Hint"
+msgstr "새로운 커스텀 맵리스트를 생성하실 수 있습니다."
+
+msgid "MaplistEditor.RemoveAllButton.Caption"
+msgstr "모든 맵 제거"
+
+msgid "MaplistEditor.RemoveAllButton.Hint"
+msgstr "선택한 맵리스트의 모든 맵들을 제거합니다."
+
+msgid "MaplistEditor.RemoveButton.Caption"
+msgstr "맵 제거"
+
+msgid "MaplistEditor.RemoveButton.Hint"
+msgstr "선택하신 맵을 맵리스트에서 제거합니다."
+
+msgid "MaplistEditor.RenameMaplistButton.Caption"
+msgstr "새이름으로"
+
+msgid "MaplistEditor.RenameMaplistButton.Hint"
+msgstr "선택하신 맵리스트를 새이름으로 변경합니다."
+
+msgid "MaplistEditor.SelectMaplistCombo.Hint"
+msgstr "현재 존재하는 커스텀 맵리스트를 불러옵니다."
+
+msgid "MutatorConfigMenu.ConfigButtonText"
+msgstr "열기"
+
+msgid "MutatorConfigMenu.EditButtonText"
+msgstr "편집"
+
+msgid "MutatorConfigMenu.NoPropsMessage"
+msgstr "설정가능한 항목이 없습니다."
+
+msgid "MutatorConfigMenu.SubCaption"
+msgstr "뮤테이터 설정"
+
+msgid "MutatorConfigMenu.WindowName"
+msgstr "커스텀 설정 페이지"
+
+msgid "MySubTestPanelA.cTestMenu.ContextItems<0>"
+msgstr "테스트 0"
+
+msgid "MySubTestPanelA.cTestMenu.ContextItems<1>"
+msgstr "테스트 1"
+
+msgid "MySubTestPanelA.cTestMenu.ContextItems<2>"
+msgstr "엿먹어라"
+
+msgid "MySubTestPanelA.cTestMenu.ContextItems<3>"
+msgstr "ABCDEFGHIJKLM"
+
+msgid "MySubTestPanelA.cTestMenu.ContextItems<4>"
+msgstr "NOPQR"
+
+msgid "MyTestMultiColumnList.ColumnHeadings<0>"
+msgstr "캡션"
+
+msgid "MyTestMultiColumnList.ColumnHeadings<1>"
+msgstr "값"
+
+msgid "MyTestMultiColumnList.ColumnHeadings<2>"
+msgstr "키"
+
+msgid "MyTestPage.MyBackButton.Caption"
+msgstr "이전 화면"
+
+msgid "MyTestPage.MyBackButton.Hint"
+msgstr "이전 화면으로 돌아가기"
+
+msgid "MyTestPage.MyHeader.Caption"
+msgstr "설정"
+
+msgid "MyTestPanelA.cFive.Caption"
+msgstr "moNumericEdit Test"
+
+msgid "MyTestPanelA.cFive.Hint"
+msgstr "INT numeric 편집 박스입니다"
+
+msgid "MyTestPanelA.cFour.Caption"
+msgstr "moFloatEdit Test"
+
+msgid "MyTestPanelA.cFour.Hint"
+msgstr "FLOAT numeric 편집 박스입니다"
+
+msgid "MyTestPanelA.cSix.Hint"
+msgstr "슬라이더 테스트입니다."
+
+msgid "MyTestPanelA.cThree.Caption"
+msgstr "moEditBox Test"
+
+msgid "MyTestPanelA.cThree.Hint"
+msgstr "에디트 박스입니다"
+
+msgid "MyTestPanelA.cTwo.Caption"
+msgstr "moCheckBox Test"
+
+msgid "MyTestPanelA.cTwo.Hint"
+msgstr "체크 박스입니다."
+
+msgid "MyTestPanelA.laSix.Caption"
+msgstr "Slider Test"
+
+msgid "MyTestPanelB.caOne.Caption"
+msgstr "moComboBox Test"
+
+msgid "MyTestPanelB.caOne.Hint"
+msgstr "콤보 박스"
+
+msgid "MyTestPanelB.laThree.Caption"
+msgstr "Scrolling Text Test"
+
+msgid "MyTestPanelB.laTwo.Caption"
+msgstr "리스트 박스 테스트"
+
+msgid "PlayInfoList.ColumnHeadings<0>"
+msgstr "설정 이름"
+
+msgid "PlayInfoList.ColumnHeadings<1>"
+msgstr "값"
+
+msgid "RemoteAdmin.LoggedInText"
+msgstr "다음 이름으로 로그인 되었습니다: '%name%'"
+
+msgid "RemoteAdmin.LoggedOutText"
+msgstr "로그인 되지 않았습니다"
+
+msgid "RemoteAdmin.AutoLogout.Caption"
+msgstr "자동 로그아웃"
+
+msgid "RemoteAdmin.AutoLogout.Hint"
+msgstr "이 메뉴를 닫을때 관리자가 자동으로 로그아웃 되도록 합니다."
+
+msgid "RemoteAdmin.OptionsCombo.Caption"
+msgstr "선택:"
+
+msgid "RemoteAdmin.OptionsCombo.Hint"
+msgstr "설정하고자 하는 관리자 옵션 그룹을 선택합니다"
+
+msgid "SPHighScore.CheaterName"
+msgstr "*** 치터 ***"
+
+msgid "Settings_Tabs.PerformanceWarningText"
+msgstr "변경된 값은 게임의 성능에 영향을 미칠 수 있습니다."
+
+msgid "SimpleFilterPanel.ViewStatsStrings[0]"
+msgstr "모든 서버"
+
+msgid "SimpleFilterPanel.ViewStatsStrings[1]"
+msgstr "통계 서버만"
+
+msgid "SimpleFilterPanel.ViewStatsStrings[2]"
+msgstr "통계 서버를 제외한"
+
+msgid "SimpleFilterPanel.MutatorModeStrings[0]"
+msgstr "모든 뮤테이터"
+
+msgid "SimpleFilterPanel.MutatorModeStrings[1]"
+msgstr "선택한 뮤테이터만"
+
+msgid "SimpleFilterPanel.MutatorModeStrings[2]"
+msgstr "선택한 뮤테이터 제외"
+
+msgid "SimpleFilterPanel.MutatorModeStrings[3]"
+msgstr "뮤테이터 없음"
+
+msgid "SimpleFilterPanel.WeaponStayStrings[0]"
+msgstr "모든 서버"
+
+msgid "SimpleFilterPanel.WeaponStayStrings[1]"
+msgstr "웨폰 스테이 서버만"
+
+msgid "SimpleFilterPanel.WeaponStayStrings[2]"
+msgstr "웨폰 스테이 서버 제외"
+
+msgid "SimpleFilterPanel.TranslocatorStrings[0]"
+msgstr "모든 서버"
+
+msgid "SimpleFilterPanel.TranslocatorStrings[1]"
+msgstr "트렌스로케이터 서버만"
+
+msgid "SimpleFilterPanel.TranslocatorStrings[2]"
+msgstr "트렌스로케이터 서버 제외"
+
+msgid "SimpleFilterPanel.MapVotingStrings[0]"
+msgstr "모든 서버"
+
+msgid "SimpleFilterPanel.MapVotingStrings[1]"
+msgstr "맵 투표 가능 서버만"
+
+msgid "SimpleFilterPanel.MapVotingStrings[2]"
+msgstr "맵 투표 가능 서버 제외"
+
+msgid "SimpleFilterPanel.KickVotingStrings[0]"
+msgstr "모든 서버"
+
+msgid "SimpleFilterPanel.KickVotingStrings[1]"
+msgstr "추방 투표 가능 서버만"
+
+msgid "SimpleFilterPanel.KickVotingStrings[2]"
+msgstr "추방 투표 가능 서버 제외"
+
+msgid "SimpleFilterPanel.SaveString"
+msgstr "설정이 성공적으로 저장되었습니다!"
+
+msgid "SimpleFilterPanel.KickVotingCombo.Caption"
+msgstr "추방 투표"
+
+msgid "SimpleFilterPanel.KickVotingCombo.Hint"
+msgstr "추방 투표 기능이 활성화된 서버만 서버 브라우저에 나타납니다."
+
+msgid "SimpleFilterPanel.MainOptions.Caption"
+msgstr "게임"
+
+msgid "SimpleFilterPanel.MapVotingCombo.Caption"
+msgstr "맵 투표"
+
+msgid "SimpleFilterPanel.MapVotingCombo.Hint"
+msgstr "맵 투표 기능이 활성화된 서버만 서버 브라우저에 나타납니다."
+
+msgid "SimpleFilterPanel.MaxGamespeed.Caption"
+msgstr "최대 핑"
+
+msgid "SimpleFilterPanel.MaxGamespeed.Hint"
+msgstr "최대 핑 보다 높은 핑의 서버들은 서버 브라우저에 나타내지 않습니다."
+
+msgid "SimpleFilterPanel.MinGamespeed.Caption"
+msgstr "최소 핑"
+
+msgid "SimpleFilterPanel.MinGamespeed.Hint"
+msgstr "최소 핑 보다 낮은 핑의 서버들은 서버 브라우저에 나타내지 않습니다."
+
+msgid "SimpleFilterPanel.MutatorCombo.Hint"
+msgstr "필터링할 뮤테이터를 설정하십시요."
+
+msgid "SimpleFilterPanel.MutatorOptions.Caption"
+msgstr "뮤테이터"
+
+msgid "SimpleFilterPanel.MutatorModeCombo.Hint"
+msgstr "뮤테이터 필터 타입을 설정하십시요."
+
+msgid "SimpleFilterPanel.NoBotServersCheckBox.Caption"
+msgstr "봇이 있는 서버 제외"
+
+msgid "SimpleFilterPanel.NoBotServersCheckBox.Hint"
+msgstr "봇이 있는 서버는 서버 브라우저에 나타내지 않습니다."
+
+msgid "SimpleFilterPanel.NoEmptyCheckBox.Caption"
+msgstr "빈 서버 제외"
+
+msgid "SimpleFilterPanel.NoEmptyCheckBox.Hint"
+msgstr "빈 서버는 서버 브라우저에 나타내지 않습니다."
+
+msgid "SimpleFilterPanel.NoFullCheckBox.Caption"
+msgstr "꽉 찬 서버"
+
+msgid "SimpleFilterPanel.NoFullCheckBox.Hint"
+msgstr "꽉 찬 서버는 서버 브라우저에 나타내지 않습니다."
+
+msgid "SimpleFilterPanel.NoPasswdCheckBox.Caption"
+msgstr "패스워드가 있는 서버 제외"
+
+msgid "SimpleFilterPanel.NoPasswdCheckBox.Hint"
+msgstr "패스워드가 설정된 서버는 서버 브라우저에 나타내지 않습니다."
+
+msgid "SimpleFilterPanel.OnlyStandardCheckBox.Caption"
+msgstr "기본 서버만"
+
+msgid "SimpleFilterPanel.OnlyStandardCheckBox.Hint"
+msgstr "기본서버만 서버 브라우저에 나타납니다."
+
+msgid "SimpleFilterPanel.StatsViewCombo.Caption"
+msgstr "통계서버"
+
+msgid "SimpleFilterPanel.StatsViewCombo.Hint"
+msgstr "통계서버만 서버 브라우저에 나타납니다."
+
+msgid "SimpleFilterPanel.TranslocatorCombo.Caption"
+msgstr "트랜스로케이터"
+
+msgid "SimpleFilterPanel.TranslocatorCombo.Hint"
+msgstr "트랜스로케이터를 사용가능한 서버만 나타납니다."
+
+msgid "SimpleFilterPanel.UT2003Servers.Caption"
+msgstr "UT2003 서버 보기"
+
+msgid "SimpleFilterPanel.UT2003Servers.Hint"
+msgstr "서버 브라우저에 UT2003 서버를 나타냅니다."
+
+msgid "SimpleFilterPanel.WeaponStayCombo.Caption"
+msgstr "웨폰 스테이"
+
+msgid "SimpleFilterPanel.WeaponStayCombo.Hint"
+msgstr "웨폰 스테이 사용가능한 서버만 나타납니다."
+
+msgid "SpeechBinder.Headings[0]"
+msgstr "관용어"
+
+msgid "SpeechBinder.PageCaption"
+msgstr "스피치 바인더"
+
+msgid "StreamPlayer.CollapsePlaylistHint"
+msgstr "현재 플레이어 숨기기"
+
+msgid "StreamPlayer.ExpandPlaylistHint"
+msgstr "현재 플레이어 리스트 보이기"
+
+msgid "StreamPlayer.PlayHint"
+msgstr "플레이"
+
+msgid "StreamPlayer.PauseHint"
+msgstr "잠시 중단"
+
+msgid "StreamPlayer.CollapseManagementHint"
+msgstr "플레이 리스트 옵션 숨기기"
+
+msgid "StreamPlayer.ExpandManagementHint"
+msgstr "플레이 리스트 옵션 보이기"
+
+msgid "StreamPlayer.RenameCaption"
+msgstr "플레이 리스트 이름변경"
+
+msgid "StreamPlayer.NewCaption"
+msgstr "새로운 플레이 리스트 만들기"
+
+msgid "StreamPlayer.PlaylistNameCaption"
+msgstr "이름: "
+
+msgid "StreamPlayer.PLAdd"
+msgstr "추가"
+
+msgid "StreamPlayer.PLRemove"
+msgstr "제거"
+
+msgid "StreamPlayer.PLClear"
+msgstr "지우기"
+
+msgid "StreamPlayer.MGNew"
+msgstr "새 리스트"
+
+msgid "StreamPlayer.MGRemove"
+msgstr "제거"
+
+msgid "StreamPlayer.MGRename"
+msgstr "이름 변경"
+
+msgid "StreamPlayer.WindowName"
+msgstr "음악 플레이어"
+
+msgid "StreamPlayer.ManagePlaylistsButton.Hint"
+msgstr "플레이 리스트 관리"
+
+msgid "StreamPlayer.NextTrackButton.Hint"
+msgstr "다음"
+
+msgid "StreamPlayer.PlayerRCMenu.ContextItems<0>"
+msgstr "설정 변경"
+
+msgid "StreamPlayer.PlaylistEditorButton.Hint"
+msgstr "플레이 리스트 편집"
+
+msgid "StreamPlayer.PlaylistListBox.Hint"
+msgstr "현재 플레이 리스트"
+
+msgid "StreamPlayer.PlaylistName.Hint"
+msgstr "편집하려면 클릭하십시요"
+
+msgid "StreamPlayer.PlaylistRCMenu.ContextItems<0>"
+msgstr "플레이 리스트 활성"
+
+msgid "StreamPlayer.PlaylistRCMenu.ContextItems<1>"
+msgstr "플레이 리스트 제거"
+
+msgid "StreamPlayer.PlaylistRCMenu.ContextItems<2>"
+msgstr "새 플레이 리스트 생성"
+
+msgid "StreamPlayer.PlaylistRCMenu.ContextItems<3>"
+msgstr "-"
+
+msgid "StreamPlayer.PlaylistRCMenu.ContextItems<4>"
+msgstr "플레이 리스트 삭제"
+
+msgid "StreamPlayer.PlaylistRCMenu.ContextItems<5>"
+msgstr "플레이 리스트 비움"
+
+msgid "StreamPlayer.PrevTrackButton.Hint"
+msgstr "이전"
+
+msgid "StreamPlayer.RepeatAllCheck.Hint"
+msgstr "모두 반복"
+
+msgid "StreamPlayer.RepeatCheck.Hint"
+msgstr "반복"
+
+msgid "StreamPlayer.SelectPlaylistListBox.Hint"
+msgstr "플레이 리스트 선택하기"
+
+msgid "StreamPlayer.ShuffleAllCheck.Hint"
+msgstr "모두 섞기"
+
+msgid "StreamPlayer.ShuffleCheck.Hint"
+msgstr "섞기"
+
+msgid "StreamPlayer.SongPosition.Hint"
+msgstr "위치"
+
+msgid "StreamPlayer.SongRCMenu.ContextItems<0>"
+msgstr "선택된 플레이"
+
+msgid "StreamPlayer.SongRCMenu.ContextItems<1>"
+msgstr "플레이 리스트 에디터 열기"
+
+msgid "StreamPlayer.SongRCMenu.ContextItems<2>"
+msgstr "태그 업데이트"
+
+msgid "StreamPlayer.SongRCMenu.ContextItems<3>"
+msgstr "-"
+
+msgid "StreamPlayer.SongRCMenu.ContextItems<4>"
+msgstr "플레이 리스트에서 제거"
+
+msgid "StreamPlayer.SongRCMenu.ContextItems<5>"
+msgstr "플레이 리스트 비움"
+
+msgid "StreamPlayer.SongTime.Caption"
+msgstr "0:00"
+
+msgid "StreamPlayer.StopButton.Hint"
+msgstr "멈춤"
+
+msgid "StreamPlayer.StreamVolume.Hint"
+msgstr "볼륨"
+
+msgid "StreamPlayer.bBotA.Caption"
+msgstr "추가"
+
+msgid "StreamPlayer.bBotB.Caption"
+msgstr "제거"
+
+msgid "StreamPlayer.bBotC.Caption"
+msgstr "지우기"
+
+msgid "StreamPlayer.sbManagement.Caption"
+msgstr "플레이 리스트 메니져"
+
+msgid "StreamPlayer.sbPlayList.Caption"
+msgstr "현재 플레이 리스트"
+
+msgid "StreamPlaylistEditor.GeneralFileItems<0>"
+msgstr "플레이"
+
+msgid "StreamPlaylistEditor.GeneralFolderItems<0>"
+msgstr "플레이 리스트에 추가"
+
+msgid "StreamPlaylistEditor.PlaylistItems<0>"
+msgstr "플레이 리스트에서 제거"
+
+msgid "StreamPlaylistEditor.NonPlaylistItems<0>"
+msgstr "플레이 리스트에 추가"
+
+msgid "StreamPlaylistEditor.NonPlaylistItems<1>"
+msgstr "플레이 리스트에 추가& 플레이"
+
+msgid "StreamPlaylistEditor.ImportItems<0>"
+msgstr "새로운 플레이 리스트로 불러오기"
+
+msgid "StreamPlaylistEditor.ImportItems<1>"
+msgstr "현재의 플레이 리스트로 불러오기"
+
+msgid "StreamPlaylistEditor.WindowName"
+msgstr "플레이 리스트 편집"
+
+msgid "StreamPlaylistEditor.AddButton.Caption"
+msgstr "추가"
+
+msgid "StreamPlaylistEditor.AddButton.Hint"
+msgstr "선택한 음악파일을 플레이 리스트에 추가. 만약 디렉토리를 선택하면, 디렉토리 안에 있는 모든 음악파일이 플레이 리스트에 추가됩니다."
+
+msgid "StreamPlaylistEditor.CloseButton.Caption"
+msgstr "마침"
+
+msgid "StreamPlaylistEditor.lbDriveLetters.Caption"
+msgstr "디렉토리:"
+
+msgid "TeamSymbolConfig.ResetString"
+msgstr "재설정"
+
+msgid "TeamSymbolConfig.RedString"
+msgstr "홍팀"
+
+msgid "TeamSymbolConfig.WindowName"
+msgstr "팀 심볼 설정"
+
+msgid "TeamSymbolConfig.back2.Caption"
+msgstr "청팀"
+
+msgid "TeamSymbolConfig.back3.Caption"
+msgstr "사용 가능한 팀 심볼"
+
+msgid "UT2K4ArenaConfig.DialogText.Caption"
+msgstr "웨폰 아레나"
+
+msgid "UT2K4ArenaConfig.OkButton.Caption"
+msgstr "확인"
+
+msgid "UT2K4ArenaConfig.WeaponSelect.Caption"
+msgstr "아레나에서 사용할 무기를 선택하세요"
+
+msgid "UT2K4BadCDKeyMsg.BadCDLabel.Caption"
+msgstr "유효하지 않거나 이미 사용중인 시디키입니다"
+
+msgid "UT2K4BadCDKeyMsg.OkButton.Caption"
+msgstr "확인"
+
+msgid "UT2K4BotConfigPage.NoInformation"
+msgstr "정보가 없습니다!"
+
+msgid "UT2K4BotConfigPage.NoPref"
+msgstr "선택사항이 없습니다"
+
+msgid "UT2K4BotConfigPage.DefaultString"
+msgstr "기본값"
+
+msgid "UT2K4BotConfigPage.ResetString"
+msgstr "재설정"
+
+msgid "UT2K4BotConfigPage.AttributesString"
+msgstr "속성"
+
+msgid "UT2K4BotConfigPage.BotAccuracySlider.Caption"
+msgstr "정확도"
+
+msgid "UT2K4BotConfigPage.BotAccuracySlider.Hint"
+msgstr "선택하신 봇의 정확도를 설정합니다."
+
+msgid "UT2K4BotConfigPage.BotAggrSlider.Caption"
+msgstr "공격성"
+
+msgid "UT2K4BotConfigPage.BotAggrSlider.Hint"
+msgstr "선택하신 봇의 공격성을 설정합니다."
+
+msgid "UT2K4BotConfigPage.BotCStyleSlider.Caption"
+msgstr "전투 스타일"
+
+msgid "UT2K4BotConfigPage.BotCStyleSlider.Hint"
+msgstr "선택하신 봇의 전투 스타일을 조정합니다."
+
+msgid "UT2K4BotConfigPage.BotJumpy.Caption"
+msgstr "점프 빈도"
+
+msgid "UT2K4BotConfigPage.BotJumpy.Hint"
+msgstr "선택하신 봇의 점프 빈도를 조정합니다."
+
+msgid "UT2K4BotConfigPage.BotOrders.Caption"
+msgstr "임무"
+
+msgid "UT2K4BotConfigPage.BotOrders.Hint"
+msgstr "선택하신 봇의 역할을 선택합니다."
+
+msgid "UT2K4BotConfigPage.BotReactionSlider.Caption"
+msgstr "반응 시간"
+
+msgid "UT2K4BotConfigPage.BotReactionSlider.Hint"
+msgstr "선택하신 봇의 반응 속도를 조정합니다."
+
+msgid "UT2K4BotConfigPage.BotStrafeSlider.Caption"
+msgstr "사격 능력"
+
+msgid "UT2K4BotConfigPage.BotStrafeSlider.Hint"
+msgstr "선택하신 봇의 사격 능력을 조정합니다."
+
+msgid "UT2K4BotConfigPage.BotTacticsSlider.Caption"
+msgstr "전술"
+
+msgid "UT2K4BotConfigPage.BotTacticsSlider.Hint"
+msgstr "선택하신 봇의 팀 플레이 능력을 조정합니다."
+
+msgid "UT2K4BotConfigPage.BotVoice.Caption"
+msgstr "목소리"
+
+msgid "UT2K4BotConfigPage.BotVoice.Hint"
+msgstr "선택하신 봇의 목소리를 선택합니다."
+
+msgid "UT2K4BotConfigPage.BotWeapon.Caption"
+msgstr "선호 무기"
+
+msgid "UT2K4BotConfigPage.BotWeapon.Hint"
+msgstr "선택하신 봇이 선호하는 무기를 선택합니다."
+
+msgid "UT2K4BotInfoPage.NoInformation"
+msgstr "정보가 없습니다!"
+
+msgid "UT2K4BotInfoPage.AggressionCaption"
+msgstr "공격성"
+
+msgid "UT2K4BotInfoPage.AccuracyCaption"
+msgstr "정확성"
+
+msgid "UT2K4BotInfoPage.AgilityCaption"
+msgstr "민첩함"
+
+msgid "UT2K4BotInfoPage.TacticsCaption"
+msgstr "전술"
+
+msgid "UT2K4Browser_Page.MustUpgradeString"
+msgstr "업그레이드 가능, 뉴스 페이지를 갱신하세요."
+
+msgid "UT2K4Browser_Page.QueryCompleteString"
+msgstr "조회 완료!"
+
+msgid "UT2K4Browser_Page.StartQueryString"
+msgstr "마스터 서버 조회 중"
+
+msgid "UT2K4Browser_Page.AuthFailString"
+msgstr "인증 실패"
+
+msgid "UT2K4Browser_Page.ConnFailString"
+msgstr "연결 실패"
+
+msgid "UT2K4Browser_Page.ConnTimeoutString"
+msgstr "연결 시간 초과"
+
+msgid "UT2K4Browser_Page.RetryString"
+msgstr " - 재시도 중"
+
+msgid "UT2K4Browser_Page.ReadyString"
+msgstr "준비"
+
+msgid "UT2K4Browser_Page.BackCaption"
+msgstr "이전 화면으로"
+
+msgid "UT2K4Browser_Page.RefreshCaption"
+msgstr "갱신"
+
+msgid "UT2K4Browser_Page.JoinCaption"
+msgstr "참가"
+
+msgid "UT2K4Browser_Page.SpectateCaption"
+msgstr "관전"
+
+msgid "UT2K4Browser_Page.FilterCaption"
+msgstr "필터"
+
+msgid "UT2K4Browser_Page.UnspecifiedNetworkError"
+msgstr "네크워크 접속중 알수없는 에러가 발생하였습니다."
+
+msgid "UT2K4Browser_ServerListPageMS.PanelCaption"
+msgstr "서버 브라우저 : 인터넷"
+
+msgid "UT2K4ChatPassword.IncorrectPassword"
+msgstr "'%ChatRoom%'번 채널에 지정된 패스워드와 다릅니다."
+
+msgid "UT2K4ChatPassword.GetPassFail.Caption"
+msgstr "취소"
+
+msgid "UT2K4ChatPassword.GetPassLabel.Caption"
+msgstr "이 채팅룸에 들어가기 위해서는 패스워드가 필요합니다"
+
+msgid "UT2K4ChatPassword.GetPassPW.Caption"
+msgstr "채팅룸 패스워드"
+
+msgid "UT2K4ChatPassword.GetPassRetry.Caption"
+msgstr "재시도"
+
+msgid "UT2K4CustomFilterPage.PanelCaption<0>"
+msgstr "필터 요약"
+
+msgid "UT2K4CustomFilterPage.PanelCaption<1>"
+msgstr "사용자 지정 규칙"
+
+msgid "UT2K4CustomFilterPage.PanelHint<0>"
+msgstr "이 필터에 대해 현재 설정된 규칙을 봅니다"
+
+msgid "UT2K4CustomFilterPage.PanelHint<1>"
+msgstr "사용자 지정 필터 추가"
+
+msgid "UT2K4CustomFilterPage.PanelHint<2>"
+msgstr "필터"
+
+msgid "UT2K4DefaultGame.ModName"
+msgstr "Epic's Unreal Tournament 2004"
+
+msgid "UT2K4DefaultGame.ModInfo"
+msgstr "게임을 초기화 시키기 위해선 이 옵션을 활성화 시키세요"
+
+msgid "UT2K4DefaultGame.ModLogo"
+msgstr "2K4Menus.Content.ModMenuLogo"
+
+msgid "UT2K4Demo2AVI.WindowName"
+msgstr "AVI 파일로 출력..."
+
+msgid "UT2K4Demo2AVI.coResolution.Caption"
+msgstr "해상도"
+
+msgid "UT2K4Demo2AVI.coResolution.Hint"
+msgstr "마지막 무비의 해상도."
+
+msgid "UT2K4Demo2AVI.ebFilename.Caption"
+msgstr "파일 이름: "
+
+msgid "UT2K4Demo2AVI.ebFilename.Hint"
+msgstr "생성될 AVI파일의 이름"
+
+msgid "UT2K4Demo2AVI.lbSavePos.Caption"
+msgstr "AVI 파일을 ..\UserMovies로 저장"
+
+msgid "UT2K4Demo2AVI.soQuality.Caption"
+msgstr "퀄리티"
+
+msgid "UT2K4Demo2AVI.soQuality.Hint"
+msgstr "압축 퀼리티를 설정합니다."
+
+msgid "UT2K4DemoPlayback.lbMod.Caption"
+msgstr "2X"
+
+msgid "UT2K4Demos.ltScoreLimit"
+msgstr "점수 제한: "
+
+msgid "UT2K4Demos.ltTimeLimit"
+msgstr "시간 제한: "
+
+msgid "UT2K4Demos.UnknownText"
+msgstr "알수 없음"
+
+msgid "UT2K4Demos.CorruptDemText"
+msgstr ".DEM04 파일을 찾을 수 없거나 손상된 파일입니다!"
+
+msgid "UT2K4Demos.ltSelectMsg"
+msgstr "좌측에 있는 메뉴에서 원하시는 데모를 선택하십시요."
+
+msgid "UT2K4Demos.ltClientSide"
+msgstr "클라이언트 측 데모"
+
+msgid "UT2K4Demos.ltServerSide"
+msgstr "서버 측/싱글 플레이 데모"
+
+msgid "UT2K4Demos.ltRecordedBy"
+msgstr "기록자:"
+
+msgid "UT2K4Demos.ltGoodMsg"
+msgstr "이 데모를 위해 필요한 모든 패키지가 설치되었습니다"
+
+msgid "UT2K4Demos.ltBadMsg"
+msgstr "플레이 하기 위해서는 다음 패키지들이 필요합니다.인터넷에 연결된 경우 데모를 플레이하면 자동으로 다운로드 됩니다||::필요한 패키지::"
+
+msgid "UT2K4Demos.NoPreview.Caption"
+msgstr "미리보기가 없습니다"
+
+msgid "UT2K4Demos.iInfoBk.Caption"
+msgstr "... 정보 ..."
+
+msgid "UT2K4Demos.sb1.Caption"
+msgstr "데모"
+
+msgid "UT2K4Demos.sb3.Caption"
+msgstr "패키지들이 필요합니다"
+
+msgid "UT2K4DisconnectOptionPage.MainMenuButton.Caption"
+msgstr "메인 메뉴"
+
+msgid "UT2K4DisconnectOptionPage.QuitButton.Caption"
+msgstr "UT2004 끝내기"
+
+msgid "UT2K4DisconnectOptionPage.ReconnectButton.Caption"
+msgstr "재접속"
+
+msgid "UT2K4DisconnectOptionPage.ServerBrowserButton.Caption"
+msgstr "서버 브라우저"
+
+msgid "UT2K4DisconnectOptionPage.cNetStatLabel.Caption"
+msgstr "옵션 선택"
+
+msgid "UT2K4FilterControlPanel.CopyText"
+msgstr "에 복사"
+
+msgid "UT2K4FilterControlPanel.CreateFilterCaption"
+msgstr "필터 생성"
+
+msgid "UT2K4FilterControlPanel.RenameText"
+msgstr "필터 새 이름"
+
+msgid "UT2K4FilterControlPanel.FilterNameCaption"
+msgstr "필터 이름: "
+
+msgid "UT2K4FilterControlPanel.CloseButton.Caption"
+msgstr "닫기"
+
+msgid "UT2K4FilterControlPanel.CloseButton.Hint"
+msgstr "변경된 값을 저장하고 서버 브라우저로 돌아갑니다."
+
+msgid "UT2K4FilterControlPanel.CreateFButton.Caption"
+msgstr "새 필터"
+
+msgid "UT2K4FilterControlPanel.CreateFButton.Hint"
+msgstr "커스텀 필터 새로 만들기"
+
+msgid "UT2K4FilterControlPanel.GameTypeCombo.Caption"
+msgstr "게임 타입"
+
+msgid "UT2K4FilterControlPanel.GameTypeCombo.Hint"
+msgstr "이 게임 타입을 위한 규칙만 보여줍니다"
+
+msgid "UT2K4FilterControlPanel.HeaderLabel.Caption"
+msgstr "커스텀 필터"
+
+msgid "UT2K4FilterControlPanel.RCMenu.ContextItems<0>"
+msgstr "클론 필터"
+
+msgid "UT2K4FilterControlPanel.RCMenu.ContextItems<1>"
+msgstr "필터 이름 변경"
+
+msgid "UT2K4FilterControlPanel.RCMenu.ContextItems<2>"
+msgstr "-"
+
+msgid "UT2K4FilterControlPanel.RCMenu.ContextItems<3>"
+msgstr "모든 필터 재설정"
+
+msgid "UT2K4FilterControlPanel.RCMenu.ContextItems<4>"
+msgstr "모든 필터 제거"
+
+msgid "UT2K4FilterControlPanel.RemoveFButton.Caption"
+msgstr "삭제"
+
+msgid "UT2K4FilterControlPanel.RemoveFButton.Hint"
+msgstr "선택한 필터를 영구적으로 삭제합니다"
+
+msgid "UT2K4FilterRulesPanel.EnableRule"
+msgstr "필터 활성화"
+
+msgid "UT2K4FilterRulesPanel.MaxText"
+msgstr "최대"
+
+msgid "UT2K4FilterRulesPanel.MinText"
+msgstr "최소"
+
+msgid "UT2K4FilterSummaryList.ColumnHeadings<0>"
+msgstr "아이템 이름"
+
+msgid "UT2K4FilterSummaryList.ColumnHeadings<1>"
+msgstr "필터"
+
+msgid "UT2K4FilterSummaryList.ColumnHeadings<2>"
+msgstr "값"
+
+msgid "UT2K4FilterSummaryListBox.RCMenu.ContextItems<0>"
+msgstr "선택한 규칙 제거"
+
+msgid "UT2K4FilterSummaryListBox.RCMenu.ContextItems<1>"
+msgstr "선택한 규칙 편집"
+
+msgid "UT2K4FilterSummaryListBox.RCMenu.ContextItems<2>"
+msgstr "-"
+
+msgid "UT2K4FilterSummaryListBox.RCMenu.ContextItems<3>"
+msgstr "변경내용 적용"
+
+msgid "UT2K4GameFooter.GameBackButton.Caption"
+msgstr "뒤로"
+
+msgid "UT2K4GameFooter.GameBackButton.Hint"
+msgstr "이전 메뉴로 돌아갑니다"
+
+msgid "UT2K4GamePageBase.PanelCaption<0>"
+msgstr "게임 타입"
+
+msgid "UT2K4GamePageBase.PanelCaption<1>"
+msgstr "맵 선택"
+
+msgid "UT2K4GamePageBase.PanelCaption<2>"
+msgstr "게임 규칙"
+
+msgid "UT2K4GamePageBase.PanelCaption<3>"
+msgstr "뮤테이터"
+
+msgid "UT2K4GamePageBase.PanelCaption<4>"
+msgstr "봇 설정"
+
+msgid "UT2K4GamePageBase.PanelHint<0>"
+msgstr "게임 타입을 선택합니다"
+
+msgid "UT2K4GamePageBase.PanelHint<1>"
+msgstr "선택하신 게임타입에 속한 맵을 미리볼수 있습니다."
+
+msgid "UT2K4GamePageBase.PanelHint<2>"
+msgstr "현 게임타입의 규칙을 설정합니다."
+
+msgid "UT2K4GamePageBase.PanelHint<3>"
+msgstr "활성화할 뮤테이터를 지정후 설정합니다.."
+
+msgid "UT2K4GamePageBase.PanelHint<4>"
+msgstr "이번 경기에 사용될 봇들을 설정합니다..."
+
+msgid "UT2K4GamePageMP.PageCaption"
+msgstr "호스트 게임"
+
+msgid "UT2K4GamePageMP.PanelCaption<0>"
+msgstr "게임 타입"
+
+msgid "UT2K4GamePageMP.PanelCaption<1>"
+msgstr "맵 선택"
+
+msgid "UT2K4GamePageMP.PanelCaption<2>"
+msgstr "게임 규칙"
+
+msgid "UT2K4GamePageMP.PanelCaption<3>"
+msgstr "뮤테이터"
+
+msgid "UT2K4GamePageMP.PanelCaption<4>"
+msgstr "봇 설정"
+
+msgid "UT2K4GamePageMP.PanelCaption<5>"
+msgstr "서버 규칙"
+
+msgid "UT2K4GamePageMP.PanelHint<0>"
+msgstr "게임 타입을 지정합니다"
+
+msgid "UT2K4GamePageMP.PanelHint<1>"
+msgstr "선택하신 게임타입에 속한 맵을 미리볼 수 있습니다."
+
+msgid "UT2K4GamePageMP.PanelHint<2>"
+msgstr "현 게임타입의 규칙을 설정합니다."
+
+msgid "UT2K4GamePageMP.PanelHint<3>"
+msgstr "활성화할 뮤테이터를 지정후 설정합니다.."
+
+msgid "UT2K4GamePageMP.PanelHint<4>"
+msgstr "이번 경기에 사용될 봇들을 설정합니다..."
+
+msgid "UT2K4GamePageMP.PanelHint<5>"
+msgstr "서버의 설정을 설정합니다..."
+
+msgid "UT2K4GamePageMP.MPFooter.PrimaryCaption"
+msgstr "듣기"
+
+msgid "UT2K4GamePageMP.MPFooter.PrimaryHint"
+msgstr "현재 설정된 설정으로 듣기 서버를 시작합니다."
+
+msgid "UT2K4GamePageMP.MPFooter.SecondaryCaption"
+msgstr "전용"
+
+msgid "UT2K4GamePageMP.MPFooter.SecondaryHint"
+msgstr "현재 설정된 설정으로 전용 서버를 시작합니다."
+
+msgid "UT2K4GamePageSP.PageCaption"
+msgstr "인스턴트 액션"
+
+msgid "UT2K4GamePageSP.SPFooter.PrimaryCaption"
+msgstr "플레이"
+
+msgid "UT2K4GamePageSP.SPFooter.PrimaryHint"
+msgstr "현재 설정된 설정으로 매치를 시작합니다."
+
+msgid "UT2K4GamePageSP.SPFooter.SecondaryCaption"
+msgstr "관전"
+
+msgid "UT2K4GamePageSP.SPFooter.SecondaryHint"
+msgstr "현재 설정된 설정으로 매치를 관전합니다."
+
+msgid "UT2K4GenericMessageBox.DialogText.Caption"
+msgstr "경고"
+
+msgid "UT2K4GenericMessageBox.OkButton.Caption"
+msgstr "확인"
+
+msgid "UT2K4GetDataMenu.CancelButton.Caption"
+msgstr "취소"
+
+msgid "UT2K4GetDataMenu.CancelButton.Hint"
+msgstr "변경된 설정을 취소하고 메뉴를 닫습니다."
+
+msgid "UT2K4GetPassword.IncorrectPassword"
+msgstr "패스워드가 틀렸습니다.  다시 시도해 보시기 바랍니다."
+
+msgid "UT2K4GetPassword.GetPassFail.Caption"
+msgstr "취소"
+
+msgid "UT2K4GetPassword.GetPassLabel.Caption"
+msgstr "이 서버에 참가하기 위해선 패스워드가 필요합니다."
+
+msgid "UT2K4GetPassword.GetPassPW.Caption"
+msgstr "서버 패스워드"
+
+msgid "UT2K4GetPassword.GetPassRetry.Caption"
+msgstr "확인"
+
+msgid "UT2K4IRCLink.InvalidAddressText"
+msgstr "잘못된 서버 주소, 연결 취소 중."
+
+msgid "UT2K4IRCLink.ErrorBindingText"
+msgstr "로컬 포트 바인딩 오류, 연결 취소 중."
+
+msgid "UT2K4IRCLink.ResolveFailedText"
+msgstr "서버 주소 분석 실패, 연결 취소 중."
+
+msgid "UT2K4IRCLink.ConnectedText"
+msgstr "연결되었습니다."
+
+msgid "UT2K4IRCLink.ConnectingToText"
+msgstr "연결 중입니다"
+
+msgid "UT2K4IRCLink.TimeOutError"
+msgstr "서버 연결 시간 초과."
+
+msgid "UT2K4IRCLink.InviteString"
+msgstr "님이 당신을 초대하였습니다"
+
+msgid "UT2K4IRC_ChanKey.EditCaption"
+msgstr "채널 키: "
+
+msgid "UT2K4IRC_ChanKey.EditHint"
+msgstr "채널 키를 입력하세요."
+
+msgid "UT2K4IRC_ChanKey.msgCaption"
+msgstr "%chan%은 보호키가 필요합니다."
+
+msgid "UT2K4IRC_Page.HasLeftText"
+msgstr "%Name%님이 %Chan%채널에서 나가셨습니다."
+
+msgid "UT2K4IRC_Page.HasJoinedText"
+msgstr "%Name%님이 %Chan%채널에 조인하셨습니다."
+
+msgid "UT2K4IRC_Page.WasKickedByText"
+msgstr "%Kicked%님은 %Kicker%님에 의해 추방 당하셨습니다. ( %Reason% )."
+
+msgid "UT2K4IRC_Page.NowKnownAsText"
+msgstr "%OldName%님이 %NewName%님으로 이름을 변경했습니다."
+
+msgid "UT2K4IRC_Page.QuitText"
+msgstr "*** %Name%님이 나가셨습니다 ( %Reason% )"
+
+msgid "UT2K4IRC_Page.SetsModeText"
+msgstr "*** %Name%님이 다음 모드로 설정하셨습니다:  %mode%"
+
+msgid "UT2K4IRC_Page.NewTopicText"
+msgstr "토픽"
+
+msgid "UT2K4InGameChat.WindowName"
+msgstr "인-게임 대화"
+
+msgid "UT2K4InGameChat.ebSend.Caption"
+msgstr "의 말: "
+
+msgid "UT2K4InGameChat.ebSend.Hint"
+msgstr "팀메세지를 보내기 위해 메세지앞에 점(.)을 붙이거나, 명령을 위해 슬래쉬(/)을 붙입니다."
+
+msgid "UT2K4InternetSettingsPage.InternetSettingsCancelButton.Caption"
+msgstr "취소"
+
+msgid "UT2K4InternetSettingsPage.InternetSettingsOKButton.Caption"
+msgstr "확인"
+
+msgid "UT2K4InternetSettingsPage.NetspeedComboBox.Caption"
+msgstr "넷스피드: "
+
+msgid "UT2K4InternetSettingsPage.PlayerNameEditbox.Caption"
+msgstr "플레이어 이름: "
+
+msgid "UT2K4InvasionWaveConfig.DiffHint"
+msgstr "파상 공격이 얼마나 강력한지"
+
+msgid "UT2K4InvasionWaveConfig.DurationHint"
+msgstr "파상 공격이 얼마나 지속될지"
+
+msgid "UT2K4InvasionWaveConfig.MaxInvaderHint"
+msgstr "파상 공격동안 생성될 최대 몬스터의 숫자."
+
+msgid "UT2K4InvasionWaveConfig.AIHint"
+msgstr "허가된/허가되지 않은 몬스터"
+
+msgid "UT2K4InvasionWaveConfig.WaveMonsters[0].mName"
+msgstr "번데기"
+
+msgid "UT2K4InvasionWaveConfig.WaveMonsters[1].mName"
+msgstr "날카롭게 공격하는 파리"
+
+msgid "UT2K4InvasionWaveConfig.WaveMonsters[2].mName"
+msgstr "만타"
+
+msgid "UT2K4InvasionWaveConfig.WaveMonsters[3].mName"
+msgstr "크랄"
+
+msgid "UT2K4InvasionWaveConfig.WaveMonsters[4].mName"
+msgstr "엘리트 크랄"
+
+msgid "UT2K4InvasionWaveConfig.WaveMonsters[5].mName"
+msgstr "가스백"
+
+msgid "UT2K4InvasionWaveConfig.WaveMonsters[6].mName"
+msgstr "브루트"
+
+msgid "UT2K4InvasionWaveConfig.WaveMonsters[7].mName"
+msgstr "스카즈"
+
+msgid "UT2K4InvasionWaveConfig.WaveMonsters[8].mName"
+msgstr "거대한 짐승"
+
+msgid "UT2K4InvasionWaveConfig.WaveMonsters[9].mName"
+msgstr "아이스 스카즈"
+
+msgid "UT2K4InvasionWaveConfig.WaveMonsters[10].mName"
+msgstr "파이어 스카즈"
+
+msgid "UT2K4InvasionWaveConfig.WaveMonsters[11].mName"
+msgstr "워로드"
+
+msgid "UT2K4InvasionWaveConfig.WaveMonsters[12].mName"
+msgstr "번데기"
+
+msgid "UT2K4InvasionWaveConfig.WaveMonsters[13].mName"
+msgstr "번데기"
+
+msgid "UT2K4InvasionWaveConfig.WaveMonsters[14].mName"
+msgstr "날카롭게 공격하는 파리"
+
+msgid "UT2K4InvasionWaveConfig.WaveMonsters[15].mName"
+msgstr "날카롭게 공격하는 파리"
+
+msgid "UT2K4InvasionWaveConfig.CancelButton.Caption"
+msgstr "취소"
+
+msgid "UT2K4InvasionWaveConfig.CancelButton.Hint"
+msgstr "변경된 설정을 취소하고 메뉴를 닫습니다."
+
+msgid "UT2K4InvasionWaveConfig.CloseWindow.Caption"
+msgstr "적용"
+
+msgid "UT2K4InvasionWaveConfig.CloseWindow.Hint"
+msgstr "변경된 설정을 저장하고 메뉴를 닫습니다."
+
+msgid "UT2K4InvasionWaveConfig.WaveNumber.Caption"
+msgstr "파상 공격 번호."
+
+msgid "UT2K4InvasionWaveConfig.WaveNumber.Hint"
+msgstr "설정하고자 하는 파상 공격을 선택하세요"
+
+msgid "UT2K4MidGameMenu.LeaveMPButtonText"
+msgstr "연결 끊기"
+
+msgid "UT2K4MidGameMenu.LeaveSPButtonText"
+msgstr "게임 몰수"
+
+msgid "UT2K4MidGameMenu.LeaveEntryButtonText"
+msgstr "서버 브라우저"
+
+msgid "UT2K4MidGameMenu.AddFavoriteButton.Caption"
+msgstr "즐겨찾기에 추가"
+
+msgid "UT2K4MidGameMenu.BrowserButton.Caption"
+msgstr "서버 브라우저"
+
+msgid "UT2K4MidGameMenu.ChangeTeamButton.Caption"
+msgstr "팀 바꾸기"
+
+msgid "UT2K4MidGameMenu.ContMatchButton.Caption"
+msgstr "계속하기"
+
+msgid "UT2K4MidGameMenu.KickVotingButton.Caption"
+msgstr "추방 투표"
+
+msgid "UT2K4MidGameMenu.MapVotingButton.Caption"
+msgstr "맵 투표"
+
+msgid "UT2K4MidGameMenu.MatchSetupButton.Caption"
+msgstr "매치 설정"
+
+msgid "UT2K4MidGameMenu.QuitGameButton.Caption"
+msgstr "UT2004 끝내기"
+
+msgid "UT2K4MidGameMenu.SettingsButton.Caption"
+msgstr "설정"
+
+msgid "UT2K4MidGameMenu.VotingButton.Caption"
+msgstr "투표..."
+
+msgid "UT2K4ModFooter.BB1.Caption"
+msgstr "활성화시키기"
+
+msgid "UT2K4ModFooter.BB1.Hint"
+msgstr "이 모드를 활성화 시킵니다."
+
+msgid "UT2K4ModFooter.BB2.Caption"
+msgstr "웹 사이트 가기"
+
+msgid "UT2K4ModFooter.BB2.Hint"
+msgstr "선택한 모드의 웹사이트 가기"
+
+msgid "UT2K4ModFooter.BB3.Caption"
+msgstr "다운로드"
+
+msgid "UT2K4ModFooter.BB3.Hint"
+msgstr "오우니지 맵 다운로드하기"
+
+msgid "UT2K4ModFooter.BB4.Caption"
+msgstr "데모보기"
+
+msgid "UT2K4ModFooter.BB4.Hint"
+msgstr "선택된 데모를 관전합니다."
+
+msgid "UT2K4ModFooter.BB5.Caption"
+msgstr "AVI 만들기"
+
+msgid "UT2K4ModFooter.BB5.Hint"
+msgstr "선택되 데모를 DIVX AVI로 변환합니다"
+
+msgid "UT2K4ModFooter.BackB.Caption"
+msgstr "뒤로"
+
+msgid "UT2K4ModFooter.BackB.Hint"
+msgstr "이전메뉴로 돌아가기"
+
+msgid "UT2K4ModFooter.BB66.Caption"
+msgstr "동영상보기"
+
+msgid "UT2K4ModFooter.BB66.Hint"
+msgstr "선택한 동영상보기 "
+
+msgid "UT2K4ModsAndDemos.CommunityMessageHeader"
+msgstr ""이 페이지는 UT2004 커뮤니티 행사와 유저의 멋진 맵을 제공합니다. 더욱 자세한 내용은 Unreal의 공식 웹사이트인 http://www.unrealtournament.com 로 접속하기 바랍니다."
+
+msgid "UT2K4ModsAndDemos.ConnectFailed"
+msgstr "UT2004 마스터 서버를 찾을 수 없습니다.  나중에 다시 시도하여 주십시오."
+
+msgid "UT2K4ModsAndDemos.ConnectTimeout"
+msgstr "UT2004 마스터 서버의 응답이 없습니다."
+
+msgid "UT2K4ModsAndDemos.PanelCaption<0>"
+msgstr "뉴스"
+
+msgid "UT2K4ModsAndDemos.PanelCaption<1>"
+msgstr "유저 모드"
+
+msgid "UT2K4ModsAndDemos.PanelCaption<2>"
+msgstr "오우니지 맵"
+
+msgid "UT2K4ModsAndDemos.PanelCaption<3>"
+msgstr "데모"
+
+msgid "UT2K4ModsAndDemos.PanelCaption<4>"
+msgstr "동영상"
+
+msgid "UT2K4ModsAndDemos.PanelHint<0>"
+msgstr "UT2004 커뮤니티에서 최신 정보를 얻을 수 있습니다..."
+
+msgid "UT2K4ModsAndDemos.PanelHint<1>"
+msgstr "이미 설치된 유저 모드를 활성화 시킵니다..."
+
+msgid "UT2K4ModsAndDemos.PanelHint<2>"
+msgstr "Epic 추천....."
+
+msgid "UT2K4ModsAndDemos.PanelHint<3>"
+msgstr "이전에 녹화된 데모 파일을 재생합니다..."
+
+msgid "UT2K4ModsAndDemos.ModHeader.Caption"
+msgstr "UT2004 커뮤니티"
+
+msgid "UT2K4Movies.DefaultItems<0>.MapName"
+msgstr "MOV-UT2004-Intro"
+
+msgid "UT2K4Movies.DefaultItems<0>.Title"
+msgstr "UT2004 싱글 플레이어 인트로 동영상"
+
+msgid "UT2K4Movies.DefaultItems<0>.Author"
+msgstr "Epic Games"
+
+msgid "UT2K4Movies.DefaultItems<1>.MapName"
+msgstr "MOV-UT2-Intro"
+
+msgid "UT2K4Movies.DefaultItems<1>.Title"
+msgstr "UT2003 싱글 플레이어 인트로 동영상"
+
+msgid "UT2K4Movies.DefaultItems<1>.Author"
+msgstr "Epic Games"
+
+msgid "UT2K4Movies.DefaultItems<2>.MapName"
+msgstr "TUT-BR"
+
+msgid "UT2K4Movies.DefaultItems<2>.Title"
+msgstr "군사 튜토리얼"
+
+msgid "UT2K4Movies.DefaultItems<2>.Author"
+msgstr "Epic Games"
+
+msgid "UT2K4Movies.DefaultItems<3>.MapName"
+msgstr "TUT-CTF"
+
+msgid "UT2K4Movies.DefaultItems<3>.Title"
+msgstr "캡쳐 더 플래그 튜토리얼"
+
+msgid "UT2K4Movies.DefaultItems<3>.Author"
+msgstr "Epic Games"
+
+msgid "UT2K4Movies.DefaultItems<4>.MapName"
+msgstr "TUT-DM"
+
+msgid "UT2K4Movies.DefaultItems<4>.Title"
+msgstr "데스 매치 튜토리얼"
+
+msgid "UT2K4Movies.DefaultItems<4>.Author"
+msgstr "Epic Games"
+
+msgid "UT2K4Movies.DefaultItems<5>.MapName"
+msgstr "TUT-DOM"
+
+msgid "UT2K4Movies.DefaultItems<5>.Title"
+msgstr "이중 제압 튜토리얼"
+
+msgid "UT2K4Movies.DefaultItems<5>.Author"
+msgstr "Epic Games"
+
+msgid "UT2K4Movies.DefaultItems<6>.MapName"
+msgstr "TUT-ONS"
+
+msgid "UT2K4Movies.DefaultItems<6>.Title"
+msgstr "온슬롯 튜토리얼"
+
+msgid "UT2K4Movies.DefaultItems<6>.Author"
+msgstr "Epic Games"
+
+msgid "UT2K4Movies.lNoPreview.Caption"
+msgstr "프리뷰가 없습니다"
+
+msgid "UT2K4Movies.lbMaps.Hint"
+msgstr "동영상을 선택하여 프리뷰와 설명을 볼 수 있습니다. 동영상은 더블 클릭을 하면 볼 수 있습니다."
+
+msgid "UT2K4Movies.sbMaps.Caption"
+msgstr "동영상 모음"
+
+msgid "UT2K4Movies.sbPreview.Caption"
+msgstr "프리뷰"
+
+msgid "UT2K4Movies.sbScroll.Caption"
+msgstr "동영상 설명"
+
+msgid "UT2K4NetworkStatusMsg.StatusMessages[0]"
+msgstr "CD-Key 가 맞지 않습니다.!|| 마스터서버에 의해 당신의 CD-Key가 잘못된 CD-Key 이거나, 현재 사용중인 CD-Key로 확인되었습니다. 문제가 계속 발생시 아타리 테크니컬 서포트에 연락하기시 바랍니다."
+
+msgid "UT2K4NetworkStatusMsg.StatusMessages[1]"
+msgstr "접속에 실패했습니다!||언리얼 토너먼트 2004 마스터서버와 연결할 수 없습니다. 인터넷 연결 상태를 검사한 후 재접속 하시기 바랍니다."
+
+msgid "UT2K4NetworkStatusMsg.StatusMessages[2]"
+msgstr "접속 시간 초과!||언리얼 토너먼트 2004 마스터 서버와의 통신이 중단되었습니다. 인터넷 연결 상태를 재점검 한후 재접속 하십기 바랍니다."
+
+msgid "UT2K4NetworkStatusMsg.StatusMessages[3]"
+msgstr "업그레이드 하시기 바랍니다."
+
+msgid "UT2K4NetworkStatusMsg.StatusMessages[4]"
+msgstr "클라이트가 개발모드중입니다. 당신의 클라이언트가 현재 개발모드로 실행중이여서, 마스터 서버연결이 제한되었습니다. 다시 게임을 재부팅하시고 문제를 일으킬만한 SET 커맨드 사용을 금해주십시요. 문제가 계속될 시 아타리 테크니컬 서포트에 연락하시기 바랍니다."
+
+msgid "UT2K4NetworkStatusMsg.StatusMessages[5]"
+msgstr "변경된 클라이언트!|| 당신의 언리얼 토너먼트 2004 파일이 변경된 듯 합니다. 이 문제로 인해, 마스터 서버에 연결이 제한되었습니다. 문제가 계속될 시, 게임을 재설치 하시거나, 최신 패치를 설치해 보시기 바랍니다."
+
+msgid "UT2K4NetworkStatusMsg.StatusMessages[6]"
+msgstr "금지된 클라이언트!|| 당신의 CD-KEY는 마스터 서버로 부터 금지되었습니다. 금지기간은 %data%"
+
+msgid "UT2K4NetworkStatusMsg.StatusMessages[7]"
+msgstr "현재 서버가 가득찼습니다.잠시후 다시 시도해 주시거나, 관전이 허용된 서버일 경우 관전자로 접속을 시도해 보시기 바랍니다."
+
+msgid "UT2K4NetworkStatusMsg.StatusMessages[8]"
+msgstr "서버 관리자가 당신이 이 서버에 접속하는것을 금지했습니다. 이런 조치가 부당하다고 느껴진다면, 관리자에게 이메일을 보내시기 바랍니다. 관리자 메일 : [%data%]"
+
+msgid "UT2K4NetworkStatusMsg.StatusMessages[9]"
+msgstr "복제된 UT2004로는 서버에 접속할 수 없습니다."
+
+msgid "UT2K4NetworkStatusMsg.StatusMessages[10]"
+msgstr "로그인 동안 치명적인 문제가 발생하여 서버 접속이 취소되었습니다.||이유 : %data%"
+
+msgid "UT2K4NetworkStatusMsg.StatusMessages[11]"
+msgstr "게임에서 강제적으로 추방당했습니다.||이유 : %data%"
+
+msgid "UT2K4NetworkStatusMsg.StatusMessages[12]"
+msgstr "서버 관리자가 현재 게임의 나머지 플레이어를 위해 당신의 접속을 금지시켰습니다. 이런 조치가 부당하다고 느껴진다면, 관리자에게 이메일을 보내시기 바랍니다. 관리자 메일 :|[%data%]."
+
+msgid "UT2K4NetworkStatusMsg.StatusMessages[13]"
+msgstr "당신이 관리자에 의해 이 서버에 접속하는것을 영구적으로 금지당했습니다. 이런 조치가 부당하다고 느껴진다면, 관리자에게 이메일을 보내시기 바랍니다. 관리자 메일 :|[%data%]."
+
+msgid "UT2K4NetworkStatusMsg.StatusTitle[0]"
+msgstr "잘못된 CD-Key"
+
+msgid "UT2K4NetworkStatusMsg.StatusTitle[1]"
+msgstr "접속 실패"
+
+msgid "UT2K4NetworkStatusMsg.StatusTitle[2]"
+msgstr "접속 시간 초과"
+
+msgid "UT2K4NetworkStatusMsg.StatusTitle[3]"
+msgstr "업그레이드 하시기 바랍니다."
+
+msgid "UT2K4NetworkStatusMsg.StatusTitle[4]"
+msgstr "개발자 모드"
+
+msgid "UT2K4NetworkStatusMsg.StatusTitle[5]"
+msgstr "변경된 클라이언트"
+
+msgid "UT2K4NetworkStatusMsg.StatusTitle[6]"
+msgstr "당신은 접속 금지 당했습니다."
+
+msgid "UT2K4NetworkStatusMsg.StatusTitle[7]"
+msgstr "서버가 꽉 찼습니다."
+
+msgid "UT2K4NetworkStatusMsg.StatusTitle[8]"
+msgstr "당신은 접속 금지 당했습니다."
+
+msgid "UT2K4NetworkStatusMsg.StatusTitle[9]"
+msgstr "호환되지 않는 버전"
+
+msgid "UT2K4NetworkStatusMsg.StatusTitle[10]"
+msgstr "로그인 동안 문제발생"
+
+msgid "UT2K4NetworkStatusMsg.StatusTitle[11]"
+msgstr "추방"
+
+msgid "UT2K4NetworkStatusMsg.StatusTitle[12]"
+msgstr "일정기간 접속 금지"
+
+msgid "UT2K4NetworkStatusMsg.StatusTitle[13]"
+msgstr "영구적인 접속 금지"
+
+msgid "UT2K4NetworkStatusMsg.WindowName"
+msgstr "네트워크 접속 중단"
+
+msgid "UT2K4OnslaughtLoginMenu.OnslaughtMapPanel.Caption"
+msgstr "맵"
+
+msgid "UT2K4OnslaughtLoginMenu.OnslaughtMapPanel.Hint"
+msgstr "이 지역 맵"
+
+msgid "UT2K4OnslaughtPowerLinkDesigner.Hint"
+msgstr "하나의 파워코어나 파워노드를 클릭하여 선택한 후 다른 파워코어나 파워노드를 클릭하여 선택하게되면, 선택된 파워노드나 파워코드 사이에 링크가 생성됩니다."
+
+msgid "UT2K4OnslaughtPowerLinkDesigner.ClearButton.Caption"
+msgstr "링크 삭제"
+
+msgid "UT2K4OnslaughtPowerLinkDesigner.ClearButton.Hint"
+msgstr "모든 링크들을 맵에서 삭제합니다."
+
+msgid "UT2K4OnslaughtPowerLinkDesigner.CloseButton.Caption"
+msgstr "닫기"
+
+msgid "UT2K4OnslaughtPowerLinkDesigner.DeleteSetupButton.Hint"
+msgstr "현재 선택된 링크설정을 지웁니다."
+
+msgid "UT2K4OnslaughtPowerLinkDesigner.DeleteSetupButton.Caption"
+msgstr "삭제"
+
+msgid "UT2K4OnslaughtPowerLinkDesigner.ExportButton.Caption"
+msgstr "UnrealEd로 보내기"
+
+msgid "UT2K4OnslaughtPowerLinkDesigner.ExportButton.Hint"
+msgstr "레벨 디자이너 전용: 현재의 링크 설정을 클립보드로 보냅니다. 그 다음에 UnrealEd에서 맵을 열고 복사하여 오피셜 링크 설정 액터를 만들어, 당신의 맵에 링크 설정을 오피셜 링크 설정으로 만듭니다."
+
+msgid "UT2K4OnslaughtPowerLinkDesigner.LinkDesignerMap.Hint"
+msgstr "아무 파워코어나 파워노드를 클릭하여 선택한 후 다른 파워코어나 파워노드를 클릭하여 선택하면, 선택된 파워노드나 파워코드 사이에 링크가 생성됩니다."
+
+msgid "UT2K4OnslaughtPowerLinkDesigner.SaveSetupButton.Caption"
+msgstr "저장"
+
+msgid "UT2K4OnslaughtPowerLinkDesigner.SaveSetupButton.Hint"
+msgstr "현재의 링크 셋업을 저장합니다."
+
+msgid "UT2K4OnslaughtPowerLinkDesigner.SetupNameBox.Caption"
+msgstr "이름"
+
+msgid "UT2K4OnslaughtPowerLinkDesigner.SetupNameBox.Hint"
+msgstr "이 링크 설정의 이름. 이름을 입력하고 저장을 눌러 새로운 링크 설정을 만듭니다."
+
+msgid "UT2K4OnslaughtPowerLinkDesigner.LabelMaxPlayers.Caption"
+msgstr "최대 플레이어의 수"
+
+msgid "UT2K4OnslaughtPowerLinkDesigner.LabelMinPlayers.Caption"
+msgstr "최소 플레이어의 수"
+
+msgid "UT2K4Ownage.sb1.Caption"
+msgstr "오우니지 맵"
+
+msgid "UT2K4Ownage.sb2.Caption"
+msgstr "맵 세부사항"
+
+msgid "UT2K4PerformWarn.DialogText.Caption"
+msgstr "경고"
+
+msgid "UT2K4PerformWarn.DialogText2.Caption"
+msgstr "설정값 변경은 게임 성능에 영향을 줄 수 있습니다."
+
+msgid "UT2K4PerformWarn.HideCheckbox.Caption"
+msgstr "이 경고를 다시 나타나지 않게 합니다"
+
+msgid "UT2K4PerformWarn.HideCheckbox.Hint"
+msgstr "설정 메뉴의 설정값을 변경할 때 경고 메시지를 보이지 않게 합니다"
+
+msgid "UT2K4PerformWarn.OkButton.Caption"
+msgstr "확인"
+
+msgid "UT2K4PlayInfoPanel.EditText"
+msgstr "편집"
+
+msgid "UT2K4PlayerLoginMenu.Panels<0>.Caption"
+msgstr "게임"
+
+msgid "UT2K4PlayerLoginMenu.Panels<0>.Hint"
+msgstr "게임콘트롤 설정"
+
+msgid "UT2K4PlayerLoginMenu.Panels<1>.Caption"
+msgstr "MOTD"
+
+msgid "UT2K4PlayerLoginMenu.Panels<1>.Hint"
+msgstr "오늘의 메시지"
+
+msgid "UT2K4PlayerLoginMenu.Panels<2>.Caption"
+msgstr "서버 정보"
+
+msgid "UT2K4PlayerLoginMenu.Panels<2>.Hint"
+msgstr "게임 설정과 현재 맵 로테이션 설정"
+
+msgid "UT2K4PlayerLoginMenu.Panels<3>.Caption"
+msgstr "통신"
+
+msgid "UT2K4PlayerLoginMenu.Panels<3>.Hint"
+msgstr "다른 플레이어와의 통신방법 관리"
+
+msgid "UT2K4PlayerLoginMenu.Panels<4>.Caption"
+msgstr "도움"
+
+msgid "UT2K4PlayerLoginMenu.Panels<4>.Hint"
+msgstr "유용한 힌트"
+
+msgid "UT2K4PlayerLoginMenu.SPRulesPanel.Caption"
+msgstr "규칙"
+
+msgid "UT2K4PlayerLoginMenu.SPRulesPanel.Hint"
+msgstr "게임 설정"
+
+msgid "UT2K4QuickPlay.DifficultyOptions<0>"
+msgstr "초보자"
+
+msgid "UT2K4QuickPlay.DifficultyOptions<1>"
+msgstr "보통"
+
+msgid "UT2K4QuickPlay.DifficultyOptions<2>"
+msgstr "전문가"
+
+msgid "UT2K4QuickPlay.SearchingText"
+msgstr "검색 중..."
+
+msgid "UT2K4QuickPlay.ReadyText"
+msgstr "준비"
+
+msgid "UT2K4QuickPlay.ConnectText"
+msgstr "검색"
+
+msgid "UT2K4QuickPlay.CancelText"
+msgstr "취소"
+
+msgid "UT2K4QuickPlay.ConnectHint"
+msgstr "게임타입과 난이도를 선택하고 \"검색\"을 클릭하시면 가장 빠른 서버 검색을 시작하게 됩니다."
+
+msgid "UT2K4QuickPlay.CancelHint"
+msgstr "’퀵 조인’ 검색을 취소합니다"
+
+msgid "UT2K4QuickPlay.BeginningSearchText"
+msgstr "잠시만 기다리세요...다음 게임 타입에 대한 서버의 응답을 기다리는 중입니다:"
+
+msgid "UT2K4QuickPlay.AuthFailedText"
+msgstr "인증 실패!  나중에 다시 시도해 보시기 바랍니다..."
+
+msgid "UT2K4QuickPlay.ServerCountText"
+msgstr "받음/전체 -  %NumReceived%/%TotalServers%"
+
+msgid "UT2K4QuickPlay.SearchCancelledText"
+msgstr "검색이 취소되었습니다!"
+
+msgid "UT2K4QuickPlay.ConnectionFailedText"
+msgstr "연결 실패 - 마스터 서버에 연결할 수 없습니다. 네트워크 연결 상태를 확인하고 다시 시도해 주세요!"
+
+msgid "UT2K4QuickPlay.TimedOutText"
+msgstr "요청에 대한 마스터 서버의 응답이 너무 지연되었습니다. 다시 시도해 주세요."
+
+msgid "UT2K4QuickPlay.NoServersReceivedText"
+msgstr "죄송합니다, 선택하신 게임 타입에 맞는 서버를 찾을 수 없습니다!"
+
+msgid "UT2K4QuickPlay.NoValidText"
+msgstr "서버의 응답을 기다리는 동안 알수 없는 에러가 발생했습니다! 다시 시도하시기 바랍니다..."
+
+msgid "UT2K4QuickPlay.WindowName"
+msgstr "퀵 플레이"
+
+msgid "UT2K4QuickPlay.DifficultyLevel.Caption"
+msgstr "난이도"
+
+msgid "UT2K4QuickPlay.DifficultyLevel.Hint"
+msgstr "검색할 게임의 난이도 선택. UT2004 초보자라면 ‘초보자’ 난이도를 선택을 권장합니다."
+
+msgid "UT2K4QuickPlay.GameType.Caption"
+msgstr "게임 타입"
+
+msgid "UT2K4QuickPlay.GameType.Hint"
+msgstr "플레이 할 게임 타입 선택"
+
+msgid "UT2K4QuickPlay.QuickConnectTitle.Caption"
+msgstr "퀵 조인"
+
+msgid "UT2K4QuickPlay.QuickPlayClose.Caption"
+msgstr "닫기"
+
+msgid "UT2K4QuickPlay.QuickPlayClose.Hint"
+msgstr "이 창을 닫습니다"
+
+msgid "UT2K4QuitPage.cNoButton.Caption"
+msgstr "아니오"
+
+msgid "UT2K4QuitPage.cQuitDesc.Caption"
+msgstr "정말 끝내시겠습니까?"
+
+msgid "UT2K4QuitPage.cYesButton.Caption"
+msgstr "예"
+
+msgid "UT2K4SPTab_Base.CaptionPlay"
+msgstr "플레이"
+
+msgid "UT2K4SPTab_Base.CaptionLoad"
+msgstr "불러오기"
+
+msgid "UT2K4SPTab_Base.CaptionCreate"
+msgstr "새로 만들기"
+
+msgid "UT2K4SPTab_Base.CaptionDone"
+msgstr "마침"
+
+msgid "UT2K4SPTab_Base.CaptionCancel"
+msgstr "취소"
+
+msgid "UT2K4SPTab_Base.CaptionBack"
+msgstr "뒤로"
+
+msgid "UT2K4SPTab_DetailEnemies.StrengthLabels<0>"
+msgstr "약함"
+
+msgid "UT2K4SPTab_DetailEnemies.StrengthLabels<1>"
+msgstr "보통"
+
+msgid "UT2K4SPTab_DetailEnemies.StrengthLabels<2>"
+msgstr "강함"
+
+msgid "UT2K4SPTab_DetailEnemies.StrengthLabels<3>"
+msgstr "신의 경지"
+
+msgid "UT2K4SPTab_DetailEnemies.StrengthLabels<4>"
+msgstr "유령"
+
+msgid "UT2K4SPTab_DetailEnemies.ColumnHeadings[0]"
+msgstr "이름"
+
+msgid "UT2K4SPTab_DetailEnemies.ColumnHeadings[1]"
+msgstr "매치 횟수"
+
+msgid "UT2K4SPTab_DetailEnemies.ColumnHeadings[2]"
+msgstr "이긴 횟수"
+
+msgid "UT2K4SPTab_DetailEnemies.ColumnHeadings[3]"
+msgstr "순위"
+
+msgid "UT2K4SPTab_DetailEnemies.ColumnHeadings[4]"
+msgstr "강한 정도"
+
+msgid "UT2K4SPTab_DetailEnemies.msgMembers"
+msgstr "멤버:"
+
+msgid "UT2K4SPTab_DetailEnemies.PanelCaption"
+msgstr "상대 팀들"
+
+msgid "UT2K4SPTab_DetailEnemies.SPDEcmFoes.ContextItems<0>"
+msgstr "팀 세부사항"
+
+msgid "UT2K4SPTab_DetailEnemies.SPPsbgFoesBG.Caption"
+msgstr "적 팀"
+
+msgid "UT2K4SPTab_DetailMatch.MatchTitleCaption"
+msgstr "%map% 맵에서의 %gametype% 게임"
+
+msgid "UT2K4SPTab_DetailMatch.msgWon"
+msgstr "%enemies% 팀을 상대로 %map%에서 %gametime%분 동안 펼쳐진 %gametype% 경기에서 승리하셨습니다.|이번 승리로 %PrizeMoney%정도의 상금을 받았습니다. %BonusMoney%  %team_payment%"
+
+msgid "UT2K4SPTab_DetailMatch.msgLost"
+msgstr "%enemies%팀을 상대로 %map%에서 %gametime% 동안 펼쳐진 %gametype% 경기에서 패배했습니다. %BonusMoney% %team_payment%"
+
+msgid "UT2K4SPTab_DetailMatch.msgTeamPayment"
+msgstr "%balance_change%"
+
+msgid "UT2K4SPTab_DetailMatch.msgInjury"
+msgstr "%player%님은 지난 매치에서 부상을 당해, 헬스가 %health% 감소되었습니다. 부상의 치료를 위해선 %treatment% 정도의 비용이 필요합니다."
+
+msgid "UT2K4SPTab_DetailMatch.msgSpecialAwards"
+msgstr "%player%님은 특별상을 수상해 상금을 받았습니다:|        %awards%"
+
+msgid "UT2K4SPTab_DetailMatch.msgBalanceChangeUp"
+msgstr "%balance_absolute%만큼 벌었습니다."
+
+msgid "UT2K4SPTab_DetailMatch.msgBalanceChangeDown"
+msgstr "%balance_absolute%만큼 잃었습니다."
+
+msgid "UT2K4SPTab_DetailMatch.msgPayCheck"
+msgstr "상금 요약:"
+
+msgid "UT2K4SPTab_DetailMatch.msgEarns"
+msgstr "    %player% 님은 %payment%를 벌었습니다."
+
+msgid "UT2K4SPTab_DetailMatch.msgBonusMoneyWon"
+msgstr " 추가적으로 당신은 %BonusMoney%만큼의 보너스 머니 받았습니다."
+
+msgid "UT2K4SPTab_DetailMatch.msgBonusMoneyLost"
+msgstr " 그러나 당신은 %BonusMoney%만큼 보너스 머니를 받았으며,"
+
+msgid "UT2K4SPTab_DetailMatch.msgBonusOverview"
+msgstr "당신은 다음 액수의 보너스를 받았습니다:"
+
+msgid "UT2K4SPTab_DetailMatch.msgBonusOverviewItem"
+msgstr "    %bonuscount% x %bonusname% %bonusmoney%"
+
+msgid "UT2K4SPTab_DetailMatch.ColumnHeadings[0]"
+msgstr "이름"
+
+msgid "UT2K4SPTab_DetailMatch.ColumnHeadings[1]"
+msgstr "점수"
+
+msgid "UT2K4SPTab_DetailMatch.ColumnHeadings[2]"
+msgstr "사살횟수"
+
+msgid "UT2K4SPTab_DetailMatch.ColumnHeadings[3]"
+msgstr "죽은횟수"
+
+msgid "UT2K4SPTab_DetailMatch.msgSelectChal"
+msgstr "도전할 매치를 선택하십시오"
+
+msgid "UT2K4SPTab_DetailMatch.PanelCaption"
+msgstr "마지막으로 플레이한 매치"
+
+msgid "UT2K4SPTab_DetailMatch.SPDMimgDetailsBg.Caption"
+msgstr "세부사항"
+
+msgid "UT2K4SPTab_DetailMatch.SPLcbChallenges.Hint"
+msgstr "다른팀에 도전 하십시오"
+
+msgid "UT2K4SPTab_DetailMatch.SPLsbgChallengeBg.Caption"
+msgstr "도전"
+
+msgid "UT2K4SPTab_DetailPhantom.VS"
+msgstr "vs"
+
+msgid "UT2K4SPTab_DetailPhantom.msgMatchInfo"
+msgstr "%map% 맵에서 %gametype% 경기"
+
+msgid "UT2K4SPTab_DetailPhantom.msgGameTime"
+msgstr "게임 시간: %gametime% 분"
+
+msgid "UT2K4SPTab_DetailPhantom.msgScore"
+msgstr "점수: %team1% - %team2%"
+
+msgid "UT2K4SPTab_DetailPhantom.PanelCaption"
+msgstr "다른 토너먼트 매치들"
+
+msgid "UT2K4SPTab_DetailPhantom.SPDPcmMatches.ContextItems<0>"
+msgstr "팀 세부사항"
+
+msgid "UT2K4SPTab_DetailPhantom.SPDPimgMatchesBg.Caption"
+msgstr "당신의 매치 경기 동안 이뤄진 다른 토너먼트 매치 경기들"
+
+msgid "UT2K4SPTab_ExtraLadder.PanelCaption"
+msgstr "추가 사항"
+
+msgid "UT2K4SPTab_Ladder.msgSelectChal"
+msgstr "도전할 매치를 선택하십시오"
+
+msgid "UT2K4SPTab_Ladder.PanelCaption"
+msgstr "래더"
+
+msgid "UT2K4SPTab_Ladder.SPLcbChallenges.Hint"
+msgstr "다른 팀에 도전"
+
+msgid "UT2K4SPTab_Ladder.SPLimgLadderBg.Caption"
+msgstr "선택된 래더가 없습니다"
+
+msgid "UT2K4SPTab_Ladder.SPLsbgChallengeBg.Caption"
+msgstr "도전"
+
+msgid "UT2K4SPTab_LadderBase.PrizeMoney"
+msgstr "상금:"
+
+msgid "UT2K4SPTab_LadderBase.EntryFee"
+msgstr "참가비:"
+
+msgid "UT2K4SPTab_LadderBase.NotEnoughPlayers"
+msgstr "이 매치에 참가하기엔 팀원들의 건강상태가 좋지못합니다.|%teammates% 건강한 팀원이 필요합니다, 당신의 헬스는 %healthy% 정도밖에 남아있지 않습니다."
+
+msgid "UT2K4SPTab_LadderBase.BalanceLabel"
+msgstr "소유금:"
+
+msgid "UT2K4SPTab_LadderBase.SPLbtnChallengeMap.Caption"
+msgstr "아레나 변경"
+
+msgid "UT2K4SPTab_LadderBase.SPLbtnChallengeMap.Hint"
+msgstr "이 매치를 위한 다른 아레나를 선택합니다"
+
+msgid "UT2K4SPTab_LadderBase.SPLlblNoMoney.Caption"
+msgstr "이 매치에 참가하기엔 소지금이 부족합니다."
+
+msgid "UT2K4SPTab_LadderBase.SPPsbgDetail.Caption"
+msgstr "세부사항"
+
+msgid "UT2K4SPTab_LadderBase.SPPsbgMatch.Caption"
+msgstr "매치 선택"
+
+msgid "UT2K4SPTab_Profile.NoProfileSelected"
+msgstr "선택된 프로파일이 없습니다..."
+
+msgid "UT2K4SPTab_Profile.ProfileDetails"
+msgstr "팀: %teamname%|리더: %playername%|멤버들: %teammembers%||총 게임 시간: %totaltime% 분|소유금: %credits%||매치 횟수: %matches%|승리: %wins%|팀이 사살한 적의 수: %kills%|팀 멤버들이 죽은 횟수: %deaths%|목표: %Goals%|%sprees%|%multikills%|%specialawards%"
+
+msgid "UT2K4SPTab_Profile.DeleteProfile"
+msgstr "'%profile%'의 프로파일을 지우려고 합니다.||이 프로파일을 삭제하시겠습니까?"
+
+msgid "UT2K4SPTab_Profile.OverloadProfile"
+msgstr "이미 불러온 프로파일이 있습니다.||이 프로파일을 불러오시겠습니까?"
+
+msgid "UT2K4SPTab_Profile.CheatWarning"
+msgstr "경고!|이 프로파일은 당신의 컴퓨터에서 생성된 프로파일 아닙니다.|이 프로파일로는 잠긴 캐릭터들을 사용할 수 없습니다.|이 프로파일을 불러오시겠습니까?"
+
+msgid "UT2K4SPTab_Profile.SpreeLabel[0]"
+msgstr "킬링 스프리:"
+
+msgid "UT2K4SPTab_Profile.SpreeLabel[1]"
+msgstr "램페이지:"
+
+msgid "UT2K4SPTab_Profile.SpreeLabel[2]"
+msgstr "도미네이팅:"
+
+msgid "UT2K4SPTab_Profile.SpreeLabel[3]"
+msgstr "언스토퍼블:"
+
+msgid "UT2K4SPTab_Profile.SpreeLabel[4]"
+msgstr "갓라이크:"
+
+msgid "UT2K4SPTab_Profile.SpreeLabel[5]"
+msgstr "위크드 식:"
+
+msgid "UT2K4SPTab_Profile.MultiKillsLabel[0]"
+msgstr "더블 킬:"
+
+msgid "UT2K4SPTab_Profile.MultiKillsLabel[1]"
+msgstr "멀티 킬:"
+
+msgid "UT2K4SPTab_Profile.MultiKillsLabel[2]"
+msgstr "메가 킬:"
+
+msgid "UT2K4SPTab_Profile.MultiKillsLabel[3]"
+msgstr "울트라 킬:"
+
+msgid "UT2K4SPTab_Profile.MultiKillsLabel[4]"
+msgstr "몬스터 킬:"
+
+msgid "UT2K4SPTab_Profile.MultiKillsLabel[5]"
+msgstr "루디크러스 킬:"
+
+msgid "UT2K4SPTab_Profile.MultiKillsLabel[6]"
+msgstr "홀리 쉿!:"
+
+msgid "UT2K4SPTab_Profile.PanelCaption"
+msgstr "프로파일"
+
+msgid "UT2K4SPTab_Profile.SPPbtnCreate.Caption"
+msgstr "새로 만들기"
+
+msgid "UT2K4SPTab_Profile.SPPbtnCreate.Hint"
+msgstr "새 프로파일을 만듭니다"
+
+msgid "UT2K4SPTab_Profile.SPPbtnDelete.Caption"
+msgstr "삭제"
+
+msgid "UT2K4SPTab_Profile.SPPbtnDelete.Hint"
+msgstr "선택된 프로파일을 삭제합니다"
+
+msgid "UT2K4SPTab_Profile.SPPbtnHighScores.Caption"
+msgstr "하이 스코어"
+
+msgid "UT2K4SPTab_Profile.SPPbtnHighScores.Hint"
+msgstr "하이 스코어를 봅니다"
+
+msgid "UT2K4SPTab_Profile.SPPlbProfiles.Hint"
+msgstr "프로파일을 선택합니다"
+
+msgid "UT2K4SPTab_Profile.SPPsbDetailsBg.Caption"
+msgstr "세부사항"
+
+msgid "UT2K4SPTab_Profile.SPPsbProfiles.Caption"
+msgstr "프로파일"
+
+msgid "UT2K4SPTab_ProfileNew.DefaultTeamName"
+msgstr "팀"
+
+msgid "UT2K4SPTab_ProfileNew.ErrorProfileExists"
+msgstr "'%profile%'(이)라는 이름의 프로파일이 이미 존재합니다!"
+
+msgid "UT2K4SPTab_ProfileNew.ErrorCantCreateProfile"
+msgstr "프로파일 만들기 실패"
+
+msgid "UT2K4SPTab_ProfileNew.DifficultyLevels[0]"
+msgstr "초보"
+
+msgid "UT2K4SPTab_ProfileNew.DifficultyLevels[1]"
+msgstr "평균"
+
+msgid "UT2K4SPTab_ProfileNew.DifficultyLevels[2]"
+msgstr "경험자"
+
+msgid "UT2K4SPTab_ProfileNew.DifficultyLevels[3]"
+msgstr "능숙함"
+
+msgid "UT2K4SPTab_ProfileNew.DifficultyLevels[4]"
+msgstr "교관"
+
+msgid "UT2K4SPTab_ProfileNew.DifficultyLevels[5]"
+msgstr "마스터풀"
+
+msgid "UT2K4SPTab_ProfileNew.DifficultyLevels[6]"
+msgstr "인휴먼"
+
+msgid "UT2K4SPTab_ProfileNew.DifficultyLevels[7]"
+msgstr "갓라이크"
+
+msgid "UT2K4SPTab_ProfileNew.PanelCaption"
+msgstr "새 프로파일"
+
+msgid "UT2K4SPTab_ProfileNew.SPNbtnNextSkin.Hint"
+msgstr "새로운 캐릭터를 선택합니다"
+
+msgid "UT2K4SPTab_ProfileNew.SPNbtnNextSponsor.Hint"
+msgstr "새로운 팀의 심벌을 선택합니다"
+
+msgid "UT2K4SPTab_ProfileNew.SPNbtnPrevSkin.Hint"
+msgstr "새로운 캐릭터를 선택합니다"
+
+msgid "UT2K4SPTab_ProfileNew.SPNbtnPrevSponsor.Hint"
+msgstr "새로운 팀의 심벌을 선택합니다"
+
+msgid "UT2K4SPTab_ProfileNew.SPNclPlayerSkins.Hint"
+msgstr "화살표 버튼을 사용해 새로운 캐릭터를 선택 할 수 있습니다"
+
+msgid "UT2K4SPTab_ProfileNew.SPNilSponsor.Hint"
+msgstr "화살표 버튼을 사용해 팀 스폰서를 변경할 수 있습니다"
+
+msgid "UT2K4SPTab_ProfileNew.SPNimgEditBg.Caption"
+msgstr "프로파일"
+
+msgid "UT2K4SPTab_ProfileNew.SPNimgPortraitBack.Caption"
+msgstr "포트레이트"
+
+msgid "UT2K4SPTab_ProfileNew.SPNimgSponsorBack.Caption"
+msgstr "팀 심볼"
+
+msgid "UT2K4SPTab_ProfileNew.SPNmcDifficulty.Caption"
+msgstr "난이도: "
+
+msgid "UT2K4SPTab_ProfileNew.SPNmcDifficulty.Hint"
+msgstr "난이도를 조정합니다"
+
+msgid "UT2K4SPTab_ProfileNew.SPNmeName.Caption"
+msgstr "플레이어 이름: "
+
+msgid "UT2K4SPTab_ProfileNew.SPNmeName.Hint"
+msgstr "캐릭터의 이름을 설정합니다"
+
+msgid "UT2K4SPTab_ProfileNew.SPNmeTeam.Caption"
+msgstr "팀 이름: "
+
+msgid "UT2K4SPTab_ProfileNew.SPNmeTeam.Hint"
+msgstr "팀의 이름을 설정합니다"
+
+msgid "UT2K4SPTab_Qualification.EntryLabels<0>"
+msgstr "튜토리얼"
+
+msgid "UT2K4SPTab_Qualification.EntryLabels<1>"
+msgstr "일 대 일"
+
+msgid "UT2K4SPTab_Qualification.EntryLabels<2>"
+msgstr "일 대 일"
+
+msgid "UT2K4SPTab_Qualification.EntryLabels<3>"
+msgstr "목 긋기 데스매치"
+
+msgid "UT2K4SPTab_Qualification.EntryLabels<4>"
+msgstr "5-way 데스매치"
+
+msgid "UT2K4SPTab_Qualification.EntryLabels<5>"
+msgstr "매치 승리후 상대선수 영입"
+
+msgid "UT2K4SPTab_Qualification.PanelCaption"
+msgstr "예선전"
+
+msgid "UT2K4SPTab_TeamManagement.HealthHint"
+msgstr "%player%의 헬스는 %health%%입니다"
+
+msgid "UT2K4SPTab_TeamManagement.NameTitle"
+msgstr "이름:"
+
+msgid "UT2K4SPTab_TeamManagement.AggressionCaption"
+msgstr "공격성:"
+
+msgid "UT2K4SPTab_TeamManagement.AccuracyCaption"
+msgstr "정확성:"
+
+msgid "UT2K4SPTab_TeamManagement.AgilityCaption"
+msgstr "민첩함:"
+
+msgid "UT2K4SPTab_TeamManagement.TacticsCaption"
+msgstr "전술:"
+
+msgid "UT2K4SPTab_TeamManagement.FeeCaption"
+msgstr "고용비:"
+
+msgid "UT2K4SPTab_TeamManagement.HealthCaption"
+msgstr "헬스:"
+
+msgid "UT2K4SPTab_TeamManagement.msgFirstDraftYourTeam"
+msgstr "당신 팀의 첫번째 선수영입."
+
+msgid "UT2K4SPTab_TeamManagement.PanelCaption"
+msgstr "팀 관리"
+
+msgid "UT2K4SPTab_TeamManagement.SPLsbgFreeAgentBg.Caption"
+msgstr "프리 에이전트"
+
+msgid "UT2K4SPTab_TeamManagement.SPLsbgSelectionBg.Caption"
+msgstr "선택"
+
+msgid "UT2K4SPTab_TeamManagement.SPLsbgTeamBg.Caption"
+msgstr "당신 팀"
+
+msgid "UT2K4SPTab_TeamManagement.SPPbtnAutoMake.Caption"
+msgstr "자동"
+
+msgid "UT2K4SPTab_TeamManagement.SPPbtnAutoMake.Hint"
+msgstr "당신의 팀을 자동으로 채웁니다"
+
+msgid "UT2K4SPTab_TeamManagement.SPPbtnFire.Caption"
+msgstr "방출"
+
+msgid "UT2K4SPTab_TeamManagement.SPPbtnFire.Hint"
+msgstr "이 팀원을 방출합니다."
+
+msgid "UT2K4SPTab_TeamManagement.SPPbtnHire.Caption"
+msgstr "영입"
+
+msgid "UT2K4SPTab_TeamManagement.SPPbtnHire.Hint"
+msgstr "선택한 플레이어를 영입합니다"
+
+msgid "UT2K4SPTab_TeamManagement.SPPbtnTreat.Caption"
+msgstr "부상 치료"
+
+msgid "UT2K4SPTab_TeamManagement.SPPbtnTreat.Hint"
+msgstr "선택한 플레이어의 부상을 치료합니다"
+
+msgid "UT2K4SPTab_TeamManagement.SPPbtnTreatAll.Caption"
+msgstr "모두 치료"
+
+msgid "UT2K4SPTab_TeamManagement.SPPbtnTreatAll.Hint"
+msgstr "모든 팀원의 부상을 치료합니다"
+
+msgid "UT2K4SPTab_TeamManagement.SPTMedBalance.Caption"
+msgstr "소유금:"
+
+msgid "UT2K4SPTab_TeamQualification.EntryLabels<0>"
+msgstr "1차 예선전"
+
+msgid "UT2K4SPTab_TeamQualification.EntryLabels<1>"
+msgstr "2차 예선전"
+
+msgid "UT2K4SPTab_TeamQualification.EntryLabels<2>"
+msgstr "3차 예선전"
+
+msgid "UT2K4SPTab_TeamQualification.EntryLabels<3>"
+msgstr "최종 예선전"
+
+msgid "UT2K4SPTab_TeamQualification.PanelCaption"
+msgstr "팀 예선전"
+
+msgid "UT2K4SPTab_Tutorials.StartTutorial"
+msgstr "다음 게임 타입의 튜토리얼을 플레이 하기 위해선 클릭하십시오."
+
+msgid "UT2K4SPTab_Tutorials.PanelCaption"
+msgstr "튜토리얼"
+
+msgid "UT2K4SP_CGBRTrade.FullTeamWarning"
+msgstr "이미 팀 정원이 꽉 찼습니다. 먼저 팀원중 한 선수를 방출해야 합니다. 선수 방출시 방출된 선수의 고용비는 돌려받게 됩니다."
+
+msgid "UT2K4SP_CGBRTrade.FireInfo"
+msgstr "%fireplayer%(을)를 방출하기로 결정하셨습니다. 고용비 상환액은 %refund% 입니다."
+
+msgid "UT2K4SP_CGBRTrade.Message"
+msgstr "%enemyteam%(와)과의 도전경기에서 승리하셨습니다. %player%(은)는 이제 당신 팀에 합류하게 됩니다."
+
+msgid "UT2K4SP_CGBRTrade.CGBbtnNextChar.Hint"
+msgstr "방출할 팀맵버를 선택하십시요."
+
+msgid "UT2K4SP_CGBRTrade.CGBbtnPrevChar.Hint"
+msgstr "방출할 팀맵버를 선택하십시요."
+
+msgid "UT2K4SP_CGBRTrade.CGBclSelChar.Hint"
+msgstr "선택하신 팀맵버를 방출합니다."
+
+msgid "UT2K4SP_CGBRUnTrade.Message"
+msgstr "%enemyteam% (와)과의 도전경기에서 패배했습니다. 당신의 팀 맵버였던 %player%(은)는 이제 %enemyteam%팀 소속되었습니다."
+
+msgid "UT2K4SP_CGBRUnTrade.SPClblTitle.Caption"
+msgstr "블러드라잇츠"
+
+msgid "UT2K4SP_CGBRUnTrade.SPMbtnOk.Caption"
+msgstr "확인"
+
+msgid "UT2K4SP_CGBloodRites.PenaltyWarning"
+msgstr "거부하면 벌금 %cancelpenalty%(을)를 지불해야 합니다.||거부하시겠습니까?"
+
+msgid "UT2K4SP_CGBloodRites.SelectAMap"
+msgstr "도전경기를 진행할 아레나를 선택하십시요."
+
+msgid "UT2K4SP_CGBloodRites.msgChallenge"
+msgstr "당신은 %enemyteam%팀에게 그들의 맵버 %selectedchar%(을)를 건 도전을 하려고 합니다. %enemyteam% 팀에게 도전하기 위해선, %entryfee%의 도전비를 지불해야 합니다. %gametype% 경기는 %map%에서 진행될 것입니다."
+
+msgid "UT2K4SP_CGBloodRites.msgChallenged"
+msgstr "%enemyteam%팀에게 도전을 받았습니다. 상대팀은 당신의 팀원인 %selectedchar%(을)를 걸고 도전하길 원합니다. %gametype% 경기는 %map%에서 진행될 것입니다.|도전을 거부할 경우 %penalty% 만큼을 상대편에게 지불해야 합니다."
+
+msgid "UT2K4SP_CGBloodRites.msgInstaGib"
+msgstr "인스타 깁"
+
+msgid "UT2K4SP_CGBloodRites.CantAffordCancel"
+msgstr "당신은 이번 도전을 거부하실 수 없습니다.|거부를 위해선 %cancelpenalty%를 지불해야 하지만, 당신의 소유금은 %balance% 밖에 남지 않았습니다."
+
+msgid "UT2K4SP_CGBloodRites.CGBbtnNextChar.Hint"
+msgstr "당신이 원하시는 팀 맵버를 선택하십시요."
+
+msgid "UT2K4SP_CGBloodRites.CGBbtnPrevChar.Hint"
+msgstr "당신이 원하시는 팀 맵버를 선택하십시요."
+
+msgid "UT2K4SP_CGBloodRites.CGBclSelChar.Hint"
+msgstr "선택한 팀맵버로 도전합니다."
+
+msgid "UT2K4SP_CGBloodRites.CGBlblSelChar.Caption"
+msgstr "팀 맵버"
+
+msgid "UT2K4SP_CGBloodRites.NoPreview.Caption"
+msgstr "미리보기 없음"
+
+msgid "UT2K4SP_CGBloodRites.SPCbtnCancel.Caption"
+msgstr "거부"
+
+msgid "UT2K4SP_CGBloodRites.SPCcbEnemyTeam.Caption"
+msgstr "도전팀:"
+
+msgid "UT2K4SP_CGBloodRites.SPCcbEnemyTeam.Hint"
+msgstr "이 팀에게 도전합니다."
+
+msgid "UT2K4SP_CGBloodRites.SPCcbInstaGib.Caption"
+msgstr "인스타 깁 게임"
+
+msgid "UT2K4SP_CGBloodRites.SPCcbInstaGib.Hint"
+msgstr "인스타 깁 매치 입니다."
+
+msgid "UT2K4SP_CGBloodRites.SPClblTitle.Caption"
+msgstr "블러드라잇즈"
+
+msgid "UT2K4SP_CGBloodRites.SPMbtnOk.Caption"
+msgstr "수락"
+
+msgid "UT2K4SP_CGManoEMano.PenaltyWarning"
+msgstr "거부하면 벌금 %cancelpenalty%를 지불해야 합니다.||거부하시겠습니까?"
+
+msgid "UT2K4SP_CGManoEMano.YouveBeenChallenged"
+msgstr "도전을 받았습니다!"
+
+msgid "UT2K4SP_CGManoEMano.SelectAMap"
+msgstr "도전게임을 진행할 아레나를 선택하십시요."
+
+msgid "UT2K4SP_CGManoEMano.msgChallenge"
+msgstr "당신은 %gametype% 경기를 %map%에서 진행하기로 결정했습니다. 당신은 %teamname% 팀 리더인 %teamleader%와 경기를 치루게 됩니다.|도전에 필요한 비용은 %entryfee% 입니다. 승리할 경우 %prizemoney%만큼 벌게 됩니다."
+
+msgid "UT2K4SP_CGManoEMano.msgChallenged"
+msgstr "당신은 일 대 일 경기 도전을 받았습니다.|이 경기에서 승리할 경우 %prizemoney%만큼 벌게됩니다. 도전을 받아들이기 위해선 %entryfee%를 지불해야 합니다.|%gametype% 경기를 %map%에서 치루게 될 것입니다.|경기를 거부하기 위해선 %penalty%를 지불 하셔야 합니다."
+
+msgid "UT2K4SP_CGManoEMano.NotEnoughCash"
+msgstr "당신은 위의 도전에 필요한 최소한의 도전금액도 남아 있지 않습니다."
+
+msgid "UT2K4SP_CGManoEMano.msgMinMaxBet"
+msgstr "최소: %min%, 최대: %max%"
+
+msgid "UT2K4SP_CGManoEMano.NoPreview.Caption"
+msgstr "미리보기 없음"
+
+msgid "UT2K4SP_CGManoEMano.SPCbtnCancel.Caption"
+msgstr "거부"
+
+msgid "UT2K4SP_CGManoEMano.SPCcbEnemyTeam.Caption"
+msgstr "도전 팀:"
+
+msgid "UT2K4SP_CGManoEMano.SPCcbEnemyTeam.Hint"
+msgstr "선택한 팀에게 도전합니다."
+
+msgid "UT2K4SP_CGManoEMano.SPClblTitle.Caption"
+msgstr "일 대 일"
+
+msgid "UT2K4SP_CGManoEMano.SPCneBet.Caption"
+msgstr "도전 금액:"
+
+msgid "UT2K4SP_CGManoEMano.SPCneBet.Hint"
+msgstr "도전 금액을 설정합니다."
+
+msgid "UT2K4SP_CGManoEMano.SPMbtnOk.Caption"
+msgstr "수락"
+
+msgid "UT2K4SP_Challenge.ChallengeGameNames<0>"
+msgstr "팀 데스매치"
+
+msgid "UT2K4SP_Challenge.ChallengeGameNames<1>"
+msgstr "1 vs 1 데스매치"
+
+msgid "UT2K4SP_Challenge.ChallengeGameNames<2>"
+msgstr "뮤턴트"
+
+msgid "UT2K4SP_Challenge.ChallengeGameNames<3>"
+msgstr "인스타 깁(Instagib) 팀 데스매치"
+
+msgid "UT2K4SP_Challenge.PenaltyWarning"
+msgstr "거부하면 벌금을 %cancelpenalty%만큼 지불해야 합니다.||거부하시겠습니까?"
+
+msgid "UT2K4SP_Challenge.ChallengeDescription"
+msgstr "이 도전에 참가하기 위해선 %entryfee%만큼의 비용을 지불해야 합니다.|이 경기에서 승리할 경우 %PrizeMoney%(을)를 획득하게 됩니다.|현재 소유금은 %balance%입니다."
+
+msgid "UT2K4SP_Challenge.ChallengedDescription"
+msgstr "%enemyteam% 팀이 도전해 왔습니다.|승리할 경우 %PrizeMoney%을(를) 획득하게 됩니다.|이 도전을 거부하려면 상대팀에게 %cancelfee%(을)를 지불해야 합니다.|현재 소유금은 %balance%입니다."
+
+msgid "UT2K4SP_Challenge.NotEnoughCash"
+msgstr "다른 팀에게 도전하기 위한 비용이 충분하지 않습니다."
+
+msgid "UT2K4SP_Challenge.YouveBeenChallenged"
+msgstr "도전을 받았습니다!"
+
+msgid "UT2K4SP_Challenge.PlayTitle"
+msgstr "플레이"
+
+msgid "UT2K4SP_Challenge.NoPreview.Caption"
+msgstr "미리보기가 없습니다"
+
+msgid "UT2K4SP_Challenge.SPCbtnCancel.Caption"
+msgstr "거부"
+
+msgid "UT2K4SP_Challenge.SPCcbEnemyTeam.Caption"
+msgstr "도전할 팀:"
+
+msgid "UT2K4SP_Challenge.SPCcbEnemyTeam.Hint"
+msgstr "이 팀에게 매치를 신청합니다"
+
+msgid "UT2K4SP_Challenge.SPCcbGameType.Hint"
+msgstr "게임을 선택합니다"
+
+msgid "UT2K4SP_Challenge.SPClblTitle.Caption"
+msgstr "도전"
+
+msgid "UT2K4SP_Challenge.SPMbtnOk.Caption"
+msgstr "수락"
+
+msgid "UT2K4SP_Details.PageCaption"
+msgstr "토너먼트 세부사항"
+
+msgid "UT2K4SP_Details.ProfileExported"
+msgstr "프로파일 세부사항이 다음 파일에 저장됩니다:|%filename%"
+
+msgid "UT2K4SP_Details.PanelCaption<0>"
+msgstr "이전 매치"
+
+msgid "UT2K4SP_Details.PanelCaption<1>"
+msgstr "상대 팀"
+
+msgid "UT2K4SP_Details.PanelCaption<2>"
+msgstr "다른 토너먼트 매치들"
+
+msgid "UT2K4SP_Details.PanelHint<0>"
+msgstr "마지막으로 플레이 했던 매치의 요약"
+
+msgid "UT2K4SP_Details.PanelHint<1>"
+msgstr "상대 했던 팀들 요약"
+
+msgid "UT2K4SP_Details.PanelHint<2>"
+msgstr "다른 팀들이 플레이 했던 매치 요약"
+
+msgid "UT2K4SP_Details.SPDbtnClose.Caption"
+msgstr "닫기"
+
+msgid "UT2K4SP_Details.SPDbtnClose.Hint"
+msgstr "래더 화면으로 돌아가기"
+
+msgid "UT2K4SP_Details.SPDbtnExport.Caption"
+msgstr "저장하기"
+
+msgid "UT2K4SP_Details.SPDbtnExport.Hint"
+msgstr "세부사항을 파일로 저장합니다."
+
+msgid "UT2K4SP_Details.SPDcbAlwaysShow.Caption"
+msgstr "매치 후에 보기"
+
+msgid "UT2K4SP_DetailsTeam.SPDTbtnOk.Caption"
+msgstr "닫기"
+
+msgid "UT2K4SP_HighScores.ColumnHeaders[0]"
+msgstr "이름"
+
+msgid "UT2K4SP_HighScores.ColumnHeaders[1]"
+msgstr "소유금"
+
+msgid "UT2K4SP_HighScores.ColumnHeaders[2]"
+msgstr "매치"
+
+msgid "UT2K4SP_HighScores.ColumnHeaders[3]"
+msgstr "이긴 횟수"
+
+msgid "UT2K4SP_HighScores.ClickToExit"
+msgstr "종 료 하 기 위 해 클 릭 하 십 시 요"
+
+msgid "UT2K4SP_HighScores.SPMbtnExport.Caption"
+msgstr "파일로 저장하기"
+
+msgid "UT2K4SP_Injury.SPLlblMessage.Caption"
+msgstr "%player%(은)는 지난 매치에서 부상을 당했습니다.|%player%의 헬스는 %health%%(으)로 감소하였고, 이 부상을 치료하기 위해선 %treatment% 정도의 비용을 필요로 합니다.|소유금: %balance%"
+
+msgid "UT2K4SP_Injury.SPLlblTitle.Caption"
+msgstr "부상"
+
+msgid "UT2K4SP_Injury.SPMbtnCancel.Caption"
+msgstr "취소"
+
+msgid "UT2K4SP_Injury.SPMbtnTreat.Caption"
+msgstr "지금 치료함"
+
+msgid "UT2K4SP_LadderLoading.LoadingMessage"
+msgstr "로딩"
+
+msgid "UT2K4SP_LadderLoading.StatNames[0]"
+msgstr "VS"
+
+msgid "UT2K4SP_LadderLoading.StatNames[1]"
+msgstr "정확성"
+
+msgid "UT2K4SP_LadderLoading.StatNames[2]"
+msgstr "공격성"
+
+msgid "UT2K4SP_LadderLoading.StatNames[3]"
+msgstr "민첩성"
+
+msgid "UT2K4SP_LadderLoading.StatNames[4]"
+msgstr "전술"
+
+msgid "UT2K4SP_Main.PageCaption"
+msgstr "토너먼트"
+
+msgid "UT2K4SP_Main.LoadedPageCaption"
+msgstr " 의 토너먼트"
+
+msgid "UT2K4SP_Main.LadderCompleteMsg"
+msgstr "완료"
+
+msgid "UT2K4SP_Main.msgFullTeamRequired"
+msgstr "이 매치를 참가하기 위해선 팀원 전원이 필요합니다."
+
+msgid "UT2K4SP_Main.DonationMsg<0>"
+msgstr "당신은 거의 파산 상태였지만, 익명으로부터 약간의 크레딧을 기부 받아, 토너먼트에 계속 참가할 수 있게 되었습니다."
+
+msgid "UT2K4SP_Main.DonationMsg<1>"
+msgstr "당신은 파산하였고, 더이상 토너먼트에 참가할 수 없게 되었습니다."
+
+msgid "UT2K4SP_Main.PanelCaption<0>"
+msgstr "프로파일"
+
+msgid "UT2K4SP_Main.PanelCaption<1>"
+msgstr "새 프로파일"
+
+msgid "UT2K4SP_Main.PanelCaption<2>"
+msgstr "튜토리얼"
+
+msgid "UT2K4SP_Main.PanelCaption<3>"
+msgstr "승인"
+
+msgid "UT2K4SP_Main.PanelCaption<4>"
+msgstr "팀 승인"
+
+msgid "UT2K4SP_Main.PanelCaption<5>"
+msgstr "래더"
+
+msgid "UT2K4SP_Main.PanelCaption<6>"
+msgstr "팀 관리"
+
+msgid "UT2K4SP_Main.PanelCaption<7>"
+msgstr "추가"
+
+msgid "UT2K4SP_Main.PanelHint<0>"
+msgstr "프로파일을 관리합니다"
+
+msgid "UT2K4SP_Main.PanelHint<1>"
+msgstr "새로운 프로파일을 만듭니다"
+
+msgid "UT2K4SP_Main.PanelHint<2>"
+msgstr "게임타입 튜토리얼"
+
+msgid "UT2K4SP_Main.PanelHint<3>"
+msgstr "토너먼트 참가 자격을 얻기위한 승인"
+
+msgid "UT2K4SP_Main.PanelHint<4>"
+msgstr "토너먼트에 참가 자격을 얻기위한 팀 승인"
+
+msgid "UT2K4SP_Main.PanelHint<5>"
+msgstr "토너먼트 래더"
+
+msgid "UT2K4SP_Main.PanelHint<6>"
+msgstr "팀을 정비합니다"
+
+msgid "UT2K4SP_Main.PanelHint<7>"
+msgstr "추가 래더"
+
+msgid "UT2K4SP_Main.SPbtnBack.Caption"
+msgstr "뒤로"
+
+msgid "UT2K4SP_Main.SPbtnBack.Hint"
+msgstr "이전 메뉴로 돌아갑니다"
+
+msgid "UT2K4SP_Main.SPbtnDebugExec.Caption"
+msgstr "EXEC"
+
+msgid "UT2K4SP_Main.SPbtnDebugExec.Hint"
+msgstr "특별 이벤트를 실행합니다"
+
+msgid "UT2K4SP_Main.SPbtnDetails.Caption"
+msgstr "세부사항"
+
+msgid "UT2K4SP_Main.SPbtnDetails.Hint"
+msgstr "프로파일 세부 사항을 봅니다"
+
+msgid "UT2K4SP_Main.SPbtnPlay.Caption"
+msgstr "플레이"
+
+msgid "UT2K4SP_Main.SPbtnPlay.Hint"
+msgstr "토너먼트를 계속 진행합니다"
+
+msgid "UT2K4SP_MapChallenge.ChallengeDesc"
+msgstr "이번 매치를 위한 아레나는 %curmap%입니다.|변경을 원할경우 %fee%(을)를 지불하면 아레나를 %altmap%(으)로 변경할 수 있습니다."
+
+msgid "UT2K4SP_MapChallenge.SPCbtnCancel.Caption"
+msgstr "취소"
+
+msgid "UT2K4SP_MapChallenge.SPClblTitle.Caption"
+msgstr "아레나 변경"
+
+msgid "UT2K4SP_MapChallenge.SPMbtnOk.Caption"
+msgstr "변경"
+
+msgid "UT2K4SP_Message.Messages[0]"
+msgstr "리앤드리 코퍼레이션이 주최하는 언리얼 토너먼트는 합법적으로 운영되는 경기로서 올해로 12주년을 맞이하였습니다.|예전의 화려한 챔피언들이었던 Malcolm, Gorge, 그리고 오랫동안 모습을 보이지 않았던 Xan Kriegor 뿐만 아니라 스카즈 제국에서 온 위험스러운 팀까지 참가한 올해의 토너먼트는, 과거 어느 때 보다도 높은 긴장감을 자아내고 있습니다.|당신이 이번 토너먼트에 정식으로 참가하기 원한다면, 먼가 참가자격이 주어지는 예선에 참가해 다른 참가자들을 물리쳐야 합니다."
+
+msgid "UT2K4SP_Message.Messages[1]"
+msgstr "당신이 예선전에서 보여준 활약을 보고 스폰서는 당신이 이끄는 팀을 지원하기로 결정했습니다.|당신은 팀을 결성하고, free-for-all 데스매치에서 상대팀를 굴복 시킴으로서 리더로서의 당신 가치를 증명해 보여야 합니다."
+
+msgid "UT2K4SP_Message.Messages[2]"
+msgstr "팀 멤버들이 당신을 리더로서 받아들였습니다.|토너먼트 위한 남은 과제는 팀 토너먼트 예선전 동안 팀을 이끄는 것입니다.|토너먼트 승인을 노리는 다른 팀들, 즉 선 블레이드(Sun Blade), 슈퍼 노바(Super Nova), 그리고 저그넌츠(Juggernauts)들의 새로운 골이앗(Goliath)팀과 예선전에서 맞붙게 될 것입니다."
+
+msgid "UT2K4SP_Message.Messages[3]"
+msgstr "당신의 팀은 이제 팀 토너먼트 참가 자격을 얻어냈습니다.|토너먼트 결승전에 진출하기 위해선 네 가지 래더 게임의 승리자가 되어야 합니다.|우선 당신은 더블 도미네이션 래더 게임에 참가하게 될 것입니다."
+
+msgid "UT2K4SP_Message.Messages[4]"
+msgstr "더블 도미네이션 래더 게임에서 승리함으로써, 켑쳐 더 프레그  래더 게임의 참가자격이 주어졌습니다."
+
+msgid "UT2K4SP_Message.Messages[5]"
+msgstr "켑쳐 더 프레그 래더 게임의 성공적인 마무리로, 이제 버밍 런 래더 게임에 참가자격이 주어졌습니다."
+
+msgid "UT2K4SP_Message.Messages[6]"
+msgstr "버밍 런 래더 게임에서 승리하였습니다. 이제 어썰트 래더 게임이 당신의 도전을 기다리고 있습니다."
+
+msgid "UT2K4SP_Message.Messages[7]"
+msgstr "강력한 결승 후보인 스카즈(Skaarj) 팀은 다른 모든 경쟁자들을 패배시켰습니다.|당신 팀의 눈부신 선전을 지켜본 스카즈 팀은 자신들의 팀 전력 강화를 위해 그들의 클랜 로드(Clan Lord)를 합류시켰습니다.|아마도 클랜 로드(Clan Lord)는 당신이 한번도 상대해 본 적 없는 스카즈(Skaarj)일 것입니다."
+
+msgid "UT2K4SP_Message.Messages[8]"
+msgstr "위대한 챔피언 말콤(Malcolm)이 돌아왔습니다. 그리고 그의 귀환은 썬더 크래쉬(Thunder Crash)팀을 전혀 다른 팀으로 변화시켰습니다.|그들은 위대한 챔피언 없이도 다른 모든 팀을 패배시켰습니다.|그런 막강한 팀에 위대한 챔피온이 다시 돌아온 이상 승리는 그들이 것이나 다름 없어 보입니다."
+
+msgid "UT2K4SP_Message.Messages[9]"
+msgstr "커럽트(Corrupt)팀은 그들의 마스터인 젠 크라이거(Xan Kriegor)를 불러드렸습니다. 그리고 결승전을 향해 무섭게 전진하고 있습니다.|이제 젠(Xan)이 돌아온 이상, 일전에 커럽트(Corrupt)팀을 상대로 당신이 거둔 승리는 무의미한 것이 되어버렸습니다."
+
+msgid "UT2K4SP_Message.Messages[10]"
+msgstr "승리하였습니다! 오늘 당신은 토너먼트 챔피언들을 위한 불사의 판테온 신전에 들어가게 됩니다"
+
+msgid "UT2K4SP_Message.messageslength[0]"
+msgstr "6.4119|14.8049|99"
+
+msgid "UT2K4SP_Message.messageslength[1]"
+msgstr "6.4471|99"
+
+msgid "UT2K4SP_Message.messageslength[2]"
+msgstr "2.6257|5.7838|99"
+
+msgid "UT2K4SP_Message.messageslength[3]"
+msgstr "2.9667|5.1766|99"
+
+msgid "UT2K4SP_Message.messageslength[4]"
+msgstr "99"
+
+msgid "UT2K4SP_Message.messageslength[5]"
+msgstr "99"
+
+msgid "UT2K4SP_Message.messageslength[6]"
+msgstr "99"
+
+msgid "UT2K4SP_Message.messageslength[7]"
+msgstr "4.7696|7.5625|99"
+
+msgid "UT2K4SP_Message.messageslength[8]"
+msgstr "3.7642|3.9952|99"
+
+msgid "UT2K4SP_Message.messageslength[9]"
+msgstr "5.511|99"
+
+msgid "UT2K4SP_Message.messageslength[10]"
+msgstr "99"
+
+msgid "UT2K4SP_Message.SPMbtnClock.Caption"
+msgstr "시계"
+
+msgid "UT2K4SP_Message.SPMbtnOk.Caption"
+msgstr "확인"
+
+msgid "UT2K4SP_PictureMessage.SPLlblTitle.Caption"
+msgstr "타이틀 없음"
+
+msgid "UT2K4SP_PictureMessage.SPMbtnOk.Caption"
+msgstr "확인"
+
+msgid "UT2K4SP_TeamRoles.InactiveMsg"
+msgstr "활동 정지"
+
+msgid "UT2K4SP_TeamRoles.MinimalFeeCaption"
+msgstr "최소 비용:|%fee%"
+
+msgid "UT2K4SP_TeamRoles.InjuredCaption"
+msgstr "부상"
+
+msgid "UT2K4SP_TeamRoles.AggressionCaption"
+msgstr "공격성:"
+
+msgid "UT2K4SP_TeamRoles.AccuracyCaption"
+msgstr "정확성:"
+
+msgid "UT2K4SP_TeamRoles.AgilityCaption"
+msgstr "민첩성:"
+
+msgid "UT2K4SP_TeamRoles.TacticsCaption"
+msgstr "전술:"
+
+msgid "UT2K4SP_TeamRoles.SPMbtnOk.Caption"
+msgstr "확인"
+
+msgid "UT2K4SP_TeamRoles.SPTbtnCancel.Caption"
+msgstr "취소"
+
+msgid "UT2K4SP_TeamRoles.SPTlblBalance.Caption"
+msgstr "소유금: %balance%"
+
+msgid "UT2K4SP_TeamRoles.SPTlblInfo.Caption"
+msgstr "%map% 맵에서의 %gametype% 경기, 팀원들 %teammates% "
+
+msgid "UT2K4SP_TeamRoles.SPTlblNoMoney.Caption"
+msgstr "이 팀의 최소 비용을 지불할 돈이 없습니다."
+
+msgid "UT2K4SP_TeamRoles.SPTlblTitle.Caption"
+msgstr "팀 명단"
+
+msgid "UT2K4ServerInfo.PanelCaption<0>"
+msgstr "MOTD"
+
+msgid "UT2K4ServerInfo.PanelCaption<1>"
+msgstr "규칙"
+
+msgid "UT2K4ServerInfo.PanelCaption<2>"
+msgstr "맵"
+
+msgid "UT2K4ServerInfo.PanelHint<0>"
+msgstr "오늘의 메시지"
+
+msgid "UT2K4ServerInfo.PanelHint<1>"
+msgstr "게임 규칙"
+
+msgid "UT2K4ServerInfo.PanelHint<2>"
+msgstr "맵 순환 순서"
+
+msgid "UT2K4ServerInfo.ServerBackButton.Caption"
+msgstr "닫기"
+
+msgid "UT2K4ServerInfo.ServerBackButton.Hint"
+msgstr "이 메뉴를 닫습니다"
+
+msgid "UT2K4ServerLoading.OpLoading.Text"
+msgstr ". . ."
+
+msgid "UT2K4SettingsPage.InvalidStats"
+msgstr "잘못된 상태 정보"
+
+msgid "UT2K4SettingsPage.PanelCaption<0>"
+msgstr "디스플레이"
+
+msgid "UT2K4SettingsPage.PanelCaption<1>"
+msgstr "오디오"
+
+msgid "UT2K4SettingsPage.PanelCaption<2>"
+msgstr "플레이어"
+
+msgid "UT2K4SettingsPage.PanelCaption<3>"
+msgstr "게임"
+
+msgid "UT2K4SettingsPage.PanelCaption<4>"
+msgstr "입력"
+
+msgid "UT2K4SettingsPage.PanelCaption<5>"
+msgstr "무기"
+
+msgid "UT2K4SettingsPage.PanelCaption<6>"
+msgstr "Hud"
+
+msgid "UT2K4SettingsPage.PanelHint<0>"
+msgstr "해상도를 선택하거나 디스플레이와 설정 세부 사항을 변경합니다..."
+
+msgid "UT2K4SettingsPage.PanelHint<1>"
+msgstr "오디오를 조정합니다..."
+
+msgid "UT2K4SettingsPage.PanelHint<2>"
+msgstr "당신의 UT2004 아바타를 설정합니다..."
+
+msgid "UT2K4SettingsPage.PanelHint<3>"
+msgstr "게임과 네트워크 관련 설정..."
+
+msgid "UT2K4SettingsPage.PanelHint<4>"
+msgstr "다양한 입력 관련 옵션 설정..."
+
+msgid "UT2K4SettingsPage.PanelHint<5>"
+msgstr "무기 선호도와 설정을 조정합니다..."
+
+msgid "UT2K4SettingsPage.PanelHint<6>"
+msgstr "Hud 화면을 설정합니다..."
+
+msgid "UT2K4SettingsPage.SettingHeader.Caption"
+msgstr "설정"
+
+msgid "UT2K4Settings_Footer.BackB.Caption"
+msgstr "뒤로"
+
+msgid "UT2K4Settings_Footer.BackB.Hint"
+msgstr "이전 화면으로"
+
+msgid "UT2K4Settings_Footer.DefaultB.Caption"
+msgstr "기본설정"
+
+msgid "UT2K4Settings_Footer.DefaultB.Hint"
+msgstr "이 페이지에 있는 모든설정을 기본설정으로 재설정합니다."
+
+msgid "UT2K4StatsPrompt.NoButton.Caption"
+msgstr "아니오"
+
+msgid "UT2K4StatsPrompt.PromptDesc.Caption"
+msgstr "이 서버에 참가하기 위해선 ‘통계 추적’ 기능을 활성화 하고 사용자 이름과 패스워드를 입력해야 합니다. ‘통계 추적’ 기능을 사용하지 않을 경우엔, 사용자는 통계 처리 기능이 비활성화된 서버에만 접속이 가능합니다.||통계 추적에 기능을 활성화하고 그에 필요한 사용자 이름과 패스워드를 지금 만드시겠습니까?"
+
+msgid "UT2K4StatsPrompt.PromptHeader.Caption"
+msgstr "이 서버는 UT2004 통계 기능이 활성화 되어 있습니다!"
+
+msgid "UT2K4StatsPrompt.YesButton.Caption"
+msgstr "예"
+
+msgid "UT2K4Tab_AdminPlayerList.AdminPlayerBan.Caption"
+msgstr "접속 금지 하기"
+
+msgid "UT2K4Tab_AdminPlayerList.AdminPlayerBan.Hint"
+msgstr "이 플레이어를 접속 금지합니다."
+
+msgid "UT2K4Tab_AdminPlayerList.AdminPlayerKick.Caption"
+msgstr "추방하기"
+
+msgid "UT2K4Tab_AdminPlayerList.AdminPlayerKick.Hint"
+msgstr "이 플레이어를 추방합니다."
+
+msgid "UT2K4Tab_AudioSettings.AudioModes[0]"
+msgstr "안전 모드"
+
+msgid "UT2K4Tab_AudioSettings.AudioModes[1]"
+msgstr "소프트웨어 3D 오디오"
+
+msgid "UT2K4Tab_AudioSettings.AudioModes[2]"
+msgstr "하드웨어 3D 오디오"
+
+msgid "UT2K4Tab_AudioSettings.AudioModes[3]"
+msgstr "하드웨어 3D 오디오 + EAX"
+
+msgid "UT2K4Tab_AudioSettings.VoiceModes[0]"
+msgstr "모두"
+
+msgid "UT2K4Tab_AudioSettings.VoiceModes[1]"
+msgstr "자동 도발 제외"
+
+msgid "UT2K4Tab_AudioSettings.VoiceModes[2]"
+msgstr "도발 없음"
+
+msgid "UT2K4Tab_AudioSettings.VoiceModes[3]"
+msgstr "없음"
+
+msgid "UT2K4Tab_AudioSettings.AnnounceModes[0]"
+msgstr "없음"
+
+msgid "UT2K4Tab_AudioSettings.AnnounceModes[1]"
+msgstr "최소"
+
+msgid "UT2K4Tab_AudioSettings.AnnounceModes[2]"
+msgstr "모두"
+
+msgid "UT2K4Tab_AudioSettings.PanelCaption"
+msgstr "오디오"
+
+msgid "UT2K4Tab_AudioSettings.AudioAnnounce.Caption"
+msgstr "중계방송"
+
+msgid "UT2K4Tab_AudioSettings.AudioAnnounce.Hint"
+msgstr "게임 중 중계 방송의 양을 조정합니다."
+
+msgid "UT2K4Tab_AudioSettings.AudioAnnouncerVolume.Caption"
+msgstr "중계 방송 볼륨"
+
+msgid "UT2K4Tab_AudioSettings.AudioAnnouncerVolume.Hint"
+msgstr "게임 중 모든 보이스 메시지의 볼륨을 조정합니다."
+
+msgid "UT2K4Tab_AudioSettings.AudioAutoTaunt.Caption"
+msgstr "자동 도발"
+
+msgid "UT2K4Tab_AudioSettings.AudioAutoTaunt.Hint"
+msgstr "게임 중 상대방에 대한 자동 도발 기능 사용."
+
+msgid "UT2K4Tab_AudioSettings.AudioBK1.Caption"
+msgstr "음향 효과"
+
+msgid "UT2K4Tab_AudioSettings.AudioBK2.Caption"
+msgstr "아나운서"
+
+msgid "UT2K4Tab_AudioSettings.AudioBK3.Caption"
+msgstr "문자 메시지 음성 변환"
+
+msgid "UT2K4Tab_AudioSettings.AudioDefaultDriver.Caption"
+msgstr "시스템 드라이버"
+
+msgid "UT2K4Tab_AudioSettings.AudioDefaultDriver.Hint"
+msgstr "시스템에 인스톨 되어있는 OpenAL 드라이버를 사용합니다. "
+
+msgid "UT2K4Tab_AudioSettings.AudioEffectsVolumeSlider.Caption"
+msgstr "음향 효과 볼륨"
+
+msgid "UT2K4Tab_AudioSettings.AudioEffectsVolumeSlider.Hint"
+msgstr "게임 중 음향 효과 볼륨을 조정합니다."
+
+msgid "UT2K4Tab_AudioSettings.AudioEnableTTS.Caption"
+msgstr "문자 메시지 음성 변환"
+
+msgid "UT2K4Tab_AudioSettings.AudioEnableTTS.Hint"
+msgstr "문자 메시지 음성 변환 기능을 사용합니다."
+
+msgid "UT2K4Tab_AudioSettings.AudioLowDetail.Caption"
+msgstr "음질 낮춤"
+
+msgid "UT2K4Tab_AudioSettings.AudioLowDetail.Hint"
+msgstr "사운드 디테일을 낮춥니다."
+
+msgid "UT2K4Tab_AudioSettings.AudioMatureTaunts.Caption"
+msgstr "사악한 도발"
+
+msgid "UT2K4Tab_AudioSettings.AudioMatureTaunts.Hint"
+msgstr "악취미적이고 사악하기까지 한 도발의 메시지를 사용합니다."
+
+msgid "UT2K4Tab_AudioSettings.AudioMessageBeep.Caption"
+msgstr "메시지 알림음"
+
+msgid "UT2K4Tab_AudioSettings.AudioMessageBeep.Hint"
+msgstr "다른 플레이어에게서 문자 메시지를 받은 경우 알림음이 들리게 합니다."
+
+msgid "UT2K4Tab_AudioSettings.AudioMode.Caption"
+msgstr "오디오 모드"
+
+msgid "UT2K4Tab_AudioSettings.AudioMode.Hint"
+msgstr "오디오 시스템 모드를 변경합니다."
+
+msgid "UT2K4Tab_AudioSettings.AudioMusicVolume.Caption"
+msgstr "음악 볼륨"
+
+msgid "UT2K4Tab_AudioSettings.AudioMusicVolume.Hint"
+msgstr "배경 음악의 볼륨을 조정합니다."
+
+msgid "UT2K4Tab_AudioSettings.AudioPlayVoices.Caption"
+msgstr "플레이 보이스"
+
+msgid "UT2K4Tab_AudioSettings.AudioPlayVoices.Hint"
+msgstr "플레이에 사용할 보이스 메세지 타입을 결정합니다."
+
+msgid "UT2K4Tab_AudioSettings.AudioReverseStereo.Caption"
+msgstr "리버스 스테레오"
+
+msgid "UT2K4Tab_AudioSettings.AudioReverseStereo.Hint"
+msgstr "오른쪽과 왼쪽의 오디오 채널을 뒤바꿉니다."
+
+msgid "UT2K4Tab_AudioSettings.AudioRewardAnnouncer.Caption"
+msgstr "멋진 플레이 음성 중계"
+
+msgid "UT2K4Tab_AudioSettings.AudioRewardAnnouncer.Hint"
+msgstr "당신이 멋진 전투기술을 선보였을 때 모든 플레이어들이 음성 중계를 들을 수 있습니다."
+
+msgid "UT2K4Tab_AudioSettings.AudioStatusAnnouncer.Caption"
+msgstr "상황 음성 중계"
+
+msgid "UT2K4Tab_AudioSettings.AudioStatusAnnouncer.Hint"
+msgstr "게임에 대한 중요한 정보를 플레이어들과 관전자들에게 중계합니다."
+
+msgid "UT2K4Tab_AudioSettings.AudioTTSVolumeSlider.Caption"
+msgstr "문자 메시지 음성 변환 볼륨"
+
+msgid "UT2K4Tab_AudioSettings.AudioTTSVolumeSlider.Hint"
+msgstr "문자 메시지 음성 전환 기능의 볼륨을 조정합니다."
+
+msgid "UT2K4Tab_AudioSettings.EnableVoiceChat.Caption"
+msgstr "보이스 채팅"
+
+msgid "UT2K4Tab_AudioSettings.EnableVoiceChat.Hint"
+msgstr "온라인 매치 중 보이스 채팅 사용."
+
+msgid "UT2K4Tab_AudioSettings.IRCTextToSpeech.Caption"
+msgstr "IRC 문자 메세지 음성 전환"
+
+msgid "UT2K4Tab_AudioSettings.IRCTextToSpeech.Hint"
+msgstr "IRC 클라이언트 내에서 문자 메시지 음성 전환 기능을 사용 (액티브 탭으로부터의 메시지만 처리됩니다)"
+
+msgid "UT2K4Tab_AudioSettings.OnlyTeamTTSCheck.Caption"
+msgstr "팀 메세지만 허용"
+
+msgid "UT2K4Tab_AudioSettings.OnlyTeamTTSCheck.Hint"
+msgstr "이 옵션을 활성화 할 경우, 팀 게임 내에선 오직 팀원의 메세지만 음성으로 변환됩니다. 매치나 라운드 종료시에는 제외."
+
+msgid "UT2K4Tab_AudioSettings.VoiceOptions.ButtonCaption"
+msgstr "설정"
+
+msgid "UT2K4Tab_AudioSettings.VoiceOptions.MenuTitle"
+msgstr "보이스 채팅 옵션"
+
+msgid "UT2K4Tab_AudioSettings.VoiceOptions.Caption"
+msgstr "보이스 옵션"
+
+msgid "UT2K4Tab_BotConfigBase.DMCaption"
+msgstr "팀 데스매치"
+
+msgid "UT2K4Tab_BotConfigBase.RedCaption"
+msgstr "홍팀"
+
+msgid "UT2K4Tab_BotConfigBase.BotConfigBlueBackground.Caption"
+msgstr "청팀"
+
+msgid "UT2K4Tab_BotConfigBase.BotConfigBlueList.Hint"
+msgstr "청팀에서 활약 할 봇들 입니다."
+
+msgid "UT2K4Tab_BotConfigBase.BotConfigCharList.Hint"
+msgstr "봇를 추가하시려면, 사진을 원하는 팀 리스트 위로 드래그하시거나, 위쪽의 화살표 버튼을 사용하십시요."
+
+msgid "UT2K4Tab_BotConfigBase.BotConfigRedList.Hint"
+msgstr "홍팀에서 활약 할 봇들 입니다."
+
+msgid "UT2K4Tab_BotConfigBase.BotConfigRedBackground.Caption"
+msgstr "홍팀"
+
+msgid "UT2K4Tab_BotConfigBase.BotConfigMainBG.Caption"
+msgstr "캐릭터를 드래그 해서 각각의 팀에 참가시킵니다."
+
+msgid "UT2K4Tab_BotConfigBase.IABotConfigConfig.Caption"
+msgstr "정보"
+
+msgid "UT2K4Tab_BotConfigBase.IABotConfigConfig.Hint"
+msgstr "선택한 보트의 상세정보를 표시합니다."
+
+msgid "UT2K4Tab_BotConfigBase.IABotConfigDoConfig.Caption"
+msgstr "편집"
+
+msgid "UT2K4Tab_BotConfigBase.IABotConfigDoConfig.Hint"
+msgstr "이 봇의 속성을 편집합니다."
+
+msgid "UT2K4Tab_DetailSettings.BitDepthText[0]"
+msgstr "16비트 칼라"
+
+msgid "UT2K4Tab_DetailSettings.BitDepthText[1]"
+msgstr "32비트 칼라"
+
+msgid "UT2K4Tab_DetailSettings.DetailLevels[0]"
+msgstr "가장 낮음"
+
+msgid "UT2K4Tab_DetailSettings.DetailLevels[1]"
+msgstr "매우 낮음"
+
+msgid "UT2K4Tab_DetailSettings.DetailLevels[2]"
+msgstr "조금 낮음"
+
+msgid "UT2K4Tab_DetailSettings.DetailLevels[3]"
+msgstr "낮음"
+
+msgid "UT2K4Tab_DetailSettings.DetailLevels[4]"
+msgstr "보통"
+
+msgid "UT2K4Tab_DetailSettings.DetailLevels[5]"
+msgstr "높음"
+
+msgid "UT2K4Tab_DetailSettings.DetailLevels[6]"
+msgstr "조금 높음"
+
+msgid "UT2K4Tab_DetailSettings.DetailLevels[7]"
+msgstr "매우 높음"
+
+msgid "UT2K4Tab_DetailSettings.DetailLevels[8]"
+msgstr "가장 높음"
+
+msgid "UT2K4Tab_DetailSettings.ShadowOptions[0]"
+msgstr "없음"
+
+msgid "UT2K4Tab_DetailSettings.ShadowOptions[1]"
+msgstr "간략화(Blob)"
+
+msgid "UT2K4Tab_DetailSettings.ShadowOptions[2]"
+msgstr "정밀(Full)"
+
+msgid "UT2K4Tab_DetailSettings.RenderModeText[0]"
+msgstr "다이렉트 3D"
+
+msgid "UT2K4Tab_DetailSettings.RenderModeText[1]"
+msgstr "오픈GL"
+
+msgid "UT2K4Tab_DetailSettings.RenderModeText[2]"
+msgstr "소프트웨어"
+
+msgid "UT2K4Tab_DetailSettings.RelaunchQuestion"
+msgstr "그래픽 모드의 변경을 올바르게 수행했습니다. 변경된 옵션은 재시작 후 적용됩니다. 지금 다시 시작하시겠습니까?"
+
+msgid "UT2K4Tab_DetailSettings.InvalidSelectionText"
+msgstr "선택한 해상도가 이 컴퓨터에 적합하지 않습니다. 해상도를 재종해주십시오"
+
+msgid "UT2K4Tab_DetailSettings.PanelCaption"
+msgstr "디스플레이"
+
+msgid "UT2K4Tab_DetailSettings.BrightnessSlider.Caption"
+msgstr "밝기"
+
+msgid "UT2K4Tab_DetailSettings.BrightnessSlider.Hint"
+msgstr "모니터에 적합한 밝기(Brightness)를 조정합니다."
+
+msgid "UT2K4Tab_DetailSettings.ContrastSlider.Caption"
+msgstr "명암대비"
+
+msgid "UT2K4Tab_DetailSettings.ContrastSlider.Hint"
+msgstr "모니터에 적합한 컨트라스트(Contrast)를 조정합니다."
+
+msgid "UT2K4Tab_DetailSettings.DetailCharacterDetail.Caption"
+msgstr "캐릭터 디테일"
+
+msgid "UT2K4Tab_DetailSettings.DetailCharacterDetail.Hint"
+msgstr "캐릭터 디테일을 얼마나 세밀하게 렌더링할지 설정합니다."
+
+msgid "UT2K4Tab_DetailSettings.DetailCharacterShadows.Caption"
+msgstr "캐릭터 그림자"
+
+msgid "UT2K4Tab_DetailSettings.DetailCharacterShadows.Hint"
+msgstr "캐릭터 그림자를 표시합니다."
+
+msgid "UT2K4Tab_DetailSettings.DetailCoronas.Caption"
+msgstr "코로나"
+
+msgid "UT2K4Tab_DetailSettings.DetailCoronas.Hint"
+msgstr "코로나(corona)효과를 사용합니다."
+
+msgid "UT2K4Tab_DetailSettings.DetailDecalStay.Caption"
+msgstr "데칼 스테이"
+
+msgid "UT2K4Tab_DetailSettings.DetailDecalStay.Hint"
+msgstr "탄환의 자국(Decals)이 얼마나 오래 남아있을지 설정합니다."
+
+msgid "UT2K4Tab_DetailSettings.DetailDecals.Caption"
+msgstr "데칼"
+
+msgid "UT2K4Tab_DetailSettings.DetailDecals.Hint"
+msgstr "탄환 자국 효과(Decals) 사용"
+
+msgid "UT2K4Tab_DetailSettings.DetailDecoLayers.Caption"
+msgstr "수풀 장식"
+
+msgid "UT2K4Tab_DetailSettings.DetailDecoLayers.Hint"
+msgstr "풀과 그 외 장식(Foliage) 사용."
+
+msgid "UT2K4Tab_DetailSettings.DetailDetailTextures.Caption"
+msgstr "디테일 텍스처"
+
+msgid "UT2K4Tab_DetailSettings.DetailDetailTextures.Hint"
+msgstr "세밀한 텍스처 묘사(detail textures) 효과를 사용."
+
+msgid "UT2K4Tab_DetailSettings.DetailDynamicLighting.Caption"
+msgstr "다이나믹 라이팅"
+
+msgid "UT2K4Tab_DetailSettings.DetailDynamicLighting.Hint"
+msgstr "다이나믹 라이팅(Dynamic Lighting) 사용."
+
+msgid "UT2K4Tab_DetailSettings.DetailPhysics.Caption"
+msgstr "물리 디테일"
+
+msgid "UT2K4Tab_DetailSettings.DetailPhysics.Hint"
+msgstr "물리(Physics) 시뮬레이션의 세부묘사 정도를 설정합니다."
+
+msgid "UT2K4Tab_DetailSettings.DetailProjectors.Caption"
+msgstr "프로젝터"
+
+msgid "UT2K4Tab_DetailSettings.DetailProjectors.Hint"
+msgstr "프로젝터(projectors) 사용."
+
+msgid "UT2K4Tab_DetailSettings.DetailTextureDetail.Caption"
+msgstr "텍스처 디테일"
+
+msgid "UT2K4Tab_DetailSettings.DetailTextureDetail.Hint"
+msgstr "텍스처를 얼마나 상세하게 렌더링 할지 설정합니다."
+
+msgid "UT2K4Tab_DetailSettings.DetailTrilinear.Caption"
+msgstr "트라이리니어 필터링"
+
+msgid "UT2K4Tab_DetailSettings.DetailTrilinear.Hint"
+msgstr "트라이리니어 필터링(Trilinear Filtering)을 사용, 높은 사양의 PC일 경우 권장."
+
+msgid "UT2K4Tab_DetailSettings.DetailWorldDetail.Caption"
+msgstr "월드 디테일"
+
+msgid "UT2K4Tab_DetailSettings.DetailWorldDetail.Hint"
+msgstr "게임내의 맵 외형(geometry)과 효과(effects)의 세부묘사의 정도를 설정합니다."
+
+msgid "UT2K4Tab_DetailSettings.DistanceLODSlider.Caption"
+msgstr "원경 안개 설정"
+
+msgid "UT2K4Tab_DetailSettings.DistanceLODSlider.Hint"
+msgstr "먼 거리의 배경을 안개로 표시해 생략하도록 합니다. 옵션을 낮추면 게임 퍼포먼스의 향상을 기대할 수 있습니다."
+
+msgid "UT2K4Tab_DetailSettings.GammaSlider.Caption"
+msgstr "감마"
+
+msgid "UT2K4Tab_DetailSettings.GammaSlider.Hint"
+msgstr "슬라이더를 사용하여 감마(Gamma)값을 모니터에 적합하게 조정합니다."
+
+msgid "UT2K4Tab_DetailSettings.MeshLOD.Caption"
+msgstr "다이나믹 메쉬 LOD"
+
+msgid "UT2K4Tab_DetailSettings.MeshLOD.Hint"
+msgstr "먼 거리의 캐릭터와 차량의 상세 묘사 정도를 설정할 수 있습니다. 설정값이 높음 만큼 더욱 먼거리도 세밀하게 묘사합니다. 옵션을 낮추면 게임 퍼포먼스의 향상을 기대할 수 있습니다."
+
+msgid "UT2K4Tab_DetailSettings.RenderDeviceCombo.Caption"
+msgstr "렌더 디바이스"
+
+msgid "UT2K4Tab_DetailSettings.RenderDeviceCombo.Hint"
+msgstr "다른 렌더링 디바이스로 변경할 경우 더 나은 성능향상을 기대할 수도 있습니다."
+
+msgid "UT2K4Tab_DetailSettings.VideoColorDepth.Caption"
+msgstr "색상"
+
+msgid "UT2K4Tab_DetailSettings.VideoColorDepth.Hint"
+msgstr "한번에 표현되는 최대 색상 수를 선택합니다."
+
+msgid "UT2K4Tab_DetailSettings.VideoFullScreen.Caption"
+msgstr "전체화면"
+
+msgid "UT2K4Tab_DetailSettings.VideoFullScreen.Hint"
+msgstr "게임을 풀 스크린으로 실행합니다."
+
+msgid "UT2K4Tab_DetailSettings.VideoResolution.Caption"
+msgstr "해상도"
+
+msgid "UT2K4Tab_DetailSettings.VideoResolution.Hint"
+msgstr "비디오 해상도를 선택합니다."
+
+msgid "UT2K4Tab_DetailSettings.WeatherEffects.Caption"
+msgstr "기상효과"
+
+msgid "UT2K4Tab_DetailSettings.WeatherEffects.Hint"
+msgstr "비나 번개와 같은 기상효과를 사용합니다. "
+
+msgid "UT2K4Tab_DetailSettings.sbSection1.Caption"
+msgstr "해상도"
+
+msgid "UT2K4Tab_DetailSettings.sbSection2.Caption"
+msgstr "옵션"
+
+msgid "UT2K4Tab_DetailSettings.sbSection3.Caption"
+msgstr "감마 테스트"
+
+msgid "UT2K4Tab_GameSettings.NetSpeedText[0]"
+msgstr "모뎀"
+
+msgid "UT2K4Tab_GameSettings.NetSpeedText[1]"
+msgstr "ISDN"
+
+msgid "UT2K4Tab_GameSettings.NetSpeedText[2]"
+msgstr "케이블/ADSL"
+
+msgid "UT2K4Tab_GameSettings.NetSpeedText[3]"
+msgstr "LAN/T1"
+
+msgid "UT2K4Tab_GameSettings.StatsURL"
+msgstr "http://ut2003stats.epicgames.com/"
+
+msgid "UT2K4Tab_GameSettings.EpicIDMsg"
+msgstr "당신의 고유 아이디:"
+
+msgid "UT2K4Tab_GameSettings.PanelCaption"
+msgstr "게임"
+
+msgid "UT2K4Tab_GameSettings.EpicID.Caption"
+msgstr "당신의 고유 아이디:"
+
+msgid "UT2K4Tab_GameSettings.GameAutoAim.Caption"
+msgstr "자동조준"
+
+msgid "UT2K4Tab_GameSettings.GameAutoAim.Hint"
+msgstr "컴퓨터 자동 조준 기능은 싱글 플레이에서만 가능 합니다."
+
+msgid "UT2K4Tab_GameSettings.GameBK1.Caption"
+msgstr "게임플레이"
+
+msgid "UT2K4Tab_GameSettings.GameBK2.Caption"
+msgstr "네트워크"
+
+msgid "UT2K4Tab_GameSettings.GameBK3.Caption"
+msgstr "통계"
+
+msgid "UT2K4Tab_GameSettings.GameBK4.Caption"
+msgstr "그밖의 옵션"
+
+msgid "UT2K4Tab_GameSettings.GameBK5.Caption"
+msgstr "고유 아이디 / 메세지"
+
+msgid "UT2K4Tab_GameSettings.GameClassicTrans.Caption"
+msgstr "탄도 거리 높이기"
+
+msgid "UT2K4Tab_GameSettings.GameClassicTrans.Hint"
+msgstr "예전 버전의 high translocator beacon toss trajectory를 사용할 수 있습니다."
+
+msgid "UT2K4Tab_GameSettings.GameDodging.Caption"
+msgstr "회피동작"
+
+msgid "UT2K4Tab_GameSettings.GameDodging.Hint"
+msgstr "특수 회피 동작 사용을 원치 않을 경우, 이 옵션을 선택하지 마시기 바랍니다."
+
+msgid "UT2K4Tab_GameSettings.GameGoreLevel.Caption"
+msgstr "잔혹도"
+
+msgid "UT2K4Tab_GameSettings.GameGoreLevel.Hint"
+msgstr "="피와 내장이 튀어나오는 잔인한 장면의 표현 수준을 설정합니다.""
+
+msgid "UT2K4Tab_GameSettings.GameScreenFlashes.Caption"
+msgstr "화면 번쩍임"
+
+msgid "UT2K4Tab_GameSettings.GameScreenFlashes.Hint"
+msgstr "이 옵션을 선택하지 않을 경우, 데미지를 입었을 때 스크린이 번쩍이지 않습니다."
+
+msgid "UT2K4Tab_GameSettings.GameWeaponBob.Caption"
+msgstr "무기 고정"
+
+msgid "UT2K4Tab_GameSettings.GameWeaponBob.Hint"
+msgstr "움직일 때 무기가 위 아래로 흔들리지 않도록 무기를 고정합니다."
+
+msgid "UT2K4Tab_GameSettings.InvalidWarning.Caption"
+msgstr "당신의 통계기능을 위한 유저네임과 패스워드가 올바르지 않습니다. 유저네임은 반드시 4 글자 이상, 패스워드는 6 글자 이상이어야 합니다."
+
+msgid "UT2K4Tab_GameSettings.LandShaking.Caption"
+msgstr "착지시 흔들림 설정"
+
+msgid "UT2K4Tab_GameSettings.LandShaking.Hint"
+msgstr "착지시 시야가 흔들립니다."
+
+msgid "UT2K4Tab_GameSettings.NetworkDynamicNetspeed.Caption"
+msgstr "다이나믹 넷스피드"
+
+msgid "UT2K4Tab_GameSettings.NetworkDynamicNetspeed.Hint"
+msgstr "넷스피드를 자동으로 당신의 네트웍 속도에 맞게 조정합니다.."
+
+msgid "UT2K4Tab_GameSettings.OnlineNetSpeed.Caption"
+msgstr "연결"
+
+msgid "UT2K4Tab_GameSettings.OnlineNetSpeed.Hint"
+msgstr "네트웍 속도를 설정합니다."
+
+msgid "UT2K4Tab_GameSettings.OnlineStatsName.Caption"
+msgstr "유저네임"
+
+msgid "UT2K4Tab_GameSettings.OnlineStatsName.Hint"
+msgstr "UT 통계에 사용될 유저이름을 선택해 주세요!"
+
+msgid "UT2K4Tab_GameSettings.OnlineStatsPW.Caption"
+msgstr "패스워드"
+
+msgid "UT2K4Tab_GameSettings.OnlineStatsPW.Hint"
+msgstr "UT 통계에 사용될 패스워드를 선택하세요!"
+
+msgid "UT2K4Tab_GameSettings.OnlineTrackStats.Caption"
+msgstr "온라인 통계"
+
+msgid "UT2K4Tab_GameSettings.OnlineTrackStats.Hint"
+msgstr "온라인 순위 시스템에 참가하기 위한 기능입니다."
+
+msgid "UT2K4Tab_GameSettings.PrecacheSkins.Caption"
+msgstr "플레이어 스킨 미리불러오기"
+
+msgid "UT2K4Tab_GameSettings.PrecacheSkins.Hint"
+msgstr "모든 플레이어의 스킨을 미리 불러옵니다. 네트웍 게임 동안, 레벨 로딩 시간이 늘어나지만 게임 중 장애현상은 줄어듭니다. 이 옵션을 사용하려면 최소 512 MB의 시스템 메모리가 필요합니다."
+
+msgid "UT2K4Tab_GameSettings.SpeechRecognition.Caption"
+msgstr "스피치 인식"
+
+msgid "UT2K4Tab_GameSettings.SpeechRecognition.Hint"
+msgstr "스피치 인식 기능을 사용합니다."
+
+msgid "UT2K4Tab_GameSettings.ViewOnlineStats.Caption"
+msgstr "통계 보기"
+
+msgid "UT2K4Tab_GameSettings.ViewOnlineStats.Hint"
+msgstr "클릭하면 UT 통계 웹사이트로 연결합니다."
+
+msgid "UT2K4Tab_GameSettings.WeaponAutoSwitch.Caption"
+msgstr "무기 자동 선택"
+
+msgid "UT2K4Tab_GameSettings.WeaponAutoSwitch.Hint"
+msgstr "더 좋은 무기를 습득했을 경우 자동으로 그 무기를 선택하게 됩니다."
+
+msgid "UT2K4Tab_GameTypeBase.EpicGameCaption"
+msgstr "초기 게임 타입"
+
+msgid "UT2K4Tab_GameTypeBase.CustomGameCaption"
+msgstr "커스텀 게임 타입"
+
+msgid "UT2K4Tab_GameTypeBase.GameTypeLeftGroup.Caption"
+msgstr "사용 가능한 게임 타입"
+
+msgid "UT2K4Tab_GameTypeBase.GameTypeRightGroup.Caption"
+msgstr "미리보기"
+
+msgid "UT2K4Tab_GameTypeBase.NoPreview.Caption"
+msgstr "미리보기 없음."
+
+msgid "UT2K4Tab_HudSettings.PanelCaption"
+msgstr "HUD"
+
+msgid "UT2K4Tab_HudSettings.CustomHUDButton.Caption"
+msgstr "설정"
+
+msgid "UT2K4Tab_HudSettings.CustomHUDButton.Hint"
+msgstr "특정 게임타입에서 사용할 사용자 지정 HUD를 설정할 수 있는 메뉴입니다."
+
+msgid "UT2K4Tab_HudSettings.CustomHUDColor.Caption"
+msgstr "HUD 화면 색상 변경"
+
+msgid "UT2K4Tab_HudSettings.CustomHUDColor.Hint"
+msgstr "게임내에서 Hud의 색상을 팀 색상과는 다른 색으로 지정할 수 있습니다."
+
+msgid "UT2K4Tab_HudSettings.CustomHUDSelect.Hint"
+msgstr "리스트에서 게임타입을 선택하면, 특정 게임타입을 위한 설정 화면이 표시됩니다."
+
+msgid "UT2K4Tab_HudSettings.GameBK.Caption"
+msgstr "옵션"
+
+msgid "UT2K4Tab_HudSettings.GameBK1.Caption"
+msgstr "그래픽"
+
+msgid "UT2K4Tab_HudSettings.GameDeathMsgs.Caption"
+msgstr "콘솔에 데스 메시지를 표지 하지 않음"
+
+msgid "UT2K4Tab_HudSettings.GameDeathMsgs.Hint"
+msgstr "죽음을 알리는 메시지가 콘솔창에 표시되지 않도록 설정합니다."
+
+msgid "UT2K4Tab_HudSettings.GameHUDShowVCPortraits.Caption"
+msgstr "VoIP 채팅 상대보기"
+
+msgid "UT2K4Tab_HudSettings.GameHUDShowVCPortraits.Hint"
+msgstr "음성 채팅 메시지를 보낸 상대의 포트래이트를 표시합니다."
+
+msgid "UT2K4Tab_HudSettings.GameHudMessageCount.Caption"
+msgstr "최대 채팅 글줄 수"
+
+msgid "UT2K4Tab_HudSettings.GameHudMessageCount.Hint"
+msgstr "한번에 표시될 수 있는 최대 채팅 메시지 줄 수를 조정합니다."
+
+msgid "UT2K4Tab_HudSettings.GameHudMessageOffset.Caption"
+msgstr "메시지 폰트 크기"
+
+msgid "UT2K4Tab_HudSettings.GameHudMessageOffset.Hint"
+msgstr "게임 메시지의 글자 크기를 조정합니다."
+
+msgid "UT2K4Tab_HudSettings.GameHudMessageScale.Caption"
+msgstr "채팅 폰트 크기"
+
+msgid "UT2K4Tab_HudSettings.GameHudMessageScale.Hint"
+msgstr "채팅 메시지의 글자 크기를 조정합니다."
+
+msgid "UT2K4Tab_HudSettings.GameHudOpacity.Caption"
+msgstr "HUD 불투명도"
+
+msgid "UT2K4Tab_HudSettings.GameHudOpacity.Hint"
+msgstr "HUD 화면의 투명도를 조정합니다."
+
+msgid "UT2K4Tab_HudSettings.GameHudScale.Caption"
+msgstr "HUD 크기"
+
+msgid "UT2K4Tab_HudSettings.GameHudScale.Hint"
+msgstr "HUD 화면의 크기를 조정합니다. "
+
+msgid "UT2K4Tab_HudSettings.GameHudShowEnemyNames.Caption"
+msgstr "적 이름 표시"
+
+msgid "UT2K4Tab_HudSettings.GameHudShowEnemyNames.Hint"
+msgstr "적의 머리 위에 이름이 표시합니다."
+
+msgid "UT2K4Tab_HudSettings.GameHudShowPersonalInfo.Caption"
+msgstr "개인 정보 표시"
+
+msgid "UT2K4Tab_HudSettings.GameHudShowPersonalInfo.Hint"
+msgstr "HUD 화면 상에 헬쓰와 아머수치를 보여줍니다."
+
+msgid "UT2K4Tab_HudSettings.GameHudShowPortraits.Caption"
+msgstr "채팅 상대 표시"
+
+msgid "UT2K4Tab_HudSettings.GameHudShowPortraits.Hint"
+msgstr "채팅 메시지를 받을 때 상대방의 포트래이트을 표시합니다."
+
+msgid "UT2K4Tab_HudSettings.GameHudShowScore.Caption"
+msgstr "스코어 보기"
+
+msgid "UT2K4Tab_HudSettings.GameHudShowScore.Hint"
+msgstr "게임중 HUD 화면에서 스코어를 표시합니다."
+
+msgid "UT2K4Tab_HudSettings.GameHudShowWeaponBar.Caption"
+msgstr "무기 바 표시"
+
+msgid "UT2K4Tab_HudSettings.GameHudShowWeaponBar.Hint"
+msgstr "HUD 화면에서 무기 바를  표시합니다."
+
+msgid "UT2K4Tab_HudSettings.GameHudShowWeaponInfo.Caption"
+msgstr "무기 정보 표시"
+
+msgid "UT2K4Tab_HudSettings.GameHudShowWeaponInfo.Hint"
+msgstr "사용중인 무기의 잔여 탄약수을 표시합니다."
+
+msgid "UT2K4Tab_HudSettings.GameHudVisible.Caption"
+msgstr "HUD 화면 감추기"
+
+msgid "UT2K4Tab_HudSettings.GameHudVisible.Hint"
+msgstr "HUD 화면이 표시되지 않도록 합니다."
+
+msgid "UT2K4Tab_HudSettings.HudColorB.Caption"
+msgstr "파란색: "
+
+msgid "UT2K4Tab_HudSettings.HudColorB.Hint"
+msgstr "HUD 화면의 파란색의 농도를 조절합니다."
+
+msgid "UT2K4Tab_HudSettings.HudColorG.Caption"
+msgstr "녹색:"
+
+msgid "UT2K4Tab_HudSettings.HudColorG.Hint"
+msgstr "HUD 화면에 녹색의 농도를 조절합니다."
+
+msgid "UT2K4Tab_HudSettings.HudColorR.Caption"
+msgstr "빨간색:"
+
+msgid "UT2K4Tab_HudSettings.HudColorR.Hint"
+msgstr "HUD 화면에 빨간색의 농도를 조절합니다."
+
+msgid "UT2K4Tab_IForceSettings.PanelCaption"
+msgstr "입력"
+
+msgid "UT2K4Tab_IForceSettings.ControlBindButton.Caption"
+msgstr "컨트롤 설정"
+
+msgid "UT2K4Tab_IForceSettings.ControlBindButton.Hint"
+msgstr "컨트롤과 키바인드를 설정합니다."
+
+msgid "UT2K4Tab_IForceSettings.InputAutoSlope.Caption"
+msgstr "오토 슬로프"
+
+msgid "UT2K4Tab_IForceSettings.InputAutoSlope.Hint"
+msgstr "이 옵션을 활성화 하면, 경사진 곳을 내려갈 때 시야도 경사만큼 자동으로 기울어지도록 합니다."
+
+msgid "UT2K4Tab_IForceSettings.InputBK1.Caption"
+msgstr "옵션"
+
+msgid "UT2K4Tab_IForceSettings.InputBK2.Caption"
+msgstr "터치센스 포스 피드백"
+
+msgid "UT2K4Tab_IForceSettings.InputBK3.Caption"
+msgstr "세부조정"
+
+msgid "UT2K4Tab_IForceSettings.InputDodgeTime.Caption"
+msgstr "회피동작 더블클릭 속도"
+
+msgid "UT2K4Tab_IForceSettings.InputDodgeTime.Hint"
+msgstr "회피동작을 위한 더블클릭 속도를 지정합니다."
+
+msgid "UT2K4Tab_IForceSettings.InputIFDamageEffects.Caption"
+msgstr "데미지 효과"
+
+msgid "UT2K4Tab_IForceSettings.InputIFDamageEffects.Hint"
+msgstr "당신이 받은 데미지를 느끼게 해줍니다."
+
+msgid "UT2K4Tab_IForceSettings.InputIFGUIEffects.Caption"
+msgstr "GUI 효과"
+
+msgid "UT2K4Tab_IForceSettings.InputIFGUIEffects.Hint"
+msgstr "GUI 효과를 느낄 수 있습니다."
+
+msgid "UT2K4Tab_IForceSettings.InputIFPickupEffects.Caption"
+msgstr "픽업 효과"
+
+msgid "UT2K4Tab_IForceSettings.InputIFPickupEffects.Hint"
+msgstr "당신이 습득한 아이템들을 감지하게 해줍니다."
+
+msgid "UT2K4Tab_IForceSettings.InputIFWeaponEffects.Caption"
+msgstr "무기 효과"
+
+msgid "UT2K4Tab_IForceSettings.InputIFWeaponEffects.Hint"
+msgstr "당신이 사용하는 무기를 느끼게 해줍니다."
+
+msgid "UT2K4Tab_IForceSettings.InputInvertMouse.Caption"
+msgstr "마우스 역전"
+
+msgid "UT2K4Tab_IForceSettings.InputInvertMouse.Hint"
+msgstr "마우스의 Y축이 반대가 되도록 설정합니다."
+
+msgid "UT2K4Tab_IForceSettings.InputMenuSensitivity.Caption"
+msgstr "마우스 민감도(메뉴)"
+
+msgid "UT2K4Tab_IForceSettings.InputMenuSensitivity.Hint"
+msgstr "메뉴상에서의 마우스 속도를 조절합니다."
+
+msgid "UT2K4Tab_IForceSettings.InputMouseAccel.Caption"
+msgstr "마우스 엑셀. 쓰레숄드"
+
+msgid "UT2K4Tab_IForceSettings.InputMouseAccel.Hint"
+msgstr "마우스 가속을 적용하기 전 얼마만큼의 움직임이 필요한지 설정합니다."
+
+msgid "UT2K4Tab_IForceSettings.InputMouseLag.Caption"
+msgstr "마우스 랙 감소"
+
+msgid "UT2K4Tab_IForceSettings.InputMouseLag.Hint"
+msgstr "마우스의 래깅 현상을 줄여줍니다."
+
+msgid "UT2K4Tab_IForceSettings.InputMouseSensitivity.Caption"
+msgstr "마우스 민감도(게임)"
+
+msgid "UT2K4Tab_IForceSettings.InputMouseSensitivity.Hint"
+msgstr "게임상에서의 마우스 민감도를 조절합니다."
+
+msgid "UT2K4Tab_IForceSettings.InputMouseSmoothStr.Caption"
+msgstr "마우스 부드러움 강도"
+
+msgid "UT2K4Tab_IForceSettings.InputMouseSmoothStr.Hint"
+msgstr "마우스 움직임에 적용되는 부드러움의 양을 조절합니다."
+
+msgid "UT2K4Tab_IForceSettings.InputMouseSmoothing.Caption"
+msgstr "마우스 부드럽게"
+
+msgid "UT2K4Tab_IForceSettings.InputMouseSmoothing.Hint"
+msgstr "마우스 움직임을 부드럽게 해줍니다."
+
+msgid "UT2K4Tab_IForceSettings.InputUseJoystick.Caption"
+msgstr "조이스틱 사용"
+
+msgid "UT2K4Tab_IForceSettings.InputUseJoystick.Hint"
+msgstr "조이스틱을 사용할 때 선택하세요."
+
+msgid "UT2K4Tab_IForceSettings.SpeechBindButton.Caption"
+msgstr "스피치 바인더"
+
+msgid "UT2K4Tab_IForceSettings.SpeechBindButton.Hint"
+msgstr "게임 중 메시지를 위한 키바인드를 설정합니다."
+
+msgid "UT2K4Tab_MainBase.MessageNoInfo"
+msgstr "정보가 없습니다!"
+
+msgid "UT2K4Tab_MainBase.AuthorText"
+msgstr "제작자"
+
+msgid "UT2K4Tab_MainBase.PlayerText"
+msgstr "플레이어"
+
+msgid "UT2K4Tab_MainBase.FilterText"
+msgstr "공식 맵만 표시"
+
+msgid "UT2K4Tab_MainBase.ClearText"
+msgstr "모든 맵 보기"
+
+msgid "UT2K4Tab_MainBase.LinkText"
+msgstr "링크 설정"
+
+msgid "UT2K4Tab_MainBase.DefaultText"
+msgstr "초기화"
+
+msgid "UT2K4Tab_MainBase.AutoSelectText"
+msgstr "자동 선택"
+
+msgid "UT2K4Tab_MainBase.FilterCheck.Caption"
+msgstr "공식 맵만 표시"
+
+msgid "UT2K4Tab_MainBase.FilterCheck.Hint"
+msgstr "에픽 또는 디지털 엑스트림에서 제작한 맵만을 표시합니다."
+
+msgid "UT2K4Tab_MainSP.MapCaption"
+msgstr "맵"
+
+msgid "UT2K4Tab_MainSP.AvailableMaps.Hint"
+msgstr "미리보기와 맵 설명을 보기 원하시는 맵이름을 선택하세요. 더블클릭 하시면 선택하신 맵에서 매치를 시작할 수 있습니다."
+
+msgid "UT2K4Tab_MainSP.FilterCheck.Caption"
+msgstr "공식 맵만 표시"
+
+msgid "UT2K4Tab_MainSP.FilterCheck.Hint"
+msgstr "에픽 또는 디지털 엑스트림에서 제작한 맵만을 표시합니다."
+
+msgid "UT2K4Tab_MainSP.MapAuthorLabel.Caption"
+msgstr "테스트중"
+
+msgid "UT2K4Tab_MainSP.MaplistButton.ButtonCaption"
+msgstr "맵리스트 설정"
+
+msgid "UT2K4Tab_MainSP.MaplistButton.Hint"
+msgstr "게임플레이에 사용될 맵을 조정합니다."
+
+msgid "UT2K4Tab_MainSP.NoPreview.Caption"
+msgstr "미리보기가 없습니다."
+
+msgid "UT2K4Tab_MainSP.OptionsGroup.Caption"
+msgstr "옵션"
+
+msgid "UT2K4Tab_MainSP.PreviewGroup.Caption"
+msgstr "미리보기"
+
+msgid "UT2K4Tab_MainSP.RecommendedPlayers.Caption"
+msgstr "4~8명정의 인원이 플레이 하기에 적합함."
+
+msgid "UT2K4Tab_MainSP.ScrollSection.Caption"
+msgstr "맵 설명"
+
+msgid "UT2K4Tab_MainSP.SelectionGroup.Caption"
+msgstr "맵 선택"
+
+msgid "UT2K4Tab_MainSP.TutorialButton.ButtonCaption"
+msgstr "게임 튜토리얼 보기"
+
+msgid "UT2K4Tab_MainSP.TutorialButton.Hint"
+msgstr "이 게임 타입의 튜토리얼을 봅니다."
+
+msgid "UT2K4Tab_MidGameHelp.NextHint.Caption"
+msgstr "다음 힌트"
+
+msgid "UT2K4Tab_MidGameHelp.PrevHint.Caption"
+msgstr "이전 힌트"
+
+msgid "UT2K4Tab_MidGameHelp.sbGameDesc.Caption"
+msgstr "게임 설명"
+
+msgid "UT2K4Tab_MidGameHelp.sbHints.Caption"
+msgstr "힌트"
+
+msgid "UT2K4Tab_MidGameHelp.Title1.Caption"
+msgstr "게임 설명"
+
+msgid "UT2K4Tab_MidGameHelp.Title2.Caption"
+msgstr "힌트"
+
+msgid "UT2K4Tab_MidGameRulesCombo.DefaultRulesText"
+msgstr "서버에서 게임 규칙을 받는 중.."
+
+msgid "UT2K4Tab_MidGameRulesCombo.DefaultMapsText"
+msgstr "서버에서 맵 리스트를 받는 중.."
+
+msgid "UT2K4Tab_MidGameRulesCombo.ComboContextMenu.ContextItems<0>"
+msgstr "이 맵으로 교체"
+
+msgid "UT2K4Tab_MidGameRulesCombo.ComboContextMenu.ContextItems<1>"
+msgstr "맵 로테이션에서 이 맵을 제거하십시요."
+
+msgid "UT2K4Tab_MidGameRulesCombo.ComboLabel.Caption"
+msgstr "맵 & 규칙"
+
+msgid "UT2K4Tab_MidGameRulesCombo.sbMaps.Caption"
+msgstr "맵 로테이션"
+
+msgid "UT2K4Tab_MidGameRulesCombo.sbRules.Caption"
+msgstr "서버 규칙"
+
+msgid "UT2K4Tab_MidGameVoiceChat.ApplySuccessText"
+msgstr "성공적으로 저장되었습니다!"
+
+msgid "UT2K4Tab_MidGameVoiceChat.ApplyFailText"
+msgstr "저장할 수 없습니다!"
+
+msgid "UT2K4Tab_MidGameVoiceChat.RedTeamDesc"
+msgstr "홍팀"
+
+msgid "UT2K4Tab_MidGameVoiceChat.BlueTeamDesc"
+msgstr "청팀"
+
+msgid "UT2K4Tab_MidGameVoiceChat.DMCaption"
+msgstr "플레이어들"
+
+msgid "UT2K4Tab_MidGameVoiceChat.ApplyButton.Caption"
+msgstr "적용"
+
+msgid "UT2K4Tab_MidGameVoiceChat.ApplyButton.Hint"
+msgstr "설정된 사양을 선택한 플레이어에게만 적용하고 저장합니다."
+
+msgid "UT2K4Tab_MidGameVoiceChat.BanPlayer.Caption"
+msgstr "플레이어 금지"
+
+msgid "UT2K4Tab_MidGameVoiceChat.BanPlayer.Hint"
+msgstr "이 플레이어를 당신의 보이스 채팅 채널에 들어오지 못하도록 금지시킵니다."
+
+msgid "UT2K4Tab_MidGameVoiceChat.NOSPEECH.Caption"
+msgstr "음성 메시지 무시하기"
+
+msgid "UT2K4Tab_MidGameVoiceChat.NOSPEECH.Hint"
+msgstr "이 플레이어로부터의 음성 메시지를 모두 거부합니다"
+
+msgid "UT2K4Tab_MidGameVoiceChat.NOTEXT.Caption"
+msgstr "문자 메시지 무시하기"
+
+msgid "UT2K4Tab_MidGameVoiceChat.NOTEXT.Hint"
+msgstr "이 플레이어로부터의 문자 메시지를 모두 거부합니다"
+
+msgid "UT2K4Tab_MidGameVoiceChat.NoVoiceChat.Caption"
+msgstr "보이스 채팅 메시지 무시하기"
+
+msgid "UT2K4Tab_MidGameVoiceChat.NoVoiceChat.Hint"
+msgstr "이 플레이어로부터의 보이스 채팅 메시지를 모두 거부합니다. (모든 보이스 채팅룸에서 적용됨)"
+
+msgid "UT2K4Tab_MidGameVoiceChat.OptionBackground.Caption"
+msgstr "보이스 옵션"
+
+msgid "UT2K4Tab_MidGameVoiceChat.PlayersBackground.Caption"
+msgstr "플레이어"
+
+msgid "UT2K4Tab_MidGameVoiceChat.ResetButton.Caption"
+msgstr "재설정"
+
+msgid "UT2K4Tab_MidGameVoiceChat.ResetButton.Hint"
+msgstr "제한된 모든 플레이어 설정값을 초기화 합니다.."
+
+msgid "UT2K4Tab_MidGameVoiceChat.SpecBackground.Caption"
+msgstr "관전자"
+
+msgid "UT2K4Tab_MutatorBase.GroupConflictText"
+msgstr "그룹안에 같은 뮤테이터들을 여러개 추가할 순 없습니다."
+
+msgid "UT2K4Tab_MutatorBase.ThisText"
+msgstr "이 뮤테이터"
+
+msgid "UT2K4Tab_MutatorBase.TheseText"
+msgstr "이 뮤테이터스"
+
+msgid "UT2K4Tab_MutatorBase.ContextItems[0]"
+msgstr "%text% 추가"
+
+msgid "UT2K4Tab_MutatorBase.ContextItems[1]"
+msgstr "%text% 제거"
+
+msgid "UT2K4Tab_MutatorBase.ContextItems[2]"
+msgstr "%text% 설정"
+
+msgid "UT2K4Tab_MutatorBase.ActiveBackground.Caption"
+msgstr "활성화 뮤테이터"
+
+msgid "UT2K4Tab_MutatorBase.AvailBackground.Caption"
+msgstr "사용 가능한 뮤테이터"
+
+msgid "UT2K4Tab_MutatorBase.DescriptionBackground.Caption"
+msgstr "뮤테이터 세부사항"
+
+msgid "UT2K4Tab_MutatorBase.IAMutatorAdd.Caption"
+msgstr "추가"
+
+msgid "UT2K4Tab_MutatorBase.IAMutatorAdd.Hint"
+msgstr "선택한 뮤테이터를 활성화 뮤테이터 리스트에 추가합니다."
+
+msgid "UT2K4Tab_MutatorBase.IAMutatorAll.Caption"
+msgstr "모두 추가"
+
+msgid "UT2K4Tab_MutatorBase.IAMutatorAll.Hint"
+msgstr "모든 뮤테이터들을 활성화 뮤테이터 리스트에 추가합니다.."
+
+msgid "UT2K4Tab_MutatorBase.IAMutatorAvailList.Hint"
+msgstr "사용가능한 뮤테이터 입니다."
+
+msgid "UT2K4Tab_MutatorBase.IAMutatorClear.Caption"
+msgstr "모두 제거"
+
+msgid "UT2K4Tab_MutatorBase.IAMutatorClear.Hint"
+msgstr "모든 뮤테이터들을 활성화 뮤테이터 리스트에서 제거합니다."
+
+msgid "UT2K4Tab_MutatorBase.IAMutatorConfig.Caption"
+msgstr "뮤테이터 설정"
+
+msgid "UT2K4Tab_MutatorBase.IAMutatorConfig.Hint"
+msgstr "선택한 뮤테이터를 설정합니다."
+
+msgid "UT2K4Tab_MutatorBase.IAMutatorRemove.Caption"
+msgstr "제거"
+
+msgid "UT2K4Tab_MutatorBase.IAMutatorRemove.Hint"
+msgstr "선택한 뮤테이터를 활성화 뮤테이터 리스트에서 제거니다."
+
+msgid "UT2K4Tab_MutatorBase.IAMutatorSelectedList.Hint"
+msgstr "현재 선택하신 뮤테이터스 리스트 입니다."
+
+msgid "UT2K4Tab_OnslaughtMap.MapPreferenceStrings[0]"
+msgstr "표시하지 않음"
+
+msgid "UT2K4Tab_OnslaughtMap.MapPreferenceStrings[1]"
+msgstr "움직임이 없어졌을때"
+
+msgid "UT2K4Tab_OnslaughtMap.MapPreferenceStrings[2]"
+msgstr "즉시"
+
+msgid "UT2K4Tab_OnslaughtMap.NodeTeleportHelpText"
+msgstr "노드 텔레포트 데스티네이션을 정하십시요."
+
+msgid "UT2K4Tab_OnslaughtMap.SetDefaultText"
+msgstr "초기값 설정"
+
+msgid "UT2K4Tab_OnslaughtMap.ChooseSpawnText"
+msgstr "생성 포인트 정하기"
+
+msgid "UT2K4Tab_OnslaughtMap.ClearDefaultText"
+msgstr "디폴트값 제거"
+
+msgid "UT2K4Tab_OnslaughtMap.SetDefaultHint"
+msgstr "현재 선택한 노드를 당신이 우선적으로 생성될 지역으로 설정합니다."
+
+msgid "UT2K4Tab_OnslaughtMap.ClearDefaultHint"
+msgstr "게임이 자동적으로 가장 적합한 생성 지역을 지정하도록 합니다."
+
+msgid "UT2K4Tab_OnslaughtMap.SpawnText"
+msgstr "이곳에서 생성"
+
+msgid "UT2K4Tab_OnslaughtMap.TeleportText"
+msgstr "이곳으로 순간이동 합니다."
+
+msgid "UT2K4Tab_OnslaughtMap.SpawnHint"
+msgstr "선택된 노드에서 생성됩니다"
+
+msgid "UT2K4Tab_OnslaughtMap.TeleportHint"
+msgstr "현 선택된 노드로 순간이동 하십시요."
+
+msgid "UT2K4Tab_OnslaughtMap.SelectedHint"
+msgstr "우선 생성 지역"
+
+msgid "UT2K4Tab_OnslaughtMap.UnderAttackHint"
+msgstr "노드가 공격 당하고 있습니다"
+
+msgid "UT2K4Tab_OnslaughtMap.CoreHint"
+msgstr "메인 파워 코어"
+
+msgid "UT2K4Tab_OnslaughtMap.NodeHint"
+msgstr "노드가 적의 공격에 취약한 상태입니다."
+
+msgid "UT2K4Tab_OnslaughtMap.UnclaimedHint"
+msgstr "현재 노드는 중립상태이며, 어떤 팀이나 점령가능합니다."
+
+msgid "UT2K4Tab_OnslaughtMap.LockedHint"
+msgstr "노드가 링크 되어있지 않아 아직은 적의 공격으로부터 안전합니다."
+
+msgid "UT2K4Tab_OnslaughtMap.Titles[0]"
+msgstr "코어 (공격당함)"
+
+msgid "UT2K4Tab_OnslaughtMap.Titles[1]"
+msgstr "재생 노드"
+
+msgid "UT2K4Tab_OnslaughtMap.Titles[2]"
+msgstr "코어"
+
+msgid "UT2K4Tab_OnslaughtMap.Titles[3]"
+msgstr "Node (중립)"
+
+msgid "UT2K4Tab_OnslaughtMap.Titles[4]"
+msgstr "Node (잠긴)"
+
+msgid "UT2K4Tab_OnslaughtMap.Titles[5]"
+msgstr "Node (공격가능)"
+
+msgid "UT2K4Tab_OnslaughtMap.NewSelectedHint"
+msgstr "||이 노드에서 오른쪽 버튼을 클릭하면, 이 지역을 우선 재생 지역으로 설정하게 됩니다"
+
+msgid "UT2K4Tab_OnslaughtMap.NewTeleportHint"
+msgstr "||이 노드에서 왼쪽 버튼을 클릭하면 순간이동하게 됩니다"
+
+msgid "UT2K4Tab_OnslaughtMap.LinkDesignButton.Caption"
+msgstr "링크 디자이너"
+
+msgid "UT2K4Tab_OnslaughtMap.MapComboBox.Caption"
+msgstr "맵 보기:"
+
+msgid "UT2K4Tab_PlayerLoginControls.LeaveMPButtonText"
+msgstr "연결 끊기"
+
+msgid "UT2K4Tab_PlayerLoginControls.LeaveSPButtonText"
+msgstr "게임 몰수"
+
+msgid "UT2K4Tab_PlayerLoginControls.SpectateButtonText"
+msgstr "관전"
+
+msgid "UT2K4Tab_PlayerLoginControls.JoinGameButtonText"
+msgstr "참가"
+
+msgid "UT2K4Tab_PlayerLoginControls.ContextItems<0>"
+msgstr "텍스트 무시 불가"
+
+msgid "UT2K4Tab_PlayerLoginControls.ContextItems<1>"
+msgstr "스피치 무시 불가"
+
+msgid "UT2K4Tab_PlayerLoginControls.ContextItems<2>"
+msgstr "음성채팅 무시 불가"
+
+msgid "UT2K4Tab_PlayerLoginControls.ContextItems<3>"
+msgstr "음성채팅에서 추방 불가"
+
+msgid "UT2K4Tab_PlayerLoginControls.DefaultItems<0>"
+msgstr "텍스트 무시"
+
+msgid "UT2K4Tab_PlayerLoginControls.DefaultItems<1>"
+msgstr "스피치 무시"
+
+msgid "UT2K4Tab_PlayerLoginControls.DefaultItems<2>"
+msgstr "음성채팅 무시"
+
+msgid "UT2K4Tab_PlayerLoginControls.DefaultItems<3>"
+msgstr "음성채팅에서 추방"
+
+msgid "UT2K4Tab_PlayerLoginControls.KickPlayer"
+msgstr "추방 "
+
+msgid "UT2K4Tab_PlayerLoginControls.BanPlayer"
+msgstr "금지 "
+
+msgid "UT2K4Tab_PlayerLoginControls.BuddyText"
+msgstr "버디 리스트에 추가"
+
+msgid "UT2K4Tab_PlayerLoginControls.RedTeam"
+msgstr "홍팀:"
+
+msgid "UT2K4Tab_PlayerLoginControls.BlueTeam"
+msgstr "청팀:"
+
+msgid "UT2K4Tab_PlayerLoginControls.BrowserButton.Caption"
+msgstr "서버 브라우저"
+
+msgid "UT2K4Tab_PlayerLoginControls.FavoritesButton.Caption"
+msgstr "즐겨찾기에 추가"
+
+msgid "UT2K4Tab_PlayerLoginControls.FavoritesButton.Hint"
+msgstr "이 서버를 즐겨찾기에 추가합니다"
+
+msgid "UT2K4Tab_PlayerLoginControls.JoinBlueButton.Hint"
+msgstr "청팀에 참가"
+
+msgid "UT2K4Tab_PlayerLoginControls.JoinRedButton.Hint"
+msgstr "홍팀에 참가"
+
+msgid "UT2K4Tab_PlayerLoginControls.KickVotingButton.Caption"
+msgstr "추방 투표"
+
+msgid "UT2K4Tab_PlayerLoginControls.MapVotingButton.Caption"
+msgstr "맵 투표"
+
+msgid "UT2K4Tab_PlayerLoginControls.MatchSetupButton.Caption"
+msgstr "매치 셋업"
+
+msgid "UT2K4Tab_PlayerLoginControls.PlayerListContextMenu.ContextItems<0>"
+msgstr "텍스트 무시"
+
+msgid "UT2K4Tab_PlayerLoginControls.PlayerListContextMenu.ContextItems<1>"
+msgstr "스피치 무시"
+
+msgid "UT2K4Tab_PlayerLoginControls.PlayerListContextMenu.ContextItems<2>"
+msgstr "음성채팅 무시"
+
+msgid "UT2K4Tab_PlayerLoginControls.PlayerListContextMenu.ContextItems<3>"
+msgstr "음성채팅에서 추방"
+
+msgid "UT2K4Tab_PlayerLoginControls.QuitGameButton.Caption"
+msgstr "게임 끝내기"
+
+msgid "UT2K4Tab_PlayerLoginControls.SBBlue.Caption"
+msgstr "청팀"
+
+msgid "UT2K4Tab_PlayerLoginControls.SBFFA.Caption"
+msgstr "플레이어"
+
+msgid "UT2K4Tab_PlayerLoginControls.SBRed.Caption"
+msgstr "홍팀"
+
+msgid "UT2K4Tab_PlayerLoginControls.SettingsButton.Caption"
+msgstr "설정"
+
+msgid "UT2K4Tab_PlayerLoginControls.SpectateButton.Caption"
+msgstr "관전"
+
+msgid "UT2K4Tab_PlayerLoginControls.TeamButton.Caption"
+msgstr "팀 교체"
+
+msgid "UT2K4Tab_PlayerSettings.HandNames[0]"
+msgstr "좌"
+
+msgid "UT2K4Tab_PlayerSettings.HandNames[1]"
+msgstr "중앙"
+
+msgid "UT2K4Tab_PlayerSettings.HandNames[2]"
+msgstr "우"
+
+msgid "UT2K4Tab_PlayerSettings.HandNames[3]"
+msgstr "숨김"
+
+msgid "UT2K4Tab_PlayerSettings.TeamNames[0]"
+msgstr "홍팀"
+
+msgid "UT2K4Tab_PlayerSettings.TeamNames[1]"
+msgstr "청팀"
+
+msgid "UT2K4Tab_PlayerSettings.TeamNames[2]"
+msgstr "없음"
+
+msgid "UT2K4Tab_PlayerSettings.ClickInst"
+msgstr "더블 클릭 하거나 드레그해서 선택하세요"
+
+msgid "UT2K4Tab_PlayerSettings.All"
+msgstr "모두"
+
+msgid "UT2K4Tab_PlayerSettings.Previews[0]"
+msgstr "일반 스킨 보기"
+
+msgid "UT2K4Tab_PlayerSettings.Previews[1]"
+msgstr "레드 스킨 보기"
+
+msgid "UT2K4Tab_PlayerSettings.Previews[2]"
+msgstr "블루 스킨 보기"
+
+msgid "UT2K4Tab_PlayerSettings.ShowBioCaption"
+msgstr "캐릭터보기"
+
+msgid "UT2K4Tab_PlayerSettings.Show3DViewCaption"
+msgstr "3D 보기"
+
+msgid "UT2K4Tab_PlayerSettings.DefaultText"
+msgstr "초기값"
+
+msgid "UT2K4Tab_PlayerSettings.PanelCaption"
+msgstr "플레이어"
+
+msgid "UT2K4Tab_PlayerSettings.Player3DView.Caption"
+msgstr "3D 보기"
+
+msgid "UT2K4Tab_PlayerSettings.Player3DView.Hint"
+msgstr "캐릭터의 3D 모델을 표시하거나 캐릭터의 포트래이트를 표시합니다."
+
+msgid "UT2K4Tab_PlayerSettings.PlayerBK1.Caption"
+msgstr "3D 보기"
+
+msgid "UT2K4Tab_PlayerSettings.PlayerBK2.Caption"
+msgstr "기타"
+
+msgid "UT2K4Tab_PlayerSettings.PlayerBK3.Caption"
+msgstr "일대기"
+
+msgid "UT2K4Tab_PlayerSettings.PlayerFOV.Caption"
+msgstr "기본 FOV"
+
+msgid "UT2K4Tab_PlayerSettings.PlayerFOV.Hint"
+msgstr "게임중 시야 넓이(FOV)를 설정합니다."
+
+msgid "UT2K4Tab_PlayerSettings.PlayerHand.Caption"
+msgstr "무기 표시"
+
+msgid "UT2K4Tab_PlayerSettings.PlayerHand.Hint"
+msgstr "무기의 위치나, 표시 유무를 설정합니다."
+
+msgid "UT2K4Tab_PlayerSettings.PlayerName.Caption"
+msgstr "이름"
+
+msgid "UT2K4Tab_PlayerSettings.PlayerName.Hint"
+msgstr "자신의 별명을 선택합니다."
+
+msgid "UT2K4Tab_PlayerSettings.PlayerSmallWeap.Caption"
+msgstr "작은 무기 표시"
+
+msgid "UT2K4Tab_PlayerSettings.PlayerSmallWeap.Hint"
+msgstr "1인칭 뷰에서 표시되는 무기를 작게 표시하도록 합니다."
+
+msgid "UT2K4Tab_PlayerSettings.PlayerTeam.Caption"
+msgstr "선호 팀 선택"
+
+msgid "UT2K4Tab_PlayerSettings.PlayerTeam.Hint"
+msgstr "기본적으로 선택되는 팀을 설정합니다."
+
+msgid "UT2K4Tab_PlayerSettings.SkinPreview.Hint"
+msgstr "선택한 스킨을 캐릭터에 적용한 화면을 감상합니다."
+
+msgid "UT2K4Tab_PlayerSettings.VoiceType.Caption"
+msgstr "목소리 타입"
+
+msgid "UT2K4Tab_PlayerSettings.VoiceType.Hint"
+msgstr "캐릭터 목소리 타입을 설정합니다."
+
+msgid "UT2K4Tab_PlayerSettings.bPickModel.Caption"
+msgstr "캐릭터 변경"
+
+msgid "UT2K4Tab_PlayerSettings.bPickModel.Hint"
+msgstr "원하시는 캐릭터를 고르실 수 있습니다."
+
+msgid "UT2K4Tab_ServerInfo.DefaultText"
+msgstr "서버로부터 규칙들을 받는 중...||가장 최신 패치를 적용한 서버가 필요합니다."
+
+msgid "UT2K4Tab_ServerInfo.ServerInfoLabel.Caption"
+msgstr "규칙"
+
+msgid "UT2K4Tab_ServerMOTD.ServerAdminEmail.Caption"
+msgstr "      Email:"
+
+msgid "UT2K4Tab_ServerMOTD.ServerAdminEmail.Hint"
+msgstr "관리자에게 연락하는 방법"
+
+msgid "UT2K4Tab_ServerMOTD.sbAdmin.Caption"
+msgstr "관리자 이름:"
+
+msgid "UT2K4Tab_ServerMOTD.sbAdmin.Hint"
+msgstr "서버 관리자"
+
+msgid "UT2K4Tab_ServerMOTD.sbMOTD.Caption"
+msgstr "오늘의 메시지"
+
+msgid "UT2K4Tab_ServerMapList.DefaultText"
+msgstr "서버로부터 맵 로테이션 받는 중..."
+
+msgid "UT2K4Tab_ServerMapList.ServerInfoLabel.Caption"
+msgstr "맵"
+
+msgid "UT2K4Tab_ServerRulesPanel.EnableWebadmin.Caption"
+msgstr "웹 관리 기능"
+
+msgid "UT2K4Tab_ServerRulesPanel.EnableWebadmin.Hint"
+msgstr "서버 웹 기반 원격 관리 기능 사용"
+
+msgid "UT2K4Tab_ServerRulesPanel.LANServer.Caption"
+msgstr "랜 서버"
+
+msgid "UT2K4Tab_ServerRulesPanel.LANServer.Hint"
+msgstr "랜 플레이를 위한 다양한 엔진과 네트워크 설정을 최적화합니다. 매치 중 인터넷 서버때문에 심각한 랙 현상이 발생하는 경우 이 옵션을 사용하세요!"
+
+msgid "UT2K4Tab_ServerRulesPanel.WebadminPort.Caption"
+msgstr "웹 관리 포트"
+
+msgid "UT2K4Tab_ServerRulesPanel.WebadminPort.Hint"
+msgstr "웹기반 원거리 관리 기능에 사용할 포트를 선택하세요"
+
+msgid "UT2K4Tab_WeaponPref.HiddenText"
+msgstr "숨김"
+
+msgid "UT2K4Tab_WeaponPref.LoadingText"
+msgstr "...무기 데이타베이스 로딩 중..."
+
+msgid "UT2K4Tab_WeaponPref.PanelCaption"
+msgstr "무기"
+
+msgid "UT2K4Tab_WeaponPref.CustomWeaponCrosshair.Caption"
+msgstr "크로스-헤어 지정"
+
+msgid "UT2K4Tab_WeaponPref.CustomWeaponCrosshair.Hint"
+msgstr "무기에 따라 다른 모양의 조준 십자를 사용합니다."
+
+msgid "UT2K4Tab_WeaponPref.GameCrossHair.Caption"
+msgstr "크로스-헤어 변경"
+
+msgid "UT2K4Tab_WeaponPref.GameCrossHair.Hint"
+msgstr "조준 십자를 선택하세요!"
+
+msgid "UT2K4Tab_WeaponPref.GameHudCrossHairA.Caption"
+msgstr "불투명도:"
+
+msgid "UT2K4Tab_WeaponPref.GameHudCrossHairA.Hint"
+msgstr "크로스-헤어의 색상을 변경합니다."
+
+msgid "UT2K4Tab_WeaponPref.GameHudCrossHairB.Caption"
+msgstr "파란색:"
+
+msgid "UT2K4Tab_WeaponPref.GameHudCrossHairB.Hint"
+msgstr "크로스-헤어의 색상을 변경합니다."
+
+msgid "UT2K4Tab_WeaponPref.GameHudCrossHairG.Caption"
+msgstr "녹색:"
+
+msgid "UT2K4Tab_WeaponPref.GameHudCrossHairG.Hint"
+msgstr "크로스-헤어의 색상을 변경합니다."
+
+msgid "UT2K4Tab_WeaponPref.GameHudCrossHairR.Caption"
+msgstr "빨간색:"
+
+msgid "UT2K4Tab_WeaponPref.GameHudCrossHairR.Hint"
+msgstr "크로스-헤어의 색상을 변경합니다."
+
+msgid "UT2K4Tab_WeaponPref.GameHudCrosshairScale.Caption"
+msgstr "크로스-헤어 크기:"
+
+msgid "UT2K4Tab_WeaponPref.GameHudCrosshairScale.Hint"
+msgstr "조준 십자의 크기를 바꿉니다."
+
+msgid "UT2K4Tab_WeaponPref.WeaponBK.Caption"
+msgstr "무기"
+
+msgid "UT2K4Tab_WeaponPref.WeaponMesh.Caption"
+msgstr "클래식 모델"
+
+msgid "UT2K4Tab_WeaponPref.WeaponMesh.Hint"
+msgstr "이 무기의 클래식 모델을 사용합니다. (제공되는 경우)"
+
+msgid "UT2K4Tab_WeaponPref.WeaponOptionBK.Caption"
+msgstr "크로스-헤어"
+
+msgid "UT2K4Tab_WeaponPref.WeaponPrefWeapList.Hint"
+msgstr "무기들의 우선권을 결정합니다."
+
+msgid "UT2K4Tab_WeaponPref.WeaponPrefWeapDown.Hint"
+msgstr "가장 좋은 무기를 습득했을 때 이 무기에 대한 선호도를 낮춥니다."
+
+msgid "UT2K4Tab_WeaponPref.WeaponPrefWeapUp.Hint"
+msgstr "최고의 무기를 습득했을 때 이 무기가 가진 선호도를 높입니다."
+
+msgid "UT2K4Tab_WeaponPref.WeaponPriorityBK.Caption"
+msgstr "무기 우선 순위"
+
+msgid "UT2K4Tab_WeaponPref.WeaponSwap.Caption"
+msgstr "발사 모드 변경"
+
+msgid "UT2K4Tab_WeaponPref.WeaponSwap.Hint"
+msgstr "선택한 무기의 발사 모드를 바꾸는 경우 선택합니다."
+
+msgid "UT2K4UserMods.NoModsListText"
+msgstr "설치된 모드가 없습니다"
+
+msgid "UT2K4UserMods.NoModsInfoText"
+msgstr "현재 설치된 모드나 TC가 없습니다.\"  buttonActivate.Caption=\"모드 활성화"
+
+msgid "UT2K4UserMods.sb1.Caption"
+msgstr "모드"
+
+msgid "UT2K4UserMods.sb2.Caption"
+msgstr "설명"
+
+msgid "UT2K4VideoChangeOK.RestoreText"
+msgstr "(초기 설정이 다음 시간 안에 복구 됩니다. %count% %seconds%)"
+
+msgid "UT2K4VideoChangeOK.SecondText"
+msgstr "초"
+
+msgid "UT2K4VideoChangeOK.SecondsText"
+msgstr "초"
+
+msgid "UT2K4VideoChangeOK.bCancel.Caption"
+msgstr "설정 복구"
+
+msgid "UT2K4VideoChangeOK.bOk.Caption"
+msgstr "설정 유지"
+
+msgid "UT2K4VideoChangeOK.lbText.Caption"
+msgstr "이 설정을 유지하시겠습니까?"
+
+msgid "UT2K4VideoChangeOK.lbText2.Caption"
+msgstr "(초기 설정이 15초 내에 복구됩니다)"
+
+msgid "UT2k4Browser_BuddyList.ColumnHeadings<0>"
+msgstr "버디 이름"
+
+msgid "UT2k4Browser_BuddyListBox.RCMenu.ContextItems<0>"
+msgstr "버디 제거"
+
+msgid "UT2k4Browser_Footer.BrowserBack.Caption"
+msgstr "뒤로"
+
+msgid "UT2k4Browser_Footer.BrowserBack.Hint"
+msgstr "이전 메뉴로 돌아가기"
+
+msgid "UT2k4Browser_Footer.BrowserFilter.Caption"
+msgstr "필터"
+
+msgid "UT2k4Browser_Footer.BrowserFilter.Hint"
+msgstr "필터로 원하시는 서버리스트를 디스플레이 하실 수 있습니다."
+
+msgid "UT2k4Browser_Footer.BrowserJoin.Caption"
+msgstr "참가"
+
+msgid "UT2k4Browser_Footer.BrowserRefresh.Caption"
+msgstr "갱신"
+
+msgid "UT2k4Browser_Footer.BrowserSpec.Caption"
+msgstr "관전"
+
+msgid "UT2k4Browser_Footer.OnlyStandardCheckBox.Caption"
+msgstr "표준 서버만"
+
+msgid "UT2k4Browser_Footer.OnlyStandardCheckBox.Hint"
+msgstr "표준 서버만 서버 브라우저에 나타납니다. 이 옵션은 필터 설정에 영향을 받지 않습니다.."
+
+msgid "UT2k4Browser_IRC.SystemLabel"
+msgstr "시스템"
+
+msgid "UT2k4Browser_IRC.PanelCaption"
+msgstr "UT2004 인터넷 채팅 클라이언트"
+
+msgid "UT2k4Browser_MOTD.MOTDHeader"
+msgstr "UT 2004를 즐겨 주셔서 감사합니다. UT2004의 커뮤니티에 방문하셔서 전 세계 유저들을 위해  제공되는 다양한 게임 플레이를 즐겨 보십시오. | 공식 웹사이트의 주소는, http://www.unrealtournament.com 이며 여기서 패치와 보너스 팩에 관련된 정보를 찾을 수 있습니다.|또한 UT 2004의 마스터 서버에서 다운로드 된 최신 뉴스를 제공 받을 수 있습니다."
+
+msgid "UT2k4Browser_MOTD.UpgradeCaption"
+msgstr "업그레이드"
+
+msgid "UT2k4Browser_MOTD.VersionString"
+msgstr "버전"
+
+msgid "UT2k4Browser_MOTD.ConnectFailed"
+msgstr "The UT2004 마스터 서버에 접근하지 못했습니다. 잠시후 다시 시도해 주십시오."
+
+msgid "UT2k4Browser_MOTD.ConnectTimeout"
+msgstr "The UT2004 마스터 서버 접속이 지체되었습니다"
+
+msgid "UT2k4Browser_MOTD.PanelCaption"
+msgstr "Epic 으로부터의 뉴스"
+
+msgid "UT2k4Browser_MOTD.QuickPlay.Caption"
+msgstr "퀵 플레이"
+
+msgid "UT2k4Browser_MOTD.QuickPlay.Hint"
+msgstr "당신이 희망하는 방식의 온라인 서버를 쉽게 찾을 수 있도록 도와줍니다."
+
+msgid "UT2k4Browser_OpenIP.OKButtonHint"
+msgstr "이 IP 주소로 연결 열기."
+
+msgid "UT2k4Browser_OpenIP.CancelButtonHint"
+msgstr "서버에 연결하지 않고 이 페이지를 닫습니다."
+
+msgid "UT2k4Browser_OpenIP.EditBoxHint"
+msgstr "연결하려는 서버의 주소를 입력하세요. (IP:포트)"
+
+msgid "UT2k4Browser_OpenIP.IPDesc.Caption"
+msgstr "새 IP 주소를 입력하세요"
+
+msgid "UT2k4Browser_OpenIP.IpEntryBox.Caption"
+msgstr "IP Address: "
+
+msgid "UT2k4Browser_PlayersList.ColumnHeadings<0>"
+msgstr "플레이어 이름"
+
+msgid "UT2k4Browser_PlayersList.ColumnHeadings<1>"
+msgstr "스코어"
+
+msgid "UT2k4Browser_PlayersList.ColumnHeadings<2>"
+msgstr "통계 순위"
+
+msgid "UT2k4Browser_PlayersList.ColumnHeadings<3>"
+msgstr "핑"
+
+msgid "UT2k4Browser_PlayersListBox.ContextMenuText[0]"
+msgstr "플레이어 통계 보기"
+
+msgid "UT2k4Browser_PlayersListBox.ContextMenuText[1]"
+msgstr "버디 리스트에 추가"
+
+msgid "UT2k4Browser_RulesList.TrueString"
+msgstr "사용"
+
+msgid "UT2k4Browser_RulesList.FalseString"
+msgstr "사용 안함"
+
+msgid "UT2k4Browser_RulesList.ServerModeString"
+msgstr "서버 모드"
+
+msgid "UT2k4Browser_RulesList.DedicatedString"
+msgstr "전용서버"
+
+msgid "UT2k4Browser_RulesList.NonDedicatedString"
+msgstr "전용서버 아님"
+
+msgid "UT2k4Browser_RulesList.AdminNameString"
+msgstr "서버 관리자"
+
+msgid "UT2k4Browser_RulesList.AdminEmailString"
+msgstr "관리자 이메일"
+
+msgid "UT2k4Browser_RulesList.PasswordString"
+msgstr "패스워드 필요"
+
+msgid "UT2k4Browser_RulesList.GameStatsString"
+msgstr "UT2004 통계"
+
+msgid "UT2k4Browser_RulesList.GameSpeedString"
+msgstr "게임 속도"
+
+msgid "UT2k4Browser_RulesList.MutatorString"
+msgstr "뮤테이터"
+
+msgid "UT2k4Browser_RulesList.BalanceTeamsString"
+msgstr "봇이 팀 밸런스를 잡아줌"
+
+msgid "UT2k4Browser_RulesList.PlayersBalanceTeamsString"
+msgstr "팀 밸런스"
+
+msgid "UT2k4Browser_RulesList.FriendlyFireString"
+msgstr "아군 공격"
+
+msgid "UT2k4Browser_RulesList.GoalScoreString"
+msgstr "목표 점수"
+
+msgid "UT2k4Browser_RulesList.TimeLimitString"
+msgstr "시간 제한"
+
+msgid "UT2k4Browser_RulesList.MinPlayersString"
+msgstr "최소 플레이어(봇)"
+
+msgid "UT2k4Browser_RulesList.TranslocatorString"
+msgstr "트랜스로케이터"
+
+msgid "UT2k4Browser_RulesList.WeaponStayString"
+msgstr "웨폰 스테이"
+
+msgid "UT2k4Browser_RulesList.MapVotingString"
+msgstr "맵 투표"
+
+msgid "UT2k4Browser_RulesList.KickVotingString"
+msgstr "추방 투표"
+
+msgid "UT2k4Browser_RulesList.ColumnHeadings<0>"
+msgstr "설정"
+
+msgid "UT2k4Browser_RulesList.ColumnHeadings<1>"
+msgstr "값"
+
+msgid "UT2k4Browser_ServerListBox.RCMenu.ContextItems<0>"
+msgstr "서버에 참가"
+
+msgid "UT2k4Browser_ServerListBox.RCMenu.ContextItems<1>"
+msgstr "관전자로 참가"
+
+msgid "UT2k4Browser_ServerListBox.RCMenu.ContextItems<2>"
+msgstr "-"
+
+msgid "UT2k4Browser_ServerListBox.RCMenu.ContextItems<3>"
+msgstr "서버 정보 갱신"
+
+msgid "UT2k4Browser_ServerListBox.RCMenu.ContextItems<4>"
+msgstr "리스트 갱신"
+
+msgid "UT2k4Browser_ServerListBox.RCMenu.ContextItems<5>"
+msgstr "-"
+
+msgid "UT2k4Browser_ServerListBox.RCMenu.ContextItems<6>"
+msgstr "필터 설정"
+
+msgid "UT2k4Browser_ServerListBox.RCMenu.ContextItems<7>"
+msgstr "템플릿 생성"
+
+msgid "UT2k4Browser_ServerListBox.RCMenu.ContextItems<8>"
+msgstr "모든 필터 사용하지 않음"
+
+msgid "UT2k4Browser_ServerListBox.RCMenu.ContextItems<9>"
+msgstr "-"
+
+msgid "UT2k4Browser_ServerListBox.RCMenu.ContextItems<10>"
+msgstr "즐겨찾기에 추가"
+
+msgid "UT2k4Browser_ServerListBox.RCMenu.ContextItems<11>"
+msgstr "IP로 접속"
+
+msgid "UT2k4Browser_ServerListPageBase.PingingText"
+msgstr "서버 검색 중 ( %NumRec% / %TotalNum% )"
+
+msgid "UT2k4Browser_ServerListPageBase.PingCompleteText"
+msgstr "검색 완료! 서버 %NumServers%개, 플레이어 %NumPlayers%명"
+
+msgid "UT2k4Browser_ServerListPageBase.QueryCompleteString"
+msgstr "쿼리 완료! 수신: %NumServers% 서버"
+
+msgid "UT2k4Browser_ServerListPageBase.PanelCaption"
+msgstr "서버 브라우저"
+
+msgid "UT2k4Browser_ServerListPageBuddy.AddBuddyCaption"
+msgstr "버디 추가"
+
+msgid "UT2k4Browser_ServerListPageBuddy.AddBuddyLabel"
+msgstr "버디 추가"
+
+msgid "UT2k4Browser_ServerListPageBuddy.RemoveBuddyCaption"
+msgstr "버디 삭제"
+
+msgid "UT2k4Browser_ServerListPageBuddy.BuddyNameCaption"
+msgstr "버디 이름: "
+
+msgid "UT2k4Browser_ServerListPageBuddy.PanelCaption"
+msgstr "버디 브라우저"
+
+msgid "UT2k4Browser_ServerListPageBuddy.RCMenu.ContextItems<0>"
+msgstr "버디 추가"
+
+msgid "UT2k4Browser_ServerListPageBuddy.RCMenu.ContextItems<1>"
+msgstr "버디 제거"
+
+msgid "UT2k4Browser_ServerListPageFavorites.AddFavoriteCaption"
+msgstr "즐겨찾기 추가"
+
+msgid "UT2k4Browser_ServerListPageFavorites.RemoveFavoriteCaption"
+msgstr "즐겨찾기 삭제"
+
+msgid "UT2k4Browser_ServerListPageFavorites.RemoveFavoriteText"
+msgstr "즐겨찾기 삭제"
+
+msgid "UT2k4Browser_ServerListPageFavorites.EditFavoriteText"
+msgstr "IP 주소 편집"
+
+msgid "UT2k4Browser_ServerListPageFavorites.PanelCaption"
+msgstr "서버 브라우저 : 즐겨찾기"
+
+msgid "UT2k4Browser_ServerListPageLAN.PanelCaption"
+msgstr "서버 브라우저 : 랜"
+
+msgid "UT2k4Browser_ServersList.IconDescriptions<0>"
+msgstr "암호 설정됨"
+
+msgid "UT2k4Browser_ServersList.IconDescriptions<1>"
+msgstr "통계 가능"
+
+msgid "UT2k4Browser_ServersList.IconDescriptions<2>"
+msgstr "최신 버전"
+
+msgid "UT2k4Browser_ServersList.IconDescriptions<3>"
+msgstr "듣기 서버"
+
+msgid "UT2k4Browser_ServersList.IconDescriptions<4>"
+msgstr "인스타기브(Instagib)"
+
+msgid "UT2k4Browser_ServersList.IconDescriptions<5>"
+msgstr "스탠다드 서버"
+
+msgid "UT2k4Browser_ServersList.IconDescriptions<6>"
+msgstr "UT 클래식"
+
+msgid "UT2k4Browser_ServersList.ColumnHeadings<1>"
+msgstr "서버 이름"
+
+msgid "UT2k4Browser_ServersList.ColumnHeadings<2>"
+msgstr "맵"
+
+msgid "UT2k4Browser_ServersList.ColumnHeadings<3>"
+msgstr "플레이어"
+
+msgid "UT2k4Browser_ServersList.ColumnHeadings<4>"
+msgstr "핑"
+
+msgid "UT2k4IRC_Channel.OpUserText"
+msgstr "Op 만들기"
+
+msgid "UT2k4IRC_Channel.HelpUserText"
+msgstr "Helper 만들기"
+
+msgid "UT2k4IRC_Channel.VoiceUserText"
+msgstr "보이스 만들기"
+
+msgid "UT2k4IRC_Channel.ReasonText"
+msgstr "이유: "
+
+msgid "UT2k4IRC_Channel.MessageUserText"
+msgstr "Query 열기"
+
+msgid "UT2k4IRC_Channel.WhoisUserText"
+msgstr "Whois"
+
+msgid "UT2k4IRC_Channel.DeopUserText"
+msgstr "Op 제거"
+
+msgid "UT2k4IRC_Channel.DehelpUserText"
+msgstr "Helper 제거"
+
+msgid "UT2k4IRC_Channel.DevoiceUserText"
+msgstr "보이스 제거"
+
+msgid "UT2k4IRC_Channel.KickUserText"
+msgstr "유저 추방"
+
+msgid "UT2k4IRC_NewNick.EditCaption"
+msgstr "새로운 닉네임: "
+
+msgid "UT2k4IRC_NewNick.EditHint"
+msgstr "새로운 닉네임을 입력한 후에 확인 버튼을 클릭하시면 저장됩니다."
+
+msgid "UT2k4IRC_Panel.ConnectText"
+msgstr "접속"
+
+msgid "UT2k4IRC_Panel.DisconnectText"
+msgstr "접속 끊기"
+
+msgid "UT2k4IRC_Panel.MyConnectButton.Caption"
+msgstr "접속"
+
+msgid "UT2k4IRC_Panel.MyJoinChannelButton.Caption"
+msgstr "참가"
+
+msgid "UT2k4IRC_Panel.MyRemoveChannelButton.Caption"
+msgstr "제거"
+
+msgid "UT2k4IRC_Panel.MyRemoveServerButton.Caption"
+msgstr "제거"
+
+msgid "UT2k4IRC_Panel.MyChannelCombo.Caption"
+msgstr "채널"
+
+msgid "UT2k4IRC_Panel.MyServerCombo.Caption"
+msgstr "서버"
+
+msgid "UT2k4IRC_System.NotInAChannelText"
+msgstr "채널에 없습니다!"
+
+msgid "UT2k4IRC_System.KickedFromText"
+msgstr "다음 채널에서 추방당했습니다:"
+
+msgid "UT2k4IRC_System.ByText"
+msgstr "추방한 사람:"
+
+msgid "UT2k4IRC_System.IsAwayText"
+msgstr " 님은 자리를 비우셨습니다"
+
+msgid "UT2k4IRC_System.ChooseNewNickText"
+msgstr "새로운 IRC 닉네임을 선택하세요"
+
+msgid "UT2k4IRC_System.NickInUseText"
+msgstr "이미 사용중인 닉네임입니다"
+
+msgid "UT2k4IRC_System.NickInvalidText"
+msgstr "사용할 수 없는 닉네임입니다"
+
+msgid "UT2k4IRC_System.LeavePrivateText"
+msgstr "%ChanName% 닫기 "
+
+msgid "UT2k4IRC_System.CloseWindowCaption"
+msgstr "채널 나가기"
+
+msgid "UT2k4IRC_System.DisconnectCaption"
+msgstr "접속끊기"
+
+msgid "UT2k4IRC_System.ChangeNickCaption"
+msgstr "닉네임 변경"
+
+msgid "UT2k4IRC_System.InvalidModeText"
+msgstr "MODE에서 사용할 수 없는 파라미터 - Syntax: /MODE [#]target [[+|-]modes [Extra Params]]"
+
+msgid "UT2k4IRC_System.InvalidKickText"
+msgstr "%Cmd% 사용할 수 없는 파라미터 - Syntax: /%Cmd% #ChannelName Nick :[Reason]"
+
+msgid "UT2k4MainMenu.HostButton.Caption"
+msgstr "게임 호스트"
+
+msgid "UT2k4MainMenu.HostButton.Hint"
+msgstr "서버를 시작하고, 다른 사람들을 게임에 초대합니다"
+
+msgid "UT2k4MainMenu.InstantActionButton.Caption"
+msgstr "인스턴트 액션"
+
+msgid "UT2k4MainMenu.InstantActionButton.Hint"
+msgstr "연습 매치를 바로 플레이 합니다"
+
+msgid "UT2k4MainMenu.ModsAndDemosButton.Caption"
+msgstr "커뮤니티"
+
+msgid "UT2k4MainMenu.ModsAndDemosButton.Hint"
+msgstr "UT2004 커뮤니티에서 최신 뉴스, 데모, 모드 등을 조회할 수 있습니다."
+
+msgid "UT2k4MainMenu.MultiplayerButton.Caption"
+msgstr "멀티 플레이 참가"
+
+msgid "UT2k4MainMenu.MultiplayerButton.Hint"
+msgstr "랜이나 인터넷을 통해 다른 사람들을 상대로 플레이 할 수 있습니다"
+
+msgid "UT2k4MainMenu.QuitButton.Caption"
+msgstr "UT2004 끝내기"
+
+msgid "UT2k4MainMenu.QuitButton.Hint"
+msgstr "게임을 끝냅니다"
+
+msgid "UT2k4MainMenu.SettingsButton.Caption"
+msgstr "설정"
+
+msgid "UT2k4MainMenu.SettingsButton.Hint"
+msgstr "키보드외 여러가지 설정을 변경합니다"
+
+msgid "UT2k4MainMenu.SinglePlayerButton.Caption"
+msgstr "싱글 플레이"
+
+msgid "UT2k4MainMenu.SinglePlayerButton.Hint"
+msgstr "혼자서 싱글 매치를 처음부터 끝까지 플레이할 수 있습니다"
+
+msgid "UT2k4ModelSelect.WindowName"
+msgstr "캐릭터 선택"
+
+msgid "UT2k4ModelSelect.CharRace.Caption"
+msgstr "종족"
+
+msgid "UT2k4ModelSelect.CharRace.Hint"
+msgstr "사용가능한 캐릭터를 종족별로 필터링하기"
+
+msgid "UT2k4ServerBrowser.InternetOptionsText"
+msgstr "인터넷 옵션이 완전하게 설정되지 않았습니다. 멀티플레이어 게임에 참여하기 전에 고유의 플레이어 이름을 선택하고 사용자의 인터넷 속도를 검토할 것을 권장합니다. 지금 그 작업들을 하시겠습니까?"
+
+msgid "UT2k4ServerBrowser.NoPlayerNameText"
+msgstr "당신의 이름은 현재 ‘Player’ 입니다. 멀티 플레이어 게임에 참여하기 전, 고유 아이디를 설정하는 것이 좋습니다. |이름을 지금 설정하시겠습니까?"
+
+msgid "UT2k4ServerBrowser.EnterNameText"
+msgstr "플레이어 이름 입력:"
+
+msgid "UT2k4ServerBrowser.PanelCaption<0>"
+msgstr "뉴스"
+
+msgid "UT2k4ServerBrowser.PanelCaption<1>"
+msgstr "채팅"
+
+msgid "UT2k4ServerBrowser.PanelCaption<2>"
+msgstr "즐겨찾기"
+
+msgid "UT2k4ServerBrowser.PanelCaption<3>"
+msgstr "랜"
+
+msgid "UT2k4ServerBrowser.PanelCaption<4>"
+msgstr "버디"
+
+msgid "UT2k4ServerBrowser.PanelCaption<5>"
+msgstr "인터넷"
+
+msgid "UT2k4ServerBrowser.PanelHint<0>"
+msgstr "Epic사의 최신 뉴스를 받으세요"
+
+msgid "UT2k4ServerBrowser.PanelHint<1>"
+msgstr "IRC client를 통한 채팅"
+
+msgid "UT2k4ServerBrowser.PanelHint<2>"
+msgstr "즐겨찾기에 등록된 서버에서 플레이하세요"
+
+msgid "UT2k4ServerBrowser.PanelHint<3>"
+msgstr "랜에 존재하는 모든 UT2004 / UT2003 서버 보기"
+
+msgid "UT2k4ServerBrowser.PanelHint<4>"
+msgstr "현재 플레이 중인 버디들을 찾아보거나 그들과 같이 게임을 즐기세요"
+
+msgid "UT2k4ServerBrowser.PanelHint<5>"
+msgstr "전 세계에 걸쳐 수백개에 달하는 UT2004 / UT2003 서버를 둘러보세요"
+
+msgid "UT2k4ServerBrowser.GameTypeCombo.Caption"
+msgstr "게임 타입"
+
+msgid "UT2k4ServerBrowser.GameTypeCombo.Hint"
+msgstr "검색할 게임 타입을 선택하세요"
+
+msgid "UT2k4ServerBrowser.ServerBrowserHeader.Caption"
+msgstr "서버 브라우저"
+
+msgid "Ut2K4Community.DefaultNews"
+msgstr "언리얼 토너먼트 2004를 구입해 주셔서 감사합니다||마스터 서버로부터 최신 뉴스를 받으시려면 잠시만 기다려 주세요..."
+
+msgid "VoiceChatConfig.ResetCaption"
+msgstr "초기화"
+
+msgid "VoiceChatConfig.ResetHint"
+msgstr "모든 옵션들을 초기값으로 재설정합니다"
+
+msgid "VoiceChatConfig.WindowName"
+msgstr "음성채팅 설정"
+
+msgid "VoiceChatConfig.AutoJoinLocal.Caption"
+msgstr "로컬 채널로 자동 조인"
+
+msgid "VoiceChatConfig.AutoJoinLocal.Hint"
+msgstr "서버에 접속한 후 자동으로 로컬 채널 조인."
+
+msgid "VoiceChatConfig.AutoJoinPublic.Caption"
+msgstr "퍼블릭 채널 자동 조인"
+
+msgid "VoiceChatConfig.AutoJoinPublic.Hint"
+msgstr "서버에 접속한 후 자동으로 퍼블릭 채널 조인."
+
+msgid "VoiceChatConfig.AutoJoinTeam.Caption"
+msgstr "팀 채널 자동 조인"
+
+msgid "VoiceChatConfig.AutoJoinTeam.Hint"
+msgstr "서버에 접속한 후 자동으로 팀 채널 조인."
+
+msgid "VoiceChatConfig.AutoSpeakCheckbox.Caption"
+msgstr "자동선택 액티브 채널"
+
+msgid "VoiceChatConfig.AutoSpeakCheckbox.Hint"
+msgstr "서버에 접속한 후 자동으로 액티브 채널을 설정합니다. 자동으로 게임타입에 따라 채널이 지정이 됩니다. 또한, 아래있는 편집박스로 원하시는것을 설정하실수 있습니다."
+
+msgid "VoiceChatConfig.ChatPasswordEdit.Caption"
+msgstr "채팅 패스워드"
+
+msgid "VoiceChatConfig.ChatPasswordEdit.Hint"
+msgstr "당신의 개인 채팅 룸에 조인하는 사람들을 한정하기 위해 패스워드를 설정합니다"
+
+msgid "VoiceChatConfig.DefaultActiveChannelEditBox.Caption"
+msgstr "초기 채널명"
+
+msgid "VoiceChatConfig.DefaultActiveChannelEditBox.Hint"
+msgstr "서버에 접속하셨을 경우, 사용하실 채널이 이름을 설정하십시요. 현재 사용중인 게임타입의 초기 채팅방을 사용하시기 위해서는, 이 칸을 비워두십시요."
+
+msgid "VoiceChatConfig.VoiceQuality.Caption"
+msgstr "인터넷 품질"
+
+msgid "VoiceChatConfig.VoiceQuality.Hint"
+msgstr "인터넷 서버와 보이스 채팅을 주고 받기 위한 코덱 지정."
+
+msgid "VoiceChatConfig.VoiceQualityLAN.Caption"
+msgstr "랜 품질"
+
+msgid "VoiceChatConfig.VoiceQualityLAN.Hint"
+msgstr "랜 서버와 보이스 채팅을 주고 받기 위한 코덱 지정."
+
+msgid "VoiceChatConfig.VoiceVolume.Caption"
+msgstr "보이스 채팅 볼륨"
+
+msgid "VoiceChatConfig.VoiceVolume.Hint"
+msgstr "다른 플레이어들의 보이스 채팅 볼륨 조정."
+
+msgid "VoiceChatKeyBindPage.NoneText"
+msgstr "없음"
+
+msgid "VoiceChatKeyBindPage.AnyKeyText"
+msgstr "명령어를 지정하려면|아무 키나 누르세요"
+
+msgid "VoiceChatKeyBindPage.ChannelName.Caption"
+msgstr "채널명"
+
+msgid "VoiceChatKeyBindPage.KeyLabel1.Caption"
+msgstr "키 1"
+
+msgid "VoiceChatKeyBindPage.KeyLabel2.Caption"
+msgstr "키 2"
+
+msgid "VoiceChatKeyBindPage.OkButton.Caption"
+msgstr "적용"
+
+msgid "VoiceChatKeyBindPage.Title.Caption"
+msgstr "단축기 변경"
+
+msgid "UT2K4OGGMenu.NoneText"
+msgstr "없음"
+
+msgid "UT2K4OGGMenu.CloseWindow.Caption"
+msgstr "닫기"
+
+msgid "UT2K4OGGMenu.OGGAdd.Caption"
+msgstr "추가"
+
+msgid "UT2K4OGGMenu.OGGAddAll.Caption"
+msgstr "모두 추가"
+
+msgid "UT2K4OGGMenu.OGGClear.Caption"
+msgstr "모두 제거"
+
+msgid "UT2K4OGGMenu.OGGDown.Caption"
+msgstr "아래"
+
+msgid "UT2K4OGGMenu.OGGMusicVolumeSlider.Caption"
+msgstr "음악 볼륨"
+
+msgid "UT2K4OGGMenu.OGGMusicVolumeSlider.Hint"
+msgstr "배경 음악의 볼륨 조정."
+
+msgid "UT2K4OGGMenu.OGGNowPlaying.Caption"
+msgstr "플레이 중"
+
+msgid "UT2K4OGGMenu.OGGRemove.Caption"
+msgstr "제거"
+
+msgid "UT2K4OGGMenu.OGGRepeat.Caption"
+msgstr "반복"
+
+msgid "UT2K4OGGMenu.OGGShuffle.Caption"
+msgstr "섞기"
+
+msgid "UT2K4OGGMenu.OGGUp.Caption"
+msgstr "위"
+
+msgid "fntUT2K4Medium.FontArrayNames<0>"
+msgstr "2K4Fonts_kot.Gulim10"
+
+msgid "fntUT2K4Medium.FontArrayNames<1>"
+msgstr "2K4Fonts_kot.Gulim12"
+
+msgid "fntUT2K4Medium.FontArrayNames<2>"
+msgstr "2K4Fonts_kot.Gulim14"
+
+msgid "fntUT2K4Medium.FontArrayNames<3>"
+msgstr "2K4Fonts_kot.Gulim16"
+
+msgid "fntUT2K4Medium.FontArrayNames<4>"
+msgstr "2K4Fonts_kot.Gulim18"
+
+msgid "fntUT2k4Default.FontArrayNames<0>"
+msgstr "2K4Fonts_kot.Gulim10"
+
+msgid "fntUT2k4Header.FontArrayNames<0>"
+msgstr "2K4Fonts_kot.Gulim18"
+
+msgid "fntUT2k4Header.FontArrayNames<1>"
+msgstr "2K4Fonts_kot.Gulim20"
+
+msgid "fntUT2k4Header.FontArrayNames<2>"
+msgstr "2K4Fonts_kot.Gulim22"
+
+msgid "fntUT2k4Header.FontArrayNames<3>"
+msgstr "2K4Fonts_kot.Gulim24"
+
+msgid "fntUT2k4Header.FontArrayNames<4>"
+msgstr "2K4Fonts_kot.Gulim26"
+
+msgid "fntUT2k4IRC.FontArrayNames<0>"
+msgstr "2K4Fonts_kot.GulimIRC"
+
+msgid "fntUT2k4IRC.FontArrayNames<1>"
+msgstr "2K4Fonts_kot.GulimIRC"
+
+msgid "fntUT2k4IRC.FontArrayNames<2>"
+msgstr "2K4Fonts_kot.GulimIRC"
+
+msgid "fntUT2k4IRC.FontArrayNames<3>"
+msgstr "2K4Fonts_kot.GulimIRC"
+
+msgid "fntUT2k4IRC.FontArrayNames<4>"
+msgstr "2K4Fonts_kot.GulimIRC"
+
+msgid "fntUT2k4Large.FontArrayNames<0>"
+msgstr "2K4Fonts_kot.Gulim14"
+
+msgid "fntUT2k4Large.FontArrayNames<1>"
+msgstr "2K4Fonts_kot.Gulim16"
+
+msgid "fntUT2k4Large.FontArrayNames<2>"
+msgstr "2K4Fonts_kot.Gulim18"
+
+msgid "fntUT2k4Large.FontArrayNames<3>"
+msgstr "2K4Fonts_kot.Gulim20"
+
+msgid "fntUT2k4Large.FontArrayNames<4>"
+msgstr "2K4Fonts_kot.Gulim22"
+
+msgid "fntUT2k4MainMenu.FontArrayNames<0>"
+msgstr "2K4Fonts_kot.NewGulim"
+
+msgid "fntUT2k4MainMenu.FontArrayNames<1>"
+msgstr "2K4Fonts_kot.Gulim24"
+
+msgid "fntUT2k4Menu.FontArrayNames<0>"
+msgstr "2K4Fonts_kot.Gulim8"
+
+msgid "fntUT2k4Menu.FontArrayNames<1>"
+msgstr "2K4Fonts_kot.Gulim10"
+
+msgid "fntUT2k4Menu.FontArrayNames<2>"
+msgstr "2K4Fonts_kot.Gulim12"
+
+msgid "fntUT2k4Menu.FontArrayNames<3>"
+msgstr "2K4Fonts_kot.Gulim14"
+
+msgid "fntUT2k4Menu.FontArrayNames<4>"
+msgstr "2K4Fonts_kot.Gulim16"
+
+msgid "fntUT2k4MidGame.FontArrayNames<0>"
+msgstr "UT2003Fonts_kot.KoreanFont17"
+
+msgid "fntUT2k4MidGame.FontArrayNames<1>"
+msgstr "UT2003Fonts_kot.KoreanFont14"
+
+msgid "fntUT2k4MidGame.FontArrayNames<2>"
+msgstr "UT2003Fonts_kot.KoreanFont11"
+
+msgid "fntUT2k4MidGame.FontArrayNames<3>"
+msgstr "UT2003Fonts_kot.KoreanFont11"
+
+msgid "fntUT2k4MidGame.FontArrayNames<4>"
+msgstr "UT2003Fonts_kot.KoreanFont9"
+
+msgid "fntUT2k4MidGame.FontArrayNames<5>"
+msgstr "UT2003Fonts_kot.KoreanFont9"
+
+msgid "fntUT2k4MidGame.FontArrayNames<6>"
+msgstr "UT2003Fonts_kot.Gulim8"
+
+msgid "fntUT2k4ServerList.FontArrayNames<0>"
+msgstr "2K4Fonts_kot.Gulim8"
+
+msgid "fntUT2k4Small.FontArrayNames<0>"
+msgstr "2K4Fonts_kot.Gulim8"
+
+msgid "fntUT2k4Small.FontArrayNames<1>"
+msgstr "2K4Fonts_kot.Gulim8"
+
+msgid "fntUT2k4Small.FontArrayNames<2>"
+msgstr "2K4Fonts_kot.Gulim10"
+
+msgid "fntUT2k4Small.FontArrayNames<3>"
+msgstr "2K4Fonts_kot.Gulim12"
+
+msgid "fntUT2k4Small.FontArrayNames<4>"
+msgstr "2K4Fonts_kot.Gulim14"
+
+msgid "fntUT2k4SmallHeader.FontArrayNames<0>"
+msgstr "2K4Fonts_kot.Gulim12"
+
+msgid "fntUT2k4SmallHeader.FontArrayNames<1>"
+msgstr "2K4Fonts_kot.Gulim14"
+
+msgid "fntUT2k4SmallHeader.FontArrayNames<2>"
+msgstr "2K4Fonts_kot.Gulim16"
+
+msgid "fntUT2k4SmallHeader.FontArrayNames<3>"
+msgstr "2K4Fonts_kot.Gulim18"
+
+msgid "fntUT2k4SmallHeader.FontArrayNames<4>"
+msgstr "2K4Fonts_kot.Gulim20"

@@ -1,0 +1,42 @@
+msgid ""
+msgstr ""
+"Language: ru\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain\n"
+"Content-Transfer-Encoding: 8bit; charset=UTF-8\n"
+
+msgid "LevelInfo0.Title"
+msgstr "Dawn"
+
+msgid "LevelSummary.Title"
+msgstr "Dawn"
+
+msgid "LevelSummary.Description"
+msgstr "После обнаружения планеты правительственными изыскателями корпорация Liandri определила её как арену для режима 'Натиск'. Первобытный мир на ранней стадии развития жизни, пышные ландшафты и пологие холмы - идеальные условия для массового уничтожения."
+
+msgid "Volume0.LocationName"
+msgstr "База Синих"
+
+msgid "Volume1.LocationName"
+msgstr "База Красных"
+
+msgid "Volume10.LocationName"
+msgstr "Центральный Западный узел (1)"
+
+msgid "Volume5.LocationName"
+msgstr "Северо-Восточный узел (3)"
+
+msgid "Volume6.LocationName"
+msgstr "Северо-Западный узел (6)"
+
+msgid "Volume7.LocationName"
+msgstr "Юго-Западный узел (2)"
+
+msgid "Volume8.LocationName"
+msgstr "Юго-Восточный узел (5)"
+
+msgid "Volume9.LocationName"
+msgstr "Центральный Восточный узел (4)"
+
+msgid "ZoneInfo0.LocationName"
+msgstr "Снаружи"

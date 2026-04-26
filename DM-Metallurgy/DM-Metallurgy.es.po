@@ -1,0 +1,84 @@
+msgid ""
+msgstr ""
+"Language: es\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain\n"
+"Content-Transfer-Encoding: 8bit; charset=UTF-8\n"
+
+msgid "LevelInfo0.Title"
+msgstr "Metalurgia"
+
+msgid "LevelSummary.Title"
+msgstr "Metalurgia"
+
+msgid "LevelSummary.Description"
+msgstr "Metalurgia pone a prueba a los combatientes, y separa a los rápidos de los lentos, a los fuertes de los débiles y a los habilidosos de los incompetentes."
+
+msgid "Volume0.LocationName"
+msgstr "Cerca del Tanque de Combustible"
+
+msgid "Volume1.LocationName"
+msgstr "Fuera de la Cascada de Metal Fundido"
+
+msgid "Volume10.LocationName"
+msgstr "Bajo los Conductos de Metal Fundido"
+
+msgid "Volume11.LocationName"
+msgstr "Entre los Pilares"
+
+msgid "Volume12.LocationName"
+msgstr "Entre los Pilares"
+
+msgid "Volume13.LocationName"
+msgstr "Cubierta, Segunda Planta"
+
+msgid "Volume14.LocationName"
+msgstr "Cubierta, Segunda Planta"
+
+msgid "Volume15.LocationName"
+msgstr "Cubierta, Segunda Planta"
+
+msgid "Volume16.LocationName"
+msgstr "Cubierta, Primera Planta"
+
+msgid "Volume17.LocationName"
+msgstr "Cubierta, Primera Planta"
+
+msgid "Volume18.LocationName"
+msgstr "Cubierta, Primera Planta"
+
+msgid "Volume19.LocationName"
+msgstr "En el Tejado"
+
+msgid "Volume2.LocationName"
+msgstr "Exterior Sur"
+
+msgid "Volume3.LocationName"
+msgstr "Exterior Oeste"
+
+msgid "Volume4.LocationName"
+msgstr "Exterior Norte"
+
+msgid "Volume5.LocationName"
+msgstr "Exterior Norte"
+
+msgid "Volume6.LocationName"
+msgstr "Exterior Norte"
+
+msgid "Volume7.LocationName"
+msgstr "Exterior Norte"
+
+msgid "Volume8.LocationName"
+msgstr "Torre de Comunicaciones"
+
+msgid "Volume9.LocationName"
+msgstr "Sobre los Conductos de Metal Fundido"
+
+msgid "ZoneInfo2.LocationName"
+msgstr "Cascada de Metal Fundido"
+
+msgid "ZoneInfo3.LocationName"
+msgstr "Atrio Interior"
+
+msgid "ZoneInfo4.LocationName"
+msgstr "Planta Baja Interior"

@@ -1,0 +1,57 @@
+msgid ""
+msgstr ""
+"Language: es\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain\n"
+"Content-Transfer-Encoding: 8bit; charset=UTF-8\n"
+
+msgid "LevelInfo0.Title"
+msgstr "Bases Bifrost"
+
+msgid "LevelSummary.Title"
+msgstr "Bases Bifrost"
+
+msgid "ZoneInfo1.LocationName"
+msgstr "Sala Frontal AZUL"
+
+msgid "ZoneInfo12.LocationName"
+msgstr "Sala Frontal ROJA"
+
+msgid "ZoneInfo13.LocationName"
+msgstr "Afueras"
+
+msgid "ZoneInfo14.LocationName"
+msgstr "Pasillo ROJO"
+
+msgid "ZoneInfo15.LocationName"
+msgstr "Sala de Bomba ROJA"
+
+msgid "ZoneInfo16.LocationName"
+msgstr "Pasillo AZUL"
+
+msgid "ZoneInfo17.LocationName"
+msgstr "Sala de Bomba AZUL"
+
+msgid "ZoneInfo2.LocationName"
+msgstr "Sala de Bomba ROJA"
+
+msgid "ZoneInfo4.LocationName"
+msgstr "Pasillo AZUL"
+
+msgid "ZoneInfo5.LocationName"
+msgstr "Pasillo ROJO"
+
+msgid "ZoneInfo6.LocationName"
+msgstr "Sala de Bomba AZUL"
+
+msgid "ZoneInfo7.LocationName"
+msgstr "Entrada ROJA"
+
+msgid "ZoneInfo9.LocationName"
+msgstr "Entrada AZUL"
+
+msgid "xBombDelivery0.DestructionMessage"
+msgstr "¡El Equipo Rojo Anota!"
+
+msgid "xBombDelivery1.DestructionMessage"
+msgstr "¡El Equipo Azul Anota!"

@@ -1,0 +1,258 @@
+msgid ""
+msgstr ""
+"Language: fr\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain\n"
+"Content-Transfer-Encoding: 8bit; charset=UTF-8\n"
+
+msgid "DamTypeBelch.DeathString"
+msgstr "%o a été explosé(e) par un Gasbag."
+
+msgid "DamTypeBelch.FemaleSuicide"
+msgstr "Un Gasbag s'est fait sauter."
+
+msgid "DamTypeBelch.MaleSuicide"
+msgstr "Un Gasbag s'est fait sauter."
+
+msgid "DamTypeBruteRocket.DeathString"
+msgstr "%o a été fraggé(e) par une roquette de brute."
+
+msgid "DamTypeBruteRocket.FemaleSuicide"
+msgstr "Une brute a tiré sa roquette prématurément."
+
+msgid "DamTypeBruteRocket.MaleSuicide"
+msgstr "Une brute a tiré sa roquette prématurément."
+
+msgid "DamTypeKrallBolt.DeathString"
+msgstr "%o a été zappé(e) par un krall."
+
+msgid "DamTypeSkaarjProj.DeathString"
+msgstr "%o a été brûlé(e) par un skaarj."
+
+msgid "DamTypeWarlordRocket.DeathString"
+msgstr "%o a été annihilé(e) par un Warlord."
+
+msgid "DamTypeWarlordRocket.FemaleSuicide"
+msgstr "Un Warlord a tiré sa roquette prématurément."
+
+msgid "DamTypeWarlordRocket.MaleSuicide"
+msgstr "Un Warlord a tiré sa roquette prématurément."
+
+msgid "HUDInvasion.YouveLostTheMatch"
+msgstr "L'invasion continue"
+
+msgid "Invasion.InvasionPropText[0]"
+msgstr "Vague initiale"
+
+msgid "Invasion.InvasionPropText[1]"
+msgstr "Dernière vague"
+
+msgid "Invasion.InvasionPropText[2]"
+msgstr "Configuration de vague"
+
+msgid "Invasion.InvasionPropText[3]"
+msgstr "Envahisseurs"
+
+msgid "Invasion.InvasionPropText[4]"
+msgstr "Numéro de vague"
+
+msgid "Invasion.InvasionPropText[5]"
+msgstr "Envahisseurs max."
+
+msgid "Invasion.InvasionPropText[6]"
+msgstr "Durée"
+
+msgid "Invasion.InvasionPropText[7]"
+msgstr "Difficulté"
+
+msgid "Invasion.InvasionDescText[0]"
+msgstr "Indiquez la première vague de monstres d'une map."
+
+msgid "Invasion.InvasionDescText[1]"
+msgstr "Indiquez la dernière vague à vaincre pour réussir une map."
+
+msgid "Invasion.InvasionDescText[2]"
+msgstr "Configurer les propriétés de chaque vague."
+
+msgid "Invasion.InvasionDescText[3]"
+msgstr "Sélectionner la vague à configurer."
+
+msgid "Invasion.InvasionDescText[4]"
+msgstr "Cocher la case à côté de chaque monstre devant faire partie de cette vague."
+
+msgid "Invasion.InvasionDescText[5]"
+msgstr "Nombre maximum de monstres pouvant se trouver simultanément sur la map."
+
+msgid "Invasion.InvasionDescText[6]"
+msgstr "Durée (en secondes) de la vague."
+
+msgid "Invasion.InvasionDescText[7]"
+msgstr "Régler l'intelligence relative des envahisseurs"
+
+msgid "Invasion.SPBotDesc"
+msgstr "Indiquer le nombre de bots (2 maximum pour invasion) devant rejoindre."
+
+msgid "Invasion.GameName"
+msgstr "Invasion"
+
+msgid "Invasion.Description"
+msgstr "Avec les autres joueurs, vous devez tenir le plus longtemps possible contre les hordes de monstres."
+
+msgid "Invasion.GIPropsDisplayText[0]"
+msgstr "Compétence des monstres"
+
+msgid "Invasion.GIPropDescText[0]"
+msgstr "Régler la compétence des monstres envahisseurs."
+
+msgid "InvasionDeathMessage.SomeoneString"
+msgstr "un monstre"
+
+msgid "InvasionMessage.OutMessage"
+msgstr "est OUT !"
+
+msgid "MeleeDamage.DeathString"
+msgstr "%o a été éviscéré(e)."
+
+msgid "MeleeDamage.FemaleSuicide"
+msgstr "%o a été haché(e)."
+
+msgid "MeleeDamage.MaleSuicide"
+msgstr "%o a été haché(e)."
+
+msgid "ScoreboardInvasion.TeamScoreString"
+msgstr "Score équipe"
+
+msgid "ScoreboardInvasion.WaveString"
+msgstr "Vague"
+
+msgid "TAB_IAInvasion.IAInvasionWaveConfig.Caption"
+msgstr "Configurer vagues"
+
+msgid "TAB_IAInvasion.IAInvasionInitialWave.Caption"
+msgstr "Vague initiale"
+
+msgid "TAB_IAInvasion.IAInvasionInitialWave.Hint"
+msgstr "Choisissez la vague initiale."
+
+msgid "InvasionWaveConfig.WCFGClose.Caption"
+msgstr "Fermer"
+
+msgid "InvasionWaveConfig.WCFGReset.Caption"
+msgstr "Rétab"
+
+msgid "InvasionWaveConfig.WCFGLabel1.Caption"
+msgstr "Configurer chaque vague..."
+
+msgid "InvasionWaveConfig.WCFGLabel2.Caption"
+msgstr "Difficulté"
+
+msgid "InvasionWaveConfig.WCFGDifficulty.Hint"
+msgstr "Difficulté des monstres de cette vague."
+
+msgid "InvasionWaveConfig.WCFGCreat01.Caption"
+msgstr "Pupes"
+
+msgid "InvasionWaveConfig.WCFGCreat01.Hint"
+msgstr "Pupes skaarj."
+
+msgid "InvasionWaveConfig.WCFGCreat02.Caption"
+msgstr "Razorfly"
+
+msgid "InvasionWaveConfig.WCFGCreat02.Hint"
+msgstr "Razorfly."
+
+msgid "InvasionWaveConfig.WCFGCreat03.Caption"
+msgstr "Manta"
+
+msgid "InvasionWaveConfig.WCFGCreat03.Hint"
+msgstr "Manta."
+
+msgid "InvasionWaveConfig.WCFGCreat04.Caption"
+msgstr "Krall"
+
+msgid "InvasionWaveConfig.WCFGCreat04.Hint"
+msgstr "Krall."
+
+msgid "InvasionWaveConfig.WCFGCreat05.Caption"
+msgstr "Krall d'élite."
+
+msgid "InvasionWaveConfig.WCFGCreat05.Hint"
+msgstr "Le Krall d'élite"
+
+msgid "InvasionWaveConfig.WCFGCreat06.Caption"
+msgstr "Gasbag"
+
+msgid "InvasionWaveConfig.WCFGCreat06.Hint"
+msgstr "Gasbag."
+
+msgid "InvasionWaveConfig.WCFGCreat07.Caption"
+msgstr "Brute"
+
+msgid "InvasionWaveConfig.WCFGCreat07.Hint"
+msgstr "Brute."
+
+msgid "InvasionWaveConfig.WCFGCreat08.Caption"
+msgstr "Skaarj"
+
+msgid "InvasionWaveConfig.WCFGCreat08.Hint"
+msgstr "Skaarj."
+
+msgid "InvasionWaveConfig.WCFGCreat09.Caption"
+msgstr "Behemoth"
+
+msgid "InvasionWaveConfig.WCFGCreat09.Hint"
+msgstr "Behemoth."
+
+msgid "InvasionWaveConfig.WCFGCreat10.Caption"
+msgstr "Skaarj de glace"
+
+msgid "InvasionWaveConfig.WCFGCreat10.Hint"
+msgstr "Skaarj de glace."
+
+msgid "InvasionWaveConfig.WCFGCreat11.Caption"
+msgstr "Skaarj de feu"
+
+msgid "InvasionWaveConfig.WCFGCreat11.Hint"
+msgstr "Skaarj de feu."
+
+msgid "InvasionWaveConfig.WCFGCreat12.Caption"
+msgstr "Warlord"
+
+msgid "InvasionWaveConfig.WCFGCreat12.Hint"
+msgstr "Warlord."
+
+msgid "InvasionWaveConfig.WCFGCreat13.Caption"
+msgstr "Pupes"
+
+msgid "InvasionWaveConfig.WCFGCreat13.Hint"
+msgstr "Pupes skaarj."
+
+msgid "InvasionWaveConfig.WCFGCreat14.Caption"
+msgstr "Pupes"
+
+msgid "InvasionWaveConfig.WCFGCreat14.Hint"
+msgstr "Pupes skaarj."
+
+msgid "InvasionWaveConfig.WCFGCreat15.Caption"
+msgstr "Razorfly"
+
+msgid "InvasionWaveConfig.WCFGCreat15.Hint"
+msgstr "Razorfly."
+
+msgid "InvasionWaveConfig.WCFGCreat16.Caption"
+msgstr "Razorfly"
+
+msgid "InvasionWaveConfig.WCFGCreat16.Hint"
+msgstr "Razorfly."
+
+msgid "InvasionWaveConfig.WCFGDuration.Caption"
+msgstr "Durée"
+
+msgid "InvasionWaveConfig.WCFGDuration.Hint"
+msgstr "Durée de chaque vague."
+
+msgid "InvasionWaveConfig.WCFGWaveNo.Caption"
+msgstr "N° vague"
+
+msgid "InvasionWaveConfig.WCFGWaveNo.Hint"
+msgstr "Sélectionner la vague à modifier."

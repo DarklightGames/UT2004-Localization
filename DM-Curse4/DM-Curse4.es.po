@@ -1,0 +1,102 @@
+msgid ""
+msgstr ""
+"Language: es\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain\n"
+"Content-Transfer-Encoding: 8bit; charset=UTF-8\n"
+
+msgid "LevelInfo0.Title"
+msgstr "Maldición 4"
+
+msgid "LevelSummary.Title"
+msgstr "Maldición 4"
+
+msgid "LevelSummary.Description"
+msgstr "¿Tienes claustrofobia? Cuando la metralla empieza a rebotar y los combos de choque llenan el aire, a medida que te ves acorralado en una esquina por un perseguidor incansable empiezas a comprender el significado de la palabra maldito."
+
+msgid "ZoneInfo0.LocationName"
+msgstr "Sala de Daño Doble"
+
+msgid "ZoneInfo1.LocationName"
+msgstr "Corredor del Sótano"
+
+msgid "ZoneInfo10.LocationName"
+msgstr "Atrio Superior"
+
+msgid "ZoneInfo11.LocationName"
+msgstr "Sala de Cañón Antiaéreo"
+
+msgid "ZoneInfo13.LocationName"
+msgstr "Atrio Superior"
+
+msgid "ZoneInfo14.LocationName"
+msgstr "Atrio Superior"
+
+msgid "ZoneInfo15.LocationName"
+msgstr "Atrio Superior"
+
+msgid "ZoneInfo16.LocationName"
+msgstr "Sala de Ametralladora"
+
+msgid "ZoneInfo17.LocationName"
+msgstr "Sala de Ametralladora"
+
+msgid "ZoneInfo18.LocationName"
+msgstr "Atrio Superior"
+
+msgid "ZoneInfo19.LocationName"
+msgstr "Desván de Lanzacohetes"
+
+msgid "ZoneInfo2.LocationName"
+msgstr "Corredor del Sótano"
+
+msgid "ZoneInfo20.LocationName"
+msgstr "Atrio Superior"
+
+msgid "ZoneInfo21.LocationName"
+msgstr "Sala de Cañón Antiaéreo"
+
+msgid "ZoneInfo22.LocationName"
+msgstr "Sala de Cañón Antiaéreo"
+
+msgid "ZoneInfo23.LocationName"
+msgstr "Sala de Daño Doble"
+
+msgid "ZoneInfo24.LocationName"
+msgstr "Sala de Daño Doble"
+
+msgid "ZoneInfo25.LocationName"
+msgstr "Corredor de Rifle de Precisión"
+
+msgid "ZoneInfo26.LocationName"
+msgstr "Corredor de Rifle de Precisión"
+
+msgid "ZoneInfo27.LocationName"
+msgstr "Corredor de Rifle de Precisión"
+
+msgid "ZoneInfo28.LocationName"
+msgstr "Corredor de Rifle de Precisión"
+
+msgid "ZoneInfo29.LocationName"
+msgstr "Sala de Daño Doble"
+
+msgid "ZoneInfo3.LocationName"
+msgstr "Zona Cabezas de Dragón"
+
+msgid "ZoneInfo4.LocationName"
+msgstr "Corredor de Rifle de Precisión"
+
+msgid "ZoneInfo5.LocationName"
+msgstr "Corredor Lateral"
+
+msgid "ZoneInfo6.LocationName"
+msgstr "Pasillo de Rifle de Francotirador"
+
+msgid "ZoneInfo7.LocationName"
+msgstr "Sala de Cañón Antiaéreo"
+
+msgid "ZoneInfo8.LocationName"
+msgstr "Pasillo de Rifle de Francotirador"
+
+msgid "ZoneInfo9.LocationName"
+msgstr "Sala Media"

@@ -1,0 +1,147 @@
+msgid ""
+msgstr ""
+"Language: ru\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain\n"
+"Content-Transfer-Encoding: 8bit; charset=UTF-8\n"
+
+msgid "ASCriticalObjectiveVolume0.LocationName"
+msgstr "Активатор системы наведения"
+
+msgid "ASCriticalObjectiveVolume1.LocationName"
+msgstr "Резервуары под давлением"
+
+msgid "Action_DISPLAYMESSAGE0.Message"
+msgstr "5..."
+
+msgid "Action_DISPLAYMESSAGE1.Message"
+msgstr "4..."
+
+msgid "Action_DISPLAYMESSAGE2.Message"
+msgstr "3..."
+
+msgid "Action_DISPLAYMESSAGE3.Message"
+msgstr "2..."
+
+msgid "Action_DISPLAYMESSAGE5.Message"
+msgstr "1..."
+
+msgid "Action_DISPLAYMESSAGE6.Message"
+msgstr "Резервуары уничтожены!"
+
+msgid "DestroyableObjective_SM0.ObjectiveName"
+msgstr "Комплекс ПВО 1"
+
+msgid "DestroyableObjective_SM0.DestructionMessage"
+msgstr "Комплекс ПВО 1 уничтожен!"
+
+msgid "DestroyableObjective_SM0.ObjectiveDescription"
+msgstr "Уничтожьте ПВО противника для обеспечения посадки десантного корабля."
+
+msgid "DestroyableObjective_SM0.Objective_Info_Attacker"
+msgstr "Уничтожьте Комплекс ПВО 1"
+
+msgid "DestroyableObjective_SM0.Objective_Info_Defender"
+msgstr "Защищайте Комплекс ПВО 1"
+
+msgid "DestroyableObjective_SM1.ObjectiveName"
+msgstr "Комплекс ПВО 2"
+
+msgid "DestroyableObjective_SM1.DestructionMessage"
+msgstr "Комплекс ПВО 2 уничтожен!"
+
+msgid "DestroyableObjective_SM1.ObjectiveDescription"
+msgstr "Уничтожьте ПВО противника для обеспечения посадки десантного корабля."
+
+msgid "DestroyableObjective_SM1.Objective_Info_Attacker"
+msgstr "Уничтожьте Комплекс ПВО 2"
+
+msgid "DestroyableObjective_SM1.Objective_Info_Defender"
+msgstr "Защищайте Комплекс ПВО 2"
+
+msgid "HoldObjective0.ObjectiveName"
+msgstr "Активатор запуска основной ракеты"
+
+msgid "HoldObjective0.DestructionMessage"
+msgstr "Ракета запущена!"
+
+msgid "HoldObjective0.ObjectiveDescription"
+msgstr "Запуск основной ракеты"
+
+msgid "HoldObjective0.Objective_Info_Attacker"
+msgstr "Запустите основную ракету"
+
+msgid "HoldObjective0.Objective_Info_Defender"
+msgstr "Защищайте активатор запуска ракеты"
+
+msgid "HoldObjective1.ObjectiveName"
+msgstr "Ракета с системой наведения"
+
+msgid "HoldObjective1.DestructionMessage"
+msgstr "Ракета с системой наведения запущена!"
+
+msgid "HoldObjective1.ObjectiveDescription"
+msgstr "Запустите ракету с системой наведения: это необходимо для успешного пуска основной ракеты."
+
+msgid "HoldObjective1.Objective_Info_Attacker"
+msgstr "Запустите управляемую ракету"
+
+msgid "HoldObjective1.Objective_Info_Defender"
+msgstr "Защищайте ракету"
+
+msgid "HoldObjective5.ObjectiveName"
+msgstr "Заложите взрывчатку"
+
+msgid "HoldObjective5.DestructionMessage"
+msgstr "Взрывчатка установлена!"
+
+msgid "HoldObjective5.ObjectiveDescription"
+msgstr "Установите взрывчатку на резервуары под давлением, чтобы снизить гидравлическое давление и открыть защитную дверь."
+
+msgid "HoldObjective5.Objective_Info_Attacker"
+msgstr "Установите взрывчатку на резервуары"
+
+msgid "HoldObjective5.Objective_Info_Defender"
+msgstr "Защищайте резервуары"
+
+msgid "LevelInfo0.Title"
+msgstr "Thrust"
+
+msgid "LevelInfo0.LocationName"
+msgstr "Снаружи"
+
+msgid "LevelSummary.Title"
+msgstr "Thrust"
+
+msgid "LevelSummary.Description"
+msgstr "Реконструкция печально известной операции уничтожения ракеты 'Сатурн IX', в ходе которой отряд повстанцев оказал сопротивление бойцам N.E.G., взяв комплекс штурмом, и вывел ракету из строя, запустив её без наведения и наполовину заправленной."
+
+msgid "SceneSubtitles0.SubTitles<0>"
+msgstr "Данный сценарий воссоздаёт преждевременный запуск наполовину заправленной ракеты 'Сатурн IX' повстанцами, выступающими против N.E.G."
+
+msgid "SceneSubtitles0.SubTitles<1>"
+msgstr "Для начала ваша команда должна переключить тумблер на крыше этого небольшого здания для запуска управляемой ракеты, которая служит навигационным маяком для основной ракеты."
+
+msgid "SceneSubtitles0.SubTitles<2>"
+msgstr "При желании вы можете захватить вспомогательную посадочную площадку, уничтожив две зенитные установки. Если комплекс ПВО будет уничтожен, ваша команда сможет возрождаться на посадочной площадке, а авиаудар значительно ослабит вражескую оборону у вашей следующей цели."
+
+msgid "SceneSubtitles0.SubTitles<3>"
+msgstr "Установите и подорвите взрывчатку на баках гидравлического давления. Это откроет все двери базы и обеспечит доступ к главному пункту управления комплексом."
+
+msgid "SceneSubtitles0.SubTitles<4>"
+msgstr "Наконец, вам нужно активировать пусковой выключатель в центре управления полетами до завершения окончательной заправки. Это направит основную ракету на ложную орбиту запуска."
+
+msgid "Volume0.LocationName"
+msgstr "Платформа ПВО"
+
+msgid "ZoneInfo0.LocationName"
+msgstr "Снаружи"
+
+msgid "ZoneInfo1.LocationName"
+msgstr "Здание запуска управляемой ракеты"
+
+msgid "ZoneInfo2.LocationName"
+msgstr "Точка возрождения защитников в здании с ракетой"
+
+msgid "ZoneInfo3.LocationName"
+msgstr "Пункт управления ракетой"

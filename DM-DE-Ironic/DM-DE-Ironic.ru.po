@@ -1,0 +1,75 @@
+msgid ""
+msgstr ""
+"Language: ru\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain\n"
+"Content-Transfer-Encoding: 8bit; charset=UTF-8\n"
+
+msgid "LevelInfo0.Title"
+msgstr "Ironic"
+
+msgid "LevelSummary.Title"
+msgstr "Ironic"
+
+msgid "LevelSummary.Description"
+msgstr "В уединении заброшенных прибрежных платформ Новой Аргентины тихий щебет птиц и голоса животных отступают перед грохотом ракет и залпами шоковых винтовок. Похоже, отдых сегодня отменяется: хватай боеприпасы и в бой. Пришло время для старого доброго боя насмерть."
+
+msgid "ZoneInfo0.LocationName"
+msgstr "Шоковая винтовка"
+
+msgid "ZoneInfo1.LocationName"
+msgstr "Осколочная пушка"
+
+msgid "ZoneInfo10.LocationName"
+msgstr "Верхний коридор"
+
+msgid "ZoneInfo11.LocationName"
+msgstr "Верхний коридор"
+
+msgid "ZoneInfo12.LocationName"
+msgstr "Биовинтовка"
+
+msgid "ZoneInfo13.LocationName"
+msgstr "Биовинтовка"
+
+msgid "ZoneInfo14.LocationName"
+msgstr "Связующая пушка"
+
+msgid "ZoneInfo15.LocationName"
+msgstr "Связующая пушка"
+
+msgid "ZoneInfo16.LocationName"
+msgstr "Ракетная установка"
+
+msgid "ZoneInfo17.LocationName"
+msgstr "Шоковая винтовка"
+
+msgid "ZoneInfo18.LocationName"
+msgstr "Ракетная установка"
+
+msgid "ZoneInfo19.LocationName"
+msgstr "Снаружи"
+
+msgid "ZoneInfo2.LocationName"
+msgstr "Ракетная установка"
+
+msgid "ZoneInfo3.LocationName"
+msgstr "Лифт"
+
+msgid "ZoneInfo4.LocationName"
+msgstr "Лифт"
+
+msgid "ZoneInfo5.LocationName"
+msgstr "Точка появления Суперщита"
+
+msgid "ZoneInfo6.LocationName"
+msgstr "Точка появления Суперщита"
+
+msgid "ZoneInfo7.LocationName"
+msgstr "Верхний коридор"
+
+msgid "ZoneInfo8.LocationName"
+msgstr "Верхний коридор"
+
+msgid "ZoneInfo9.LocationName"
+msgstr "Лифт"

@@ -1,0 +1,90 @@
+msgid ""
+msgstr ""
+"Language: he\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain\n"
+"Content-Transfer-Encoding: 8bit; charset=UTF-8\n"
+
+msgid "DamTypeArtilleryShell.DeathString"
+msgstr ".%o לש הגיגחה לע םשג דירוה %k"
+
+msgid "DamTypeArtilleryShell.FemaleSuicide"
+msgstr ".הירליטרא תזגפהב הגרהנ %o"
+
+msgid "DamTypeArtilleryShell.MaleSuicide"
+msgstr ".הירליטרא תזגפהב גרהנ %o"
+
+msgid "DamTypeONSCicadaLaser.DeathString"
+msgstr ".%o תא ץקע %k לש רטסלבה"
+
+msgid "DamTypeONSCicadaLaser.FemaleSuicide"
+msgstr ".המצע לע רטסלבב השמתשה %o"
+
+msgid "DamTypeONSCicadaLaser.MaleSuicide"
+msgstr ".ומצע לע רטסלבב שמתשה %o"
+
+msgid "DamTypeONSCicadaRocket.DeathString"
+msgstr ".םיסיסרל %o תא ץצופ %k"
+
+msgid "DamTypeONSCicadaRocket.FemaleSuicide"
+msgstr ".ךירצש ומכ המצע תא הצצופ %o"
+
+msgid "DamTypeONSCicadaRocket.MaleSuicide"
+msgstr ".ךירצש ומכ ומצע תא ץצופ %o"
+
+msgid "DamTypeShockTankProximityExplosion.DeathString"
+msgstr ".%k לש Paladin-ל ידמ רתוי ברקתה %o"
+
+msgid "DamTypeShockTankShockBall.DeathString"
+msgstr ".%k לש Paladin-ה לש ץוציפהמ ענמיהל חילצה אל %o"
+
+msgid "MutVehiclePickups.FriendlyName"
+msgstr "Vehicle Pickups"
+
+msgid "MutVehiclePickups.Description"
+msgstr "גהנל םתוא וריבעיו םיצפח ופסאי בכר ילכ"
+
+msgid "MutBonusVehicles.FriendlyName"
+msgstr "Bonus Vehicles"
+
+msgid "MutBonusVehicles.Description"
+msgstr "Paladin וא SPMA ,Cicada-ב םימיוסמ בכר ילכ ףילחמ אוה ,תוימשרה תופמהמ קלחב"
+
+msgid "ONSArtillery.VehiclePositionString"
+msgstr "SPMA-ב"
+
+msgid "ONSArtillery.VehicleNameString"
+msgstr "SPMA"
+
+msgid "ONSArtillerySideGunPawn.VehiclePositionString"
+msgstr "SPMA-ה לש ידדצה חירצב"
+
+msgid "ONSArtillerySideGunPawn.VehicleNameString"
+msgstr "SPMA-ה לש דצה חירצ"
+
+msgid "ONSDualACGatlingGunPawn.LockedMsg"
+msgstr " תייבתמ "
+
+msgid "ONSDualACGatlingGunPawn.VehiclePositionString"
+msgstr "Cicada לש חירצב"
+
+msgid "ONSDualACGatlingGunPawn.VehicleNameString"
+msgstr "Cicada-ה לש רזיילה חירצ"
+
+msgid "ONSDualAttackCraft.LockedMsg"
+msgstr " לוענ "
+
+msgid "ONSDualAttackCraft.CoPilotLabel"
+msgstr "ןחתות"
+
+msgid "ONSDualAttackCraft.VehiclePositionString"
+msgstr "Cicada-ב"
+
+msgid "ONSDualAttackCraft.VehicleNameString"
+msgstr "Cicada"
+
+msgid "ONSShockTank.VehiclePositionString"
+msgstr "Paladin-ב"
+
+msgid "ONSShockTank.VehicleNameString"
+msgstr "Paladin"

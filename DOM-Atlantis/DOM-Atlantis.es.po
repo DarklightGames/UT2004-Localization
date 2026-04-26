@@ -1,0 +1,60 @@
+msgid ""
+msgstr ""
+"Language: es\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain\n"
+"Content-Transfer-Encoding: 8bit; charset=UTF-8\n"
+
+msgid "LevelInfo0.Title"
+msgstr "Atlántida"
+
+msgid "LevelSummary.Title"
+msgstr "Atlántida"
+
+msgid "LevelSummary.Description"
+msgstr "Puede que la antigua metrópolis de las leyendas se hundiera en las oscuras profundidades del océano, pero eso no significa necesariamente que esté más allá del alcance del Torneo. Aunque está a 20.000 leguas bajo el mar, los poderes de la extraña Atlántida aseguran que los competidores no llegarán a mojarse un pelo."
+
+msgid "Volume0.LocationName"
+msgstr "Punto DOM B"
+
+msgid "Volume1.LocationName"
+msgstr "Punto DOM A"
+
+msgid "ZoneInfo0.LocationName"
+msgstr "Cañón Antiaéreo"
+
+msgid "ZoneInfo1.LocationName"
+msgstr "Lanzacohetes"
+
+msgid "ZoneInfo10.LocationName"
+msgstr "Lanzacohetes"
+
+msgid "ZoneInfo11.LocationName"
+msgstr "Lanzacohetes"
+
+msgid "ZoneInfo12.LocationName"
+msgstr "Lanzacohetes"
+
+msgid "ZoneInfo2.LocationName"
+msgstr "Lanzacohetes"
+
+msgid "ZoneInfo3.LocationName"
+msgstr "Cañón Antiaéreo"
+
+msgid "ZoneInfo4.LocationName"
+msgstr "Cañón Antiaéreo"
+
+msgid "ZoneInfo5.LocationName"
+msgstr "Cámara Central"
+
+msgid "ZoneInfo6.LocationName"
+msgstr "Cañón Antiaéreo"
+
+msgid "ZoneInfo7.LocationName"
+msgstr "Lanzacohetes"
+
+msgid "ZoneInfo8.LocationName"
+msgstr "Cañón Antiaéreo"
+
+msgid "ZoneInfo9.LocationName"
+msgstr "Lanzacohetes"

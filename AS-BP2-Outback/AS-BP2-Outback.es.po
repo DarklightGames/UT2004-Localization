@@ -1,0 +1,354 @@
+msgid ""
+msgstr ""
+"Language: es\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain\n"
+"Content-Transfer-Encoding: 8bit; charset=UTF-8\n"
+
+msgid "ASOBJ_EnergyCore_Delivery0.ObjectiveName"
+msgstr "Adición de Lúpulo"
+
+msgid "ASOBJ_EnergyCore_Delivery0.DestructionMessage"
+msgstr "Nivel de Lúpulo al 3,2%"
+
+msgid "ASOBJ_EnergyCore_Delivery0.ObjectiveDescription"
+msgstr "Adición de Lúpulo"
+
+msgid "ASOBJ_EnergyCore_Delivery0.Objective_Info_Attacker"
+msgstr "Inserta el Recipiente de Lúpulo en el módulo de adición"
+
+msgid "ASOBJ_EnergyCore_Delivery0.Objective_Info_Defender"
+msgstr "Evita que se inserte el Recipiente de Lúpulo"
+
+msgid "ASOBJ_EnergyCore_Spawn0.PlayerDroppedMessage"
+msgstr " ha dejado caer el Recipiente de Lúpulo!"
+
+msgid "ASOBJ_EnergyCore_Spawn0.DroppedMessage"
+msgstr "¡El Recipiente de Lúpulo ha caído!"
+
+msgid "ASOBJ_EnergyCore_Spawn0.EnergyCorePickedUp"
+msgstr "¡Recipiente de Lúpulo recogido!"
+
+msgid "ASOBJ_EnergyCore_Spawn0.PlayerPickedUpEnergyCore"
+msgstr " ha recogido el Recipiente de Lúpulo!"
+
+msgid "ASOBJ_EnergyCore_Spawn0.PlayerCoreReset"
+msgstr "¡El Recipiente de Lúpulo ha vuelto a su origen!"
+
+msgid "ASOBJ_EnergyCore_Spawn0.ObjectiveName"
+msgstr "Recipiente de Lúpulo"
+
+msgid "ASOBJ_EnergyCore_Spawn0.DestructionMessage"
+msgstr "Recipiente de Lúpulo hallado"
+
+msgid "ASOBJ_EnergyCore_Spawn0.ObjectiveDescription"
+msgstr "Recipiente de Lúpulo"
+
+msgid "ASOBJ_EnergyCore_Spawn0.Objective_Info_Attacker"
+msgstr "Encuentra y transporta el Recipiente de Lúpulo faltante."
+
+msgid "ASOBJ_EnergyCore_Spawn0.Objective_Info_Defender"
+msgstr "Evita que se lleven el Recipiente de Lúpulo."
+
+msgid "Action_DISPLAYMESSAGE0.Message"
+msgstr "Las Puertas de la Cervecería están abiertas"
+
+msgid "Action_DISPLAYMESSAGE3.Message"
+msgstr "¡La Cervecería ha sido atravesada...!"
+
+msgid "Action_DISPLAYMESSAGE4.Message"
+msgstr "Nivel de Lúpulo al 9,8% y manteniendo"
+
+msgid "Action_DISPLAYMESSAGE5.Message"
+msgstr "Regresa al Bar para celebrar tu victoria..."
+
+msgid "Action_DISPLAYMESSAGE7.Message"
+msgstr "y ver a los Bush Boys en vivo en el escenario"
+
+msgid "DestroyableObjective_SM0.ObjectiveName"
+msgstr "Campaña de Marketing de Cerveza Zero"
+
+msgid "DestroyableObjective_SM0.DestructionMessage"
+msgstr "¡Cartelera Destruida!"
+
+msgid "DestroyableObjective_SM0.ObjectiveDescription"
+msgstr "Cartelera de Cerveza Zero"
+
+msgid "DestroyableObjective_SM0.Objective_Info_Attacker"
+msgstr "Detén la campaña publicitaria de Cerveza Zero."
+
+msgid "DestroyableObjective_SM0.Objective_Info_Defender"
+msgstr "Protege los carteles publicitarios de Cerveza Zero."
+
+msgid "DestroyableObjective_SM1.ObjectiveName"
+msgstr "Campaña de Marketing de Cerveza Zero"
+
+msgid "DestroyableObjective_SM1.DestructionMessage"
+msgstr "¡Cartelera Destruida!"
+
+msgid "DestroyableObjective_SM1.ObjectiveDescription"
+msgstr "Cartelera de Cerveza Zero"
+
+msgid "DestroyableObjective_SM1.Objective_Info_Attacker"
+msgstr "Detén la campaña publicitaria de Cerveza Zero."
+
+msgid "DestroyableObjective_SM1.Objective_Info_Defender"
+msgstr "Protege los carteles publicitarios de Cerveza Zero."
+
+msgid "DestroyableObjective_SM10.ObjectiveName"
+msgstr "Cerraduras de la puerta de la cervecería"
+
+msgid "DestroyableObjective_SM10.ObjectiveDescription"
+msgstr "Destruye las cerraduras de las puertas de la cervecería."
+
+msgid "DestroyableObjective_SM10.Objective_Info_Attacker"
+msgstr "Destruye las cerraduras de la puerta de la cervecería."
+
+msgid "DestroyableObjective_SM10.Objective_Info_Defender"
+msgstr "Protege las puertas de la cervecería."
+
+msgid "DestroyableObjective_SM11.ObjectiveName"
+msgstr "Cerraduras de la puerta de la cervecería"
+
+msgid "DestroyableObjective_SM11.Objective_Info_Attacker"
+msgstr "Destruye las cerraduras de la puerta de la cervecería"
+
+msgid "DestroyableObjective_SM11.Objective_Info_Defender"
+msgstr "Protege las puertas de la cervecería"
+
+msgid "DestroyableObjective_SM2.ObjectiveName"
+msgstr "Campaña de Marketing de Cerveza Zero"
+
+msgid "DestroyableObjective_SM2.DestructionMessage"
+msgstr "¡Cartelera Destruida!"
+
+msgid "DestroyableObjective_SM2.ObjectiveDescription"
+msgstr "Cartelera de Cerveza Zero"
+
+msgid "DestroyableObjective_SM2.Objective_Info_Attacker"
+msgstr "Detén la campaña publicitaria de Cerveza Zero."
+
+msgid "DestroyableObjective_SM2.Objective_Info_Defender"
+msgstr "Protege los carteles publicitarios de Cerveza Zero."
+
+msgid "DestroyableObjective_SM4.ObjectiveName"
+msgstr "Campaña de Marketing de Cerveza Zero"
+
+msgid "DestroyableObjective_SM4.DestructionMessage"
+msgstr "¡Cartelera Destruida!"
+
+msgid "DestroyableObjective_SM4.ObjectiveDescription"
+msgstr "Cartelera de Cerveza Zero"
+
+msgid "DestroyableObjective_SM4.Objective_Info_Attacker"
+msgstr "Detén la campaña publicitaria de Cerveza Zero."
+
+msgid "DestroyableObjective_SM4.Objective_Info_Defender"
+msgstr "Protege los carteles publicitarios de Cerveza Zero."
+
+msgid "DestroyableObjective_SM6.ObjectiveName"
+msgstr "Cerraduras de la puerta de la cervecería"
+
+msgid "DestroyableObjective_SM6.Objective_Info_Attacker"
+msgstr "Destruye las cerraduras de la puerta de la cervecería"
+
+msgid "DestroyableObjective_SM6.Objective_Info_Defender"
+msgstr "Protege las puertas de la cervecería"
+
+msgid "DestroyableObjective_SM9.ObjectiveName"
+msgstr "Campaña de Marketing de Cerveza Zero"
+
+msgid "DestroyableObjective_SM9.DestructionMessage"
+msgstr "¡Cartelera Destruida!"
+
+msgid "DestroyableObjective_SM9.ObjectiveDescription"
+msgstr "Cartelera de Cerveza Zero"
+
+msgid "DestroyableObjective_SM9.Objective_Info_Attacker"
+msgstr "Detén la campaña publicitaria de Cerveza Zero."
+
+msgid "DestroyableObjective_SM9.Objective_Info_Defender"
+msgstr "Protege los carteles publicitarios de Cerveza Zero."
+
+msgid "Energybeer.ObjectiveName"
+msgstr "Recipiente de Cerveza"
+
+msgid "HoldObjective1.ObjectiveName"
+msgstr "Válvula Principal del Bar"
+
+msgid "HoldObjective1.DestructionMessage"
+msgstr "¡Válvula de drenaje abierta!"
+
+msgid "HoldObjective1.ObjectiveDescription"
+msgstr "Válvula Principal del Bar"
+
+msgid "HoldObjective1.Objective_Info_Attacker"
+msgstr "Abre la válvula de drenaje de cerveza Zero del bar."
+
+msgid "HoldObjective1.Objective_Info_Defender"
+msgstr "Protege la válvula de drenaje de cerveza Zero del bar."
+
+msgid "HoldObjective2.ObjectiveName"
+msgstr "Válvula de Agua de Desembocadura"
+
+msgid "HoldObjective2.DestructionMessage"
+msgstr "¡Agua de Desembocadura bombeada con éxito!"
+
+msgid "HoldObjective2.ObjectiveDescription"
+msgstr "Válvula de la Cervecería"
+
+msgid "HoldObjective2.Objective_Info_Attacker"
+msgstr "Bombea el agua dulce al sistema de la cervecería."
+
+msgid "HoldObjective2.Objective_Info_Defender"
+msgstr "Mantén el agua dulce fuera de la cervecería."
+
+msgid "HoldObjective3.ObjectiveName"
+msgstr "La Válvula Final"
+
+msgid "HoldObjective3.DestructionMessage"
+msgstr "La nueva cerveza ha sido destilada"
+
+msgid "HoldObjective3.ObjectiveDescription"
+msgstr "Tanques de Fermentación"
+
+msgid "HoldObjective3.Objective_Info_Attacker"
+msgstr "Lleva la cerveza nueva a los tanques de fermentación."
+
+msgid "HoldObjective3.Objective_Info_Defender"
+msgstr "Mantén la cerveza nueva fuera de los tanques de fermentación."
+
+msgid "HoldObjective4.ObjectiveName"
+msgstr "Válvula de Flujo de Desembocadura"
+
+msgid "HoldObjective4.DestructionMessage"
+msgstr "El Agua de Desembocadura ha sido añadida exitosamente."
+
+msgid "HoldObjective4.ObjectiveDescription"
+msgstr "Válvula de la Cervecería"
+
+msgid "HoldObjective4.Objective_Info_Attacker"
+msgstr "Abre la válvula de agua del Tanque de Preparación."
+
+msgid "HoldObjective4.Objective_Info_Defender"
+msgstr "Mantén cerrada la Válvula del Tanque de Preparación."
+
+msgid "LevelInfo0.Title"
+msgstr "Afueras"
+
+msgid "LevelSummary.Title"
+msgstr "Afueras"
+
+msgid "LevelSummary.Description"
+msgstr "Embaucadores citadinos acaban de tomar por asalto la principal cervecería del interior. Han tirado tu bebida favorita y la han reemplazado por la horrible Cerveza Zero.|¡Esta basura no tiene alcohol y sabe a diantres! Ve allí pronto y soluciona esto... ¡¡antes de que se apodere de AUS!!"
+
+msgid "MyBurned.DeathString"
+msgstr "%o se ha acercado demasiado al fuego."
+
+msgid "MyBurned.FemaleSuicide"
+msgstr "%o ha jugado con fuego y ha perdido."
+
+msgid "MyBurned.MaleSuicide"
+msgstr "%o ha jugado con fuego y ha perdido."
+
+msgid "MyDrowned.DeathString"
+msgstr "%o ha ido a buscar al fanfarrón y se ha ahogado."
+
+msgid "MyDrowned.FemaleSuicide"
+msgstr "%o ha ido a buscar al fanfarrón y se ha ahogado."
+
+msgid "MyDrowned.MaleSuicide"
+msgstr "%o ha ido a buscar al fanfarrón y se ha ahogado."
+
+msgid "PhysicsVolume0.LocationName"
+msgstr "Cinta de Transportación"
+
+msgid "SceneSubtitles1.SubTitles<0>"
+msgstr "En algún lugar del desierto de Australia..."
+
+msgid "SceneSubtitles1.SubTitles<2>"
+msgstr "se está cociendo un problema."
+
+msgid "SceneSubtitles1.SubTitles<4>"
+msgstr "Primero, deberás abrir la válvula de drenaje del Bar para así deshacerse de la vieja Cerveza Zero."
+
+msgid "SceneSubtitles1.SubTitles<6>"
+msgstr "Luego, deberás destruir los carteles de publicidad de la Cerveza Zero para arruinar su campaña de publicidad."
+
+msgid "SceneSubtitles1.SubTitles<8>"
+msgstr "Para poder hacer cerveza nueva, deberás adentrarse en el lago, activar las bombas, y restablecer el flujo de agua dulce a la Cervecería."
+
+msgid "SceneSubtitles1.SubTitles<10>"
+msgstr "Una vez que el agua fluya, deberás atravesar las puertas principales de la Cervecería."
+
+msgid "SceneSubtitles1.SubTitles<12>"
+msgstr "Una vez adentro, deberás abrir la válvula de entrada para bombear agua dulce en los Tanques de Fermentación."
+
+msgid "SceneSubtitles1.SubTitles<14>"
+msgstr "Encuentra el Recipiente de Lúpulo perdido y agrégalo al Ciclo de Fermentación."
+
+msgid "SceneSubtitles1.SubTitles<16>"
+msgstr "Una vez que el Lúpulo esté en su lugar, activa el interruptor principal para que las paletas hagan la mezcla en la Caldera de Fermentación."
+
+msgid "SceneSubtitles1.SubTitles<18>"
+msgstr "Finalmente, abre la válvula principal para llenar los Tanques de Fermentación con cerveza fresca."
+
+msgid "Trigger_ASMessageTrigger0.Message"
+msgstr "Los carteles publicitarios han sido destruidos, ve a la desembocadura"
+
+msgid "TriggeredObjective2.ObjectiveName"
+msgstr "Interruptor de Paleta de Mezclado"
+
+msgid "TriggeredObjective2.DestructionMessage"
+msgstr "Paletas de mezclado activadas."
+
+msgid "TriggeredObjective2.ObjectiveDescription"
+msgstr "Interruptor Principal de la Caldera de Cerveza"
+
+msgid "TriggeredObjective2.Objective_Info_Attacker"
+msgstr "Activa la Caldera de Cerveza."
+
+msgid "TriggeredObjective2.Objective_Info_Defender"
+msgstr "Mantén la Caldera de Cerveza apagada"
+
+msgid "Volume0.LocationName"
+msgstr "En el Bar"
+
+msgid "WaterVolume0.LocationName"
+msgstr "Agua de Desembocadura"
+
+msgid "WaterVolume1.LocationName"
+msgstr "Cerveza Fermentada"
+
+msgid "WaterVolume2.LocationName"
+msgstr "Tanque de Cerveza"
+
+msgid "WaterVolume3.LocationName"
+msgstr "Bajo el Agua en la Desembocadura"
+
+msgid "ZoneInfo0.LocationName"
+msgstr "Afueras"
+
+msgid "ZoneInfo1.LocationName"
+msgstr "Empaquetado de Cerveza"
+
+msgid "ZoneInfo2.LocationName"
+msgstr "Producción de Cerveza"
+
+msgid "ZoneInfo3.LocationName"
+msgstr "De Vuelta en el Bar"
+
+msgid "beercanister.PlayerDroppedMessage"
+msgstr " ha dejado caer el Recipiente de Lúpulo!"
+
+msgid "beercanister.DroppedMessage"
+msgstr "¡El Recipiente de Lúpulo ha caído!"
+
+msgid "beercanister.EnergyCorePickedUp"
+msgstr "¡Recipiente de Lúpulo recogido!"
+
+msgid "beercanister.PlayerPickedUpEnergyCore"
+msgstr " ha recogido el Recipiente de Lúpulo!"
+
+msgid "beercanister.PlayerCoreReset"
+msgstr "¡El Recipiente de Lúpulo ha vuelto a su origen!"

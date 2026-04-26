@@ -1,0 +1,51 @@
+msgid ""
+msgstr ""
+"Language: en\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain\n"
+"Content-Transfer-Encoding: 8bit; charset=UTF-8\n"
+
+msgid "LevelInfo0.Title"
+msgstr "Iron Deity"
+
+msgid "LevelSummary.Title"
+msgstr "Iron Deity"
+
+msgid "LevelSummary.Description"
+msgstr "This large and imposing arena plays best with two medium sized teams of combatants. Try to not get caught running through the tight fan room and be sure to control the double damage. Lastly, keep your eyes peeled for the hidden Redeemer!"
+
+msgid "ZoneInfo0.LocationName"
+msgstr "Near Lightning Gun"
+
+msgid "ZoneInfo1.LocationName"
+msgstr "Lower Ramp"
+
+msgid "ZoneInfo10.LocationName"
+msgstr "Low FPS room"
+
+msgid "ZoneInfo11.LocationName"
+msgstr "Near DoubleDamage"
+
+msgid "ZoneInfo12.LocationName"
+msgstr "Closet"
+
+msgid "ZoneInfo2.LocationName"
+msgstr "Near Link Gun"
+
+msgid "ZoneInfo3.LocationName"
+msgstr "Minigun"
+
+msgid "ZoneInfo4.LocationName"
+msgstr "Double Damage"
+
+msgid "ZoneInfo5.LocationName"
+msgstr "Flak Room"
+
+msgid "ZoneInfo7.LocationName"
+msgstr "Bathroom"
+
+msgid "ZoneInfo8.LocationName"
+msgstr "Closet"
+
+msgid "ZoneInfo9.LocationName"
+msgstr "Near Shock Rifle"

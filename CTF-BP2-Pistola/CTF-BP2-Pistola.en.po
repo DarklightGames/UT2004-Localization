@@ -1,0 +1,48 @@
+msgid ""
+msgstr ""
+"Language: en\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain\n"
+"Content-Transfer-Encoding: 8bit; charset=UTF-8\n"
+
+msgid "LevelInfo0.Title"
+msgstr "Pistola Battle Grounds"
+
+msgid "LevelSummary.Title"
+msgstr "Pistola Battle Grounds"
+
+msgid "LevelSummary.Description"
+msgstr "This twin complex of concrete and metal combines the beauty of nature with the harsh lines of industrial architecture to create a fierce battle arena.  Where is my Pistola?"
+
+msgid "ZoneInfo0.LocationName"
+msgstr "Outside"
+
+msgid "ZoneInfo1.LocationName"
+msgstr "Blue Flagroom"
+
+msgid "ZoneInfo11.LocationName"
+msgstr "Red Flagroom"
+
+msgid "ZoneInfo12.LocationName"
+msgstr "Red Interials A"
+
+msgid "ZoneInfo13.LocationName"
+msgstr "Red Interials B"
+
+msgid "ZoneInfo14.LocationName"
+msgstr "Red Flak Foyer"
+
+msgid "ZoneInfo15.LocationName"
+msgstr "Red Foyer A"
+
+msgid "ZoneInfo2.LocationName"
+msgstr "Blue Interials A"
+
+msgid "ZoneInfo3.LocationName"
+msgstr "Blue Interials B"
+
+msgid "ZoneInfo4.LocationName"
+msgstr "Blue Flak Foyer"
+
+msgid "ZoneInfo5.LocationName"
+msgstr "Blue Foyer A"

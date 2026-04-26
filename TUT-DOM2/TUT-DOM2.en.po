@@ -1,0 +1,60 @@
+msgid ""
+msgstr ""
+"Language: en\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain\n"
+"Content-Transfer-Encoding: 8bit; charset=UTF-8\n"
+
+msgid "LevelInfo0.Title"
+msgstr "Domination Tutorial"
+
+msgid "LevelSummary.Title"
+msgstr "Domination Tutorial"
+
+msgid "ZoneInfo0.LocationName"
+msgstr "InsideCenter"
+
+msgid "ZoneInfo1.LocationName"
+msgstr "BackHallway_B"
+
+msgid "ZoneInfo14.LocationName"
+msgstr "Outside"
+
+msgid "ZoneInfo15.LocationName"
+msgstr "InsideCenter"
+
+msgid "ZoneInfo16.LocationName"
+msgstr "SpawnBlue"
+
+msgid "ZoneInfo17.LocationName"
+msgstr "FrontHallway_A"
+
+msgid "ZoneInfo18.LocationName"
+msgstr "FrontHallway_A"
+
+msgid "ZoneInfo19.LocationName"
+msgstr "Room_A"
+
+msgid "ZoneInfo20.LocationName"
+msgstr "BackHallway_A"
+
+msgid "ZoneInfo3.LocationName"
+msgstr "InsideCenter"
+
+msgid "ZoneInfo4.LocationName"
+msgstr "InsideCenter"
+
+msgid "ZoneInfo5.LocationName"
+msgstr "InsideCenter"
+
+msgid "ZoneInfo6.LocationName"
+msgstr "FrontHallway_B"
+
+msgid "ZoneInfo7.LocationName"
+msgstr "SpawnRed"
+
+msgid "ZoneInfo8.LocationName"
+msgstr "FrontHallway_B"
+
+msgid "ZoneInfo9.LocationName"
+msgstr "Room_B"

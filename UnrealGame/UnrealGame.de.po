@@ -1,0 +1,702 @@
+msgid ""
+msgstr ""
+"Language: de\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain\n"
+"Content-Transfer-Encoding: 8bit; charset=UTF-8\n"
+
+msgid "ACTION_DisableObjective.ActionString"
+msgstr "Zielobjekt deaktivieren"
+
+msgid "ACTION_SetObjectiveActiveStatus.ActionString"
+msgstr "Ändern des Aktive-Status des Zieles"
+
+msgid "Action_ChangeObjectiveTeam.ActionString"
+msgstr "Ändern game objective team"
+
+msgid "BombTargetMessage.TargetMessage"
+msgstr "Pass unterwegs"
+
+msgid "CTFGame.CTFHints<0>"
+msgstr "Mit %BASEPATH 0% können Sie den Weg zur Basis des roten Teams und mit %BASEPATH 1% den Weg zur Basis des blauen Teams anzeigen."
+
+msgid "CTFGame.CTFHints<1>"
+msgstr "Wenn Sie den Translocator abfeuern, wird eine Translocator-Scheibe ausgesendet. Wenn Sie nochmals %FIRE% drücken, wird die Scheibe wieder eingeholt, während das Drücken auf %A:TFIRE% Sie umgehend zum Standort der Scheibe teleportiert (wenn Sie dorthin passen)."
+
+msgid "CTFGame.CTFHints<2>"
+msgstr "Verwendet man den Translocator, wenn man gerade Flaggenträger ist, dann wird die Flagge fallen gelassen."
+
+msgid "CTFGame.CTFHints<3>"
+msgstr "Wenn Sie nach dem Abfeuern der Translocatorscheibe %SWITCHWEAPON 10% drücken, können Sie durch die Augen der eingebauten Kamera blicken."
+
+msgid "CTFGame.CTFHints<4>"
+msgstr "Wenn Sie %FIRE% drücken, während %ALTFIRE% immer noch gedrückt gehalten wird, nachdem Sie mit dem Translocator einen Teleport durchgeführt haben, wechseln Sie zur vorherigen Waffe zurück."
+
+msgid "CTFGame.Description"
+msgstr "Ihr Team muss Punkte sammeln, indem es sich die Flagge des Gegners von dessen Basis holt und zu seiner eigenen Basis bringt. Wenn der Flaggenträger getötet wird, fällt die Flagge zu Boden und ist für jedermann zugänglich. Wenn Ihre Teamflagge geholt worden ist, muss sie erst wieder zurückgeholt werden (indem Sie sie berühren, nachdem sie zu Boden gefallen ist), bevor Ihr Team wieder Punkte machen kann."
+
+msgid "CTFHUDMessage.YouHaveFlagString"
+msgstr "Sie haben die Flagge, zur Basis!"
+
+msgid "CTFHUDMessage.EnemyHasFlagString"
+msgstr "Feind hat die Flagge, zurückholen!"
+
+msgid "CTFMessage.ReturnBlue"
+msgstr "brachte blaue Flagge!"
+
+msgid "CTFMessage.ReturnRed"
+msgstr "brachte rote Flagge!"
+
+msgid "CTFMessage.ReturnedBlue"
+msgstr "Blaue Flagge zurückgebracht!"
+
+msgid "CTFMessage.ReturnedRed"
+msgstr "Rote Flagge zurückgebracht!"
+
+msgid "CTFMessage.CaptureBlue"
+msgstr "holte sich blaue Flagge!"
+
+msgid "CTFMessage.CaptureRed"
+msgstr "holte sich die rote Flagge!"
+
+msgid "CTFMessage.DroppedBlue"
+msgstr "ließ blaue Flagge fallen!"
+
+msgid "CTFMessage.DroppedRed"
+msgstr "ließ rote Flagge fallen!"
+
+msgid "CTFMessage.HasBlue"
+msgstr "holt blaue Flagge!"
+
+msgid "CTFMessage.HasRed"
+msgstr "holt rote Flagge!"
+
+msgid "CinematicHud.FontArrayNames[0]"
+msgstr "UT2003Fonts.jFontLarge1024x768"
+
+msgid "CinematicHud.FontArrayNames[1]"
+msgstr "UT2003Fonts.jFontLarge800x600"
+
+msgid "CinematicHud.FontArrayNames[2]"
+msgstr "UT2003Fonts.jFontLarge"
+
+msgid "CinematicHud.FontArrayNames[3]"
+msgstr "UT2003Fonts.jFontMedium1024x768"
+
+msgid "CinematicHud.FontArrayNames[4]"
+msgstr "UT2003Fonts.jFontMedium800x600"
+
+msgid "CinematicHud.FontArrayNames[5]"
+msgstr "UT2003Fonts.jFontMedium"
+
+msgid "CinematicHud.FontArrayNames[6]"
+msgstr "UT2003Fonts.jFontSmall"
+
+msgid "CinematicHud.FontArrayNames[7]"
+msgstr "UT2003Fonts.jFontSmallText800x600"
+
+msgid "CinematicHud.FontArrayNames[8]"
+msgstr "UT2003Fonts.FontSmallText"
+
+msgid "ClassicAnnouncer.AnnouncerName"
+msgstr "UT2003"
+
+msgid "ConvoyGibbed.DeathString"
+msgstr "%k hat %o über die Kante geschubst."
+
+msgid "CustomBotConfig.FavoriteWeapon"
+msgstr "Lieblingswaffe:"
+
+msgid "CustomBotConfig.NoPreference"
+msgstr "Keine Waffenpräferenz"
+
+msgid "DMMutator.DMMutPropsDisplayText[0]"
+msgstr "Mega-Tempo"
+
+msgid "DMMutator.DMMutPropsDisplayText[1]"
+msgstr "Flugkontrolle"
+
+msgid "DMMutator.DMMutDescText[0]"
+msgstr "Erhöht das Spieltempo stark."
+
+msgid "DMMutator.DMMutDescText[1]"
+msgstr "Bestimmt, wie viel Kontrolle die Spieler in der Luft haben."
+
+msgid "DMStatsScreen.StatsString"
+msgstr "PERSÖNLICHE STATISTIKEN FÜR"
+
+msgid "DMStatsScreen.AwardsString"
+msgstr "PREISE"
+
+msgid "DMStatsScreen.FirstBloodString"
+msgstr "Erster Treffer!"
+
+msgid "DMStatsScreen.FlakMonkey"
+msgstr "Flak-Affe!"
+
+msgid "DMStatsScreen.Combowhore"
+msgstr "Kombo-Flittchen!"
+
+msgid "DMStatsScreen.Headhunter"
+msgstr "Kopfjäger!"
+
+msgid "DMStatsScreen.RoadRampage"
+msgstr "Straßengemetzel!"
+
+msgid "DMStatsScreen.DaredevilString"
+msgstr "Draufgänger:"
+
+msgid "DMStatsScreen.FlagTouches"
+msgstr "Flagge berührt"
+
+msgid "DMStatsScreen.FlagReturns"
+msgstr "Flagge kehrt zurück"
+
+msgid "DMStatsScreen.GoalsScored"
+msgstr "Erzielte Tore:"
+
+msgid "DMStatsScreen.HatTrick"
+msgstr "Hattrick!"
+
+msgid "DMStatsScreen.KillString[0]"
+msgstr "Doppel-Kill!"
+
+msgid "DMStatsScreen.KillString[1]"
+msgstr "MultiKill!"
+
+msgid "DMStatsScreen.KillString[2]"
+msgstr "Mega-Kill!"
+
+msgid "DMStatsScreen.KillString[3]"
+msgstr "Ultra-Kill!"
+
+msgid "DMStatsScreen.KillString[4]"
+msgstr "MONSTER-KILL!"
+
+msgid "DMStatsScreen.KillString[5]"
+msgstr "HAARSTRÄUBENDER KILL!"
+
+msgid "DMStatsScreen.KillString[6]"
+msgstr "HEILIGE SCHEISSE!"
+
+msgid "DMStatsScreen.AdrenalineCombos"
+msgstr "ADRENALIN-KOMBOS"
+
+msgid "DMStatsScreen.ComboNames[0]"
+msgstr "Geschwindigkeit"
+
+msgid "DMStatsScreen.ComboNames[1]"
+msgstr "Berserker"
+
+msgid "DMStatsScreen.ComboNames[2]"
+msgstr "Defensiv"
+
+msgid "DMStatsScreen.ComboNames[3]"
+msgstr "Unsichtbar"
+
+msgid "DMStatsScreen.ComboNames[4]"
+msgstr "Sonstiges"
+
+msgid "DMStatsScreen.KillsByWeapon"
+msgstr "WAFFEN-STATISTIK"
+
+msgid "DMStatsScreen.CombatResults"
+msgstr "KAMPFERGEBNISSE"
+
+msgid "DMStatsScreen.Kills"
+msgstr "Kills"
+
+msgid "DMStatsScreen.Deaths"
+msgstr "Tode"
+
+msgid "DMStatsScreen.Suicides"
+msgstr "Selbstmorde"
+
+msgid "DMStatsScreen.NextStatsString"
+msgstr "Drücken Sie F8 für den nächsten Spieler."
+
+msgid "DMStatsScreen.WeaponString"
+msgstr "Waffe"
+
+msgid "DMStatsScreen.DeathsBy"
+msgstr "Getötet von"
+
+msgid "DMStatsScreen.deathsholding"
+msgstr "Tode bei"
+
+msgid "DMStatsScreen.EfficiencyString"
+msgstr "Effizienz"
+
+msgid "DMStatsScreen.WaitingForStats"
+msgstr "Wartet auf Statistiken von Server. Drücken Sie F3, um zu normalem HUD zurückzukehren."
+
+msgid "DMStatsScreen.KillsByVehicle"
+msgstr "FAHRZEUG-STATISTIKEN"
+
+msgid "DMStatsScreen.VehicleString"
+msgstr "Fahrzeug"
+
+msgid "DeathMatch.DMPropsDisplayText[0]"
+msgstr "Startverzögerung"
+
+msgid "DeathMatch.DMPropsDisplayText[1]"
+msgstr "Min. Spieleranzahl"
+
+msgid "DeathMatch.DMPropsDisplayText[2]"
+msgstr "Neustart-Verzögerung"
+
+msgid "DeathMatch.DMPropsDisplayText[3]"
+msgstr "Tournament-Spiel"
+
+msgid "DeathMatch.DMPropsDisplayText[4]"
+msgstr "Spieler müssen bereit sein"
+
+msgid "DeathMatch.DMPropsDisplayText[5]"
+msgstr "Neueinstieg erzwingen"
+
+msgid "DeathMatch.DMPropsDisplayText[6]"
+msgstr "Bot-Können autom. anpassen"
+
+msgid "DeathMatch.DMPropsDisplayText[7]"
+msgstr "Spott erlauben"
+
+msgid "DeathMatch.DMPropsDisplayText[8]"
+msgstr "Einstiegs-Schutzzeit"
+
+msgid "DeathMatch.DMPropsDisplayText[9]"
+msgstr "Translocator erlauben"
+
+msgid "DeathMatch.DMPropsDisplayText[10]"
+msgstr "Team-Skins verwenden"
+
+msgid "DeathMatch.DMPropsDisplayText[11]"
+msgstr "Map-Standardeinstellungen verwenden"
+
+msgid "DeathMatch.DMPropsDisplayText[12]"
+msgstr "Nachzügler-Spanne"
+
+msgid "DeathMatch.DMPropsDisplayText[13]"
+msgstr "Spielermarkierung aktivieren"
+
+msgid "DeathMatch.DMPropDescText[0]"
+msgstr "Zeit, die vergehen muss, bis andere Spieler einem Spiel beitreten können."
+
+msgid "DeathMatch.DMPropDescText[1]"
+msgstr "Wie viele Spieler beitreten müssen, bevor das Spiel beginnt."
+
+msgid "DeathMatch.DMPropDescText[2]"
+msgstr "Wie lange der Server nach dem Ende eines Spiels wartet, bevor die nächste Map geladen wird."
+
+msgid "DeathMatch.DMPropDescText[3]"
+msgstr "Tournament-Spiel"
+
+msgid "DeathMatch.DMPropDescText[4]"
+msgstr "Bei Aktivierung müssen die Spieler auf BEREIT klicken, bevor das Spiel startet."
+
+msgid "DeathMatch.DMPropDescText[5]"
+msgstr "Die Spieler müssen sofort wieder einsteigen, nachdem sie gestorben sind."
+
+msgid "DeathMatch.DMPropDescText[6]"
+msgstr "Das Können der Bots passt sich automatisch Ihrem Geschick im Kampf an."
+
+msgid "DeathMatch.DMPropDescText[7]"
+msgstr "Aktiviert die Verwendung aufgezeichneten Spotts der Spieler."
+
+msgid "DeathMatch.DMPropDescText[8]"
+msgstr "Bestimmt, wie lange Spieler nach dem Einstieg ins Spiel unverwundbar sind (es sei denn, sie feuern)."
+
+msgid "DeathMatch.DMPropDescText[9]"
+msgstr "Bei Aktivierung starten die Spieler mit einem Translocator."
+
+msgid "DeathMatch.DMPropDescText[10]"
+msgstr "Bei Auswahl verfügen die Spieler über hellere rote oder blaue Skins."
+
+msgid "DeathMatch.DMPropDescText[11]"
+msgstr "Verwenden Sie die Standardanzahl an Bots für die Map."
+
+msgid "DeathMatch.DMPropDescText[12]"
+msgstr "Bestimmt die Höchstzahl an Leben, die ein Spieler verlieren kann, bevor neue Spieler nicht mehr am Spiel teilnehmen können."
+
+msgid "DeathMatch.DMPropDescText[13]"
+msgstr "Ab einem gewissen Abstand weisen Spieler ein Glühen in der Farbe ihres Teams auf."
+
+msgid "DeathMatch.YouDestroyed"
+msgstr "Sie zerstörten ein/eine"
+
+msgid "DeathMatch.DMHints<0>"
+msgstr "Jede Waffe verfügt über zwei Feuermodi - einem regulären Feuermodus, wenn Sie %FIRE% drücken, und einen alternativen Feuermodus, wenn Sie %ALTFIRE% drücken."
+
+msgid "DeathMatch.DMHints<1>"
+msgstr "Drücken Sie wieder auf die Sprungtaste an der höchsten Stelle des Sprungs, um einen zusätzlichen Schub zu erhalten."
+
+msgid "DeathMatch.DMHints<2>"
+msgstr "Wenn Sie zweimal schnell hintereinander eine Bewegungstaste drücken, weicht Ihre Spielfigur in diese Richtung aus."
+
+msgid "DeathMatch.DMHints<3>"
+msgstr "Sie können auch von Wänden wegspringen, während Sie in der Luft sind."
+
+msgid "DeathMatch.DMHints<4>"
+msgstr "Sie können Waffen wechseln, indem Sie entweder die entsprechende Waffennummer drücken, oder indem Sie mit %NEXTWEAPON% und %PREVWEAPON% die Waffen nacheinander durchlaufen lassen."
+
+msgid "DeathMatch.DMHints<5>"
+msgstr "Die Shock-Kombo ist eine mächtige Explosion, die erzeugt wird, indem man in eine Shock-Kugel (alternatives Feuer Ihrer Shock Rifle) mit einem Shock-Strahl schießt (reguläres Feuer der Shock Rifle)."
+
+msgid "DeathMatch.DMHints<6>"
+msgstr "Wenn Sie Raketen mit dem alternativen Feuer des Rocket Launcher nachladen, drücken Sie die Taste für das reguläre Feuer, bevor Sie die Raketen losschießen, damit sie in einer engen Spirale fliegen."
+
+msgid "DeathMatch.DMHints<7>"
+msgstr "Sie können jederzeit die Anzeige der Punktetafel ein- bzw. ausschalten, indem Sie %SHOWSCORES% drücken."
+
+msgid "DeathMatch.DMHints<8>"
+msgstr "Zusätzlich zu aufsammelbarem Adrenalin können Sie auch Adrenalin bekommen, indem Sie Feinde töten und andere Leistungen vollbringen. Sobald Ihr Adrenalinlevel den Wert 100 erreicht, können Sie eine Adrenalin-Kombo ausführen, indem Sie die entsprechende Bewegungstastenkombination verwenden."
+
+msgid "DeathMatch.DMHints<9>"
+msgstr "Mit %SHOWSTATS% wird eine persönliche Statistik aufgerufen."
+
+msgid "DeathMatch.DMHints<10>"
+msgstr "Mit einem gut platzierten Schuss können Sie feindliche Redeemer-Raketen beseitigen."
+
+msgid "DeathMatch.DMHints<11>"
+msgstr "Drücken Sie %TALK% und geben Sie Ihre Nachricht ein, um anderen Spielern Textmeldungen zu schicken."
+
+msgid "DeathMatch.DMHints<12>"
+msgstr "Sie können Gegner verspotten und andere Sprachmitteilungen über das Sprachmenü senden, indem Sie %SPEECHMENUTOGGLE% drücken."
+
+msgid "DeathMatch.DMHints<13>"
+msgstr "Während Sie 'Ducken' (%DUCK% gedrückt halten), können Sie nicht von einem Vorsprung herunterfallen."
+
+msgid "DeathMatch.Description"
+msgstr "Jeder-gegen-jeden! Töten oder getötet werden. Der Spieler mit den meisten Frags gewinnt."
+
+msgid "DestroyableObjective.ObjectiveName"
+msgstr "Zerstörbares Zielobjekt"
+
+msgid "DestroyableObjective.ObjectiveDescription"
+msgstr "Zielobjekt zerstören, um es zu deaktivieren."
+
+msgid "DestroyableObjective.Objective_Info_Attacker"
+msgstr "Zielobjekt zerstören "
+
+msgid "DestroyableObjective.Objective_Info_Defender"
+msgstr "Zielobjekt beschützen"
+
+msgid "FemaleAnnouncer.AnnouncerName"
+msgstr "Ansagerin"
+
+msgid "FirstBloodMessage.FirstBloodString"
+msgstr "hat ersten Treffer gelandet!"
+
+msgid "GameObjective.DestructionMessage"
+msgstr "Zielobjekt vernichtet!"
+
+msgid "GameObjective.LocationPrefix"
+msgstr "Nahe"
+
+msgid "GameObjective.ObjectiveStringSuffix"
+msgstr " Team-Basis"
+
+msgid "GameObjective.ObjectiveDescription"
+msgstr "Zielobjekt deaktivieren."
+
+msgid "GameObjective.Objective_Info_Attacker"
+msgstr "Zielobjekt deaktivieren"
+
+msgid "GameObjective.Objective_Info_Defender"
+msgstr "Zielobjekt verteidigen"
+
+msgid "GameObjective.UseDescription"
+msgstr "BENUTZEN"
+
+msgid "HoldObjective.ObjectiveName"
+msgstr "Ziel halten"
+
+msgid "HoldObjective.ObjectiveDescription"
+msgstr "Zielobjekt berühren und halten, um es zu deaktivieren."
+
+msgid "HoldObjective.Objective_Info_Attacker"
+msgstr "Ziel halten"
+
+msgid "KeyPickup.PickupMessage"
+msgstr "Schlüssel gesammelt!"
+
+msgid "KillingSpreeMessage.EndSpreeNote"
+msgstr "s Mordorgie beendet durch"
+
+msgid "KillingSpreeMessage.EndSelfSpree"
+msgstr "sah gut aus, bis er sich selbst getötet hat!"
+
+msgid "KillingSpreeMessage.EndFemaleSpree"
+msgstr "sah gut aus, bis sie sich selbst getötet hat!"
+
+msgid "KillingSpreeMessage.SpreeNote[0]"
+msgstr "ist im Blutrausch!"
+
+msgid "KillingSpreeMessage.SpreeNote[1]"
+msgstr "metzelt alles nieder!"
+
+msgid "KillingSpreeMessage.SpreeNote[2]"
+msgstr "dominiert!"
+
+msgid "KillingSpreeMessage.SpreeNote[3]"
+msgstr "ist nicht aufzuhalten!"
+
+msgid "KillingSpreeMessage.SpreeNote[4]"
+msgstr "ist göttergleich!"
+
+msgid "KillingSpreeMessage.SpreeNote[5]"
+msgstr "ist absolut KRANK!"
+
+msgid "KillingSpreeMessage.SelfSpreeNote[0]"
+msgstr "Blutrausch!"
+
+msgid "KillingSpreeMessage.SelfSpreeNote[1]"
+msgstr "Gemetzel!"
+
+msgid "KillingSpreeMessage.SelfSpreeNote[2]"
+msgstr "dominiert!"
+
+msgid "KillingSpreeMessage.SelfSpreeNote[3]"
+msgstr "Nicht aufzuhalten!"
+
+msgid "KillingSpreeMessage.SelfSpreeNote[4]"
+msgstr "GÖTTERGLEICH!"
+
+msgid "KillingSpreeMessage.SelfSpreeNote[5]"
+msgstr "ABSOLUT KRANK!"
+
+msgid "LastSecondMessage.LastSecondRed"
+msgstr "Rettung in letzter Sekunde durch ROT!"
+
+msgid "LastSecondMessage.LastSecondBlue"
+msgstr "Rettung in letzter Sekunde durch BLAU!"
+
+msgid "MaleAnnouncer.AnnouncerName"
+msgstr "Ansager"
+
+msgid "MessageTrigger.Message"
+msgstr "Meine Meldung"
+
+msgid "MutBerserk.FriendlyName"
+msgstr "Super-Berserker"
+
+msgid "MutBerserk.Description"
+msgstr "Diese Waffen sind wahnsinnig schnell und leistungsfähig."
+
+msgid "MutBigHead.FriendlyName"
+msgstr "Big Head"
+
+msgid "MutBigHead.Description"
+msgstr "Ihr Abschneiden bestimmt die Kopfgröße."
+
+msgid "MutGameSpeed.FriendlyName"
+msgstr "Spielgeschwindigkeit"
+
+msgid "MutGameSpeed.Description"
+msgstr "Spielgeschwindigkeit verändern."
+
+msgid "MutLowGrav.FriendlyName"
+msgstr "LowGrav"
+
+msgid "MutLowGrav.Description"
+msgstr "Geringe Schwerkraft."
+
+msgid "MutMovementModifier.FriendlyName"
+msgstr "Flugkontrolle"
+
+msgid "MutMovementModifier.Description"
+msgstr "Ändern Sie, wie sich Spieler in der Luft bewegen."
+
+msgid "ProximityObjective.ObjectiveName"
+msgstr "Zielnähe"
+
+msgid "ProximityObjective.ObjectiveDescription"
+msgstr "Zielobjekt berühren, um es zu deaktivieren."
+
+msgid "ProximityObjective.Objective_Info_Attacker"
+msgstr "Zielobjekt berühren "
+
+msgid "SexyFemaleAnnouncer.AnnouncerName"
+msgstr "Sexy Ansagerin"
+
+msgid "SquadAI.SupportString"
+msgstr "unterstützt"
+
+msgid "SquadAI.DefendString"
+msgstr "verteidigt"
+
+msgid "SquadAI.AttackString"
+msgstr "greift an"
+
+msgid "SquadAI.HoldString"
+msgstr "hält"
+
+msgid "SquadAI.FreelanceString"
+msgstr "Feger"
+
+msgid "StartupMessage.Stage[0]"
+msgstr "Warten auf andere Spieler."
+
+msgid "StartupMessage.Stage[1]"
+msgstr "Warten auf Bereitschaftssignale. BEREIT."
+
+msgid "StartupMessage.Stage[2]"
+msgstr "Das Match beginnt jeden Moment ... 3"
+
+msgid "StartupMessage.Stage[3]"
+msgstr "Das Match beginnt jeden Moment ... 2"
+
+msgid "StartupMessage.Stage[4]"
+msgstr "Das Match beginnt jeden Moment ... 1"
+
+msgid "StartupMessage.Stage[5]"
+msgstr "Das Match hat begonnen!"
+
+msgid "StartupMessage.Stage[6]"
+msgstr "Das Match hat begonnen!"
+
+msgid "StartupMessage.Stage[7]"
+msgstr "ÜBER DER ZEIT!"
+
+msgid "StartupMessage.NotReady"
+msgstr "Sie sind NICHT BEREIT! Drücken Sie auf Feuer!"
+
+msgid "StartupMessage.SinglePlayer"
+msgstr "Drücken Sie auf FEUER, um zu beginnen!"
+
+msgid "TeamGame.NearString"
+msgstr "In der Nähe von"
+
+msgid "TeamGame.BareHanded"
+msgstr "Mit bloßen Händen"
+
+msgid "TeamGame.TGPropsDisplayText[0]"
+msgstr "Bots gleichen Teams aus"
+
+msgid "TeamGame.TGPropsDisplayText[1]"
+msgstr "Spieler gleichen Teams aus"
+
+msgid "TeamGame.TGPropsDisplayText[2]"
+msgstr "Eigenbeschuss-Skala"
+
+msgid "TeamGame.TGPropsDisplayText[3]"
+msgstr "Privat-Chat zwischen Teams"
+
+msgid "TeamGame.TGPropsDisplayText[4]"
+msgstr "Max. Teamgröße"
+
+msgid "TeamGame.TGPropDescText[0]"
+msgstr "Bots treten Teams bei oder wechseln sie, um für ein ausgeglichenes Verhältnis zu sorgen."
+
+msgid "TeamGame.TGPropDescText[1]"
+msgstr "Spieler sind gezwungen, dem kleineren Team beizutreten, wenn sie mitmachen."
+
+msgid "TeamGame.TGPropDescText[2]"
+msgstr "Bestimmt, wie viel Schaden Spieler desselben Teams einander zufügen können."
+
+msgid "TeamGame.TGPropDescText[3]"
+msgstr "Bestimmt, ob Mitglieder verfeindeter Teams dem gleichen Chat-Raum beitreten dürfen."
+
+msgid "TeamGame.TGPropDescText[4]"
+msgstr "Höchstzahl an Spielern bei jedem Team."
+
+msgid "TeamGame.TGHints<0>"
+msgstr "Wenn Sie die Chat-Nachricht eines Spielers verpassen, können Sie mit %INGAMECHAT% ein Fenster mit allen Chat-Nachrichten aufrufen, die Sie empfangen haben."
+
+msgid "TeamGame.TGHints<1>"
+msgstr "Sie können eine Verbindung zu Mitspielern herstellen, die ebenfalls eine Link Gun besitzen, indem Sie den alternativen Feuerstrahl der Waffe verwenden. Während der Verbindung erhält der Mitspieler einen beträchtlichen Energieschub bei seiner Link Gun."
+
+msgid "TeamGame.TGHints<2>"
+msgstr "Sie können Ihre aktuelle Waffe einem Mitspieler zuwerfen, indem Sie %THROWWEAPON% drücken."
+
+msgid "TeamGame.TGHints<3>"
+msgstr "Mitspieler, die eine geladene Link Gun haben, weisen einen grünen Teamstrahl über ihrem Kopf auf anstelle des standardmäßigen gelben."
+
+msgid "TeamGame.TGHints<4>"
+msgstr "Drücken Sie %VOICETALK%, um mit Ihrem Team über Sprach-Chat zu kommunizieren."
+
+msgid "TeamGame.Description"
+msgstr "Zwei Teams kämpfen gegeneinander um die Vorherrschaft auf dem Schlachtfeld. Das Team mit den meisten Frags gewinnt."
+
+msgid "TeamVoiceReplicationInfo.PublicChannelNames<0>"
+msgstr "Öffentlicher"
+
+msgid "TeamVoiceReplicationInfo.PublicChannelNames<1>"
+msgstr "Lokaler"
+
+msgid "TeamVoiceReplicationInfo.PublicChannelNames<2>"
+msgstr "Team"
+
+msgid "TimerMessage.CountDownTrailer"
+msgstr "..."
+
+msgid "TriggeredObjective.ObjectiveName"
+msgstr "Zielobjekt ausgelöst"
+
+msgid "TriggeredObjective.ObjectiveDescription"
+msgstr "Zielobjekt auslösen, um es zu deaktivieren."
+
+msgid "TriggeredObjective.Objective_Info_Attacker"
+msgstr "Zielobjekt auslösen"
+
+msgid "TriggeredObjective.Objective_Info_Defender"
+msgstr "Zielobjekt verteidigen"
+
+msgid "UTClassicAnnouncer.AnnouncerName"
+msgstr "Klassischer Ansager"
+
+msgid "UnrealMPGameInfo.MPGIPropsDisplayText[0]"
+msgstr "Min. Spieleranzahl"
+
+msgid "UnrealMPGameInfo.MPGIPropsDisplayText[1]"
+msgstr "Verzögerung am Ende des Spiels"
+
+msgid "UnrealMPGameInfo.MPGIPropsDisplayText[2]"
+msgstr "Bot-Modus"
+
+msgid "UnrealMPGameInfo.MPGIPropsDisplayText[3]"
+msgstr "Privat-Chat erlauben"
+
+msgid "UnrealMPGameInfo.MPGIPropDescText[0]"
+msgstr "Bots füllen erforderlichenfalls den Server auf, um sicherzustellen, dass eine bestimmte Teilnehmerzahl im Spiel mitwirkt."
+
+msgid "UnrealMPGameInfo.MPGIPropDescText[1]"
+msgstr "Wartedauer nach Ende eines Spiels, bis zur nächsten Map umgeschaltet wird."
+
+msgid "UnrealMPGameInfo.MPGIPropDescText[2]"
+msgstr "Legen Sie fest, wie die Anzahl der Bots bestimmt wird."
+
+msgid "UnrealMPGameInfo.MPGIPropDescText[3]"
+msgstr "Bestimmt, ob Clients individuelle private Chat-Räume auf diesem Server erstellen und ihnen beitreten dürfen."
+
+msgid "UnrealMPGameInfo.BotModeText"
+msgstr "0;Zahl festlegen;1;Map-Standardeinstell.;2;Bot-Spielplan"
+
+msgid "UnrealMPGameInfo.SPBotText"
+msgstr "Anzahl der Bots"
+
+msgid "UnrealMPGameInfo.MPBotText"
+msgstr "Min. Spieleranzahl"
+
+msgid "UnrealMPGameInfo.SPBotDesc"
+msgstr "Geben Sie die Anzahl der Bots an, die bei Ihrem Spiel teilnehmen sollen."
+
+msgid "UnrealMPGameInfo.MPBotDesc"
+msgstr "Bots füllen erforderlichenfalls den Server auf, um sicherzustellen, dass eine bestimmte Teilnehmerzahl im Spiel mitwirkt."
+
+msgid "UnrealMPGameInfo.BotOptions[0]"
+msgstr "Anzahl angeben"
+
+msgid "UnrealMPGameInfo.BotOptions[1]"
+msgstr "Map-Standardeinstell."
+
+msgid "UnrealMPGameInfo.BotOptions[2]"
+msgstr "Bot-Spielplan"
+
+msgid "UnrealMPGameInfo.BotOptions[3]"
+msgstr "Spieler gegen Bots"
+
+msgid "UseObjective.ObjectiveDescription"
+msgstr "Zielobjekt nehmen und benutzen, um es zu deaktivieren."
+
+msgid "UseObjective.Objective_Info_Attacker"
+msgstr "Zielobjekt benutzen"

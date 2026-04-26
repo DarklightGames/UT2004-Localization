@@ -1,0 +1,84 @@
+msgid ""
+msgstr ""
+"Language: es\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain\n"
+"Content-Transfer-Encoding: 8bit; charset=UTF-8\n"
+
+msgid "LevelInfo0.Title"
+msgstr "Mundos Enfrentados Versión Clásica"
+
+msgid "LevelInfo13.Title"
+msgstr "Mundos Enfrentados Versión Clásica"
+
+msgid "LevelSummary.Title"
+msgstr "Mundos Enfrentados Versión Clásica"
+
+msgid "LevelSummary.Description"
+msgstr "Esta isla asteroide y sus dos torres han demostrado ser un lugar perfecto para combates del Torneo, ¡así que enfréntate a tu enemigo y que comiencen los juegos!"
+
+msgid "Volume0.LocationName"
+msgstr "Nido de Francotirador Inferior Azul"
+
+msgid "Volume1.LocationName"
+msgstr "Cornisa de Francotirador Superior Azul"
+
+msgid "Volume2.LocationName"
+msgstr "Cornisa de Francotirador Superior Roja"
+
+msgid "Volume3.LocationName"
+msgstr "Nido de Francotirador Inferior Rojo"
+
+msgid "Volume4.LocationName"
+msgstr "Campo Abierto Central"
+
+msgid "ZoneInfo0.LocationName"
+msgstr "Nivel Inferior de Base Roja"
+
+msgid "ZoneInfo1.LocationName"
+msgstr "Cornisa de Francotirador Superior Roja"
+
+msgid "ZoneInfo10.LocationName"
+msgstr "Terreno Abierto Azul"
+
+msgid "ZoneInfo18.LocationName"
+msgstr "Nivel Inferior de Base Azul"
+
+msgid "ZoneInfo19.LocationName"
+msgstr "Cornisa de Francotirador Superior Azul"
+
+msgid "ZoneInfo2.LocationName"
+msgstr "Nido de Francotirador Inferior Rojo"
+
+msgid "ZoneInfo20.LocationName"
+msgstr "Nido de Francotirador Inferior Azul"
+
+msgid "ZoneInfo21.LocationName"
+msgstr "Desván de Redentor Azul"
+
+msgid "ZoneInfo22.LocationName"
+msgstr "Entrada a Base Azul"
+
+msgid "ZoneInfo24.LocationName"
+msgstr "Nivel Inferior de Base Azul"
+
+msgid "ZoneInfo25.LocationName"
+msgstr "Nivel Inferior de Base Azul"
+
+msgid "ZoneInfo3.LocationName"
+msgstr "Desván de Redentor Rojo"
+
+msgid "ZoneInfo4.LocationName"
+msgstr "Entrada a Base Roja"
+
+msgid "ZoneInfo6.LocationName"
+msgstr "Nivel Inferior de Base Roja"
+
+msgid "ZoneInfo7.LocationName"
+msgstr "Nivel Inferior de Base Roja"
+
+msgid "ZoneInfo8.LocationName"
+msgstr "Nivel Inferior de Base Roja"
+
+msgid "ZoneInfo9.LocationName"
+msgstr "Terreno Abierto Rojo"

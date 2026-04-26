@@ -1,0 +1,228 @@
+msgid ""
+msgstr ""
+"Language: en\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain\n"
+"Content-Transfer-Encoding: 8bit; charset=UTF-8\n"
+
+msgid "ASCriticalObjectiveVolume0.LocationName"
+msgstr "Central Office"
+
+msgid "ASCriticalObjectiveVolume1.LocationName"
+msgstr "Right Lock"
+
+msgid "ASCriticalObjectiveVolume2.LocationName"
+msgstr "Left Lock"
+
+msgid "ASCriticalObjectiveVolume3.LocationName"
+msgstr "Left Lock"
+
+msgid "ASCriticalObjectiveVolume4.LocationName"
+msgstr "Right Lock"
+
+msgid "ASCriticalObjectiveVolume5.LocationName"
+msgstr "Inside Vault"
+
+msgid "ASCriticalObjectiveVolume6.LocationName"
+msgstr "Radio Terminal"
+
+msgid "ASOBJ_EnergyCore_Delivery0.Objective_Info_Attacker"
+msgstr "Upload Data Stick At The Computer Terminal"
+
+msgid "ASOBJ_EnergyCore_Delivery0.Objective_Info_Defender"
+msgstr "Protect The Computer Terminal."
+
+msgid "ASOBJ_EnergyCore_Delivery1.DestructionMessage"
+msgstr "Antenna Realigned!"
+
+msgid "ASOBJ_EnergyCore_Delivery1.Objective_Info_Attacker"
+msgstr "Realign The Antenna."
+
+msgid "ASOBJ_EnergyCore_Delivery1.Objective_Info_Defender"
+msgstr "Protect The Antenna."
+
+msgid "ASOBJ_EnergyCore_Spawn0.PlayerDroppedMessage"
+msgstr " dropped the Data Stick!"
+
+msgid "ASOBJ_EnergyCore_Spawn0.DroppedMessage"
+msgstr "Data Stick dropped!"
+
+msgid "ASOBJ_EnergyCore_Spawn0.EnergyCorePickedUp"
+msgstr "Data Stick picked up!"
+
+msgid "ASOBJ_EnergyCore_Spawn0.PlayerPickedUpEnergyCore"
+msgstr " picked up the Data Stick!"
+
+msgid "ASOBJ_EnergyCore_Spawn0.PlayerCoreReset"
+msgstr "Data Stick reset!"
+
+msgid "ASOBJ_EnergyCore_Spawn0.ObjectiveName"
+msgstr "Teh Demo"
+
+msgid "ASOBJ_EnergyCore_Spawn0.DestructionMessage"
+msgstr "The data stick has been stolen!"
+
+msgid "ASOBJ_EnergyCore_Spawn0.ObjectiveDescription"
+msgstr "Data Stick"
+
+msgid "ASOBJ_EnergyCore_Spawn0.Objective_Info_Attacker"
+msgstr "Get the Data Stick!"
+
+msgid "ASOBJ_EnergyCore_Spawn0.Objective_Info_Defender"
+msgstr "Protect the Data Stick!"
+
+msgid "ASOBJ_EnergyCore_Spawn1.PlayerDroppedMessage"
+msgstr " dropped the Data Stick!"
+
+msgid "ASOBJ_EnergyCore_Spawn1.DroppedMessage"
+msgstr "Data Stick dropped!"
+
+msgid "ASOBJ_EnergyCore_Spawn1.EnergyCorePickedUp"
+msgstr "Data Stick picked up!"
+
+msgid "ASOBJ_EnergyCore_Spawn1.PlayerPickedUpEnergyCore"
+msgstr " picked up the Data Stick!"
+
+msgid "ASOBJ_EnergyCore_Spawn1.ObjectiveName"
+msgstr "Teh Demo"
+
+msgid "ASOBJ_EnergyCore_Spawn1.DestructionMessage"
+msgstr "The data stick has been stolen!"
+
+msgid "ASOBJ_EnergyCore_Spawn1.ObjectiveDescription"
+msgstr "Data Stick"
+
+msgid "ASOBJ_EnergyCore_Spawn1.Objective_Info_Attacker"
+msgstr "Get the Data Stick!"
+
+msgid "ASOBJ_EnergyCore_Spawn1.Objective_Info_Defender"
+msgstr "Protect the Data Stick!"
+
+msgid "DestroyableObjective_SM0.DestructionMessage"
+msgstr "Door Lock Destroyed!"
+
+msgid "DestroyableObjective_SM0.Objective_Info_Attacker"
+msgstr "Destroy The Front Door Controls."
+
+msgid "DestroyableObjective_SM0.Objective_Info_Defender"
+msgstr "Protect The Front Door Controls."
+
+msgid "DestroyableObjective_SM1.ObjectiveName"
+msgstr "Data Shield"
+
+msgid "DestroyableObjective_SM1.DestructionMessage"
+msgstr "Data Shield Destroyed!"
+
+msgid "DestroyableObjective_SM1.ObjectiveDescription"
+msgstr "Destroy the data shield."
+
+msgid "DestroyableObjective_SM1.Objective_Info_Attacker"
+msgstr "Destroy the data shield."
+
+msgid "DestroyableObjective_SM1.Objective_Info_Defender"
+msgstr "Defend the data shield."
+
+msgid "DestroyableObjective_SM2.DestructionMessage"
+msgstr "Door Lock Destroyed!"
+
+msgid "DestroyableObjective_SM2.Objective_Info_Attacker"
+msgstr "Destroy The Front Door Controls."
+
+msgid "DestroyableObjective_SM2.Objective_Info_Defender"
+msgstr "Protect The Front Door Controls."
+
+msgid "DestroyableObjective_SM4.DestructionMessage"
+msgstr "Front Gate Destroyed!"
+
+msgid "DestroyableObjective_SM4.Objective_Info_Attacker"
+msgstr "Destroy The Main Gate."
+
+msgid "DestroyableObjective_SM4.Objective_Info_Defender"
+msgstr "Protect The Main Gate."
+
+msgid "HoldObjective1.DestructionMessage"
+msgstr "Vault Lock Opened!"
+
+msgid "HoldObjective1.Objective_Info_Attacker"
+msgstr "Use The Keys To Open The Vault."
+
+msgid "HoldObjective1.Objective_Info_Defender"
+msgstr "Protect The Entrance To The Vault."
+
+msgid "HoldObjective2.DestructionMessage"
+msgstr "Vault Lock Opened!"
+
+msgid "HoldObjective2.Objective_Info_Attacker"
+msgstr "Use The Keys To Open The Vault."
+
+msgid "HoldObjective2.Objective_Info_Defender"
+msgstr "Protect The Entrance To The Vault."
+
+msgid "HoldObjective3.DestructionMessage"
+msgstr "The Keys Have Been Stolen!"
+
+msgid "HoldObjective3.Objective_Info_Attacker"
+msgstr "Get the keys from the Central Office."
+
+msgid "HoldObjective3.Objective_Info_Defender"
+msgstr "Protect the Central Office."
+
+msgid "LevelInfo0.Title"
+msgstr "Sub Rosa"
+
+msgid "LevelSummary.Title"
+msgstr "Sub Rosa"
+
+msgid "LevelSummary.Description"
+msgstr "Every rose has thorns, and even the most pristine worlds can hide sinister intentions."
+
+msgid "SceneSubtitles0.SubTitles<0>"
+msgstr "This scenario recreates the invasion of the Central Liandri Information compound by N.E.G. forces."
+
+msgid "SceneSubtitles0.SubTitles<1>"
+msgstr "The New Earth Government discovered that the Liandri were transferring experimental weapons data through the facility, and sent an elite squad in to retrieve the research."
+
+msgid "SceneSubtitles0.SubTitles<2>"
+msgstr "The attackers must first make their way to the compound and destroy the main gate to get into the courtyard."
+
+msgid "SceneSubtitles0.SubTitles<4>"
+msgstr "Then you must destroy the front door controls to gain access to the main building."
+
+msgid "SceneSubtitles0.SubTitles<6>"
+msgstr "Once inside, you must make your way to the central office to get the keys to the vault."
+
+msgid "SceneSubtitles0.SubTitles<8>"
+msgstr "Next, use the keys to open the vault doors."
+
+msgid "SceneSubtitles0.SubTitles<10>"
+msgstr "Once inside the vault, you must destroy the protective shield around the data stick."
+
+msgid "SceneSubtitles0.SubTitles<11>"
+msgstr "Then, you must deliver the data stick to the access station in order to realign the antenna."
+
+msgid "SceneSubtitles0.SubTitles<13>"
+msgstr "Finally, you must move the updated data from the antenna to the terminal, and transmit the weapon data to the N.E.G."
+
+msgid "ZoneInfo0.LocationName"
+msgstr "Outside"
+
+msgid "ZoneInfo1.LocationName"
+msgstr "Main Hall"
+
+msgid "ZoneInfo2.LocationName"
+msgstr "Office"
+
+msgid "ZoneInfo3.LocationName"
+msgstr "Vault Locks"
+
+msgid "ZoneInfo4.LocationName"
+msgstr "Vault Locks"
+
+msgid "ZoneInfo5.LocationName"
+msgstr "Vault Locks"
+
+msgid "ZoneInfo6.LocationName"
+msgstr "Inside Vault"
+
+msgid "ZoneInfo7.LocationName"
+msgstr "Radio Terminal"

@@ -1,0 +1,69 @@
+msgid ""
+msgstr ""
+"Language: es\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain\n"
+"Content-Transfer-Encoding: 8bit; charset=UTF-8\n"
+
+msgid "LevelInfo0.Title"
+msgstr "Amianto"
+
+msgid "LevelSummary.Title"
+msgstr "Amianto"
+
+msgid "Trigger0.Message"
+msgstr "0wnage"
+
+msgid "Trigger1.Message"
+msgstr "0wnage"
+
+msgid "ZoneInfo0.LocationName"
+msgstr "Arma Eléctrica"
+
+msgid "ZoneInfo10.LocationName"
+msgstr "Piscina Pequeña"
+
+msgid "ZoneInfo13.LocationName"
+msgstr "Arma Enlazadora"
+
+msgid "ZoneInfo14.LocationName"
+msgstr "Cañón Antiaéreo"
+
+msgid "ZoneInfo15.LocationName"
+msgstr "Rifle de Choque"
+
+msgid "ZoneInfo16.LocationName"
+msgstr "Ascensor de Antiaéreo"
+
+msgid "ZoneInfo17.LocationName"
+msgstr "Arma Eléctrica"
+
+msgid "ZoneInfo18.LocationName"
+msgstr "Bio Rifle"
+
+msgid "ZoneInfo19.LocationName"
+msgstr "Doble Daño"
+
+msgid "ZoneInfo2.LocationName"
+msgstr "Doble Daño"
+
+msgid "ZoneInfo3.LocationName"
+msgstr "Arma Eléctrica"
+
+msgid "ZoneInfo4.LocationName"
+msgstr "Rifle de Choque"
+
+msgid "ZoneInfo5.LocationName"
+msgstr "Doble Daño"
+
+msgid "ZoneInfo6.LocationName"
+msgstr "Cañón Antiaéreo"
+
+msgid "ZoneInfo7.LocationName"
+msgstr "Ascensor de Doble Daño"
+
+msgid "ZoneInfo8.LocationName"
+msgstr "Rifle de Choque"
+
+msgid "ZoneInfo9.LocationName"
+msgstr "Doble Daño"

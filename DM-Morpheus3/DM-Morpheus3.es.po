@@ -1,0 +1,42 @@
+msgid ""
+msgstr ""
+"Language: es\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain\n"
+"Content-Transfer-Encoding: 8bit; charset=UTF-8\n"
+
+msgid "LevelInfo0.Title"
+msgstr "Morfeo 3"
+
+msgid "LevelSummary.Title"
+msgstr "Morfeo 3"
+
+msgid "LevelSummary.Description"
+msgstr "La Corporación Minera Liandri supo que había dado con un magnífico campo de batalla tras divisar la parte superior de un colosal rascacielos galáctico recientemente construida. Este moderno milagro arquitectónico, formado por tres edificios de material sólido extensible, alcanza la increíble altura de casi 2.000 metros. La fina atmósfera y el flujo reducido de la gravedad de la Tierra ponen a prueba la capacidad de adaptación de los atletas en campos de batalla que presentan condiciones extremas."
+
+msgid "MessageTextureClient4.ScrollingMessage"
+msgstr "%lp encabeza la clasificación con %lf bajas"
+
+msgid "PhysicsVolume1.LocationName"
+msgstr "12 Millas de Altura"
+
+msgid "ZoneInfo0.LocationName"
+msgstr "Interior de la Torre AMARILLA"
+
+msgid "ZoneInfo1.LocationName"
+msgstr "Interior de la Torre AZUL"
+
+msgid "ZoneInfo2.LocationName"
+msgstr "12 Millas de Altura"
+
+msgid "ZoneInfo3.LocationName"
+msgstr "Interior de la Torre AZUL"
+
+msgid "ZoneInfo4.LocationName"
+msgstr "Interior de la Torre AMARILLA"
+
+msgid "ZoneInfo5.LocationName"
+msgstr "Interior de la Torre ROJA"
+
+msgid "ZoneInfo6.LocationName"
+msgstr "Interior de la Torre ROJA"

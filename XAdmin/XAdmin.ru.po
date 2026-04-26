@@ -1,0 +1,204 @@
+msgid ""
+msgstr ""
+"Language: ru\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain\n"
+"Content-Transfer-Encoding: 8bit; charset=UTF-8\n"
+
+msgid "AdminIni.Msg_FinishGameEditFirst"
+msgstr "Необходимо завершить редактирование перед перезагрузкой карты"
+
+msgid "AdminIni.Msg_FinishGameRestart"
+msgstr "Необходимо завершить редактирование игры перед сменой или перезапуском карты"
+
+msgid "AdminIni.Msg_MutNeedGameEdit"
+msgstr "Требуется использовать команду 'Game Edit' перед 'Mutators'"
+
+msgid "AdminIni.Msg_NoMutatorInUse"
+msgstr "Нет используемых мутаторов"
+
+msgid "AdminIni.Msg_NoUnusedMuts"
+msgstr "Нет неиспользуемых мутаторов"
+
+msgid "AdminIni.Msg_AddedMutator"
+msgstr "'%Mutator%' добавлен в список используемых мутаторов."
+
+msgid "AdminIni.Msg_ErrAddingMutator"
+msgstr "Не удалось добавить '%Mutator%' в список используемых мутаторов"
+
+msgid "AdminIni.Msg_RemovedMutator"
+msgstr "'%Mutator%' удален из списка используемых мутаторов"
+
+msgid "AdminIni.Msg_ErrRemovingMutator"
+msgstr "Ошибка удаления '%Mutator%' из списка используемых мутаторов"
+
+msgid "AdminIni.Msg_MapListNeedGameEdit"
+msgstr "Требуется использовать команду 'Game Edit' перед 'MapList'"
+
+msgid "AdminIni.Msg_MustEndGameEdit"
+msgstr "Сперва необходимо завершить редактирование"
+
+msgid "AdminIni.Msg_EditingClass"
+msgstr "Изменение %Class%"
+
+msgid "AdminIni.Msg_EditFailed"
+msgstr "Не удалось инициировать редактирование"
+
+msgid "AdminIni.Msg_AlreadyEdited"
+msgstr "Игра уже редактируется другим пользователем"
+
+msgid "AdminIni.Msg_NotEditing"
+msgstr "Настройки игры не редактируются. Для начала используйте команду 'Game Edit'."
+
+msgid "AdminIni.Msg_EditingCompleted"
+msgstr "Редактирование завершено"
+
+msgid "AdminIni.Msg_EditingCancelled"
+msgstr "Редактирование прервано"
+
+msgid "AdminIni.Msg_NoBotGameFull"
+msgstr "Невозможно добавить бота, игра переполнена."
+
+msgid "AdminIni.Msg_NoAddNamedBot"
+msgstr "Добавление именных ботов доступно только после начала матча."
+
+msgid "AdminIni.Msg_NoBotsPlaying"
+msgstr "В данный момент боты отсутствуют"
+
+msgid "AdminIni.Msg_GameNoSupportBots"
+msgstr "Выбранный режим игры не поддерживает ботов"
+
+msgid "AdminIni.Msg_StatsNoBots"
+msgstr "Невозможно управлять ботами, пока включена мировая статистика"
+
+msgid "AdminIni.Msg_SetBotNeedVal"
+msgstr "Для этой команды требуется числовое значение от 0 до 32"
+
+msgid "xExtraPrivs.LoadMsg"
+msgstr "Расширенные права активны"
+
+msgid "xExtraPrivs.MainPrivs"
+msgstr "X"
+
+msgid "xExtraPrivs.SubPrivs"
+msgstr "Xb|Xc|Xp|Xs|Xi|Xv|Xm"
+
+msgid "xExtraPrivs.Tags<0>"
+msgstr "Разное"
+
+msgid "xExtraPrivs.Tags<1>"
+msgstr "Настройка навыка ботов"
+
+msgid "xExtraPrivs.Tags<2>"
+msgstr "Использование консоли"
+
+msgid "xExtraPrivs.Tags<3>"
+msgstr "Список игроков"
+
+msgid "xExtraPrivs.Tags<4>"
+msgstr "Смена оформления Webadmin"
+
+msgid "xExtraPrivs.Tags<5>"
+msgstr "Управление политиками доступа"
+
+msgid "xExtraPrivs.Tags<6>"
+msgstr "Управление голосовым чатом"
+
+msgid "xExtraPrivs.Tags<7>"
+msgstr "Настройка матча"
+
+msgid "xGamePrivs.LoadMsg"
+msgstr "Карты и права доступа загружены"
+
+msgid "xGamePrivs.MainPrivs"
+msgstr "M"
+
+msgid "xGamePrivs.SubPrivs"
+msgstr "Mr|Mt|Mm|Ml|Ms|Mu|Mb|Ma"
+
+msgid "xGamePrivs.Tags<0>"
+msgstr "Карты / Настройки игры"
+
+msgid "xGamePrivs.Tags<1>"
+msgstr "Перезапуск карты"
+
+msgid "xGamePrivs.Tags<2>"
+msgstr "Смена режима игры"
+
+msgid "xGamePrivs.Tags<3>"
+msgstr "Смена карты"
+
+msgid "xGamePrivs.Tags<4>"
+msgstr "Управление ротацией карт"
+
+msgid "xGamePrivs.Tags<5>"
+msgstr "Настройки игры"
+
+msgid "xGamePrivs.Tags<6>"
+msgstr "Выбор мутаторов"
+
+msgid "xGamePrivs.Tags<7>"
+msgstr "Добавление/удаление ботов"
+
+msgid "xGamePrivs.Tags<8>"
+msgstr "Состояние игры"
+
+msgid "xKickPrivs.LoadMsg"
+msgstr "Права на исключение и блокировку игроков загружены"
+
+msgid "xKickPrivs.MainPrivs"
+msgstr "K"
+
+msgid "xKickPrivs.SubPrivs"
+msgstr "Kp|Kb|Ko"
+
+msgid "xKickPrivs.Tags<0>"
+msgstr "Исключить/Забанить"
+
+msgid "xKickPrivs.Tags<1>"
+msgstr "Исключить игроков"
+
+msgid "xKickPrivs.Tags<2>"
+msgstr "Забанить игроков"
+
+msgid "xKickPrivs.Tags<3>"
+msgstr "Исключить ботов"
+
+msgid "xUserGroupPrivs.LoadMsg"
+msgstr "Загрузка групп и прав администраторов завершена"
+
+msgid "xUserGroupPrivs.MainPrivs"
+msgstr "A|G"
+
+msgid "xUserGroupPrivs.SubPrivs"
+msgstr "Al|Aa|Ae|Ag|Am|Gl|Ga|Ge"
+
+msgid "xUserGroupPrivs.Tags<0>"
+msgstr "Пользователи"
+
+msgid "xUserGroupPrivs.Tags<1>"
+msgstr "Список администраторов"
+
+msgid "xUserGroupPrivs.Tags<2>"
+msgstr "Добавление/удаление администраторов"
+
+msgid "xUserGroupPrivs.Tags<3>"
+msgstr "Управление администраторами"
+
+msgid "xUserGroupPrivs.Tags<4>"
+msgstr "Назначение групп"
+
+msgid "xUserGroupPrivs.Tags<5>"
+msgstr "Назначение управляющих"
+
+msgid "xUserGroupPrivs.Tags<6>"
+msgstr "Группы"
+
+msgid "xUserGroupPrivs.Tags<7>"
+msgstr "Список групп"
+
+msgid "xUserGroupPrivs.Tags<8>"
+msgstr "Добавление/удаление групп"
+
+msgid "xUserGroupPrivs.Tags<9>"
+msgstr "Редактирование групп"

@@ -1,0 +1,42 @@
+msgid ""
+msgstr ""
+"Language: ko\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain\n"
+"Content-Transfer-Encoding: 8bit; charset=UTF-8\n"
+
+msgid "LevelInfo0.Title"
+msgstr "북극 요새"
+
+msgid "LevelSummary.Title"
+msgstr "북극 요새"
+
+msgid "LevelSummary.Description"
+msgstr "24,000 피드 상공에 위치하고 있는, 짙은 안개와 잦은 눈으로 덮여있는 북극 요새는 스카즈들에게 부도덕적인 군실험을 하기에 아주 적갑한 곳이다. 온슬롯 전장으로 쓰여지기 위해 재건설된 이곳 아레나는 당신의 적에게는 몇군데의 길을, 그리고 바보들에게는 셀수없는 죽음의 길로 인도할 것입니다."
+
+msgid "Volume1.LocationName"
+msgstr "홍팀 기지"
+
+msgid "Volume14.LocationName"
+msgstr "청팀 기지"
+
+msgid "Volume15.LocationName"
+msgstr "북쪽 노드"
+
+msgid "Volume16.LocationName"
+msgstr "동쪽 노드"
+
+msgid "Volume17.LocationName"
+msgstr "중심 노드"
+
+msgid "Volume18.LocationName"
+msgstr "남쪽 노드"
+
+msgid "Volume19.LocationName"
+msgstr "서쪽 노드"
+
+msgid "Volume20.LocationName"
+msgstr "다리"
+
+msgid "ZoneInfo0.LocationName"
+msgstr "외부"

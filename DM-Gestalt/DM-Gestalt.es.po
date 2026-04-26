@@ -1,0 +1,30 @@
+msgid ""
+msgstr ""
+"Language: es\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain\n"
+"Content-Transfer-Encoding: 8bit; charset=UTF-8\n"
+
+msgid "LevelInfo0.Title"
+msgstr "Gestalt"
+
+msgid "LevelSummary.Title"
+msgstr "Gestalt"
+
+msgid "LevelSummary.Description"
+msgstr "Situado justo debajo de los los siempre agudos picos polares, el Centro de Investigación Gestalt helará sus inhabitantes hasta los huesos. De hecho, huesos puede que sea lo único que quede para helarse, puesto que esta locación se ha unido a la creciente lista de arenas para celebrar torneos."
+
+msgid "Volume1.LocationName"
+msgstr "Atrio Central"
+
+msgid "Volume2.LocationName"
+msgstr "Ascensor Trasero"
+
+msgid "Volume3.LocationName"
+msgstr "Bahia Biológica"
+
+msgid "Volume4.LocationName"
+msgstr "Ascensor Central"
+
+msgid "Volume5.LocationName"
+msgstr "Sala de Antiaéreo"

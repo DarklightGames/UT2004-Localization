@@ -1,0 +1,510 @@
+msgid ""
+msgstr ""
+"Language: en\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain\n"
+"Content-Transfer-Encoding: 8bit; charset=UTF-8\n"
+
+msgid "Action_DISPLAYMESSAGE5.Message"
+msgstr "5..."
+
+msgid "Action_DISPLAYMESSAGE6.Message"
+msgstr "4..."
+
+msgid "Action_DISPLAYMESSAGE7.Message"
+msgstr "3..."
+
+msgid "Action_DISPLAYMESSAGE8.Message"
+msgstr "2..."
+
+msgid "Action_DISPLAYMESSAGE9.Message"
+msgstr "1..."
+
+msgid "Counter0.CompleteMessage"
+msgstr "Core Vents opened!"
+
+msgid "Counter2.CompleteMessage"
+msgstr "Energy Shield deactivated!!!"
+
+msgid "Counter3.CompleteMessage"
+msgstr "Doors and lower force field deactivated"
+
+msgid "Counter4.CompleteMessage"
+msgstr "Core conductors destroyed!!!"
+
+msgid "Counter5.CompleteMessage"
+msgstr "Loading bay force field deactivated!"
+
+msgid "Counter6.CompleteMessage"
+msgstr "Top force fields deactivated!"
+
+msgid "DestroyVehicleObjective0.ObjectiveName"
+msgstr "Sentinels turrets"
+
+msgid "DestroyVehicleObjective0.DestructionMessage"
+msgstr "Sentinel destroyed!"
+
+msgid "DestroyVehicleObjective0.ObjectiveDescription"
+msgstr "Destroy sentinel turrets"
+
+msgid "DestroyVehicleObjective0.Objective_Info_Attacker"
+msgstr "Destroy sentinel"
+
+msgid "DestroyVehicleObjective0.Objective_Info_Defender"
+msgstr "Defend sentinel"
+
+msgid "DestroyVehicleObjective1.ObjectiveName"
+msgstr "Sentinels turrets"
+
+msgid "DestroyVehicleObjective1.DestructionMessage"
+msgstr "Sentinel destroyed!"
+
+msgid "DestroyVehicleObjective1.LocationPrefix"
+msgstr "lowerhull"
+
+msgid "DestroyVehicleObjective1.ObjectiveDescription"
+msgstr "Destroy sentinel turrets"
+
+msgid "DestroyVehicleObjective1.Objective_Info_Attacker"
+msgstr "Destroy sentinel"
+
+msgid "DestroyVehicleObjective1.Objective_Info_Defender"
+msgstr "Defend sentinel"
+
+msgid "DestroyVehicleObjective2.ObjectiveName"
+msgstr "Sentinels turrets"
+
+msgid "DestroyVehicleObjective2.DestructionMessage"
+msgstr "Sentinel destroyed!"
+
+msgid "DestroyVehicleObjective2.ObjectiveDescription"
+msgstr "Destroy sentinel turrets"
+
+msgid "DestroyVehicleObjective2.Objective_Info_Attacker"
+msgstr "Destroy sentinel"
+
+msgid "DestroyVehicleObjective2.Objective_Info_Defender"
+msgstr "Defend sentinel"
+
+msgid "DestroyableObjective_SM0.ObjectiveName"
+msgstr "Energy bypass"
+
+msgid "DestroyableObjective_SM0.DestructionMessage"
+msgstr "Destroyed energy bypass..."
+
+msgid "DestroyableObjective_SM0.ObjectiveDescription"
+msgstr "Destroy laser field bypass"
+
+msgid "DestroyableObjective_SM0.Objective_Info_Attacker"
+msgstr "Destroy energy bypass"
+
+msgid "DestroyableObjective_SM0.Objective_Info_Defender"
+msgstr "Defend energy bypass"
+
+msgid "DestroyableObjective_SM1.ObjectiveName"
+msgstr "Upper shield generator"
+
+msgid "DestroyableObjective_SM1.DestructionMessage"
+msgstr "Shield Generator Destroyed"
+
+msgid "DestroyableObjective_SM1.ObjectiveDescription"
+msgstr "Destroy shield generators"
+
+msgid "DestroyableObjective_SM1.Objective_Info_Attacker"
+msgstr "Destroy upper shield generator "
+
+msgid "DestroyableObjective_SM1.Objective_Info_Defender"
+msgstr "Defend upper shield generator "
+
+msgid "DestroyableObjective_SM2.ObjectiveName"
+msgstr "Upper shield generator"
+
+msgid "DestroyableObjective_SM2.DestructionMessage"
+msgstr "Shield Generator Destroyed"
+
+msgid "DestroyableObjective_SM2.ObjectiveDescription"
+msgstr "Destroy shield generators"
+
+msgid "DestroyableObjective_SM2.Objective_Info_Attacker"
+msgstr "Destroy upper shield generator "
+
+msgid "DestroyableObjective_SM2.Objective_Info_Defender"
+msgstr "Defend upper shield generator "
+
+msgid "DestroyableObjective_SM3.ObjectiveName"
+msgstr "Lower shield generator"
+
+msgid "DestroyableObjective_SM3.DestructionMessage"
+msgstr "Shield Generator Destroyed"
+
+msgid "DestroyableObjective_SM3.ObjectiveDescription"
+msgstr "Destroy lower shield generator"
+
+msgid "DestroyableObjective_SM3.Objective_Info_Attacker"
+msgstr "Destroy lower shield generator"
+
+msgid "DestroyableObjective_SM3.Objective_Info_Defender"
+msgstr "Defend lower shield generator "
+
+msgid "DestroyableObjective_SM4.ObjectiveName"
+msgstr "Core conductors..."
+
+msgid "DestroyableObjective_SM4.DestructionMessage"
+msgstr "Conductor destroyed!!!"
+
+msgid "DestroyableObjective_SM4.ObjectiveDescription"
+msgstr "Destroy core conductor"
+
+msgid "DestroyableObjective_SM4.Objective_Info_Attacker"
+msgstr "Destroy the conductor"
+
+msgid "DestroyableObjective_SM4.Objective_Info_Defender"
+msgstr "Defend the conductor"
+
+msgid "DestroyableObjective_SM5.ObjectiveName"
+msgstr "Energy bypass"
+
+msgid "DestroyableObjective_SM5.DestructionMessage"
+msgstr "Destroyed energy bypass..."
+
+msgid "DestroyableObjective_SM5.ObjectiveDescription"
+msgstr "Destroy laser field bypass"
+
+msgid "DestroyableObjective_SM5.Objective_Info_Attacker"
+msgstr "Destroy energy bypass"
+
+msgid "DestroyableObjective_SM5.Objective_Info_Defender"
+msgstr "Defend energy bypass"
+
+msgid "DestroyableObjective_SM6.ObjectiveName"
+msgstr "Core conductors..."
+
+msgid "DestroyableObjective_SM6.DestructionMessage"
+msgstr "Conductor destroyed!!!"
+
+msgid "DestroyableObjective_SM6.ObjectiveDescription"
+msgstr "Destroy core conductor"
+
+msgid "DestroyableObjective_SM6.Objective_Info_Attacker"
+msgstr "Destroy the conductor"
+
+msgid "DestroyableObjective_SM6.Objective_Info_Defender"
+msgstr "Defend the conductor"
+
+msgid "HoldObjective0.ObjectiveName"
+msgstr "Core panels."
+
+msgid "HoldObjective0.DestructionMessage"
+msgstr "Hatch lock #1 released!"
+
+msgid "HoldObjective0.ObjectiveDescription"
+msgstr "Core panels"
+
+msgid "HoldObjective0.Objective_Info_Attacker"
+msgstr "Use panel to unlock core hatch"
+
+msgid "HoldObjective0.Objective_Info_Defender"
+msgstr "Stop any usage of the core panels"
+
+msgid "HoldObjective1.ObjectiveName"
+msgstr "Core panels."
+
+msgid "HoldObjective1.DestructionMessage"
+msgstr "Hatch lock #2 released!"
+
+msgid "HoldObjective1.ObjectiveDescription"
+msgstr "Core panels"
+
+msgid "HoldObjective1.Objective_Info_Attacker"
+msgstr "Use panel to unlock core hatch"
+
+msgid "HoldObjective1.Objective_Info_Defender"
+msgstr "Stop any usage of the core panels"
+
+msgid "InfoPod2.POD_Message"
+msgstr "Lower Inner Turrets"
+
+msgid "InfoPod3.POD_Message"
+msgstr "Link Cannon"
+
+msgid "InfoPod4.POD_Message"
+msgstr "Landing Bay Turrets"
+
+msgid "InfoPod5.POD_Message"
+msgstr "Top Inner Turrets"
+
+msgid "InfoPod6.POD_Message"
+msgstr "Top Outer Turrets"
+
+msgid "InfoPod7.POD_Message"
+msgstr "Lower Outer Turrets"
+
+msgid "InfoPod8.POD_Message"
+msgstr "Link Cannon"
+
+msgid "LevelInfo0.Title"
+msgstr "Mothership Assault"
+
+msgid "LevelSummary.Title"
+msgstr "Mothership Assault"
+
+msgid "LevelSummary.Description"
+msgstr "First contact with the Skaarj came during the recovery of the prison transporter Vortex Rikers on Na Pali. Within a year the Skaarj had pushed humanity back to the brink of destruction. This scenario replicates the final battle for Earth, and the stunning victory by humans in the face of almost certain defeat. A Skaarj Mothership orbited the Earth, and rained death upon the planet in preparation for the final landing. In a daring suicide mission, the humans attacked the Skaarj Mothership in small one man fighters, hoping to exploit a flaw in the Mothership defenses their analysis had revealed."
+
+msgid "MessageTrigger15.Message"
+msgstr "Prepare to attack!!!"
+
+msgid "MessageTrigger17.Message"
+msgstr "Prepare the defense!!!"
+
+msgid "ProximityObjective0.ObjectiveName"
+msgstr "Landing bay"
+
+msgid "ProximityObjective0.DestructionMessage"
+msgstr "Attackers have entered the MotherShip!"
+
+msgid "ProximityObjective0.ObjectiveDescription"
+msgstr "Enter Skaarj ship via landing bay"
+
+msgid "ProximityObjective0.Objective_Info_Attacker"
+msgstr "Proceed to landing bay"
+
+msgid "ProximityObjective0.Objective_Info_Defender"
+msgstr "Stop the humans from landing "
+
+msgid "SceneSubtitles0.SubTitles<0>"
+msgstr "First contact with the Skaarj came during the recovery of the prison transporter Vortex Rikers on Na Pali.        "
+
+msgid "SceneSubtitles0.SubTitles<1>"
+msgstr "Within a year the Skaarj had pushed humanity back to the brink of destruction."
+
+msgid "SceneSubtitles0.SubTitles<2>"
+msgstr "This scenario replicates the final battle for Earth, and the stunning victory by humans in the face of almost certain defeat."
+
+msgid "SceneSubtitles0.SubTitles<3>"
+msgstr "A Skaarj mother ship orbited the Earth, and rained death upon the planet in preparation for the final landing."
+
+msgid "SceneSubtitles0.SubTitles<4>"
+msgstr "In a daring suicide mission, the humans attacked the Skaarj Mothership in small one man fighters, hoping to exploit a flaw in the mother ship defenses their analysis had revealed."
+
+msgid "SceneSubtitles0.SubTitles<5>"
+msgstr "Take down the generator within the lower section of the Skaarj mother ship to deactivate the top force fields."
+
+msgid "SceneSubtitles0.SubTitles<6>"
+msgstr "Once completed head upwards into the main body of the Skaarj mother ship. "
+
+msgid "SceneSubtitles0.SubTitles<7>"
+msgstr "Destroy the top generators to deactivate the shield for the landing bay."
+
+msgid "SceneSubtitles0.SubTitles<8>"
+msgstr "Proceed and land in the mother ship landing bay."
+
+msgid "SceneSubtitles0.SubTitles<9>"
+msgstr "Once on foot, proceed to the next section"
+
+msgid "SceneSubtitles0.SubTitles<10>"
+msgstr "Two energy bypass mechanisms will need to be destroyed to proceed to the cargo hull."
+
+msgid "SceneSubtitles0.SubTitles<11>"
+msgstr "Past the bridge, the core awaits."
+
+msgid "SceneSubtitles0.SubTitles<12>"
+msgstr "Once in the cargo hull three sentinels await."
+
+msgid "SceneSubtitles0.SubTitles<13>"
+msgstr "The destruction of the sentinels is the only way to proceed forward."
+
+msgid "SceneSubtitles0.SubTitles<14>"
+msgstr "The force fields deactivate once the three sentinels have been destroyed."
+
+msgid "SceneSubtitles0.SubTitles<15>"
+msgstr "Passed the bridge and the core awaits."
+
+msgid "SceneSubtitles0.SubTitles<16>"
+msgstr "Trigger the panels to open the hatch locks."
+
+msgid "SceneSubtitles0.SubTitles<17>"
+msgstr "Once the panels have been triggered shoot the two energy core conductors in order to destabilize the core."
+
+msgid "Trigger_ASMessageTrigger14.Message"
+msgstr "Force field down..."
+
+msgid "Trigger_ASMessageTrigger15.Message"
+msgstr "Unlock the Core!"
+
+msgid "Trigger_ASMessageTrigger3.Message"
+msgstr "Core hatches have been released..."
+
+msgid "Trigger_ASMessageTrigger4.Message"
+msgstr "Top force fields down..."
+
+msgid "Trigger_ASMessageTrigger5.Message"
+msgstr "Attackers have landed!!!"
+
+msgid "Trigger_ASMessageTrigger7.Message"
+msgstr "Attackers have entered the core!!!"
+
+msgid "Trigger_ASMessageTrigger8.Message"
+msgstr "Core has been destabilized!"
+
+msgid "Trigger_ASMessageTrigger9.Message"
+msgstr "Landing bay force field down"
+
+msgid "ZoneInfo1.LocationName"
+msgstr "Gravity engine hallway right"
+
+msgid "ZoneInfo10.LocationName"
+msgstr "Energy generator #2"
+
+msgid "ZoneInfo12.LocationName"
+msgstr "The core"
+
+msgid "ZoneInfo13.LocationName"
+msgstr "Right shaft"
+
+msgid "ZoneInfo14.LocationName"
+msgstr "Main middle shaft"
+
+msgid "ZoneInfo16.LocationName"
+msgstr "Core exterior"
+
+msgid "ZoneInfo17.LocationName"
+msgstr "Core exterior"
+
+msgid "ZoneInfo18.LocationName"
+msgstr "Inner top shaft"
+
+msgid "ZoneInfo19.LocationName"
+msgstr "Core exterior"
+
+msgid "ZoneInfo2.LocationName"
+msgstr "In space"
+
+msgid "ZoneInfo20.LocationName"
+msgstr "Lower cross path"
+
+msgid "ZoneInfo21.LocationName"
+msgstr "Defender's bypass spawn"
+
+msgid "ZoneInfo22.LocationName"
+msgstr "Defender's bypass spawn"
+
+msgid "ZoneInfo23.LocationName"
+msgstr "Cargo hull"
+
+msgid "ZoneInfo24.LocationName"
+msgstr "Cargo hull"
+
+msgid "ZoneInfo25.LocationName"
+msgstr "Cargo hull"
+
+msgid "ZoneInfo26.LocationName"
+msgstr "Cargo hull"
+
+msgid "ZoneInfo27.LocationName"
+msgstr "Defender's bypass spawn"
+
+msgid "ZoneInfo28.LocationName"
+msgstr "Space craft bay."
+
+msgid "ZoneInfo29.LocationName"
+msgstr "Cargo hull hallway"
+
+msgid "ZoneInfo3.LocationName"
+msgstr "Lower section generator shaft"
+
+msgid "ZoneInfo30.LocationName"
+msgstr "Elevator shaft"
+
+msgid "ZoneInfo31.LocationName"
+msgstr "Elevator passage "
+
+msgid "ZoneInfo32.LocationName"
+msgstr "Cargo upper bridge left"
+
+msgid "ZoneInfo33.LocationName"
+msgstr "Cargo upper bridge right"
+
+msgid "ZoneInfo34.LocationName"
+msgstr "Elevator passage "
+
+msgid "ZoneInfo35.LocationName"
+msgstr "Energy bypass room"
+
+msgid "ZoneInfo36.LocationName"
+msgstr "Left hallway"
+
+msgid "ZoneInfo37.LocationName"
+msgstr "Attackers landing bay"
+
+msgid "ZoneInfo38.LocationName"
+msgstr "Right hallway"
+
+msgid "ZoneInfo39.LocationName"
+msgstr "Top energy bypass entrance"
+
+msgid "ZoneInfo4.LocationName"
+msgstr "Defender's Landing bay"
+
+msgid "ZoneInfo40.LocationName"
+msgstr "Core entrance"
+
+msgid "ZoneInfo41.LocationName"
+msgstr "Core exterior"
+
+msgid "ZoneInfo42.LocationName"
+msgstr "Core bridge passage left"
+
+msgid "ZoneInfo43.LocationName"
+msgstr "Gravity engine room #1"
+
+msgid "ZoneInfo44.LocationName"
+msgstr "Gravity engine hallway left"
+
+msgid "ZoneInfo45.LocationName"
+msgstr "Gravity engine hallway right"
+
+msgid "ZoneInfo46.LocationName"
+msgstr "Gravity engine room #2"
+
+msgid "ZoneInfo47.LocationName"
+msgstr "Core bridge passage right"
+
+msgid "ZoneInfo48.LocationName"
+msgstr "Core bridge passage right"
+
+msgid "ZoneInfo49.LocationName"
+msgstr "Cargo hull"
+
+msgid "ZoneInfo5.LocationName"
+msgstr "Energy generator #1"
+
+msgid "ZoneInfo50.LocationName"
+msgstr "Cargo hull hallway"
+
+msgid "ZoneInfo51.LocationName"
+msgstr "Gravity engine hallway right"
+
+msgid "ZoneInfo52.LocationName"
+msgstr "Core bridge passage left"
+
+msgid "ZoneInfo53.LocationName"
+msgstr "Gravity engine hallway right"
+
+msgid "ZoneInfo54.LocationName"
+msgstr "Gravity engine hallway right"
+
+msgid "ZoneInfo55.LocationName"
+msgstr "Cargo hull hallway"
+
+msgid "ZoneInfo6.LocationName"
+msgstr "Landing bay"
+
+msgid "ZoneInfo7.LocationName"
+msgstr "landing bay"
+
+msgid "ZoneInfo8.LocationName"
+msgstr "Defender's Landing bay"
+
+msgid "ZoneInfo9.LocationName"
+msgstr "Left shaft"

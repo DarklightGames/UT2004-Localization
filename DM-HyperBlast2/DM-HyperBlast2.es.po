@@ -1,0 +1,57 @@
+msgid ""
+msgstr ""
+"Language: es\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain\n"
+"Content-Transfer-Encoding: 8bit; charset=UTF-8\n"
+
+msgid "LevelInfo0.Title"
+msgstr "HyperBlast 2"
+
+msgid "LevelSummary.Title"
+msgstr "HyperBlast 2"
+
+msgid "LevelSummary.Description"
+msgstr "Gracias a la tecnología de resonancia magnética antivacío, los combatientes pueden luchar en el espacio exterior, fuera de la nave 'HyperBlast' de Xan, durante mucho tiempo. Ten muchísimo cuidado ya que, si das un paso en falso, podrías acabar suspendido en el espacio."
+
+msgid "ZoneInfo0.LocationName"
+msgstr "Ventrículo Inferior"
+
+msgid "ZoneInfo1.LocationName"
+msgstr "Rampa Lateral de Babor"
+
+msgid "ZoneInfo10.LocationName"
+msgstr "Atrio Superior"
+
+msgid "ZoneInfo11.LocationName"
+msgstr "Interior Lateral de Babor"
+
+msgid "ZoneInfo12.LocationName"
+msgstr "Exterior"
+
+msgid "ZoneInfo13.LocationName"
+msgstr "Corredor Lunar de Estribor"
+
+msgid "ZoneInfo14.LocationName"
+msgstr "Sala de Popa"
+
+msgid "ZoneInfo2.LocationName"
+msgstr "Rampa Lateral de Estribor"
+
+msgid "ZoneInfo4.LocationName"
+msgstr "Ventrículo Superior"
+
+msgid "ZoneInfo5.LocationName"
+msgstr "Atrio Inferior"
+
+msgid "ZoneInfo6.LocationName"
+msgstr "Interior Lateral de Estribor"
+
+msgid "ZoneInfo7.LocationName"
+msgstr "Corredor Lunar de Babor"
+
+msgid "ZoneInfo8.LocationName"
+msgstr "Ala Lateral de Estribor"
+
+msgid "ZoneInfo9.LocationName"
+msgstr "Ala Lateral de Babor"

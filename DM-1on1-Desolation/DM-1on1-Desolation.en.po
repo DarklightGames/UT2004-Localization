@@ -1,0 +1,33 @@
+msgid ""
+msgstr ""
+"Language: en\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain\n"
+"Content-Transfer-Encoding: 8bit; charset=UTF-8\n"
+
+msgid "LevelInfo0.Title"
+msgstr "Desolation"
+
+msgid "LevelSummary.Title"
+msgstr "Desolation"
+
+msgid "LevelSummary.Description"
+msgstr "Desiring isolation, an artist built his new home on a towering skyscraper where he could escape from civilization. On top of his home sat his private museum of art, art never to be seen by the public eye till his tragic death. Found next to his decaying body, the artist's will requested that his museum be turned into a 1-on-1 arena for the Tournament, his only enjoyment in life next to art. No longer the tallest nor grandest skyscraper, it has come to be known as the Tower of Desolation."
+
+msgid "ZoneInfo0.LocationName"
+msgstr "Window Fountains"
+
+msgid "ZoneInfo1.LocationName"
+msgstr "Female Statue"
+
+msgid "ZoneInfo2.LocationName"
+msgstr "Shock Rifle Hall"
+
+msgid "ZoneInfo3.LocationName"
+msgstr "Large window scene"
+
+msgid "ZoneInfo4.LocationName"
+msgstr "Flak Hall"
+
+msgid "ZoneInfo5.LocationName"
+msgstr "Upper Painting"

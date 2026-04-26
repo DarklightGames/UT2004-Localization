@@ -1,0 +1,39 @@
+msgid ""
+msgstr ""
+"Language: en\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain\n"
+"Content-Transfer-Encoding: 8bit; charset=UTF-8\n"
+
+msgid "LevelInfo0.Title"
+msgstr "Severance"
+
+msgid "LevelSummary.Title"
+msgstr "Severance"
+
+msgid "LevelSummary.Description"
+msgstr "Eons past, the inhabitants of these forgotten ruins summoned a being of elemental darkness, which they imprisoned and lulled to sleep with the blood of countless sacrifices. In the stillness between battles, one can sometimes hear the voice of this titan, roused from sleep, awaiting your blood."
+
+msgid "Volume10.LocationName"
+msgstr "Red Base"
+
+msgid "Volume3.LocationName"
+msgstr "Blue Prime Node (4)"
+
+msgid "Volume4.LocationName"
+msgstr "Northwest Node (3)"
+
+msgid "Volume5.LocationName"
+msgstr "Center Node (1)"
+
+msgid "Volume6.LocationName"
+msgstr "Southeast Node (2)"
+
+msgid "Volume7.LocationName"
+msgstr "Red Prime Node (5)"
+
+msgid "Volume9.LocationName"
+msgstr "Blue Base"
+
+msgid "ZoneInfo0.LocationName"
+msgstr "Outside"

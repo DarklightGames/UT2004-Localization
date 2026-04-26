@@ -1,0 +1,90 @@
+msgid ""
+msgstr ""
+"Language: ru\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain\n"
+"Content-Transfer-Encoding: 8bit; charset=UTF-8\n"
+
+msgid "DamTypeIonTankBlast.DeathString"
+msgstr "%o был СТЁРТ В ПОРОШОК %k."
+
+msgid "DamTypeIonTankBlast.FemaleSuicide"
+msgstr "%o СТЁРТА С ЛИЦА ЗЕМЛИ."
+
+msgid "DamTypeIonTankBlast.MaleSuicide"
+msgstr "%o СТЁРТ С ЛИЦА ЗЕМЛИ."
+
+msgid "DamTypeMASCannon.DeathString"
+msgstr "%o ИСПАРИЛСЯ благодаря %k!"
+
+msgid "DamTypeMASCannon.FemaleSuicide"
+msgstr "%o ИСПАРИЛАСЬ!"
+
+msgid "DamTypeMASCannon.MaleSuicide"
+msgstr "%o ИСПАРИЛСЯ!"
+
+msgid "DamTypeMASPlasma.DeathString"
+msgstr "Турель Левиафана под контролем %k плазмировала %o."
+
+msgid "DamTypeMASPlasma.FemaleSuicide"
+msgstr "%o покончила с собой."
+
+msgid "DamTypeMASPlasma.MaleSuicide"
+msgstr "%o покончил с собой."
+
+msgid "MutVehicleArena.ArenaDisplayText"
+msgstr "Транспорт арены"
+
+msgid "MutVehicleArena.ArenaDescText"
+msgstr "Определяет тип транспортных средств, используемых в матче."
+
+msgid "MutVehicleArena.FriendlyName"
+msgstr "Транспортный коллапс"
+
+msgid "MutVehicleArena.Description"
+msgstr "Принудительно заменяет все транспортные средства на карте выбранным типом техники."
+
+msgid "ONSBomber.VehiclePositionString"
+msgstr "в Стрекозе"
+
+msgid "ONSBomber.VehicleNameString"
+msgstr "Стрекоза"
+
+msgid "ONSGenericSD.VehiclePositionString"
+msgstr "выведен из строя"
+
+msgid "ONSGenericSD.VehicleNameString"
+msgstr "TC-1200"
+
+msgid "ONSHoverTank_IonPlasma.VehiclePositionString"
+msgstr "в Ионном плазма-танке"
+
+msgid "ONSHoverTank_IonPlasma.VehicleNameString"
+msgstr "Ионный плазма-танк"
+
+msgid "ONSMASSideGunPawn.VehiclePositionString"
+msgstr "в турели Левиафана"
+
+msgid "ONSMASSideGunPawn.VehicleNameString"
+msgstr "Турель Левиафана"
+
+msgid "ONSMobileAssaultStation.VehiclePositionString"
+msgstr "в Левиафане"
+
+msgid "ONSMobileAssaultStation.VehicleNameString"
+msgstr "Левиафан"
+
+msgid "ONSPainter.Description"
+msgstr "Целеуказатель, подобно Ионному, при обычном выстреле пускает безвредный лазерный луч малой мощности. Однако, в отличие от старшего брата, это оружие вызывает бомбардировщик, который сбрасывает серию бомб в направлении взгляда пользователя, ориентируясь на отмеченную цель. Бомбы с лёгкостью испепелят как саму цель, так и любого бедолагу, оказавшегося поблизости."
+
+msgid "ONSPainter.ItemName"
+msgstr "Целеуказатель (Target Painter)"
+
+msgid "ONSPainterPickup.PickupMessage"
+msgstr "Вы подобрали Целеуказатель."
+
+msgid "ONSTankSecondaryTurretPawn_IonPlasma.VehiclePositionString"
+msgstr "управляет пулемётной турелью Ионного плазма-танка"
+
+msgid "ONSTankSecondaryTurretPawn_IonPlasma.VehicleNameString"
+msgstr "Пулемётная турель Ионного плазма-танка"

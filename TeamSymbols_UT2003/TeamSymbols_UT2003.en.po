@@ -1,0 +1,15 @@
+msgid ""
+msgstr ""
+"Language: en\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain\n"
+"Content-Transfer-Encoding: 8bit; charset=UTF-8\n"
+
+msgid "Public.Object.Class"
+msgstr "Texture"
+
+msgid "Public.Object.Name"
+msgstr "TeamSymbols_UT2003.WrathOfGod"
+
+msgid "Public.Object.Description"
+msgstr ""

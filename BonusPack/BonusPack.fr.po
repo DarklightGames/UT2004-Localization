@@ -1,0 +1,183 @@
+msgid ""
+msgstr ""
+"Language: fr\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain\n"
+"Content-Transfer-Encoding: 8bit; charset=UTF-8\n"
+
+msgid "ComboCrate.ExecMessage"
+msgstr "Camouflé !"
+
+msgid "ComboMiniMe.ExecMessage"
+msgstr "Minuscule !"
+
+msgid "DamTypeMutant.DeathString"
+msgstr "%o a eu une mutation fatale !"
+
+msgid "DamTypeMutant.FemaleSuicide"
+msgstr "%o a eu une mutation fatale !"
+
+msgid "DamTypeMutant.MaleSuicide"
+msgstr "%o a eu une mutation fatale !"
+
+msgid "HudLMS.LivesRemainingString"
+msgstr "Vies restantes"
+
+msgid "HudLMS.PlayersRemainString"
+msgstr "Joueurs restent -"
+
+msgid "HudMutant.MutantRangeFontName"
+msgstr "UT2003Fonts.FontMono"
+
+msgid "HudMutant.BottomFeederText"
+msgstr "REMONTEE"
+
+msgid "LMSMessage.YouAreCamperMessage"
+msgstr "Vous campez !"
+
+msgid "LMSMessage.SomeoneIsCamperMessage"
+msgstr " "
+
+msgid "LMSMessage.SomeoneIsCamperMessageTrailer"
+msgstr "campe !"
+
+msgid "MutCrateCombo.CamoDisplayText"
+msgstr "Combo camouflage"
+
+msgid "MutCrateCombo.MiniDisplayText"
+msgstr "Combo minuscule"
+
+msgid "MutCrateCombo.CamoDescText"
+msgstr "Activé, ce combo d'adrénaline vous recouvre d'une projection holographique de roche ou de partie de bâtiment"
+
+msgid "MutCrateCombo.MiniDescText"
+msgstr "Activé, ce combo d'adrénaline réduit votre taille"
+
+msgid "MutCrateCombo.FriendlyName"
+msgstr "Combos bonus"
+
+msgid "MutCrateCombo.Description"
+msgstr "Ajoute le combo minuscule (LLLL) et le combo camouflage (RRRR)."
+
+msgid "MutantMessage.YouAreMutantMessage"
+msgstr "Vous avez muté !"
+
+msgid "MutantMessage.SomeoneIsMutantMessage"
+msgstr " "
+
+msgid "MutantMessage.SomeoneIsMutantMessageTrailer"
+msgstr "a muté !"
+
+msgid "MutantMessage.FFAMessage"
+msgstr "Premier sang mute !"
+
+msgid "MutantMessage.BottomFeederMessage"
+msgstr "Vous pouvez remonter !"
+
+msgid "MutantMessage.NotBottomFeederMessage"
+msgstr "Remontée terminée"
+
+msgid "MutantNameMessage.BottomFeederMesg"
+msgstr "(REMONTEE)"
+
+msgid "ScoreBoardLMS.LivesText"
+msgstr "VIES"
+
+msgid "Tab_IAMutant.TargetScoreString"
+msgstr "Limite score"
+
+msgid "Tab_IAMutant.IARulesBottomFeeders.Caption"
+msgstr "Remontée"
+
+msgid "Tab_IAMutant.IARulesBottomFeeders.Hint"
+msgstr "Si activé, le(s) joueur(s) le(s) moins fort(s) peuvent tuer n'importe qui."
+
+msgid "xLastManStandingGame.LMSPropsDisplayText[0]"
+msgstr "Seuil camping"
+
+msgid "xLastManStandingGame.LMSPropsDisplayText[1]"
+msgstr "Interv. avert. camping"
+
+msgid "xLastManStandingGame.LMSPropsDisplayText[2]"
+msgstr "Frags augmentent santé"
+
+msgid "xLastManStandingGame.LMSPropsDisplayText[3]"
+msgstr "Autor. super armes"
+
+msgid "xLastManStandingGame.LMSPropsDisplayText[4]"
+msgstr "Alerte camp."
+
+msgid "xLastManStandingGame.LMSPropsDisplayText[5]"
+msgstr "Autor. bonus"
+
+msgid "xLastManStandingGame.LMSPropsDisplayText[6]"
+msgstr "Autor. adrénaline"
+
+msgid "xLastManStandingGame.LMSPropsDisplayText[7]"
+msgstr "Munitions max."
+
+msgid "xLastManStandingGame.LMSPropDescText[0]"
+msgstr "Définit la durée autorisée au même endroit avant avertissement de campeur."
+
+msgid "xLastManStandingGame.LMSPropDescText[1]"
+msgstr "Définit la fréquence d'avertissement de campeur"
+
+msgid "xLastManStandingGame.LMSPropDescText[2]"
+msgstr "Si cette option est active, tuer un autre joueur rapporte de la santé."
+
+msgid "xLastManStandingGame.LMSPropDescText[3]"
+msgstr "Si coché, les super armes figurent dans la dotation du joueur."
+
+msgid "xLastManStandingGame.LMSPropDescText[4]"
+msgstr "Activer cette option déclenche une alerte en cas de trop long séjour au même endroit."
+
+msgid "xLastManStandingGame.LMSPropDescText[5]"
+msgstr "Si coché, la map contiendra des bonus."
+
+msgid "xLastManStandingGame.LMSPropDescText[6]"
+msgstr "Si coché, les combos d'adrénaline sont activés."
+
+msgid "xLastManStandingGame.LMSPropDescText[7]"
+msgstr "Si coché, les joueurs débutent avec le max. de munitions pour toutes les armes."
+
+msgid "xLastManStandingGame.GameName"
+msgstr "Dernier survivant"
+
+msgid "xLastManStandingGame.Description"
+msgstr "Chaque joueur commence avec un nombre limité de vies et doit tenter d'être le dernier joueur restant."
+
+msgid "xMutantGame.MutPropText"
+msgstr "Activer remontée"
+
+msgid "xMutantGame.MutDescText"
+msgstr "Si activé, le joueur au plus mauvais score peut remonter et tuer d'autres joueurs."
+
+msgid "xMutantGame.GameName"
+msgstr "Mutant"
+
+msgid "xMutantGame.Description"
+msgstr "Le premier joueur à obtenir un frag devient le mutant. Tous les autres chassent le mutant. Celui qui tue le mutant devient à son tour le mutant, avec des pouvoirs surhumains. Le joueur ayant le score le plus bas est le loser. Il peut aussi tuer les autres joueurs."
+
+msgid "Tab_IALastManStanding.IARulesExtraLives.Caption"
+msgstr "Tuer augmente la santé"
+
+msgid "Tab_IALastManStanding.IARulesExtraLives.Hint"
+msgstr "Si activé, chaque frag reconstitue une partie de la santé du joueur."
+
+msgid "Tab_IALastManStanding.IARulesLMSAllowAdrenaline.Caption"
+msgstr "Autor. adrénaline"
+
+msgid "Tab_IALastManStanding.IARulesLMSAllowAdrenaline.Hint"
+msgstr "Si sélect., les joueurs peuvent utiliser l'adrénaline."
+
+msgid "Tab_IALastManStanding.IARulesLMSAllowPickups.Caption"
+msgstr "Autor. bonus"
+
+msgid "Tab_IALastManStanding.IARulesLMSAllowPickups.Hint"
+msgstr "Si sélect., les bonus normaux sont autorisés."
+
+msgid "Tab_IALastManStanding.IARulesSuperWeaps.Caption"
+msgstr "Autor. super armes"
+
+msgid "Tab_IALastManStanding.IARulesSuperWeaps.Hint"
+msgstr "Si sélect., les bonus de super armes sont autorisés."

@@ -1,0 +1,123 @@
+msgid ""
+msgstr ""
+"Language: ru\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain\n"
+"Content-Transfer-Encoding: 8bit; charset=UTF-8\n"
+
+msgid "LevelInfo0.Title"
+msgstr "Twin Tombs"
+
+msgid "LevelSummary.Title"
+msgstr "Twin Tombs"
+
+msgid "ZoneInfo0.LocationName"
+msgstr "Верхний проход Синих"
+
+msgid "ZoneInfo1.LocationName"
+msgstr "База Синих"
+
+msgid "ZoneInfo11.LocationName"
+msgstr "База Красных"
+
+msgid "ZoneInfo12.LocationName"
+msgstr "Нижний проход Красных"
+
+msgid "ZoneInfo13.LocationName"
+msgstr "Прыжковая платформа Красных"
+
+msgid "ZoneInfo15.LocationName"
+msgstr "Прыжковая платформа Синих"
+
+msgid "ZoneInfo16.LocationName"
+msgstr "Верхний проход Красных"
+
+msgid "ZoneInfo17.LocationName"
+msgstr "На крыше Красных"
+
+msgid "ZoneInfo18.LocationName"
+msgstr "Нижний проход Синих"
+
+msgid "ZoneInfo19.LocationName"
+msgstr "Верхний проход Синих"
+
+msgid "ZoneInfo2.LocationName"
+msgstr "Снаружи"
+
+msgid "ZoneInfo21.LocationName"
+msgstr "Нижний проход Красных"
+
+msgid "ZoneInfo23.LocationName"
+msgstr "Нижний проход Красных"
+
+msgid "ZoneInfo24.LocationName"
+msgstr "На крыше Синих"
+
+msgid "ZoneInfo26.LocationName"
+msgstr "База Красных"
+
+msgid "ZoneInfo27.LocationName"
+msgstr "Нижний проход Синих"
+
+msgid "ZoneInfo28.LocationName"
+msgstr "Фойе Синих"
+
+msgid "ZoneInfo29.LocationName"
+msgstr "Фойе Синих"
+
+msgid "ZoneInfo3.LocationName"
+msgstr "Фойе Красных"
+
+msgid "ZoneInfo30.LocationName"
+msgstr "Верхний проход Синих"
+
+msgid "ZoneInfo31.LocationName"
+msgstr "Верхний проход Синих"
+
+msgid "ZoneInfo32.LocationName"
+msgstr "Верхний проход Синих"
+
+msgid "ZoneInfo33.LocationName"
+msgstr "База Синих"
+
+msgid "ZoneInfo34.LocationName"
+msgstr "Верхний проход Синих"
+
+msgid "ZoneInfo35.LocationName"
+msgstr "Нижний проход Синих"
+
+msgid "ZoneInfo36.LocationName"
+msgstr "База Синих"
+
+msgid "ZoneInfo37.LocationName"
+msgstr "Нижний проход Синих"
+
+msgid "ZoneInfo38.LocationName"
+msgstr "Верхний проход Синих"
+
+msgid "ZoneInfo39.LocationName"
+msgstr "Верхний проход Красных"
+
+msgid "ZoneInfo4.LocationName"
+msgstr "Фойе Красных"
+
+msgid "ZoneInfo40.LocationName"
+msgstr "На крыше Синих"
+
+msgid "ZoneInfo42.LocationName"
+msgstr "Нижний проход Красных"
+
+msgid "ZoneInfo43.LocationName"
+msgstr "На крыше Красных"
+
+msgid "ZoneInfo5.LocationName"
+msgstr "Верхний проход Красных"
+
+msgid "ZoneInfo6.LocationName"
+msgstr "Верхний проход Красных"
+
+msgid "ZoneInfo8.LocationName"
+msgstr "База Красных"
+
+msgid "ZoneInfo9.LocationName"
+msgstr "Верхний проход Красных"

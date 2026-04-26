@@ -1,0 +1,15 @@
+msgid ""
+msgstr ""
+"Language: ru\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain\n"
+"Content-Transfer-Encoding: 8bit; charset=UTF-8\n"
+
+msgid "LevelInfo0.Title"
+msgstr "Calandras"
+
+msgid "LevelSummary.Title"
+msgstr "Calandras"
+
+msgid "LevelSummary.Description"
+msgstr "Дворы Каландраса когда-то были прекрасны и гостеприимны. Хотя сам Храм удалось сохранить, для внешних территорий нашлось новое, куда менее приветливое применение"

@@ -1,0 +1,183 @@
+msgid ""
+msgstr ""
+"Language: it\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain\n"
+"Content-Transfer-Encoding: 8bit; charset=UTF-8\n"
+
+msgid "ComboCrate.ExecMessage"
+msgstr "Camuffamento!"
+
+msgid "ComboMiniMe.ExecMessage"
+msgstr "In miniatura!"
+
+msgid "DamTypeMutant.DeathString"
+msgstr "%o ha subito una mutazione fatale!"
+
+msgid "DamTypeMutant.FemaleSuicide"
+msgstr "%o ha subito una mutazione fatale!"
+
+msgid "DamTypeMutant.MaleSuicide"
+msgstr "%o ha subito una mutazione fatale!"
+
+msgid "HudLMS.LivesRemainingString"
+msgstr "Vite rimaste"
+
+msgid "HudLMS.PlayersRemainString"
+msgstr "Giocatori rimasti --"
+
+msgid "HudMutant.MutantRangeFontName"
+msgstr "UT2003Fonts.FontMono"
+
+msgid "HudMutant.BottomFeederText"
+msgstr "PARASSITA"
+
+msgid "LMSMessage.YouAreCamperMessage"
+msgstr "Ti sei accampato!"
+
+msgid "LMSMessage.SomeoneIsCamperMessage"
+msgstr " "
+
+msgid "LMSMessage.SomeoneIsCamperMessageTrailer"
+msgstr "si accampa!"
+
+msgid "MutCrateCombo.CamoDisplayText"
+msgstr "Combo camuffamento"
+
+msgid "MutCrateCombo.MiniDisplayText"
+msgstr "Combo miniatura"
+
+msgid "MutCrateCombo.CamoDescText"
+msgstr "Quando è attiva, questa combo adrenalina ti mimetizza con una proiezione olografica di un masso o di parte di un edificio."
+
+msgid "MutCrateCombo.MiniDescText"
+msgstr "Quando è attiva, questa combo adrenalina ti fa diventare più piccolo."
+
+msgid "MutCrateCombo.FriendlyName"
+msgstr "Combo bonus"
+
+msgid "MutCrateCombo.Description"
+msgstr "Aggiunge la combo miniatura (SSSS) e la combo camuffamento (DDDD)."
+
+msgid "MutantMessage.YouAreMutantMessage"
+msgstr "Ti sei mutato!"
+
+msgid "MutantMessage.SomeoneIsMutantMessage"
+msgstr " "
+
+msgid "MutantMessage.SomeoneIsMutantMessageTrailer"
+msgstr "Muta!"
+
+msgid "MutantMessage.FFAMessage"
+msgstr "Il primo sangue fa mutare!"
+
+msgid "MutantMessage.BottomFeederMessage"
+msgstr "Ora sei il parassita!"
+
+msgid "MutantMessage.NotBottomFeederMessage"
+msgstr "Non sei più il parassita!"
+
+msgid "MutantNameMessage.BottomFeederMesg"
+msgstr "(PARASSITA)"
+
+msgid "ScoreBoardLMS.LivesText"
+msgstr "VITE"
+
+msgid "Tab_IALastManStanding.IARulesExtraLives.Caption"
+msgstr "Uccisioni rigeneranti"
+
+msgid "Tab_IALastManStanding.IARulesExtraLives.Hint"
+msgstr "Se questa opzione è attiva, una parte della salute del giocatore viene rigenerata a ogni uccisione."
+
+msgid "Tab_IALastManStanding.IARulesLMSAllowAdrenaline.Caption"
+msgstr "Adrenalina permessa"
+
+msgid "Tab_IALastManStanding.IARulesLMSAllowAdrenaline.Hint"
+msgstr "Se questa opzione è attiva, i giocatori possono usare l'adrenalina."
+
+msgid "Tab_IALastManStanding.IARulesLMSAllowPickups.Caption"
+msgstr "Oggetti disponibili"
+
+msgid "Tab_IALastManStanding.IARulesLMSAllowPickups.Hint"
+msgstr "Se questa opzione è attiva, è possibile raccogliere oggetti normali."
+
+msgid "Tab_IALastManStanding.IARulesSuperWeaps.Caption"
+msgstr "Super armi permesse"
+
+msgid "Tab_IALastManStanding.IARulesSuperWeaps.Hint"
+msgstr "Se questa opzione è attiva, è possibile raccogliere le super armi."
+
+msgid "Tab_IAMutant.TargetScoreString"
+msgstr "Limite di punti"
+
+msgid "Tab_IAMutant.IARulesBottomFeeders.Caption"
+msgstr "Parassita"
+
+msgid "Tab_IAMutant.IARulesBottomFeeders.Hint"
+msgstr "Quando sono selezionati, i parassiti possono uccidere chiunque."
+
+msgid "xLastManStandingGame.LMSPropsDisplayText[0]"
+msgstr "Limite di accampamento"
+
+msgid "xLastManStandingGame.LMSPropsDisplayText[1]"
+msgstr "Durata avviso accampamento"
+
+msgid "xLastManStandingGame.LMSPropsDisplayText[2]"
+msgstr "Guadagna salute uccidendo"
+
+msgid "xLastManStandingGame.LMSPropsDisplayText[3]"
+msgstr "Super armi permesse"
+
+msgid "xLastManStandingGame.LMSPropsDisplayText[4]"
+msgstr "Avviso accampamento"
+
+msgid "xLastManStandingGame.LMSPropsDisplayText[5]"
+msgstr "Oggetti disponibili"
+
+msgid "xLastManStandingGame.LMSPropsDisplayText[6]"
+msgstr "Adrenalina permessa"
+
+msgid "xLastManStandingGame.LMSPropsDisplayText[7]"
+msgstr "Munizioni al massimo"
+
+msgid "xLastManStandingGame.LMSPropDescText[0]"
+msgstr "Determina per quanto tempo un giocatore può restare fermo in un punto prima che appaia l'avviso di accampamento."
+
+msgid "xLastManStandingGame.LMSPropDescText[1]"
+msgstr "Specifica quante volte appare l'avviso di accampamento."
+
+msgid "xLastManStandingGame.LMSPropDescText[2]"
+msgstr "Se questa opzione è attiva, un giocatore guadagna salute uccidendo un altro giocatore."
+
+msgid "xLastManStandingGame.LMSPropDescText[3]"
+msgstr "Se questa opzione è attiva, le super armi sono incluse nell'arsenale del giocatore."
+
+msgid "xLastManStandingGame.LMSPropDescText[4]"
+msgstr "Attiva questa opzione per lanciare un allarme se un giocatore resta troppo tempo fermo in un punto."
+
+msgid "xLastManStandingGame.LMSPropDescText[5]"
+msgstr "Se questa opzione è attiva, nella mappa possono apparire degli oggetti."
+
+msgid "xLastManStandingGame.LMSPropDescText[6]"
+msgstr "Se questa opzione è attiva, le combo adrenalina sono permesse."
+
+msgid "xLastManStandingGame.LMSPropDescText[7]"
+msgstr "Se questa opzione è attiva, i giocatori iniziano con la massima quantità di munizioni per ogni arma."
+
+msgid "xLastManStandingGame.GameName"
+msgstr "All'ultimo uomo"
+
+msgid "xLastManStandingGame.Description"
+msgstr "Ogni giocatore inizia con un numero limitato di vite. L'obiettivo è di rimanere l'ultimo giocatore in vita quando cessa il fuoco."
+
+msgid "xMutantGame.MutPropText"
+msgstr "Attiva il parassita"
+
+msgid "xMutantGame.MutDescText"
+msgstr "Se questa opzione è attiva, il giocatore col punteggio minore diventa il parassita e può uccidere gli altri giocatori."
+
+msgid "xMutantGame.GameName"
+msgstr "Mutante"
+
+msgid "xMutantGame.Description"
+msgstr "Il primo giocatore a totalizzare un frag diviene il Mutante. Tutti gli altri danno la caccia al Mutante, dato che uccidendolo sarà possibile assumerne il ruolo, acquisendone i sovrumani poteri. Il giocatore con il punteggio più basso è il Parassita. Anche lui può uccidere gli altri giocatori."

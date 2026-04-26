@@ -1,0 +1,183 @@
+msgid ""
+msgstr ""
+"Language: he\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain\n"
+"Content-Transfer-Encoding: 8bit; charset=UTF-8\n"
+
+msgid "ComboCrate.ExecMessage"
+msgstr "!תיווסוה"
+
+msgid "ComboMiniMe.ExecMessage"
+msgstr "!רעזוממ"
+
+msgid "DamTypeMutant.DeathString"
+msgstr "!תינלטק היצטומ רבע %o"
+
+msgid "DamTypeMutant.FemaleSuicide"
+msgstr "!תינלטק היצטומ הרבע %o"
+
+msgid "DamTypeMutant.MaleSuicide"
+msgstr "!תינלטק היצטומ רבע %o"
+
+msgid "HudLMS.LivesRemainingString"
+msgstr "ורתונש םייח"
+
+msgid "HudLMS.PlayersRemainString"
+msgstr " -- ורתונ םינקחש"
+
+msgid "HudMutant.MutantRangeFontName"
+msgstr "UT2003Fonts.FontMono"
+
+msgid "HudMutant.BottomFeederText"
+msgstr "Bottom Feeder"
+
+msgid "LMSMessage.YouAreCamperMessage"
+msgstr "!רפמקמ התא"
+
+msgid "LMSMessage.SomeoneIsCamperMessage"
+msgstr " "
+
+msgid "LMSMessage.SomeoneIsCamperMessageTrailer"
+msgstr "!רפמקמ"
+
+msgid "MutCrateCombo.CamoDisplayText"
+msgstr "האווסה ובמוק"
+
+msgid "MutCrateCombo.MiniDisplayText"
+msgstr "ריעז ובמוק"
+
+msgid "MutCrateCombo.CamoDescText"
+msgstr ".הנבממ קלח לש וא עלס לש תיפרגולוה הנרקהב ךתוא ףטוע הזה ןילנרדאה Combo ,הליעפ תורשפאה רשאכ"
+
+msgid "MutCrateCombo.MiniDescText"
+msgstr ".ךתוא ןיטקמ הזה ןילנרדאה Combo ,הליעפ תורשפאה רשאכ"
+
+msgid "MutCrateCombo.FriendlyName"
+msgstr "םיפסונ םיאובמוק"
+
+msgid "MutCrateCombo.Description"
+msgstr ".(RRRR) האווסהה ובמוק תאו (LLLL) ריעזה ובמוק תא ףיסומ"
+
+msgid "MutantMessage.YouAreMutantMessage"
+msgstr "!היצטומ תרבע"
+
+msgid "MutantMessage.SomeoneIsMutantMessage"
+msgstr " "
+
+msgid "MutantMessage.SomeoneIsMutantMessageTrailer"
+msgstr "!היצטומ רבע"
+
+msgid "MutantMessage.FFAMessage"
+msgstr "!היצטומ רצוי ןושאר םד"
+
+msgid "MutantMessage.BottomFeederMessage"
+msgstr "!Bottom Feeder-ה התא"
+
+msgid "MutantMessage.NotBottomFeederMessage"
+msgstr "!Bottom Feeder דוע ךניא"
+
+msgid "MutantNameMessage.BottomFeederMesg"
+msgstr "(BOTTOM FEEDER)"
+
+msgid "ScoreBoardLMS.LivesText"
+msgstr "םייח"
+
+msgid "Tab_IALastManStanding.IARulesExtraLives.Caption"
+msgstr "םייח הריזחמ הגירה"
+
+msgid "Tab_IALastManStanding.IARulesExtraLives.Hint"
+msgstr ".הגירה לכ םע םירזחושמ ןקחשה ייחמ קלח ,תנמוסמ תורשפאה רשאכ"
+
+msgid "Tab_IALastManStanding.IARulesLMSAllowAdrenaline.Caption"
+msgstr "ןילנרדא רשפא"
+
+msgid "Tab_IALastManStanding.IARulesLMSAllowAdrenaline.Hint"
+msgstr ".ןילנרדאב שמתשהל םילוכי םינקחש ,תנמוסמ תורשפאה רשאכ"
+
+msgid "Tab_IALastManStanding.IARulesLMSAllowPickups.Caption"
+msgstr "םיצפח רשפא"
+
+msgid "Tab_IALastManStanding.IARulesLMSAllowPickups.Hint"
+msgstr ".הפמב םינימז םיליגר םיצפח ,תנמוסמ תורשפאה רשאכ"
+
+msgid "Tab_IALastManStanding.IARulesSuperWeaps.Caption"
+msgstr "לע-יקשנ רשפא"
+
+msgid "Tab_IALastManStanding.IARulesSuperWeaps.Hint"
+msgstr ".לע-יקשנ ףוסאל רתומ ,תנמוסמ תורשפאה רשאכ"
+
+msgid "Tab_IAMutant.TargetScoreString"
+msgstr "דוקינ תלבגמ"
+
+msgid "Tab_IAMutant.IARulesBottomFeeders.Caption"
+msgstr "Bottom Feeder"
+
+msgid "Tab_IAMutant.IARulesBottomFeeders.Hint"
+msgstr ".דחא לכ גורהל םילוכי ןורחאה םוקמבש םי/ןקחשה ,תנמוסמ תורשפאה רשאכ"
+
+msgid "xLastManStandingGame.LMSPropsDisplayText[0]"
+msgstr "רופמיק ףס"
+
+msgid "xLastManStandingGame.LMSPropsDisplayText[1]"
+msgstr "רפמק תרהזא חוורמ"
+
+msgid "xLastManStandingGame.LMSPropsDisplayText[2]"
+msgstr "םייח תוריזחמ תוגירה"
+
+msgid "xLastManStandingGame.LMSPropsDisplayText[3]"
+msgstr "לע-יקשנ רשפא"
+
+msgid "xLastManStandingGame.LMSPropsDisplayText[4]"
+msgstr "רפמק תקעזא"
+
+msgid "xLastManStandingGame.LMSPropsDisplayText[5]"
+msgstr "םיצפח רשפא"
+
+msgid "xLastManStandingGame.LMSPropsDisplayText[6]"
+msgstr "ןילנרדא רשפא"
+
+msgid "xLastManStandingGame.LMSPropsDisplayText[7]"
+msgstr "האלמ תשומחת"
+
+msgid "xLastManStandingGame.LMSPropDescText[0]"
+msgstr ".רפמק תרהזא תלעפומש ינפל דחא םוקמב דומעל לוכי ןקחש ןמז המכ עבוק"
+
+msgid "xLastManStandingGame.LMSPropDescText[1]"
+msgstr ".רפמקה תרהזא תעמשומ תורידת וזיאב עבוק"
+
+msgid "xLastManStandingGame.LMSPropDescText[2]"
+msgstr ".רחא ןקחש גרוה אוהש רחאל םייח לבקמ ןקחש ,הליעפ וז תורשפא םא"
+
+msgid "xLastManStandingGame.LMSPropDescText[3]"
+msgstr ".ןקחשה לש יתלחתהה דויצב םיללכנ לע-יקשנ ,תנמוסמ תורשפאה םא"
+
+msgid "xLastManStandingGame.LMSPropDescText[4]"
+msgstr ".ידמ בר ןמז דחא םוקמב דמוע ןקחש םא הקעזא עמשותש ידכ וז תורשפא לעפה"
+
+msgid "xLastManStandingGame.LMSPropDescText[5]"
+msgstr ".הפמב םינימז ויהי םיצפח ,תנמוסמ תורשפאה םא"
+
+msgid "xLastManStandingGame.LMSPropDescText[6]"
+msgstr ".םיליעפ ויהי ןילנרדא לש Combos ,תנמוסמ תורשפאה םא"
+
+msgid "xLastManStandingGame.LMSPropDescText[7]"
+msgstr ".םיקשנה לכל תיברמה תשומחתה תומכ םע םיליחתמ םינקחש ,תנמוסמ תורשפאה םא"
+
+msgid "xLastManStandingGame.GameName"
+msgstr "Last Man Standing"
+
+msgid "xLastManStandingGame.Description"
+msgstr ".רזפתמ ןשעהשכ םייחב ראשנש ןורחאה ןקחשה תויהל איה הרטמה .םייח לש לבגומ רפסמ םע ליחתמ ןקחש לכ"
+
+msgid "xMutantGame.MutPropText"
+msgstr "Bottom Feeder לעפה"
+
+msgid "xMutantGame.MutDescText"
+msgstr ".םירחא םינקחש םג גורהל לוכי אוהו ,Bottom Feeder-ה אוה רתויב ךומנה דוקינה םע ןקחשה ,הליעפ תורשפאה םא"
+
+msgid "xMutantGame.GameName"
+msgstr "Mutant"
+
+msgid "xMutantGame.Description"
+msgstr ".םירחא םינקחש גורהל לוכי אוה םגו ,Bottom Feeder-ה אוה רתויב ךומנה דוקינה םע ןקחשה .םיישונא-לע תוחוכב הכוזו Mutant-ל ומצעב ךפוה ותוא גרוהש ימו ,Mutant-ה תא םידצ ראשה לכ .Mutant-ל ךפוה Frag גישמש ןושארה ןקחשה"

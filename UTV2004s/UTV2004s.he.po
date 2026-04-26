@@ -1,0 +1,12 @@
+msgid ""
+msgstr ""
+"Language: he\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain\n"
+"Content-Transfer-Encoding: 8bit; charset=UTF-8\n"
+
+msgid "utvMutator.FriendlyName"
+msgstr "UTV2004S"
+
+msgid "utvMutator.Description"
+msgstr "UTV2004 לש SeeAll בצמב ךומתל ידכ שרדנ"

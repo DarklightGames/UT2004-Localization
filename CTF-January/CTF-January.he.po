@@ -1,0 +1,102 @@
+msgid ""
+msgstr ""
+"Language: he\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain\n"
+"Content-Transfer-Encoding: 8bit; charset=UTF-8\n"
+
+msgid "LevelInfo0.Title"
+msgstr "January"
+
+msgid "LevelSummary.Title"
+msgstr "January"
+
+msgid "LevelSummary.Description"
+msgstr "!January דוקה םש — 32356 ןקתמל םיאבה םיכורב .וחתפנ םירעשה ,ןכמ רחאל םייתנש טעמכ .32356 ןקתמ לש ןוקיתהו שדחמ ןוגראה תא Liandri דיגאת הרשיא ,המ תדימב לשכש ץופיש ןויסינ רחאל"
+
+msgid "ZoneInfo0.LocationName"
+msgstr "לוחכה הסינכה םלוא"
+
+msgid "ZoneInfo10.LocationName"
+msgstr "הלוחכה רוניצה תאיצי"
+
+msgid "ZoneInfo11.LocationName"
+msgstr "לוחכה לגדל השיגה"
+
+msgid "ZoneInfo12.LocationName"
+msgstr "םודאה הסינכה םלוא"
+
+msgid "ZoneInfo14.LocationName"
+msgstr "תומודאה הסינכה תוגרדמ"
+
+msgid "ZoneInfo15.LocationName"
+msgstr "המודאה האובמה"
+
+msgid "ZoneInfo16.LocationName"
+msgstr "לוחכה לגדה סיסב"
+
+msgid "ZoneInfo17.LocationName"
+msgstr "לוחכה ןוילעה לגדה סיסב"
+
+msgid "ZoneInfo18.LocationName"
+msgstr "םודאה חטשמה"
+
+msgid "ZoneInfo19.LocationName"
+msgstr ")לאמש( תומודאה תותלדה"
+
+msgid "ZoneInfo2.LocationName"
+msgstr "לוחכה חטשמה"
+
+msgid "ZoneInfo20.LocationName"
+msgstr "םודאה השיגה םלוא"
+
+msgid "ZoneInfo21.LocationName"
+msgstr "המודאה רוניצה תאיצי"
+
+msgid "ZoneInfo22.LocationName"
+msgstr "םודאה לגדל השיגה"
+
+msgid "ZoneInfo23.LocationName"
+msgstr "םודאה רקנובה"
+
+msgid "ZoneInfo24.LocationName"
+msgstr "םודאה לגדה סיסב"
+
+msgid "ZoneInfo25.LocationName"
+msgstr "םודאה ןוילעה לגדה סיסב"
+
+msgid "ZoneInfo26.LocationName"
+msgstr "םודאה תמוצה"
+
+msgid "ZoneInfo27.LocationName"
+msgstr "לוחכה הסינכה םלוא"
+
+msgid "ZoneInfo29.LocationName"
+msgstr "םודאה ןוילעה לגדה סיסב"
+
+msgid "ZoneInfo3.LocationName"
+msgstr "תולוחכה הסינכה תוגרדמ"
+
+msgid "ZoneInfo30.LocationName"
+msgstr "םודאה הסינכה םלוא"
+
+msgid "ZoneInfo31.LocationName"
+msgstr "עצמאה"
+
+msgid "ZoneInfo4.LocationName"
+msgstr "הלוחכה האובמה"
+
+msgid "ZoneInfo46.LocationName"
+msgstr "לוחכה רקנובה"
+
+msgid "ZoneInfo6.LocationName"
+msgstr "לוחכה תמוצה"
+
+msgid "ZoneInfo7.LocationName"
+msgstr ")לאמש( תולוחכה תותלדה"
+
+msgid "ZoneInfo8.LocationName"
+msgstr "לוחכה השיגה םלוא"
+
+msgid "ZoneInfo9.LocationName"
+msgstr "לוחכה ןוילעה לגדה סיסב"

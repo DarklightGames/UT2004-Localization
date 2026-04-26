@@ -1,0 +1,30 @@
+msgid ""
+msgstr ""
+"Language: he\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain\n"
+"Content-Transfer-Encoding: 8bit; charset=UTF-8\n"
+
+msgid "LevelInfo0.Title"
+msgstr "Rrajigar"
+
+msgid "LevelSummary.Title"
+msgstr "Rrajigar"
+
+msgid "LevelSummary.Description"
+msgstr ".Rrajigar תורכמב םחליה"
+
+msgid "Volume0.LocationName"
+msgstr "תונוכמה רוזא"
+
+msgid "Volume1.LocationName"
+msgstr "לפמה"
+
+msgid "Volume2.LocationName"
+msgstr "Shield-ה רוזא"
+
+msgid "Volume3.LocationName"
+msgstr "Shock-ה רוזא"
+
+msgid "WaterVolume0.LocationName"
+msgstr "רהנה"

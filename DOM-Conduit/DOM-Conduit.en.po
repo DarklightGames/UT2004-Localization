@@ -1,0 +1,33 @@
+msgid ""
+msgstr ""
+"Language: en\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain\n"
+"Content-Transfer-Encoding: 8bit; charset=UTF-8\n"
+
+msgid "LevelInfo0.Title"
+msgstr "Conduit"
+
+msgid "LevelSummary.Title"
+msgstr "Conduit"
+
+msgid "LevelSummary.Description"
+msgstr "The ebb and flow of static charge in the Conduit, harnessed to sate the requirements of an energy hungry society. The ebb and flow of a team battle in the Conduit, broadcast to sate the requirements of a depraved, bloodthirsty society."
+
+msgid "ZoneInfo0.LocationName"
+msgstr "Central base"
+
+msgid "ZoneInfo1.LocationName"
+msgstr "Blue  locker room"
+
+msgid "ZoneInfo3.LocationName"
+msgstr "Red  locker room"
+
+msgid "ZoneInfo4.LocationName"
+msgstr "DOM B"
+
+msgid "ZoneInfo5.LocationName"
+msgstr "Central conduit"
+
+msgid "ZoneInfo6.LocationName"
+msgstr "DOM A"

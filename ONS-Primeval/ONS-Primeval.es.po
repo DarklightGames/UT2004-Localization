@@ -1,0 +1,33 @@
+msgid ""
+msgstr ""
+"Language: es\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain\n"
+"Content-Transfer-Encoding: 8bit; charset=UTF-8\n"
+
+msgid "LevelInfo0.Title"
+msgstr "Primevo"
+
+msgid "LevelSummary.Title"
+msgstr "Primevo"
+
+msgid "LevelSummary.Description"
+msgstr "Anidada en la oscuridad de los Bosques Primevos, este estadio de Acometida es el favorito de los leñadores y amantes de los árboles por igual."
+
+msgid "Volume0.LocationName"
+msgstr "Base Roja"
+
+msgid "Volume2.LocationName"
+msgstr "Base Lateral Roja (1)"
+
+msgid "Volume3.LocationName"
+msgstr "Nodo Central (3)"
+
+msgid "Volume4.LocationName"
+msgstr "Base Lateral Azul (2)"
+
+msgid "Volume5.LocationName"
+msgstr "Base Azul"
+
+msgid "ZoneInfo0.LocationName"
+msgstr "Vagando por el Bosque"

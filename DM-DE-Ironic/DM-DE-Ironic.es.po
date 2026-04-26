@@ -1,0 +1,75 @@
+msgid ""
+msgstr ""
+"Language: es\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain\n"
+"Content-Transfer-Encoding: 8bit; charset=UTF-8\n"
+
+msgid "LevelInfo0.Title"
+msgstr "Irónico"
+
+msgid "LevelSummary.Title"
+msgstr "Irónico"
+
+msgid "LevelSummary.Description"
+msgstr "En la soledad de las plataformas costeras abandonadas de Nueva Argentina, el tranquilo zumbido de los pájaros y la fauna animal da paso al rugido de los disparos de los cohetes y rifles de choque. Parece que hoy se ha dejado de lado la I+D, así que coge algo de munición y sal ahí fuera. Es hora de un buen combate a muerte a la antigua usanza."
+
+msgid "ZoneInfo0.LocationName"
+msgstr "Rifle de Choque"
+
+msgid "ZoneInfo1.LocationName"
+msgstr "Cañón Antiaéreo"
+
+msgid "ZoneInfo10.LocationName"
+msgstr "Corredor Superior"
+
+msgid "ZoneInfo11.LocationName"
+msgstr "Corredor Superior"
+
+msgid "ZoneInfo12.LocationName"
+msgstr "Bio Rifle"
+
+msgid "ZoneInfo13.LocationName"
+msgstr "Bio Rifle"
+
+msgid "ZoneInfo14.LocationName"
+msgstr "Arma Enlazadora"
+
+msgid "ZoneInfo15.LocationName"
+msgstr "Arma Enlazadora"
+
+msgid "ZoneInfo16.LocationName"
+msgstr "Lanzacohetes"
+
+msgid "ZoneInfo17.LocationName"
+msgstr "Rifle de Choque"
+
+msgid "ZoneInfo18.LocationName"
+msgstr "Lanzacohetes"
+
+msgid "ZoneInfo19.LocationName"
+msgstr "Exterior"
+
+msgid "ZoneInfo2.LocationName"
+msgstr "Lanzacohetes"
+
+msgid "ZoneInfo3.LocationName"
+msgstr "Ascensor"
+
+msgid "ZoneInfo4.LocationName"
+msgstr "Ascensor"
+
+msgid "ZoneInfo5.LocationName"
+msgstr "Sala de Superescudo"
+
+msgid "ZoneInfo6.LocationName"
+msgstr "Sala de Superescudo"
+
+msgid "ZoneInfo7.LocationName"
+msgstr "Corredor Superior"
+
+msgid "ZoneInfo8.LocationName"
+msgstr "Corredor Superior"
+
+msgid "ZoneInfo9.LocationName"
+msgstr "Ascensor"

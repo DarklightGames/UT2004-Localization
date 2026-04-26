@@ -1,0 +1,39 @@
+msgid ""
+msgstr ""
+"Language: he\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain\n"
+"Content-Transfer-Encoding: 8bit; charset=UTF-8\n"
+
+msgid "LevelInfo0.Title"
+msgstr "Crash"
+
+msgid "LevelSummary.Title"
+msgstr "Crash"
+
+msgid "LevelSummary.Description"
+msgstr "...ךכ לע בישהל תוסנמ םיקיתעה תוריקה ןמ תולועה יפוסניא רעצ לש תוחרצהש המדנ ךא ,ותוריח תא אצמ םעפ יא םא תרפסמ הניא הדגאה .ולש רבעה תוברקב רהרהלו ולש רינרוטה תא םייקל ידכ הזה םחתמה תא באכ אלמ ובלש םדא הנב ,הקוחר היסקלגב ,בר ןמז ינפל"
+
+msgid "ZoneInfo0.LocationName"
+msgstr "הענה המרופטלפה ןורדסמ"
+
+msgid "ZoneInfo1.LocationName"
+msgstr "Bio-Rifle-ה רדח"
+
+msgid "ZoneInfo2.LocationName"
+msgstr "Shock Rifle-ה ןורדסמ"
+
+msgid "ZoneInfo3.LocationName"
+msgstr "ןטקה ןוירשה רדח"
+
+msgid "ZoneInfo4.LocationName"
+msgstr "Minigun-ה רדח"
+
+msgid "ZoneInfo5.LocationName"
+msgstr "Double Damage-ה רדח"
+
+msgid "ZoneInfo6.LocationName"
+msgstr "ןותחתה ןורדסמה"
+
+msgid "ZoneInfo7.LocationName"
+msgstr "Flak-ה רדח"

@@ -1,0 +1,51 @@
+msgid ""
+msgstr ""
+"Language: he\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain\n"
+"Content-Transfer-Encoding: 8bit; charset=UTF-8\n"
+
+msgid "LevelInfo0.Title"
+msgstr "Mixer"
+
+msgid "LevelSummary.Title"
+msgstr "Mixer"
+
+msgid "LevelSummary.Description"
+msgstr ".ןאכ חירתש םידיחיה םירבדה םניא תוומו הפירש קבא ןשע"
+
+msgid "ZoneInfo0.LocationName"
+msgstr "רוניצה"
+
+msgid "ZoneInfo1.LocationName"
+msgstr "Shield-ה תכשל"
+
+msgid "ZoneInfo10.LocationName"
+msgstr "Minigun-ה רוזא"
+
+msgid "ZoneInfo11.LocationName"
+msgstr "Rocket Launcher-ה רוזא"
+
+msgid "ZoneInfo12.LocationName"
+msgstr "Double Damage-ה רוזא"
+
+msgid "ZoneInfo13.LocationName"
+msgstr "תילעמה"
+
+msgid "ZoneInfo14.LocationName"
+msgstr "תילעמה"
+
+msgid "ZoneInfo3.LocationName"
+msgstr "תורוניצה"
+
+msgid "ZoneInfo5.LocationName"
+msgstr "Lightning Gun-ה רוזא"
+
+msgid "ZoneInfo6.LocationName"
+msgstr "Link Gun-ה רוזא"
+
+msgid "ZoneInfo7.LocationName"
+msgstr "ףתרמה"
+
+msgid "ZoneInfo9.LocationName"
+msgstr "Shock Rifle-ה רוזא"

@@ -1,0 +1,78 @@
+msgid ""
+msgstr ""
+"Language: ru\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain\n"
+"Content-Transfer-Encoding: 8bit; charset=UTF-8\n"
+
+msgid "LevelInfo0.Title"
+msgstr "Citadel"
+
+msgid "LevelSummary.Title"
+msgstr "Citadel"
+
+msgid "Volume0.LocationName"
+msgstr "Центральный мост"
+
+msgid "Volume1.LocationName"
+msgstr "Над мостом Красных"
+
+msgid "Volume10.LocationName"
+msgstr "Пандус Красных"
+
+msgid "Volume11.LocationName"
+msgstr "Вход на базу Красных"
+
+msgid "Volume12.LocationName"
+msgstr "Вход на базу Синих"
+
+msgid "Volume2.LocationName"
+msgstr "Под мостом Красных"
+
+msgid "Volume3.LocationName"
+msgstr "Под мостом Синих"
+
+msgid "Volume4.LocationName"
+msgstr "Над мостом Синих"
+
+msgid "Volume5.LocationName"
+msgstr "Плато Синих"
+
+msgid "Volume6.LocationName"
+msgstr "Плато Красных"
+
+msgid "Volume7.LocationName"
+msgstr "Пандус Синих"
+
+msgid "Volume8.LocationName"
+msgstr "База Синего флага"
+
+msgid "Volume9.LocationName"
+msgstr "База Красного флага"
+
+msgid "ZoneInfo0.LocationName"
+msgstr "Пандус Синих"
+
+msgid "ZoneInfo1.LocationName"
+msgstr "Снаружи"
+
+msgid "ZoneInfo3.LocationName"
+msgstr "Пандус Красных"
+
+msgid "ZoneInfo4.LocationName"
+msgstr "База Красного флага"
+
+msgid "ZoneInfo5.LocationName"
+msgstr "Вход на базу Красных"
+
+msgid "ZoneInfo6.LocationName"
+msgstr "Вход на базу Красных"
+
+msgid "ZoneInfo7.LocationName"
+msgstr "Вход на базу Синих"
+
+msgid "ZoneInfo8.LocationName"
+msgstr "Вход на базу Синих"
+
+msgid "ZoneInfo9.LocationName"
+msgstr "База Синего флага"

@@ -1,0 +1,99 @@
+msgid ""
+msgstr ""
+"Language: he\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain\n"
+"Content-Transfer-Encoding: 8bit; charset=UTF-8\n"
+
+msgid "LevelInfo0.Title"
+msgstr "Absolute Zero"
+
+msgid "LevelSummary.Title"
+msgstr "Absolute Zero"
+
+msgid "LevelSummary.Description"
+msgstr "...הברהב רק והשמ ךרובע הכחמ ךיביואל — ידמ חונ שיגרת לא לבא ,ספאל תחתמש תורוטרפמטה תא טעמ זזקת ילוא ךתווצמ לבקתש המחה םינפה תלבק .רינרוטה רובע סיסבה תא תוריהמב השכר Liandri-ו ,ןוזפיחב ונופ םינעדמהו םירקוחה .ויתודוסימ סיסבה תא תוזעה המדאה תודיערו תילבולגה תוממחתהה ורקעש טעמכ םינשה םע .םינוחרקה תעונת רקחל יעדמ בצומכ רוקמב הנבנ Absolute Zero"
+
+msgid "Volume0.LocationName"
+msgstr "םודאה ןותחתה ללוחמה רדח"
+
+msgid "Volume1.LocationName"
+msgstr "לוחכה ןותחתה ללוחמה רדח"
+
+msgid "Volume10.LocationName"
+msgstr "לוחכה ןותחתה םלואה"
+
+msgid "Volume11.LocationName"
+msgstr "םודאה ןותחתה םלואה"
+
+msgid "Volume12.LocationName"
+msgstr "םודאה לגדה רדח"
+
+msgid "Volume13.LocationName"
+msgstr "לוחכה לגדה רדח"
+
+msgid "Volume14.LocationName"
+msgstr "A דצ ,לוחכה ןוילעה םלואה"
+
+msgid "Volume15.LocationName"
+msgstr "B דצ ,לוחכה ןוילעה םלואה"
+
+msgid "Volume16.LocationName"
+msgstr "תולוחכה לגדה תוגרדמ"
+
+msgid "Volume17.LocationName"
+msgstr "A דצ ,םודאה ןוילעה םלואה"
+
+msgid "Volume18.LocationName"
+msgstr "B דצ ,םודאה ןוילעה םלואה"
+
+msgid "Volume19.LocationName"
+msgstr "תומודאה לגדה תוגרדמ"
+
+msgid "Volume2.LocationName"
+msgstr "לוחכה ןוילעה ללוחמה רדח"
+
+msgid "Volume20.LocationName"
+msgstr "םודאה ןוילעה םלואה"
+
+msgid "Volume21.LocationName"
+msgstr "לוחכה ןוילעה םלואה"
+
+msgid "Volume23.LocationName"
+msgstr "Ion Painter-ה רשג"
+
+msgid "Volume24.LocationName"
+msgstr "Redeemer-ה רשג"
+
+msgid "Volume25.LocationName"
+msgstr "Redeemer-ה דצ :לוחכה םיפלצה לדגמ"
+
+msgid "Volume26.LocationName"
+msgstr "Ion Painter-ה דצ :לוחכה םיפלצה לדגמ"
+
+msgid "Volume27.LocationName"
+msgstr "Redeemer-ה דצ :םודאה םיפלצה לדגמ"
+
+msgid "Volume28.LocationName"
+msgstr "Ion Painter-ה דצ :םודאה םיפלצה לדגמ"
+
+msgid "Volume29.LocationName"
+msgstr "לוחכה ץוחה"
+
+msgid "Volume3.LocationName"
+msgstr "םודאה ןוילעה ללוחמה רדח"
+
+msgid "Volume30.LocationName"
+msgstr "םודאה ץוחה"
+
+msgid "Volume6.LocationName"
+msgstr "B דצ ,םודאה ןותחתה םלואה"
+
+msgid "Volume7.LocationName"
+msgstr "A דצ ,םודאה ןותחתה םלואה"
+
+msgid "Volume8.LocationName"
+msgstr "B דצ ,לוחכה ןותחתה םלואה"
+
+msgid "Volume9.LocationName"
+msgstr "A דצ ,לוחכה ןותחתה םלואה"

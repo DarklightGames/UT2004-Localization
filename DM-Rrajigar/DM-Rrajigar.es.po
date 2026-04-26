@@ -1,0 +1,30 @@
+msgid ""
+msgstr ""
+"Language: es\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain\n"
+"Content-Transfer-Encoding: 8bit; charset=UTF-8\n"
+
+msgid "LevelInfo0.Title"
+msgstr "Rrajigar"
+
+msgid "LevelSummary.Title"
+msgstr "Rrajigar"
+
+msgid "LevelSummary.Description"
+msgstr "Combate en las Minas de Rrajigar."
+
+msgid "Volume0.LocationName"
+msgstr "Zona de Maquinaria"
+
+msgid "Volume1.LocationName"
+msgstr "Catarata"
+
+msgid "Volume2.LocationName"
+msgstr "Zona de Escudo"
+
+msgid "Volume3.LocationName"
+msgstr "Zona de Choque"
+
+msgid "WaterVolume0.LocationName"
+msgstr "Río"

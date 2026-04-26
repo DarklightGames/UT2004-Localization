@@ -1,0 +1,48 @@
+msgid ""
+msgstr ""
+"Language: ru\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain\n"
+"Content-Transfer-Encoding: 8bit; charset=UTF-8\n"
+
+msgid "LevelInfo0.Title"
+msgstr "Поля сражений Пистола"
+
+msgid "LevelSummary.Title"
+msgstr "Поля сражений Пистола"
+
+msgid "LevelSummary.Description"
+msgstr "Этот двойной комплекс из бетона и металла сочетает в себе природную красоту и грубые черты промышленного зодчества, образуя яростную арену для сражений.  Где же моя Пистола?"
+
+msgid "ZoneInfo0.LocationName"
+msgstr "Снаружи"
+
+msgid "ZoneInfo1.LocationName"
+msgstr "Зал с Синим флагом"
+
+msgid "ZoneInfo11.LocationName"
+msgstr "Зал с Красным флагом"
+
+msgid "ZoneInfo12.LocationName"
+msgstr "Помещения Красных A"
+
+msgid "ZoneInfo13.LocationName"
+msgstr "Помещения Красных B"
+
+msgid "ZoneInfo14.LocationName"
+msgstr "Вестибюль Красных (Осколочная пушка)"
+
+msgid "ZoneInfo15.LocationName"
+msgstr "Вестибюль Красных A"
+
+msgid "ZoneInfo2.LocationName"
+msgstr "Помещения Синих A"
+
+msgid "ZoneInfo3.LocationName"
+msgstr "Помещения Синих B"
+
+msgid "ZoneInfo4.LocationName"
+msgstr "Вестибюль Синих (Осколочная пушка)"
+
+msgid "ZoneInfo5.LocationName"
+msgstr "Вестибюль Синих A"

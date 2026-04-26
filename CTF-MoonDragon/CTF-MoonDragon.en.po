@@ -1,0 +1,60 @@
+msgid ""
+msgstr ""
+"Language: en\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain\n"
+"Content-Transfer-Encoding: 8bit; charset=UTF-8\n"
+
+msgid "LevelInfo0.Title"
+msgstr "Moon Dragon"
+
+msgid "LevelSummary.Title"
+msgstr "Moon Dragon"
+
+msgid "LevelSummary.Description"
+msgstr "In the depths of ancient Korea, hidden high up in the Mountain of the Moon Dragon, battles rage between brave warriors."
+
+msgid "Volume10.LocationName"
+msgstr "Red Flag Room"
+
+msgid "Volume11.LocationName"
+msgstr "Red Base Entrances"
+
+msgid "Volume12.LocationName"
+msgstr "Central Cave"
+
+msgid "Volume14.LocationName"
+msgstr "Blue Shield Side"
+
+msgid "Volume17.LocationName"
+msgstr "Blue Base Entrances"
+
+msgid "Volume18.LocationName"
+msgstr "Blue Center"
+
+msgid "Volume19.LocationName"
+msgstr "Blue Fortress Area"
+
+msgid "Volume20.LocationName"
+msgstr "Red Fortress Area"
+
+msgid "Volume21.LocationName"
+msgstr "Central Cave"
+
+msgid "Volume3.LocationName"
+msgstr "Red Center"
+
+msgid "Volume6.LocationName"
+msgstr "Red Shield Side"
+
+msgid "Volume7.LocationName"
+msgstr "Red Side Route"
+
+msgid "Volume8.LocationName"
+msgstr "Blue Side Route"
+
+msgid "Volume9.LocationName"
+msgstr "Blue Flag Room"
+
+msgid "xBlueFlagBase1.ObjectiveName"
+msgstr "BlueFlag"

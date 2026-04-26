@@ -1,0 +1,84 @@
+msgid ""
+msgstr ""
+"Language: ru\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain\n"
+"Content-Transfer-Encoding: 8bit; charset=UTF-8\n"
+
+msgid "LevelInfo0.Title"
+msgstr "Bridge of Fate"
+
+msgid "LevelSummary.Title"
+msgstr "Bridge of Fate"
+
+msgid "LevelSummary.Description"
+msgstr "Две стороны, разделённые огромной пещерой, соединены тремя мостами. Эти переходы связывают команды, а также являются гранью между надеждой и отчаянием."
+
+msgid "ZoneInfo0.LocationName"
+msgstr "Пещера"
+
+msgid "ZoneInfo1.LocationName"
+msgstr "Проход (со Щитом) СИНИХ"
+
+msgid "ZoneInfo10.LocationName"
+msgstr "Главный вход СИНИХ"
+
+msgid "ZoneInfo11.LocationName"
+msgstr "Ворота СИНИХ"
+
+msgid "ZoneInfo12.LocationName"
+msgstr "Ворота СИНИХ"
+
+msgid "ZoneInfo13.LocationName"
+msgstr "Проход (с Биовинтовкой) СИНИХ"
+
+msgid "ZoneInfo14.LocationName"
+msgstr "Ворота КРАСНЫХ"
+
+msgid "ZoneInfo15.LocationName"
+msgstr "Проход (с Биовинтовкой) КРАСНЫХ"
+
+msgid "ZoneInfo16.LocationName"
+msgstr "Проход (со Щитом) КРАСНЫХ"
+
+msgid "ZoneInfo17.LocationName"
+msgstr "Проход (со Щитом) КРАСНЫХ"
+
+msgid "ZoneInfo18.LocationName"
+msgstr "Проход (с Биовинтовкой) Красных"
+
+msgid "ZoneInfo19.LocationName"
+msgstr "Главный вход КРАСНЫХ"
+
+msgid "ZoneInfo20.LocationName"
+msgstr "Проход (с Биовинтовкой) КРАСНЫХ"
+
+msgid "ZoneInfo21.LocationName"
+msgstr "Ворота КРАСНЫХ"
+
+msgid "ZoneInfo22.LocationName"
+msgstr "Ворота КРАСНЫХ"
+
+msgid "ZoneInfo23.LocationName"
+msgstr "Проход (со Щитом) КРАСНЫХ"
+
+msgid "ZoneInfo3.LocationName"
+msgstr "Ворота СИНИХ"
+
+msgid "ZoneInfo4.LocationName"
+msgstr "Зал с колоннами СИНИХ"
+
+msgid "ZoneInfo5.LocationName"
+msgstr "Проход (с Биовинтовкой) СИНИХ"
+
+msgid "ZoneInfo6.LocationName"
+msgstr "Проход (со Щитом) СИНИХ"
+
+msgid "ZoneInfo7.LocationName"
+msgstr "Зал с колоннами КРАСНЫХ"
+
+msgid "ZoneInfo8.LocationName"
+msgstr "Проход (со Щитом) СИНИХ"
+
+msgid "ZoneInfo9.LocationName"
+msgstr "Проход (с Биовинтовкой) СИНИХ"

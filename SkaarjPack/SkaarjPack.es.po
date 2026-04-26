@@ -1,0 +1,258 @@
+msgid ""
+msgstr ""
+"Language: es\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain\n"
+"Content-Transfer-Encoding: 8bit; charset=UTF-8\n"
+
+msgid "DamTypeBelch.DeathString"
+msgstr "Una Bolsa Gaseosa ha convertido a %o en carne asada."
+
+msgid "DamTypeBelch.FemaleSuicide"
+msgstr "Una Bolsa Gaseosa autoimplosionó."
+
+msgid "DamTypeBelch.MaleSuicide"
+msgstr "Una Bolsa Gaseosa autoimplosionó."
+
+msgid "DamTypeBruteRocket.DeathString"
+msgstr "El Cohete de un Bruto ha hecho volar en pedazos a %o."
+
+msgid "DamTypeBruteRocket.FemaleSuicide"
+msgstr "Un Bruto ha disparado su cohete prematuramente."
+
+msgid "DamTypeBruteRocket.MaleSuicide"
+msgstr "Un Bruto ha disparado su cohete prematuramente."
+
+msgid "DamTypeKrallBolt.DeathString"
+msgstr "Un Krall ha desintegrado a %o."
+
+msgid "DamTypeSkaarjProj.DeathString"
+msgstr "Un Skaarj se ha hecho la cena con los restos humeantes de %o."
+
+msgid "DamTypeWarlordRocket.DeathString"
+msgstr "Un Jefe Guerrero ha volado en pedazos a %o."
+
+msgid "DamTypeWarlordRocket.FemaleSuicide"
+msgstr "Un Jefe Guerrero disparó su cohete prematuramente."
+
+msgid "DamTypeWarlordRocket.MaleSuicide"
+msgstr "Un Jefe Guerrero disparó su cohete prematuramente."
+
+msgid "HUDInvasion.YouveLostTheMatch"
+msgstr "La Invasión Continúa"
+
+msgid "Invasion.InvasionPropText[0]"
+msgstr "Oleada Inicial"
+
+msgid "Invasion.InvasionPropText[1]"
+msgstr "Oleada Final"
+
+msgid "Invasion.InvasionPropText[2]"
+msgstr "Configuración Oleada"
+
+msgid "Invasion.InvasionPropText[3]"
+msgstr "Invasores"
+
+msgid "Invasion.InvasionPropText[4]"
+msgstr "Número de Oleada"
+
+msgid "Invasion.InvasionPropText[5]"
+msgstr "Máx. Invasores"
+
+msgid "Invasion.InvasionPropText[6]"
+msgstr "Duración"
+
+msgid "Invasion.InvasionPropText[7]"
+msgstr "Dificultad"
+
+msgid "Invasion.InvasionDescText[0]"
+msgstr "Especifica la primera oleada de monstruos de un mapa."
+
+msgid "Invasion.InvasionDescText[1]"
+msgstr "Especifica la última oleada de monstruos que hay que derrotar para completar un mapa."
+
+msgid "Invasion.InvasionDescText[2]"
+msgstr "Configurar las propiedades de cada oleada."
+
+msgid "Invasion.InvasionDescText[3]"
+msgstr "Selecciona la oleada que quieres configurar."
+
+msgid "Invasion.InvasionDescText[4]"
+msgstr "Coloca una marca junto a cada monstruo que deba formar parte de esta oleada."
+
+msgid "Invasion.InvasionDescText[5]"
+msgstr "El número máximo de monstruos que puede haber en el mapa al mismo tiempo."
+
+msgid "Invasion.InvasionDescText[6]"
+msgstr "Duración (en segundos) de cada oleada."
+
+msgid "Invasion.InvasionDescText[7]"
+msgstr "Ajusta la inteligencia relativa de los invasores."
+
+msgid "Invasion.SPBotDesc"
+msgstr "Especifica el número de bots (máx. 2 por invasión) que deban unirse."
+
+msgid "Invasion.GameName"
+msgstr "Invasión"
+
+msgid "Invasion.Description"
+msgstr "Tendrás que aguantar todo lo posible, junto a los demás jugadores, las oleadas de monstruos que atacan."
+
+msgid "Invasion.GIPropsDisplayText[0]"
+msgstr "Habilidad de Monstruos"
+
+msgid "Invasion.GIPropDescText[0]"
+msgstr "Establece la habilidad de los monstruos invasores."
+
+msgid "InvasionDeathMessage.SomeoneString"
+msgstr "un monstruo"
+
+msgid "InvasionMessage.OutMessage"
+msgstr "está FUERA"
+
+msgid "InvasionWaveConfig.WCFGClose.Caption"
+msgstr "Cerrar"
+
+msgid "InvasionWaveConfig.WCFGCreat01.Caption"
+msgstr "Crisálida"
+
+msgid "InvasionWaveConfig.WCFGCreat01.Hint"
+msgstr "La Crisálida."
+
+msgid "InvasionWaveConfig.WCFGCreat02.Caption"
+msgstr "Mosca Filosa"
+
+msgid "InvasionWaveConfig.WCFGCreat02.Hint"
+msgstr "La Mosca Filosa."
+
+msgid "InvasionWaveConfig.WCFGCreat03.Caption"
+msgstr "Manta"
+
+msgid "InvasionWaveConfig.WCFGCreat03.Hint"
+msgstr "La Manta."
+
+msgid "InvasionWaveConfig.WCFGCreat04.Caption"
+msgstr "Krall"
+
+msgid "InvasionWaveConfig.WCFGCreat04.Hint"
+msgstr "El Krall."
+
+msgid "InvasionWaveConfig.WCFGCreat05.Caption"
+msgstr "Krall de Élite"
+
+msgid "InvasionWaveConfig.WCFGCreat05.Hint"
+msgstr "El Krall de Élite."
+
+msgid "InvasionWaveConfig.WCFGCreat06.Caption"
+msgstr "Bolsa Gaseosa"
+
+msgid "InvasionWaveConfig.WCFGCreat06.Hint"
+msgstr "La Bolsa Gaseosa."
+
+msgid "InvasionWaveConfig.WCFGCreat07.Caption"
+msgstr "Bruto"
+
+msgid "InvasionWaveConfig.WCFGCreat07.Hint"
+msgstr "El Bruto."
+
+msgid "InvasionWaveConfig.WCFGCreat08.Caption"
+msgstr "Skaarj"
+
+msgid "InvasionWaveConfig.WCFGCreat08.Hint"
+msgstr "El Skaarj."
+
+msgid "InvasionWaveConfig.WCFGCreat09.Caption"
+msgstr "Gigante"
+
+msgid "InvasionWaveConfig.WCFGCreat09.Hint"
+msgstr "El Gigante."
+
+msgid "InvasionWaveConfig.WCFGCreat10.Caption"
+msgstr "Skaarj Gélido"
+
+msgid "InvasionWaveConfig.WCFGCreat10.Hint"
+msgstr "El Skaarj Gélido."
+
+msgid "InvasionWaveConfig.WCFGCreat11.Caption"
+msgstr "Skaarj Ígneo"
+
+msgid "InvasionWaveConfig.WCFGCreat11.Hint"
+msgstr "El Skaarj Ígneo."
+
+msgid "InvasionWaveConfig.WCFGCreat12.Caption"
+msgstr "Jefe Guerrero"
+
+msgid "InvasionWaveConfig.WCFGCreat12.Hint"
+msgstr "El Jefe Guerrero."
+
+msgid "InvasionWaveConfig.WCFGCreat13.Caption"
+msgstr "Crisálida"
+
+msgid "InvasionWaveConfig.WCFGCreat13.Hint"
+msgstr "La Crisálida."
+
+msgid "InvasionWaveConfig.WCFGCreat14.Caption"
+msgstr "Crisálida"
+
+msgid "InvasionWaveConfig.WCFGCreat14.Hint"
+msgstr "La Crisálida."
+
+msgid "InvasionWaveConfig.WCFGCreat15.Caption"
+msgstr "Mosca Filosa"
+
+msgid "InvasionWaveConfig.WCFGCreat15.Hint"
+msgstr "La Mosca Filosa."
+
+msgid "InvasionWaveConfig.WCFGCreat16.Caption"
+msgstr "Mosca Filosa"
+
+msgid "InvasionWaveConfig.WCFGCreat16.Hint"
+msgstr "La Mosca Filosa."
+
+msgid "InvasionWaveConfig.WCFGDifficulty.Hint"
+msgstr "Especifica cuán duros deberían ser los monstruos en esta oleada."
+
+msgid "InvasionWaveConfig.WCFGDuration.Caption"
+msgstr "Duración"
+
+msgid "InvasionWaveConfig.WCFGDuration.Hint"
+msgstr "Cuánto tiempo debe durar cada oleada."
+
+msgid "InvasionWaveConfig.WCFGLabel1.Caption"
+msgstr "Configura cada oleada..."
+
+msgid "InvasionWaveConfig.WCFGLabel2.Caption"
+msgstr "Dificultad"
+
+msgid "InvasionWaveConfig.WCFGReset.Caption"
+msgstr "Restablecer"
+
+msgid "InvasionWaveConfig.WCFGWaveNo.Caption"
+msgstr "Oleada No."
+
+msgid "InvasionWaveConfig.WCFGWaveNo.Hint"
+msgstr "Selecciona qué oleada debe ajustarse."
+
+msgid "MeleeDamage.DeathString"
+msgstr "%o ahora tiene las tripas afuera."
+
+msgid "MeleeDamage.FemaleSuicide"
+msgstr "%o ha sido rebanada."
+
+msgid "MeleeDamage.MaleSuicide"
+msgstr "%o ha sido rebanado."
+
+msgid "ScoreboardInvasion.TeamScoreString"
+msgstr "Puntaje de Equipo"
+
+msgid "ScoreboardInvasion.WaveString"
+msgstr "Oleada"
+
+msgid "TAB_IAInvasion.IAInvasionInitialWave.Caption"
+msgstr "Oleada Inicial"
+
+msgid "TAB_IAInvasion.IAInvasionInitialWave.Hint"
+msgstr "Elige la oleada inicial."
+
+msgid "TAB_IAInvasion.IAInvasionWaveConfig.Caption"
+msgstr "Configurar Oleadas"

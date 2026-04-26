@@ -1,0 +1,78 @@
+msgid ""
+msgstr ""
+"Language: ru\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain\n"
+"Content-Transfer-Encoding: 8bit; charset=UTF-8\n"
+
+msgid "LevelInfo0.Title"
+msgstr "Tricky"
+
+msgid "LevelSummary.Title"
+msgstr "Tricky"
+
+msgid "LevelSummary.Description"
+msgstr "В ЭТУ СУББОТУ! ВСЕГО ОДИН ДЕНЬ НА А-А-АРЕНЕ 'MONSTER VALLEY'! СТАНЬТЕ СВИДЕТЕЛЕМ НЕВЕРОЯТНОГО ТУРНИРА ПО 'НАТИСКУ'!!! ДВЕ КОМАНДЫ, 65 ТОНН БЕЗУМНОГО ДРАЙВА И СТРЕЛЬБА НА ПРЕДЕЛЕ ВОЗМОЖНОСТЕЙ! ГОРЯЩИЕ КОЛЬЦА, УМОПОМРАЧИТЕЛЬНЫЕ ПРЫЖКИ, 'КРОВАВЫЙ ХАЛФПАЙП' И БЕЗУМНАЯ 150-МЕТРОВАЯ 'БАШНЯ РОКА'! НЕ ПРОПУСТИТЕ!!!"
+
+msgid "MessageTrigger1.Message"
+msgstr "преодолел пролёт 'Срань Господня'!"
+
+msgid "MessageTrigger10.Message"
+msgstr "преодолел 'Немыслимый' пролёт!"
+
+msgid "MessageTrigger11.Message"
+msgstr "Всё пролёты выполнены!"
+
+msgid "MessageTrigger12.Message"
+msgstr "выполняет все пролёты!"
+
+msgid "MessageTrigger2.Message"
+msgstr "Пролёт 'Срань Господня'!"
+
+msgid "MessageTrigger3.Message"
+msgstr "Заветный пролёт Бена"
+
+msgid "MessageTrigger4.Message"
+msgstr "выполняет 'Заветный пролёт Бена'!"
+
+msgid "MessageTrigger5.Message"
+msgstr "Нереальный пролёт!"
+
+msgid "MessageTrigger6.Message"
+msgstr "выполняет 'Нереальный пролёт'!"
+
+msgid "MessageTrigger7.Message"
+msgstr "М-М-М-МОНСТРУОЗНЫЙ пролёт!"
+
+msgid "MessageTrigger8.Message"
+msgstr "выполняет 'М-М-М-МОНСТРУОЗНЫЙ пролёт'!"
+
+msgid "MessageTrigger9.Message"
+msgstr "Немыслимый пролёт!"
+
+msgid "Volume10.LocationName"
+msgstr "База Красных"
+
+msgid "Volume11.LocationName"
+msgstr "База Синих"
+
+msgid "Volume12.LocationName"
+msgstr "Башня"
+
+msgid "Volume5.LocationName"
+msgstr "Главный узел Красных (3)"
+
+msgid "Volume6.LocationName"
+msgstr "Главный узел Синих (2)"
+
+msgid "Volume7.LocationName"
+msgstr "Юго-Западный узел (4)"
+
+msgid "Volume8.LocationName"
+msgstr "Юго-Восточный узел"
+
+msgid "Volume9.LocationName"
+msgstr "Центральный узел (1)"
+
+msgid "ZoneInfo1.LocationName"
+msgstr "Снаружи"

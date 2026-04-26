@@ -1,0 +1,51 @@
+msgid ""
+msgstr ""
+"Language: ru\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain\n"
+"Content-Transfer-Encoding: 8bit; charset=UTF-8\n"
+
+msgid "LevelInfo0.Title"
+msgstr "Mixer"
+
+msgid "LevelSummary.Title"
+msgstr "Mixer"
+
+msgid "LevelSummary.Description"
+msgstr "Запах пороха и смерти - не единственное, что здесь витает в воздухе."
+
+msgid "ZoneInfo0.LocationName"
+msgstr "Труба"
+
+msgid "ZoneInfo1.LocationName"
+msgstr "Камера щита"
+
+msgid "ZoneInfo10.LocationName"
+msgstr "Миниган"
+
+msgid "ZoneInfo11.LocationName"
+msgstr "Ракетная установка"
+
+msgid "ZoneInfo12.LocationName"
+msgstr "Двойной урон"
+
+msgid "ZoneInfo13.LocationName"
+msgstr "Лифт"
+
+msgid "ZoneInfo14.LocationName"
+msgstr "Лифт"
+
+msgid "ZoneInfo3.LocationName"
+msgstr "Трубы"
+
+msgid "ZoneInfo5.LocationName"
+msgstr "Громобой"
+
+msgid "ZoneInfo6.LocationName"
+msgstr "Связующая пушка"
+
+msgid "ZoneInfo7.LocationName"
+msgstr "Подвал"
+
+msgid "ZoneInfo9.LocationName"
+msgstr "Шоковая винтовка"

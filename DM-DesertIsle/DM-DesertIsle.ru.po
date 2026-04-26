@@ -1,0 +1,30 @@
+msgid ""
+msgstr ""
+"Language: ru\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain\n"
+"Content-Transfer-Encoding: 8bit; charset=UTF-8\n"
+
+msgid "LevelInfo0.Title"
+msgstr "Desert Isle"
+
+msgid "LevelSummary.Title"
+msgstr "Desert Isle"
+
+msgid "LevelSummary.Description"
+msgstr "Под палящим солнцем единственный ручей означает саму жизнь для этого островка зелени посреди океана песков. Что же останется, когда его воды окрасятся в красный цвет?"
+
+msgid "Volume0.LocationName"
+msgstr "Устье реки"
+
+msgid "Volume1.LocationName"
+msgstr "Холм"
+
+msgid "Volume2.LocationName"
+msgstr "Исток"
+
+msgid "Volume3.LocationName"
+msgstr "Река"
+
+msgid "ZoneInfo0.LocationName"
+msgstr "=Пустыня="

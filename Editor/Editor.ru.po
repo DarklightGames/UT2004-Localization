@@ -1,0 +1,300 @@
+msgid ""
+msgstr ""
+"Language: ru\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain\n"
+"Content-Transfer-Encoding: 8bit; charset=UTF-8\n"
+
+msgid "Public.Object.Name"
+msgstr "Editor.ClassFlagCommandlet"
+
+msgid "Public.Object.Class"
+msgstr "Class"
+
+msgid "Public.Object.MetaClass"
+msgstr "Core.Commandlet"
+
+msgid "Public.Preferences"
+msgstr "(Caption=\"Rotation Grid\",Parent=\"Editor\",Class=Editor.EditorEngine,Immediate=True,Category=RotationGrid)"
+
+msgid "PkgCommandlet.HelpCmd"
+msgstr "pkg"
+
+msgid "PkgCommandlet.HelpOneLiner"
+msgstr "Imports/Exports data to/from packages using directory structures."
+
+msgid "PkgCommandlet.HelpUsage"
+msgstr "pkg [import/export] [texture/sound] [packagename] [directory]"
+
+msgid "PkgCommandlet.HelpParm[0]"
+msgstr "import/export"
+
+msgid "PkgCommandlet.HelpDesc[0]"
+msgstr "What you are attempting to do with the data"
+
+msgid "PkgCommandlet.HelpParm[1]"
+msgstr "texture/sound"
+
+msgid "PkgCommandlet.HelpDesc[1]"
+msgstr "The type of package you are working with"
+
+msgid "PkgCommandlet.HelpParm[2]"
+msgstr "packagename"
+
+msgid "PkgCommandlet.HelpDesc[2]"
+msgstr "The package you are creating/exporting from"
+
+msgid "PkgCommandlet.HelpParm[3]"
+msgstr "directory"
+
+msgid "PkgCommandlet.HelpDesc[3]"
+msgstr "The directory to read from/write to"
+
+msgid "MasterCommandlet.HelpCmd"
+msgstr "master"
+
+msgid "MasterCommandlet.HelpOneLiner"
+msgstr "Build master installer files"
+
+msgid "MasterCommandlet.HelpUsage"
+msgstr "master [-option...] [parm=value]..."
+
+msgid "MasterCommandlet.HelpParm[0]"
+msgstr "MasterPath"
+
+msgid "MasterCommandlet.HelpDesc[0]"
+msgstr "Root directory to copy source files from"
+
+msgid "MasterCommandlet.HelpParm[1]"
+msgstr "SrcPath"
+
+msgid "MasterCommandlet.HelpDesc[1]"
+msgstr "Root directory to copy source (release) files to"
+
+msgid "MasterCommandlet.HelpParm[2]"
+msgstr "RefPath"
+
+msgid "MasterCommandlet.HelpDesc[2]"
+msgstr "Path for delta-compressed path reference"
+
+msgid "MapConvertCommandlet.HelpCmd"
+msgstr "mapconvert"
+
+msgid "MapConvertCommandlet.HelpOneLiner"
+msgstr "Converts Maps from old format to new (no brush transforms)"
+
+msgid "MapConvertCommandlet.HelpUsage"
+msgstr "mapconvert SrcFilename DstFilename"
+
+msgid "MapConvertCommandlet.HelpParm[0]"
+msgstr "SrcFilename"
+
+msgid "MapConvertCommandlet.HelpDesc[0]"
+msgstr "The map filename to read from"
+
+msgid "MapConvertCommandlet.HelpParm[1]"
+msgstr "DstFilename"
+
+msgid "MapConvertCommandlet.HelpDesc[1]"
+msgstr "The map filename to write to"
+
+msgid "MakeCommandlet.HelpCmd"
+msgstr "make"
+
+msgid "MakeCommandlet.HelpOneLiner"
+msgstr "Rebuild UnrealScript packages"
+
+msgid "MakeCommandlet.HelpUsage"
+msgstr "make [-option...] [parm=value]..."
+
+msgid "MakeCommandlet.HelpParm[0]"
+msgstr "auto"
+
+msgid "MakeCommandlet.HelpDesc[0]"
+msgstr "No prompts; assume \"yes\" to all questions"
+
+msgid "MakeCommandlet.HelpParm[1]"
+msgstr "nobind"
+
+msgid "MakeCommandlet.HelpDesc[1]"
+msgstr "Don't force native functions to be bound to DLLs"
+
+msgid "MakeCommandlet.HelpParm[2]"
+msgstr "silentbuild"
+
+msgid "MakeCommandlet.HelpDesc[2]"
+msgstr "Do not display 'Analyzing' & 'Compiling' messages for every class"
+
+msgid "MakeCommandlet.HelpParm[3]"
+msgstr "exportcache"
+
+msgid "MakeCommandlet.HelpDesc[3]"
+msgstr "Create cache record files for the compiled package"
+
+msgid "DXTConvertCommandlet.HelpCmd"
+msgstr "dxtconvert"
+
+msgid "DXTConvertCommandlet.HelpOneLiner"
+msgstr "Convert DXT3/5 textures to DXT1/ RGBA"
+
+msgid "DXTConvertCommandlet.HelpUsage"
+msgstr "dxtconvert srcpath destpath"
+
+msgid "DXTConvertCommandlet.HelpParm[0]"
+msgstr "srcpath"
+
+msgid "DXTConvertCommandlet.HelpDesc[0]"
+msgstr "Path containing source files"
+
+msgid "DXTConvertCommandlet.HelpParm[1]"
+msgstr "destpath"
+
+msgid "DXTConvertCommandlet.HelpDesc[1]"
+msgstr "Path for destination files"
+
+msgid "DataRipCommandlet.HelpCmd"
+msgstr "datarip"
+
+msgid "DataRipCommandlet.HelpOneLiner"
+msgstr "Create a package with Texture, Music and Sound data ripped out."
+
+msgid "DataRipCommandlet.HelpUsage"
+msgstr "datarip srcpackage.ext dstpackage.ext"
+
+msgid "DataRipCommandlet.HelpParm[0]"
+msgstr "srcpackage.ext"
+
+msgid "DataRipCommandlet.HelpDesc[0]"
+msgstr "Source Package"
+
+msgid "DataRipCommandlet.HelpParm[1]"
+msgstr "dstpackage.ext"
+
+msgid "DataRipCommandlet.HelpDesc[1]"
+msgstr "Destination Package"
+
+msgid "PackageFlagCommandlet.HelpCmd"
+msgstr "packageflag"
+
+msgid "PackageFlagCommandlet.HelpOneLiner"
+msgstr "Set package flags in package files"
+
+msgid "PackageFlagCommandlet.HelpUsage"
+msgstr "packageflag src.ext [dest.ext <+|->flag [<+|->flag] ...]"
+
+msgid "PackageFlagCommandlet.HelpParm[0]"
+msgstr "src.ext"
+
+msgid "PackageFlagCommandlet.HelpDesc[0]"
+msgstr "Existing package file to load"
+
+msgid "PackageFlagCommandlet.HelpParm[1]"
+msgstr "dest.exe"
+
+msgid "PackageFlagCommandlet.HelpDesc[1]"
+msgstr "Name of new package file with the new flag settings"
+
+msgid "PackageFlagCommandlet.HelpParm[2]"
+msgstr "flag"
+
+msgid "PackageFlagCommandlet.HelpDesc[2]"
+msgstr "+ to set a flag, or - to remove a flag, followed by one of:"
+
+msgid "PackageFlagCommandlet.HelpParm[3]"
+msgstr " "
+
+msgid "PackageFlagCommandlet.HelpDesc[3]"
+msgstr "  AllowDownload"
+
+msgid "PackageFlagCommandlet.HelpParm[4]"
+msgstr " "
+
+msgid "PackageFlagCommandlet.HelpDesc[4]"
+msgstr "  ClientOptional"
+
+msgid "PackageFlagCommandlet.HelpParm[5]"
+msgstr " "
+
+msgid "PackageFlagCommandlet.HelpDesc[5]"
+msgstr "  ServerSideOnly"
+
+msgid "PackageFlagCommandlet.HelpParm[6]"
+msgstr " "
+
+msgid "PackageFlagCommandlet.HelpDesc[6]"
+msgstr "  BrokenLinks"
+
+msgid "PackageFlagCommandlet.HelpParm[7]"
+msgstr " "
+
+msgid "PackageFlagCommandlet.HelpDesc[7]"
+msgstr "  Unsecure"
+
+msgid "ConformCommandlet.HelpCmd"
+msgstr "conform"
+
+msgid "ConformCommandlet.HelpOneLiner"
+msgstr "Generate conforming binary files"
+
+msgid "ConformCommandlet.HelpUsage"
+msgstr "conform existing_file.ext old_file.ext"
+
+msgid "ConformCommandlet.HelpParm[0]"
+msgstr "existingfile.ext"
+
+msgid "ConformCommandlet.HelpDesc[0]"
+msgstr "Existing binary file to load, conform, and save"
+
+msgid "ConformCommandlet.HelpParm[1]"
+msgstr "oldfile.ext"
+
+msgid "ConformCommandlet.HelpDesc[1]"
+msgstr "Old file to make source file binary compatible with"
+
+msgid "BatchExportCommandlet.HelpCmd"
+msgstr "batchexport"
+
+msgid "BatchExportCommandlet.HelpOneLiner"
+msgstr "Export objects in bulk"
+
+msgid "BatchExportCommandlet.HelpUsage"
+msgstr "batchexport package.ext classname export_ext"
+
+msgid "BatchExportCommandlet.HelpParm[0]"
+msgstr "package.ext"
+
+msgid "BatchExportCommandlet.HelpDesc[0]"
+msgstr "Package whose objects you wish to export"
+
+msgid "BatchExportCommandlet.HelpParm[1]"
+msgstr "classname"
+
+msgid "BatchExportCommandlet.HelpDesc[1]"
+msgstr "Class of object to export"
+
+msgid "BatchExportCommandlet.HelpParm[2]"
+msgstr "export_ext"
+
+msgid "BatchExportCommandlet.HelpDesc[2]"
+msgstr "File extension to export to"
+
+msgid "BatchExportCommandlet.HelpParm[3]"
+msgstr "path"
+
+msgid "BatchExportCommandlet.HelpDesc[3]"
+msgstr "Path to export files to, like c:\MyPath"
+
+msgid "AnalyzeContentCommandlet.HelpCmd"
+msgstr "analyzecontent"
+
+msgid "AnalyzeContentCommandlet.HelpOneLiner"
+msgstr "Analyzes map"
+
+msgid "AnalyzeContentCommandlet.HelpUsage"
+msgstr "analyzecontent mapname"
+
+msgid "AnalyzeContentCommandlet.HelpParm[0]"
+msgstr "mapname"
+
+msgid "AnalyzeContentCommandlet.HelpDesc[0]"
+msgstr "Path to a map file"

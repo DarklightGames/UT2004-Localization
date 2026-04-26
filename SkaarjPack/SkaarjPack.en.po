@@ -1,0 +1,258 @@
+msgid ""
+msgstr ""
+"Language: en\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain\n"
+"Content-Transfer-Encoding: 8bit; charset=UTF-8\n"
+
+msgid "DamTypeBelch.DeathString"
+msgstr "%o was sauteed by a gasbag."
+
+msgid "DamTypeBelch.FemaleSuicide"
+msgstr "A Gasbag blew itself up."
+
+msgid "DamTypeBelch.MaleSuicide"
+msgstr "A Gasbag blew itself up."
+
+msgid "DamTypeBruteRocket.DeathString"
+msgstr "%o was blasted by a Brute Rocket."
+
+msgid "DamTypeBruteRocket.FemaleSuicide"
+msgstr "A brute fired its rocket prematurely."
+
+msgid "DamTypeBruteRocket.MaleSuicide"
+msgstr "A brute fired its rocket prematurely."
+
+msgid "DamTypeKrallBolt.DeathString"
+msgstr "%o was zapped by a krall."
+
+msgid "DamTypeSkaarjProj.DeathString"
+msgstr "%o was scorched by a skaarj."
+
+msgid "DamTypeWarlordRocket.DeathString"
+msgstr "%o was utterly destroyed by a Warlord."
+
+msgid "DamTypeWarlordRocket.FemaleSuicide"
+msgstr "A Warlord fired its rocket prematurely."
+
+msgid "DamTypeWarlordRocket.MaleSuicide"
+msgstr "A Warlord fired its rocket prematurely."
+
+msgid "HUDInvasion.YouveLostTheMatch"
+msgstr "The Invasion Continues"
+
+msgid "Invasion.InvasionPropText[0]"
+msgstr "Starting Wave"
+
+msgid "Invasion.InvasionPropText[1]"
+msgstr "Final Wave"
+
+msgid "Invasion.InvasionPropText[2]"
+msgstr "Wave Configuration"
+
+msgid "Invasion.InvasionPropText[3]"
+msgstr "Invaders"
+
+msgid "Invasion.InvasionPropText[4]"
+msgstr "Wave Number"
+
+msgid "Invasion.InvasionPropText[5]"
+msgstr "Max Invaders"
+
+msgid "Invasion.InvasionPropText[6]"
+msgstr "Duration"
+
+msgid "Invasion.InvasionPropText[7]"
+msgstr "Difficulty"
+
+msgid "Invasion.InvasionDescText[0]"
+msgstr "Specify the first wave of incoming monsters for a map."
+
+msgid "Invasion.InvasionDescText[1]"
+msgstr "Specify the final wave which must be defeated to complete a map."
+
+msgid "Invasion.InvasionDescText[2]"
+msgstr "Configure the properties for each wave."
+
+msgid "Invasion.InvasionDescText[3]"
+msgstr "Select the wave to configure"
+
+msgid "Invasion.InvasionDescText[4]"
+msgstr "Place a check next to each monster which should be part of this wave."
+
+msgid "Invasion.InvasionDescText[5]"
+msgstr "Maximum amount of monsters that may be in the map at one time."
+
+msgid "Invasion.InvasionDescText[6]"
+msgstr "Length of time (in seconds) the wave should last."
+
+msgid "Invasion.InvasionDescText[7]"
+msgstr "Adjusts the relative intelligence of the invaders"
+
+msgid "Invasion.SPBotDesc"
+msgstr "Specify the number of bots (max 2 for invasion) that should join."
+
+msgid "Invasion.GameName"
+msgstr "Invasion"
+
+msgid "Invasion.Description"
+msgstr "Along side the other players, you must hold out as long as possible against the waves of attacking monsters."
+
+msgid "Invasion.GIPropsDisplayText[0]"
+msgstr "Monster Skill"
+
+msgid "Invasion.GIPropDescText[0]"
+msgstr "Set the skill of the invading monsters."
+
+msgid "InvasionDeathMessage.SomeoneString"
+msgstr "a monster"
+
+msgid "InvasionMessage.OutMessage"
+msgstr "is OUT!"
+
+msgid "InvasionWaveConfig.WCFGClose.Caption"
+msgstr "Close"
+
+msgid "InvasionWaveConfig.WCFGCreat01.Caption"
+msgstr "Pupae"
+
+msgid "InvasionWaveConfig.WCFGCreat01.Hint"
+msgstr "The Skaarj Pupae."
+
+msgid "InvasionWaveConfig.WCFGCreat02.Caption"
+msgstr "Razor Fly"
+
+msgid "InvasionWaveConfig.WCFGCreat02.Hint"
+msgstr "The Razor Fly."
+
+msgid "InvasionWaveConfig.WCFGCreat03.Caption"
+msgstr "Manta"
+
+msgid "InvasionWaveConfig.WCFGCreat03.Hint"
+msgstr "The Manta."
+
+msgid "InvasionWaveConfig.WCFGCreat04.Caption"
+msgstr "Krall"
+
+msgid "InvasionWaveConfig.WCFGCreat04.Hint"
+msgstr "The Krall."
+
+msgid "InvasionWaveConfig.WCFGCreat05.Caption"
+msgstr "Elite Krall"
+
+msgid "InvasionWaveConfig.WCFGCreat05.Hint"
+msgstr "The Elite Krall."
+
+msgid "InvasionWaveConfig.WCFGCreat06.Caption"
+msgstr "Gasbag"
+
+msgid "InvasionWaveConfig.WCFGCreat06.Hint"
+msgstr "The Gasbag."
+
+msgid "InvasionWaveConfig.WCFGCreat07.Caption"
+msgstr "Brute"
+
+msgid "InvasionWaveConfig.WCFGCreat07.Hint"
+msgstr "The Brute."
+
+msgid "InvasionWaveConfig.WCFGCreat08.Caption"
+msgstr "Skaarj"
+
+msgid "InvasionWaveConfig.WCFGCreat08.Hint"
+msgstr "The Skaarj."
+
+msgid "InvasionWaveConfig.WCFGCreat09.Caption"
+msgstr "Behemoth"
+
+msgid "InvasionWaveConfig.WCFGCreat09.Hint"
+msgstr "The Behemoth."
+
+msgid "InvasionWaveConfig.WCFGCreat10.Caption"
+msgstr "Ice Skaarj"
+
+msgid "InvasionWaveConfig.WCFGCreat10.Hint"
+msgstr "Ice Skaarj."
+
+msgid "InvasionWaveConfig.WCFGCreat11.Caption"
+msgstr "Fire Skaarj"
+
+msgid "InvasionWaveConfig.WCFGCreat11.Hint"
+msgstr "The Fire Skaarj."
+
+msgid "InvasionWaveConfig.WCFGCreat12.Caption"
+msgstr "Warlord"
+
+msgid "InvasionWaveConfig.WCFGCreat12.Hint"
+msgstr "The Warlord."
+
+msgid "InvasionWaveConfig.WCFGCreat13.Caption"
+msgstr "Pupae"
+
+msgid "InvasionWaveConfig.WCFGCreat13.Hint"
+msgstr "The Skaarj Pupae."
+
+msgid "InvasionWaveConfig.WCFGCreat14.Caption"
+msgstr "Pupae"
+
+msgid "InvasionWaveConfig.WCFGCreat14.Hint"
+msgstr "The Skaarj Pupae."
+
+msgid "InvasionWaveConfig.WCFGCreat15.Caption"
+msgstr "Razor Fly"
+
+msgid "InvasionWaveConfig.WCFGCreat15.Hint"
+msgstr "The Razor Fly."
+
+msgid "InvasionWaveConfig.WCFGCreat16.Caption"
+msgstr "Razor Fly"
+
+msgid "InvasionWaveConfig.WCFGCreat16.Hint"
+msgstr "The Razor Fly."
+
+msgid "InvasionWaveConfig.WCFGDifficulty.Hint"
+msgstr "How hard should the monsters on this wave be."
+
+msgid "InvasionWaveConfig.WCFGDuration.Caption"
+msgstr "Duration"
+
+msgid "InvasionWaveConfig.WCFGDuration.Hint"
+msgstr "How long should each wave last."
+
+msgid "InvasionWaveConfig.WCFGLabel1.Caption"
+msgstr "Configure each wave..."
+
+msgid "InvasionWaveConfig.WCFGLabel2.Caption"
+msgstr "Difficulty"
+
+msgid "InvasionWaveConfig.WCFGReset.Caption"
+msgstr "Reset"
+
+msgid "InvasionWaveConfig.WCFGWaveNo.Caption"
+msgstr "Wave No"
+
+msgid "InvasionWaveConfig.WCFGWaveNo.Hint"
+msgstr "Select which wave to adjust."
+
+msgid "MeleeDamage.DeathString"
+msgstr "%o was eviscerated."
+
+msgid "MeleeDamage.FemaleSuicide"
+msgstr "%o was hacked."
+
+msgid "MeleeDamage.MaleSuicide"
+msgstr "%o was hacked."
+
+msgid "ScoreboardInvasion.TeamScoreString"
+msgstr "Team Score"
+
+msgid "ScoreboardInvasion.WaveString"
+msgstr "Wave"
+
+msgid "TAB_IAInvasion.IAInvasionInitialWave.Caption"
+msgstr "Initial Wave"
+
+msgid "TAB_IAInvasion.IAInvasionInitialWave.Hint"
+msgstr "Choose the initial wave."
+
+msgid "TAB_IAInvasion.IAInvasionWaveConfig.Caption"
+msgstr "Configure Waves"

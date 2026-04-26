@@ -1,0 +1,1233 @@
+msgid ""
+msgstr ""
+"Language: he\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain\n"
+"Content-Transfer-Encoding: 8bit; charset=UTF-8\n"
+
+msgid "Public.Object.Name"
+msgstr "XGame.RobotVoice"
+
+msgid "Public.Object.Class"
+msgstr "Class"
+
+msgid "Public.Object.MetaClass"
+msgstr "XGame.xVoicePack"
+
+msgid "AlienFemaleVoice.TauntString[21]"
+msgstr "יל יצפק"
+
+msgid "AlienFemaleVoice.TauntString[22]"
+msgstr "!תירפמק"
+
+msgid "AlienFemaleVoice.TauntString[23]"
+msgstr "!תיטוידיא תכיתח"
+
+msgid "AlienFemaleVoice.TauntString[24]"
+msgstr "!תירמאפס"
+
+msgid "AlienFemaleVoice.TauntString[25]"
+msgstr "תירייארפ"
+
+msgid "AlienFemaleVoice.TauntString[26]"
+msgstr "דיה לא ירבד"
+
+msgid "AlienFemaleVoice.TauntString[27]"
+msgstr "!גרז אי"
+
+msgid "AlienFemaleVoice.VoicePackName"
+msgstr "תירזייח"
+
+msgid "AlienMaleVoice.TauntString[21]"
+msgstr "יל ץופק"
+
+msgid "AlienMaleVoice.TauntString[22]"
+msgstr "!רפמק"
+
+msgid "AlienMaleVoice.TauntString[23]"
+msgstr "!טוידיא תכיתח"
+
+msgid "AlienMaleVoice.TauntString[24]"
+msgstr "!רמאפס"
+
+msgid "AlienMaleVoice.TauntString[25]"
+msgstr "רייארפ"
+
+msgid "AlienMaleVoice.TauntString[26]"
+msgstr "דיה לא רבד"
+
+msgid "AlienMaleVoice.TauntString[27]"
+msgstr "!גרז אי"
+
+msgid "AlienMaleVoice.VoicePackName"
+msgstr "רזייח"
+
+msgid "BloodRites.ChallengeName"
+msgstr "Bloodrites"
+
+msgid "BloodRites.ChallengeDescription"
+msgstr ".הירבחמ דחא לע ביוא תצובק רגתא"
+
+msgid "BossDM.GameName"
+msgstr "תופילא ברק"
+
+msgid "CLOnslaught.EntryLabels<0>"
+msgstr "חרבו עגפ"
+
+msgid "CLOnslaught.EntryLabels<1>"
+msgstr "שיבכ תסירד"
+
+msgid "CLOnslaught.EntryLabels<2>"
+msgstr "ןולחהמ ירי"
+
+msgid "CLOnslaught.EntryLabels<3>"
+msgstr "םישיבכ םחול"
+
+msgid "CLOnslaught.EntryLabels<4>"
+msgstr "הביל תכתה"
+
+msgid "CLOnslaught.EntryLabels<5>"
+msgstr "םיבכר חבט"
+
+msgid "ChallengeGame.msgGotChallenged"
+msgstr "ונתוא ורגתא"
+
+msgid "ChallengeGame.msgWeChallenged"
+msgstr "ונרגתא ונחנא"
+
+msgid "ChallengeGame.msgFor"
+msgstr "לע"
+
+msgid "ChampRosterFinal.TeamName"
+msgstr "תופילא ברק"
+
+msgid "ChampRosterSemiFinal.TeamName"
+msgstr "תופילא ברק"
+
+msgid "ComboBerserk.ExecMessage"
+msgstr "Berserk!"
+
+msgid "ComboDefensive.ExecMessage"
+msgstr "Booster!"
+
+msgid "ComboInvis.ExecMessage"
+msgstr "!הארנ יתלב"
+
+msgid "ComboSpeed.ExecMessage"
+msgstr "!תוריהמ"
+
+msgid "DMRosterBeatTeam.TeamName"
+msgstr "Death Match"
+
+msgid "DMRosterGael.TeamName"
+msgstr "Death Match"
+
+msgid "DMRosterLeviathan.TeamName"
+msgstr "Death Match"
+
+msgid "DMRosterOceanic.TeamName"
+msgstr "Death Match"
+
+msgid "DMRosterTrainingDay.TeamName"
+msgstr "Death Match"
+
+msgid "DamTypeIonVolume.DeathString"
+msgstr "!%k ידיב ןיטולחל דמשוה %o"
+
+msgid "DamTypeIonVolume.FemaleSuicide"
+msgstr "!ןיטולחל הדמשוה %o"
+
+msgid "DamTypeIonVolume.MaleSuicide"
+msgstr "!ןיטולחל דמשוה %o"
+
+msgid "InstagibCTF.ZoomDisplayText"
+msgstr "םוז רשפא"
+
+msgid "InstagibCTF.ZoomDescText"
+msgstr ".םיפלצ תנווכ שי Instagib יבורל"
+
+msgid "InstagibCTF.GameName"
+msgstr "Instagib CTF"
+
+msgid "IonCannonKillWarning.CountDownTrailer"
+msgstr "..."
+
+msgid "IonCannonKillWarning.WarningString"
+msgstr "!תנווכ ךילע לענ ילולסמ Ion ןייוול"
+
+msgid "JuggFemaleVoice.TauntString[21]"
+msgstr "הז לע ירבגתת ,באכ םה םייחה"
+
+msgid "JuggFemaleVoice.TauntString[22]"
+msgstr "םייניעה ןיב קוידב"
+
+msgid "JuggFemaleVoice.TauntString[23]"
+msgstr "םתוא יזראתו םתוא ינמס"
+
+msgid "JuggFemaleVoice.TauntString[24]"
+msgstr "ליעגמ היה הז"
+
+msgid "JuggFemaleVoice.TauntString[25]"
+msgstr "הרוי תאשמ בוט רתוי תממדמ תא"
+
+msgid "JuggFemaleVoice.TauntString[26]"
+msgstr "תיספא תא"
+
+msgid "JuggFemaleVoice.TauntString[27]"
+msgstr "יל יקקל"
+
+msgid "JuggFemaleVoice.OtherString[32]"
+msgstr "םיילגרה תא השיגרמ אל ינא"
+
+msgid "JuggFemaleVoice.OtherString[33]"
+msgstr "הפי היירי"
+
+msgid "JuggFemaleVoice.VoicePackName"
+msgstr "תיטואנרגא'ג"
+
+msgid "JuggMaleVoice.TauntString[21]"
+msgstr "הז לע רבגתת ,באכ םה םייחה"
+
+msgid "JuggMaleVoice.TauntString[22]"
+msgstr "םייניעה ןיב קוידב"
+
+msgid "JuggMaleVoice.TauntString[23]"
+msgstr "םתוא זוראתו םתוא ןמס"
+
+msgid "JuggMaleVoice.TauntString[24]"
+msgstr "ליעגמ היה הז"
+
+msgid "JuggMaleVoice.TauntString[25]"
+msgstr "הרוי התאשמ בוט רתוי םמדמ התא"
+
+msgid "JuggMaleVoice.TauntString[26]"
+msgstr "ספא התא"
+
+msgid "JuggMaleVoice.OtherString[32]"
+msgstr "םיילגרה תא שיגרמ אל ינא"
+
+msgid "JuggMaleVoice.OtherString[33]"
+msgstr "הפי היירי"
+
+msgid "JuggMaleVoice.VoicePackName"
+msgstr "טואנרגא'ג"
+
+msgid "LavaVolume.LocationName"
+msgstr "הבלב"
+
+msgid "ManoEMano.ChallengeName"
+msgstr "Head to Head"
+
+msgid "ManoEMano.ChallengeDescription"
+msgstr ".תרחא הצובק לש גיהנמ לומ 1 לע 1 ברק"
+
+msgid "MercFemaleVoice.TauntString[21]"
+msgstr "רתוי רהמ יפפוכתת האבה םעפב"
+
+msgid "MercFemaleVoice.TauntString[22]"
+msgstr "לזאזעל ,טקשב ידמעת"
+
+msgid "MercFemaleVoice.TauntString[23]"
+msgstr "םירידא םיהולא"
+
+msgid "MercFemaleVoice.TauntString[24]"
+msgstr "רהמ הז תא םייסא ינאו טקשב ידמעת קר"
+
+msgid "MercFemaleVoice.TauntString[25]"
+msgstr "םלוכ תא ולסחת"
+
+msgid "MercFemaleVoice.TauntString[26]"
+msgstr "וב יתעלק"
+
+msgid "MercFemaleVoice.TauntString[27]"
+msgstr "בורק אל וליפא"
+
+msgid "MercFemaleVoice.TauntString[28]"
+msgstr "הדיצה יזוז"
+
+msgid "MercFemaleVoice.TauntString[29]"
+msgstr "הז תא יחק"
+
+msgid "MercFemaleVoice.TauntString[30]"
+msgstr "הרצנה תא דירוהל יסנת ילוא"
+
+msgid "MercFemaleVoice.TauntAbbrev[24]"
+msgstr "טקשב ידמעת קר"
+
+msgid "MercFemaleVoice.OtherString[32]"
+msgstr "ער אל"
+
+msgid "MercFemaleVoice.VoicePackName"
+msgstr "ברח תריכש"
+
+msgid "MercMaleVoice.TauntString[21]"
+msgstr "רתוי רהמ ףפוכתת האבה םעפב"
+
+msgid "MercMaleVoice.TauntString[22]"
+msgstr "לזאזעל ,טקשב דומעת"
+
+msgid "MercMaleVoice.TauntString[23]"
+msgstr "םירידא םיהולא"
+
+msgid "MercMaleVoice.TauntString[24]"
+msgstr "רהמ הז תא םייסא ינאו טקשב דומעת קר"
+
+msgid "MercMaleVoice.TauntString[25]"
+msgstr "םלוכ תא ולסחת"
+
+msgid "MercMaleVoice.TauntString[26]"
+msgstr "וב יתעלק"
+
+msgid "MercMaleVoice.TauntString[27]"
+msgstr "בורק אל וליפא"
+
+msgid "MercMaleVoice.TauntString[28]"
+msgstr "הדיצה זוז"
+
+msgid "MercMaleVoice.TauntString[29]"
+msgstr "הז תא חק"
+
+msgid "MercMaleVoice.TauntString[30]"
+msgstr "הרצנה תא דירות ילוא"
+
+msgid "MercMaleVoice.TauntString[31]"
+msgstr "ידמ הבר תולקב תמ התא"
+
+msgid "MercMaleVoice.TauntAbbrev[24]"
+msgstr "טקשב דומעת קר"
+
+msgid "MercMaleVoice.OtherString[32]"
+msgstr "ער אל"
+
+msgid "MercMaleVoice.VoicePackName"
+msgstr "ברח ריכש"
+
+msgid "MultiKillMessage.KillString[0]"
+msgstr "!הלופכ הגירה"
+
+msgid "MultiKillMessage.KillString[1]"
+msgstr "!הגירה-בר"
+
+msgid "MultiKillMessage.KillString[2]"
+msgstr "!!הגירה-הגמ"
+
+msgid "MultiKillMessage.KillString[3]"
+msgstr "!!הגירה-הרטלוא"
+
+msgid "MultiKillMessage.KillString[4]"
+msgstr "!!!תצלפמ תגירה"
+
+msgid "MultiKillMessage.KillString[5]"
+msgstr "!!!ךחוגמ"
+
+msgid "MultiKillMessage.KillString[6]"
+msgstr "!לזאזעל שודק"
+
+msgid "MutFastWeapSwitch.FriendlyName"
+msgstr "UT2003 ןונגס"
+
+msgid "MutFastWeapSwitch.Description"
+msgstr ".טסוב םע םי'גדודו UT2003 ןונגסב הריהמ םיקשנ תפלחה"
+
+msgid "MutInstaGib.TranslocDisplayText"
+msgstr "Translocator רשפא"
+
+msgid "MutInstaGib.BoostDisplayText"
+msgstr "הצובק ירבחמ טסוב רשפא"
+
+msgid "MutInstaGib.TranslocDescText"
+msgstr ".םהלש יאלמב Translocator םילבקמ םינקחשה"
+
+msgid "MutInstaGib.BoostDescText"
+msgstr ".InstaGib-ה הבור םע םהב םיעגופשכ הקזח הפיחד םילבקמ הצובק ירבח"
+
+msgid "MutInstaGib.FriendlyName"
+msgstr "InstaGib"
+
+msgid "MutInstaGib.Description"
+msgstr ".םימאתומ Shock Rifles םע תידיימ הגירה לש ברק"
+
+msgid "MutNoAdrenaline.FriendlyName"
+msgstr "ןילנרדא אלל"
+
+msgid "MutNoAdrenaline.Description"
+msgstr ".הפמהמ תורסומ ןילנרדא תוליבח"
+
+msgid "MutQuadJump.FriendlyName"
+msgstr "QuadJump"
+
+msgid "MutQuadJump.Description"
+msgstr ".קיפסמ אל טושפ פמא׳ג-לבאדהשכ"
+
+msgid "MutRegen.FriendlyName"
+msgstr "תושדחתה"
+
+msgid "MutRegen.Description"
+msgstr ".תואירב םישדחמ םינקחשה לכ"
+
+msgid "MutSlomoDeath.FriendlyName"
+msgstr "יטיא ךוליהב תופוג"
+
+msgid "MutSlomoDeath.Description"
+msgstr ".רהמ רובעל ךירצ אל תוומ"
+
+msgid "MutSpeciesStats.FriendlyName"
+msgstr "עזג תוקיטסיטטס"
+
+msgid "MutSpeciesStats.Description"
+msgstr ".םיידוחיי ברק ינותנ שי עזג לכל"
+
+msgid "MutUDamageReward.FriendlyName"
+msgstr "UDamage לומגת"
+
+msgid "MutUDamageReward.Description"
+msgstr ".םילסוחמ םהשכ םינקחשהמ קרזנ רתונש UDamage לכ"
+
+msgid "MutVampire.FriendlyName"
+msgstr "דפרע"
+
+msgid "MutVampire.Description"
+msgstr ".ךתוא אפרת םיביריב העיגפ"
+
+msgid "MutZoomInstagib.FriendlyName"
+msgstr "Zoom InstaGib"
+
+msgid "MutZoomInstagib.Description"
+msgstr ".םיפלצ םוזו םימאתומ Shock Rifles םע תידיימ הגירה לש ברק"
+
+msgid "NightFemaleVoice.TauntString[21]"
+msgstr "ירט רשב"
+
+msgid "NightFemaleVoice.TauntString[22]"
+msgstr "ךתוא רובשא ינא"
+
+msgid "NightFemaleVoice.TauntString[23]"
+msgstr "ךתמשנ תא עלבא"
+
+msgid "NightFemaleVoice.TauntString[24]"
+msgstr "הדבא ךתמשנ"
+
+msgid "NightFemaleVoice.TauntString[25]"
+msgstr "ךלש תיניילתה תא יריכה"
+
+msgid "NightFemaleVoice.TauntString[26]"
+msgstr "תוומ אוה ימש"
+
+msgid "NightFemaleVoice.TauntString[27]"
+msgstr "..השקבב ,תועמד ילב"
+
+msgid "NightFemaleVoice.TauntString[28]"
+msgstr "ךתוא רהטי באכה"
+
+msgid "NightFemaleVoice.VoicePackName"
+msgstr "הבקנ - Night"
+
+msgid "NightMaleVoice.TauntString[21]"
+msgstr "ירט רשב"
+
+msgid "NightMaleVoice.TauntString[22]"
+msgstr "ךתוא רובשא ינא"
+
+msgid "NightMaleVoice.TauntString[23]"
+msgstr "ךתמשנ תא עלבא"
+
+msgid "NightMaleVoice.TauntString[24]"
+msgstr "הדבא ךתמשנ"
+
+msgid "NightMaleVoice.TauntString[25]"
+msgstr "ךלש ןיילתה תא שוגפ"
+
+msgid "NightMaleVoice.TauntString[26]"
+msgstr "תוומ אוה ימש"
+
+msgid "NightMaleVoice.TauntString[27]"
+msgstr "..השקבב ,תועמד ילב"
+
+msgid "NightMaleVoice.TauntString[28]"
+msgstr "ךתוא רהטי באכה"
+
+msgid "NightMaleVoice.VoicePackName"
+msgstr "רכז - Night"
+
+msgid "PhantomBloodReavers.TeamDescription"
+msgstr ".םילבגומ יתלב טעמכ חוכו רשוע :עיצמ ןוחצינהש סרפה ליבשב רינרוטב תוכזל םישקבמ םה .רשועבו הליהתב םיניינועמ Blood Reavers-ה ,רבעשל םייאבצ םיחמומו ברח יריכש לש ןוגרא"
+
+msgid "PhantomBloodReavers.TeamName"
+msgstr "Blood Reavers"
+
+msgid "PhantomDarkPhalanx.TeamDescription"
+msgstr ".רינרוטה תורושב הליהת םישקבמ תעכו Skaarj‏/םדאה תמחלמב םמצע תא וחיכוה םלוכ .םייאבצ םיחמומ לש דבוכמ ףסוא םה Dark Phalanx-ה"
+
+msgid "PhantomDarkPhalanx.TeamName"
+msgstr "Dark Phalanx"
+
+msgid "PhantomEpic.TeamDescription"
+msgstr ".James Schmalz Cliff Bleszinski-ו ,Mark Rein ופרטצה וירחא דימו ,Tim Sweeney דסיי Epic תא .שדחמ תולובג תורידגמש קחשמ תויגולונכטבו םישדח םייקסע םילדומב ,םיבינגמ PC יקחשמב הצולח םינש ךשמב התייה ,1991 תנשב הדסונש ,Epic"
+
+msgid "PhantomEpic.TeamName"
+msgstr "Epic Games, Inc."
+
+msgid "PhantomNecrisBlackLegion.TeamDescription"
+msgstr ".רינרוטב טולשל תשקבמ Necris Phayder ישקנתמ לש תאזה תיתמצועה הצובקה"
+
+msgid "PhantomNecrisBlackLegion.TeamName"
+msgstr "Necris Black Legion"
+
+msgid "PhantomRawSteel.TeamDescription"
+msgstr ".תרחא הלעמ לכ ינפ לע המצועו חוכ הפידעמ Raw Steel ,םופילופ תוכתמו ישונא רירש לש בוליש .Raw Steel הנוכמה המיחלה חוכב םישרומ םירבג קר"
+
+msgid "PhantomRawSteel.TeamName"
+msgstr "Raw Steel"
+
+msgid "RobotVoice.TauntString[21]"
+msgstr "שונא ןב ,תומ"
+
+msgid "RobotVoice.TauntString[22]"
+msgstr "רתוי בוט ,רתוי קזח ,רתוי ריהמ"
+
+msgid "RobotVoice.TauntString[23]"
+msgstr "ינממ דחפ"
+
+msgid "RobotVoice.TauntString[24]"
+msgstr "ינונכת םגפ אוה רשב"
+
+msgid "RobotVoice.TauntString[25]"
+msgstr "ךלש תוומה ,ילש ןוחצינה"
+
+msgid "RobotVoice.TauntString[26]"
+msgstr "קיפסמ לבוקמ"
+
+msgid "RobotVoice.TauntString[27]"
+msgstr "לסוח ררוס ךילהת"
+
+msgid "RobotVoice.TauntString[28]"
+msgstr "יתומלשב הזח"
+
+msgid "RobotVoice.TauntString[29]"
+msgstr "ידמ הבר תולקב תמ התא"
+
+msgid "RobotVoice.TauntString[30]"
+msgstr "לק ףרט התא"
+
+msgid "RobotVoice.TauntString[31]"
+msgstr "תוחנ ךלש תונכתה"
+
+msgid "RobotVoice.OtherString[32]"
+msgstr "תויטירק תוכרעמ שדחמ בתנמ"
+
+msgid "RobotVoice.OtherString[33]"
+msgstr "בטיה לגתסמ התא"
+
+msgid "RobotVoice.VoicePackName"
+msgstr "טובור"
+
+msgid "SPECIES_Alien.SpeciesName"
+msgstr "רזייח"
+
+msgid "SPECIES_Alien.TauntAnimNames[8]"
+msgstr "בנז שוכשכ"
+
+msgid "SPECIES_Alien.TauntAnimNames[9]"
+msgstr "קשנ תקידב"
+
+msgid "SPECIES_Alien.TauntAnimNames[10]"
+msgstr "לוטיב"
+
+msgid "SPECIES_Alien.TauntAnimNames[11]"
+msgstr "360"
+
+msgid "SPECIES_Bot.SpeciesName"
+msgstr "טובור"
+
+msgid "SPECIES_Bot.TauntAnimNames[8]"
+msgstr "?תצק ךל אב"
+
+msgid "SPECIES_Egypt.SpeciesName"
+msgstr "ירצמ"
+
+msgid "SPECIES_Jugg.SpeciesName"
+msgstr "טואנרגא'ג"
+
+msgid "SPECIES_Jugg.TauntAnimNames[7]"
+msgstr "םירירש ףופיכ"
+
+msgid "SPECIES_Jugg.TauntAnimNames[8]"
+msgstr "הסימר"
+
+msgid "SPECIES_Jugg.TauntAnimNames[9]"
+msgstr "בג דוריג"
+
+msgid "SPECIES_Jugg.TauntAnimNames[10]"
+msgstr "ןבשי תפישח"
+
+msgid "SPECIES_Jugg.TauntAnimNames[11]"
+msgstr "שאר דוריג"
+
+msgid "SPECIES_Merc.SpeciesName"
+msgstr "ברח ריכש"
+
+msgid "SPECIES_Night.SpeciesName"
+msgstr "Night"
+
+msgid "SpecialKillMessage.DecapitationString"
+msgstr "!!שאר תעיגפ"
+
+msgid "SpeciesSkaarj.SpeciesName"
+msgstr "Skaarj"
+
+msgid "SpeciesSkaarj.TauntAnimNames[4]"
+msgstr "רעיש תפעה"
+
+msgid "SpeciesSkaarj.TauntAnimNames[5]"
+msgstr "ףוסיש"
+
+msgid "SpeciesSkaarj.TauntAnimNames[6]"
+msgstr "הקירס"
+
+msgid "SpeciesSkaarj.TauntAnimNames[7]"
+msgstr "עבצא"
+
+msgid "SpeciesSkaarj.TauntAnimNames[8]"
+msgstr "הדימע"
+
+msgid "SpeciesType.SpeciesName"
+msgstr "םדא"
+
+msgid "SpeciesType.TauntAnimNames[0]"
+msgstr "העבצה"
+
+msgid "SpeciesType.TauntAnimNames[1]"
+msgstr "הנה אוב"
+
+msgid "SpeciesType.TauntAnimNames[2]"
+msgstr "רוצע"
+
+msgid "SpeciesType.TauntAnimNames[3]"
+msgstr "דודיע"
+
+msgid "SpeciesType.TauntAnimNames[4]"
+msgstr "ןגא תפיחד"
+
+msgid "SpeciesType.TauntAnimNames[5]"
+msgstr "תחתה לע החיפט"
+
+msgid "SpeciesType.TauntAnimNames[6]"
+msgstr "ןורג ףוסיש"
+
+msgid "SpeciesType.TauntAnimNames[7]"
+msgstr "ידוחיי"
+
+msgid "SpeciesType.TauntAnimNames[8]"
+msgstr "יתצובק טנואט"
+
+msgid "SpeciesType.TauntAnimNames[9]"
+msgstr "הצובק תדימע"
+
+msgid "TeamApocalypse.TeamName"
+msgstr "Apocalypse"
+
+msgid "TeamBlackLegion.TeamName"
+msgstr "BlackLegion"
+
+msgid "TeamBloodFists.TeamName"
+msgstr "BloodFists"
+
+msgid "TeamBoneCrushers.TeamName"
+msgstr "BoneCrushers"
+
+msgid "TeamColdSteel.TeamName"
+msgstr "ColdSteel"
+
+msgid "TeamCorrupt.TeamDescription"
+msgstr ".ובל תמושתל םייואר םניא ותעדלש ,םימדקומה םיבוביסב ץוחב בשוי Xan .תופילאה לא הרזחב ,The Corrupt ,Liandri תצובק תא ליבוהל רזח אוה הכורא הקספה רחאל .תימשר רכוהש יעיברה רינרוטה רמגב ותוא סיבה םלוקלמש דע ,חצונמ יתלבל בר ןמז בשחנ Xan Kriegor"
+
+msgid "TeamCorrupt.TeamName"
+msgstr "The Corrupt"
+
+msgid "TeamCrusaders.TeamName"
+msgstr "Crusaders"
+
+msgid "TeamDragonBreath.TeamName"
+msgstr "DragonBreath"
+
+msgid "TeamFirestorm.TeamName"
+msgstr "Firestorm"
+
+msgid "TeamGoliath.TeamDescription"
+msgstr ".Juggernauts ולוכ לכש רמג רצייל הווקתב Goliath-ל תוסח תעכ תנתונ Axon Research Corporation ,דקתשא רינרוטב Gorge לש Juggernauts-ה לש החלצהה תובקעב"
+
+msgid "TeamGoliath.TeamName"
+msgstr "Goliath"
+
+msgid "TeamHellions.TeamDescription"
+msgstr ".םיילאיצנטופ תוחוקלל םהיתולוכי תא םיגדהל ידכ רינרוטל וסנכנ םה .ברח יריכש תדיחיכ דובכב תוכזל םישקבמ Hellions-ה ,םידרומו םיטאריפכ ישונאה בחרמה יבחרב םהמ ודלסו םהמ ודחפש ירחא"
+
+msgid "TeamHellions.TeamName"
+msgstr "Hellions"
+
+msgid "TeamIronGuard.TeamName"
+msgstr "IronGuard"
+
+msgid "TeamIronSkull.TeamDescription"
+msgstr ".Skaarj‏/םדאה תומחלמב Skaarj-ה לש םאה תניפס ןדבואל יארחאל בר ןמז בשחנש רחאל ודובכ תא בישהל שקבמה ,Iron Skull טבש ידיב Skaarj-ה תיירפמיא תגצוימ הנשה"
+
+msgid "TeamIronSkull.TeamName"
+msgstr "Iron Skull Skaarj"
+
+msgid "TeamJuggernauts.TeamDescription"
+msgstr ".הנשה רינרוט רובע Juggernauts-ה בוציעל הקיטנגויבו ןוירש יגורדש העציב Axon Research Corporation .תופילאה לא ליבוהש Juggernauts-ה תצובק תא שדחמ ביכרה אוהו ,תירקמ התייה אל רינרוטה ףולאכ ונוטלש תנשש חיכוהל שוחנ Gorge"
+
+msgid "TeamJuggernauts.TeamName"
+msgstr "Juggernauts"
+
+msgid "TeamNewBlacklegion.TeamDescription"
+msgstr ".הזה םייוסינה וק לש תיחכונה גשיהה תגספ ,Abaddon ,שדח גיהנמ םהל שי הנשה .םייאבצ תיטנג היצטומ ייוסינב דירחמ ןפואב ותוועש םיקדבנמ תבכרומ Black Legion-ה"
+
+msgid "TeamNewBlacklegion.TeamName"
+msgstr "Black Legion"
+
+msgid "TeamNewBloodfist.TeamDescription"
+msgstr ".רתויו רתוי םיינלטק וכפהו ,תונכת יגורדש הנש ידמ םילבקמ Blood Fist ימחול ;ןיטולחל תיטנרביקכ תרכומש רינרוטב הדיחיה הצובקה"
+
+msgid "TeamNewBloodfist.TeamName"
+msgstr "Blood Fist"
+
+msgid "TeamNewFirestorm.TeamDescription"
+msgstr ".הלש רתויב םיבוטה םילייחה ןמ הצובק רינרוטל הנש לכב תחלוש ,Fire Storm ,םהלש תיליעה המיחלה תדיחי .םימחולכ הארילו דובכל םיכוז Mokara-ה"
+
+msgid "TeamNewFirestorm.TeamName"
+msgstr "Firestorm"
+
+msgid "TeamNewIronGuard.TeamDescription"
+msgstr ".Iron Guard ,הנשיה םתצובק תא ליבוהל ורזח Brock Lauren-ו תעכ .הצובק התוא לש הקוריפל ואיבה דקתשא רינרוטב םהלש םיהדמה דספהה תובקעב תוידדה תומשאהו תוימינפ תובירמ .רינרוטה ףולאכ ונוטלש תפוקתב Malcolm לא ורבח Brock Lauren-ו"
+
+msgid "TeamNewIronGuard.TeamName"
+msgstr "Iron Guard"
+
+msgid "TeamNewSunblade.TeamDescription"
+msgstr ".Luxor IV לעש םיכלמה קמעב חצנ ייחלו הרובקל הדיחיה םתווקת תא רינרוטב ןוחצינב םיאור םה .Desert Legion-ה יקיתוומו רבעשל שדקמ ירמושמ תבכרומ Sun Blade"
+
+msgid "TeamNewSunblade.TeamName"
+msgstr "Sun Blade"
+
+msgid "TeamNewSuperNova.TeamDescription"
+msgstr ".Izanagi Corporation-ל היתובוח תא עורפל ידכ רינרוטל הסנכנ ,יעיבשה ריכשה יצהמ ברח יריכש לש הצובק ,Super Nova"
+
+msgid "TeamNewSuperNova.TeamName"
+msgstr "Super Nova"
+
+msgid "TeamNightstalkers.TeamName"
+msgstr "Nightstalkers"
+
+msgid "TeamPainMachine.TeamName"
+msgstr "PainMachine"
+
+msgid "TeamSunBlades.TeamName"
+msgstr "SunBlades"
+
+msgid "TeamSupernova.TeamName"
+msgstr "Supernova"
+
+msgid "TeamThundercrash.TeamDescription"
+msgstr ".רינרוטה רמגל ןמזב רישכ תויהל יופצ ךא ,הרבעש הנשה לש תופילאה קחשמב גפסש העיצפ תעכ םקשמ Malcolm .Thunder Crash ,הנשיה ותצובק תא ליבוהל רזח Malcolm ,Brock Lauren-ו הצובקל םיקיתווה וירבחמ בטיה תרשקותמה הדירפה רחאל"
+
+msgid "TeamThundercrash.TeamName"
+msgstr "Thunder Crash"
+
+msgid "TeamVenom.TeamName"
+msgstr "Venom"
+
+msgid "TeamWarCry.TeamName"
+msgstr "WarCry"
+
+msgid "UT2003LadderInfo.CHAMP1.MenuName"
+msgstr "רינרוטה רמג יצח"
+
+msgid "UT2003LadderInfo.CHAMP2.MenuName"
+msgstr "רינרוטה רמג"
+
+msgid "UT2003LadderInfo.DM0.MenuName"
+msgstr "Deathmatch ךירדמ"
+
+msgid "UT2K4DMRoster.TeamName"
+msgstr "Death Match"
+
+msgid "UT2K4GameProfile.msgSpecialAward[0]"
+msgstr "Flak ףוק"
+
+msgid "UT2K4GameProfile.msgSpecialAward[1]"
+msgstr "ובמוק ןמא"
+
+msgid "UT2K4GameProfile.msgSpecialAward[2]"
+msgstr "םישאר דייצ"
+
+msgid "UT2K4GameProfile.msgSpecialAward[3]"
+msgstr "תוסירד ףוריט"
+
+msgid "UT2K4GameProfile.msgSpecialAward[4]"
+msgstr "רעשולש"
+
+msgid "UT2K4GameProfile.msgSpecialAward[5]"
+msgstr "עגפ אלל"
+
+msgid "UT2K4GameProfile.msgCheater"
+msgstr "!!!יאמר"
+
+msgid "UT2K4GameProfile.msgCredits"
+msgstr "םיטידרק"
+
+msgid "UT2K4GameProfile.msgCredit"
+msgstr "טידרק"
+
+msgid "UT2K4GameProfile.msgChallengeGame"
+msgstr "רגתא קחשמ"
+
+msgid "UT2K4GameProfile.msgAdditionalLadder"
+msgstr "ףסונ םלוס קחשמ"
+
+msgid "UT2K4GameProfile.msgMatch"
+msgstr "קחשמ"
+
+msgid "UT2K4GameProfile.msgLadderGame"
+msgstr "םלוס קחשמ"
+
+msgid "UT2K4GameProfile.msgChampionship"
+msgstr "תופילא"
+
+msgid "UT2K4LadderInfo.DM0.MenuName"
+msgstr "Deathmatch ךירדמ"
+
+msgid "xBlueFlagBase.ObjectiveName"
+msgstr "לוחכה לגדה"
+
+msgid "xBombDelivery.ObjectiveStringSuffix"
+msgstr "רעש "
+
+msgid "xBombHUDMessage.YouHaveFlagString"
+msgstr "!ביואה סיסבל ותוא אבה ,ךלצא רודכה"
+
+msgid "xBombHUDMessage.EnemyHasFlagString"
+msgstr "!ותוא רזחה ,רודכה תא שי ביואל"
+
+msgid "xBombMessage.ReturnBlue"
+msgstr "!רודכה תא ריזחה"
+
+msgid "xBombMessage.ReturnRed"
+msgstr "!רודכה תא ריזחה"
+
+msgid "xBombMessage.ReturnedBlue"
+msgstr "!רזחוה רודכה"
+
+msgid "xBombMessage.ReturnedRed"
+msgstr "!רזחוה רודכה"
+
+msgid "xBombMessage.CaptureBlue"
+msgstr "!רעש עלק"
+
+msgid "xBombMessage.CaptureRed"
+msgstr "!רעש עלק"
+
+msgid "xBombMessage.DroppedBlue"
+msgstr "!רודכה תא ליפה"
+
+msgid "xBombMessage.DroppedRed"
+msgstr "!רודכה תא ליפה"
+
+msgid "xBombMessage.HasBlue"
+msgstr "!רודכב קיזחמ"
+
+msgid "xBombMessage.HasRed"
+msgstr "!רודכב קיזחמ"
+
+msgid "xBombSpawn.ObjectiveName"
+msgstr "רודכה םוקימ"
+
+msgid "xBombingRun.BRPropText"
+msgstr "רודכב רזוח עגמ תייהשה"
+
+msgid "xBombingRun.BRPropText2"
+msgstr "Translocator-ה תא ןקורמ BallLauncher"
+
+msgid "xBombingRun.BRDescText"
+msgstr ".בוש ותוא םירהל לכויש ינפל רודכה תא קרזש ירחא תוינש המכ ןיתמהל בייח ןקחש ,ןמוסמ םא"
+
+msgid "xBombingRun.BRDescText2"
+msgstr ".)רודכה תא םירי וא סופתי רחא והשימש דע וא( בוש רגתשהל לכויש ינפל רודכה תא קרזש ירחא תוינש המכ ןיתמהל בייח ןקחש ,ןמוסמ םא"
+
+msgid "xBombingRun.BRHints<0>"
+msgstr ".הלוחכה הצובקה סיסבל ביתנה תא תוארל ידכ %1 %BASEPATH-בו המודאה הצובקה סיסבל ביתנה תא תוארל ידכ %0 %BASEPATH-ב שמתשהל רשפא"
+
+msgid "xBombingRun.BRHints<1>"
+msgstr ".)סנכנ התא םא( האושמה םוקימ לא דימ ךתוא תרגתשמ %:TFIRE%A לע הציחלש דועב ,האושמה תא הריזחמ %%FIRE לע תפסונ הציחל .ךלש Translocator-ה תאושמ תא רגשמ Translocator-ב ירי"
+
+msgid "xBombingRun.BRHints<2>"
+msgstr ".ןמוסמה הצובקה רבחל רודכה תא רוסמת %%FIRE לע הציחל .%%ALTFIRE לע הציחלב הצובק ירבחל ןווכל לוכי התא ,רודכה תא אשונ התאש ןמזב"
+
+msgid "xBombingRun.BRHints<3>"
+msgstr ".ולש תימינפה המלצמה ךרד תוארל ךל תרשפאמ Translocator-ה תא תקרזש ירחא %10 %SWITCHWEAPON לע הציחל"
+
+msgid "xBombingRun.BRHints<4>"
+msgstr ".ךלש םדוקה קשנה לא ךתוא ריזחת Translocator-ה םע תרגתשהש ירחא ץוחל ןיידע %%ALTFIRE-ש ןמזב %%FIRE לע הציחל"
+
+msgid "xBombingRun.GameName"
+msgstr "Bombing Run"
+
+msgid "xBombingRun.Description"
+msgstr ".גרהנ ותוא אשונש ןקחשה םא לופיי אוהו ,הצובק ירבחל רודכה תא רוסמל רשפא .קושיחה ךרד רודכה תא וכילשת םא תודוקנ 3-ו ,רודכה תא םיקיזחמ םתאשכ קושיחה ךרד וצפקת םא תודוקנ 7 ולבקת .ביואה תצובק לש קושיחה ךרד רודכה תרבעה ידי לע תודוקנ תרבוצ ךלש הצובקה .קחשמה תריז זכרמב ליחתמש רודכ שי בלש לכב"
+
+msgid "xCTFGame.GameName"
+msgstr "Capture the Flag"
+
+msgid "xCTFGame.Description"
+msgstr ".לגד תדיכל גישהל לכות ךלש הצובקהש ינפל )לפנש ירחא וב העיגנב( ותוא ריזחהל ךירצ ,חקלנ ךלש הצובקה לש לגדה םא .ותוא םירהל לוכי דחא לכו עקרקל לפונ לגדה ,גרהנ לגדה אשונ םא .םכלש לגדה לא ותרזחהו ביואה סיסבמ ביואה לגד תחיקל ידי לע לגד תודיכל גישהל הכירצ ךלש הצובקה"
+
+msgid "xDeathMatch.GameName"
+msgstr "DeathMatch"
+
+msgid "xDeathMatch.Description"
+msgstr ".חצנמ רתויב הובגה םילוסיחה רפסמ םע ןקחשה .גרהת וא גורה — םלוכ דגנ םלוכ"
+
+msgid "xDeathMessage.KilledString"
+msgstr "ידיב גרהנ"
+
+msgid "xDeathMessage.SomeoneString"
+msgstr "והשימ"
+
+msgid "xDomMessage.YouControlBothPointsString"
+msgstr "!תודוקנה יתשב תטלוש ךלש הצובקה"
+
+msgid "xDomMessage.EnemyControlsBothPointsString"
+msgstr "!תודוקנה יתשב טלוש ביואה"
+
+msgid "xDomPointA.PointName"
+msgstr "A"
+
+msgid "xDomPointA.ObjectiveName"
+msgstr "A הדוקנ"
+
+msgid "xDomPointB.PointName"
+msgstr "B"
+
+msgid "xDomPointB.ObjectiveName"
+msgstr "B הדוקנ"
+
+msgid "xDoubleDom.DDomPropsDisplayText[0]"
+msgstr "דוקינ דע ןמז"
+
+msgid "xDoubleDom.DDomPropsDisplayText[1]"
+msgstr "התבשה ךשמ"
+
+msgid "xDoubleDom.DDomPropDescText[0]"
+msgstr ".הדוקנ לבקל ידכ הטילשה תודוקנב קיזחהל ךירצ ןמז המכ עבוק"
+
+msgid "xDoubleDom.DDomPropDescText[1]"
+msgstr ".הגשוה הדוקנש ירחא תותבשומ הטילשה תודוקנ ןמז המכל עבוק"
+
+msgid "xDoubleDom.GameName"
+msgstr "Double Domination"
+
+msgid "xDoubleDom.Description"
+msgstr ".ילרטיינל תוספאתמ הטילשה תודוקנ ,דוקינה ירחא .ןהב העיגנב תודכלנ הטילש תודוקנ .תוינש רשע ךשמב הטילשה תודוקנ יתש לש הקזחהו הדיכל ידי לע הדוקנ תרבוצ ךלש הצובקה"
+
+msgid "xFallingVolume.LocationName"
+msgstr "ריוואב"
+
+msgid "xKillerMessagePlus.YouKilled"
+msgstr "תא תלסיח"
+
+msgid "xRedFlagBase.ObjectiveName"
+msgstr "םודאה לגדה"
+
+msgid "xTeamGame.GameName"
+msgstr "Team DeathMatch"
+
+msgid "xTeamGame.Description"
+msgstr ".תחצנמ רתויב הובגה ללוכה םילוסיחה רפסמ םע הצובקה .ברקה הדשב תונוילע לע תושתכתמ תוצובק יתש"
+
+msgid "xUtil.NoPreference"
+msgstr "קשנ תפדעה ןיא"
+
+msgid "xUtil.FavoriteWeapon"
+msgstr ":ףדעומ קשנ"
+
+msgid "xUtil.AgilityString"
+msgstr ":תוזירז"
+
+msgid "xUtil.TacticsString"
+msgstr ":הצובק תקיטקט"
+
+msgid "xUtil.AccuracyString"
+msgstr ":קויד"
+
+msgid "xUtil.AggressivenessString"
+msgstr ":תויביסרגא"
+
+msgid "xVehicleCTFGame.VCTFHints<0>"
+msgstr ".Raptor וא Manta ךותב לגדה תא תאשל רשפא יא"
+
+msgid "xVehicleCTFGame.GameName"
+msgstr "Vehicle CTF"
+
+msgid "xVehicleCTFGame.Description"
+msgstr ".לגדה תא תאשל םילוכי םייעקרק םיבכר קר !תבורעתב םיבכר םע קר ,יתרוסמה Capture the Flag ומכ"
+
+msgid "xVictimMessage.YouWereKilledBy"
+msgstr "ידיב תגרהנ"
+
+msgid "xVictimMessage.KilledByTrailer"
+msgstr "!"
+
+msgid "xVoicePack.AckString[0]"
+msgstr "רשאמ"
+
+msgid "xVoicePack.AckString[1]"
+msgstr "יתלביק"
+
+msgid "xVoicePack.AckString[2]"
+msgstr "הז לע ינא"
+
+msgid "xVoicePack.AckString[3]"
+msgstr "ר׳גור"
+
+msgid "xVoicePack.FFireString[0]"
+msgstr "!ךלש הצובקב ינא"
+
+msgid "xVoicePack.FFireString[1]"
+msgstr "!טוידיא ,ךלש הצובקב ינא"
+
+msgid "xVoicePack.FFireString[2]"
+msgstr "!הצובק התוא"
+
+msgid "xVoicePack.FFireAbbrev[1]"
+msgstr "!טוידיא ,ךלש הצובקב"
+
+msgid "xVoicePack.TauntString[0]"
+msgstr "םש ראשיתו"
+
+msgid "xVoicePack.TauntString[1]"
+msgstr "?תצק הצור ףסונ והשימ"
+
+msgid "xVoicePack.TauntString[2]"
+msgstr "!םוב"
+
+msgid "xVoicePack.TauntString[3]"
+msgstr "קתומ ,ףרשית"
+
+msgid "xVoicePack.TauntString[4]"
+msgstr "הבלכ ,תומת"
+
+msgid "xVoicePack.TauntString[5]"
+msgstr "הז תא לכאת"
+
+msgid "xVoicePack.TauntString[6]"
+msgstr "Nali ומכ םחלנ התא"
+
+msgid "xVoicePack.TauntString[7]"
+msgstr "?ךלש בוט יכה הז"
+
+msgid "xVoicePack.TauntString[8]"
+msgstr "תחתל יל קשנ"
+
+msgid "xVoicePack.TauntString[9]"
+msgstr "רזול"
+
+msgid "xVoicePack.TauntString[10]"
+msgstr "ילש תיבה"
+
+msgid "xVoicePack.TauntString[11]"
+msgstr "!רותב אבה"
+
+msgid "xVoicePack.TauntString[12]"
+msgstr "!ןכ וווא"
+
+msgid "xVoicePack.TauntString[13]"
+msgstr "Ownage"
+
+msgid "xVoicePack.TauntString[14]"
+msgstr "הארתנ"
+
+msgid "xVoicePack.TauntString[15]"
+msgstr "באכ חטב הז"
+
+msgid "xVoicePack.TauntString[16]"
+msgstr "תלעות רסח"
+
+msgid "xVoicePack.TauntString[17]"
+msgstr "הדלי ומכ קחשמ התא"
+
+msgid "xVoicePack.TauntString[18]"
+msgstr "תמ התא"
+
+msgid "xVoicePack.TauntString[19]"
+msgstr "?הז תא תבהא"
+
+msgid "xVoicePack.TauntString[20]"
+msgstr "הצורפ"
+
+msgid "xVoicePack.OrderString[0]"
+msgstr "סיסבה לע ןגה"
+
+msgid "xVoicePack.OrderString[1]"
+msgstr "תאזה הדמעה תא קזחה"
+
+msgid "xVoicePack.OrderString[2]"
+msgstr "סיסבה לע רעתסה"
+
+msgid "xVoicePack.OrderString[3]"
+msgstr "יילע הפח"
+
+msgid "xVoicePack.OrderString[4]"
+msgstr "דמשהו שפח"
+
+msgid "xVoicePack.OrderString[10]"
+msgstr "לגדה תא םהל חק"
+
+msgid "xVoicePack.OrderString[11]"
+msgstr "לגדה לע ןגה"
+
+msgid "xVoicePack.OrderString[12]"
+msgstr "אפלא תא ףוקת"
+
+msgid "xVoicePack.OrderString[13]"
+msgstr "ובארב תא ףוקת"
+
+msgid "xVoicePack.OrderString[14]"
+msgstr "רודכה תא חק"
+
+msgid "xVoicePack.OrderAbbrev[0]"
+msgstr "ןגה"
+
+msgid "xVoicePack.OrderAbbrev[2]"
+msgstr "ףוקת"
+
+msgid "xVoicePack.OtherString[0]"
+msgstr "!ןגומ אל סיסבה"
+
+msgid "xVoicePack.OtherString[1]"
+msgstr "!ונלש לגדה תא ריזחי והשימש"
+
+msgid "xVoicePack.OtherString[2]"
+msgstr "ילצא לגדה"
+
+msgid "xVoicePack.OtherString[3]"
+msgstr "ךתוא הסכמ ינא"
+
+msgid "xVoicePack.OtherString[4]"
+msgstr "!יב ועגפ"
+
+msgid "xVoicePack.OtherString[5]"
+msgstr "!לפנ שיא"
+
+msgid "xVoicePack.OtherString[6]"
+msgstr "%l ירמגל דבל ןאכ ינא"
+
+msgid "xVoicePack.OtherString[7]"
+msgstr "!ילילש"
+
+msgid "xVoicePack.OtherString[8]"
+msgstr "ילצא ונלש לגדה"
+
+msgid "xVoicePack.OtherString[9]"
+msgstr "%l הדמעב ינא"
+
+msgid "xVoicePack.OtherString[10]"
+msgstr "!סנכנ ינא"
+
+msgid "xVoicePack.OtherString[11]"
+msgstr "חטבואמ רוזאה"
+
+msgid "xVoicePack.OtherString[12]"
+msgstr "%l-ב אצמנ ביואה לגד אשונ"
+
+msgid "xVoicePack.OtherString[13]"
+msgstr "%l-ב יוביג ךירצ ינא"
+
+msgid "xVoicePack.OtherString[14]"
+msgstr "!םיסנכנ"
+
+msgid "xVoicePack.OtherString[15]"
+msgstr "%l-ב אצמנ ביואה לש רודכה אשונ"
+
+msgid "xVoicePack.OtherString[16]"
+msgstr "!תחטבואמ אפלא"
+
+msgid "xVoicePack.OtherString[17]"
+msgstr "!תחטבואמ ובארב"
+
+msgid "xVoicePack.OtherString[18]"
+msgstr "אפלא תא ףוקת"
+
+msgid "xVoicePack.OtherString[19]"
+msgstr "ובארב תא ףוקת"
+
+msgid "xVoicePack.OtherString[20]"
+msgstr "%l הפקתמ תחת סיסבה"
+
+msgid "xVoicePack.OtherString[21]"
+msgstr "!%l ונתוא םיסרוד"
+
+msgid "xVoicePack.OtherString[22]"
+msgstr "%l הדבכ הפקתמ תחת"
+
+msgid "xVoicePack.OtherString[23]"
+msgstr "אפלא תדוקנ לע ןגה"
+
+msgid "xVoicePack.OtherString[24]"
+msgstr "ובארב תדוקנ לע ןגה"
+
+msgid "xVoicePack.OtherString[25]"
+msgstr "רודכה תא חק"
+
+msgid "xVoicePack.OtherString[26]"
+msgstr "הנגהב ינא"
+
+msgid "xVoicePack.OtherString[27]"
+msgstr "הפקתהב ינא"
+
+msgid "xVoicePack.OtherString[28]"
+msgstr "אפלא תדוקנ תא חק"
+
+msgid "xVoicePack.OtherString[29]"
+msgstr "ובארב תדוקנ תא חק"
+
+msgid "xVoicePack.OtherString[30]"
+msgstr "שבוח"
+
+msgid "xVoicePack.OtherString[31]"
+msgstr "הפי"
+
+msgid "xVoicePack.OtherAbbrev[1]"
+msgstr "!לגדה תא וריזחת"
+
+msgid "xVoicePack.OtherAbbrev[2]"
+msgstr "ילצא לגדה"
+
+msgid "xVoicePack.OtherAbbrev[3]"
+msgstr "ךתוא הסכמ ינא"
+
+msgid "xVoicePack.OtherAbbrev[6]"
+msgstr "!ירמגל דבל"
+
+msgid "xVoicePack.OtherAbbrev[8]"
+msgstr "ילצא ונלש לגדה"
+
+msgid "xVoicePack.OtherAbbrev[9]"
+msgstr "הדמעב"
+
+msgid "xVoicePack.OtherAbbrev[12]"
+msgstr "ביואה לגד אשונ"
+
+msgid "xVoicePack.OtherAbbrev[13]"
+msgstr "יוביג ךירצ"
+
+msgid "xVoicePack.OtherAbbrev[15]"
+msgstr "ביואה לש רודכה אשונ"
+
+msgid "xVoicePack.OtherAbbrev[20]"
+msgstr "הפקתמ תחת סיסבה"
+
+msgid "xVoicePack.OtherAbbrev[21]"
+msgstr "ונתוא םיסרוד"
+
+msgid "xVoicePack.OtherAbbrev[22]"
+msgstr "הדבכ הפקתמ תחת"

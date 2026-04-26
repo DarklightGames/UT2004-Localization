@@ -1,0 +1,66 @@
+msgid ""
+msgstr ""
+"Language: en\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain\n"
+"Content-Transfer-Encoding: 8bit; charset=UTF-8\n"
+
+msgid "utvPrimaryMenu.Label1.Caption"
+msgstr "Total clients"
+
+msgid "utvPrimaryMenu.LabelD.Caption"
+msgstr "Delay"
+
+msgid "utvPrimaryMenu.LabelJP.Caption"
+msgstr "Join password"
+
+msgid "utvPrimaryMenu.LabelLP.Caption"
+msgstr "Listen port"
+
+msgid "utvPrimaryMenu.LabelMC.Caption"
+msgstr "Max clients"
+
+msgid "utvPrimaryMenu.LabelMute.Caption"
+msgstr "Show UTV Chat"
+
+msgid "utvPrimaryMenu.LabelNP.Caption"
+msgstr "Normal password"
+
+msgid "utvPrimaryMenu.LabelPP.Caption"
+msgstr "Primary password"
+
+msgid "utvPrimaryMenu.LabelSA.Caption"
+msgstr "Server address"
+
+msgid "utvPrimaryMenu.LabelSP.Caption"
+msgstr "Server port"
+
+msgid "utvPrimaryMenu.LabelTC.Caption"
+msgstr "tc"
+
+msgid "utvPrimaryMenu.LabelVP.Caption"
+msgstr "VIP password"
+
+msgid "utvPrimaryMenu.OkButton.Caption"
+msgstr "OK"
+
+msgid "utvPrimaryMenu.ResetButton.Caption"
+msgstr "Reset"
+
+msgid "utvPrimaryMenu.TitleText.Caption"
+msgstr "UTV2004 Primary settings"
+
+msgid "utvWatcherMenu.Label1.Caption"
+msgstr "View rotation"
+
+msgid "utvWatcherMenu.Label2.Caption"
+msgstr "Follow primary"
+
+msgid "utvWatcherMenu.Label3.Caption"
+msgstr "Show UTV Chat"
+
+msgid "utvWatcherMenu.OkButton.Caption"
+msgstr "OK"
+
+msgid "utvWatcherMenu.TitleText.Caption"
+msgstr "UTV2004 Watcher settings"

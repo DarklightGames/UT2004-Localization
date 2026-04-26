@@ -1,0 +1,30 @@
+msgid ""
+msgstr ""
+"Language: en\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain\n"
+"Content-Transfer-Encoding: 8bit; charset=UTF-8\n"
+
+msgid "LevelInfo0.Title"
+msgstr "Trite"
+
+msgid "LevelSummary.Title"
+msgstr "Trite"
+
+msgid "LevelSummary.Description"
+msgstr "Watch your back and stay alert in this abandoned facility or you may end up as cold as the steel which surrounds you..."
+
+msgid "ZoneInfo0.LocationName"
+msgstr "Flak Area"
+
+msgid "ZoneInfo1.LocationName"
+msgstr "UDamage Area"
+
+msgid "ZoneInfo2.LocationName"
+msgstr "Shield Room"
+
+msgid "ZoneInfo3.LocationName"
+msgstr "Sniper Rifle Area"
+
+msgid "ZoneInfo4.LocationName"
+msgstr "Shock Rifle Hall"

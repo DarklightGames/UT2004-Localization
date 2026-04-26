@@ -1,0 +1,96 @@
+msgid ""
+msgstr ""
+"Language: he\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain\n"
+"Content-Transfer-Encoding: 8bit; charset=UTF-8\n"
+
+msgid "LevelInfo0.Title"
+msgstr "Orbital2"
+
+msgid "LevelSummary.Title"
+msgstr "Orbital2"
+
+msgid "ZoneInfo0.LocationName"
+msgstr "לוחכה לגדה רדח"
+
+msgid "ZoneInfo1.LocationName"
+msgstr "לוחכה לגדה רדח"
+
+msgid "ZoneInfo10.LocationName"
+msgstr "יעצמאה רדחה"
+
+msgid "ZoneInfo11.LocationName"
+msgstr "םילוחכה Minigun-ה תומלוא"
+
+msgid "ZoneInfo12.LocationName"
+msgstr "םילוחכה םינותחתה תומלואה"
+
+msgid "ZoneInfo13.LocationName"
+msgstr "םילוחכה םינוילעה תומלואה"
+
+msgid "ZoneInfo14.LocationName"
+msgstr "םילוחכה םינותחתה תומלואה"
+
+msgid "ZoneInfo15.LocationName"
+msgstr "םודאה Link Gun-ה םלוא"
+
+msgid "ZoneInfo16.LocationName"
+msgstr "םימודאה םינוילעה תומלואה"
+
+msgid "ZoneInfo17.LocationName"
+msgstr "םודאה לגדה רדח"
+
+msgid "ZoneInfo18.LocationName"
+msgstr "םימודאה םינוילעה תומלואה"
+
+msgid "ZoneInfo19.LocationName"
+msgstr "םודאה Flak-ה רדח"
+
+msgid "ZoneInfo2.LocationName"
+msgstr "לוחכה לגדה רדח"
+
+msgid "ZoneInfo20.LocationName"
+msgstr "םימודאה םינותחתה תומלואה"
+
+msgid "ZoneInfo21.LocationName"
+msgstr "םימודאה Minigun-ה תומלוא"
+
+msgid "ZoneInfo22.LocationName"
+msgstr "םודאה לגדה רדח"
+
+msgid "ZoneInfo23.LocationName"
+msgstr "םודאה לגדה רדח"
+
+msgid "ZoneInfo24.LocationName"
+msgstr "םודאה לגדה רדח"
+
+msgid "ZoneInfo25.LocationName"
+msgstr "םימודאה םינותחתה תומלואה"
+
+msgid "ZoneInfo26.LocationName"
+msgstr "םימודאה םינוילעה תומלואה"
+
+msgid "ZoneInfo27.LocationName"
+msgstr "םימודאה Minigun-ה תומלוא"
+
+msgid "ZoneInfo3.LocationName"
+msgstr "לוחכה לגדה רדח"
+
+msgid "ZoneInfo4.LocationName"
+msgstr "יעצמאה רדחה"
+
+msgid "ZoneInfo5.LocationName"
+msgstr "םילוחכה םינוילעה תומלואה"
+
+msgid "ZoneInfo6.LocationName"
+msgstr "לוחכה Flak-ה רדח"
+
+msgid "ZoneInfo7.LocationName"
+msgstr "םילוחכה Minigun-ה תומלוא"
+
+msgid "ZoneInfo8.LocationName"
+msgstr "םילוחכה םינוילעה תומלואה"
+
+msgid "ZoneInfo9.LocationName"
+msgstr "םילוחכה םינוילעה תומלואה"

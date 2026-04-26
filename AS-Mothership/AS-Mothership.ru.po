@@ -1,0 +1,510 @@
+msgid ""
+msgstr ""
+"Language: ru\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain\n"
+"Content-Transfer-Encoding: 8bit; charset=UTF-8\n"
+
+msgid "Action_DISPLAYMESSAGE5.Message"
+msgstr "5..."
+
+msgid "Action_DISPLAYMESSAGE6.Message"
+msgstr "4..."
+
+msgid "Action_DISPLAYMESSAGE7.Message"
+msgstr "3..."
+
+msgid "Action_DISPLAYMESSAGE8.Message"
+msgstr "2..."
+
+msgid "Action_DISPLAYMESSAGE9.Message"
+msgstr "1..."
+
+msgid "Counter0.CompleteMessage"
+msgstr "Клапаны ядра открыты!"
+
+msgid "Counter2.CompleteMessage"
+msgstr "Энергетический щит деактивирован!!!"
+
+msgid "Counter3.CompleteMessage"
+msgstr "Двери и нижнее силовое поле деактивированы"
+
+msgid "Counter4.CompleteMessage"
+msgstr "Кондуркторы ядра уничтожены!!!"
+
+msgid "Counter5.CompleteMessage"
+msgstr "Силовое поле погрузочного ангара деактивировано!"
+
+msgid "Counter6.CompleteMessage"
+msgstr "Верхние силовые поля деактивированы!"
+
+msgid "DestroyVehicleObjective0.ObjectiveName"
+msgstr "Турели стражей"
+
+msgid "DestroyVehicleObjective0.DestructionMessage"
+msgstr "Страж уничтожен!"
+
+msgid "DestroyVehicleObjective0.ObjectiveDescription"
+msgstr "Уничтожить турели стражей"
+
+msgid "DestroyVehicleObjective0.Objective_Info_Attacker"
+msgstr "Уничтожить стража"
+
+msgid "DestroyVehicleObjective0.Objective_Info_Defender"
+msgstr "Защищайте стража"
+
+msgid "DestroyVehicleObjective1.ObjectiveName"
+msgstr "Турели стражей"
+
+msgid "DestroyVehicleObjective1.DestructionMessage"
+msgstr "Страж уничтожен!"
+
+msgid "DestroyVehicleObjective1.LocationPrefix"
+msgstr "Нижний ярус корпуса"
+
+msgid "DestroyVehicleObjective1.ObjectiveDescription"
+msgstr "Уничтожить турели стражей"
+
+msgid "DestroyVehicleObjective1.Objective_Info_Attacker"
+msgstr "Уничтожить стража"
+
+msgid "DestroyVehicleObjective1.Objective_Info_Defender"
+msgstr "Защищайте стража"
+
+msgid "DestroyVehicleObjective2.ObjectiveName"
+msgstr "Турели стражей"
+
+msgid "DestroyVehicleObjective2.DestructionMessage"
+msgstr "Страж уничтожен!"
+
+msgid "DestroyVehicleObjective2.ObjectiveDescription"
+msgstr "Уничтожить турели стражей"
+
+msgid "DestroyVehicleObjective2.Objective_Info_Attacker"
+msgstr "Уничтожить стража"
+
+msgid "DestroyVehicleObjective2.Objective_Info_Defender"
+msgstr "Защищайте стража"
+
+msgid "DestroyableObjective_SM0.ObjectiveName"
+msgstr "Обход энергосистемы"
+
+msgid "DestroyableObjective_SM0.DestructionMessage"
+msgstr "Обход энергосистемы уничтожен..."
+
+msgid "DestroyableObjective_SM0.ObjectiveDescription"
+msgstr "Уничтожить обход лазерного поля"
+
+msgid "DestroyableObjective_SM0.Objective_Info_Attacker"
+msgstr "Уничтожьте обход энергосистемы"
+
+msgid "DestroyableObjective_SM0.Objective_Info_Defender"
+msgstr "Защищайте обход энергосистемы"
+
+msgid "DestroyableObjective_SM1.ObjectiveName"
+msgstr "Генератор верхнего щита"
+
+msgid "DestroyableObjective_SM1.DestructionMessage"
+msgstr "Генератор щита уничтожен"
+
+msgid "DestroyableObjective_SM1.ObjectiveDescription"
+msgstr "Уничтожить генераторы щита"
+
+msgid "DestroyableObjective_SM1.Objective_Info_Attacker"
+msgstr "Уничтожьте генератор верхнего щита"
+
+msgid "DestroyableObjective_SM1.Objective_Info_Defender"
+msgstr "Защищайте генератор верхнего щита"
+
+msgid "DestroyableObjective_SM2.ObjectiveName"
+msgstr "Генератор верхнего щита"
+
+msgid "DestroyableObjective_SM2.DestructionMessage"
+msgstr "Генератор щита уничтожен"
+
+msgid "DestroyableObjective_SM2.ObjectiveDescription"
+msgstr "Уничтожить генераторы щита"
+
+msgid "DestroyableObjective_SM2.Objective_Info_Attacker"
+msgstr "Уничтожьте генератор верхнего щита"
+
+msgid "DestroyableObjective_SM2.Objective_Info_Defender"
+msgstr "Защищайте генератор верхнего щита"
+
+msgid "DestroyableObjective_SM3.ObjectiveName"
+msgstr "Нижний генератор щита"
+
+msgid "DestroyableObjective_SM3.DestructionMessage"
+msgstr "Генератор щита уничтожен"
+
+msgid "DestroyableObjective_SM3.ObjectiveDescription"
+msgstr "Уничтожить нижний генератор щита"
+
+msgid "DestroyableObjective_SM3.Objective_Info_Attacker"
+msgstr "Уничтожьте нижний генератор щита"
+
+msgid "DestroyableObjective_SM3.Objective_Info_Defender"
+msgstr "Защищайте нижний генератор щита "
+
+msgid "DestroyableObjective_SM4.ObjectiveName"
+msgstr "Кондукторы ядра..."
+
+msgid "DestroyableObjective_SM4.DestructionMessage"
+msgstr "Кондуктор уничтожен!!!"
+
+msgid "DestroyableObjective_SM4.ObjectiveDescription"
+msgstr "Уничтожьте кондуктор ядра"
+
+msgid "DestroyableObjective_SM4.Objective_Info_Attacker"
+msgstr "Уничтожьте кондуктор"
+
+msgid "DestroyableObjective_SM4.Objective_Info_Defender"
+msgstr "Защищайте кондуктор"
+
+msgid "DestroyableObjective_SM5.ObjectiveName"
+msgstr "Обход энергосистемы"
+
+msgid "DestroyableObjective_SM5.DestructionMessage"
+msgstr "Обход энергосистемы уничтожен..."
+
+msgid "DestroyableObjective_SM5.ObjectiveDescription"
+msgstr "Уничтожить Обход энергосистемы"
+
+msgid "DestroyableObjective_SM5.Objective_Info_Attacker"
+msgstr "Уничтожьте обход энергосистемы"
+
+msgid "DestroyableObjective_SM5.Objective_Info_Defender"
+msgstr "Защищайте обход энергосистемы"
+
+msgid "DestroyableObjective_SM6.ObjectiveName"
+msgstr "Кондукторы ядра..."
+
+msgid "DestroyableObjective_SM6.DestructionMessage"
+msgstr "Кондуктор уничтожен!!!"
+
+msgid "DestroyableObjective_SM6.ObjectiveDescription"
+msgstr "Уничтожьте кондуктор ядра"
+
+msgid "DestroyableObjective_SM6.Objective_Info_Attacker"
+msgstr "Уничтожьте кондуктор"
+
+msgid "DestroyableObjective_SM6.Objective_Info_Defender"
+msgstr "Защищайте кондуктор"
+
+msgid "HoldObjective0.ObjectiveName"
+msgstr "Панели ядра."
+
+msgid "HoldObjective0.DestructionMessage"
+msgstr "Блокиратор люка №1 открыт!"
+
+msgid "HoldObjective0.ObjectiveDescription"
+msgstr "Панели ядра"
+
+msgid "HoldObjective0.Objective_Info_Attacker"
+msgstr "Используйте панели для доступа к ядру"
+
+msgid "HoldObjective0.Objective_Info_Defender"
+msgstr "Не дайте противнику воспользоваться панелями"
+
+msgid "HoldObjective1.ObjectiveName"
+msgstr "Панели ядра."
+
+msgid "HoldObjective1.DestructionMessage"
+msgstr "Блокиратор люка №2 открыт!"
+
+msgid "HoldObjective1.ObjectiveDescription"
+msgstr "Панели ядра"
+
+msgid "HoldObjective1.Objective_Info_Attacker"
+msgstr "Используйте панели для доступа к ядру"
+
+msgid "HoldObjective1.Objective_Info_Defender"
+msgstr "Не дайте противнику воспользоваться панелями"
+
+msgid "InfoPod2.POD_Message"
+msgstr "Нижние Внутренние Турели"
+
+msgid "InfoPod3.POD_Message"
+msgstr "Связующая пушка"
+
+msgid "InfoPod4.POD_Message"
+msgstr "Турели посадочной палубы"
+
+msgid "InfoPod5.POD_Message"
+msgstr "Верхние Внутренние Турели"
+
+msgid "InfoPod6.POD_Message"
+msgstr "Верхние Внешние Турели"
+
+msgid "InfoPod7.POD_Message"
+msgstr "Нижние Внешние Турели"
+
+msgid "InfoPod8.POD_Message"
+msgstr "Связующая пушка"
+
+msgid "LevelInfo0.Title"
+msgstr "Mothership Assault"
+
+msgid "LevelSummary.Title"
+msgstr "Mothership Assault"
+
+msgid "LevelSummary.Description"
+msgstr "Первый контакт с расой Скаарджей произошёл во время операции по поиску тюремного транспортника Vortex Rikers на планете На Пали. В течение года Скаарджи оттеснили человечество на грань уничтожения. Данный сценарий воссоздаёт финальную битву за Землю и ошеломляющую победу человечества перед лицом неминуемого поражения. Флагманский корабль Скаарджей вышел на орбиту Земли и начал массированную бомбардировку планеты в рамках подготовки к финальной высадке. В ходе дерзкой самоубийственной миссии силы людей атаковали Флагманский корабль на лёгких одноместных истребителях, надеясь использовать уязвимость в защите, выявленную в ходе анализа."
+
+msgid "MessageTrigger15.Message"
+msgstr "Приготовьтесь к атаке!!!"
+
+msgid "MessageTrigger17.Message"
+msgstr "Приготовьтесь к обороне!!!"
+
+msgid "ProximityObjective0.ObjectiveName"
+msgstr "Посадочная палуба"
+
+msgid "ProximityObjective0.DestructionMessage"
+msgstr "Атакующие проникли на корабль!"
+
+msgid "ProximityObjective0.ObjectiveDescription"
+msgstr "Проникните в корабль Скаарджей через посадочную палубу"
+
+msgid "ProximityObjective0.Objective_Info_Attacker"
+msgstr "Продвигайтесь к посадочной палубе"
+
+msgid "ProximityObjective0.Objective_Info_Defender"
+msgstr "Не дайте людям приземлиться на палубе"
+
+msgid "SceneSubtitles0.SubTitles<0>"
+msgstr "Первый контакт с расой Скаарджей произошёл во время обнаружения тюремного транспортника Vortex Rikers на На Пали.        "
+
+msgid "SceneSubtitles0.SubTitles<1>"
+msgstr "Всего за год Скаарджи оттеснили человечество на грань уничтожения."
+
+msgid "SceneSubtitles0.SubTitles<2>"
+msgstr "Данный сценарий воссоздаёт финальную битву за Землю и ошеломляющую победу человечества перед лицом неминуемого поражения."
+
+msgid "SceneSubtitles0.SubTitles<3>"
+msgstr "Флагманский корабль Скаарджей вышел на орбиту Земли и начал массированную бомбардировку планеты в рамках подготовки к финальной высадке."
+
+msgid "SceneSubtitles0.SubTitles<4>"
+msgstr "В ходе дерзкой самоубийственной миссии люди атаковали Флагманский корабль Скаарджей на лёгких одноместных истребителях, надеясь использовать уязвимость в защите, выявленную в ходе анализа."
+
+msgid "SceneSubtitles0.SubTitles<5>"
+msgstr "Уничтожьте генератор в нижней части Флагманского корабля Скаарджей, чтобы деактивировать верхние силовые поля."
+
+msgid "SceneSubtitles0.SubTitles<6>"
+msgstr "После этого направляйтесь вверх, в основной корпус Флагманский корабля Скаарджей. "
+
+msgid "SceneSubtitles0.SubTitles<7>"
+msgstr "Уничтожьте верхние генераторы, чтобы деактивировать защиту посадочной палубы."
+
+msgid "SceneSubtitles0.SubTitles<8>"
+msgstr "Продолжайте движение и совершите посадку в доке Флагманского."
+
+msgid "SceneSubtitles0.SubTitles<9>"
+msgstr "Оказавшись на борту, переходите в следующий сектор."
+
+msgid "SceneSubtitles0.SubTitles<10>"
+msgstr "Для прохода в грузовой отсек необходимо уничтожить два механизма перенаправления энергии."
+
+msgid "SceneSubtitles0.SubTitles<11>"
+msgstr "Ядро находится за мостиком."
+
+msgid "SceneSubtitles0.SubTitles<12>"
+msgstr "В грузовом отсеке вас поджидают три стража."
+
+msgid "SceneSubtitles0.SubTitles<13>"
+msgstr "Уничтожение стражей - единственный способ продвинуться дальше."
+
+msgid "SceneSubtitles0.SubTitles<14>"
+msgstr "Силовые поля деактивируются после уничтожения всех трех стражей."
+
+msgid "SceneSubtitles0.SubTitles<15>"
+msgstr "Пройдите через мостик к ядру."
+
+msgid "SceneSubtitles0.SubTitles<16>"
+msgstr "Активируйте панели, чтобы открыть блокираторы люков."
+
+msgid "SceneSubtitles0.SubTitles<17>"
+msgstr "После активации панелей уничтожьте два проводника энергетического ядра, чтобы дестабилизировать его."
+
+msgid "Trigger_ASMessageTrigger14.Message"
+msgstr "Силовое поле отключено..."
+
+msgid "Trigger_ASMessageTrigger15.Message"
+msgstr "Разблокируйте ядро!"
+
+msgid "Trigger_ASMessageTrigger3.Message"
+msgstr "Люки ядра открыты!..."
+
+msgid "Trigger_ASMessageTrigger4.Message"
+msgstr "Верхние силовые поля отключены..."
+
+msgid "Trigger_ASMessageTrigger5.Message"
+msgstr "Атакующие приземлились!!!"
+
+msgid "Trigger_ASMessageTrigger7.Message"
+msgstr "Атакующие прошли к ядру!!!"
+
+msgid "Trigger_ASMessageTrigger8.Message"
+msgstr "Ядро дестабилизировано!"
+
+msgid "Trigger_ASMessageTrigger9.Message"
+msgstr "Защитное поле посадочной палубы отключено"
+
+msgid "ZoneInfo1.LocationName"
+msgstr "Правый коридор гравитационного двигателя"
+
+msgid "ZoneInfo10.LocationName"
+msgstr "Генератор энергии Nº2"
+
+msgid "ZoneInfo12.LocationName"
+msgstr "Ядро"
+
+msgid "ZoneInfo13.LocationName"
+msgstr "Правая шахта"
+
+msgid "ZoneInfo14.LocationName"
+msgstr "Основная средняя шахта"
+
+msgid "ZoneInfo16.LocationName"
+msgstr "Ядро (снаружи)"
+
+msgid "ZoneInfo17.LocationName"
+msgstr "Ядро (снаружи)"
+
+msgid "ZoneInfo18.LocationName"
+msgstr "Внутренняя верхняя шахта"
+
+msgid "ZoneInfo19.LocationName"
+msgstr "Ядро (снаружи)"
+
+msgid "ZoneInfo2.LocationName"
+msgstr "В космосе"
+
+msgid "ZoneInfo20.LocationName"
+msgstr "Нижний перекрёсток"
+
+msgid "ZoneInfo21.LocationName"
+msgstr "Точка появления защитников (обходной путь)"
+
+msgid "ZoneInfo22.LocationName"
+msgstr "Точка появления защитников (обходной путь)"
+
+msgid "ZoneInfo23.LocationName"
+msgstr "Грузовой трюм"
+
+msgid "ZoneInfo24.LocationName"
+msgstr "Грузовой трюм"
+
+msgid "ZoneInfo25.LocationName"
+msgstr "Грузовой трюм"
+
+msgid "ZoneInfo26.LocationName"
+msgstr "Грузовой трюм"
+
+msgid "ZoneInfo27.LocationName"
+msgstr "Точка появления защитников (обходной путь)"
+
+msgid "ZoneInfo28.LocationName"
+msgstr "Ангар для истребителей."
+
+msgid "ZoneInfo29.LocationName"
+msgstr "Коридор грузового трюма"
+
+msgid "ZoneInfo3.LocationName"
+msgstr "Шахта генератора (нижний сектор)"
+
+msgid "ZoneInfo30.LocationName"
+msgstr "Шахта лифта"
+
+msgid "ZoneInfo31.LocationName"
+msgstr "Лифтовой шлюз"
+
+msgid "ZoneInfo32.LocationName"
+msgstr "Левый верхний мостик грузового отсека"
+
+msgid "ZoneInfo33.LocationName"
+msgstr "Правый верхний мостик грузового отсека"
+
+msgid "ZoneInfo34.LocationName"
+msgstr "Лифтовой шлюз"
+
+msgid "ZoneInfo35.LocationName"
+msgstr "Зал обхода энергосистемы"
+
+msgid "ZoneInfo36.LocationName"
+msgstr "Левый коридор"
+
+msgid "ZoneInfo37.LocationName"
+msgstr "Посадочная палуба атакующих"
+
+msgid "ZoneInfo38.LocationName"
+msgstr "Правый коридор"
+
+msgid "ZoneInfo39.LocationName"
+msgstr "Верхний шлюз обхода энергосистемы"
+
+msgid "ZoneInfo4.LocationName"
+msgstr "Посадочная палуба защитников"
+
+msgid "ZoneInfo40.LocationName"
+msgstr "Проход к ядру"
+
+msgid "ZoneInfo41.LocationName"
+msgstr "Ядро (снаружи)"
+
+msgid "ZoneInfo42.LocationName"
+msgstr "Левый проход к мостику ядра"
+
+msgid "ZoneInfo43.LocationName"
+msgstr "Отсек гравитационного двигателя Nº1"
+
+msgid "ZoneInfo44.LocationName"
+msgstr "Левый коридор гравитационного двигателя"
+
+msgid "ZoneInfo45.LocationName"
+msgstr "Правый коридор гравитационного двигателя"
+
+msgid "ZoneInfo46.LocationName"
+msgstr "Отсек гравитационного двигателя Nº2"
+
+msgid "ZoneInfo47.LocationName"
+msgstr "Правый проход к мостику ядра"
+
+msgid "ZoneInfo48.LocationName"
+msgstr "Правый проход к мостику ядра"
+
+msgid "ZoneInfo49.LocationName"
+msgstr "Грузовой трюм"
+
+msgid "ZoneInfo5.LocationName"
+msgstr "Генератор энергии Nº1"
+
+msgid "ZoneInfo50.LocationName"
+msgstr "Коридор грузового отсека"
+
+msgid "ZoneInfo51.LocationName"
+msgstr "Правый коридор гравитационного двигателя"
+
+msgid "ZoneInfo52.LocationName"
+msgstr "Левый проход к мостику ядра"
+
+msgid "ZoneInfo53.LocationName"
+msgstr "Правый коридор гравитационного двигателя"
+
+msgid "ZoneInfo54.LocationName"
+msgstr "Правый коридор гравитационного двигателя"
+
+msgid "ZoneInfo55.LocationName"
+msgstr "Коридор грузового отсека"
+
+msgid "ZoneInfo6.LocationName"
+msgstr "Посадочная палуба"
+
+msgid "ZoneInfo7.LocationName"
+msgstr "Посадочная палуба"
+
+msgid "ZoneInfo8.LocationName"
+msgstr "Посадочная палуба защитников"
+
+msgid "ZoneInfo9.LocationName"
+msgstr "Левая шахта"

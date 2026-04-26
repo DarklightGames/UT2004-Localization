@@ -1,0 +1,51 @@
+msgid ""
+msgstr ""
+"Language: es\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain\n"
+"Content-Transfer-Encoding: 8bit; charset=UTF-8\n"
+
+msgid "LevelInfo0.Title"
+msgstr "Fuego Cruzado"
+
+msgid "LevelSummary.Title"
+msgstr "Fuego Cruzado"
+
+msgid "LevelSummary.Description"
+msgstr "En 2352, una erupción volcánica anómala en las afueras de Jerusalén desenterró parcialmente una ciudad muy por debajo de la ciudad perdida de Ekron. Cuatro años de intensas excavaciones revelaron una civilización anterior a toda la historia humana conocida. Tras ser comprada por la corporación Liandri, las almas de los combatientes de la arena se unen ahora a los muertos olvidados de un pasado que no se recuerda."
+
+msgid "Volume10.LocationName"
+msgstr "Nodo Central (8)"
+
+msgid "Volume11.LocationName"
+msgstr "Base Roja"
+
+msgid "Volume12.LocationName"
+msgstr "Base Azul"
+
+msgid "Volume13.LocationName"
+msgstr "Nodo Norte Medio (7)"
+
+msgid "Volume14.LocationName"
+msgstr "Nodo Sur Medio (6)"
+
+msgid "Volume15.LocationName"
+msgstr "Nodo Principal Rojo Noroeste (9)"
+
+msgid "Volume16.LocationName"
+msgstr "Nodo Principal Azul Suroeste (3)"
+
+msgid "Volume17.LocationName"
+msgstr "Nodo Principal Azul Oeste (2)"
+
+msgid "Volume18.LocationName"
+msgstr "Nodo Principal Rojo Este (1)"
+
+msgid "Volume4.LocationName"
+msgstr "Nodo Este (5)"
+
+msgid "Volume7.LocationName"
+msgstr "Nodo Este (4)"
+
+msgid "ZoneInfo0.LocationName"
+msgstr "Exterior"

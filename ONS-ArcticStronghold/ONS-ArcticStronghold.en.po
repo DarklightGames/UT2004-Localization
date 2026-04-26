@@ -1,0 +1,81 @@
+msgid ""
+msgstr ""
+"Language: en\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain\n"
+"Content-Transfer-Encoding: 8bit; charset=UTF-8\n"
+
+msgid "LevelInfo0.Title"
+msgstr "Arctic Stronghold"
+
+msgid "LevelSummary.Title"
+msgstr "Arctic Stronghold"
+
+msgid "LevelSummary.Description"
+msgstr "Stationed at 24,000 feet and veiled behind blinding fog and constant snow, Arctic Stronghold provided the perfect place to conduct unsanctioned military experiments for use against the Skaarj. Restructured for Onslaught, this arena allows several paths to your enemy, and countless paths to death for the foolish or unwary."
+
+msgid "Volume0.LocationName"
+msgstr "Red Base"
+
+msgid "Volume1.LocationName"
+msgstr "Red Base"
+
+msgid "Volume10.LocationName"
+msgstr "Blue Base"
+
+msgid "Volume11.LocationName"
+msgstr "Blue Base"
+
+msgid "Volume12.LocationName"
+msgstr "Blue Base"
+
+msgid "Volume13.LocationName"
+msgstr "Below East Bridge"
+
+msgid "Volume14.LocationName"
+msgstr "Blue Base"
+
+msgid "Volume15.LocationName"
+msgstr "North Node (4)"
+
+msgid "Volume16.LocationName"
+msgstr "East Node (2)"
+
+msgid "Volume17.LocationName"
+msgstr "Central Node (5)"
+
+msgid "Volume18.LocationName"
+msgstr "South Node (1)"
+
+msgid "Volume19.LocationName"
+msgstr "West Node (3)"
+
+msgid "Volume2.LocationName"
+msgstr "Red Base"
+
+msgid "Volume20.LocationName"
+msgstr "Bridge"
+
+msgid "Volume3.LocationName"
+msgstr "Red Base"
+
+msgid "Volume4.LocationName"
+msgstr "Red Base"
+
+msgid "Volume5.LocationName"
+msgstr "Red Base"
+
+msgid "Volume6.LocationName"
+msgstr "Red Base"
+
+msgid "Volume7.LocationName"
+msgstr "Blue Base"
+
+msgid "Volume8.LocationName"
+msgstr "Blue Base"
+
+msgid "Volume9.LocationName"
+msgstr "Blue Base"
+
+msgid "ZoneInfo0.LocationName"
+msgstr "Outside"

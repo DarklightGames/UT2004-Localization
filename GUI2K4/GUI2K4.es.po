@@ -1,0 +1,5718 @@
+msgid ""
+msgstr ""
+"Language: es\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain\n"
+"Content-Transfer-Encoding: 8bit; charset=UTF-8\n"
+
+msgid "AdminPanelLogin.WaitingForLoginText"
+msgstr "Espera mientras se verifica tu identificación..."
+
+msgid "AdminPanelLogin.PanelCaption"
+msgstr "Acceso"
+
+msgid "AdminPanelLogin.LoginButton.Caption"
+msgstr "ACCESO"
+
+msgid "AdminPanelLogin.LoginNameEditbox.Caption"
+msgstr "Nombre de Acceso:"
+
+msgid "AdminPanelLogin.LoginNameEditbox.Hint"
+msgstr "Introduce tu nombre de usuario administrativo"
+
+msgid "AdminPanelLogin.LoginPasswordEditBox.Caption"
+msgstr "Contraseña:"
+
+msgid "AdminPanelLogin.LoginPasswordEditBox.Hint"
+msgstr "Introduce tu contraseña administrativa"
+
+msgid "AdminPanelLogin.LogoutButton.Caption"
+msgstr "CERRAR SESIÓN"
+
+msgid "AdminPanelMaps.PanelCaption"
+msgstr "Mapas"
+
+msgid "AdminPanelPlayers.PanelCaption"
+msgstr "Jugadores"
+
+msgid "AdminPanelPlayers.BanButton.Caption"
+msgstr "Vetar"
+
+msgid "AdminPanelPlayers.BanButton.Hint"
+msgstr "Vetar a este jugador"
+
+msgid "AdminPanelPlayers.KickButton.Caption"
+msgstr "Expulsar"
+
+msgid "AdminPanelPlayers.KickButton.Hint"
+msgstr "Expulsar a este jugador"
+
+msgid "ControlBinder.BindingLabel[0]"
+msgstr "Movimiento"
+
+msgid "ControlBinder.BindingLabel[1]"
+msgstr "Avanzar"
+
+msgid "ControlBinder.BindingLabel[2]"
+msgstr "Retroceder"
+
+msgid "ControlBinder.BindingLabel[3]"
+msgstr "Desplazamiento Lateral Izdo."
+
+msgid "ControlBinder.BindingLabel[4]"
+msgstr "Desplazamiento Lateral Dcho."
+
+msgid "ControlBinder.BindingLabel[5]"
+msgstr "Saltar"
+
+msgid "ControlBinder.BindingLabel[6]"
+msgstr "Caminar"
+
+msgid "ControlBinder.BindingLabel[7]"
+msgstr "Agacharse"
+
+msgid "ControlBinder.BindingLabel[8]"
+msgstr "Alternar Desplazamiento Lateral"
+
+msgid "ControlBinder.BindingLabel[9]"
+msgstr "Vistas"
+
+msgid "ControlBinder.BindingLabel[10]"
+msgstr "Girar a la Izquierda"
+
+msgid "ControlBinder.BindingLabel[11]"
+msgstr "Girar a la Derecha"
+
+msgid "ControlBinder.BindingLabel[12]"
+msgstr "Mirar Hacia Arriba"
+
+msgid "ControlBinder.BindingLabel[13]"
+msgstr "Mirar Hacia Abajo"
+
+msgid "ControlBinder.BindingLabel[14]"
+msgstr "Centrar Vista"
+
+msgid "ControlBinder.BindingLabel[15]"
+msgstr "Alternar Vista 3º Persona"
+
+msgid "ControlBinder.BindingLabel[16]"
+msgstr "Alternar Modo Cámara"
+
+msgid "ControlBinder.BindingLabel[17]"
+msgstr "Armas"
+
+msgid "ControlBinder.BindingLabel[18]"
+msgstr "Disparo"
+
+msgid "ControlBinder.BindingLabel[19]"
+msgstr "Disparo Alternativo"
+
+msgid "ControlBinder.BindingLabel[20]"
+msgstr "Arrojar Arma"
+
+msgid "ControlBinder.BindingLabel[21]"
+msgstr "Mejor Arma"
+
+msgid "ControlBinder.BindingLabel[22]"
+msgstr "Arma Siguiente"
+
+msgid "ControlBinder.BindingLabel[23]"
+msgstr "Arma Anterior"
+
+msgid "ControlBinder.BindingLabel[24]"
+msgstr "Última Arma"
+
+msgid "ControlBinder.BindingLabel[25]"
+msgstr "Selección de Armas"
+
+msgid "ControlBinder.BindingLabel[26]"
+msgstr "Súper Arma"
+
+msgid "ControlBinder.BindingLabel[27]"
+msgstr "Cañón Protector"
+
+msgid "ControlBinder.BindingLabel[28]"
+msgstr "Rifle de Asalto"
+
+msgid "ControlBinder.BindingLabel[29]"
+msgstr "Bio Rifle"
+
+msgid "ControlBinder.BindingLabel[30]"
+msgstr "Rifle de Choque"
+
+msgid "ControlBinder.BindingLabel[31]"
+msgstr "Arma Enlazadora"
+
+msgid "ControlBinder.BindingLabel[32]"
+msgstr "Ametralladora"
+
+msgid "ControlBinder.BindingLabel[33]"
+msgstr "Cañón Antiaéreo"
+
+msgid "ControlBinder.BindingLabel[34]"
+msgstr "Lanzacohetes"
+
+msgid "ControlBinder.BindingLabel[35]"
+msgstr "Arma Eléctrica"
+
+msgid "ControlBinder.BindingLabel[36]"
+msgstr "Translocalizador"
+
+msgid "ControlBinder.BindingLabel[37]"
+msgstr "Comunicación"
+
+msgid "ControlBinder.BindingLabel[38]"
+msgstr "Charla"
+
+msgid "ControlBinder.BindingLabel[39]"
+msgstr "Charla en Equipo"
+
+msgid "ControlBinder.BindingLabel[40]"
+msgstr "Salón de Charla en el Juego"
+
+msgid "ControlBinder.BindingLabel[41]"
+msgstr "Menú de Diálogo"
+
+msgid "ControlBinder.BindingLabel[42]"
+msgstr "Activar Micrófono"
+
+msgid "ControlBinder.BindingLabel[43]"
+msgstr "Hablar en Canal Público"
+
+msgid "ControlBinder.BindingLabel[44]"
+msgstr "Hablar en Canal Local"
+
+msgid "ControlBinder.BindingLabel[45]"
+msgstr "Hablar en Canal de Equipo"
+
+msgid "ControlBinder.BindingLabel[46]"
+msgstr "Alternar Canal Público"
+
+msgid "ControlBinder.BindingLabel[47]"
+msgstr "Alternar Canal Local"
+
+msgid "ControlBinder.BindingLabel[48]"
+msgstr "Alternar Canal de Equipo"
+
+msgid "ControlBinder.BindingLabel[49]"
+msgstr "Provocaciones"
+
+msgid "ControlBinder.BindingLabel[50]"
+msgstr "Mov. Pélvico"
+
+msgid "ControlBinder.BindingLabel[51]"
+msgstr "Palmada en Culo"
+
+msgid "ControlBinder.BindingLabel[52]"
+msgstr "Degollamiento"
+
+msgid "ControlBinder.BindingLabel[53]"
+msgstr "Jactarse"
+
+msgid "ControlBinder.BindingLabel[54]"
+msgstr "Monitor Frontal (HUD)"
+
+msgid "ControlBinder.BindingLabel[55]"
+msgstr "Aumentar MF/HUD"
+
+msgid "ControlBinder.BindingLabel[56]"
+msgstr "Reducir MF/HUD"
+
+msgid "ControlBinder.BindingLabel[57]"
+msgstr "Mostrar Mapa de Radar"
+
+msgid "ControlBinder.BindingLabel[58]"
+msgstr "Alternar Marcador"
+
+msgid "ControlBinder.BindingLabel[59]"
+msgstr "Marcador"
+
+msgid "ControlBinder.BindingLabel[60]"
+msgstr "Juego"
+
+msgid "ControlBinder.BindingLabel[61]"
+msgstr "Usar"
+
+msgid "ControlBinder.BindingLabel[62]"
+msgstr "Pausa"
+
+msgid "ControlBinder.BindingLabel[63]"
+msgstr "Captura de Pantalla"
+
+msgid "ControlBinder.BindingLabel[64]"
+msgstr "Encontrar Base Roja"
+
+msgid "ControlBinder.BindingLabel[65]"
+msgstr "Encontrar Base Azul"
+
+msgid "ControlBinder.BindingLabel[66]"
+msgstr "Objeto Siguiente de Inventorio"
+
+msgid "ControlBinder.BindingLabel[67]"
+msgstr "Objeto Anterior de Inventorio"
+
+msgid "ControlBinder.BindingLabel[68]"
+msgstr "Activar Objeto Actual de Inventorio"
+
+msgid "ControlBinder.BindingLabel[69]"
+msgstr "Mostrar Estadísticas Personales"
+
+msgid "ControlBinder.BindingLabel[70]"
+msgstr "Ver Estadísticas de Siguiente Jugador"
+
+msgid "ControlBinder.BindingLabel[71]"
+msgstr "Información del Servidor"
+
+msgid "ControlBinder.BindingLabel[72]"
+msgstr "Bocina de Vehículo"
+
+msgid "ControlBinder.BindingLabel[73]"
+msgstr "Otros"
+
+msgid "ControlBinder.BindingLabel[74]"
+msgstr "Menú"
+
+msgid "ControlBinder.BindingLabel[75]"
+msgstr "Reproductor de Música"
+
+msgid "ControlBinder.BindingLabel[76]"
+msgstr "Menú de Votación"
+
+msgid "ControlBinder.BindingLabel[77]"
+msgstr "Alternar Consola"
+
+msgid "ControlBinder.BindingLabel[78]"
+msgstr "Ver Estado de Conexión"
+
+msgid "ControlBinder.BindingLabel[79]"
+msgstr "Cancelar Conexión Pendiente"
+
+msgid "ControlBinder.Headings[0]"
+msgstr "Acción"
+
+msgid "ControlBinder.PageCaption"
+msgstr "Configurar Teclas"
+
+msgid "CustomHUDMenuAssault.WindowName"
+msgstr "Configuración de MF/HUD para Asalto"
+
+msgid "CustomHUDMenuAssault.CancelButton.Caption"
+msgstr "Cancelar"
+
+msgid "CustomHUDMenuAssault.CancelButton.Hint"
+msgstr "Haz clic para cerrar este menú, ignorando los cambios."
+
+msgid "CustomHUDMenuAssault.DrawAllObjectives.Caption"
+msgstr "Mostrar Indicadores Completos"
+
+msgid "CustomHUDMenuAssault.DrawAllObjectives.Hint"
+msgstr "Dibuja indicadores cuando el objetivo está detrás del jugador."
+
+msgid "CustomHUDMenuAssault.InfoPods.Caption"
+msgstr "Mostrar Terminales de Información"
+
+msgid "CustomHUDMenuAssault.InfoPods.Hint"
+msgstr "Ver Terminales de Información"
+
+msgid "CustomHUDMenuAssault.MiscBackground.Caption"
+msgstr "Misc."
+
+msgid "CustomHUDMenuAssault.ObjectiveBackground.Caption"
+msgstr "Objetivos"
+
+msgid "CustomHUDMenuAssault.ObjectiveReminder.Caption"
+msgstr "Recordatorio de Objetivos"
+
+msgid "CustomHUDMenuAssault.ObjectiveReminder.Hint"
+msgstr "Te recuerda del objetivo actual al reaparecer."
+
+msgid "CustomHUDMenuAssault.OkButton.Caption"
+msgstr "ACEPTAR"
+
+msgid "CustomHUDMenuAssault.OkButton.Hint"
+msgstr "Haz clic para cerrar este menú, guardando los cambios."
+
+msgid "CustomHUDMenuAssault.PulseTime.Caption"
+msgstr "Tiempo de Actualización de Objetivo"
+
+msgid "CustomHUDMenuAssault.PulseTime.Hint"
+msgstr "Número de segundos que el objetivo actual aparece resaltado."
+
+msgid "CustomHUDMenuAssault.ResetButton.Caption"
+msgstr "Predeterminado"
+
+msgid "CustomHUDMenuAssault.ResetButton.Hint"
+msgstr "Restablece todos los ajustes a los valores iniciales."
+
+msgid "CustomHUDMenuAssault.ReticleSize.Caption"
+msgstr "Tamaño de Indicadores de Objetivos"
+
+msgid "CustomHUDMenuAssault.ReticleSize.Hint"
+msgstr "Tamaño de los indicadores de objetivo en el Monitor Frontal (HUD)."
+
+msgid "CustomHUDMenuAssault.Reticles.Caption"
+msgstr "Retículas de Objetivo"
+
+msgid "CustomHUDMenuAssault.Reticles.Hint"
+msgstr "Dibuja indicadores de seguimiento de objetivo."
+
+msgid "CustomHUDMenuAssault.Show3DArrow.Caption"
+msgstr "Mostrar Flecha 3D"
+
+msgid "CustomHUDMenuAssault.Show3DArrow.Hint"
+msgstr "Dibuja una flecha 3D señalando al objetivo."
+
+msgid "CustomHUDMenuAssault.ShowWillowWhisp.Caption"
+msgstr "Mostrar Partícula de Seguimiento"
+
+msgid "CustomHUDMenuAssault.ShowWillowWhisp.Hint"
+msgstr "Habilita una partícula de rastro, mostrando la ruta hacia el objetivo."
+
+msgid "CustomHUDMenuOnslaught.ShowRadarText"
+msgstr "Mostrar Solo Radar"
+
+msgid "CustomHUDMenuOnslaught.ShowScreenText"
+msgstr "Mostrar en Toda la Pantalla"
+
+msgid "CustomHUDMenuOnslaught.CancelButton.Caption"
+msgstr "Cancelar"
+
+msgid "CustomHUDMenuOnslaught.CancelButton.Hint"
+msgstr "Haz clic para cerrar este menú, ignorando los cambios."
+
+msgid "CustomHUDMenuOnslaught.EnableMap.Caption"
+msgstr "Activar Mapa de Radar"
+
+msgid "CustomHUDMenuOnslaught.EnableMap.Hint"
+msgstr "El mapa radar es una vista de pájaro del mapa actual que muestra el estado y los indicadores de posición de nodo."
+
+msgid "CustomHUDMenuOnslaught.IconScaleSlider.Caption"
+msgstr "Tamaño de Iconos del Mapa de Radar"
+
+msgid "CustomHUDMenuOnslaught.IconScaleSlider.Hint"
+msgstr "Cambia el tamaño de los iconos que se muestran en el mapa radar."
+
+msgid "CustomHUDMenuOnslaught.NodeBeamCheck.Caption"
+msgstr "Mostrar Haces de Nodo"
+
+msgid "CustomHUDMenuOnslaught.NodeBeamCheck.Hint"
+msgstr "Muestra haces de luz sobre los nodos vulnerables al ataque."
+
+msgid "CustomHUDMenuOnslaught.OkButton.Caption"
+msgstr "ACEPTAR"
+
+msgid "CustomHUDMenuOnslaught.OkButton.Hint"
+msgstr "Haz clic para cerrar este menú, guardando los cambios."
+
+msgid "CustomHUDMenuOnslaught.OptionBackground.Caption"
+msgstr "Opciones de MF/HUD para Acometida"
+
+msgid "CustomHUDMenuOnslaught.PreviewBackground.Caption"
+msgstr "Vista Previa"
+
+msgid "CustomHUDMenuOnslaught.RadarPosXFloat.Caption"
+msgstr "X:"
+
+msgid "CustomHUDMenuOnslaught.RadarPosXFloat.Hint"
+msgstr "Ajusta la posición horizontal (izquierda a derecha) del mapa de radar."
+
+msgid "CustomHUDMenuOnslaught.RadarPosYFloat.Caption"
+msgstr "Y:"
+
+msgid "CustomHUDMenuOnslaught.RadarPosYFloat.Hint"
+msgstr "Ajusta la posición vertical (arriba a abajo) del mapa de radar."
+
+msgid "CustomHUDMenuOnslaught.RadarPositionBackground.Caption"
+msgstr "Posición del Radar"
+
+msgid "CustomHUDMenuOnslaught.RadarScaleSlider.Caption"
+msgstr "Tamaño del Mapa de Radar"
+
+msgid "CustomHUDMenuOnslaught.RadarScaleSlider.Hint"
+msgstr "Cambia el tamaño del mapa radar en el Monitor Frontal (HUD)."
+
+msgid "CustomHUDMenuOnslaught.RadarTransparencySlider.Caption"
+msgstr "Transparencia del Mapa de Radar"
+
+msgid "CustomHUDMenuOnslaught.RadarTransparencySlider.Hint"
+msgstr "Cambia la transparencia del fondo del mapa radar."
+
+msgid "CustomHUDMenuOnslaught.ResetButton.Caption"
+msgstr "Por Defecto"
+
+msgid "CustomHUDMenuOnslaught.ResetButton.Hint"
+msgstr "Restablece todos los ajustes a sus valores iniciales."
+
+msgid "EditFavoritePage.UnknownText"
+msgstr "Servidor Desconocido"
+
+msgid "EditFavoritePage.OKButtonHint"
+msgstr "Cierra la página y guarda la nueva IP en la lista de favoritos."
+
+msgid "EditFavoritePage.CancelButtonHint"
+msgstr "Cierra la página e ignora los cambios."
+
+msgid "EditFavoritePage.EditBoxHint"
+msgstr "Introduce la URL actualizada de este favorito: separa la IP del puerto con el símbolo \":\" (dos puntos)."
+
+msgid "EditFavoritePage.IpEntryBox.Caption"
+msgstr "Dirección IP: "
+
+msgid "FilterPageBase.SaveString"
+msgstr "¡Preferencias guardadas con éxito!"
+
+msgid "GUIDynArrayPage.NewText"
+msgstr "Nuevo"
+
+msgid "GUIDynArrayPage.RemoveText"
+msgstr "Eliminar"
+
+msgid "IAMultiColumnRulesPanel.AdvancedButton.Caption"
+msgstr "Opciones Avanzadas"
+
+msgid "IAMultiColumnRulesPanel.AdvancedButton.Hint"
+msgstr "Activa y desactiva la visualización de las propiedades avanzadas"
+
+msgid "IAMultiColumnRulesPanel.SymbolButton.ButtonCaption"
+msgstr "Configurar"
+
+msgid "IAMultiColumnRulesPanel.SymbolButton.Caption"
+msgstr "Símbolos de Equipo"
+
+msgid "IAMultiColumnRulesPanel.SymbolButton.Hint"
+msgstr "Escoge los símbolos de estandarte para cada equipo."
+
+msgid "ID3TagEditor.EditBoxHint"
+msgstr "Clic para editar"
+
+msgid "ID3TagEditor.WindowName"
+msgstr "Editor de Etiquetas"
+
+msgid "KeyBindMenu.Headings[1]"
+msgstr "Tecla 1"
+
+msgid "KeyBindMenu.Headings[2]"
+msgstr "Tecla 2"
+
+msgid "KeyBindMenu.CloseCaption"
+msgstr "CERRAR"
+
+msgid "KeyBindMenu.ResetCaption"
+msgstr "RESTABLECER"
+
+msgid "KeyBindMenu.ClearCaption"
+msgstr "Pulsa '%backspace%' para desligar %keybind% de %keyname%."
+
+msgid "KeyBindMenu.ActionText"
+msgstr "{%keybinds%} - acción actualmente asociada a esta tecla."
+
+msgid "LockedFloatingWindow.LockedCancelButton.Caption"
+msgstr "Cancelar"
+
+msgid "LockedFloatingWindow.LockedOKButton.Caption"
+msgstr "ACEPTAR"
+
+msgid "MapListBox.RCMenu.ContextItems<0>"
+msgstr "Jugar en Este Mapa"
+
+msgid "MapListBox.RCMenu.ContextItems<1>"
+msgstr "Espectar en Este Mapa"
+
+msgid "MapListBox.RCMenu.ContextItems<2>"
+msgstr "-"
+
+msgid "MapListBox.RCMenu.ContextItems<3>"
+msgstr "Añadir a Lista de Mapas"
+
+msgid "MapListBox.RCMenu.ContextItems<4>"
+msgstr "Eliminar de Lista de Mapas"
+
+msgid "MapListBox.RCMenu.ContextItems<5>"
+msgstr "Filtrar Lista de Mapas"
+
+msgid "MaplistEditor.InvalidMaplistClassText"
+msgstr "¡No se ha podido crear una nueva lista de mapas %name% porque %game% tiene una clase de lista inválida: '%mapclass%'!"
+
+msgid "MaplistEditor.NewMaplistPageCaption"
+msgstr "Crear Lista de Mapas Personalizada"
+
+msgid "MaplistEditor.MaplistEditCaption"
+msgstr "Nombre de Lista de Mapas: "
+
+msgid "MaplistEditor.RenameMaplistPageCaption"
+msgstr "Renombrar Lista de Mapas"
+
+msgid "MaplistEditor.LinkText"
+msgstr "- Config. de Enlaces"
+
+msgid "MaplistEditor.AutoSelectText"
+msgstr "Selec. Automática"
+
+msgid "MaplistEditor.BonusVehicles"
+msgstr " (Vehículos de Bonificación)"
+
+msgid "MaplistEditor.WindowName"
+msgstr "Configuración de Lista de Mapas"
+
+msgid "MaplistEditor.ActiveBackground.Caption"
+msgstr "Mapas Activos"
+
+msgid "MaplistEditor.AddAllButton.Caption"
+msgstr "Añadir Todos"
+
+msgid "MaplistEditor.AddAllButton.Hint"
+msgstr "Añade todos los mapas a la lista de mapas."
+
+msgid "MaplistEditor.AddButton.Caption"
+msgstr "Añadir"
+
+msgid "MaplistEditor.AddButton.Hint"
+msgstr "Añade los mapas seleccionados a la lista de mapas."
+
+msgid "MaplistEditor.DeleteMaplistButton.Caption"
+msgstr "SUPRIMIR"
+
+msgid "MaplistEditor.DeleteMaplistButton.Hint"
+msgstr "Elimina la lista de mapas actual. Si es la última lista para este tipo de juego, se generará una nueva lista predeterminada."
+
+msgid "MaplistEditor.InactiveBackground.Caption"
+msgstr "Mapas Inactivos"
+
+msgid "MaplistEditor.MoveDownButton.Caption"
+msgstr "Abajo"
+
+msgid "MaplistEditor.MoveDownButton.Hint"
+msgstr "Mueve este mapa abajo en la lista de mapas."
+
+msgid "MaplistEditor.MoveUpButton.Caption"
+msgstr "Arriba"
+
+msgid "MaplistEditor.MoveUpButton.Hint"
+msgstr "Mueve este mapa arriba en la lista de mapas"
+
+msgid "MaplistEditor.NewMaplistButton.Caption"
+msgstr "NUEVA"
+
+msgid "MaplistEditor.NewMaplistButton.Hint"
+msgstr "Crea una nueva lista de mapas personalizada."
+
+msgid "MaplistEditor.RemoveAllButton.Caption"
+msgstr "Eliminar Todos"
+
+msgid "MaplistEditor.RemoveAllButton.Hint"
+msgstr "Elimina todos los mapas de lista de mapas."
+
+msgid "MaplistEditor.RemoveButton.Caption"
+msgstr "Eliminar"
+
+msgid "MaplistEditor.RemoveButton.Hint"
+msgstr "Elimina los mapas seleccionados de la lista de mapas."
+
+msgid "MaplistEditor.RenameMaplistButton.Caption"
+msgstr "RENOMBRAR"
+
+msgid "MaplistEditor.RenameMaplistButton.Hint"
+msgstr "Renombra la lista de mapas actualmente seleccionada."
+
+msgid "MaplistEditor.SelectMaplistCombo.Hint"
+msgstr "Carga una lista de mapas personalizada."
+
+msgid "MutatorConfigMenu.ConfigButtonText"
+msgstr "Abrir"
+
+msgid "MutatorConfigMenu.EditButtonText"
+msgstr "Editar"
+
+msgid "MutatorConfigMenu.NoPropsMessage"
+msgstr "Sin Propiedades Configurables"
+
+msgid "MutatorConfigMenu.SubCaption"
+msgstr "Configuración del Mutador"
+
+msgid "MutatorConfigMenu.WindowName"
+msgstr "Página de Configuración Personalizada"
+
+msgid "MutatorConfigMenu.AdvancedButton.Caption"
+msgstr "Opciones Avanzadas"
+
+msgid "MutatorConfigMenu.AdvancedButton.Hint"
+msgstr "Permite ver u ocultar las propiedades avanzadas."
+
+msgid "MySubTestPanelA.cTestMenu.ContextItems<0>"
+msgstr "Test 0"
+
+msgid "MySubTestPanelA.cTestMenu.ContextItems<1>"
+msgstr "Test 1"
+
+msgid "MySubTestPanelA.cTestMenu.ContextItems<2>"
+msgstr "Que te DEN"
+
+msgid "MySubTestPanelA.cTestMenu.ContextItems<3>"
+msgstr "ABCDEFGHIJKLM"
+
+msgid "MySubTestPanelA.cTestMenu.ContextItems<4>"
+msgstr "NOPQR"
+
+msgid "MyTestMultiColumnList.ColumnHeadings<0>"
+msgstr "Texto"
+
+msgid "MyTestMultiColumnList.ColumnHeadings<1>"
+msgstr "Valor"
+
+msgid "MyTestMultiColumnList.ColumnHeadings<2>"
+msgstr "Clave"
+
+msgid "MyTestPage.MyBackButton.Caption"
+msgstr "VOLVER"
+
+msgid "MyTestPage.MyBackButton.Hint"
+msgstr "Volver al menú anterior"
+
+msgid "MyTestPage.MyHeader.Caption"
+msgstr "Ajustes"
+
+msgid "MyTestPanelA.cFive.Caption"
+msgstr "Prueba moNumericEdit"
+
+msgid "MyTestPanelA.cFive.Hint"
+msgstr "Ésta es una casilla de edición con número entero."
+
+msgid "MyTestPanelA.cFour.Caption"
+msgstr "Prueba moFloatEdit"
+
+msgid "MyTestPanelA.cFour.Hint"
+msgstr "Ésta es una casilla de edición con número decimal."
+
+msgid "MyTestPanelA.cSix.Hint"
+msgstr "Esta es una prueba de control deslizante."
+
+msgid "MyTestPanelA.cThree.Caption"
+msgstr "Prueba de moEditBox"
+
+msgid "MyTestPanelA.cThree.Hint"
+msgstr "Ésta es una casilla"
+
+msgid "MyTestPanelA.cTwo.Caption"
+msgstr "Prueba moCheckBox"
+
+msgid "MyTestPanelA.cTwo.Hint"
+msgstr "Esta es una casilla de verificación"
+
+msgid "MyTestPanelA.laSix.Caption"
+msgstr "Prueba de control deslizante"
+
+msgid "MyTestPanelB.caOne.Caption"
+msgstr "Prueba de moComboBox"
+
+msgid "MyTestPanelB.caOne.Hint"
+msgstr "Este es un cuadro combinado"
+
+msgid "MyTestPanelB.laThree.Caption"
+msgstr "Prueba de desplazamiento de texto"
+
+msgid "MyTestPanelB.laTwo.Caption"
+msgstr "Prueba de ListBox"
+
+msgid "PlayInfoList.ColumnHeadings<0>"
+msgstr "Nombre de Ajuste"
+
+msgid "PlayInfoList.ColumnHeadings<1>"
+msgstr "Valor"
+
+msgid "RemoteAdmin.LoggedInText"
+msgstr "Conectado como '%name%'"
+
+msgid "RemoteAdmin.LoggedOutText"
+msgstr "No conectado"
+
+msgid "RemoteAdmin.AutoLogout.Caption"
+msgstr "Desconexión Auto."
+
+msgid "RemoteAdmin.AutoLogout.Hint"
+msgstr "Permite desconectar automáticamente como admin cuando este menú está cerrado."
+
+msgid "RemoteAdmin.OptionsCombo.Caption"
+msgstr "Sección:"
+
+msgid "RemoteAdmin.OptionsCombo.Hint"
+msgstr "Selecciona el grupo de opciones de administración a configurar."
+
+msgid "SPHighScore.CheaterName"
+msgstr "*** TRAMPOSO ***"
+
+msgid "Settings_Tabs.PerformanceWarningText"
+msgstr "El cambio que estás realizando puede afectar negativamente el rendimiento."
+
+msgid "SimpleFilterPanel.ViewStatsStrings[0]"
+msgstr "Cualquier Servidor"
+
+msgid "SimpleFilterPanel.ViewStatsStrings[1]"
+msgstr "Solo Servidores de Estadísticas"
+
+msgid "SimpleFilterPanel.ViewStatsStrings[2]"
+msgstr "Sin Servidores de Estadísticas"
+
+msgid "SimpleFilterPanel.MutatorModeStrings[0]"
+msgstr "Cualquier Mutador"
+
+msgid "SimpleFilterPanel.MutatorModeStrings[1]"
+msgstr "Este Mutador"
+
+msgid "SimpleFilterPanel.MutatorModeStrings[2]"
+msgstr "Sin Este Mutador"
+
+msgid "SimpleFilterPanel.MutatorModeStrings[3]"
+msgstr "Sin Mutadores"
+
+msgid "SimpleFilterPanel.WeaponStayStrings[0]"
+msgstr "Cualquier Servidor"
+
+msgid "SimpleFilterPanel.WeaponStayStrings[1]"
+msgstr "Solo Servidores Con Permanencia de Armas"
+
+msgid "SimpleFilterPanel.WeaponStayStrings[2]"
+msgstr "Servidores Sin Permanencia de Armas"
+
+msgid "SimpleFilterPanel.TranslocatorStrings[0]"
+msgstr "Cualquier Servidor"
+
+msgid "SimpleFilterPanel.TranslocatorStrings[1]"
+msgstr "Solo Servidores con Translocalizador"
+
+msgid "SimpleFilterPanel.TranslocatorStrings[2]"
+msgstr "Sin Servidores con Translocalizador"
+
+msgid "SimpleFilterPanel.SaveString"
+msgstr "¡Configuración Guardada con Éxito!"
+
+msgid "SimpleFilterPanel.MainOptions.Caption"
+msgstr "Juego"
+
+msgid "SimpleFilterPanel.MutatorCombo.Hint"
+msgstr "Selecciona el mutador a filtrar."
+
+msgid "SimpleFilterPanel.MutatorModeCombo.Hint"
+msgstr "Selecciona el tipo de filtro de mutador."
+
+msgid "SimpleFilterPanel.MutatorOptions.Caption"
+msgstr "Mutadores"
+
+msgid "SimpleFilterPanel.NoBotServersCheckBox.Caption"
+msgstr "Sin Servidores con Bots"
+
+msgid "SimpleFilterPanel.NoBotServersCheckBox.Hint"
+msgstr "No mostrar servidores con bots en el Explorador de Servidores."
+
+msgid "SimpleFilterPanel.NoEmptyCheckBox.Caption"
+msgstr "Sin Servidores Vacíos"
+
+msgid "SimpleFilterPanel.NoEmptyCheckBox.Hint"
+msgstr "No mostrar servidores vacíos en el Explorador de Servidores."
+
+msgid "SimpleFilterPanel.NoFullCheckBox.Caption"
+msgstr "Sin Servidores Llenos"
+
+msgid "SimpleFilterPanel.NoFullCheckBox.Hint"
+msgstr "No mostrar servidores llenos en el Explorador de Servidores."
+
+msgid "SimpleFilterPanel.NoPasswdCheckBox.Caption"
+msgstr "Sin Contraseña"
+
+msgid "SimpleFilterPanel.NoPasswdCheckBox.Hint"
+msgstr "No mostrar servidores con contraseña en el Explorador de Servidores."
+
+msgid "SimpleFilterPanel.StatsViewCombo.Caption"
+msgstr "Servidores de Estadísticas"
+
+msgid "SimpleFilterPanel.StatsViewCombo.Hint"
+msgstr "Mostrar solo servidores con estadísticas activadas en el Explorador de Servidores."
+
+msgid "SimpleFilterPanel.TranslocatorCombo.Caption"
+msgstr "Translocalizador"
+
+msgid "SimpleFilterPanel.TranslocatorCombo.Hint"
+msgstr "Mostrar solo servidores con Translocalizador activado en el Explorador de Servidores."
+
+msgid "SimpleFilterPanel.WeaponStayCombo.Caption"
+msgstr "Permanencia de Armas"
+
+msgid "SimpleFilterPanel.WeaponStayCombo.Hint"
+msgstr "Solo mostrar servidores con permanencia de armas activada en el Explorador de Servidores."
+
+msgid "SpeechBinder.Headings[0]"
+msgstr "Frase"
+
+msgid "SpeechBinder.PageCaption"
+msgstr "Asignador de Diálogo"
+
+msgid "StreamPlayer.CollapsePlaylistHint"
+msgstr "Ocultar Lista de Reproducción Actual"
+
+msgid "StreamPlayer.ExpandPlaylistHint"
+msgstr "Mostrar Lista de Reproducción Actual"
+
+msgid "StreamPlayer.PlayHint"
+msgstr "Reproducir"
+
+msgid "StreamPlayer.PauseHint"
+msgstr "Pausar"
+
+msgid "StreamPlayer.CollapseManagementHint"
+msgstr "Ocultar Opciones de Lista de Reproducción"
+
+msgid "StreamPlayer.ExpandManagementHint"
+msgstr "Mostrar Opciones de Lista de Reproducción"
+
+msgid "StreamPlayer.RenameCaption"
+msgstr "Cambiar Nombre de Lista de Reproducción"
+
+msgid "StreamPlayer.NewCaption"
+msgstr "Crear Nueva Lista de Reproducción"
+
+msgid "StreamPlayer.PlaylistNameCaption"
+msgstr "Nombre: "
+
+msgid "StreamPlayer.PLAdd"
+msgstr "Añadir"
+
+msgid "StreamPlayer.PLRemove"
+msgstr "Eliminar"
+
+msgid "StreamPlayer.PLClear"
+msgstr "Limpiar"
+
+msgid "StreamPlayer.MGNew"
+msgstr "Nueva"
+
+msgid "StreamPlayer.MGRemove"
+msgstr "Eliminar"
+
+msgid "StreamPlayer.MGRename"
+msgstr "Renombrar"
+
+msgid "StreamPlayer.WindowName"
+msgstr "Reproductor de Música"
+
+msgid "StreamPlayer.ManagePlaylistsButton.Hint"
+msgstr "Administrar Listas de Reproducción"
+
+msgid "StreamPlayer.NextTrackButton.Hint"
+msgstr "Siguiente"
+
+msgid "StreamPlayer.PlayerRCMenu.ContextItems<0>"
+msgstr "Cambiar Ajustes"
+
+msgid "StreamPlayer.PlaylistListBox.Hint"
+msgstr "Lista de Reproducción Actual"
+
+msgid "StreamPlayer.PlaylistRCMenu.ContextItems<0>"
+msgstr "Activar Lista de Reproducción"
+
+msgid "StreamPlayer.PlaylistRCMenu.ContextItems<1>"
+msgstr "Renombrar Lista de Reproducción"
+
+msgid "StreamPlayer.PlaylistRCMenu.ContextItems<2>"
+msgstr "Crear Nueva Lista de Reproducción"
+
+msgid "StreamPlayer.PlaylistRCMenu.ContextItems<3>"
+msgstr "-"
+
+msgid "StreamPlayer.PlaylistRCMenu.ContextItems<4>"
+msgstr "Eliminar Lista de Reproducción"
+
+msgid "StreamPlayer.PlaylistRCMenu.ContextItems<5>"
+msgstr "Limpiar Lista de Reproducción"
+
+msgid "StreamPlayer.PrevTrackButton.Hint"
+msgstr "Anterior"
+
+msgid "StreamPlayer.RepeatAllCheck.Hint"
+msgstr "Repetir Todo"
+
+msgid "StreamPlayer.RepeatCheck.Hint"
+msgstr "Repetir"
+
+msgid "StreamPlayer.SelectPlaylistListBox.Hint"
+msgstr "Seleccionar Lista de Reproducción"
+
+msgid "StreamPlayer.ShuffleAllCheck.Hint"
+msgstr "Mezclar Todo"
+
+msgid "StreamPlayer.ShuffleCheck.Hint"
+msgstr "Mezclar"
+
+msgid "StreamPlayer.SongRCMenu.ContextItems<0>"
+msgstr "Reproducir Selección"
+
+msgid "StreamPlayer.SongRCMenu.ContextItems<1>"
+msgstr "Abrir Editor de Lista de Reproducción"
+
+msgid "StreamPlayer.SongRCMenu.ContextItems<2>"
+msgstr "-"
+
+msgid "StreamPlayer.SongRCMenu.ContextItems<3>"
+msgstr "Eliminar de Lista de Reproducción"
+
+msgid "StreamPlayer.SongRCMenu.ContextItems<4>"
+msgstr "Limpiar Lista de Reproducción"
+
+msgid "StreamPlayer.SongTime.Caption"
+msgstr "0:00"
+
+msgid "StreamPlayer.StopButton.Hint"
+msgstr "Detener"
+
+msgid "StreamPlayer.StreamVolume.Hint"
+msgstr "Volumen"
+
+msgid "StreamPlayer.bBotA.Caption"
+msgstr "Añadir"
+
+msgid "StreamPlayer.bBotB.Caption"
+msgstr "Eliminar"
+
+msgid "StreamPlayer.bBotC.Caption"
+msgstr "Limpiar"
+
+msgid "StreamPlayer.sbManagement.Caption"
+msgstr "Administrador de Lista de Reproducción"
+
+msgid "StreamPlayer.sbPlayList.Caption"
+msgstr "Lista de Reproducción Actual"
+
+msgid "StreamPlaylistEditor.GeneralFileItems<0>"
+msgstr "Reproducir selección"
+
+msgid "StreamPlaylistEditor.GeneralFolderItems<0>"
+msgstr "Añadir a lista de reproducción"
+
+msgid "StreamPlaylistEditor.PlaylistItems<0>"
+msgstr "Eliminar de lista de reproducción"
+
+msgid "StreamPlaylistEditor.NonPlaylistItems"
+msgstr "("Añadir a lista de reproducción", "Añadir a lista de reproducción y reproducir")"
+
+msgid "StreamPlaylistEditor.ImportItems"
+msgstr "("Importar a nueva lista de reproducción", "Importar a lista de reproducción actual")"
+
+msgid "StreamPlaylistEditor.WindowName"
+msgstr "Añadiendo Canciones a "
+
+msgid "StreamPlaylistEditor.AddButton.Caption"
+msgstr "Añadir"
+
+msgid "StreamPlaylistEditor.AddButton.Hint"
+msgstr "Añade el elemento seleccionado a la lista de reproducción. Si se trata de un directorio, se añadirán todas las canciones que contenga."
+
+msgid "StreamPlaylistEditor.CloseButton.Caption"
+msgstr "CERRAR"
+
+msgid "StreamPlaylistEditor.lbDriveLetters.Caption"
+msgstr "Directorio:"
+
+msgid "TeamSymbolConfig.ResetString"
+msgstr "Restablecer"
+
+msgid "TeamSymbolConfig.RedString"
+msgstr "Equipo Rojo"
+
+msgid "TeamSymbolConfig.WindowName"
+msgstr "Configurar Símbolos de Equipo"
+
+msgid "TeamSymbolConfig.back2.Caption"
+msgstr "Equipo Azul"
+
+msgid "TeamSymbolConfig.back3.Caption"
+msgstr "Símbolos de Equipo Disponibles"
+
+msgid "UT2K4ArenaConfig.DialogText.Caption"
+msgstr "Estadio de Armas"
+
+msgid "UT2K4ArenaConfig.OkButton.Caption"
+msgstr "ACEPTAR"
+
+msgid "UT2K4ArenaConfig.WeaponSelect.Caption"
+msgstr "Elige el arma que se utilizará en tu Estadio."
+
+msgid "UT2K4BadCDKeyMsg.BadCDLabel.Caption"
+msgstr "La clave del CD no es válida o la está usando otro jugador."
+
+msgid "UT2K4BadCDKeyMsg.OkButton.Caption"
+msgstr "ACEPTAR"
+
+msgid "UT2K4BotConfigPage.NoInformation"
+msgstr "¡No Hay Información Disponible!"
+
+msgid "UT2K4BotConfigPage.NoPref"
+msgstr "Sin Preferencias"
+
+msgid "UT2K4BotConfigPage.DefaultString"
+msgstr "Por Defecto"
+
+msgid "UT2K4BotConfigPage.ResetString"
+msgstr "Restablecer"
+
+msgid "UT2K4BotConfigPage.AttributesString"
+msgstr "Atributos"
+
+msgid "UT2K4BotConfigPage.BotAccuracySlider.Caption"
+msgstr "Precisión"
+
+msgid "UT2K4BotConfigPage.BotAccuracySlider.Hint"
+msgstr "Configura el grado de precisión de este bot."
+
+msgid "UT2K4BotConfigPage.BotAggrSlider.Caption"
+msgstr "Agresividad"
+
+msgid "UT2K4BotConfigPage.BotAggrSlider.Hint"
+msgstr "Configura el nivel de agresividad de este bot."
+
+msgid "UT2K4BotConfigPage.BotCStyleSlider.Caption"
+msgstr "Estilo de Combate"
+
+msgid "UT2K4BotConfigPage.BotCStyleSlider.Hint"
+msgstr "Ajusta el estilo de combate de este bot."
+
+msgid "UT2K4BotConfigPage.BotJumpy.Caption"
+msgstr "Saltarín"
+
+msgid "UT2K4BotConfigPage.BotJumpy.Hint"
+msgstr "Controla si este bot salta mucho durante el juego."
+
+msgid "UT2K4BotConfigPage.BotOrders.Caption"
+msgstr "Órdenes"
+
+msgid "UT2K4BotConfigPage.BotOrders.Hint"
+msgstr "Escoge el papel que juega el bot en el juego."
+
+msgid "UT2K4BotConfigPage.BotReactionSlider.Caption"
+msgstr "Tiempo de Reacción"
+
+msgid "UT2K4BotConfigPage.BotReactionSlider.Hint"
+msgstr "Ajusta la velocidad de reacción de este bot."
+
+msgid "UT2K4BotConfigPage.BotStrafeSlider.Caption"
+msgstr "Movimiento Lateral"
+
+msgid "UT2K4BotConfigPage.BotStrafeSlider.Hint"
+msgstr "Ajusta la capacidad de movimiento lateral de este bot."
+
+msgid "UT2K4BotConfigPage.BotTacticsSlider.Caption"
+msgstr "Tácticas"
+
+msgid "UT2K4BotConfigPage.BotTacticsSlider.Hint"
+msgstr "Ajusta la habilidad en el juego de equipo de este bot."
+
+msgid "UT2K4BotConfigPage.BotVoice.Caption"
+msgstr "Voz"
+
+msgid "UT2K4BotConfigPage.BotVoice.Hint"
+msgstr "Escoge la voz que usa este bot."
+
+msgid "UT2K4BotConfigPage.BotWeapon.Caption"
+msgstr "Arma Preferida"
+
+msgid "UT2K4BotConfigPage.BotWeapon.Hint"
+msgstr "Selecciona qué arma debería preferir este bot."
+
+msgid "UT2K4BotInfoPage.NoInformation"
+msgstr "¡Sin Información Disponible!"
+
+msgid "UT2K4BotInfoPage.AggressionCaption"
+msgstr "Agresividad"
+
+msgid "UT2K4BotInfoPage.AccuracyCaption"
+msgstr "Precisión"
+
+msgid "UT2K4BotInfoPage.AgilityCaption"
+msgstr "Agilidad"
+
+msgid "UT2K4BotInfoPage.TacticsCaption"
+msgstr "Táctica"
+
+msgid "UT2K4Browser_Page.MustUpgradeString"
+msgstr "Actualización disponible. Actualiza la página de noticias."
+
+msgid "UT2K4Browser_Page.QueryCompleteString"
+msgstr "¡Consulta Completa!"
+
+msgid "UT2K4Browser_Page.StartQueryString"
+msgstr "Consultando Servidor Principal"
+
+msgid "UT2K4Browser_Page.AuthFailString"
+msgstr "Fallo al Identificar"
+
+msgid "UT2K4Browser_Page.ConnFailString"
+msgstr "Conexión Errónea"
+
+msgid "UT2K4Browser_Page.ConnTimeoutString"
+msgstr "Tiempo de Conexión Agotado"
+
+msgid "UT2K4Browser_Page.RetryString"
+msgstr " - Reintentando"
+
+msgid "UT2K4Browser_Page.ReadyString"
+msgstr "Listo"
+
+msgid "UT2K4Browser_Page.BackCaption"
+msgstr "VOLVER"
+
+msgid "UT2K4Browser_Page.RefreshCaption"
+msgstr "ACTUALIZAR"
+
+msgid "UT2K4Browser_Page.JoinCaption"
+msgstr "UNIRSE"
+
+msgid "UT2K4Browser_Page.SpectateCaption"
+msgstr "ESPECTAR"
+
+msgid "UT2K4Browser_Page.FilterCaption"
+msgstr "FILTROS"
+
+msgid "UT2K4Browser_Page.UnspecifiedNetworkError"
+msgstr "Se ha producido un error desconocido al intentar conectar a la red."
+
+msgid "UT2K4Browser_ServerListPageMS.PanelCaption"
+msgstr "Explorador de Servidores : Internet"
+
+msgid "UT2K4ChatPassword.IncorrectPassword"
+msgstr "Contraseña especificada incorrecta para el canal '%ChatRoom%' ."
+
+msgid "UT2K4ChatPassword.GetPassFail.Caption"
+msgstr "CANCELAR"
+
+msgid "UT2K4ChatPassword.GetPassLabel.Caption"
+msgstr "Se necesita contraseña para unirse a esta sala de chat."
+
+msgid "UT2K4ChatPassword.GetPassPW.Caption"
+msgstr "Contraseña de Sala de Chat"
+
+msgid "UT2K4ChatPassword.GetPassRetry.Caption"
+msgstr "REINTENTAR"
+
+msgid "UT2K4CustomFilterPage.PanelCaption<0>"
+msgstr "Sumario de Filtro"
+
+msgid "UT2K4CustomFilterPage.PanelCaption<1>"
+msgstr "Reglas Personalizadas"
+
+msgid "UT2K4CustomFilterPage.PanelHint<0>"
+msgstr "Ver reglas configuradas para este filtro"
+
+msgid "UT2K4CustomFilterPage.PanelHint<1>"
+msgstr "Filtros personalizados adicionales"
+
+msgid "UT2K4CustomFilterPage.PanelHint<2>"
+msgstr "Filtros"
+
+msgid "UT2K4DefaultGame.ModName"
+msgstr "Unreal Tournament 2004 de Epic"
+
+msgid "UT2K4DefaultGame.ModInfo"
+msgstr "Activa esta opción para volver al juego predeterminado"
+
+msgid "UT2K4DefaultGame.ModLogo"
+msgstr "2K4Menus.Content.ModMenuLogo"
+
+msgid "UT2K4Demo2AVI.WindowName"
+msgstr "Salida a AVI..."
+
+msgid "UT2K4Demo2AVI.coResolution.Caption"
+msgstr "Resolución"
+
+msgid "UT2K4Demo2AVI.coResolution.Hint"
+msgstr "La resolución de la película final."
+
+msgid "UT2K4Demo2AVI.ebFilename.Caption"
+msgstr "Nombre del Archivo: "
+
+msgid "UT2K4Demo2AVI.ebFilename.Hint"
+msgstr "El nombre del archivo AVI a crear."
+
+msgid "UT2K4Demo2AVI.lbSavePos.Caption"
+msgstr "AVI guradado en ..\UserMovies"
+
+msgid "UT2K4Demo2AVI.soQuality.Caption"
+msgstr "Calidad"
+
+msgid "UT2K4Demo2AVI.soQuality.Hint"
+msgstr "Nivel de calidad de la compresión utilizada."
+
+msgid "UT2K4DemoPlayback.lbMod.Caption"
+msgstr "2X"
+
+msgid "UT2K4Demos.ltScoreLimit"
+msgstr "Límite de Puntuación:"
+
+msgid "UT2K4Demos.ltTimeLimit"
+msgstr "Límite de Tiempo:"
+
+msgid "UT2K4Demos.UnknownText"
+msgstr "Desconocido"
+
+msgid "UT2K4Demos.CorruptDemText"
+msgstr "¡Falta el archivo .DEMO4 o está dañado!"
+
+msgid "UT2K4Demos.ltSelectMsg"
+msgstr "Selecciona una demo de la lista de la izquierda."
+
+msgid "UT2K4Demos.ltClientSide"
+msgstr "Demo Lado Cliente"
+
+msgid "UT2K4Demos.ltServerSide"
+msgstr "Demo Lado Servidor/Un Jugador"
+
+msgid "UT2K4Demos.ltRecordedBy"
+msgstr "Grabada Por:"
+
+msgid "UT2K4Demos.ltGoodMsg"
+msgstr "Todos los paquetes que necesita esta demo han sido instalados."
+
+msgid "UT2K4Demos.ltBadMsg"
+msgstr "Para poder reproducirse, esta demo necesita los paquetes listados a continuación. Si estás conectado a Internet, se descargarán automáticamente cuando se reproduzca esta demo.||::Paquetes Requeridos::"
+
+msgid "UT2K4Demos.NoPreview.Caption"
+msgstr "Vista Previa No Disponible"
+
+msgid "UT2K4Demos.iInfoBk.Caption"
+msgstr "... Información ..."
+
+msgid "UT2K4Demos.sb1.Caption"
+msgstr "Demos"
+
+msgid "UT2K4Demos.sb3.Caption"
+msgstr "Paquetes Requeridos"
+
+msgid "UT2K4DisconnectOptionPage.MainMenuButton.Caption"
+msgstr "MENÚ PRINCIPAL"
+
+msgid "UT2K4DisconnectOptionPage.QuitButton.Caption"
+msgstr "SALIR DE UT2004"
+
+msgid "UT2K4DisconnectOptionPage.ReconnectButton.Caption"
+msgstr "RECONECTAR"
+
+msgid "UT2K4DisconnectOptionPage.ServerBrowserButton.Caption"
+msgstr "EXP. SERVIDORES"
+
+msgid "UT2K4DisconnectOptionPage.cNetStatLabel.Caption"
+msgstr "Selecciona una opción"
+
+msgid "UT2K4FilterControlPanel.CopyText"
+msgstr "Copia de"
+
+msgid "UT2K4FilterControlPanel.CreateFilterCaption"
+msgstr "Crear Filtro"
+
+msgid "UT2K4FilterControlPanel.RenameText"
+msgstr "Renombrar Filtro"
+
+msgid "UT2K4FilterControlPanel.FilterNameCaption"
+msgstr "Nombre de Filtro: "
+
+msgid "UT2K4FilterControlPanel.BackgroundSec.Caption"
+msgstr "Filtros Personalizados"
+
+msgid "UT2K4FilterControlPanel.CreateFButton.Caption"
+msgstr "Nuevo"
+
+msgid "UT2K4FilterControlPanel.CreateFButton.Hint"
+msgstr "Crea un nuevo filtro personalizado."
+
+msgid "UT2K4FilterControlPanel.GameTypeCombo.Caption"
+msgstr "Tipo de Juego"
+
+msgid "UT2K4FilterControlPanel.GameTypeCombo.Hint"
+msgstr "Solo se mostrarán las reglas para este tipo de juego."
+
+msgid "UT2K4FilterControlPanel.RCMenu.ContextItems<0>"
+msgstr "Clonar Filtro"
+
+msgid "UT2K4FilterControlPanel.RCMenu.ContextItems<1>"
+msgstr "Renombrar Filtro"
+
+msgid "UT2K4FilterControlPanel.RCMenu.ContextItems<2>"
+msgstr "-"
+
+msgid "UT2K4FilterControlPanel.RCMenu.ContextItems<3>"
+msgstr "Restablecer Todos Los Filtros"
+
+msgid "UT2K4FilterControlPanel.RCMenu.ContextItems<4>"
+msgstr "Eliminar Todos Los Filtros"
+
+msgid "UT2K4FilterControlPanel.RemoveFButton.Caption"
+msgstr "Eliminar"
+
+msgid "UT2K4FilterControlPanel.RemoveFButton.Hint"
+msgstr "Elimina de forma permanente el filtro seleccionado actualmente."
+
+msgid "UT2K4FilterRulesPanel.EnableRule"
+msgstr "Habilita este filtro"
+
+msgid "UT2K4FilterRulesPanel.MaxText"
+msgstr "Máx"
+
+msgid "UT2K4FilterRulesPanel.MinText"
+msgstr "Mín"
+
+msgid "UT2K4FilterSummaryList.ColumnHeadings<0>"
+msgstr "Nombre de Item"
+
+msgid "UT2K4FilterSummaryList.ColumnHeadings<1>"
+msgstr "Filtro"
+
+msgid "UT2K4FilterSummaryList.ColumnHeadings<2>"
+msgstr "Valor"
+
+msgid "UT2K4FilterSummaryListBox.RCMenu.ContextItems<0>"
+msgstr "Eliminar esta regla"
+
+msgid "UT2K4FilterSummaryListBox.RCMenu.ContextItems<1>"
+msgstr "Editar esta regla"
+
+msgid "UT2K4FilterSummaryListBox.RCMenu.ContextItems<2>"
+msgstr "-"
+
+msgid "UT2K4FilterSummaryListBox.RCMenu.ContextItems<3>"
+msgstr "Aplicar cambios"
+
+msgid "UT2K4GameFooter.GameBackButton.Caption"
+msgstr "VOLVER"
+
+msgid "UT2K4GameFooter.GameBackButton.Hint"
+msgstr "Retorna al Menú Anterior."
+
+msgid "UT2K4GamePageBase.PanelCaption<0>"
+msgstr "Tipo de Juego"
+
+msgid "UT2K4GamePageBase.PanelCaption<1>"
+msgstr "Seleccionar Mapa"
+
+msgid "UT2K4GamePageBase.PanelCaption<2>"
+msgstr "Reglas de Juego"
+
+msgid "UT2K4GamePageBase.PanelCaption<3>"
+msgstr "Mutadores"
+
+msgid "UT2K4GamePageBase.PanelCaption<4>"
+msgstr "Config. de Bot"
+
+msgid "UT2K4GamePageBase.PanelHint<0>"
+msgstr "Elige el tipo de juego a jugar..."
+
+msgid "UT2K4GamePageBase.PanelHint<1>"
+msgstr "Muestra la vista previa de los mapas del juego seleccionado..."
+
+msgid "UT2K4GamePageBase.PanelHint<2>"
+msgstr "Configura el tipo de juego actual..."
+
+msgid "UT2K4GamePageBase.PanelHint<3>"
+msgstr "Selecciona y configura los mutadores a usar..."
+
+msgid "UT2K4GamePageBase.PanelHint<4>"
+msgstr "Configurar los Bots que estarán presentes en la sesión..."
+
+msgid "UT2K4GamePageMP.PageCaption"
+msgstr "Alojar Partida"
+
+msgid "UT2K4GamePageMP.PanelCaption<0>"
+msgstr "Tipo de Juego"
+
+msgid "UT2K4GamePageMP.PanelCaption<1>"
+msgstr "Seleccionar Mapa"
+
+msgid "UT2K4GamePageMP.PanelCaption<2>"
+msgstr "Reglas de Juego"
+
+msgid "UT2K4GamePageMP.PanelCaption<3>"
+msgstr "Mutadores"
+
+msgid "UT2K4GamePageMP.PanelCaption<4>"
+msgstr "Config. de Bot"
+
+msgid "UT2K4GamePageMP.PanelCaption<5>"
+msgstr "Reglas de Servidor"
+
+msgid "UT2K4GamePageMP.PanelHint<0>"
+msgstr "Elige el tipo de juego a jugar..."
+
+msgid "UT2K4GamePageMP.PanelHint<1>"
+msgstr "Muestra la vista previa de los mapas del juego seleccionado..."
+
+msgid "UT2K4GamePageMP.PanelHint<2>"
+msgstr "Configura el tipo de juego actual..."
+
+msgid "UT2K4GamePageMP.PanelHint<3>"
+msgstr "Selecciona y configura los mutadores a usar..."
+
+msgid "UT2K4GamePageMP.PanelHint<4>"
+msgstr "Configurar los Bots que estarán presentes en la sesión..."
+
+msgid "UT2K4GamePageMP.PanelHint<5>"
+msgstr "Ajusta la configuración de servidor..."
+
+msgid "UT2K4GamePageMP.MPFooter.PrimaryCaption"
+msgstr "MIXTO"
+
+msgid "UT2K4GamePageMP.MPFooter.PrimaryHint"
+msgstr "Inicia un servidor mixto con estos parámetros."
+
+msgid "UT2K4GamePageMP.MPFooter.SecondaryCaption"
+msgstr "DEDICADO"
+
+msgid "UT2K4GamePageMP.MPFooter.SecondaryHint"
+msgstr "Inicia un servidor dedicado con estos parámetros."
+
+msgid "UT2K4GamePageSP.PageCaption"
+msgstr "Sesión de Prácticas"
+
+msgid "UT2K4GamePageSP.SPFooter.PrimaryCaption"
+msgstr "JUGAR"
+
+msgid "UT2K4GamePageSP.SPFooter.PrimaryHint"
+msgstr "Inicia una partida con estas preferencias."
+
+msgid "UT2K4GamePageSP.SPFooter.SecondaryCaption"
+msgstr "ESPECTAR"
+
+msgid "UT2K4GamePageSP.SPFooter.SecondaryHint"
+msgstr "Especta un partido con estas preferencias."
+
+msgid "UT2K4GenericMessageBox.DialogText.Caption"
+msgstr "ATENCIÓN"
+
+msgid "UT2K4GenericMessageBox.OkButton.Caption"
+msgstr "ACEPTAR"
+
+msgid "UT2K4GetDataMenu.CancelButton.Caption"
+msgstr "CANCELAR"
+
+msgid "UT2K4GetDataMenu.CancelButton.Hint"
+msgstr "Cierra este menú, ignorando los cambios."
+
+msgid "UT2K4GetPassword.IncorrectPassword"
+msgstr "Contraseña especificada incorrecta. Prueba de nuevo."
+
+msgid "UT2K4GetPassword.GetPassFail.Caption"
+msgstr "CANCELAR"
+
+msgid "UT2K4GetPassword.GetPassLabel.Caption"
+msgstr "Se requiere una contraseña para jugar en este servidor."
+
+msgid "UT2K4GetPassword.GetPassPW.Caption"
+msgstr "Contraseña de Servidor"
+
+msgid "UT2K4GetPassword.GetPassRetry.Caption"
+msgstr "ENVIAR"
+
+msgid "UT2K4IRCLink.InvalidAddressText"
+msgstr "Dirección de servidor no válida, cancelando."
+
+msgid "UT2K4IRCLink.ErrorBindingText"
+msgstr "Error al vincular al puerto local, cancelando."
+
+msgid "UT2K4IRCLink.ResolveFailedText"
+msgstr "Fallo al resolver la dirección del servidor, cancelando."
+
+msgid "UT2K4IRCLink.ConnectedText"
+msgstr "Conectado."
+
+msgid "UT2K4IRCLink.ConnectingToText"
+msgstr "Conectado a"
+
+msgid "UT2K4IRCLink.TimeOutError"
+msgstr "Tiempo de espera de conexión al servidor agotado."
+
+msgid "UT2K4IRCLink.InviteString"
+msgstr "te invita a unirte a"
+
+msgid "UT2K4IRC_ChanKey.EditCaption"
+msgstr "Clave de Canal: "
+
+msgid "UT2K4IRC_ChanKey.EditHint"
+msgstr "Introduce la clave del canal."
+
+msgid "UT2K4IRC_ChanKey.msgCaption"
+msgstr "%chan% está protegido con una clave."
+
+msgid "UT2K4IRC_Page.HasLeftText"
+msgstr "%Name% ha salido de %Chan%."
+
+msgid "UT2K4IRC_Page.HasJoinedText"
+msgstr "%Name% se ha unido a %Chan%."
+
+msgid "UT2K4IRC_Page.WasKickedByText"
+msgstr "%Kicked% ha sido expulsado por %Kicker% ( %Reason% )."
+
+msgid "UT2K4IRC_Page.NowKnownAsText"
+msgstr "%OldName% ahora es %NewName%."
+
+msgid "UT2K4IRC_Page.QuitText"
+msgstr "*** %Name% Se Ha Ido ( %Reason% )"
+
+msgid "UT2K4IRC_Page.SetsModeText"
+msgstr "*** %Name% pone el modo: %mode%."
+
+msgid "UT2K4IRC_Page.NewTopicText"
+msgstr "Tópico"
+
+msgid "UT2K4InGameChat.WindowName"
+msgstr "Chat en el Juego"
+
+msgid "UT2K4InGameChat.ebSend.Caption"
+msgstr "Di: "
+
+msgid "UT2K4InGameChat.ebSend.Hint"
+msgstr "Empieza un mensaje con un punto (.) para mandar un mensaje al equipo o con una barra (/) para enviar un comando."
+
+msgid "UT2K4InternetSettingsPage.InternetSettingsCancelButton.Caption"
+msgstr "CANCELAR"
+
+msgid "UT2K4InternetSettingsPage.InternetSettingsOKButton.Caption"
+msgstr "ACEPTAR"
+
+msgid "UT2K4InternetSettingsPage.NetspeedComboBox.Caption"
+msgstr "Vel. Conexión: "
+
+msgid "UT2K4InternetSettingsPage.PlayerNameEditbox.Caption"
+msgstr "Nombre. Jugador: "
+
+msgid "UT2K4InvasionWaveConfig.DiffHint"
+msgstr "Qué tan dura debería ser esta oleada."
+
+msgid "UT2K4InvasionWaveConfig.DurationHint"
+msgstr "Cuánto tiempo debería durar esta oleada."
+
+msgid "UT2K4InvasionWaveConfig.MaxInvaderHint"
+msgstr "Cuál es el número máximo de monstruos a generar para esta oleada."
+
+msgid "UT2K4InvasionWaveConfig.AIHint"
+msgstr "Activar/Desactivar este monstruo"
+
+msgid "UT2K4InvasionWaveConfig.WaveMonsters[0].mName"
+msgstr "Crisálida"
+
+msgid "UT2K4InvasionWaveConfig.WaveMonsters[1].mName"
+msgstr "Mosca Filosa"
+
+msgid "UT2K4InvasionWaveConfig.WaveMonsters[2].mName"
+msgstr "Manta"
+
+msgid "UT2K4InvasionWaveConfig.WaveMonsters[3].mName"
+msgstr "Krall"
+
+msgid "UT2K4InvasionWaveConfig.WaveMonsters[4].mName"
+msgstr "Krall de Élite"
+
+msgid "UT2K4InvasionWaveConfig.WaveMonsters[5].mName"
+msgstr "Bolsa Gaseosa"
+
+msgid "UT2K4InvasionWaveConfig.WaveMonsters[6].mName"
+msgstr "Bruto"
+
+msgid "UT2K4InvasionWaveConfig.WaveMonsters[7].mName"
+msgstr "Skaarj"
+
+msgid "UT2K4InvasionWaveConfig.WaveMonsters[8].mName"
+msgstr "Gigante"
+
+msgid "UT2K4InvasionWaveConfig.WaveMonsters[9].mName"
+msgstr "Skaarj Gélido"
+
+msgid "UT2K4InvasionWaveConfig.WaveMonsters[10].mName"
+msgstr "Skaarj Ígneo"
+
+msgid "UT2K4InvasionWaveConfig.WaveMonsters[11].mName"
+msgstr "Jefe Guerrero"
+
+msgid "UT2K4InvasionWaveConfig.WaveMonsters[12].mName"
+msgstr "Crisálida"
+
+msgid "UT2K4InvasionWaveConfig.WaveMonsters[13].mName"
+msgstr "Crisálida"
+
+msgid "UT2K4InvasionWaveConfig.WaveMonsters[14].mName"
+msgstr "Mosca Filosa"
+
+msgid "UT2K4InvasionWaveConfig.WaveMonsters[15].mName"
+msgstr "Mosca Filosa"
+
+msgid "UT2K4InvasionWaveConfig.WaveNumber.Caption"
+msgstr "Oleada Nº"
+
+msgid "UT2K4InvasionWaveConfig.WaveNumber.Hint"
+msgstr "Selecciona la oleada que quieres configurar."
+
+msgid "UT2K4MidGameMenu.LeaveMPButtonText"
+msgstr "DESCONECTAR"
+
+msgid "UT2K4MidGameMenu.LeaveSPButtonText"
+msgstr "ABANDONAR"
+
+msgid "UT2K4MidGameMenu.LeaveEntryButtonText"
+msgstr "EXP. SERVIDORES"
+
+msgid "UT2K4MidGameMenu.AddFavoriteButton.Caption"
+msgstr "AÑADIR A FAVORITOS"
+
+msgid "UT2K4MidGameMenu.BrowserButton.Caption"
+msgstr "EXP. SERVIDORES"
+
+msgid "UT2K4MidGameMenu.ChangeTeamButton.Caption"
+msgstr "CAMBIAR DE EQUIPO"
+
+msgid "UT2K4MidGameMenu.ContMatchButton.Caption"
+msgstr "CONTINUAR"
+
+msgid "UT2K4MidGameMenu.KickVotingButton.Caption"
+msgstr "Votación de Expulsión"
+
+msgid "UT2K4MidGameMenu.MapVotingButton.Caption"
+msgstr "Votación de Mapa"
+
+msgid "UT2K4MidGameMenu.MatchSetupButton.Caption"
+msgstr "Configurar Partida"
+
+msgid "UT2K4MidGameMenu.QuitGameButton.Caption"
+msgstr "SALIR DE UT2004"
+
+msgid "UT2K4MidGameMenu.SettingsButton.Caption"
+msgstr "AJUSTES"
+
+msgid "UT2K4MidGameMenu.VotingButton.Caption"
+msgstr "Votando . . . "
+
+msgid "UT2K4ModFooter.BB1.Caption"
+msgstr "Activar"
+
+msgid "UT2K4ModFooter.BB1.Hint"
+msgstr "Activa la modificación seleccionada."
+
+msgid "UT2K4ModFooter.BB2.Caption"
+msgstr "Visitar Sitio Web"
+
+msgid "UT2K4ModFooter.BB2.Hint"
+msgstr "Visita el sitio web de la modificación seleccionada."
+
+msgid "UT2K4ModFooter.BB3.Caption"
+msgstr "Descargar"
+
+msgid "UT2K4ModFooter.BB3.Hint"
+msgstr "Descarga el mapa de Selección seleccionado."
+
+msgid "UT2K4ModFooter.BB4.Caption"
+msgstr "Ver Demo"
+
+msgid "UT2K4ModFooter.BB4.Hint"
+msgstr "Reproduce la demo seleccionada."
+
+msgid "UT2K4ModFooter.BB5.Caption"
+msgstr "Crear AVI"
+
+msgid "UT2K4ModFooter.BB5.Hint"
+msgstr "Convierte la demo seleccionada al formato DIVX AVI."
+
+msgid "UT2K4ModFooter.BB66.Caption"
+msgstr "Reproducir Película"
+
+msgid "UT2K4ModFooter.BB66.Hint"
+msgstr "Reproduce la película seleccionada."
+
+msgid "UT2K4ModFooter.BackB.Caption"
+msgstr "VOLVER"
+
+msgid "UT2K4ModFooter.BackB.Hint"
+msgstr "Regresa al menú anterior."
+
+msgid "UT2K4ModsAndDemos.ConnectFailed"
+msgstr "No se pudo conectar al servidor principal de UT2004.  Intenta nuevamente más tarde."
+
+msgid "UT2K4ModsAndDemos.ConnectTimeout"
+msgstr "Agotado el tiempo de espera de tu conexión al servidor maestro UT2004."
+
+msgid "UT2K4ModsAndDemos.PanelCaption"
+msgstr "("Noticias", "Mods de Usuarios", "Mapas de Selección", "Demos", "Películas")"
+
+msgid "UT2K4ModsAndDemos.PanelHint"
+msgstr "("Entérate de las últimas noticias de la comunidad UT2004...","Activa una modificación de usuario ya instalada...","Epic recomienda...","Reproduce un archivo de demo pregrabado..."; "Ve películas de los aficionados creadas con UnrealEd y Matinee")"
+
+msgid "UT2K4ModsAndDemos.ModHeader.Caption"
+msgstr "La Comunidad de UT2004"
+
+msgid "UT2K4Movies.DefaultItems<0>.MapName"
+msgstr "MOV-UT2004-Intro"
+
+msgid "UT2K4Movies.DefaultItems<0>.Title"
+msgstr "Película de introducción de un jugador de UT2004"
+
+msgid "UT2K4Movies.DefaultItems<0>.Author"
+msgstr "Epic Games"
+
+msgid "UT2K4Movies.DefaultItems<1>.MapName"
+msgstr "MOV-UT2-Intro"
+
+msgid "UT2K4Movies.DefaultItems<1>.Title"
+msgstr "Película de introducción de un jugador de UT2003"
+
+msgid "UT2K4Movies.DefaultItems<1>.Author"
+msgstr "Epic Games"
+
+msgid "UT2K4Movies.DefaultItems<2>.MapName"
+msgstr "TUT-BR"
+
+msgid "UT2K4Movies.DefaultItems<2>.Title"
+msgstr "Tutorial de Carrera de Bombardeo"
+
+msgid "UT2K4Movies.DefaultItems<2>.Author"
+msgstr "Epic Games"
+
+msgid "UT2K4Movies.DefaultItems<3>.MapName"
+msgstr "TUT-CTF"
+
+msgid "UT2K4Movies.DefaultItems<3>.Title"
+msgstr "Tutorial de Capturar la Bandera"
+
+msgid "UT2K4Movies.DefaultItems<3>.Author"
+msgstr "Epic Games"
+
+msgid "UT2K4Movies.DefaultItems<4>.MapName"
+msgstr "TUT-DM"
+
+msgid "UT2K4Movies.DefaultItems<4>.Title"
+msgstr "Tutorial de Partida a Muerte"
+
+msgid "UT2K4Movies.DefaultItems<4>.Author"
+msgstr "Epic Games"
+
+msgid "UT2K4Movies.DefaultItems<5>.MapName"
+msgstr "TUT-DOM2"
+
+msgid "UT2K4Movies.DefaultItems<5>.Title"
+msgstr "Tutorial de Doble Dominación"
+
+msgid "UT2K4Movies.DefaultItems<5>.Author"
+msgstr "Epic Games"
+
+msgid "UT2K4Movies.DefaultItems<6>.MapName"
+msgstr "TUT-ONS"
+
+msgid "UT2K4Movies.DefaultItems<6>.Title"
+msgstr "Tutorial de Acometida"
+
+msgid "UT2K4Movies.DefaultItems<6>.Author"
+msgstr "Epic Games"
+
+msgid "UT2K4Movies.lNoPreview.Caption"
+msgstr "Vista Previa No Disponible"
+
+msgid "UT2K4Movies.lbMaps.Hint"
+msgstr "Haz clic sobre una película para ver una visualización previa y una descripción. Haz doble clic para verla."
+
+msgid "UT2K4Movies.sbMaps.Caption"
+msgstr "Selección de Película"
+
+msgid "UT2K4Movies.sbPreview.Caption"
+msgstr "Vista Previa"
+
+msgid "UT2K4Movies.sbScroll.Caption"
+msgstr "Descripción de Película."
+
+msgid "UT2K4NetworkStatusMsg.StatusMessages[0]"
+msgstr "El servidor principal ha determinado que tu clave de CD no es válida o ya está en uso."
+
+msgid "UT2K4NetworkStatusMsg.StatusMessages[1]"
+msgstr "No se ha podido establecer un enlace de comunicación con el servidor principal de Unreal Tournament 2004. Comprueba tu conexión a Internet y vuelve a intentarlo."
+
+msgid "UT2K4NetworkStatusMsg.StatusMessages[2]"
+msgstr "Parece que tu enlace de comunicación con el servidor principal de Unreal Tournament 2004 ha sido interrumpido. Comprueba tu conexión a Internet y vuelve a intentarlo."
+
+msgid "UT2K4NetworkStatusMsg.StatusMessages[3]"
+msgstr "Es Necesario Actualizar"
+
+msgid "UT2K4NetworkStatusMsg.StatusMessages[4]"
+msgstr "¡El cliente está en modo de desarrollador!||Tu cliente está operando actualmente en modo de desarrollador y su acceso al servidor principal ha sido restringido. Reinicia el juego y evita usar comandos SET que puedan causar problemas."
+
+msgid "UT2K4NetworkStatusMsg.StatusMessages[5]"
+msgstr "¡Cliente Modificado!||Tu copia de Unreal Tournament 2004 ha sido modificada de algún modo. Debido a ello, su acceso al servidor principal ha sido restringido. Si el problema persiste, vuelve a reinstalar el juego o su último parche.||Este error ha quedado registrado en el servidor principal."
+
+msgid "UT2K4NetworkStatusMsg.StatusMessages[6]"
+msgstr "Tu clave de CD ha sido rechazada por el servidor principal. Este rechazo permanecerá hasta %data%."
+
+msgid "UT2K4NetworkStatusMsg.StatusMessages[7]"
+msgstr "El servidor al que estás intentando conectarte está actualmente lleno. Vuelve a intentar con este servidor más tarde, o intenta conectarte como espectador si el servidor lo permite."
+
+msgid "UT2K4NetworkStatusMsg.StatusMessages[8]"
+msgstr "El administrador de este servidor te ha vetado, y no puedes jugar aquí. Si crees que no mereces esta prohibición, el correo electrónico de contacto del administrador es [%data%]."
+
+msgid "UT2K4NetworkStatusMsg.StatusMessages[9]"
+msgstr "Esta copia de UT2004 no es compatible con el servidor al que te estas intentando conectar."
+
+msgid "UT2K4NetworkStatusMsg.StatusMessages[10]"
+msgstr "Se ha producido un error fatal durante el ingreso que ha provocado que seas desconectado del servidor.||Razón: %data%."
+
+msgid "UT2K4NetworkStatusMsg.StatusMessages[11]"
+msgstr "Te han expulsado del juego a la fuerza.||Razón: %data%."
+
+msgid "UT2K4NetworkStatusMsg.StatusMessages[12]"
+msgstr "Un administrador de este servidor te ha vetado por el resto del juego actual.||Si crees que no mereces esta prohibición, el correo electrónico del administrador es:|[%data%]."
+
+msgid "UT2K4NetworkStatusMsg.StatusMessages[13]"
+msgstr "Se te ha prohibido de forma permanente jugar en este servidor.||Si crees que no mereces esta prohibición, el correo electrónico de contacto del administrador es:|[%data%]."
+
+msgid "UT2K4NetworkStatusMsg.StatusTitle[0]"
+msgstr "Clave de CD Inválida"
+
+msgid "UT2K4NetworkStatusMsg.StatusTitle[1]"
+msgstr "Error de Conexión"
+
+msgid "UT2K4NetworkStatusMsg.StatusTitle[2]"
+msgstr "Tiempo de Conexión Agotado"
+
+msgid "UT2K4NetworkStatusMsg.StatusTitle[3]"
+msgstr "Es Necesario Actualizar"
+
+msgid "UT2K4NetworkStatusMsg.StatusTitle[4]"
+msgstr "Modo Desarrollador"
+
+msgid "UT2K4NetworkStatusMsg.StatusTitle[5]"
+msgstr "Cliente Modificado"
+
+msgid "UT2K4NetworkStatusMsg.StatusTitle[6]"
+msgstr "Has Sido Vetado"
+
+msgid "UT2K4NetworkStatusMsg.StatusTitle[7]"
+msgstr "El Servidor Está Lleno"
+
+msgid "UT2K4NetworkStatusMsg.StatusTitle[8]"
+msgstr "Has Sido Vetado"
+
+msgid "UT2K4NetworkStatusMsg.StatusTitle[9]"
+msgstr "Versión Incompatible"
+
+msgid "UT2K4NetworkStatusMsg.StatusTitle[10]"
+msgstr "Problema Durante Ingreso"
+
+msgid "UT2K4NetworkStatusMsg.StatusTitle[11]"
+msgstr "Expulsado"
+
+msgid "UT2K4NetworkStatusMsg.StatusTitle[12]"
+msgstr "Veto de Sesión"
+
+msgid "UT2K4NetworkStatusMsg.StatusTitle[13]"
+msgstr "Veto Permanente"
+
+msgid "UT2K4NetworkStatusMsg.UnknownError"
+msgstr "Error de Red Desconocido"
+
+msgid "UT2K4NetworkStatusMsg.NewStatusMessage[0]"
+msgstr "El servidor maestro de UT2004 no ha podido validar esta copia de Unreal Tournament 2004. Si el problema persiste, comunícate con el soporte técnico de Atari."
+
+msgid "UT2K4NetworkStatusMsg.NewStatusMessage[1]"
+msgstr "Epic Games ha bloqueado esta Clave de CD del juego en línea. Para obtener más información, envía un correo electrónico a abuse@epicgames.com. Asegúrate de incluir la siguiente información:||1. Tu ID Global, que se puede encontrar en la pestaña del juego en el menú de configuración.||2. Tu dirección IP actual.||3. El nombre con el que intentas jugar."
+
+msgid "UT2K4NetworkStatusMsg.NewStatusMessage[2]"
+msgstr "La Red de Administradores de Confianza de Unreal (Unreal Trusted Admin Network, UTAN) ha determinado que esta Clave de CD ha estado involucrada en al menos un incidente de trampa. Debido a esto, dicha Clave de CD ha sido bloqueada, lo que te impide jugar en línea. Si crees que este bloqueo está injustificado, solicita una revisión de tu Clave enviando un correo electrónico a utanabuse@epicgames.com. Asegúrate de incluir la siguiente información:||1. Tu ID Global, que se puede encontrar en la pestaña del juego en el menú de configuración.||2. Tu dirección IP actual.||3. El nombre con el que intentas jugar."
+
+msgid "UT2K4NetworkStatusMsg.NewStatusTitle[0]"
+msgstr "Clave de CD Inválida"
+
+msgid "UT2K4NetworkStatusMsg.NewStatusTitle[1]"
+msgstr "!! VETADO !!"
+
+msgid "UT2K4NetworkStatusMsg.NewStatusTitle[2]"
+msgstr "Red de Administradores de Confianza de Unreal "
+
+msgid "UT2K4NetworkStatusMsg.WindowName"
+msgstr "Conexión de Red Perdida"
+
+msgid "UT2K4OnslaughtLoginMenu.OnslaughtMapPanel.Caption"
+msgstr "Mapa"
+
+msgid "UT2K4OnslaughtLoginMenu.OnslaughtMapPanel.Hint"
+msgstr "Mapa del área"
+
+msgid "UT2K4OnslaughtPowerLinkDesigner.Hint"
+msgstr "Haz clic en cualquier Núcleo Energético o Nodo de Energía para seleccionarlo, luego selecciona otro Núcleo Energético o Nodo de Energía para crear un enlace entre los dos."
+
+msgid "UT2K4OnslaughtPowerLinkDesigner.ClearButton.Caption"
+msgstr "Limpiar Enlaces"
+
+msgid "UT2K4OnslaughtPowerLinkDesigner.ClearButton.Hint"
+msgstr "Limpia todos los enlaces del mapa."
+
+msgid "UT2K4OnslaughtPowerLinkDesigner.CloseButton.Caption"
+msgstr "Cerrar"
+
+msgid "UT2K4OnslaughtPowerLinkDesigner.DeleteSetupButton.Caption"
+msgstr "Eliminar"
+
+msgid "UT2K4OnslaughtPowerLinkDesigner.DeleteSetupButton.Hint"
+msgstr "Elimina la Configuración de Enlace seleccionada."
+
+msgid "UT2K4OnslaughtPowerLinkDesigner.ExportButton.Caption"
+msgstr "Exportar a UnrealEd"
+
+msgid "UT2K4OnslaughtPowerLinkDesigner.ExportButton.Hint"
+msgstr "SOLO DISEÑADORES DE NIVELES: Exporta la Configuración de Enlace actual al portapapeles. Luego, puedes abrir el mapa en UnrealEd y usar Pegar para crear un actor de Configuración de Enlace Oficial, haciendo de esta Configuración de Enlace una Configuración de Enlace Oficial para tu mapa."
+
+msgid "UT2K4OnslaughtPowerLinkDesigner.LinkDesignerMap.Hint"
+msgstr "Haz clic en cualquier Núcleo Energético o Nodo de Energía para seleccionarlo, luego selecciona otro Núcleo Energético o Nodo de Energía para crear una conexión entre los dos."
+
+msgid "UT2K4OnslaughtPowerLinkDesigner.SaveSetupButton.Caption"
+msgstr "Guardar"
+
+msgid "UT2K4OnslaughtPowerLinkDesigner.SaveSetupButton.Hint"
+msgstr "Guarde la Configuración de Enlace actual."
+
+msgid "UT2K4OnslaughtPowerLinkDesigner.SetupNameBox.Caption"
+msgstr "Nombre"
+
+msgid "UT2K4OnslaughtPowerLinkDesigner.SetupNameBox.Hint"
+msgstr "El nombre de esta Configuración de Enlace. Escribe un nombre y haga clic en Guardar para crear una nueva Configuración de Enlace."
+
+msgid "UT2K4Ownage.sb1.Caption"
+msgstr "Mapas de Selección"
+
+msgid "UT2K4Ownage.sb2.Caption"
+msgstr "Detalles del Mapa"
+
+msgid "UT2K4PerformWarn.DialogText.Caption"
+msgstr "AVISO"
+
+msgid "UT2K4PerformWarn.DialogText2.Caption"
+msgstr "El cambio que estás realizando puede afectar negativamente el rendimiento."
+
+msgid "UT2K4PerformWarn.HideCheckbox.Caption"
+msgstr "  no volver a mostrar este aviso"
+
+msgid "UT2K4PerformWarn.HideCheckbox.Hint"
+msgstr "Marca esto para desactivar los mensajes de avisos cuando se modifican las propiedades en el menú de Ajustes."
+
+msgid "UT2K4PerformWarn.OkButton.Caption"
+msgstr "ACEPTAR"
+
+msgid "UT2K4PlayInfoPanel.EditText"
+msgstr "Editar"
+
+msgid "UT2K4PlayerLoginMenu.Panels<0>.Caption"
+msgstr "Juego"
+
+msgid "UT2K4PlayerLoginMenu.Panels<0>.Hint"
+msgstr "Controles de Juego"
+
+msgid "UT2K4PlayerLoginMenu.Panels<1>.Caption"
+msgstr "MDD"
+
+msgid "UT2K4PlayerLoginMenu.Panels<1>.Hint"
+msgstr "Mensaje Del Día"
+
+msgid "UT2K4PlayerLoginMenu.Panels<2>.Caption"
+msgstr "Información de Servidor"
+
+msgid "UT2K4PlayerLoginMenu.Panels<2>.Hint"
+msgstr "Rotación de mapas actual y configuración de juego"
+
+msgid "UT2K4PlayerLoginMenu.Panels<3>.Caption"
+msgstr "Comunicación"
+
+msgid "UT2K4PlayerLoginMenu.Panels<3>.Hint"
+msgstr "Gestiona la comunicación con otros jugadores"
+
+msgid "UT2K4PlayerLoginMenu.Panels<4>.Caption"
+msgstr "Ayuda"
+
+msgid "UT2K4PlayerLoginMenu.Panels<4>.Hint"
+msgstr "Consejos útiles"
+
+msgid "UT2K4PlayerLoginMenu.SPRulesPanel.Caption"
+msgstr "Reglas"
+
+msgid "UT2K4PlayerLoginMenu.SPRulesPanel.Hint"
+msgstr "Ajustes de juego"
+
+msgid "UT2K4QuickPlay.DifficultyOptions<0>"
+msgstr "Principiante"
+
+msgid "UT2K4QuickPlay.DifficultyOptions<1>"
+msgstr "Experimentado"
+
+msgid "UT2K4QuickPlay.DifficultyOptions<2>"
+msgstr "Experto"
+
+msgid "UT2K4QuickPlay.SearchingText"
+msgstr "BUSCANDO..."
+
+msgid "UT2K4QuickPlay.ReadyText"
+msgstr "Listo"
+
+msgid "UT2K4QuickPlay.ConnectText"
+msgstr "BUSCAR"
+
+msgid "UT2K4QuickPlay.CancelText"
+msgstr "CANCELAR"
+
+msgid "UT2K4QuickPlay.ConnectHint"
+msgstr "Una vez que hayas seleccionado un tipo de juego y un nivel de dificultad, haz clic en \"Buscar\" para comenzar a buscar un servidor en la categoría que tenga el ping más bajo."
+
+msgid "UT2K4QuickPlay.CancelHint"
+msgstr "Cancela la búsqueda de Juego Rápido actual."
+
+msgid "UT2K4QuickPlay.BeginningSearchText"
+msgstr "Espere ... solicitando servidores para el tipo de juego:"
+
+msgid "UT2K4QuickPlay.AuthFailedText"
+msgstr "¡¡Fallo en la identificación! Inténtalo de nuevo más tarde..."
+
+msgid "UT2K4QuickPlay.ServerCountText"
+msgstr "Recibido/Total: %NumReceived%/%TotalServers%"
+
+msgid "UT2K4QuickPlay.SearchCancelledText"
+msgstr "¡Búsqueda cancelada!"
+
+msgid "UT2K4QuickPlay.ConnectionFailedText"
+msgstr "Error de conexión: no ha sido posible contactar con el servidor principal. Comprueba tu conexión de red y vuelve a intentarlo."
+
+msgid "UT2K4QuickPlay.TimedOutText"
+msgstr "El servidor principal ha tardado demasiado en responder a la consulta. Por favor, inténtalo de nuevo más tarde."
+
+msgid "UT2K4QuickPlay.NoServersReceivedText"
+msgstr "Lo sentimos, no se han encontrado servidores válidos para este tipo de juego."
+
+msgid "UT2K4QuickPlay.NoValidText"
+msgstr "¡Se ha producido un error desconocido mientras se estaban consultando los servidores! Vuelve a intentar la consulta..."
+
+msgid "UT2K4QuickPlay.WindowName"
+msgstr "Juego Rápido"
+
+msgid "UT2K4QuickPlay.DifficultyLevel.Caption"
+msgstr "Dificultad"
+
+msgid "UT2K4QuickPlay.DifficultyLevel.Hint"
+msgstr "Seleccione el nivel de dificultad del juego que quieres buscar. Si eres nuevo en UT2004, te recomendamos que empieces en el nivel \"Principiante\"."
+
+msgid "UT2K4QuickPlay.GameType.Caption"
+msgstr "Tipo de Juego"
+
+msgid "UT2K4QuickPlay.GameType.Hint"
+msgstr "Selecciona el tipo de juego que te gustaría jugar."
+
+msgid "UT2K4QuickPlay.QuickPlayClose.Caption"
+msgstr "CERRAR"
+
+msgid "UT2K4QuickPlay.QuickPlayClose.Hint"
+msgstr "Cierra esta ventana"
+
+msgid "UT2K4QuitPage.cNoButton.Caption"
+msgstr "NO"
+
+msgid "UT2K4QuitPage.cQuitDesc.Caption"
+msgstr "¿Está seguro quieres salir?"
+
+msgid "UT2K4QuitPage.cYesButton.Caption"
+msgstr "SÍ"
+
+msgid "UT2K4SPTab_Base.CaptionPlay"
+msgstr "JUGAR"
+
+msgid "UT2K4SPTab_Base.CaptionLoad"
+msgstr "CARGAR"
+
+msgid "UT2K4SPTab_Base.CaptionCreate"
+msgstr "CREAR"
+
+msgid "UT2K4SPTab_Base.CaptionDone"
+msgstr "HECHO"
+
+msgid "UT2K4SPTab_Base.CaptionCancel"
+msgstr "CANCELAR"
+
+msgid "UT2K4SPTab_Base.CaptionBack"
+msgstr "VOLVER"
+
+msgid "UT2K4SPTab_DetailEnemies.StrengthLabels<0>"
+msgstr "Débil"
+
+msgid "UT2K4SPTab_DetailEnemies.StrengthLabels<1>"
+msgstr "Duro"
+
+msgid "UT2K4SPTab_DetailEnemies.StrengthLabels<2>"
+msgstr "Fuerte"
+
+msgid "UT2K4SPTab_DetailEnemies.StrengthLabels<3>"
+msgstr "Supremo"
+
+msgid "UT2K4SPTab_DetailEnemies.StrengthLabels<4>"
+msgstr "Fantasma"
+
+msgid "UT2K4SPTab_DetailEnemies.ColumnHeadings[0]"
+msgstr "Nombre"
+
+msgid "UT2K4SPTab_DetailEnemies.ColumnHeadings[1]"
+msgstr "Encuentros"
+
+msgid "UT2K4SPTab_DetailEnemies.ColumnHeadings[2]"
+msgstr "Ellos ganaron"
+
+msgid "UT2K4SPTab_DetailEnemies.ColumnHeadings[3]"
+msgstr "Clasificación"
+
+msgid "UT2K4SPTab_DetailEnemies.ColumnHeadings[4]"
+msgstr "Fuerza"
+
+msgid "UT2K4SPTab_DetailEnemies.msgMembers"
+msgstr "Miembros:"
+
+msgid "UT2K4SPTab_DetailEnemies.PanelCaption"
+msgstr "Equipos oponentes"
+
+msgid "UT2K4SPTab_DetailEnemies.SPDEcmFoes.ContextItems<0>"
+msgstr "Detalles de equipo"
+
+msgid "UT2K4SPTab_DetailEnemies.SPPsbgFoesBG.Caption"
+msgstr "Equipos Enemigos"
+
+msgid "UT2K4SPTab_DetailMatch.MatchTitleCaption"
+msgstr "%gametype% en %map%"
+
+msgid "UT2K4SPTab_DetailMatch.msgWon"
+msgstr "Después de %gametime% minutos, has ganado en %gametype% contra %enemies% enemigos en %map%.|El premio por esta victoria es de %PrizeMoney%%BonusMoney%. %team_payment%"
+
+msgid "UT2K4SPTab_DetailMatch.msgLost"
+msgstr "Después de %gametime% minutos, has perdido en %gametype% contra %enemies% enemigos en %map%%BonusMoney%. %team_payment%"
+
+msgid "UT2K4SPTab_DetailMatch.msgTeamPayment"
+msgstr "Después de pagar a tu plantilla, %balance_change%."
+
+msgid "UT2K4SPTab_DetailMatch.msgInjury"
+msgstr "Durante el último encuentro, %player% ha sufrido heridas, su salud ha caído hasta %health%%. El tratamiento de las heridas te costará %treatment%"
+
+msgid "UT2K4SPTab_DetailMatch.msgSpecialAwards"
+msgstr "%player% ha conseguido los siguientes honores:|        %awards%"
+
+msgid "UT2K4SPTab_DetailMatch.msgBalanceChangeUp"
+msgstr "tu balance de cuentas se ha incrementado en %balance_absolute%"
+
+msgid "UT2K4SPTab_DetailMatch.msgBalanceChangeDown"
+msgstr "tu balance de cuentas ha descendido en %balance_absolute%"
+
+msgid "UT2K4SPTab_DetailMatch.msgPayCheck"
+msgstr "Resumen de pagos:"
+
+msgid "UT2K4SPTab_DetailMatch.msgEarns"
+msgstr "    %player% ha ganado %payment%."
+
+msgid "UT2K4SPTab_DetailMatch.msgBonusMoneyWon"
+msgstr " además has ganado %BonusMoney% de dinero adicional"
+
+msgid "UT2K4SPTab_DetailMatch.msgBonusMoneyLost"
+msgstr ", sin embargo, has ganado %BonusMoney% de dinero adicional"
+
+msgid "UT2K4SPTab_DetailMatch.msgBonusOverview"
+msgstr "Has ganado las siguientes bonificaciones:"
+
+msgid "UT2K4SPTab_DetailMatch.msgBonusOverviewItem"
+msgstr "    %bonuscount% x %bonusname% %bonusmoney%"
+
+msgid "UT2K4SPTab_DetailMatch.ColumnHeadings[0]"
+msgstr "Nombre"
+
+msgid "UT2K4SPTab_DetailMatch.ColumnHeadings[1]"
+msgstr "Puntaje"
+
+msgid "UT2K4SPTab_DetailMatch.ColumnHeadings[2]"
+msgstr "Bajas"
+
+msgid "UT2K4SPTab_DetailMatch.ColumnHeadings[3]"
+msgstr "Muertes"
+
+msgid "UT2K4SPTab_DetailMatch.msgSelectChal"
+msgstr "Elige un desafío"
+
+msgid "UT2K4SPTab_DetailMatch.PanelCaption"
+msgstr "Último Encuentro Disputado"
+
+msgid "UT2K4SPTab_DetailMatch.SPDMimgDetailsBg.Caption"
+msgstr "Detalles"
+
+msgid "UT2K4SPTab_DetailMatch.SPLcbChallenges.Hint"
+msgstr "Desafía a otro equipo"
+
+msgid "UT2K4SPTab_DetailMatch.SPLsbgChallengeBg.Caption"
+msgstr "Desafíos"
+
+msgid "UT2K4SPTab_DetailPhantom.VS"
+msgstr "contra"
+
+msgid "UT2K4SPTab_DetailPhantom.msgMatchInfo"
+msgstr "%gametype% en %map%"
+
+msgid "UT2K4SPTab_DetailPhantom.msgGameTime"
+msgstr "Tiempo de juego: %gametime% minutos"
+
+msgid "UT2K4SPTab_DetailPhantom.msgScore"
+msgstr "Puntaje: %team1% - %team2%"
+
+msgid "UT2K4SPTab_DetailPhantom.PanelCaption"
+msgstr "Otros Encuentros del Torneo"
+
+msgid "UT2K4SPTab_DetailPhantom.SPDPcmMatches.ContextItems<0>"
+msgstr "Detalles de equipo"
+
+msgid "UT2K4SPTab_DetailPhantom.SPDPimgMatchesBg.Caption"
+msgstr "Otros Encuentros de Torneos Disputados Durante Tu Partida"
+
+msgid "UT2K4SPTab_ExtraLadder.PanelCaption"
+msgstr "Adicional"
+
+msgid "UT2K4SPTab_Ladder.msgSelectChal"
+msgstr "Elige un desafío"
+
+msgid "UT2K4SPTab_Ladder.PanelCaption"
+msgstr "Escalafón"
+
+msgid "UT2K4SPTab_Ladder.SPLcbChallenges.Hint"
+msgstr "Desafía a otro equipo"
+
+msgid "UT2K4SPTab_Ladder.SPLimgLadderBg.Caption"
+msgstr "Ningún escalafón seleccionado"
+
+msgid "UT2K4SPTab_Ladder.SPLsbgChallengeBg.Caption"
+msgstr "Desafíos"
+
+msgid "UT2K4SPTab_LadderBase.PrizeMoney"
+msgstr "Premio:"
+
+msgid "UT2K4SPTab_LadderBase.EntryFee"
+msgstr "Precio inscripción:"
+
+msgid "UT2K4SPTab_LadderBase.NotEnoughPlayers"
+msgstr "No tienes suficientes compañeros sanos para este encuentro.|Se requieren %teammates% compañeros sanos, y solo tienes %healthy%."
+
+msgid "UT2K4SPTab_LadderBase.BalanceLabel"
+msgstr "Balance:"
+
+msgid "UT2K4SPTab_LadderBase.SPLbtnChallengeMap.Caption"
+msgstr "CAMBIAR ESTADIO"
+
+msgid "UT2K4SPTab_LadderBase.SPLbtnChallengeMap.Hint"
+msgstr "Selecciona un estadio alternativo para este encuentro."
+
+msgid "UT2K4SPTab_LadderBase.SPLlblNoMoney.Caption"
+msgstr "No tienes dinero suficiente para participar en este encuentro."
+
+msgid "UT2K4SPTab_LadderBase.SPPsbgDetail.Caption"
+msgstr "Detalles"
+
+msgid "UT2K4SPTab_LadderBase.SPPsbgMatch.Caption"
+msgstr "Encuentro seleccionado"
+
+msgid "UT2K4SPTab_Profile.NoProfileSelected"
+msgstr "Ningún perfil seleccionado..."
+
+msgid "UT2K4SPTab_Profile.ProfileDetails"
+msgstr "Equipo: %teamname%|Líder: %playername%|Miembros: %teammembers%||Tiempo juego total: %totaltime% minutos|Balance: %credits%||Encuentros: %matches%|Victorias: %wins%|Bajas: %kills%|Muertes: %deaths%|Puntos: %Goals%|%sprees%|%multikills%|%specialawards%"
+
+msgid "UT2K4SPTab_Profile.DeleteProfile"
+msgstr "Estás a punto de eliminar el perfil de '%profile%'||¿Seguro que quieres borrar este perfil?"
+
+msgid "UT2K4SPTab_Profile.OverloadProfile"
+msgstr "Ya tienes un perfil cargado.||¿Seguro que quieres cargar este perfil?"
+
+msgid "UT2K4SPTab_Profile.CheatWarning"
+msgstr "¡Aviso!|Este perfil NO es originario de tu ordenador.|Este perfil no es válido para desbloquear personajes.|¿Deseas cargar este perfil?"
+
+msgid "UT2K4SPTab_Profile.SpreeLabel[0]"
+msgstr "Fiesta Mortal:"
+
+msgid "UT2K4SPTab_Profile.SpreeLabel[1]"
+msgstr "Furia Destructora:"
+
+msgid "UT2K4SPTab_Profile.SpreeLabel[2]"
+msgstr "Dominante:"
+
+msgid "UT2K4SPTab_Profile.SpreeLabel[3]"
+msgstr "Imparable:"
+
+msgid "UT2K4SPTab_Profile.SpreeLabel[4]"
+msgstr "COMO LOS DIOSES:"
+
+msgid "UT2K4SPTab_Profile.SpreeLabel[5]"
+msgstr "LA LECHE:"
+
+msgid "UT2K4SPTab_Profile.MultiKillsLabel[0]"
+msgstr "Muerte Doble:"
+
+msgid "UT2K4SPTab_Profile.MultiKillsLabel[1]"
+msgstr "Multimuerte:"
+
+msgid "UT2K4SPTab_Profile.MultiKillsLabel[2]"
+msgstr "Megamuerte:"
+
+msgid "UT2K4SPTab_Profile.MultiKillsLabel[3]"
+msgstr "ULTRAMUERTE:"
+
+msgid "UT2K4SPTab_Profile.MultiKillsLabel[4]"
+msgstr "MUERTE MONSTRUOSA:"
+
+msgid "UT2K4SPTab_Profile.MultiKillsLabel[5]"
+msgstr "CARNAVAL DE SANGRE:"
+
+msgid "UT2K4SPTab_Profile.MultiKillsLabel[6]"
+msgstr "VIRGEN SANTA:"
+
+msgid "UT2K4SPTab_Profile.PanelCaption"
+msgstr "Perfil"
+
+msgid "UT2K4SPTab_Profile.SPPbtnCreate.Caption"
+msgstr "CREAR NUEVO"
+
+msgid "UT2K4SPTab_Profile.SPPbtnCreate.Hint"
+msgstr "Crea un nuevo perfil."
+
+msgid "UT2K4SPTab_Profile.SPPbtnDelete.Caption"
+msgstr "ELIMINAR"
+
+msgid "UT2K4SPTab_Profile.SPPbtnDelete.Hint"
+msgstr "Elimina el perfil seleccionado."
+
+msgid "UT2K4SPTab_Profile.SPPbtnHighScores.Caption"
+msgstr "PUNTUACIONES"
+
+msgid "UT2K4SPTab_Profile.SPPbtnHighScores.Hint"
+msgstr "Ve las mejores puntuaciones."
+
+msgid "UT2K4SPTab_Profile.SPPlbProfiles.Hint"
+msgstr "Selecciona un perfil"
+
+msgid "UT2K4SPTab_Profile.SPPsbDetailsBg.Caption"
+msgstr "Detalles"
+
+msgid "UT2K4SPTab_Profile.SPPsbProfiles.Caption"
+msgstr "Perfiles"
+
+msgid "UT2K4SPTab_ProfileNew.DefaultTeamName"
+msgstr "Equipo"
+
+msgid "UT2K4SPTab_ProfileNew.ErrorProfileExists"
+msgstr "¡El perfil '%profile%' ya existe!"
+
+msgid "UT2K4SPTab_ProfileNew.ErrorCantCreateProfile"
+msgstr "Error al crear perfil."
+
+msgid "UT2K4SPTab_ProfileNew.DifficultyLevels[0]"
+msgstr "Principiante"
+
+msgid "UT2K4SPTab_ProfileNew.DifficultyLevels[1]"
+msgstr "Promedio"
+
+msgid "UT2K4SPTab_ProfileNew.DifficultyLevels[2]"
+msgstr "Experimentado"
+
+msgid "UT2K4SPTab_ProfileNew.DifficultyLevels[3]"
+msgstr "Experto"
+
+msgid "UT2K4SPTab_ProfileNew.DifficultyLevels[4]"
+msgstr "Adepto"
+
+msgid "UT2K4SPTab_ProfileNew.DifficultyLevels[5]"
+msgstr "Maestro"
+
+msgid "UT2K4SPTab_ProfileNew.DifficultyLevels[6]"
+msgstr "Superhumano"
+
+msgid "UT2K4SPTab_ProfileNew.DifficultyLevels[7]"
+msgstr "Supremo"
+
+msgid "UT2K4SPTab_ProfileNew.PanelCaption"
+msgstr "Nuevo perfil"
+
+msgid "UT2K4SPTab_ProfileNew.SPNbtnNextSkin.Hint"
+msgstr "Selecciona una nueva apariencia para tu personaje."
+
+msgid "UT2K4SPTab_ProfileNew.SPNbtnNextSponsor.Hint"
+msgstr "Selecciona un nuevo símbolo para tu equipo."
+
+msgid "UT2K4SPTab_ProfileNew.SPNbtnPrevSkin.Hint"
+msgstr "Selecciona una nueva apariencia para tu personaje."
+
+msgid "UT2K4SPTab_ProfileNew.SPNbtnPrevSponsor.Hint"
+msgstr "Selecciona un nuevo símbolo para tu equipo."
+
+msgid "UT2K4SPTab_ProfileNew.SPNclPlayerSkins.Hint"
+msgstr "Apariencia de tu personaje, utiliza las teclas de flecha para cambiar."
+
+msgid "UT2K4SPTab_ProfileNew.SPNilSponsor.Hint"
+msgstr "Patrocinador de tu equipo, utilize las teclas de flecha para cambiar."
+
+msgid "UT2K4SPTab_ProfileNew.SPNimgEditBg.Caption"
+msgstr "Perfil"
+
+msgid "UT2K4SPTab_ProfileNew.SPNimgPortraitBack.Caption"
+msgstr "Portaretrato"
+
+msgid "UT2K4SPTab_ProfileNew.SPNimgSponsorBack.Caption"
+msgstr "Símbolo de equipo"
+
+msgid "UT2K4SPTab_ProfileNew.SPNmcDifficulty.Caption"
+msgstr "Dificultad: "
+
+msgid "UT2K4SPTab_ProfileNew.SPNmcDifficulty.Hint"
+msgstr "Personaliza tu desafío."
+
+msgid "UT2K4SPTab_ProfileNew.SPNmeName.Caption"
+msgstr "Nombre de Jugador: "
+
+msgid "UT2K4SPTab_ProfileNew.SPNmeName.Hint"
+msgstr "El nombre de tu personaje."
+
+msgid "UT2K4SPTab_ProfileNew.SPNmeTeam.Caption"
+msgstr "Nombre de Equipo: "
+
+msgid "UT2K4SPTab_ProfileNew.SPNmeTeam.Hint"
+msgstr "El nombre de tu equipo."
+
+msgid "UT2K4SPTab_Qualification.EntryLabels<0>"
+msgstr "Tutorial"
+
+msgid "UT2K4SPTab_Qualification.EntryLabels<1>"
+msgstr "Uno Contra Uno"
+
+msgid "UT2K4SPTab_Qualification.EntryLabels<2>"
+msgstr "Partida Rajagargantas"
+
+msgid "UT2K4SPTab_Qualification.EntryLabels<3>"
+msgstr "Partida Rajagargantas"
+
+msgid "UT2K4SPTab_Qualification.EntryLabels<4>"
+msgstr "Partida Mortal de Cinco"
+
+msgid "UT2K4SPTab_Qualification.EntryLabels<5>"
+msgstr "Recluta a tu equipo y derrótalos"
+
+msgid "UT2K4SPTab_Qualification.PanelCaption"
+msgstr "Clasificación"
+
+msgid "UT2K4SPTab_TeamManagement.HealthHint"
+msgstr "La salud de %player% está en %health%%"
+
+msgid "UT2K4SPTab_TeamManagement.NameTitle"
+msgstr "Nombre:"
+
+msgid "UT2K4SPTab_TeamManagement.AggressionCaption"
+msgstr "Agresividad:"
+
+msgid "UT2K4SPTab_TeamManagement.AccuracyCaption"
+msgstr "Precisión:"
+
+msgid "UT2K4SPTab_TeamManagement.AgilityCaption"
+msgstr "Agilidad:"
+
+msgid "UT2K4SPTab_TeamManagement.TacticsCaption"
+msgstr "Táctica:"
+
+msgid "UT2K4SPTab_TeamManagement.FeeCaption"
+msgstr "Salario:"
+
+msgid "UT2K4SPTab_TeamManagement.HealthCaption"
+msgstr "Salud:"
+
+msgid "UT2K4SPTab_TeamManagement.msgFirstDraftYourTeam"
+msgstr "Primero recluta a tu equipo."
+
+msgid "UT2K4SPTab_TeamManagement.PanelCaption"
+msgstr "Gestión de Equipo"
+
+msgid "UT2K4SPTab_TeamManagement.SPLsbgFreeAgentBg.Caption"
+msgstr "Agentes libres"
+
+msgid "UT2K4SPTab_TeamManagement.SPLsbgSelectionBg.Caption"
+msgstr "Selección"
+
+msgid "UT2K4SPTab_TeamManagement.SPLsbgTeamBg.Caption"
+msgstr "Tu equipo"
+
+msgid "UT2K4SPTab_TeamManagement.SPPbtnAutoMake.Caption"
+msgstr "AUTO SELECCIÓN"
+
+msgid "UT2K4SPTab_TeamManagement.SPPbtnAutoMake.Hint"
+msgstr "Forma automáticamente a tu equipo."
+
+msgid "UT2K4SPTab_TeamManagement.SPPbtnFire.Caption"
+msgstr "DESPEDIR"
+
+msgid "UT2K4SPTab_TeamManagement.SPPbtnFire.Hint"
+msgstr "Despide a este compañero de equipo."
+
+msgid "UT2K4SPTab_TeamManagement.SPPbtnHire.Caption"
+msgstr "CONTRATAR"
+
+msgid "UT2K4SPTab_TeamManagement.SPPbtnHire.Hint"
+msgstr "Contrata al jugador seleccionado."
+
+msgid "UT2K4SPTab_TeamManagement.SPPbtnTreat.Caption"
+msgstr "CURAR HERIDAS"
+
+msgid "UT2K4SPTab_TeamManagement.SPPbtnTreat.Hint"
+msgstr "Trata las lesiones del jugador actual."
+
+msgid "UT2K4SPTab_TeamManagement.SPPbtnTreatAll.Caption"
+msgstr "CURAR A TODOS"
+
+msgid "UT2K4SPTab_TeamManagement.SPPbtnTreatAll.Hint"
+msgstr "Trata las lesiones de todos sus compañeros de equipo."
+
+msgid "UT2K4SPTab_TeamManagement.SPTMedBalance.Caption"
+msgstr "Balance:"
+
+msgid "UT2K4SPTab_TeamQualification.EntryLabels<0>"
+msgstr "Primera ronda"
+
+msgid "UT2K4SPTab_TeamQualification.EntryLabels<1>"
+msgstr "Segunda ronda"
+
+msgid "UT2K4SPTab_TeamQualification.EntryLabels<2>"
+msgstr "Tercera ronda"
+
+msgid "UT2K4SPTab_TeamQualification.EntryLabels<3>"
+msgstr "Ronda final"
+
+msgid "UT2K4SPTab_TeamQualification.PanelCaption"
+msgstr "Clasificación de Equipo"
+
+msgid "UT2K4SPTab_Tutorials.StartTutorial"
+msgstr "Haz clic para reproducir el tutorial para"
+
+msgid "UT2K4SPTab_Tutorials.PanelCaption"
+msgstr "Tutorial"
+
+msgid "UT2K4SP_CGBRTrade.FullTeamWarning"
+msgstr "Sin embargo, tu equipo ya está completo. Primero tendrás que despedir a uno de tus compañeros. Se te reembolsará por la pérdida del jugador seleccionado."
+
+msgid "UT2K4SP_CGBRTrade.FireInfo"
+msgstr "Has seleccionado despedir a %fireplayer%, el reembolso será de %refund%."
+
+msgid "UT2K4SP_CGBRTrade.Message"
+msgstr "Has ganado el desafío contra %enemyteam%. Ahora %player% formará parte de tu equipo."
+
+msgid "UT2K4SP_CGBRTrade.CGBbtnNextChar.Hint"
+msgstr "Selecciona al compañero de equipo que deseas despedir."
+
+msgid "UT2K4SP_CGBRTrade.CGBbtnPrevChar.Hint"
+msgstr "Selecciona al compañero de equipo que deseas despedir."
+
+msgid "UT2K4SP_CGBRTrade.CGBclSelChar.Hint"
+msgstr "Despedirás a este compañero de equipo."
+
+msgid "UT2K4SP_CGBRUnTrade.Message"
+msgstr "Como has perdido el desafío contra %enemyteam%, tienes que entregar a tu compañero %player%.|Ahora %player% pertenece a %enemyteam%"
+
+msgid "UT2K4SP_CGBRUnTrade.SPClblTitle.Caption"
+msgstr "Ritos Sangrientos"
+
+msgid "UT2K4SP_CGBRUnTrade.SPMbtnOk.Caption"
+msgstr "ACEPTAR"
+
+msgid "UT2K4SP_CGBloodRites.PenaltyWarning"
+msgstr "Si lo rechazas sufrirás una penalización de %cancelpenalty%.||¿Seguro que quieres rechazar este desafío?"
+
+msgid "UT2K4SP_CGBloodRites.SelectAMap"
+msgstr "Selecciona un área para el desafío."
+
+msgid "UT2K4SP_CGBloodRites.msgChallenge"
+msgstr "Has elegido desafiar a %enemyteam% para arrebatarles a %selectedchar%. Para desafiar a %enemyteam% por uno de sus miembros, tendrás que pagar %entryfee%. El encuentro de %gametype% tendrá lugar en %map%."
+
+msgid "UT2K4SP_CGBloodRites.msgChallenged"
+msgstr "Has sido desafiado por %enemyteam%. Te están desafiando para arrebatarte a %selectedchar%. El encuentro de %gametype% tendrá lugar en %map%.|Si lo rechazas, les tendrás que pagar %penalty%"
+
+msgid "UT2K4SP_CGBloodRites.msgInstaGib"
+msgstr "InstaGib"
+
+msgid "UT2K4SP_CGBloodRites.CantAffordCancel"
+msgstr "No puedes permitirte rechazar este desafío.|Tendrías que pagar %cancelpenalty% para rechazarlo, pero solo tienes %balance%."
+
+msgid "UT2K4SP_CGBloodRites.CGBbtnNextChar.Hint"
+msgstr "Selecciona el compañero que deseas"
+
+msgid "UT2K4SP_CGBloodRites.CGBbtnPrevChar.Hint"
+msgstr "Selecciona el compañero que deseas"
+
+msgid "UT2K4SP_CGBloodRites.CGBclSelChar.Hint"
+msgstr "Desafía por este compañero"
+
+msgid "UT2K4SP_CGBloodRites.CGBlblSelChar.Caption"
+msgstr "Compañero de Equipo"
+
+msgid "UT2K4SP_CGBloodRites.NoPreview.Caption"
+msgstr "Vista Previa No Disponible"
+
+msgid "UT2K4SP_CGBloodRites.SPCbtnCancel.Caption"
+msgstr "RECHAZAR"
+
+msgid "UT2K4SP_CGBloodRites.SPCcbEnemyTeam.Caption"
+msgstr "Desafiar a equipo:"
+
+msgid "UT2K4SP_CGBloodRites.SPCcbEnemyTeam.Hint"
+msgstr "Desafía a este equipo a un encuentro"
+
+msgid "UT2K4SP_CGBloodRites.SPCcbInstaGib.Caption"
+msgstr "Partida InstaGib"
+
+msgid "UT2K4SP_CGBloodRites.SPCcbInstaGib.Hint"
+msgstr "En esta partida de InstaGib"
+
+msgid "UT2K4SP_CGBloodRites.SPClblTitle.Caption"
+msgstr "Ritos Sangrientos"
+
+msgid "UT2K4SP_CGBloodRites.SPMbtnOk.Caption"
+msgstr "ACEPTAR"
+
+msgid "UT2K4SP_CGManoEMano.PenaltyWarning"
+msgstr "Si lo rechazas tendrás que pagar una penalización de %cancelpenalty%.||¿Seguro que quieres rechazar?"
+
+msgid "UT2K4SP_CGManoEMano.YouveBeenChallenged"
+msgstr "¡Te han desafiado!"
+
+msgid "UT2K4SP_CGManoEMano.SelectAMap"
+msgstr "Selecciona un área para el desafío."
+
+msgid "UT2K4SP_CGManoEMano.msgChallenge"
+msgstr "Has escogido jugar un encuentro de %gametype% en %map%. Jugarás contra %teamleader% de %teamname%.|Tendrás que pagar %entryfee% para participar en este desafío. Si ganas, obtendrás %prizemoney%"
+
+msgid "UT2K4SP_CGManoEMano.msgChallenged"
+msgstr "Has sido desafiado por %teamname% a un encuentro frente a frente. Jugarás contra %teamleader%.|Si ganas obtendrás %prizemoney%, pero tendrás que pagar %entryfee% para participar en este desafío.|Jugarás un encuentro de %gametype% en %map%.|Si rechazas el encuentro, tendrás que pagar %penalty%."
+
+msgid "UT2K4SP_CGManoEMano.NotEnoughCash"
+msgstr "No tienes suficiente dinero para pagar la apuesta mínima de este desafío."
+
+msgid "UT2K4SP_CGManoEMano.msgMinMaxBet"
+msgstr "mínimo: %min%, máximo: %max%"
+
+msgid "UT2K4SP_CGManoEMano.NoPreview.Caption"
+msgstr "Vista Previa No Disponible"
+
+msgid "UT2K4SP_CGManoEMano.SPCbtnCancel.Caption"
+msgstr "RECHAZAR"
+
+msgid "UT2K4SP_CGManoEMano.SPCcbEnemyTeam.Caption"
+msgstr "Desafiar a equipo:"
+
+msgid "UT2K4SP_CGManoEMano.SPCcbEnemyTeam.Hint"
+msgstr "Desafía a este equipo a un encuentro"
+
+msgid "UT2K4SP_CGManoEMano.SPClblTitle.Caption"
+msgstr "Frente a Frente"
+
+msgid "UT2K4SP_CGManoEMano.SPCneBet.Caption"
+msgstr "Apuesta de desafío:"
+
+msgid "UT2K4SP_CGManoEMano.SPCneBet.Hint"
+msgstr "La apuesta por este desafío"
+
+msgid "UT2K4SP_CGManoEMano.SPMbtnOk.Caption"
+msgstr "ACEPTAR"
+
+msgid "UT2K4SP_Challenge.ChallengeGameNames<0>"
+msgstr "Partida a Muerte en Equipo"
+
+msgid "UT2K4SP_Challenge.ChallengeGameNames<1>"
+msgstr "Partida a Muerte 1 vs. 1"
+
+msgid "UT2K4SP_Challenge.ChallengeGameNames<2>"
+msgstr "Mutante"
+
+msgid "UT2K4SP_Challenge.ChallengeGameNames<3>"
+msgstr "Partida a Muerte Instagib en Equipo"
+
+msgid "UT2K4SP_Challenge.PenaltyWarning"
+msgstr "Si lo rechazas sufrirás una penalización de %cancelpenalty%.||¿Seguro que quieres rechazar?"
+
+msgid "UT2K4SP_Challenge.ChallengeDescription"
+msgstr "Para entrar en este desafío, deberás pagar una inscripción de %entryfee%.|Si ganas este encuentro, podrás ganar %PrizeMoney%.|Tu balance actual es %balance%."
+
+msgid "UT2K4SP_Challenge.ChallengedDescription"
+msgstr "Has sido desafiado por %enemyteam%.|Si lo derrotas, puedes ganar %PrizeMoney%.|Si no aceptas el desafío, tienes que pagar %cancelfee% al equipo contrario.|Tu balance actual es %balance%."
+
+msgid "UT2K4SP_Challenge.NotEnoughCash"
+msgstr "No tienes dinero suficiente como para desafiar a otro equipo."
+
+msgid "UT2K4SP_Challenge.YouveBeenChallenged"
+msgstr "¡Te han desafiado!"
+
+msgid "UT2K4SP_Challenge.PlayTitle"
+msgstr "Jugar"
+
+msgid "UT2K4SP_Challenge.NoPreview.Caption"
+msgstr "Vista Previa No Disponible"
+
+msgid "UT2K4SP_Challenge.SPCbtnCancel.Caption"
+msgstr "RECHAZAR"
+
+msgid "UT2K4SP_Challenge.SPCcbEnemyTeam.Caption"
+msgstr "Desafiar a equipo:"
+
+msgid "UT2K4SP_Challenge.SPCcbEnemyTeam.Hint"
+msgstr "Desafía a este equipo a un encuentro."
+
+msgid "UT2K4SP_Challenge.SPCcbGameType.Hint"
+msgstr "Selecciona el juego"
+
+msgid "UT2K4SP_Challenge.SPClblTitle.Caption"
+msgstr "Desafío"
+
+msgid "UT2K4SP_Challenge.SPMbtnOk.Caption"
+msgstr "ACEPTAR"
+
+msgid "UT2K4SP_Details.PageCaption"
+msgstr "Detalles de Torneo"
+
+msgid "UT2K4SP_Details.ProfileExported"
+msgstr "Detalles del perfil exportados a:|%filename%"
+
+msgid "UT2K4SP_Details.PanelCaption<0>"
+msgstr "Último Encuentro"
+
+msgid "UT2K4SP_Details.PanelCaption<1>"
+msgstr "Equipos Oponentes"
+
+msgid "UT2K4SP_Details.PanelCaption<2>"
+msgstr "Otros Encuentros de Torneo"
+
+msgid "UT2K4SP_Details.PanelHint<0>"
+msgstr "Resumen del último encuentro disputado."
+
+msgid "UT2K4SP_Details.PanelHint<1>"
+msgstr "Resumen de los equipos contra los que ya has jugado."
+
+msgid "UT2K4SP_Details.PanelHint<2>"
+msgstr "Resumen de los encuentros disputados por otros equipos."
+
+msgid "UT2K4SP_Details.SPDbtnClose.Caption"
+msgstr "CERRAR"
+
+msgid "UT2K4SP_Details.SPDbtnClose.Hint"
+msgstr "Regresa al escalafón."
+
+msgid "UT2K4SP_Details.SPDbtnExport.Caption"
+msgstr "EXPORTAR"
+
+msgid "UT2K4SP_Details.SPDbtnExport.Hint"
+msgstr "Exporta los detalles a un archivo."
+
+msgid "UT2K4SP_Details.SPDcbAlwaysShow.Caption"
+msgstr "Mostrar después de partido"
+
+msgid "UT2K4SP_DetailsTeam.SPDTbtnOk.Caption"
+msgstr "CERRAR"
+
+msgid "UT2K4SP_HighScores.ColumnHeaders[0]"
+msgstr "nombre"
+
+msgid "UT2K4SP_HighScores.ColumnHeaders[1]"
+msgstr "balance"
+
+msgid "UT2K4SP_HighScores.ColumnHeaders[2]"
+msgstr "encuentros"
+
+msgid "UT2K4SP_HighScores.ColumnHeaders[3]"
+msgstr "victorias"
+
+msgid "UT2K4SP_HighScores.ClickToExit"
+msgstr "C L I C K   P A R A   S A L I R"
+
+msgid "UT2K4SP_HighScores.SPMbtnExport.Caption"
+msgstr "GUARDAR A ARCHIVO"
+
+msgid "UT2K4SP_Injury.SPLlblMessage.Caption"
+msgstr "%player% ha sufrido heridas en el último encuentro.|La salud de %player% ha bajado hasta %health%%, el tratamiento de las heridas cuesta %treatment%.|Balance: %balance%."
+
+msgid "UT2K4SP_Injury.SPLlblTitle.Caption"
+msgstr "Herida"
+
+msgid "UT2K4SP_Injury.SPMbtnCancel.Caption"
+msgstr "CANCELAR"
+
+msgid "UT2K4SP_Injury.SPMbtnTreat.Caption"
+msgstr "TRATAR AHORA"
+
+msgid "UT2K4SP_LadderLoading.LoadingMessage"
+msgstr "cargando"
+
+msgid "UT2K4SP_LadderLoading.StatNames[0]"
+msgstr "CONTRA"
+
+msgid "UT2K4SP_LadderLoading.StatNames[1]"
+msgstr "Precisión"
+
+msgid "UT2K4SP_LadderLoading.StatNames[2]"
+msgstr "Agresividad"
+
+msgid "UT2K4SP_LadderLoading.StatNames[3]"
+msgstr "Agilidad"
+
+msgid "UT2K4SP_LadderLoading.StatNames[4]"
+msgstr "Táctica"
+
+msgid "UT2K4SP_Main.PageCaption"
+msgstr "Torneo"
+
+msgid "UT2K4SP_Main.LoadedPageCaption"
+msgstr " - Torneo"
+
+msgid "UT2K4SP_Main.LadderCompleteMsg"
+msgstr "completado"
+
+msgid "UT2K4SP_Main.msgFullTeamRequired"
+msgstr "Para jugar este encuentro se requiere un equipo completo."
+
+msgid "UT2K4SP_Main.DonationMsg<0>"
+msgstr "Estabas en la ruina, pero un benefactor anónimo te ha donado algunos créditos para que pueda continuar tu torneo."
+
+msgid "UT2K4SP_Main.DonationMsg<1>"
+msgstr "Un fan te ha salvado de la ruina, ahora puedes continuar con tu torneo."
+
+msgid "UT2K4SP_Main.PanelCaption<0>"
+msgstr "Perfil"
+
+msgid "UT2K4SP_Main.PanelCaption<1>"
+msgstr "Nuevo perfil"
+
+msgid "UT2K4SP_Main.PanelCaption<2>"
+msgstr "Tutoriales"
+
+msgid "UT2K4SP_Main.PanelCaption<3>"
+msgstr "Clasificación"
+
+msgid "UT2K4SP_Main.PanelCaption<4>"
+msgstr "Clasificación en Equipo"
+
+msgid "UT2K4SP_Main.PanelCaption<5>"
+msgstr "Escalafón"
+
+msgid "UT2K4SP_Main.PanelCaption<6>"
+msgstr "Gestión de Equipo"
+
+msgid "UT2K4SP_Main.PanelCaption<7>"
+msgstr "Adicional"
+
+msgid "UT2K4SP_Main.PanelHint<0>"
+msgstr "Gestiona tus perfiles."
+
+msgid "UT2K4SP_Main.PanelHint<1>"
+msgstr "Crear un nuevo perfil."
+
+msgid "UT2K4SP_Main.PanelHint<2>"
+msgstr "Tutoriales de tipo de juego."
+
+msgid "UT2K4SP_Main.PanelHint<3>"
+msgstr "Clasificación para entrar en el torneo."
+
+msgid "UT2K4SP_Main.PanelHint<4>"
+msgstr "Clasificación para que tu equipo pueda entrar en el torneo."
+
+msgid "UT2K4SP_Main.PanelHint<5>"
+msgstr "Escalafón del torneo."
+
+msgid "UT2K4SP_Main.PanelHint<6>"
+msgstr "Gestiona a tu equipo."
+
+msgid "UT2K4SP_Main.PanelHint<7>"
+msgstr "Escalafones adicionales."
+
+msgid "UT2K4SP_Main.SPbtnBack.Caption"
+msgstr "VOLVER"
+
+msgid "UT2K4SP_Main.SPbtnBack.Hint"
+msgstr "Regresa al Menú Anterior."
+
+msgid "UT2K4SP_Main.SPbtnDebugExec.Caption"
+msgstr "EJECUTAR"
+
+msgid "UT2K4SP_Main.SPbtnDebugExec.Hint"
+msgstr "Ejecuta un evento especial."
+
+msgid "UT2K4SP_Main.SPbtnDetails.Caption"
+msgstr "DETALLES"
+
+msgid "UT2K4SP_Main.SPbtnDetails.Hint"
+msgstr "Muestra detalles de perfil."
+
+msgid "UT2K4SP_Main.SPbtnPlay.Caption"
+msgstr "JUEGO"
+
+msgid "UT2K4SP_Main.SPbtnPlay.Hint"
+msgstr "Continúa este torneo."
+
+msgid "UT2K4SP_MapChallenge.ChallengeDesc"
+msgstr "El estadio actual para este encuentro es %curmap%.|Puedes cambiar este estadio por %altmap% cuando pagues %fee%."
+
+msgid "UT2K4SP_MapChallenge.SPCbtnCancel.Caption"
+msgstr "CANCELAR"
+
+msgid "UT2K4SP_MapChallenge.SPClblTitle.Caption"
+msgstr "Cambiar de Estadio"
+
+msgid "UT2K4SP_MapChallenge.SPMbtnOk.Caption"
+msgstr "CAMBIO"
+
+msgid "UT2K4SP_Message.Messages[0]"
+msgstr "El Torneo de Unreal de la Corporación Liandri entra en su decimosegundo año como competición legal.|La edición de este año está generando más expectativas que nunca, con equipos capitaneados por antiguos campeones como Malcolm, Gorge y el mucho tiempo ausente Xan Kriegor, así como un peligroso equipo del Imperio Skaarj.|Antes de poder entrar en el Torneo real, deberás derrotar a otros aspirantes en la rondas de calificación."
+
+msgid "UT2K4SP_Message.Messages[1]"
+msgstr "Tú éxito en las rondas preliminares ha convencido a tu patrocinador de fundar un equipo contigo como capitán.|Una vez que hayas elegido a tu equipo, tienes que derrotarlos a todos en un combate mortal todos contra todos y así demostrar que mereces ser su líder."
+
+msgid "UT2K4SP_Message.Messages[2]"
+msgstr "El equipo te ha aceptado como su capitán.|Todo lo que queda antes de llegar al campeonato es liderarlos en las rondas de calificación por equipos.|Te enfrentarás a los equipos Sun Blade, Supernova y el nuevo equipo de Juggernauts, Goliath, que también pretenden calificarse para el Torneo."
+
+msgid "UT2K4SP_Message.Messages[3]"
+msgstr "Tu equipo se ha calificado para el Torneo.|Tienes que llegar hasta lo más alto de los cuatro escalafones para calificarte para las finales del Torneo.|En un principio, solo puedes acceder al escalafón de Dominación doble."
+
+msgid "UT2K4SP_Message.Messages[4]"
+msgstr "Debido a tu éxito en el escalafón de Dominación Doble, puedes acceder al escalafón de Capturar la Bandera."
+
+msgid "UT2K4SP_Message.Messages[5]"
+msgstr "Debido a tu éxito en el escalafón de Capturar la Bandera, puedes acceder al escalafón de Carrera de Bombardeo."
+
+msgid "UT2K4SP_Message.Messages[6]"
+msgstr "Debido a tu éxito en el escalafón de Carrera de Bombardeo, puedes acceder al escalafón de Asalto."
+
+msgid "UT2K4SP_Message.Messages[7]"
+msgstr "Los Skaarj han acabado con todos los oponentes que se han interpuesto en su camino hasta las finales de este año.|Como reacción a su sorprendente derrota a tus manos, han llamado al Señor del Clan (ClanLord) para que refuerce el equipo.|El Señor del Clan (ClanLord) no es como ningún otro Skaarj con el que te hayas enfrentado."
+
+msgid "UT2K4SP_Message.Messages[8]"
+msgstr "Malcolm ha vuelto y su retorno ha transformado a Thunder Crash.|Ya derrotaron al resto de los contendientes sin el gran campeón.|Su vuelta parece asegurar su victoria final."
+
+msgid "UT2K4SP_Message.Messages[9]"
+msgstr "The Corrupt ha cumplido con los deseos de su amo, Xan Kriegor, llegando hasta las finales del Torneo.|Ahora Xan se une al combate y tu anterior victoria contra The Corrupt no significa nada."
+
+msgid "UT2K4SP_Message.Messages[10]"
+msgstr "¡La victoria es tuya! Hoy entras en el panteón inmortal de los campeones del Torneo."
+
+msgid "UT2K4SP_Message.messageslength[0]"
+msgstr "6.4119|14.8049|99"
+
+msgid "UT2K4SP_Message.messageslength[1]"
+msgstr "6.4471|99"
+
+msgid "UT2K4SP_Message.messageslength[2]"
+msgstr "2.6257|5.7838|99"
+
+msgid "UT2K4SP_Message.messageslength[3]"
+msgstr "2.9667|5.1766|99"
+
+msgid "UT2K4SP_Message.messageslength[4]"
+msgstr "99"
+
+msgid "UT2K4SP_Message.messageslength[5]"
+msgstr "99"
+
+msgid "UT2K4SP_Message.messageslength[6]"
+msgstr "99"
+
+msgid "UT2K4SP_Message.messageslength[7]"
+msgstr "4.7696|7.5625|99"
+
+msgid "UT2K4SP_Message.messageslength[8]"
+msgstr "3.7642|3.9952|99"
+
+msgid "UT2K4SP_Message.messageslength[9]"
+msgstr "5.511|99"
+
+msgid "UT2K4SP_Message.messageslength[10]"
+msgstr "99"
+
+msgid "UT2K4SP_Message.SPMbtnClock.Caption"
+msgstr "Reloj"
+
+msgid "UT2K4SP_Message.SPMbtnOk.Caption"
+msgstr "ACEPTAR"
+
+msgid "UT2K4SP_PictureMessage.SPLlblTitle.Caption"
+msgstr "Sin Título"
+
+msgid "UT2K4SP_PictureMessage.SPMbtnOk.Caption"
+msgstr "ACEPTAR"
+
+msgid "UT2K4SP_TeamRoles.InactiveMsg"
+msgstr "INACTIVO"
+
+msgid "UT2K4SP_TeamRoles.MinimalFeeCaption"
+msgstr "Salario mínimo:|%fee%"
+
+msgid "UT2K4SP_TeamRoles.InjuredCaption"
+msgstr "HERIDO"
+
+msgid "UT2K4SP_TeamRoles.AggressionCaption"
+msgstr "Agresividad:"
+
+msgid "UT2K4SP_TeamRoles.AccuracyCaption"
+msgstr "Precisión:"
+
+msgid "UT2K4SP_TeamRoles.AgilityCaption"
+msgstr "Agilidad:"
+
+msgid "UT2K4SP_TeamRoles.TacticsCaption"
+msgstr "Táctica:"
+
+msgid "UT2K4SP_TeamRoles.SPMbtnOk.Caption"
+msgstr "ACEPTAR"
+
+msgid "UT2K4SP_TeamRoles.SPTbtnCancel.Caption"
+msgstr "CANCELAR"
+
+msgid "UT2K4SP_TeamRoles.SPTlblBalance.Caption"
+msgstr "Balance: %balance%"
+
+msgid "UT2K4SP_TeamRoles.SPTlblInfo.Caption"
+msgstr "%gametype% en %map% con %teammates% compañeros de equipo"
+
+msgid "UT2K4SP_TeamRoles.SPTlblNoMoney.Caption"
+msgstr "No tienes dinero suficiente para pagar el salario mínimo de este equipo"
+
+msgid "UT2K4SP_TeamRoles.SPTlblTitle.Caption"
+msgstr "Plantilla"
+
+msgid "UT2K4ServerInfo.PanelCaption<0>"
+msgstr "MDD"
+
+msgid "UT2K4ServerInfo.PanelCaption<1>"
+msgstr "Reglas"
+
+msgid "UT2K4ServerInfo.PanelCaption<2>"
+msgstr "Mapas"
+
+msgid "UT2K4ServerInfo.PanelHint<0>"
+msgstr "Mensaje del Día"
+
+msgid "UT2K4ServerInfo.PanelHint<1>"
+msgstr "Reglas de Juego"
+
+msgid "UT2K4ServerInfo.PanelHint<2>"
+msgstr "Rotación de Mapa"
+
+msgid "UT2K4ServerInfo.ServerBackButton.Caption"
+msgstr "Cerrar"
+
+msgid "UT2K4ServerInfo.ServerBackButton.Hint"
+msgstr "Cierra este menú."
+
+msgid "UT2K4ServerLoading.OpLoading.Text"
+msgstr "CARGANDO. . . "
+
+msgid "UT2K4SettingsPage.InvalidStats"
+msgstr "Info. Inválida de Estadísticas"
+
+msgid "UT2K4SettingsPage.PanelCaption<0>"
+msgstr "Pantalla"
+
+msgid "UT2K4SettingsPage.PanelCaption<1>"
+msgstr "Sonido"
+
+msgid "UT2K4SettingsPage.PanelCaption<2>"
+msgstr "Jugador"
+
+msgid "UT2K4SettingsPage.PanelCaption<3>"
+msgstr "Juego"
+
+msgid "UT2K4SettingsPage.PanelCaption<4>"
+msgstr "Entrada"
+
+msgid "UT2K4SettingsPage.PanelCaption<5>"
+msgstr "Armas"
+
+msgid "UT2K4SettingsPage.PanelCaption<6>"
+msgstr "Mon. Frontal (HUD)"
+
+msgid "UT2K4SettingsPage.PanelHint<0>"
+msgstr "Selecciona tu resolución o cambia los ajustes de visualización y detalles..."
+
+msgid "UT2K4SettingsPage.PanelHint<1>"
+msgstr "Ajusta tu experiencia sonora..."
+
+msgid "UT2K4SettingsPage.PanelHint<2>"
+msgstr "Configura tu personaje de UT2004..."
+
+msgid "UT2K4SettingsPage.PanelHint<3>"
+msgstr "Configura los ajustes de juego y red..."
+
+msgid "UT2K4SettingsPage.PanelHint<4>"
+msgstr "Configura diversas opciones de entrada..."
+
+msgid "UT2K4SettingsPage.PanelHint<5>"
+msgstr "Modifica tus prioridades de armas y ajustes..."
+
+msgid "UT2K4SettingsPage.PanelHint<6>"
+msgstr "Personaliza tu Monitor Frontal (HUD)..."
+
+msgid "UT2K4SettingsPage.SettingHeader.Caption"
+msgstr "Ajustes"
+
+msgid "UT2K4Settings_Footer.BackB.Caption"
+msgstr "VOLVER"
+
+msgid "UT2K4Settings_Footer.BackB.Hint"
+msgstr "Regresa al menú anterior."
+
+msgid "UT2K4Settings_Footer.DefaultB.Caption"
+msgstr "RESTABLECER"
+
+msgid "UT2K4Settings_Footer.DefaultB.Hint"
+msgstr "Restablece todos los ajustes de esta página a sus valores predeterminados."
+
+msgid "UT2K4StatsPrompt.NoButton.Caption"
+msgstr "NO"
+
+msgid "UT2K4StatsPrompt.PromptDesc.Caption"
+msgstr "Solo podrás unirte a este servidor activando el Seguimiento de Estadísticas y configurando un nombre de usuario y contraseña propios para estadísticas. Ahora mismo solo podrás conectarte a servidores que tengan las estadísticas DESACTIVADAS.||¿Quieres configurar tu nombre de usuario y contraseña de estadísticas?"
+
+msgid "UT2K4StatsPrompt.PromptHeader.Caption"
+msgstr "¡Este servidor tiene ACTIVADAS las estadísticas de UT2004!"
+
+msgid "UT2K4StatsPrompt.YesButton.Caption"
+msgstr "SÍ"
+
+msgid "UT2K4Tab_AdminPlayerList.AdminPlayerBan.Caption"
+msgstr "Vetar"
+
+msgid "UT2K4Tab_AdminPlayerList.AdminPlayerBan.Hint"
+msgstr "Vetar a este jugador."
+
+msgid "UT2K4Tab_AdminPlayerList.AdminPlayerKick.Caption"
+msgstr "Expulsar"
+
+msgid "UT2K4Tab_AdminPlayerList.AdminPlayerKick.Hint"
+msgstr "Expulsa a este jugador."
+
+msgid "UT2K4Tab_AudioSettings.AudioModes[0]"
+msgstr "Modo Seguro"
+
+msgid "UT2K4Tab_AudioSettings.AudioModes[1]"
+msgstr "Sonido 3D"
+
+msgid "UT2K4Tab_AudioSettings.AudioModes[2]"
+msgstr "Sonido 3D H/W"
+
+msgid "UT2K4Tab_AudioSettings.AudioModes[3]"
+msgstr "3D H/W + EAX"
+
+msgid "UT2K4Tab_AudioSettings.VoiceModes[0]"
+msgstr "Todos"
+
+msgid "UT2K4Tab_AudioSettings.VoiceModes[1]"
+msgstr "Sin Auto-burlas"
+
+msgid "UT2K4Tab_AudioSettings.VoiceModes[2]"
+msgstr "Sin Burlas"
+
+msgid "UT2K4Tab_AudioSettings.VoiceModes[3]"
+msgstr "Ninguno"
+
+msgid "UT2K4Tab_AudioSettings.AnnounceModes[0]"
+msgstr "Ninguno"
+
+msgid "UT2K4Tab_AudioSettings.AnnounceModes[1]"
+msgstr "Mínimos"
+
+msgid "UT2K4Tab_AudioSettings.AnnounceModes[2]"
+msgstr "Todos"
+
+msgid "UT2K4Tab_AudioSettings.PanelCaption"
+msgstr "Sonido"
+
+msgid "UT2K4Tab_AudioSettings.AudioAnnounce.Caption"
+msgstr "Comentarios"
+
+msgid "UT2K4Tab_AudioSettings.AudioAnnounce.Hint"
+msgstr "Ajusta la cantidad de anuncios en el juego."
+
+msgid "UT2K4Tab_AudioSettings.AudioAnnouncerVolume.Caption"
+msgstr "Volumen"
+
+msgid "UT2K4Tab_AudioSettings.AudioAnnouncerVolume.Hint"
+msgstr "Ajusta el volumen de todos los mensajes de voz del juego."
+
+msgid "UT2K4Tab_AudioSettings.AudioAutoTaunt.Caption"
+msgstr "Autoprovocación"
+
+msgid "UT2K4Tab_AudioSettings.AudioAutoTaunt.Hint"
+msgstr "Permite a tu personaje enviar automáticamente un mensaje de burla."
+
+msgid "UT2K4Tab_AudioSettings.AudioBK1.Caption"
+msgstr "Efectos de Sonido"
+
+msgid "UT2K4Tab_AudioSettings.AudioBK2.Caption"
+msgstr "Locutor"
+
+msgid "UT2K4Tab_AudioSettings.AudioBK3.Caption"
+msgstr "Texto a Diálogo (TTS)"
+
+msgid "UT2K4Tab_AudioSettings.AudioDefaultDriver.Caption"
+msgstr "Controlador del Sistema"
+
+msgid "UT2K4Tab_AudioSettings.AudioDefaultDriver.Hint"
+msgstr "Utiliza el controlador OpenAL instalado en el sistema."
+
+msgid "UT2K4Tab_AudioSettings.AudioEffectsVolumeSlider.Caption"
+msgstr "Volumen de Efectos"
+
+msgid "UT2K4Tab_AudioSettings.AudioEffectsVolumeSlider.Hint"
+msgstr "Ajusta el volumen de todos los efectos de sonido del juego."
+
+msgid "UT2K4Tab_AudioSettings.AudioEnableTTS.Caption"
+msgstr "Habilitar en Juego"
+
+msgid "UT2K4Tab_AudioSettings.AudioEnableTTS.Hint"
+msgstr "Activa el procesamiento de mensajes de texto a diálogo (TTS)."
+
+msgid "UT2K4Tab_AudioSettings.AudioLowDetail.Caption"
+msgstr "Detalle de Sonido Bajo"
+
+msgid "UT2K4Tab_AudioSettings.AudioLowDetail.Hint"
+msgstr "Reduce la calidad del sonido."
+
+msgid "UT2K4Tab_AudioSettings.AudioMatureTaunts.Caption"
+msgstr "Burlas Adultas"
+
+msgid "UT2K4Tab_AudioSettings.AudioMatureTaunts.Hint"
+msgstr "Habilita comentarios fuera de tono."
+
+msgid "UT2K4Tab_AudioSettings.AudioMessageBeep.Caption"
+msgstr "Pitido de Mensaje"
+
+msgid "UT2K4Tab_AudioSettings.AudioMessageBeep.Hint"
+msgstr "Si se activa, oirás un pitido cada vez que recibas un mensaje de charla."
+
+msgid "UT2K4Tab_AudioSettings.AudioMode.Caption"
+msgstr "Modo de Sonido"
+
+msgid "UT2K4Tab_AudioSettings.AudioMode.Hint"
+msgstr "Cambia el modo del sistema de sonido."
+
+msgid "UT2K4Tab_AudioSettings.AudioMusicVolume.Caption"
+msgstr "Volumen de Música"
+
+msgid "UT2K4Tab_AudioSettings.AudioMusicVolume.Hint"
+msgstr "Ajusta el volumen de la música de fondo."
+
+msgid "UT2K4Tab_AudioSettings.AudioPlayVoices.Caption"
+msgstr "Repr. Mensajes Voz"
+
+msgid "UT2K4Tab_AudioSettings.AudioPlayVoices.Hint"
+msgstr "Define los tipos de mensajes de voz que se reproducirán."
+
+msgid "UT2K4Tab_AudioSettings.AudioReverseStereo.Caption"
+msgstr "Estéreo Inverso"
+
+msgid "UT2K4Tab_AudioSettings.AudioReverseStereo.Hint"
+msgstr "Invierte los canales de sonido izquierdo y derecho."
+
+msgid "UT2K4Tab_AudioSettings.AudioRewardAnnouncer.Caption"
+msgstr "Locutor de Recompensa"
+
+msgid "UT2K4Tab_AudioSettings.AudioRewardAnnouncer.Hint"
+msgstr "Cada jugador del torneo está vinculado a un locutor de recompensas que informa cuando ha demostrado habilidades de combate excepcionales."
+
+msgid "UT2K4Tab_AudioSettings.AudioStatusAnnouncer.Caption"
+msgstr "Locutor de Estado"
+
+msgid "UT2K4Tab_AudioSettings.AudioStatusAnnouncer.Hint"
+msgstr "El locutor de estado transmite información importante sobre el juego a los jugadores y espectadores del torneo."
+
+msgid "UT2K4Tab_AudioSettings.EnableVoiceChat.Caption"
+msgstr "Chat de Voz"
+
+msgid "UT2K4Tab_AudioSettings.EnableVoiceChat.Hint"
+msgstr "Habilita el sistema de chat de voz durante los partidos en línea."
+
+msgid "UT2K4Tab_AudioSettings.IRCTextToSpeech.Caption"
+msgstr "Activar en IRC"
+
+msgid "UT2K4Tab_AudioSettings.IRCTextToSpeech.Hint"
+msgstr "Habilita el procesamiento de texto a diálogo (TTS) en el cliente de IRC (solo se procesan los mensajes de la pestaña activa)"
+
+msgid "UT2K4Tab_AudioSettings.OnlyTeamTTSCheck.Caption"
+msgstr "Solo Mensajes de Equipo"
+
+msgid "UT2K4Tab_AudioSettings.OnlyTeamTTSCheck.Hint"
+msgstr "Si se activa, solo se leerán los mensajes del equipo en los juegos de equipo, a menos que el partido o la ronda haya terminado."
+
+msgid "UT2K4Tab_AudioSettings.VoiceOptions.ButtonCaption"
+msgstr "Configurar"
+
+msgid "UT2K4Tab_AudioSettings.VoiceOptions.MenuTitle"
+msgstr "Opciones de Chat de Voz"
+
+msgid "UT2K4Tab_AudioSettings.VoiceOptions.Caption"
+msgstr "Opciones de Voz"
+
+msgid "UT2K4Tab_BotConfigBase.DMCaption"
+msgstr "Equipo Partida a Muerte"
+
+msgid "UT2K4Tab_BotConfigBase.RedCaption"
+msgstr "Equipo Rojo"
+
+msgid "UT2K4Tab_BotConfigBase.BotConfigBlueBackground.Caption"
+msgstr "Equipo Azul"
+
+msgid "UT2K4Tab_BotConfigBase.BotConfigBlueList.Hint"
+msgstr "Estos son los bots que jugarán en el Equipo Azul."
+
+msgid "UT2K4Tab_BotConfigBase.BotConfigCharList.Hint"
+msgstr "Para añadir un bot, arrastra el retrato hasta la lista del equipo deseado, o usa las flechas de dirección de arriba."
+
+msgid "UT2K4Tab_BotConfigBase.BotConfigMainBG.Caption"
+msgstr "Arrastra un personaje a su equipo respectivo"
+
+msgid "UT2K4Tab_BotConfigBase.BotConfigRedBackground.Caption"
+msgstr "Equipo Rojo"
+
+msgid "UT2K4Tab_BotConfigBase.BotConfigRedList.Hint"
+msgstr "Estos son los bots que jugarán en el Equipo Rojo."
+
+msgid "UT2K4Tab_BotConfigBase.IABotConfigConfig.Caption"
+msgstr "Información"
+
+msgid "UT2K4Tab_BotConfigBase.IABotConfigConfig.Hint"
+msgstr "Muestra estadísticas detalladas de este bot."
+
+msgid "UT2K4Tab_BotConfigBase.IABotConfigDoConfig.Caption"
+msgstr "Editar"
+
+msgid "UT2K4Tab_BotConfigBase.IABotConfigDoConfig.Hint"
+msgstr "Personaliza los atributos de IA para este bot."
+
+msgid "UT2K4Tab_DetailSettings.BitDepthText[0]"
+msgstr "16 bits"
+
+msgid "UT2K4Tab_DetailSettings.BitDepthText[1]"
+msgstr "32 bits"
+
+msgid "UT2K4Tab_DetailSettings.DetailLevels[0]"
+msgstr "Mínimo"
+
+msgid "UT2K4Tab_DetailSettings.DetailLevels[1]"
+msgstr "Muy Bajo"
+
+msgid "UT2K4Tab_DetailSettings.DetailLevels[2]"
+msgstr "Menor"
+
+msgid "UT2K4Tab_DetailSettings.DetailLevels[3]"
+msgstr "Bajo"
+
+msgid "UT2K4Tab_DetailSettings.DetailLevels[4]"
+msgstr "Normal"
+
+msgid "UT2K4Tab_DetailSettings.DetailLevels[5]"
+msgstr "Alto"
+
+msgid "UT2K4Tab_DetailSettings.DetailLevels[6]"
+msgstr "Mayor"
+
+msgid "UT2K4Tab_DetailSettings.DetailLevels[7]"
+msgstr "Muy Alto"
+
+msgid "UT2K4Tab_DetailSettings.DetailLevels[8]"
+msgstr "Máximo"
+
+msgid "UT2K4Tab_DetailSettings.ShadowOptions[0]"
+msgstr "Ninguna"
+
+msgid "UT2K4Tab_DetailSettings.ShadowOptions[1]"
+msgstr "Simples"
+
+msgid "UT2K4Tab_DetailSettings.ShadowOptions[2]"
+msgstr "Completas"
+
+msgid "UT2K4Tab_DetailSettings.RenderModeText[0]"
+msgstr "Direct 3D"
+
+msgid "UT2K4Tab_DetailSettings.RenderModeText[1]"
+msgstr "Software"
+
+msgid "UT2K4Tab_DetailSettings.RelaunchQuestion"
+msgstr "El modo gráfico ha sido cambiado con éxito. Los cambios tendrán lugar la próxima vez que se inicie el juego. ¿Quieres reiniciar UT2004 ahora?"
+
+msgid "UT2K4Tab_DetailSettings.MMRelaunchQuestion"
+msgstr "El menú principal ha sido actualizado con éxito. Sin embargo, los cambios no surtirán efecto hasta la próxima vez que se inicie el juego. ¿Deseas reiniciar UT2004 ahora mismo?"
+
+msgid "UT2K4Tab_DetailSettings.MMSwitchQuestion"
+msgstr "El menú principal no está configurado correctamente. Selecciona 'SI' para actualizar ahora mismo, 'NO' para ignorar este problema y conservar el menú seleccionado, o 'CANCELAR' para preguntar la próxima vez."
+
+msgid "UT2K4Tab_DetailSettings.InvalidSelectionText"
+msgstr "La resolución seleccionada se ha reportado como incompatible con tu máquina. Para asegurar una mayor estabilidad, se recomienda que elijas una resolución compatible de las opciones dadas en el menú 'Resolución'."
+
+msgid "UT2K4Tab_DetailSettings.PanelCaption"
+msgstr "Pantalla"
+
+msgid "UT2K4Tab_DetailSettings.BrightnessSlider.Caption"
+msgstr "Brillo"
+
+msgid "UT2K4Tab_DetailSettings.BrightnessSlider.Hint"
+msgstr "Utiliza el deslizador para ajustar el Brillo a las características de tu monitor."
+
+msgid "UT2K4Tab_DetailSettings.ContrastSlider.Caption"
+msgstr "Contraste"
+
+msgid "UT2K4Tab_DetailSettings.ContrastSlider.Hint"
+msgstr "Usa el deslizador para ajustar el Contraste a las características de tu monitor."
+
+msgid "UT2K4Tab_DetailSettings.DetailCharacterDetail.Caption"
+msgstr "Detalle de Personaje"
+
+msgid "UT2K4Tab_DetailSettings.DetailCharacterDetail.Hint"
+msgstr "Cambia la cantidad de detalles del personaje que se mostrarán."
+
+msgid "UT2K4Tab_DetailSettings.DetailCharacterShadows.Caption"
+msgstr "Sombras de Personaje"
+
+msgid "UT2K4Tab_DetailSettings.DetailCharacterShadows.Hint"
+msgstr "Ajusta el detalle de las sombras de los personajes. En los PC de bajo rendimiento se recomienda 'Simples' o 'Ninguna'."
+
+msgid "UT2K4Tab_DetailSettings.DetailCoronas.Caption"
+msgstr "Coronas"
+
+msgid "UT2K4Tab_DetailSettings.DetailCoronas.Hint"
+msgstr "Permite que las luces emitan un efecto de haz llamado Corona."
+
+msgid "UT2K4Tab_DetailSettings.DetailDecalStay.Caption"
+msgstr "Perm. Transparencias"
+
+msgid "UT2K4Tab_DetailSettings.DetailDecalStay.Hint"
+msgstr "Cambia el tiempo que permanecen los efectos de los disparos."
+
+msgid "UT2K4Tab_DetailSettings.DetailDecals.Caption"
+msgstr "Transparencias"
+
+msgid "UT2K4Tab_DetailSettings.DetailDecals.Hint"
+msgstr "Activa efectos de cicatrización de armas."
+
+msgid "UT2K4Tab_DetailSettings.DetailDecoLayers.Caption"
+msgstr "Vegetación"
+
+msgid "UT2K4Tab_DetailSettings.DetailDecoLayers.Hint"
+msgstr "Muestra el césped y otra vegetación decorativo."
+
+msgid "UT2K4Tab_DetailSettings.DetailDetailTextures.Caption"
+msgstr "Texturas de Detalle"
+
+msgid "UT2K4Tab_DetailSettings.DetailDetailTextures.Hint"
+msgstr "Muestra las texturas de detalle."
+
+msgid "UT2K4Tab_DetailSettings.DetailDynamicLighting.Caption"
+msgstr "Iluminación Dinámica"
+
+msgid "UT2K4Tab_DetailSettings.DetailDynamicLighting.Hint"
+msgstr "Activa las luces dinámicas."
+
+msgid "UT2K4Tab_DetailSettings.DetailPhysics.Caption"
+msgstr "Detalle de Físicas"
+
+msgid "UT2K4Tab_DetailSettings.DetailPhysics.Hint"
+msgstr "Cambia el nivel de detalle de la simulación física."
+
+msgid "UT2K4Tab_DetailSettings.DetailProjectors.Caption"
+msgstr "Proyecciones"
+
+msgid "UT2K4Tab_DetailSettings.DetailProjectors.Hint"
+msgstr "Habilita las proyecciones."
+
+msgid "UT2K4Tab_DetailSettings.DetailTextureDetail.Caption"
+msgstr "Detalle de Textura"
+
+msgid "UT2K4Tab_DetailSettings.DetailTextureDetail.Hint"
+msgstr "Cambia la cantidad de detalles del mundo que se renderizarán."
+
+msgid "UT2K4Tab_DetailSettings.DetailTrilinear.Caption"
+msgstr "Filtrado Trilineal"
+
+msgid "UT2K4Tab_DetailSettings.DetailTrilinear.Hint"
+msgstr "Habilita el filtrado trilineal, recomendado para PCs de alto rendimiento."
+
+msgid "UT2K4Tab_DetailSettings.DetailWorldDetail.Caption"
+msgstr "Detalles de Mundo"
+
+msgid "UT2K4Tab_DetailSettings.DetailWorldDetail.Hint"
+msgstr "Cambia el nivel de detalle utilizado para la geometría y los efectos opcionales."
+
+msgid "UT2K4Tab_DetailSettings.DistanceLODSlider.Caption"
+msgstr "Distancia de Niebla"
+
+msgid "UT2K4Tab_DetailSettings.DistanceLODSlider.Hint"
+msgstr "Reduce la distancia de niebla para mejorar el rendimiento."
+
+msgid "UT2K4Tab_DetailSettings.GammaSlider.Caption"
+msgstr "Gamma"
+
+msgid "UT2K4Tab_DetailSettings.GammaSlider.Hint"
+msgstr "Utiliza el control deslizante para ajustar el Gamma a su monitor."
+
+msgid "UT2K4Tab_DetailSettings.MeshLOD.Caption"
+msgstr "Detalle de Malla Dinámica"
+
+msgid "UT2K4Tab_DetailSettings.MeshLOD.Hint"
+msgstr "Modifica la agresividad con la que los detalles de los vehículos y personajes son reducidos en la distancia. Un ajuste más alto aumenta la distancia a la que los detalles se reducen, posiblemente mejorando el detalle visual a expensas del rendimiento."
+
+msgid "UT2K4Tab_DetailSettings.RenderDeviceCombo.Caption"
+msgstr "Dispositivo Renderización"
+
+msgid "UT2K4Tab_DetailSettings.RenderDeviceCombo.Hint"
+msgstr "Los dispositivos de renderizado alternativos pueden ofrecer un mejor rendimiento en tu computadora."
+
+msgid "UT2K4Tab_DetailSettings.VideoColorDepth.Caption"
+msgstr "Profundidad de Color"
+
+msgid "UT2K4Tab_DetailSettings.VideoColorDepth.Hint"
+msgstr "Selecciona el número máximo de colores que se muestra a la vez."
+
+msgid "UT2K4Tab_DetailSettings.VideoFullScreen.Caption"
+msgstr "Pantalla Completa"
+
+msgid "UT2K4Tab_DetailSettings.VideoFullScreen.Hint"
+msgstr "Marca esta casilla para ejecutar el juego a pantalla completa."
+
+msgid "UT2K4Tab_DetailSettings.VideoResolution.Caption"
+msgstr "Resolución"
+
+msgid "UT2K4Tab_DetailSettings.VideoResolution.Hint"
+msgstr "Selecciona la resolución de los gráficos en la que jugar."
+
+msgid "UT2K4Tab_DetailSettings.WeatherEffects.Caption"
+msgstr "Efectos de Clima"
+
+msgid "UT2K4Tab_DetailSettings.WeatherEffects.Hint"
+msgstr "Activa efectos meteorológicos, como lluvia y relámpagos."
+
+msgid "UT2K4Tab_DetailSettings.sbSection1.Caption"
+msgstr "Resolución"
+
+msgid "UT2K4Tab_DetailSettings.sbSection2.Caption"
+msgstr "Opciones"
+
+msgid "UT2K4Tab_DetailSettings.sbSection3.Caption"
+msgstr "Prueba Gamma"
+
+msgid "UT2K4Tab_DetailSettingsWS.BrightnessSlider.Caption"
+msgstr "Brillo"
+
+msgid "UT2K4Tab_DetailSettingsWS.BrightnessSlider.Hint"
+msgstr "Utiliza el deslizador para ajustar el Brillo a las características de tu monitor."
+
+msgid "UT2K4Tab_DetailSettingsWS.ContrastSlider.Caption"
+msgstr "Contraste"
+
+msgid "UT2K4Tab_DetailSettingsWS.ContrastSlider.Hint"
+msgstr "Usa el deslizador para ajustar el Contraste a las características de tu monitor."
+
+msgid "UT2K4Tab_DetailSettingsWS.DetailCharacterDetail.Caption"
+msgstr "Detalle de Personaje"
+
+msgid "UT2K4Tab_DetailSettingsWS.DetailCharacterDetail.Hint"
+msgstr "Cambia la cantidad de detalles del personaje que se mostrarán."
+
+msgid "UT2K4Tab_DetailSettingsWS.DetailCharacterShadows.Caption"
+msgstr "Sombras de Personaje"
+
+msgid "UT2K4Tab_DetailSettingsWS.DetailCharacterShadows.Hint"
+msgstr "Ajusta el detalle de las sombras de los personajes. En los PC de bajo rendimiento se recomienda 'Simples' o 'Ninguna'."
+
+msgid "UT2K4Tab_DetailSettingsWS.DetailCoronas.Caption"
+msgstr "Coronas"
+
+msgid "UT2K4Tab_DetailSettingsWS.DetailCoronas.Hint"
+msgstr "Permite que las luces emitan un efecto de haz llamado Corona."
+
+msgid "UT2K4Tab_DetailSettingsWS.DetailDecalStay.Caption"
+msgstr "Perm. Transparencias"
+
+msgid "UT2K4Tab_DetailSettingsWS.DetailDecalStay.Hint"
+msgstr "Cambia el tiempo que permanecen los efectos de los disparos."
+
+msgid "UT2K4Tab_DetailSettingsWS.DetailDecals.Caption"
+msgstr "Transparencias"
+
+msgid "UT2K4Tab_DetailSettingsWS.DetailDecals.Hint"
+msgstr "Activa efectos de cicatrización de armas."
+
+msgid "UT2K4Tab_DetailSettingsWS.DetailDecoLayers.Caption"
+msgstr "Vegetación"
+
+msgid "UT2K4Tab_DetailSettingsWS.DetailDecoLayers.Hint"
+msgstr "Muestra el césped y otra vegetación decorativo."
+
+msgid "UT2K4Tab_DetailSettingsWS.DetailDetailTextures.Caption"
+msgstr "Texturas de Detalle"
+
+msgid "UT2K4Tab_DetailSettingsWS.DetailDetailTextures.Hint"
+msgstr "Muestra las texturas de detalle."
+
+msgid "UT2K4Tab_DetailSettingsWS.DetailDynamicLighting.Caption"
+msgstr "Iluminación Dinámica"
+
+msgid "UT2K4Tab_DetailSettingsWS.DetailDynamicLighting.Hint"
+msgstr "Activa las luces dinámicas."
+
+msgid "UT2K4Tab_DetailSettingsWS.DetailPhysics.Caption"
+msgstr "Detalle de Físicas"
+
+msgid "UT2K4Tab_DetailSettingsWS.DetailPhysics.Hint"
+msgstr "Cambia el nivel de detalle de la simulación física."
+
+msgid "UT2K4Tab_DetailSettingsWS.DetailProjectors.Caption"
+msgstr "Proyecciones"
+
+msgid "UT2K4Tab_DetailSettingsWS.DetailProjectors.Hint"
+msgstr "Habilita las proyecciones."
+
+msgid "UT2K4Tab_DetailSettingsWS.DetailTextureDetail.Caption"
+msgstr "Detalle de Textura"
+
+msgid "UT2K4Tab_DetailSettingsWS.DetailTextureDetail.Hint"
+msgstr "Cambia la cantidad de detalles del mundo que se renderizarán."
+
+msgid "UT2K4Tab_DetailSettingsWS.DetailTrilinear.Caption"
+msgstr "Filtrado Trilineal"
+
+msgid "UT2K4Tab_DetailSettingsWS.DetailTrilinear.Hint"
+msgstr "Habilita el filtrado trilineal, recomendado para PCs de alto rendimiento."
+
+msgid "UT2K4Tab_DetailSettingsWS.DetailWorldDetail.Caption"
+msgstr "Detalles de Mundo"
+
+msgid "UT2K4Tab_DetailSettingsWS.DetailWorldDetail.Hint"
+msgstr "Cambia el nivel de detalle utilizado para la geometría y los efectos opcionales."
+
+msgid "UT2K4Tab_DetailSettingsWS.DistanceLODSlider.Caption"
+msgstr "Distancia de Niebla"
+
+msgid "UT2K4Tab_DetailSettingsWS.DistanceLODSlider.Hint"
+msgstr "Reduce la distancia de niebla para mejorar el rendimiento."
+
+msgid "UT2K4Tab_DetailSettingsWS.GammaSlider.Caption"
+msgstr "Gamma"
+
+msgid "UT2K4Tab_DetailSettingsWS.GammaSlider.Hint"
+msgstr "Utiliza el control deslizante para ajustar el Gamma a su monitor."
+
+msgid "UT2K4Tab_DetailSettingsWS.MeshLOD.Caption"
+msgstr "Detalle de Malla Dinámica"
+
+msgid "UT2K4Tab_DetailSettingsWS.MeshLOD.Hint"
+msgstr "Modifica la agresividad con la que los detalles de los vehículos y personajes son reducidos en la distancia. Un ajuste más alto aumenta la distancia a la que los detalles se reducen, posiblemente mejorando el detalle visual a expensas del rendimiento."
+
+msgid "UT2K4Tab_DetailSettingsWS.WeatherEffects.Caption"
+msgstr "Efectos de Clima"
+
+msgid "UT2K4Tab_DetailSettingsWS.WeatherEffects.Hint"
+msgstr "Activa efectos meteorológicos, como lluvia y relámpagos."
+
+msgid "UT2K4Tab_DetailSettingsWS.moMaxMenuFrameRate.Caption"
+msgstr "Límite CPS En Menús"
+
+msgid "UT2K4Tab_DetailSettingsWS.moMaxMenuFrameRate.Hint"
+msgstr "Este valor limitará tus Cuadros por Segundo (CPS/FPS) en menús."
+
+msgid "UT2K4Tab_DetailSettingsWS.moMaxOfflineFrameRate.Caption"
+msgstr "Límite CPS Fuera de Línea"
+
+msgid "UT2K4Tab_DetailSettingsWS.moMaxOfflineFrameRate.Hint"
+msgstr "Este valor limitará tus Cuadros por Segundo (CPS/FPS) en partidas fuera de línea."
+
+msgid "UT2K4Tab_DetailSettingsWS.moMaxOnlineFrameRate.Caption"
+msgstr "Límite CPS En Línea"
+
+msgid "UT2K4Tab_DetailSettingsWS.moMaxOnlineFrameRate.Hint"
+msgstr "Este valor limitará tus Cuadros por Segundo (CPS/FPS) en partidas en línea."
+
+msgid "UT2K4Tab_DetailSettingsWS.sbSection1.Caption"
+msgstr "Resolución"
+
+msgid "UT2K4Tab_DetailSettingsWS.sbSection3.Caption"
+msgstr "Prueba Gamma"
+
+msgid "UT2K4Tab_GameSettings.NetSpeedText[0]"
+msgstr "Módem"
+
+msgid "UT2K4Tab_GameSettings.NetSpeedText[1]"
+msgstr "RDSI"
+
+msgid "UT2K4Tab_GameSettings.NetSpeedText[2]"
+msgstr "Cable/ADSL"
+
+msgid "UT2K4Tab_GameSettings.NetSpeedText[3]"
+msgstr "LAN/T1"
+
+msgid "UT2K4Tab_GameSettings.StatsURL"
+msgstr "http://ut2004stats.epicgames.com/"
+
+msgid "UT2K4Tab_GameSettings.EpicIDMsg"
+msgstr "Tu ID exclusiva es:"
+
+msgid "UT2K4Tab_GameSettings.PanelCaption"
+msgstr "Juego"
+
+msgid "UT2K4Tab_GameSettings.EpicID.Caption"
+msgstr "Tu ID exclusiva es:"
+
+msgid "UT2K4Tab_GameSettings.GameAutoAim.Caption"
+msgstr "Autoapuntar"
+
+msgid "UT2K4Tab_GameSettings.GameAutoAim.Hint"
+msgstr "Al habilitar esta opción, se activará la puntería asistida por computadora en los juegos de un solo jugador."
+
+msgid "UT2K4Tab_GameSettings.GameBK1.Caption"
+msgstr "Juego"
+
+msgid "UT2K4Tab_GameSettings.GameBK2.Caption"
+msgstr "Red"
+
+msgid "UT2K4Tab_GameSettings.GameBK3.Caption"
+msgstr "Estadisticas"
+
+msgid "UT2K4Tab_GameSettings.GameBK4.Caption"
+msgstr "Misc"
+
+msgid "UT2K4Tab_GameSettings.GameBK5.Caption"
+msgstr "ID Individual / Mensajes"
+
+msgid "UT2K4Tab_GameSettings.GameClassicTrans.Caption"
+msgstr "Trayectoria de Baliza Alta"
+
+msgid "UT2K4Tab_GameSettings.GameClassicTrans.Hint"
+msgstr "Activa el estilo tradicional de sacudida de trayectoria alta de la baliza del Translocalizador."
+
+msgid "UT2K4Tab_GameSettings.GameDodging.Caption"
+msgstr "Maniobra"
+
+msgid "UT2K4Tab_GameSettings.GameDodging.Hint"
+msgstr "Desactive esta opción para desactivar los movimientos especiales de esquiva."
+
+msgid "UT2K4Tab_GameSettings.GameGoreLevel.Caption"
+msgstr "Nivel de Sangre"
+
+msgid "UT2K4Tab_GameSettings.GameGoreLevel.Hint"
+msgstr "Configura la cantidad de sangre y vísceras que ves mientras juegas."
+
+msgid "UT2K4Tab_GameSettings.GameWeaponBob.Caption"
+msgstr "Oscilación de Vista"
+
+msgid "UT2K4Tab_GameSettings.GameWeaponBob.Hint"
+msgstr "Evita que tu arma se desvíe arriba y abajo mientras te mueves."
+
+msgid "UT2K4Tab_GameSettings.InvalidWarning.Caption"
+msgstr "El nombre de usuario o contraseña son inválidos. El nombre de usuario debe tener al menos 4 caracteres de largo y la contraseña debe tener al menos 6."
+
+msgid "UT2K4Tab_GameSettings.LandShaking.Caption"
+msgstr "Movimiento de Aterrizaje"
+
+msgid "UT2K4Tab_GameSettings.LandShaking.Hint"
+msgstr "Habilite la visión movida al aterrizar."
+
+msgid "UT2K4Tab_GameSettings.NetworkDynamicNetspeed.Caption"
+msgstr "Vel. Conexión Dinámica"
+
+msgid "UT2K4Tab_GameSettings.NetworkDynamicNetspeed.Hint"
+msgstr "La velocidad en red se ajusta automáticamente según la velocidad de tu conexión en red."
+
+msgid "UT2K4Tab_GameSettings.OnlineNetSpeed.Caption"
+msgstr "Conexión"
+
+msgid "UT2K4Tab_GameSettings.OnlineNetSpeed.Hint"
+msgstr "¿Qué tan rápida es tu conexión?"
+
+msgid "UT2K4Tab_GameSettings.OnlineStatsName.Caption"
+msgstr "Nombre de Usuario"
+
+msgid "UT2K4Tab_GameSettings.OnlineStatsName.Hint"
+msgstr "¡Selecciona un nombre para usar en las Estadísticas de UT2004!"
+
+msgid "UT2K4Tab_GameSettings.OnlineStatsPW.Caption"
+msgstr "Contraseña"
+
+msgid "UT2K4Tab_GameSettings.OnlineStatsPW.Hint"
+msgstr "¡Selecciona una contraseña para asegurar tus Estadísticas de UT2004!"
+
+msgid "UT2K4Tab_GameSettings.OnlineTrackStats.Caption"
+msgstr "Seguim. Estadísticas"
+
+msgid "UT2K4Tab_GameSettings.OnlineTrackStats.Hint"
+msgstr "Activa esta opción para unirte al sistema de clasificación en línea."
+
+msgid "UT2K4Tab_GameSettings.PrecacheSkins.Caption"
+msgstr "Precargar Pieles de Jug."
+
+msgid "UT2K4Tab_GameSettings.PrecacheSkins.Hint"
+msgstr "Precarga las pieles de todos los jugadores: aumenta el tiempo de carga pero reduce los parones en los juegos por red. Para utilizar esta opción se necesitan al menos 512 MB de memoria en el sistema."
+
+msgid "UT2K4Tab_GameSettings.SpeechRecognition.Caption"
+msgstr "Reconocimiento de Voz"
+
+msgid "UT2K4Tab_GameSettings.SpeechRecognition.Hint"
+msgstr "Habilita el reconocimiento de voz."
+
+msgid "UT2K4Tab_GameSettings.ViewOnlineStats.Caption"
+msgstr "Ver Estadísticas"
+
+msgid "UT2K4Tab_GameSettings.ViewOnlineStats.Hint"
+msgstr "Haz clic para abrir el sitio web de Estadísticas de UT2004."
+
+msgid "UT2K4Tab_GameSettings.WeaponAutoSwitch.Caption"
+msgstr "Autocambiar Al Recoger"
+
+msgid "UT2K4Tab_GameSettings.WeaponAutoSwitch.Hint"
+msgstr "Cambia de arma automáticamente cuando elijas una mejor."
+
+msgid "UT2K4Tab_GameSettingsWS.CopyGUID.Caption"
+msgstr "Copiar IDGU"
+
+msgid "UT2K4Tab_GameSettingsWS.CopyGUID.Hint"
+msgstr "Copia la IDGU/GUID al portapapeles."
+
+msgid "UT2K4Tab_GameSettingsWS.GameBK0.Caption"
+msgstr "Términos de Servicio"
+
+msgid "UT2K4Tab_GameSettingsWS.GameBK1.Caption"
+msgstr "Juego"
+
+msgid "UT2K4Tab_GameSettingsWS.GameBK5.Caption"
+msgstr "ID Individual / Mensajes"
+
+msgid "UT2K4Tab_GameSettingsWS.NetworkDynamicNetspeed.Caption"
+msgstr "Vel. Conexión Dinámica"
+
+msgid "UT2K4Tab_GameSettingsWS.NetworkDynamicNetspeed.Hint"
+msgstr "La velocidad en red se ajusta automáticamente según la velocidad de tu conexión en red."
+
+msgid "UT2K4Tab_GameSettingsWS.OnlineStatsName.Caption"
+msgstr "Nombre de Usuario"
+
+msgid "UT2K4Tab_GameSettingsWS.OnlineStatsName.Hint"
+msgstr "¡Selecciona un nombre para usar en las Estadísticas de UT2004!"
+
+msgid "UT2K4Tab_GameSettingsWS.OnlineStatsPW.Caption"
+msgstr "Contraseña"
+
+msgid "UT2K4Tab_GameSettingsWS.OnlineStatsPW.Hint"
+msgstr "¡Selecciona una contraseña para asegurar tus Estadísticas de UT2004!"
+
+msgid "UT2K4Tab_GameSettingsWS.OnlineTrackStats.Caption"
+msgstr "Seguim. Estadísticas"
+
+msgid "UT2K4Tab_GameSettingsWS.OnlineTrackStats.Hint"
+msgstr "Activa esta opción para unirte al sistema de clasificación en línea."
+
+msgid "UT2K4Tab_GameSettingsWS.ViewTOS.Caption"
+msgstr "Ver Términos de Servicio"
+
+msgid "UT2K4Tab_GameSettingsWS.ViewTOS.Hint"
+msgstr "Haz clic para ver el sitio de Términos de Servicio."
+
+msgid "UT2K4Tab_GameSettingsWS.TOSURL"
+msgstr "http://legal.epicgames.com/en-US/epicgames/tos"
+
+msgid "UT2K4Tab_GameTypeBase.EpicGameCaption"
+msgstr "Tipos de Juego Predeterminados"
+
+msgid "UT2K4Tab_GameTypeBase.CustomGameCaption"
+msgstr "Tipo de Juego Personalizado"
+
+msgid "UT2K4Tab_GameTypeBase.GameTypeLeftGroup.Caption"
+msgstr "Tipos de Juego Disponibles"
+
+msgid "UT2K4Tab_GameTypeBase.GameTypeRightGroup.Caption"
+msgstr "Vista Previa"
+
+msgid "UT2K4Tab_GameTypeBase.NoPreview.Caption"
+msgstr "Vista Previa No Disponible"
+
+msgid "UT2K4Tab_HudSettings.PanelCaption"
+msgstr "Mon. Frontal (HUD)"
+
+msgid "UT2K4Tab_HudSettings.CustomHUDButton.Caption"
+msgstr "Configurar"
+
+msgid "UT2K4Tab_HudSettings.CustomHUDButton.Hint"
+msgstr "Abre el menú de configuración personalizado del Monitor Frontal (MF/HUD) para el tipo de juego especificado."
+
+msgid "UT2K4Tab_HudSettings.CustomHUDColor.Caption"
+msgstr "Personal. Color MF/HUD"
+
+msgid "UT2K4Tab_HudSettings.CustomHUDColor.Hint"
+msgstr "Utiliza un color personalizado para el Mon. Frontal (HUD) en lugar de colores de equipo."
+
+msgid "UT2K4Tab_HudSettings.CustomHUDSelect.Hint"
+msgstr "Para configurar parámetros propios de un tipo concreto de juego, selecciona el tipo de juego en la lista y haz clic sobre el botón para abrir el menú."
+
+msgid "UT2K4Tab_HudSettings.GameBK.Caption"
+msgstr "Opciones"
+
+msgid "UT2K4Tab_HudSettings.GameBK1.Caption"
+msgstr "Visuales"
+
+msgid "UT2K4Tab_HudSettings.GameDeathMsgs.Caption"
+msgstr "No Mostrar Mensajes de Muerte"
+
+msgid "UT2K4Tab_HudSettings.GameDeathMsgs.Hint"
+msgstr "Desactiva la notificación de mensajes de muerte en la consola."
+
+msgid "UT2K4Tab_HudSettings.GameHUDShowVCPortraits.Caption"
+msgstr "Mostrar Retratos VoIP"
+
+msgid "UT2K4Tab_HudSettings.GameHUDShowVCPortraits.Hint"
+msgstr "Muestra retratos de jugadores al recibir mensajes de chat de voz."
+
+msgid "UT2K4Tab_HudSettings.GameHudMessageCount.Caption"
+msgstr "Máx. Líneas de Chat"
+
+msgid "UT2K4Tab_HudSettings.GameHudMessageCount.Hint"
+msgstr "Número de líneas de chat que se visualizarán a la vez."
+
+msgid "UT2K4Tab_HudSettings.GameHudMessageOffset.Caption"
+msgstr "Tamaño de Fuente de Mensaje"
+
+msgid "UT2K4Tab_HudSettings.GameHudMessageOffset.Hint"
+msgstr "Ajusta el tamaño de los mensajes en el juego."
+
+msgid "UT2K4Tab_HudSettings.GameHudMessageScale.Caption"
+msgstr "Tamaño de Fuente de Chat"
+
+msgid "UT2K4Tab_HudSettings.GameHudMessageScale.Hint"
+msgstr "Ajusta el tamaño de los mensajes de chat."
+
+msgid "UT2K4Tab_HudSettings.GameHudOpacity.Caption"
+msgstr "Opacidad de MF/HUD"
+
+msgid "UT2K4Tab_HudSettings.GameHudOpacity.Hint"
+msgstr "Ajusta la transparencia del Monitor Frontal (HUD)"
+
+msgid "UT2K4Tab_HudSettings.GameHudScale.Caption"
+msgstr "Escala de MF/HUD"
+
+msgid "UT2K4Tab_HudSettings.GameHudScale.Hint"
+msgstr "Ajusta el tamaño del Monitor Frontal (HUD)"
+
+msgid "UT2K4Tab_HudSettings.GameHudShowEnemyNames.Caption"
+msgstr "Mostrar Nombres de Enemigos"
+
+msgid "UT2K4Tab_HudSettings.GameHudShowEnemyNames.Hint"
+msgstr "Muestra los nombres de los enemigos encima de sus cabezas."
+
+msgid "UT2K4Tab_HudSettings.GameHudShowPersonalInfo.Caption"
+msgstr "Mostrar Información Personal"
+
+msgid "UT2K4Tab_HudSettings.GameHudShowPersonalInfo.Hint"
+msgstr "Muestra salud y armadura en el Monitor Frontal (HUD)."
+
+msgid "UT2K4Tab_HudSettings.GameHudShowPortraits.Caption"
+msgstr "Mostrar Retratos"
+
+msgid "UT2K4Tab_HudSettings.GameHudShowPortraits.Hint"
+msgstr "Muestra retratos de jugadores al recibir mensajes de chat de texto."
+
+msgid "UT2K4Tab_HudSettings.GameHudShowScore.Caption"
+msgstr "Mostrar Puntaje"
+
+msgid "UT2K4Tab_HudSettings.GameHudShowScore.Hint"
+msgstr "Muestra puntajes en el Monitor Frontal (HUD)."
+
+msgid "UT2K4Tab_HudSettings.GameHudShowWeaponBar.Caption"
+msgstr "Barra de Armas"
+
+msgid "UT2K4Tab_HudSettings.GameHudShowWeaponBar.Hint"
+msgstr "Si se activa, la barra de armas aparecerá en el Monitor Frontal (HUD)."
+
+msgid "UT2K4Tab_HudSettings.GameHudShowWeaponInfo.Caption"
+msgstr "Mostrar Información de Arma"
+
+msgid "UT2K4Tab_HudSettings.GameHudShowWeaponInfo.Hint"
+msgstr "Muestra la munición del arma actual."
+
+msgid "UT2K4Tab_HudSettings.GameHudVisible.Caption"
+msgstr "Ocultar MF/HUD"
+
+msgid "UT2K4Tab_HudSettings.GameHudVisible.Hint"
+msgstr "Oculta el Monitor Frontal (HUD) durante el juego."
+
+msgid "UT2K4Tab_HudSettings.HudColorB.Caption"
+msgstr "Azul:"
+
+msgid "UT2K4Tab_HudSettings.HudColorB.Hint"
+msgstr "Establece la cantidad de azul en el Monitor Frontal (HUD)."
+
+msgid "UT2K4Tab_HudSettings.HudColorG.Caption"
+msgstr "Verde:"
+
+msgid "UT2K4Tab_HudSettings.HudColorG.Hint"
+msgstr "Establece la cantidad de verde en el Monitor Frontal (HUD)."
+
+msgid "UT2K4Tab_HudSettings.HudColorR.Caption"
+msgstr "Rojo:"
+
+msgid "UT2K4Tab_HudSettings.HudColorR.Hint"
+msgstr "Establece la cantidad de rojo en el Monitor Frontal (HUD)."
+
+msgid "UT2K4Tab_IForceSettings.PanelCaption"
+msgstr "Entrada"
+
+msgid "UT2K4Tab_IForceSettings.ControlBindButton.Caption"
+msgstr "Configurar Controles"
+
+msgid "UT2K4Tab_IForceSettings.ControlBindButton.Hint"
+msgstr "Configura los controles y asignaciones de teclas."
+
+msgid "UT2K4Tab_IForceSettings.InputAutoSlope.Caption"
+msgstr "Vista en Pendientes"
+
+msgid "UT2K4Tab_IForceSettings.InputAutoSlope.Hint"
+msgstr "Si se activa, tu vista se autoajustará para mirar hacia arriba y hacia abajo en pendientes y escaleras."
+
+msgid "UT2K4Tab_IForceSettings.InputBK1.Caption"
+msgstr "Opciones"
+
+msgid "UT2K4Tab_IForceSettings.InputBK2.Caption"
+msgstr "Retroalim. Fuerza TouchSense"
+
+msgid "UT2K4Tab_IForceSettings.InputBK3.Caption"
+msgstr "Sintonia Fina"
+
+msgid "UT2K4Tab_IForceSettings.InputDodgeTime.Caption"
+msgstr "Tiempo de Maniobra"
+
+msgid "UT2K4Tab_IForceSettings.InputDodgeTime.Hint"
+msgstr "Determina qué tan rápido tienes que hacer doble clic para esquivar."
+
+msgid "UT2K4Tab_IForceSettings.InputIFDamageEffects.Caption"
+msgstr "Efectos de Daño"
+
+msgid "UT2K4Tab_IForceSettings.InputIFDamageEffects.Hint"
+msgstr "Activa o desactiva esta opción para sentir el daño que recibes."
+
+msgid "UT2K4Tab_IForceSettings.InputIFGUIEffects.Caption"
+msgstr "Efectos de Vehículo"
+
+msgid "UT2K4Tab_IForceSettings.InputIFGUIEffects.Hint"
+msgstr "Activa o desactiva esta opción para sentir los efectos de vehículo."
+
+msgid "UT2K4Tab_IForceSettings.InputIFPickupEffects.Caption"
+msgstr "Efectos de Recogida"
+
+msgid "UT2K4Tab_IForceSettings.InputIFPickupEffects.Hint"
+msgstr "Activa o desactiva esta opción para sentir los items que recojas."
+
+msgid "UT2K4Tab_IForceSettings.InputIFWeaponEffects.Caption"
+msgstr "Efectos de Armas"
+
+msgid "UT2K4Tab_IForceSettings.InputIFWeaponEffects.Hint"
+msgstr "Activa o desactiva esta opción para sentir las armas que disparas."
+
+msgid "UT2K4Tab_IForceSettings.InputInvertMouse.Caption"
+msgstr "Invertir Ratón"
+
+msgid "UT2K4Tab_IForceSettings.InputInvertMouse.Hint"
+msgstr "Cuando está habilitado, el eje Y de su mouse se invertirá."
+
+msgid "UT2K4Tab_IForceSettings.InputMenuSensitivity.Caption"
+msgstr "Sensibilidad Ratón (Menús)"
+
+msgid "UT2K4Tab_IForceSettings.InputMenuSensitivity.Hint"
+msgstr "Ajustar la velocidad del ratón dentro de los menús."
+
+msgid "UT2K4Tab_IForceSettings.InputMouseAccel.Caption"
+msgstr "Umbral Aceleración Ratón"
+
+msgid "UT2K4Tab_IForceSettings.InputMouseAccel.Hint"
+msgstr "Ajusta para determinar la cantidad de movimiento necesario antes de aplicar la aceleración."
+
+msgid "UT2K4Tab_IForceSettings.InputMouseLag.Caption"
+msgstr "Reducir Retraso Ratón"
+
+msgid "UT2K4Tab_IForceSettings.InputMouseLag.Hint"
+msgstr "Activa esta opción para reducir la cantidad de retraso en tu ratón."
+
+msgid "UT2K4Tab_IForceSettings.InputMouseSensitivity.Caption"
+msgstr "Sensib. Ratón (Juego)"
+
+msgid "UT2K4Tab_IForceSettings.InputMouseSensitivity.Hint"
+msgstr "Ajusta la velocidad del ratón dentro del juego."
+
+msgid "UT2K4Tab_IForceSettings.InputMouseSmoothStr.Caption"
+msgstr "Fuerza Suavizado de Ratón"
+
+msgid "UT2K4Tab_IForceSettings.InputMouseSmoothStr.Hint"
+msgstr "Ajusta la cantidad de suavizado que se aplicará a los movimientos del ratón."
+
+msgid "UT2K4Tab_IForceSettings.InputMouseSmoothing.Caption"
+msgstr "Suavizar Ratón"
+
+msgid "UT2K4Tab_IForceSettings.InputMouseSmoothing.Hint"
+msgstr "Suaviza el movimiento del ratón para que la vista con el ratón tenga una mejor definición."
+
+msgid "UT2K4Tab_IForceSettings.InputUseJoystick.Caption"
+msgstr "Activar Mando"
+
+msgid "UT2K4Tab_IForceSettings.InputUseJoystick.Hint"
+msgstr "Si se activa, habilita el soporte para mando."
+
+msgid "UT2K4Tab_IForceSettings.SpeechBindButton.Caption"
+msgstr "Asignador de Diálogos"
+
+msgid "UT2K4Tab_IForceSettings.SpeechBindButton.Hint"
+msgstr "Configura asignaciones de teclas para mensajes en el juego."
+
+msgid "UT2K4Tab_IForceSettingsWS.ComboInputMouseSmoothing.Caption"
+msgstr "Suavizar Ratón"
+
+msgid "UT2K4Tab_IForceSettingsWS.ComboInputMouseSmoothing.Hint"
+msgstr "Suaviza el movimiento del ratón para que la vista con el ratón tenga una mejor definición."
+
+msgid "UT2K4Tab_IForceSettingsWS.InputMenuSensitivity.Caption"
+msgstr "Sensib. Ratón (Menus)"
+
+msgid "UT2K4Tab_IForceSettingsWS.InputMenuSensitivity.Hint"
+msgstr "Ajusta la velocidad del ratón dentro de los menús."
+
+msgid "UT2K4Tab_IForceSettingsWS.InputMouseEPP.Caption"
+msgstr "Prec. Directa de Puntero Mejorada"
+
+msgid "UT2K4Tab_IForceSettingsWS.InputMouseEPP.Hint"
+msgstr "Permite que tu ratón utilice el sistema EPP (Enhanced Pointer Precision/Precisión de Puntero Mejorada) de Windows. Se pueden configurar los puntos de curva de EPP en UT2004.ini."
+
+msgid "UT2K4Tab_IForceSettingsWS.InputMouseSensitivity.Caption"
+msgstr "Sensib. Ratón (Juego)"
+
+msgid "UT2K4Tab_IForceSettingsWS.InputMouseSensitivity.Hint"
+msgstr "Ajusta la velocidad del ratón dentro del juego."
+
+msgid "UT2K4Tab_IForceSettingsWS.InputUseJoystick.Caption"
+msgstr "Activar Mando"
+
+msgid "UT2K4Tab_IForceSettingsWS.InputUseJoystick.Hint"
+msgstr "Si se activa, habilita el soporte para mando."
+
+msgid "UT2K4Tab_MainBase.MessageNoInfo"
+msgstr "¡No hay información disponible!"
+
+msgid "UT2K4Tab_MainBase.AuthorText"
+msgstr "Autor"
+
+msgid "UT2K4Tab_MainBase.PlayerText"
+msgstr "jugadores"
+
+msgid "UT2K4Tab_MainBase.FilterText"
+msgstr "Solo Mapas Oficiales"
+
+msgid "UT2K4Tab_MainBase.ClearText"
+msgstr "Mostrar Todos Los Mapas"
+
+msgid "UT2K4Tab_MainBase.LinkText"
+msgstr "- Config. de Enlace"
+
+msgid "UT2K4Tab_MainBase.DefaultText"
+msgstr "Por Defecto"
+
+msgid "UT2K4Tab_MainBase.AutoSelectText"
+msgstr "Aleatoria"
+
+msgid "UT2K4Tab_MainBase.FilterCheck.Caption"
+msgstr "Solo Mapas Oficiales"
+
+msgid "UT2K4Tab_MainBase.FilterCheck.Hint"
+msgstr "Oculta todos los mapas que no hayan sido creados por Epic Games o Digital Extremes."
+
+msgid "UT2K4Tab_MainSP.MapCaption"
+msgstr "Mapas"
+
+msgid "UT2K4Tab_MainSP.BonusVehicles"
+msgstr " (Vehículos Extra)"
+
+msgid "UT2K4Tab_MainSP.BonusVehiclesMsg"
+msgstr "(Incluye Vehículos Extra)|"
+
+msgid "UT2K4Tab_MainSP.AvailableMaps.Hint"
+msgstr "Haz clic en el nombre de un mapa para una vista previa y descripción. Haz doble clic para jugar un encuentro en el mapa."
+
+msgid "UT2K4Tab_MainSP.FilterCheck.Caption"
+msgstr "Solo Mapas Oficiales"
+
+msgid "UT2K4Tab_MainSP.FilterCheck.Hint"
+msgstr "Oculta todos los mapas no creados por Epic Games o Digital Extremes."
+
+msgid "UT2K4Tab_MainSP.MapAuthorLabel.Caption"
+msgstr "Probando"
+
+msgid "UT2K4Tab_MainSP.MaplistButton.ButtonCaption"
+msgstr "Configuración de Rotación"
+
+msgid "UT2K4Tab_MainSP.MaplistButton.Hint"
+msgstr "Modifica los mapas que deberían usarse en el juego."
+
+msgid "UT2K4Tab_MainSP.NoPreview.Caption"
+msgstr "Vista Previa No Disponible"
+
+msgid "UT2K4Tab_MainSP.OptionsGroup.Caption"
+msgstr "Opciones"
+
+msgid "UT2K4Tab_MainSP.PreviewGroup.Caption"
+msgstr "Vista Previa"
+
+msgid "UT2K4Tab_MainSP.RecommendedPlayers.Caption"
+msgstr "Recomendado para 4 a 8 jugadores"
+
+msgid "UT2K4Tab_MainSP.ScrollSection.Caption"
+msgstr "Descripción del Mapa"
+
+msgid "UT2K4Tab_MainSP.SelectionGroup.Caption"
+msgstr "Selección de Mapa"
+
+msgid "UT2K4Tab_MainSP.TutorialButton.ButtonCaption"
+msgstr "Ver Tutorial del Tipo de Juego"
+
+msgid "UT2K4Tab_MainSP.TutorialButton.Hint"
+msgstr "Observa el tutorial para este tipo de juego."
+
+msgid "UT2K4Tab_MidGameHelp.NextHint.Caption"
+msgstr "Consejo Siguiente"
+
+msgid "UT2K4Tab_MidGameHelp.PrevHint.Caption"
+msgstr "Consejo Anterior"
+
+msgid "UT2K4Tab_MidGameHelp.sbGameDesc.Caption"
+msgstr "Descripción del Juego"
+
+msgid "UT2K4Tab_MidGameHelp.sbHints.Caption"
+msgstr "Consejos Útiles"
+
+msgid "UT2K4Tab_MidGameRulesCombo.DefaultRulesText"
+msgstr "Recibiendo reglas de juego del servidor"
+
+msgid "UT2K4Tab_MidGameRulesCombo.DefaultMapsText"
+msgstr "Recibiendo lista de mapas del servidor"
+
+msgid "UT2K4Tab_MidGameRulesCombo.ComboContextMenu.ContextItems"
+msgstr "("Cambiar a este mapa", "Eliminar este mapa de rotación")"
+
+msgid "UT2K4Tab_MidGameRulesCombo.sbMaps.Caption"
+msgstr "Rotación del Mapa"
+
+msgid "UT2K4Tab_MidGameRulesCombo.sbRules.Caption"
+msgstr "Reglas del Servidor"
+
+msgid "UT2K4Tab_MidGameVoiceChat.ApplySuccessText"
+msgstr "¡Los cambios se han guardado correctamente!"
+
+msgid "UT2K4Tab_MidGameVoiceChat.ApplyFailText"
+msgstr "¡No se pudieron guardar los cambios!"
+
+msgid "UT2K4Tab_MidGameVoiceChat.RedTeamDesc"
+msgstr "EQUIPO ROJO"
+
+msgid "UT2K4Tab_MidGameVoiceChat.BlueTeamDesc"
+msgstr "EQUIPO AZUL"
+
+msgid "UT2K4Tab_MidGameVoiceChat.BanPlayer.Caption"
+msgstr "Vetar Jugador"
+
+msgid "UT2K4Tab_MidGameVoiceChat.BanPlayer.Hint"
+msgstr "Veta a este jugador de tu canal personal de chateo de voz."
+
+msgid "UT2K4Tab_MidGameVoiceChat.NOSPEECH.Caption"
+msgstr "Ignorar Diálogo"
+
+msgid "UT2K4Tab_MidGameVoiceChat.NOSPEECH.Hint"
+msgstr "Evita que recibas mensajes de diálogo, del tipo \"Entrando\", de este jugador."
+
+msgid "UT2K4Tab_MidGameVoiceChat.NOTEXT.Caption"
+msgstr "Ignorar Texto"
+
+msgid "UT2K4Tab_MidGameVoiceChat.NOTEXT.Hint"
+msgstr "Evita que recibas mensajes de texto de este jugador."
+
+msgid "UT2K4Tab_MidGameVoiceChat.NoVoiceChat.Caption"
+msgstr "Ignorar Chat de Voz"
+
+msgid "UT2K4Tab_MidGameVoiceChat.NoVoiceChat.Hint"
+msgstr "Evita que recibas mensajes de voz de este jugador en cualquiera de las salas de chat de voz."
+
+msgid "UT2K4Tab_MidGameVoiceChat.OptionBackground.Caption"
+msgstr "Opciones de Voz"
+
+msgid "UT2K4Tab_MidGameVoiceChat.PlayersBackground.Caption"
+msgstr "Jugadores"
+
+msgid "UT2K4Tab_MidGameVoiceChat.ResetButton.Caption"
+msgstr "Restablecer"
+
+msgid "UT2K4Tab_MidGameVoiceChat.ResetButton.Hint"
+msgstr "Restablecer y recargar todas las restricciones de chat del jugador."
+
+msgid "UT2K4Tab_MidGameVoiceChat.SpecBackground.Caption"
+msgstr "Espectadores"
+
+msgid "UT2K4Tab_MutatorBase.GroupConflictText"
+msgstr "¡Imposible añadir varios mutadores del mismo grupo!"
+
+msgid "UT2K4Tab_MutatorBase.ThisText"
+msgstr "Este Mutador"
+
+msgid "UT2K4Tab_MutatorBase.TheseText"
+msgstr "Estos Mutadores"
+
+msgid "UT2K4Tab_MutatorBase.ContextItems[0]"
+msgstr "Añadir %text%"
+
+msgid "UT2K4Tab_MutatorBase.ContextItems[1]"
+msgstr "Eliminar %text%"
+
+msgid "UT2K4Tab_MutatorBase.ContextItems[2]"
+msgstr "Configurar %text%"
+
+msgid "UT2K4Tab_MutatorBase.ActiveBackground.Caption"
+msgstr "Mutadores Activos"
+
+msgid "UT2K4Tab_MutatorBase.AvailBackground.Caption"
+msgstr "Mutadores Disponibles"
+
+msgid "UT2K4Tab_MutatorBase.DescriptionBackground.Caption"
+msgstr "Detalles de Mutador"
+
+msgid "UT2K4Tab_MutatorBase.IAMutatorAdd.Caption"
+msgstr "Añadir"
+
+msgid "UT2K4Tab_MutatorBase.IAMutatorAdd.Hint"
+msgstr "Añade la selección a la lista de mutadores con la cual jugar."
+
+msgid "UT2K4Tab_MutatorBase.IAMutatorAll.Caption"
+msgstr "Añadir Todo"
+
+msgid "UT2K4Tab_MutatorBase.IAMutatorAll.Hint"
+msgstr "Añade todos los mutadores a la lista de mutadores con la cual jugar."
+
+msgid "UT2K4Tab_MutatorBase.IAMutatorAvailList.Hint"
+msgstr "Estos son los mutadores disponibles."
+
+msgid "UT2K4Tab_MutatorBase.IAMutatorClear.Caption"
+msgstr "Eliminar Todos"
+
+msgid "UT2K4Tab_MutatorBase.IAMutatorClear.Hint"
+msgstr "Elimina todos los mutadores de la lista de mutadores con la cual jugar."
+
+msgid "UT2K4Tab_MutatorBase.IAMutatorConfig.Caption"
+msgstr "Configurar Mutadores"
+
+msgid "UT2K4Tab_MutatorBase.IAMutatorConfig.Hint"
+msgstr "Configura los mutadores seleccionados."
+
+msgid "UT2K4Tab_MutatorBase.IAMutatorRemove.Caption"
+msgstr "Eliminar"
+
+msgid "UT2K4Tab_MutatorBase.IAMutatorRemove.Hint"
+msgstr "Elimina selección de la lista de mutadores con la cual jugar."
+
+msgid "UT2K4Tab_MutatorBase.IAMutatorSelectedList.Hint"
+msgstr "Éstos son los mutadores seleccionados actualmente."
+
+msgid "UT2K4Tab_OnslaughtMap.MapPreferenceStrings[0]"
+msgstr "Nunca"
+
+msgid "UT2K4Tab_OnslaughtMap.MapPreferenceStrings[1]"
+msgstr "Con el Cuerpo Quieto"
+
+msgid "UT2K4Tab_OnslaughtMap.MapPreferenceStrings[2]"
+msgstr "Inmediatamente"
+
+msgid "UT2K4Tab_OnslaughtMap.NodeTeleportHelpText"
+msgstr "Escoge el Nodo de Destino para Teletransporte"
+
+msgid "UT2K4Tab_OnslaughtMap.SetDefaultText"
+msgstr "Establecer Predeterminado"
+
+msgid "UT2K4Tab_OnslaughtMap.ChooseSpawnText"
+msgstr "Escoge tu Punto de Reaparición"
+
+msgid "UT2K4Tab_OnslaughtMap.ClearDefaultText"
+msgstr "Eliminar Predeterminado"
+
+msgid "UT2K4Tab_OnslaughtMap.SetDefaultHint"
+msgstr "Establece el nodo actual como tu ubicación de reaparición preferida."
+
+msgid "UT2K4Tab_OnslaughtMap.ClearDefaultHint"
+msgstr "Permite que el juego escoja la ubicación de aparición más apropiada."
+
+msgid "UT2K4Tab_OnslaughtMap.SpawnText"
+msgstr "Aparecer Aquí"
+
+msgid "UT2K4Tab_OnslaughtMap.TeleportText"
+msgstr "Teletransportarse Aquí"
+
+msgid "UT2K4Tab_OnslaughtMap.SpawnHint"
+msgstr "Reaparecer en el nodo seleccionado actualmente."
+
+msgid "UT2K4Tab_OnslaughtMap.TeleportHint"
+msgstr "Teletransportse al nodo seleccionado actualmente."
+
+msgid "UT2K4Tab_OnslaughtMap.SelectedHint"
+msgstr "Ubicación de reaparición preferida"
+
+msgid "UT2K4Tab_OnslaughtMap.UnderAttackHint"
+msgstr "El nodo está actualmente bajo ataque"
+
+msgid "UT2K4Tab_OnslaughtMap.CoreHint"
+msgstr "Núcleo energético principal"
+
+msgid "UT2K4Tab_OnslaughtMap.NodeHint"
+msgstr "El nodo es actualmente vulnerable al ataque enemigo."
+
+msgid "UT2K4Tab_OnslaughtMap.UnclaimedHint"
+msgstr "El nodo es actualmente neutral y puede ser tomado por un equipo con enlace directo."
+
+msgid "UT2K4Tab_OnslaughtMap.LockedHint"
+msgstr "El nodo está actualmente desvinculado y no puede ser atacado por el enemigo."
+
+msgid "UT2K4Tab_OnslaughtMap.Titles[0]"
+msgstr "Núcleo (Bajo Ataque)"
+
+msgid "UT2K4Tab_OnslaughtMap.Titles[1]"
+msgstr "Nodo Preferido"
+
+msgid "UT2K4Tab_OnslaughtMap.Titles[2]"
+msgstr "Centro"
+
+msgid "UT2K4Tab_OnslaughtMap.Titles[3]"
+msgstr "Nodo (Sin Reclamar)"
+
+msgid "UT2K4Tab_OnslaughtMap.Titles[4]"
+msgstr "Nodo (Bloqueado)"
+
+msgid "UT2K4Tab_OnslaughtMap.Titles[5]"
+msgstr "Nodo (Atacable)"
+
+msgid "UT2K4Tab_OnslaughtMap.NewSelectedHint"
+msgstr "||Haz click derecho en este nodo para seleccionarlo como locación de reaparición preferida."
+
+msgid "UT2K4Tab_OnslaughtMap.NewTeleportHint"
+msgstr "||Haz click izquierdo en este nodo para teletransportarte a él."
+
+msgid "UT2K4Tab_OnslaughtMap.EnemyCoreHint"
+msgstr "Núcleo Enemigo||Conecta los nodos hasta que puedas llegar a este núcleo."
+
+msgid "UT2K4Tab_OnslaughtMap.DefendMsg"
+msgstr "Defiende el núcleo %t"
+
+msgid "UT2K4Tab_OnslaughtMap.LinkDesignButton.Caption"
+msgstr "Diseñador de Enlaces"
+
+msgid "UT2K4Tab_OnslaughtMap.MapComboBox.Caption"
+msgstr "Mostrar Mapa:"
+
+msgid "UT2K4Tab_OnslaughtMap.TeamLabel.Caption"
+msgstr "Defiende el Núcleo Rojo"
+
+msgid "UT2K4Tab_PlayerLoginControls.LeaveMPButtonText"
+msgstr "Desconectar"
+
+msgid "UT2K4Tab_PlayerLoginControls.LeaveSPButtonText"
+msgstr "Abandonar"
+
+msgid "UT2K4Tab_PlayerLoginControls.SpectateButtonText"
+msgstr "Espectar"
+
+msgid "UT2K4Tab_PlayerLoginControls.JoinGameButtonText"
+msgstr "Unirse"
+
+msgid "UT2K4Tab_PlayerLoginControls.ContextItems<0>"
+msgstr "No ignorar texto"
+
+msgid "UT2K4Tab_PlayerLoginControls.ContextItems<1>"
+msgstr "No ignorar diálogo"
+
+msgid "UT2K4Tab_PlayerLoginControls.ContextItems<2>"
+msgstr "No ignorar chat de voz"
+
+msgid "UT2K4Tab_PlayerLoginControls.ContextItems<3>"
+msgstr "Aceptar en chat de voz"
+
+msgid "UT2K4Tab_PlayerLoginControls.DefaultItems<0>"
+msgstr "Ignorar texto"
+
+msgid "UT2K4Tab_PlayerLoginControls.DefaultItems<1>"
+msgstr "Ignorar diálogo"
+
+msgid "UT2K4Tab_PlayerLoginControls.DefaultItems<2>"
+msgstr "Ignorar chat de voz"
+
+msgid "UT2K4Tab_PlayerLoginControls.DefaultItems<3>"
+msgstr "Prohibir en chat de voz"
+
+msgid "UT2K4Tab_PlayerLoginControls.KickPlayer"
+msgstr "Expulsar "
+
+msgid "UT2K4Tab_PlayerLoginControls.BanPlayer"
+msgstr "Vetar "
+
+msgid "UT2K4Tab_PlayerLoginControls.BuddyText"
+msgstr "Añadir a Lista de Amigos"
+
+msgid "UT2K4Tab_PlayerLoginControls.RedTeam"
+msgstr "Equipo Rojo:"
+
+msgid "UT2K4Tab_PlayerLoginControls.BlueTeam"
+msgstr "Equipo Azul:"
+
+msgid "UT2K4Tab_PlayerLoginControls.BrowserButton.Caption"
+msgstr "Explorador de Servidores"
+
+msgid "UT2K4Tab_PlayerLoginControls.FavoritesButton.Caption"
+msgstr "Añadir a Favoritos"
+
+msgid "UT2K4Tab_PlayerLoginControls.FavoritesButton.Hint"
+msgstr "Agregue este servidor a tus Favoritos"
+
+msgid "UT2K4Tab_PlayerLoginControls.KickVotingButton.Caption"
+msgstr "Votación de Expulsión"
+
+msgid "UT2K4Tab_PlayerLoginControls.MapVotingButton.Caption"
+msgstr "Votación de Mapa"
+
+msgid "UT2K4Tab_PlayerLoginControls.MatchSetupButton.Caption"
+msgstr "Configuración de Partida"
+
+msgid "UT2K4Tab_PlayerLoginControls.QuitGameButton.Caption"
+msgstr "Salir del Juego"
+
+msgid "UT2K4Tab_PlayerLoginControls.SBBlue.Caption"
+msgstr "Equipo Azul"
+
+msgid "UT2K4Tab_PlayerLoginControls.SBFFA.Caption"
+msgstr "Jugadores"
+
+msgid "UT2K4Tab_PlayerLoginControls.SBRed.Caption"
+msgstr "Equipo Rojo"
+
+msgid "UT2K4Tab_PlayerLoginControls.SettingsButton.Caption"
+msgstr "Ajustes"
+
+msgid "UT2K4Tab_PlayerLoginControls.SpectateButton.Caption"
+msgstr "Espectar"
+
+msgid "UT2K4Tab_PlayerLoginControls.TeamButton.Caption"
+msgstr "Cambiar Equipo"
+
+msgid "UT2K4Tab_PlayerSettings.HandNames[0]"
+msgstr "Izquierda"
+
+msgid "UT2K4Tab_PlayerSettings.HandNames[1]"
+msgstr "Centrar"
+
+msgid "UT2K4Tab_PlayerSettings.HandNames[2]"
+msgstr "Derecha"
+
+msgid "UT2K4Tab_PlayerSettings.HandNames[3]"
+msgstr "Oculta"
+
+msgid "UT2K4Tab_PlayerSettings.TeamNames[0]"
+msgstr "Rojo"
+
+msgid "UT2K4Tab_PlayerSettings.TeamNames[1]"
+msgstr "Azul"
+
+msgid "UT2K4Tab_PlayerSettings.TeamNames[2]"
+msgstr "Ninguno"
+
+msgid "UT2K4Tab_PlayerSettings.ClickInst"
+msgstr "Haz doble clic o arrastra para seleccionar"
+
+msgid "UT2K4Tab_PlayerSettings.All"
+msgstr "Todos"
+
+msgid "UT2K4Tab_PlayerSettings.Previews[0]"
+msgstr "Ver Piel Normal"
+
+msgid "UT2K4Tab_PlayerSettings.Previews[1]"
+msgstr "Ver Piel Roja"
+
+msgid "UT2K4Tab_PlayerSettings.Previews[2]"
+msgstr "Ver Piel Azul"
+
+msgid "UT2K4Tab_PlayerSettings.ShowBioCaption"
+msgstr "Retrato"
+
+msgid "UT2K4Tab_PlayerSettings.Show3DViewCaption"
+msgstr "Vista 3D"
+
+msgid "UT2K4Tab_PlayerSettings.DefaultText"
+msgstr "Por Defecto"
+
+msgid "UT2K4Tab_PlayerSettings.PanelCaption"
+msgstr "Jugador"
+
+msgid "UT2K4Tab_PlayerSettings.Player3DView.Caption"
+msgstr "Vista 3D"
+
+msgid "UT2K4Tab_PlayerSettings.Player3DView.Hint"
+msgstr "Alterna entre la vista 3D y el retrato del personaje."
+
+msgid "UT2K4Tab_PlayerSettings.PlayerBK1.Caption"
+msgstr "Vista 3D"
+
+msgid "UT2K4Tab_PlayerSettings.PlayerBK2.Caption"
+msgstr "Misc."
+
+msgid "UT2K4Tab_PlayerSettings.PlayerBK3.Caption"
+msgstr "Biografía"
+
+msgid "UT2K4Tab_PlayerSettings.PlayerFOV.Caption"
+msgstr "Campo Visual (FOV) Por Defecto"
+
+msgid "UT2K4Tab_PlayerSettings.PlayerFOV.Hint"
+msgstr "Este valor cambiará tu Campo Visual (FOV) al jugar."
+
+msgid "UT2K4Tab_PlayerSettings.PlayerHand.Caption"
+msgstr "Mano de Arma"
+
+msgid "UT2K4Tab_PlayerSettings.PlayerHand.Hint"
+msgstr "Especifica dónde es visible tu arma."
+
+msgid "UT2K4Tab_PlayerSettings.PlayerName.Caption"
+msgstr "Nombre"
+
+msgid "UT2K4Tab_PlayerSettings.PlayerName.Hint"
+msgstr "Cambia el apodo con el que juegas."
+
+msgid "UT2K4Tab_PlayerSettings.PlayerSmallWeap.Caption"
+msgstr "Armas Pequeñas"
+
+msgid "UT2K4Tab_PlayerSettings.PlayerSmallWeap.Hint"
+msgstr "Si se activa, hará que tu arma en primera persona sea más pequeña."
+
+msgid "UT2K4Tab_PlayerSettings.PlayerTeam.Caption"
+msgstr "Equipo Preferido"
+
+msgid "UT2K4Tab_PlayerSettings.PlayerTeam.Hint"
+msgstr "Cambia el equipo en el que jugarás por defecto."
+
+msgid "UT2K4Tab_PlayerSettings.SkinPreview.Hint"
+msgstr "Muestra como se ve el modelo con la piel seleccionada."
+
+msgid "UT2K4Tab_PlayerSettings.VoiceType.Caption"
+msgstr "Tipo de Voz"
+
+msgid "UT2K4Tab_PlayerSettings.VoiceType.Hint"
+msgstr "Escoge cómo sonará la voz de tu personaje en el juego."
+
+msgid "UT2K4Tab_PlayerSettings.bPickModel.Caption"
+msgstr "Cambiar Personaje"
+
+msgid "UT2K4Tab_PlayerSettings.bPickModel.Hint"
+msgstr "Selecciona un personaje nuevo."
+
+msgid "UT2K4Tab_PlayerSettingsWS.HorizPlusFOV.Caption"
+msgstr "FOV Horizontal+"
+
+msgid "UT2K4Tab_PlayerSettingsWS.HorizPlusFOV.Hint"
+msgstr "Preserva el espacio vertical incrementando el campo visual (FOV) horizontal."
+
+msgid "UT2K4Tab_PlayerSettingsWS.PlayerFOVFl.Caption"
+msgstr "Campo Visual (FOV) Por Defecto"
+
+msgid "UT2K4Tab_PlayerSettingsWS.PlayerFOVFl.Hint"
+msgstr "Este valor cambiará tu Campo Visual (FOV) al jugar."
+
+msgid "UT2K4Tab_PlayerSettingsWS.PlayerHand.Caption"
+msgstr "Mano de Arma"
+
+msgid "UT2K4Tab_PlayerSettingsWS.PlayerHand.Hint"
+msgstr "Especifica dónde es visible tu arma."
+
+msgid "UT2K4Tab_PlayerSettingsWS.PlayerSmallWeap.Caption"
+msgstr "Armas Pequeñas"
+
+msgid "UT2K4Tab_PlayerSettingsWS.PlayerSmallWeap.Hint"
+msgstr "Si se activa, hará que tu arma en primera persona sea más pequeña."
+
+msgid "UT2K4Tab_PlayerSettingsWS.PlayerTeam.Caption"
+msgstr "Equipo Preferido"
+
+msgid "UT2K4Tab_PlayerSettingsWS.PlayerTeam.Hint"
+msgstr "Cambia el equipo en el que jugarás por defecto."
+
+msgid "UT2K4Tab_ServerInfo.DefaultText"
+msgstr "Recibiendo reglas de servidor...||Esta función requiere que el servidor esté ejecutando el último parche."
+
+msgid "UT2K4Tab_ServerInfo.ServerInfoLabel.Caption"
+msgstr "Reglas"
+
+msgid "UT2K4Tab_ServerMOTD.sbAdmin.Caption"
+msgstr "Tu Administrador es"
+
+msgid "UT2K4Tab_ServerMOTD.sbMOTD.Caption"
+msgstr "Mensaje del Día"
+
+msgid "UT2K4Tab_ServerMapList.DefaultText"
+msgstr "Recibiendo Rotación de Mapas del Servidor..."
+
+msgid "UT2K4Tab_ServerMapList.ServerInfoLabel.Caption"
+msgstr "Mapas"
+
+msgid "UT2K4Tab_ServerRulesPanel.EnableWebadmin.Caption"
+msgstr "Activar Admin. Web (WebAdmin)"
+
+msgid "UT2K4Tab_ServerRulesPanel.EnableWebadmin.Hint"
+msgstr "Permite la administración remota de este servidor."
+
+msgid "UT2K4Tab_ServerRulesPanel.LANServer.Caption"
+msgstr "Serv. Red Local (LAN)"
+
+msgid "UT2K4Tab_ServerRulesPanel.LANServer.Hint"
+msgstr "Optimiza varios aspectos del motor y de la configuración de red para el juego en una Red de Área Local (LAN). ¡Si activas esta opción, se producirá un retraso ENORME al ejecutar servidores en Internet!"
+
+msgid "UT2K4Tab_ServerRulesPanel.WebadminPort.Caption"
+msgstr "Puerto de Admin. Web"
+
+msgid "UT2K4Tab_ServerRulesPanel.WebadminPort.Hint"
+msgstr "Selecciona el puerto que se usará para conectarse a la administración remota."
+
+msgid "UT2K4Tab_WeaponPref.HiddenText"
+msgstr "Oculto"
+
+msgid "UT2K4Tab_WeaponPref.LoadingText"
+msgstr "...Cargando base de datos de armas..."
+
+msgid "UT2K4Tab_WeaponPref.PanelCaption"
+msgstr "Armas"
+
+msgid "UT2K4Tab_WeaponPref.CustomWeaponCrosshair.Caption"
+msgstr "Puntos de Mira de Arma Personalizados"
+
+msgid "UT2K4Tab_WeaponPref.CustomWeaponCrosshair.Hint"
+msgstr "Activa esta opción para usar puntos de mira específicos para cada arma."
+
+msgid "UT2K4Tab_WeaponPref.GameCrossHair.Caption"
+msgstr "Punto de Mira"
+
+msgid "UT2K4Tab_WeaponPref.GameCrossHair.Hint"
+msgstr "¡Selecciona tu punto de mira!"
+
+msgid "UT2K4Tab_WeaponPref.GameHudCrossHairA.Caption"
+msgstr "Opacidad:"
+
+msgid "UT2K4Tab_WeaponPref.GameHudCrossHairA.Hint"
+msgstr "Cambia la opacidad de tu punto de mira."
+
+msgid "UT2K4Tab_WeaponPref.GameHudCrossHairB.Caption"
+msgstr "Azul:"
+
+msgid "UT2K4Tab_WeaponPref.GameHudCrossHairB.Hint"
+msgstr "Cambia la tonalidad azul de tu punto de mira."
+
+msgid "UT2K4Tab_WeaponPref.GameHudCrossHairG.Caption"
+msgstr "Verde:"
+
+msgid "UT2K4Tab_WeaponPref.GameHudCrossHairG.Hint"
+msgstr "Cambia la tonalidad verde de tu punto de mira."
+
+msgid "UT2K4Tab_WeaponPref.GameHudCrossHairR.Caption"
+msgstr "Rojo:"
+
+msgid "UT2K4Tab_WeaponPref.GameHudCrossHairR.Hint"
+msgstr "Cambia la tonalidad roja de tu punto de mira."
+
+msgid "UT2K4Tab_WeaponPref.GameHudCrosshairScale.Caption"
+msgstr "Escala:"
+
+msgid "UT2K4Tab_WeaponPref.GameHudCrosshairScale.Hint"
+msgstr "Cambia la escala del punto de mira."
+
+msgid "UT2K4Tab_WeaponPref.WeaponBK.Caption"
+msgstr "Arma"
+
+msgid "UT2K4Tab_WeaponPref.WeaponMesh.Caption"
+msgstr "Modelo Clásico"
+
+msgid "UT2K4Tab_WeaponPref.WeaponMesh.Hint"
+msgstr "Activa el uso del modelo clásico de esta arma."
+
+msgid "UT2K4Tab_WeaponPref.WeaponOptionBK.Caption"
+msgstr "Puntos de Mira"
+
+msgid "UT2K4Tab_WeaponPref.WeaponPrefWeapDown.Hint"
+msgstr "Disminuye la prioridad que tendrá esta arma al recoger tu mejor arma."
+
+msgid "UT2K4Tab_WeaponPref.WeaponPrefWeapList.Hint"
+msgstr "Seleccionar orden de armas"
+
+msgid "UT2K4Tab_WeaponPref.WeaponPrefWeapUp.Hint"
+msgstr "Aumenta la prioridad que tendrá esta arma al recoger tu mejor arma."
+
+msgid "UT2K4Tab_WeaponPref.WeaponPriorityBK.Caption"
+msgstr "Prioridades de Armas"
+
+msgid "UT2K4Tab_WeaponPref.WeaponSwap.Caption"
+msgstr "Interc. Modos de Fuego"
+
+msgid "UT2K4Tab_WeaponPref.WeaponSwap.Hint"
+msgstr "Marca esta casilla para alternar el modo de disparo del arma seleccionada."
+
+msgid "UT2K4TryAMod.InfoText"
+msgstr "En la parte inferior del Explorador de Servidores hay una casilla [Mostrar Solo Servidores Estándar], que está marcada por defecto. Si quitas la marca, el Explorador de Servidores mostrará los servidores en los que se ejecutan modificaciones del juego, que pueden cambiar bastante la experiencia del mismo. Si buscas algo diferente, prueba a quitar la marca de esta casilla."
+
+msgid "UT2K4TryAMod.InfoCaption"
+msgstr "Mensaje Especial..."
+
+msgid "UT2K4UserMods.NoModsListText"
+msgstr "Sin Mods Instalados"
+
+msgid "UT2K4UserMods.NoModsInfoText"
+msgstr "En estos momentos no hay modificaciones ni conversiones totales (TC) instalados en esta copia de UT2004. Agrega un mensaje alabando lugares geniales para tenerlos aquí."
+
+msgid "UT2K4UserMods.sb1.Caption"
+msgstr "Modificaciones"
+
+msgid "UT2K4UserMods.sb2.Caption"
+msgstr "Descripción"
+
+msgid "UT2K4VideoChangeOK.RestoreText"
+msgstr "(La configuración original se restaurará en %count% %seconds%)"
+
+msgid "UT2K4VideoChangeOK.SecondText"
+msgstr "segundo"
+
+msgid "UT2K4VideoChangeOK.SecondsText"
+msgstr "segundos"
+
+msgid "UT2K4VideoChangeOK.bCancel.Caption"
+msgstr "Restaurar Configuración"
+
+msgid "UT2K4VideoChangeOK.bOk.Caption"
+msgstr "Mantener Ajustes"
+
+msgid "UT2K4VideoChangeOK.lbText.Caption"
+msgstr "¿Aceptas esta configuración?"
+
+msgid "UT2K4VideoChangeOK.lbText2.Caption"
+msgstr "(La configuración original se restaurará en 15 segundos)"
+
+msgid "UT2K4_FilterListPage.CantRemove"
+msgstr "No puedes eliminar el filtro predeterminado"
+
+msgid "UT2K4_FilterListPage.WindowName"
+msgstr "Seleccionar Filtros"
+
+msgid "UT2K4_FilterListPage.bCancel.Caption"
+msgstr "Cancelar"
+
+msgid "UT2K4_FilterListPage.bCreate.Caption"
+msgstr "Crear"
+
+msgid "UT2K4_FilterListPage.bEdit.Caption"
+msgstr "Editar"
+
+msgid "UT2K4_FilterListPage.bOk.Caption"
+msgstr "ACEPTAR"
+
+msgid "UT2K4_FilterListPage.bRemove.Caption"
+msgstr "Eliminar"
+
+msgid "UT2K4_FilterListPage.sbBackground.Caption"
+msgstr "Filtros ..."
+
+msgid "UT2k4Browser_AllServersList.ColumnHeadings<1>"
+msgstr "Nomb. Servidor"
+
+msgid "UT2k4Browser_AllServersList.ColumnHeadings<2>"
+msgstr "Tipo de Juego"
+
+msgid "UT2k4Browser_AllServersList.ColumnHeadings<3>"
+msgstr "Mapa"
+
+msgid "UT2k4Browser_AllServersList.ColumnHeadings<4>"
+msgstr "Jugadores"
+
+msgid "UT2k4Browser_AllServersList.ColumnHeadings<5>"
+msgstr "Ping"
+
+msgid "UT2k4Browser_AllServersList.ColumnHeadings<6>"
+msgstr "N/D"
+
+msgid "UT2k4Browser_BuddyList.ColumnHeadings<0>"
+msgstr "Nombre de Amigo"
+
+msgid "UT2k4Browser_Footer.BrowserBack.Caption"
+msgstr "VOLVER"
+
+msgid "UT2k4Browser_Footer.BrowserBack.Hint"
+msgstr "Regresa al menú anterior."
+
+msgid "UT2k4Browser_Footer.BrowserFilter.Caption"
+msgstr "FILTROS"
+
+msgid "UT2k4Browser_Footer.BrowserFilter.Hint"
+msgstr "Los filtros permiten un mayor control sobre qué servidores aparecerán en las listas del Explorador de Servidores."
+
+msgid "UT2k4Browser_Footer.BrowserJoin.Caption"
+msgstr "UNIRSE"
+
+msgid "UT2k4Browser_Footer.BrowserRefresh.Caption"
+msgstr "ACTUALIZAR"
+
+msgid "UT2k4Browser_Footer.BrowserSpec.Caption"
+msgstr "ESPECTAR"
+
+msgid "UT2k4Browser_Footer.OnlyStandardCheckBox.Caption"
+msgstr "Solo Servidores Estándar"
+
+msgid "UT2k4Browser_Footer.OnlyStandardCheckBox.Hint"
+msgstr "Muestra solamente servidores estándar (sin mutadores) en el Explorador de Servidores. Esta opción tiene preferencia ante los filtros de ajustes."
+
+msgid "UT2k4Browser_IRC.SystemLabel"
+msgstr "Sistema"
+
+msgid "UT2k4Browser_IRC.PanelCaption"
+msgstr "Cliente de Chat en Internet UT2004"
+
+msgid "UT2k4Browser_MOTD.UpgradeCaption"
+msgstr "MEJORAR"
+
+msgid "UT2k4Browser_MOTD.VersionString"
+msgstr "Versión"
+
+msgid "UT2k4Browser_MOTD.ConnectFailed"
+msgstr "No se ha podido localizar ningún servidor principal de UT2004. Por favor, inténtalo más tarde."
+
+msgid "UT2k4Browser_MOTD.ConnectTimeout"
+msgstr "Tu conexión al Servidor Principal de UT2004 se ha pasado de tiempo."
+
+msgid "UT2k4Browser_MOTD.PanelCaption"
+msgstr "Noticias"
+
+msgid "UT2k4Browser_MOTD.QuickPlay.Caption"
+msgstr "PARTIDA RÁPIDA"
+
+msgid "UT2k4Browser_MOTD.QuickPlay.Hint"
+msgstr "Abre una interfaz que te ayuda a encontrar fácilmente el mejor servidor online, según tus criterios."
+
+msgid "UT2k4Browser_OpenIP.OKButtonHint"
+msgstr "Abra una conexión a esta dirección IP."
+
+msgid "UT2k4Browser_OpenIP.CancelButtonHint"
+msgstr "Cierra esta página sin conectar a un servidor."
+
+msgid "UT2k4Browser_OpenIP.EditBoxHint"
+msgstr "Ingresa la dirección del servidor al que quieres conectarte, separa la IP y el puerto con el símbolo : (dos puntos)"
+
+msgid "UT2k4Browser_OpenIP.IPDesc.Caption"
+msgstr "Introduce Nueva Dirección IP"
+
+msgid "UT2k4Browser_OpenIP.IpEntryBox.Caption"
+msgstr "Dirección IP: "
+
+msgid "UT2k4Browser_PlayersList.ColumnHeadings<0>"
+msgstr "Nombre"
+
+msgid "UT2k4Browser_PlayersList.ColumnHeadings<1>"
+msgstr "Puntos"
+
+msgid "UT2k4Browser_PlayersList.ColumnHeadings<2>"
+msgstr "Rango"
+
+msgid "UT2k4Browser_PlayersList.ColumnHeadings<3>"
+msgstr "Ping"
+
+msgid "UT2k4Browser_PlayersListBox.ContextMenuText[0]"
+msgstr "Mostrar Estadísticas de Jugador"
+
+msgid "UT2k4Browser_PlayersListBox.ContextMenuText[1]"
+msgstr "Añadir a Lista de Amigos"
+
+msgid "UT2k4Browser_RulesList.TrueString"
+msgstr "Activado"
+
+msgid "UT2k4Browser_RulesList.FalseString"
+msgstr "Desactivado"
+
+msgid "UT2k4Browser_RulesList.ServerModeString"
+msgstr "Modo Servidor"
+
+msgid "UT2k4Browser_RulesList.DedicatedString"
+msgstr "Dedicado"
+
+msgid "UT2k4Browser_RulesList.NonDedicatedString"
+msgstr "No Dedicado"
+
+msgid "UT2k4Browser_RulesList.AdminNameString"
+msgstr "Nombre de Admin"
+
+msgid "UT2k4Browser_RulesList.AdminEmailString"
+msgstr "E-mail de Admin"
+
+msgid "UT2k4Browser_RulesList.PasswordString"
+msgstr "Requiere Contraseña"
+
+msgid "UT2k4Browser_RulesList.GameStatsString"
+msgstr "Estadísticas de UT2004"
+
+msgid "UT2k4Browser_RulesList.GameSpeedString"
+msgstr "Velocidad de Juego"
+
+msgid "UT2k4Browser_RulesList.MutatorString"
+msgstr "Mutador"
+
+msgid "UT2k4Browser_RulesList.BalanceTeamsString"
+msgstr "Bots Balancean Equipos"
+
+msgid "UT2k4Browser_RulesList.PlayersBalanceTeamsString"
+msgstr "Balance de Equipo"
+
+msgid "UT2k4Browser_RulesList.FriendlyFireString"
+msgstr "Fuego Amigo"
+
+msgid "UT2k4Browser_RulesList.GoalScoreString"
+msgstr "Límite de Puntos"
+
+msgid "UT2k4Browser_RulesList.TimeLimitString"
+msgstr "Límite de Tiempo"
+
+msgid "UT2k4Browser_RulesList.MinPlayersString"
+msgstr "Mín. Jugadores (bots)"
+
+msgid "UT2k4Browser_RulesList.TranslocatorString"
+msgstr "Translocalizador"
+
+msgid "UT2k4Browser_RulesList.WeaponStayString"
+msgstr "Permanencia de Armas"
+
+msgid "UT2k4Browser_RulesList.MapVotingString"
+msgstr "Votación de Mapa"
+
+msgid "UT2k4Browser_RulesList.KickVotingString"
+msgstr "Votación de Expulsión"
+
+msgid "UT2k4Browser_RulesList.ColumnHeadings<0>"
+msgstr "Configuración"
+
+msgid "UT2k4Browser_RulesList.ColumnHeadings<1>"
+msgstr "Valor"
+
+msgid "UT2k4Browser_ServerListBox.RCMenu.ContextItems<0>"
+msgstr "Unirse a Servidor"
+
+msgid "UT2k4Browser_ServerListBox.RCMenu.ContextItems<1>"
+msgstr "Unirse como Espectador"
+
+msgid "UT2k4Browser_ServerListBox.RCMenu.ContextItems<2>"
+msgstr "-"
+
+msgid "UT2k4Browser_ServerListBox.RCMenu.ContextItems<3>"
+msgstr "Actualizar Info de Servidor"
+
+msgid "UT2k4Browser_ServerListBox.RCMenu.ContextItems<4>"
+msgstr "Actualizar Lista"
+
+msgid "UT2k4Browser_ServerListBox.RCMenu.ContextItems<5>"
+msgstr "-"
+
+msgid "UT2k4Browser_ServerListBox.RCMenu.ContextItems<6>"
+msgstr "Configurar Filtros"
+
+msgid "UT2k4Browser_ServerListBox.RCMenu.ContextItems<7>"
+msgstr "Crear Plantilla"
+
+msgid "UT2k4Browser_ServerListBox.RCMenu.ContextItems<8>"
+msgstr "Desactivar Todos los Filtros"
+
+msgid "UT2k4Browser_ServerListBox.RCMenu.ContextItems<9>"
+msgstr "-"
+
+msgid "UT2k4Browser_ServerListBox.RCMenu.ContextItems<10>"
+msgstr "Añadir a Favoritos"
+
+msgid "UT2k4Browser_ServerListBox.RCMenu.ContextItems<11>"
+msgstr "Abrir IP"
+
+msgid "UT2k4Browser_ServerListPageBase.PingingText"
+msgstr "Consultando Servidores ( %NumRec% / %TotalNum% )"
+
+msgid "UT2k4Browser_ServerListPageBase.PingCompleteText"
+msgstr "¡Consulta Completada! %NumServers% Servidores, %NumPlayers% Jugadores"
+
+msgid "UT2k4Browser_ServerListPageBase.QueryCompleteString"
+msgstr "¡Consulta Completada! Recibidos: %NumServers% Servidores"
+
+msgid "UT2k4Browser_ServerListPageBase.PanelCaption"
+msgstr "Explorador de Servidores"
+
+msgid "UT2k4Browser_ServerListPageBuddy.AddBuddyCaption"
+msgstr "AÑADIR AMIGO"
+
+msgid "UT2k4Browser_ServerListPageBuddy.AddBuddyLabel"
+msgstr "Añadir Amigo"
+
+msgid "UT2k4Browser_ServerListPageBuddy.RemoveBuddyCaption"
+msgstr "ELIMINAR AMIGO"
+
+msgid "UT2k4Browser_ServerListPageBuddy.BuddyNameCaption"
+msgstr "Nombre de Amigo: "
+
+msgid "UT2k4Browser_ServerListPageBuddy.PanelCaption"
+msgstr "Explorador de Amigos"
+
+msgid "UT2k4Browser_ServerListPageBuddy.RCMenu.ContextItems<0>"
+msgstr "Añadir Amigo"
+
+msgid "UT2k4Browser_ServerListPageBuddy.RCMenu.ContextItems<1>"
+msgstr "Eliminar Amigo"
+
+msgid "UT2k4Browser_ServerListPageFavorites.AddFavoriteCaption"
+msgstr "AÑADIR FAVORITO"
+
+msgid "UT2k4Browser_ServerListPageFavorites.RemoveFavoriteCaption"
+msgstr "ELIMINAR FAVORITO"
+
+msgid "UT2k4Browser_ServerListPageFavorites.RemoveFavoriteText"
+msgstr "Eliminar Favorito"
+
+msgid "UT2k4Browser_ServerListPageFavorites.EditFavoriteText"
+msgstr "Editar Dirección IP"
+
+msgid "UT2k4Browser_ServerListPageFavorites.PanelCaption"
+msgstr "Explorador de Servidores: Favoritos"
+
+msgid "UT2k4Browser_ServerListPageLAN.PanelCaption"
+msgstr "Explorador de Servidores: LAN"
+
+msgid "UT2k4Browser_ServersList.IconDescriptions<0>"
+msgstr "Con Contraseña"
+
+msgid "UT2k4Browser_ServersList.IconDescriptions<1>"
+msgstr "Estadísticas Activadas"
+
+msgid "UT2k4Browser_ServersList.IconDescriptions<2>"
+msgstr "Última Versión"
+
+msgid "UT2k4Browser_ServersList.IconDescriptions<3>"
+msgstr "Servidor NO Dedicado"
+
+msgid "UT2k4Browser_ServersList.IconDescriptions<4>"
+msgstr "Instagib"
+
+msgid "UT2k4Browser_ServersList.IconDescriptions<5>"
+msgstr "Servidor Estándar"
+
+msgid "UT2k4Browser_ServersList.IconDescriptions<6>"
+msgstr "UT Clásico"
+
+msgid "UT2k4Browser_ServersList.ColumnHeadings<1>"
+msgstr "Nombre de Servidor"
+
+msgid "UT2k4Browser_ServersList.ColumnHeadings<2>"
+msgstr "Mapa"
+
+msgid "UT2k4Browser_ServersList.ColumnHeadings<3>"
+msgstr "Jugadores"
+
+msgid "UT2k4Browser_ServersList.ColumnHeadings<4>"
+msgstr "Ping"
+
+msgid "UT2k4IRC_Channel.OpUserText"
+msgstr "Convertir en Op"
+
+msgid "UT2k4IRC_Channel.HelpUserText"
+msgstr "Convertir en Ayudante"
+
+msgid "UT2k4IRC_Channel.VoiceUserText"
+msgstr "Convertir en Voz"
+
+msgid "UT2k4IRC_Channel.ReasonText"
+msgstr "Razón: "
+
+msgid "UT2k4IRC_Channel.MessageUserText"
+msgstr "Abrir Consulta"
+
+msgid "UT2k4IRC_Channel.WhoisUserText"
+msgstr "Quién es"
+
+msgid "UT2k4IRC_Channel.DeopUserText"
+msgstr "Eliminar Op"
+
+msgid "UT2k4IRC_Channel.DehelpUserText"
+msgstr "Eliminar Ayudante"
+
+msgid "UT2k4IRC_Channel.DevoiceUserText"
+msgstr "Eliminar Voz"
+
+msgid "UT2k4IRC_Channel.KickUserText"
+msgstr "Expulsar Usuario"
+
+msgid "UT2k4IRC_NewNick.EditCaption"
+msgstr "Nuevo Apodo: "
+
+msgid "UT2k4IRC_NewNick.EditHint"
+msgstr "Introduce tu nuevo apodo y haz clic sobre Aceptar para guardar los cambios."
+
+msgid "UT2k4IRC_Panel.ConnectText"
+msgstr "CONECTAR"
+
+msgid "UT2k4IRC_Panel.DisconnectText"
+msgstr "DESCONECTAR"
+
+msgid "UT2k4IRC_Panel.LocalChannel"
+msgstr "#ut"
+
+msgid "UT2k4IRC_Panel.MyChannelCombo.Caption"
+msgstr "Canal"
+
+msgid "UT2k4IRC_Panel.MyConnectButton.Caption"
+msgstr "CONECTAR"
+
+msgid "UT2k4IRC_Panel.MyJoinChannelButton.Caption"
+msgstr "UNIRSE"
+
+msgid "UT2k4IRC_Panel.MyRemoveChannelButton.Caption"
+msgstr "ELIMINAR"
+
+msgid "UT2k4IRC_Panel.MyRemoveServerButton.Caption"
+msgstr "ELIMINAR"
+
+msgid "UT2k4IRC_Panel.MyServerCombo.Caption"
+msgstr "Servidor"
+
+msgid "UT2k4IRC_System.NotInAChannelText"
+msgstr "¡No está en canal!"
+
+msgid "UT2k4IRC_System.KickedFromText"
+msgstr "Has sido expulsado de"
+
+msgid "UT2k4IRC_System.ByText"
+msgstr "por"
+
+msgid "UT2k4IRC_System.IsAwayText"
+msgstr "está ausente"
+
+msgid "UT2k4IRC_System.ChooseNewNickText"
+msgstr "Escoge un nuevo apodo para IRC"
+
+msgid "UT2k4IRC_System.NickInUseText"
+msgstr "Apodo Ya Usado"
+
+msgid "UT2k4IRC_System.NickInvalidText"
+msgstr "Apodo Inválido"
+
+msgid "UT2k4IRC_System.LeavePrivateText"
+msgstr "CERRAR %ChanName% "
+
+msgid "UT2k4IRC_System.CloseWindowCaption"
+msgstr "ABANDONAR CANAL"
+
+msgid "UT2k4IRC_System.DisconnectCaption"
+msgstr "DESCONECTAR"
+
+msgid "UT2k4IRC_System.ChangeNickCaption"
+msgstr "CAMBIAR APODO"
+
+msgid "UT2k4IRC_System.InvalidModeText"
+msgstr "Parámetros inválidos para MODO, sintaxis: /MODE [#]objetivo [[+|-]modos [Parámetros Extra]]"
+
+msgid "UT2k4IRC_System.InvalidKickText"
+msgstr "Parámetros inválidos para  %Cmd%, sintáxis: /%Cmd% #NombreDeCanal Apodo :[Razón]"
+
+msgid "UT2k4MainMenu.NewNewsMsg"
+msgstr "  (Nueva Actualización Disponible)"
+
+msgid "UT2k4MainMenu.FireWallTitle"
+msgstr "Importante"
+
+msgid "UT2k4MainMenu.FireWallMsg"
+msgstr "Se ha determinado que el Firewall de Windows está habilitado y que UT2004 aún no está autorizado para conectarse a Internet. Se requiere autorización para utilizar los componentes en línea del juego. Consulta el archivo README.TXT para obtener más información."
+
+msgid "UT2k4MainMenu.HostButton.Caption"
+msgstr "Alojar Partida"
+
+msgid "UT2k4MainMenu.HostButton.Hint"
+msgstr "Inicia un servidor e invita a otros a unirte a tu partida."
+
+msgid "UT2k4MainMenu.InstantActionButton.Caption"
+msgstr "Acción Instantánea"
+
+msgid "UT2k4MainMenu.InstantActionButton.Hint"
+msgstr "Juega un encuentro de práctica."
+
+msgid "UT2k4MainMenu.ModsAndDemosButton.Caption"
+msgstr "Comunidad"
+
+msgid "UT2k4MainMenu.ModsAndDemosButton.Hint"
+msgstr "Obtén las últimas noticias, demos y modificaciones de la comunidad de UT2004."
+
+msgid "UT2k4MainMenu.MultiplayerButton.Caption"
+msgstr "Unirse a Partida"
+
+msgid "UT2k4MainMenu.MultiplayerButton.Hint"
+msgstr "Juega contra oponentes humanos en una Red de Área Local (LAN) o por Internet."
+
+msgid "UT2k4MainMenu.QuitButton.Caption"
+msgstr "Salir de UT2004"
+
+msgid "UT2k4MainMenu.QuitButton.Hint"
+msgstr "Sal del juego."
+
+msgid "UT2k4MainMenu.SettingsButton.Caption"
+msgstr "Ajustes"
+
+msgid "UT2k4MainMenu.SettingsButton.Hint"
+msgstr "Cambia tus controles y configuraciones."
+
+msgid "UT2k4MainMenu.SinglePlayerButton.Caption"
+msgstr "Un Solo Jugador"
+
+msgid "UT2k4MainMenu.SinglePlayerButton.Hint"
+msgstr "Juega el Torneo."
+
+msgid "UT2k4ModelSelect.WindowName"
+msgstr "Selecciona Personaje"
+
+msgid "UT2k4ModelSelect.CharRace.Caption"
+msgstr "Raza"
+
+msgid "UT2k4ModelSelect.CharRace.Hint"
+msgstr "Filtra los personajes disponibles por raza."
+
+msgid "UT2k4ServerBrowser.InternetOptionsText"
+msgstr "No has configurado totalmente tus opciones de juego en Internet. Se recomienda que configures un único nombre de jugador y revises la velocidad de conexión antes de unirte a un juego multijugador. ¿Quieres hacerlo ahora?"
+
+msgid "UT2k4ServerBrowser.PanelCaption<0>"
+msgstr "Noticias"
+
+msgid "UT2k4ServerBrowser.PanelCaption<1>"
+msgstr "Chat"
+
+msgid "UT2k4ServerBrowser.PanelCaption<2>"
+msgstr "Favoritos"
+
+msgid "UT2k4ServerBrowser.PanelCaption<3>"
+msgstr "LAN"
+
+msgid "UT2k4ServerBrowser.PanelCaption<4>"
+msgstr "Amigos"
+
+msgid "UT2k4ServerBrowser.PanelCaption<5>"
+msgstr "Internet"
+
+msgid "UT2k4ServerBrowser.PanelHint<0>"
+msgstr "Entérate de las últimas noticias."
+
+msgid "UT2k4ServerBrowser.PanelHint<1>"
+msgstr "Cliente IRC integrado en UT2004."
+
+msgid "UT2k4ServerBrowser.PanelHint<2>"
+msgstr "Escoge un servidor al cual unirte entre tus favoritos."
+
+msgid "UT2k4ServerBrowser.PanelHint<3>"
+msgstr "Ve todos los servidores UT2004 ejecutándose actualmente en tu Red de Área Local (LAN)."
+
+msgid "UT2k4ServerBrowser.PanelHint<4>"
+msgstr "Mira dónde están jugando actualmente tus amigos, o únete a ellos en el juego."
+
+msgid "UT2k4ServerBrowser.PanelHint<5>"
+msgstr "Escoge entre cientos de servidores de UT2004 por todo el mundo."
+
+msgid "UT2k4ServerBrowser.GameTypeCombo.Caption"
+msgstr "Tipo de Juego"
+
+msgid "UT2k4ServerBrowser.GameTypeCombo.Hint"
+msgstr "Elige el tipo de juego para consultar."
+
+msgid "UT2k4ServerBrowser.ServerBrowserHeader.Caption"
+msgstr "Explorador de Servidores"
+
+msgid "Ut2K4Community.DefaultNews"
+msgstr "Gracias por comprar Unreal Tournament 2004||Intentando recibir las últimas noticias del Servidor Principal, espera, por favor..."
+
+msgid "Ut2K4_FilterEdit.ComboOpts[0]"
+msgstr "No Importa"
+
+msgid "Ut2K4_FilterEdit.ComboOpts[1]"
+msgstr "Debe Estar Activado"
+
+msgid "Ut2K4_FilterEdit.ComboOpts[2]"
+msgstr "Debe Estar Desactivado"
+
+msgid "Ut2K4_FilterEdit.MutOpts[0]"
+msgstr "Sin Mutadores"
+
+msgid "Ut2K4_FilterEdit.MutOpts[1]"
+msgstr "Cualquier Mutador"
+
+msgid "Ut2K4_FilterEdit.MutOpts[2]"
+msgstr "Personalizado"
+
+msgid "Ut2K4_FilterEdit.WindowName"
+msgstr "Editar Reglas de Filtro ..."
+
+msgid "Ut2K4_FilterEdit.bCancel.Caption"
+msgstr "Cancelar"
+
+msgid "Ut2K4_FilterEdit.bOk.Caption"
+msgstr "ACEPTAR"
+
+msgid "Ut2K4_FilterEdit.cbMutators.Caption"
+msgstr "Mutadores:"
+
+msgid "Ut2K4_FilterEdit.cbStats.Caption"
+msgstr "Servidores de Estadísticas:"
+
+msgid "Ut2K4_FilterEdit.cbTranslocator.Caption"
+msgstr "Translocalizador:"
+
+msgid "Ut2K4_FilterEdit.cbWeaponStay.Caption"
+msgstr "Permanencia de Armas:"
+
+msgid "Ut2K4_FilterEdit.ckBots.Caption"
+msgstr "Sin Bots"
+
+msgid "Ut2K4_FilterEdit.ckEmpty.Caption"
+msgstr "Sin Servidores Vacíos"
+
+msgid "Ut2K4_FilterEdit.ckFull.Caption"
+msgstr "Sin Servidores Llenos"
+
+msgid "Ut2K4_FilterEdit.ckPassworded.Caption"
+msgstr "Sin Servidores con Contraseña"
+
+msgid "Ut2K4_FilterEdit.ebName.Caption"
+msgstr "Nombre de Filtro:"
+
+msgid "Ut2K4_FilterEdit.sbMutators.Caption"
+msgstr "Configuración Personalizada de Mutador"
+
+msgid "Ut2K4_FilterEdit.sbOptions.Caption"
+msgstr "Opciones..."
+
+msgid "VoiceChatConfig.ResetCaption"
+msgstr "Restablecer"
+
+msgid "VoiceChatConfig.ResetHint"
+msgstr "Restablece los valores de todas las opciones a sus valores predeterminados."
+
+msgid "VoiceChatConfig.WindowName"
+msgstr "Configuración Chat de Voz"
+
+msgid "VoiceChatConfig.AutoJoinLocal.Caption"
+msgstr "Autounirse a Canal Local"
+
+msgid "VoiceChatConfig.AutoJoinLocal.Hint"
+msgstr "Hará que te unas automáticamente al canal 'Local' al conectarte a un servidor."
+
+msgid "VoiceChatConfig.AutoJoinPublic.Caption"
+msgstr "Autounirse a Canal Público"
+
+msgid "VoiceChatConfig.AutoJoinPublic.Hint"
+msgstr "Hará que te unas automáticamente al canal 'Público' al conectarte a un servidor."
+
+msgid "VoiceChatConfig.AutoJoinTeam.Caption"
+msgstr "Autounirse a Canal de Equipo"
+
+msgid "VoiceChatConfig.AutoJoinTeam.Hint"
+msgstr "Hará que te unas automáticamente al canal 'Equipo' al conectarte a un servidor."
+
+msgid "VoiceChatConfig.AutoSpeakCheckbox.Caption"
+msgstr "Autoseleccionar Canal Activo"
+
+msgid "VoiceChatConfig.AutoSpeakCheckbox.Hint"
+msgstr "Selecciona automáticamente un canal activo al unirse a un servidor. El canal predeterminado está determinado por el tipo de juego, pero puedes especificar el tuyo usando el cuadro de edición a continuación."
+
+msgid "VoiceChatConfig.ChatPasswordEdit.Caption"
+msgstr "Contraseña de Chat"
+
+msgid "VoiceChatConfig.ChatPasswordEdit.Hint"
+msgstr "Establece una contraseña en la sala de chat personal que limita el acceso."
+
+msgid "VoiceChatConfig.DefaultActiveChannelEditBox.Caption"
+msgstr "Nombre de Canal Predeterminado"
+
+msgid "VoiceChatConfig.DefaultActiveChannelEditBox.Hint"
+msgstr "Introduce el nombre del canal en el que deseas hablar por defecto cuando te unes al servidor. Para usar la sala de chat predeterminada del tipo de juego, deja este campo vacío."
+
+msgid "VoiceChatConfig.VoiceQuality.Caption"
+msgstr "Calidad de Internet"
+
+msgid "VoiceChatConfig.VoiceQuality.Hint"
+msgstr "Determina el códec que se usa para transmitir chat de voz de y a los servidores de internet."
+
+msgid "VoiceChatConfig.VoiceQualityLAN.Caption"
+msgstr "Calidad Red LAN"
+
+msgid "VoiceChatConfig.VoiceQualityLAN.Hint"
+msgstr "Determina el códec que se utilizará para transmitir chat de voz de y a los servidores de Red de Área Local (LAN)."
+
+msgid "VoiceChatConfig.VoiceVolume.Caption"
+msgstr "Volumen Chat de Voz"
+
+msgid "VoiceChatConfig.VoiceVolume.Hint"
+msgstr "Ajustar el volumen de comunicación mediante chat de voz de otros jugadores."
+
+msgid "VoiceChatKeyBindPage.NoneText"
+msgstr "Ninguno"
+
+msgid "VoiceChatKeyBindPage.AnyKeyText"
+msgstr "Pulsa Cualquier Tecla|Para Asignar Comando"
+
+msgid "VoiceChatKeyBindPage.ChannelName.Caption"
+msgstr "Nombre de Canal"
+
+msgid "VoiceChatKeyBindPage.KeyLabel1.Caption"
+msgstr "Tecla 1"
+
+msgid "VoiceChatKeyBindPage.KeyLabel2.Caption"
+msgstr "Tecla 2"
+
+msgid "VoiceChatKeyBindPage.OkButton.Caption"
+msgstr "Aplicar"
+
+msgid "VoiceChatKeyBindPage.Title.Caption"
+msgstr "Modificar Cambio Rápido de Asignación de Teclas"
+
+msgid "fntUT2K4Medium.FontArrayNames<0>"
+msgstr "2K4Fonts.Verdana10"
+
+msgid "fntUT2K4Medium.FontArrayNames<1>"
+msgstr "2K4Fonts.Verdana12"
+
+msgid "fntUT2K4Medium.FontArrayNames<2>"
+msgstr "2K4Fonts.Verdana14"
+
+msgid "fntUT2K4Medium.FontArrayNames<3>"
+msgstr "2K4Fonts.Verdana16"
+
+msgid "fntUT2K4Medium.FontArrayNames<4>"
+msgstr "2K4Fonts.Verdana18"
+
+msgid "fntUT2k4Default.FontArrayNames<0>"
+msgstr "2K4Fonts.Verdana10"
+
+msgid "fntUT2k4Header.FontArrayNames<0>"
+msgstr "2K4Fonts.Verdana18"
+
+msgid "fntUT2k4Header.FontArrayNames<1>"
+msgstr "2K4Fonts.Verdana20"
+
+msgid "fntUT2k4Header.FontArrayNames<2>"
+msgstr "2K4Fonts.Verdana22"
+
+msgid "fntUT2k4Header.FontArrayNames<3>"
+msgstr "2K4Fonts.Verdana24"
+
+msgid "fntUT2k4Header.FontArrayNames<4>"
+msgstr "2K4Fonts.Verdana26"
+
+msgid "fntUT2k4IRC.FontArrayNames<0>"
+msgstr "2K4Fonts.FontSmallText"
+
+msgid "fntUT2k4IRC.FontArrayNames<1>"
+msgstr "2K4Fonts.Verdana8"
+
+msgid "fntUT2k4IRC.FontArrayNames<2>"
+msgstr "2K4Fonts.Verdana8"
+
+msgid "fntUT2k4IRC.FontArrayNames<3>"
+msgstr "2K4Fonts.Verdana10"
+
+msgid "fntUT2k4IRC.FontArrayNames<4>"
+msgstr "2K4Fonts.Verdana10"
+
+msgid "fntUT2k4Large.FontArrayNames<0>"
+msgstr "2K4Fonts.Verdana14"
+
+msgid "fntUT2k4Large.FontArrayNames<1>"
+msgstr "2K4Fonts.Verdana16"
+
+msgid "fntUT2k4Large.FontArrayNames<2>"
+msgstr "2K4Fonts.Verdana18"
+
+msgid "fntUT2k4Large.FontArrayNames<3>"
+msgstr "2K4Fonts.Verdana20"
+
+msgid "fntUT2k4Large.FontArrayNames<4>"
+msgstr "2K4Fonts.Verdana22"
+
+msgid "fntUT2k4MainMenu.FontArrayNames<0>"
+msgstr "2K4Fonts.Impact32"
+
+msgid "fntUT2k4MainMenu.FontArrayNames<1>"
+msgstr "2K4Fonts.Verdana24"
+
+msgid "fntUT2k4Menu.FontArrayNames<0>"
+msgstr "2K4Fonts.Verdana8"
+
+msgid "fntUT2k4Menu.FontArrayNames<1>"
+msgstr "2K4Fonts.Verdana10"
+
+msgid "fntUT2k4Menu.FontArrayNames<2>"
+msgstr "2K4Fonts.Verdana12"
+
+msgid "fntUT2k4Menu.FontArrayNames<3>"
+msgstr "2K4Fonts.Verdana14"
+
+msgid "fntUT2k4Menu.FontArrayNames<4>"
+msgstr "2K4Fonts.Verdana16"
+
+msgid "fntUT2k4MidGame.FontArrayNames<0>"
+msgstr "UT2003Fonts.FontEurostile17"
+
+msgid "fntUT2k4MidGame.FontArrayNames<1>"
+msgstr "UT2003Fonts.FontEurostile14"
+
+msgid "fntUT2k4MidGame.FontArrayNames<2>"
+msgstr "UT2003Fonts.FontEurostile11"
+
+msgid "fntUT2k4MidGame.FontArrayNames<3>"
+msgstr "UT2003Fonts.FontEurostile11"
+
+msgid "fntUT2k4MidGame.FontArrayNames<4>"
+msgstr "UT2003Fonts.FontEurostile9"
+
+msgid "fntUT2k4MidGame.FontArrayNames<5>"
+msgstr "UT2003Fonts.FontNeuzeit9"
+
+msgid "fntUT2k4MidGame.FontArrayNames<6>"
+msgstr "UT2003Fonts.FontSmallText"
+
+msgid "fntUT2k4ServerList.FontArrayNames<0>"
+msgstr "2K4Fonts.Verdana8"
+
+msgid "fntUT2k4ServerList.FontArrayNames<1>"
+msgstr "2K4Fonts.Verdana8"
+
+msgid "fntUT2k4ServerList.FontArrayNames<2>"
+msgstr "2K4Fonts.Verdana10"
+
+msgid "fntUT2k4ServerList.FontArrayNames<3>"
+msgstr "2K4Fonts.Verdana12"
+
+msgid "fntUT2k4ServerList.FontArrayNames<4>"
+msgstr "2K4Fonts.Verdana12"
+
+msgid "fntUT2k4Small.FontArrayNames<0>"
+msgstr "2K4Fonts.FontSmallText"
+
+msgid "fntUT2k4Small.FontArrayNames<1>"
+msgstr "2K4Fonts.Verdana8"
+
+msgid "fntUT2k4Small.FontArrayNames<2>"
+msgstr "2K4Fonts.Verdana10"
+
+msgid "fntUT2k4Small.FontArrayNames<3>"
+msgstr "2K4Fonts.Verdana12"
+
+msgid "fntUT2k4Small.FontArrayNames<4>"
+msgstr "2K4Fonts.Verdana14"
+
+msgid "fntUT2k4SmallHeader.FontArrayNames<0>"
+msgstr "2K4Fonts.Verdana12"
+
+msgid "fntUT2k4SmallHeader.FontArrayNames<1>"
+msgstr "2K4Fonts.Verdana14"
+
+msgid "fntUT2k4SmallHeader.FontArrayNames<2>"
+msgstr "2K4Fonts.Verdana16"
+
+msgid "fntUT2k4SmallHeader.FontArrayNames<3>"
+msgstr "2K4Fonts.Verdana18"
+
+msgid "fntUT2k4SmallHeader.FontArrayNames<4>"
+msgstr "2K4Fonts.Verdana20"

@@ -1,0 +1,333 @@
+msgid ""
+msgstr ""
+"Language: ru\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain\n"
+"Content-Transfer-Encoding: 8bit; charset=UTF-8\n"
+
+msgid "ASCriticalObjectiveVolume1.LocationName"
+msgstr "Управление клапаном охлаждения"
+
+msgid "ASCriticalObjectiveVolume2.LocationName"
+msgstr "Консоль телепорта"
+
+msgid "ASCriticalObjectiveVolume3.LocationName"
+msgstr "Управление прыжковым двигателем A"
+
+msgid "ASCriticalObjectiveVolume4.LocationName"
+msgstr "Управление прыжковым двигателем B"
+
+msgid "ASCriticalObjectiveVolume5.LocationName"
+msgstr "Консоль центрального компьютера"
+
+msgid "DestroyableObjective_SM0.DestructionMessage"
+msgstr "Управление клапаном охлаждения уничтожено!"
+
+msgid "DestroyableObjective_SM0.ObjectiveDescription"
+msgstr "Уничтожьте регулятор теплового контроля, чтобы охладить двигатели десантного корабля."
+
+msgid "DestroyableObjective_SM0.Objective_Info_Attacker"
+msgstr "Уничтожьте регулятор теплового контроля"
+
+msgid "DestroyableObjective_SM0.Objective_Info_Defender"
+msgstr "Защищайте регулятор теплового контроля"
+
+msgid "DestroyableObjective_SM1.ObjectiveName"
+msgstr "Клапан давления"
+
+msgid "DestroyableObjective_SM1.DestructionMessage"
+msgstr "Клапан давления уничтожен!"
+
+msgid "DestroyableObjective_SM1.ObjectiveDescription"
+msgstr "Уничтожьте клапаны гидравлического давления, чтобы освободить десантный корабль"
+
+msgid "DestroyableObjective_SM1.Objective_Info_Attacker"
+msgstr "Уничтожьте гидравлические клапаны"
+
+msgid "DestroyableObjective_SM1.Objective_Info_Defender"
+msgstr "Защищайте гидравлические клапаны"
+
+msgid "DestroyableObjective_SM2.ObjectiveName"
+msgstr "Клапан давления"
+
+msgid "DestroyableObjective_SM2.DestructionMessage"
+msgstr "Клапан давления уничтожен!"
+
+msgid "DestroyableObjective_SM2.ObjectiveDescription"
+msgstr "Уничтожьте клапаны гидравлического давления, чтобы освободить десантный корабль"
+
+msgid "DestroyableObjective_SM2.Objective_Info_Attacker"
+msgstr "Уничтожьте гидравлические клапаны"
+
+msgid "DestroyableObjective_SM2.Objective_Info_Defender"
+msgstr "Защищайте гидравлические клапаны"
+
+msgid "DestroyableObjective_SM3.ObjectiveName"
+msgstr "Клапан давления"
+
+msgid "DestroyableObjective_SM3.DestructionMessage"
+msgstr "Клапан давления уничтожен!"
+
+msgid "DestroyableObjective_SM3.ObjectiveDescription"
+msgstr "Уничтожьте клапаны гидравлического давления, чтобы освободить десантный корабль"
+
+msgid "DestroyableObjective_SM3.Objective_Info_Attacker"
+msgstr "Уничтожьте гидравлические клапаны"
+
+msgid "DestroyableObjective_SM3.Objective_Info_Defender"
+msgstr "Защищайте гидравлические клапаны"
+
+msgid "DestroyableObjective_SM4.ObjectiveName"
+msgstr "Клапан давления"
+
+msgid "DestroyableObjective_SM4.DestructionMessage"
+msgstr "Клапан давления уничтожен!"
+
+msgid "DestroyableObjective_SM4.ObjectiveDescription"
+msgstr "Уничтожьте клапаны гидравлического давления, чтобы освободить десантный корабль"
+
+msgid "DestroyableObjective_SM4.Objective_Info_Attacker"
+msgstr "Уничтожьте гидравлические клапаны"
+
+msgid "DestroyableObjective_SM4.Objective_Info_Defender"
+msgstr "Защищайте гидравлические клапаны"
+
+msgid "DestroyableObjective_SM5.ObjectiveName"
+msgstr "Блокиратор компьютера"
+
+msgid "DestroyableObjective_SM5.DestructionMessage"
+msgstr "Блокиратор компьютера уничтожен!"
+
+msgid "DestroyableObjective_SM5.ObjectiveDescription"
+msgstr "Уничтожьте компьютерные роутеры, чтобы получить контроль над навигацией десантного корабля."
+
+msgid "DestroyableObjective_SM5.Objective_Info_Attacker"
+msgstr "Уничтожьте компьютерные роутеры"
+
+msgid "DestroyableObjective_SM5.Objective_Info_Defender"
+msgstr "Защищайте компьютерные роутеры"
+
+msgid "DestroyableObjective_SM6.ObjectiveName"
+msgstr "Блокиратор компьютера"
+
+msgid "DestroyableObjective_SM6.DestructionMessage"
+msgstr "Блокиратор компьютера уничтожен!"
+
+msgid "DestroyableObjective_SM6.ObjectiveDescription"
+msgstr "Уничтожьте компьютерные роутеры, чтобы получить контроль над навигацией десантного корабля."
+
+msgid "DestroyableObjective_SM6.Objective_Info_Attacker"
+msgstr "Уничтожьте компьютерные роутеры"
+
+msgid "DestroyableObjective_SM6.Objective_Info_Defender"
+msgstr "Защищайте компьютерные роутеры"
+
+msgid "HoldObjective0.DestructionMessage"
+msgstr "Двигатель запущен!"
+
+msgid "HoldObjective0.ObjectiveDescription"
+msgstr "Удерживайте переключатель, чтобы запустить прыжковый двигатель."
+
+msgid "HoldObjective0.Objective_Info_Attacker"
+msgstr "Запустите прыжковые двигатели"
+
+msgid "HoldObjective0.Objective_Info_Defender"
+msgstr "Защищайте прыжковые двигатели"
+
+msgid "HoldObjective1.DestructionMessage"
+msgstr "Двигатель запущен!"
+
+msgid "HoldObjective1.ObjectiveDescription"
+msgstr "Удерживайте переключатель, чтобы запустить прыжковый двигатель."
+
+msgid "HoldObjective1.Objective_Info_Attacker"
+msgstr "Запустите прыжковые двигатели"
+
+msgid "HoldObjective1.Objective_Info_Defender"
+msgstr "Защищайте прыжковые двигатели"
+
+msgid "HoldObjective2.ObjectiveName"
+msgstr "Центральный компьютерный терминал"
+
+msgid "HoldObjective2.DestructionMessage"
+msgstr "Компьютер перерограммирован!"
+
+msgid "HoldObjective2.ObjectiveDescription"
+msgstr "Коснитесь и удерживайте компьютерную консоль, чтобы перепрограммировать координаты прыжка."
+
+msgid "HoldObjective2.Objective_Info_Attacker"
+msgstr "Перепрограммируйте прыжковые координаты"
+
+msgid "HoldObjective2.Objective_Info_Defender"
+msgstr "Не дайте вражеской команды перепрограммировать прыжковые координаты."
+
+msgid "LevelInfo0.Title"
+msgstr "Десантный корабль BP2"
+
+msgid "LevelSummary.Title"
+msgstr "Десантный корабль BP2"
+
+msgid "LevelSummary.Description"
+msgstr "В разгар корпоративных войн учёные корпорации Liandri создали прототип военного корабля, способного совершать прыжки самостоятельно, без использования прыжковых врат. Незадолго до его первого полёта шпионы корпорации Izanagi узнали о прототипе этого десантного корабля и начали операцию по его похищению. Этот сценарий воссоздаёт историческую битву, в которой силы Izanagi проникли на прототип десантного корабля Liandri, активировали его двигатели и совершили успешный прыжок в пространство Izanagi."
+
+msgid "ProximityObjective0.ObjectiveName"
+msgstr "Посадочная палуба"
+
+msgid "ProximityObjective0.DestructionMessage"
+msgstr "Атакующие проникли на десантный корабль!"
+
+msgid "ProximityObjective0.ObjectiveDescription"
+msgstr "Влетите в передний отсек, чтобы попасть на десантный корабль."
+
+msgid "ProximityObjective0.Objective_Info_Attacker"
+msgstr "Проникните в десантный корабль"
+
+msgid "ProximityObjective0.Objective_Info_Defender"
+msgstr "Не дайте противнику проникнуть в десантный корабль"
+
+msgid "SceneSubtitles0.SubTitles<0>"
+msgstr "В разгар корпоративных войн учёные корпорации Liandri создали прототип военного корабля, способного совершать прыжки самостоятельно, без использования прыжковых врат."
+
+msgid "SceneSubtitles0.SubTitles<1>"
+msgstr "Незадолго до его первого полёта шпионы корпорации Izanagi узнали о прототипе этого десантного корабля и начали операцию по его похищению."
+
+msgid "SceneSubtitles0.SubTitles<2>"
+msgstr "Этот сценарий воссоздаёт историческую битву, в которой силы Izanagi проникли на прототип десантного корабля Liandri, активировали его двигатели и совершили успешный прыжок в пространство Izanagi."
+
+msgid "SceneSubtitles0.SubTitles<3>"
+msgstr "Корабль получает энергию от строительного дока.  Он пришвартован к доку четырьмя стыковочными манипуляторами. "
+
+msgid "SceneSubtitles0.SubTitles<4>"
+msgstr "Уничтожьте гидравлические клапаны, управляющие каждым манипулятором, чтобы перевести корабль на внутреннее питание и отсоединить его от дока."
+
+msgid "SceneSubtitles0.SubTitles<5>"
+msgstr "После уничтожения четырёх клапанов войдите в десантный корабль через стыковочный отсек."
+
+msgid "SceneSubtitles0.SubTitles<7>"
+msgstr "Уничтожьте регулятор теплового контроля, чтобы охладить прыжковые двигатели. Это позволит безопасно подать на них питание."
+
+msgid "SceneSubtitles0.SubTitles<9>"
+msgstr "Используйте эту консоль, чтобы активировать внутренние навигационные системы корабля."
+
+msgid "SceneSubtitles0.SubTitles<11>"
+msgstr "Используйте рычаги, чтобы впрыснуть охлаждающую жидкость и снять предохранительную блокировку с обоих прыжковых двигателей."
+
+msgid "SceneSubtitles0.SubTitles<13>"
+msgstr "Мостик корабля слишком сильно защищён для прямой атаки, поэтому вашей команде нужно получить доступ к центральному компьютеру глубоко в ядре корабля."
+
+msgid "SceneSubtitles0.SubTitles<14>"
+msgstr "Добравшись до компьютера, используйте эту консоль, чтобы перенаправить питание с мостика и ввести новые координаты прыжка."
+
+msgid "SceneSubtitles0.SubTitles<15>"
+msgstr "Последний рывок, уничтожьте оба компьютерных роутера. Это отключит все оставшиеся протоколы безопасности, запустит десантный корабль и завершит матч."
+
+msgid "TriggeredObjective0.ObjectiveName"
+msgstr "Комната управления телепортом"
+
+msgid "TriggeredObjective0.DestructionMessage"
+msgstr "Телепорты активированы"
+
+msgid "TriggeredObjective0.ObjectiveDescription"
+msgstr "Активируйте внутренние навигационные системы корабля."
+
+msgid "TriggeredObjective0.Objective_Info_Attacker"
+msgstr "Активируйте навигационный компьютер"
+
+msgid "TriggeredObjective0.Objective_Info_Defender"
+msgstr "Защищайте навигационный компьютер"
+
+msgid "ZoneInfo0.LocationName"
+msgstr "В космосе"
+
+msgid "ZoneInfo1.LocationName"
+msgstr "Зал Посадочной палубы 1"
+
+msgid "ZoneInfo10.LocationName"
+msgstr "Помещение прыжкового двигателя A"
+
+msgid "ZoneInfo11.LocationName"
+msgstr "Мостик корабля"
+
+msgid "ZoneInfo12.LocationName"
+msgstr "Зал Посадочной палубы 1"
+
+msgid "ZoneInfo13.LocationName"
+msgstr "Зал Посадочной палубы 2"
+
+msgid "ZoneInfo14.LocationName"
+msgstr "Зал Посадочной палубы 2"
+
+msgid "ZoneInfo15.LocationName"
+msgstr "Контроль системы охлаждения"
+
+msgid "ZoneInfo16.LocationName"
+msgstr "Комната телепортации"
+
+msgid "ZoneInfo17.LocationName"
+msgstr "Комната телепортации"
+
+msgid "ZoneInfo18.LocationName"
+msgstr "Помещение прыжкового двигателя A"
+
+msgid "ZoneInfo19.LocationName"
+msgstr "Помещение прыжкового двигателя B"
+
+msgid "ZoneInfo2.LocationName"
+msgstr "Ангар"
+
+msgid "ZoneInfo20.LocationName"
+msgstr "В космосе"
+
+msgid "ZoneInfo22.LocationName"
+msgstr "Помещение прыжкового двигателя B"
+
+msgid "ZoneInfo24.LocationName"
+msgstr "Прыжковый двигатель A"
+
+msgid "ZoneInfo25.LocationName"
+msgstr "Прыжковый двигатель B"
+
+msgid "ZoneInfo27.LocationName"
+msgstr "Ангар"
+
+msgid "ZoneInfo28.LocationName"
+msgstr "Центральный компьютерный зал"
+
+msgid "ZoneInfo29.LocationName"
+msgstr "Ядро центрального компьютера"
+
+msgid "ZoneInfo3.LocationName"
+msgstr "Ангар"
+
+msgid "ZoneInfo30.LocationName"
+msgstr "Ядро центрального компьютера"
+
+msgid "ZoneInfo31.LocationName"
+msgstr "Ядро центрального компьютера"
+
+msgid "ZoneInfo35.LocationName"
+msgstr "Контроль системы охлаждения"
+
+msgid "ZoneInfo36.LocationName"
+msgstr "Ядро центрального компьютера"
+
+msgid "ZoneInfo37.LocationName"
+msgstr "Контроль системы охлаждения"
+
+msgid "ZoneInfo4.LocationName"
+msgstr "Посадочная палуба 1"
+
+msgid "ZoneInfo5.LocationName"
+msgstr "Ангар"
+
+msgid "ZoneInfo6.LocationName"
+msgstr "Ангар"
+
+msgid "ZoneInfo7.LocationName"
+msgstr "Ангар"
+
+msgid "ZoneInfo8.LocationName"
+msgstr "Посадочная палуба 2"
+
+msgid "ZoneInfo9.LocationName"
+msgstr "Ангар"

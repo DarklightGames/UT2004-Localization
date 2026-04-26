@@ -1,0 +1,30 @@
+msgid ""
+msgstr ""
+"Language: en\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain\n"
+"Content-Transfer-Encoding: 8bit; charset=UTF-8\n"
+
+msgid "Public.Object.Name"
+msgstr "ALAudio.ALAudioSubsystem"
+
+msgid "Public.Object.Class"
+msgstr "Class"
+
+msgid "Public.Object.MetaClass"
+msgstr "Engine.AudioSubsystem"
+
+msgid "Public.Preferences.Caption"
+msgstr "OpenAL 3D"
+
+msgid "Public.Preferences.Parent"
+msgstr "Audio"
+
+msgid "Public.Preferences.Class"
+msgstr "ALAudio.ALAudioSubsystem"
+
+msgid "Public.Preferences.Immediate"
+msgstr "True"
+
+msgid "ALAudioSubsystem.ClassCaption"
+msgstr "OpenAL 3D"

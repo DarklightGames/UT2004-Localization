@@ -1,0 +1,48 @@
+msgid ""
+msgstr ""
+"Language: en\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain\n"
+"Content-Transfer-Encoding: 8bit; charset=UTF-8\n"
+
+msgid "LevelInfo0.Title"
+msgstr "Goliath"
+
+msgid "LevelSummary.Title"
+msgstr "Goliath"
+
+msgid "LevelSummary.Description"
+msgstr "High above Calaban VII, Goliath class orbital power stations provide the thriving colonies below with both power and protection.  Virtually immune to small arms fire, the platforms have become popular staging arenas for the tournaments.  Occasional radiation leakage has resulted in arenas that are not only entertaining, but self-cleaning too."
+
+msgid "Volume0.LocationName"
+msgstr "Secret Rooftop Platform"
+
+msgid "Volume1.LocationName"
+msgstr "Sneaky Lowgrav Quadjump Spot"
+
+msgid "ZoneInfo0.LocationName"
+msgstr "Shock Rifle Room"
+
+msgid "ZoneInfo1.LocationName"
+msgstr "Udamage Spawn Hall"
+
+msgid "ZoneInfo2.LocationName"
+msgstr "Minigun Room"
+
+msgid "ZoneInfo3.LocationName"
+msgstr "Health Vial Spawn Hall"
+
+msgid "ZoneInfo4.LocationName"
+msgstr "Lightning Gun Big Room"
+
+msgid "ZoneInfo5.LocationName"
+msgstr "Super Shield Spawn Hall"
+
+msgid "ZoneInfo6.LocationName"
+msgstr "Lightning Gun Big Room"
+
+msgid "ZoneInfo7.LocationName"
+msgstr "Lower Mid Halls"
+
+msgid "ZoneInfo8.LocationName"
+msgstr "Upper Mid Halls"

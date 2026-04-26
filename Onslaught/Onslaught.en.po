@@ -1,0 +1,717 @@
+msgid ""
+msgstr ""
+"Language: en\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain\n"
+"Content-Transfer-Encoding: 8bit; charset=UTF-8\n"
+
+msgid "ActionMessage_ONS.Messages[0]"
+msgstr "Welcome to Onslaught Training."
+
+msgid "ActionMessage_ONS.Messages[1]"
+msgstr "There are many types of vehicles."
+
+msgid "ActionMessage_ONS.Messages[2]"
+msgstr "The 'USE' key gets in or out of vehicles."
+
+msgid "ActionMessage_ONS.Messages[3]"
+msgstr "Some vehicles can hold passengers."
+
+msgid "ActionMessage_ONS.Messages[4]"
+msgstr "Each team in Onslaught has a PowerCore."
+
+msgid "ActionMessage_ONS.Messages[5]"
+msgstr "PowerCores are connected to each other through PowerNodes."
+
+msgid "ActionMessage_ONS.Messages[6]"
+msgstr "You can see the network of PowerNodes in the overhead map."
+
+msgid "ActionMessage_ONS.Messages[7]"
+msgstr "The objective is to destroy the other team's PowerCore."
+
+msgid "ActionMessage_ONS.Messages[8]"
+msgstr "You may only attack Nodes and Cores which are linked to a Node or Core you already control."
+
+msgid "ActionMessage_ONS.Messages[9]"
+msgstr "To take a PowerNode, destroy it if it is controlled by the enemy."
+
+msgid "ActionMessage_ONS.Messages[10]"
+msgstr "Touch a neutral PowerAccessPoint to create a friendly PowerNode."
+
+msgid "ActionMessage_ONS.Messages[11]"
+msgstr "Vehicles appear near friendly Nodes and your Core."
+
+msgid "ActionMessage_ONS.Messages[12]"
+msgstr "Until moved, vehicles are locked against the enemy team."
+
+msgid "ActionMessage_ONS.Messages[13]"
+msgstr "The Link Gun can heal vehicles and Nodes."
+
+msgid "ActionMessage_ONS.Messages[14]"
+msgstr "Damaged PowerCores can NOT be healed."
+
+msgid "ActionMessage_ONS.Messages[15]"
+msgstr "Build a network of Nodes to gain access to the enemy Core,"
+
+msgid "ActionMessage_ONS.Messages[16]"
+msgstr "then destroy it."
+
+msgid "ActionMessage_ONS.Messages[17]"
+msgstr "This concludes the Onslaught Tutorial. Good luck."
+
+msgid "DamTypeAttackCraftMissle.DeathString"
+msgstr "%o couldn't avoid %k's air-to-air missile."
+
+msgid "DamTypeAttackCraftMissle.FemaleSuicide"
+msgstr "%o blasted herself out of the sky."
+
+msgid "DamTypeAttackCraftMissle.MaleSuicide"
+msgstr "%o blasted himself out of the sky."
+
+msgid "DamTypeAttackCraftPlasma.DeathString"
+msgstr "%k's Raptor filled %o with plasma."
+
+msgid "DamTypeAttackCraftPlasma.FemaleSuicide"
+msgstr "%o fried herself with her own plasma blast."
+
+msgid "DamTypeAttackCraftPlasma.MaleSuicide"
+msgstr "%o fried himself with his own plasma blast."
+
+msgid "DamTypeChargingBeam.DeathString"
+msgstr "%o was incinerated by %k's twin beams."
+
+msgid "DamTypeChargingBeam.FemaleSuicide"
+msgstr "%o somehow managed to shoot herself with a turret."
+
+msgid "DamTypeChargingBeam.MaleSuicide"
+msgstr "%o somehow managed to shoot himself with a turret."
+
+msgid "DamTypeDestroyedVehicleRoadKill.DeathString"
+msgstr "A vehicle %k destroyed crushed %o"
+
+msgid "DamTypeDestroyedVehicleRoadKill.FemaleSuicide"
+msgstr "%o couldn't avoid the vehicle she destroyed."
+
+msgid "DamTypeDestroyedVehicleRoadKill.MaleSuicide"
+msgstr "%o couldn't avoid the vehicle he destroyed."
+
+msgid "DamTypeHoverBikeHeadshot.DeathString"
+msgstr "%k clipped off %o's head"
+
+msgid "DamTypeHoverBikePlasma.DeathString"
+msgstr "%k's Manta filled %o with plasma."
+
+msgid "DamTypeHoverBikePlasma.FemaleSuicide"
+msgstr "%o fried herself with her own plasma blast."
+
+msgid "DamTypeHoverBikePlasma.MaleSuicide"
+msgstr "%o fried himself with his own plasma blast."
+
+msgid "DamTypeONSAVRiLRocket.DeathString"
+msgstr "%k blew %o away with an AVRiL."
+
+msgid "DamTypeONSAVRiLRocket.FemaleSuicide"
+msgstr "%o pointed her gun the wrong way."
+
+msgid "DamTypeONSAVRiLRocket.MaleSuicide"
+msgstr "%o pointed his gun the wrong way."
+
+msgid "DamTypeONSChainGun.DeathString"
+msgstr "%o was punctured by %k's minigun."
+
+msgid "DamTypeONSChainGun.FemaleSuicide"
+msgstr "%o turned the minigun on herself."
+
+msgid "DamTypeONSChainGun.MaleSuicide"
+msgstr "%o turned the minigun on himself."
+
+msgid "DamTypeONSGrenade.DeathString"
+msgstr "%o played with %k's happy fun ball..."
+
+msgid "DamTypeONSGrenade.FemaleSuicide"
+msgstr "Silly %o, grenades are for enemies..."
+
+msgid "DamTypeONSGrenade.MaleSuicide"
+msgstr "Silly %o, grenades are for enemies..."
+
+msgid "DamTypeONSMine.DeathString"
+msgstr "%o trespassed on %k's property"
+
+msgid "DamTypeONSMine.FemaleSuicide"
+msgstr "%o tried out one of her own mines... it worked!"
+
+msgid "DamTypeONSMine.MaleSuicide"
+msgstr "%o tried out one of his own mines... it worked!"
+
+msgid "DamTypeONSRVBlade.DeathString"
+msgstr "%o was cut down."
+
+msgid "DamTypeONSRVBlade.FemaleSuicide"
+msgstr "%o was cut down."
+
+msgid "DamTypeONSRVBlade.MaleSuicide"
+msgstr "%o was cut down."
+
+msgid "DamTypeONSVehicle.DeathString"
+msgstr "%o had an accident."
+
+msgid "DamTypeONSVehicle.FemaleSuicide"
+msgstr "%o had an accident."
+
+msgid "DamTypeONSVehicle.MaleSuicide"
+msgstr "%o had an accident."
+
+msgid "DamTypeONSVehicleExplosion.DeathString"
+msgstr "%k took out %o with a vehicle explosion."
+
+msgid "DamTypeONSVehicleExplosion.FemaleSuicide"
+msgstr "%o was a little too close to the vehicle she blew up."
+
+msgid "DamTypeONSVehicleExplosion.MaleSuicide"
+msgstr "%o was a little too close to the vehicle he blew up."
+
+msgid "DamTypeONSWeb.DeathString"
+msgstr "%o was tied up by %k."
+
+msgid "DamTypeONSWeb.FemaleSuicide"
+msgstr "%o came to a sticky end."
+
+msgid "DamTypeONSWeb.MaleSuicide"
+msgstr "%o came to a sticky end."
+
+msgid "DamTypePRVCombo.DeathString"
+msgstr "%o couldn't escape the awesome power of %k's skymine combo."
+
+msgid "DamTypePRVCombo.FemaleSuicide"
+msgstr "%o was a little hasty detonation her skymines."
+
+msgid "DamTypePRVCombo.MaleSuicide"
+msgstr "%o was a little hasty detonating his skymines."
+
+msgid "DamTypePRVLaser.DeathString"
+msgstr "%k's laser shocked %o."
+
+msgid "DamTypePRVLaser.FemaleSuicide"
+msgstr "%o used her laser on herself."
+
+msgid "DamTypePRVLaser.MaleSuicide"
+msgstr "%o used his laser on himself."
+
+msgid "DamTypePancake.DeathString"
+msgstr "%o was crushed by %k"
+
+msgid "DamTypePancake.FemaleSuicide"
+msgstr "%o was crushed."
+
+msgid "DamTypePancake.MaleSuicide"
+msgstr "%o was crushed."
+
+msgid "DamTypeRoadkill.DeathString"
+msgstr "%k ran over %o"
+
+msgid "DamTypeRoadkill.FemaleSuicide"
+msgstr "%o ran over herself."
+
+msgid "DamTypeRoadkill.MaleSuicide"
+msgstr "%o ran over himself."
+
+msgid "DamTypeSkyMine.DeathString"
+msgstr "%o ran into %k's skymine."
+
+msgid "DamTypeSkyMine.FemaleSuicide"
+msgstr "%o ran into her own skymine."
+
+msgid "DamTypeSkyMine.MaleSuicide"
+msgstr "%o ran into his own skymine."
+
+msgid "DamTypeTankShell.DeathString"
+msgstr "%k's tank shell blew %o into flaming bits."
+
+msgid "DamTypeTankShell.FemaleSuicide"
+msgstr "%o fired her rocket prematurely."
+
+msgid "DamTypeTankShell.MaleSuicide"
+msgstr "%o fired his rocket prematurely."
+
+msgid "DamTypeTurretBeam.DeathString"
+msgstr "%k's turret electrified %o."
+
+msgid "DamTypeTurretBeam.FemaleSuicide"
+msgstr "%o somehow managed to shoot herself with a turret."
+
+msgid "DamTypeTurretBeam.MaleSuicide"
+msgstr "%o somehow managed to shoot himself with a turret."
+
+msgid "MutBigWheels.FriendlyName"
+msgstr "BigWheels"
+
+msgid "MutBigWheels.Description"
+msgstr "Vehicle wheel size depends on how well you are doing."
+
+msgid "MutLightweightVehicles.DisplayText"
+msgstr "Momentum Multiplier"
+
+msgid "MutLightweightVehicles.DescText"
+msgstr "Vehicles get this many times as much momentum from damage"
+
+msgid "MutLightweightVehicles.FriendlyName"
+msgstr "Lightweight Vehicles"
+
+msgid "MutLightweightVehicles.Description"
+msgstr "Vehicles fly farther when you hit them."
+
+msgid "MutOnslaughtWeapons.ONSWeaponDisplayText[0]"
+msgstr "Include AVRiL"
+
+msgid "MutOnslaughtWeapons.ONSWeaponDisplayText[1]"
+msgstr "Replace this with AVRiL"
+
+msgid "MutOnslaughtWeapons.ONSWeaponDisplayText[2]"
+msgstr "Include Mine Layer"
+
+msgid "MutOnslaughtWeapons.ONSWeaponDisplayText[3]"
+msgstr "Replace this with Mine Layer"
+
+msgid "MutOnslaughtWeapons.ONSWeaponDisplayText[4]"
+msgstr "Include Grenade Launcher"
+
+msgid "MutOnslaughtWeapons.ONSWeaponDisplayText[5]"
+msgstr "Replace this with Grenade Launcher"
+
+msgid "MutOnslaughtWeapons.ONSWeaponDescText[0]"
+msgstr "Choose if the AVRiL will be added to the game"
+
+msgid "MutOnslaughtWeapons.ONSWeaponDescText[1]"
+msgstr "Replace this weapon with the AVRiL"
+
+msgid "MutOnslaughtWeapons.ONSWeaponDescText[2]"
+msgstr "Choose if the Mine Layer will be added to the game"
+
+msgid "MutOnslaughtWeapons.ONSWeaponDescText[3]"
+msgstr "Replace this weapon with the Mine Layer"
+
+msgid "MutOnslaughtWeapons.ONSWeaponDescText[4]"
+msgstr "Choose if the Grenade Launcher will be added to the game"
+
+msgid "MutOnslaughtWeapons.ONSWeaponDescText[5]"
+msgstr "Replace this weapon with the Grenade Launcher"
+
+msgid "MutOnslaughtWeapons.FriendlyName"
+msgstr "Onslaught Weapons"
+
+msgid "MutOnslaughtWeapons.Description"
+msgstr "Add the Onslaught weapons to other gametypes."
+
+msgid "MutWheeledVehicleStunts.FriendlyName"
+msgstr "Stunt Vehicles"
+
+msgid "MutWheeledVehicleStunts.Description"
+msgstr "Players can make the wheeled vehicles jump. Hold down the crouch key to charge up and then release to jump. They can also control wheeled vehicles in mid-air."
+
+msgid "ONSAVRiL.Description"
+msgstr "The AVRiL, or Anti-Vehicle Rocket Launcher, shoots homing missiles that pack quite a punch."
+
+msgid "ONSAVRiL.ItemName"
+msgstr "AVRiL"
+
+msgid "ONSAVRiLAmmo.ItemName"
+msgstr "Anti-vehicle Rockets"
+
+msgid "ONSAVRiLAmmoPickup.PickupMessage"
+msgstr "You picked up some anti-vehicle rockets"
+
+msgid "ONSAVRiLPickup.PickupMessage"
+msgstr "You got the AVRiL."
+
+msgid "ONSAttackCraft.VehiclePositionString"
+msgstr "in a Raptor"
+
+msgid "ONSAttackCraft.VehicleNameString"
+msgstr "Raptor"
+
+msgid "ONSCrosshairs.Crosshair<0>.FriendlyName"
+msgstr "Circle (3)"
+
+msgid "ONSCrosshairs.Crosshair<1>.FriendlyName"
+msgstr "Circle (4)"
+
+msgid "ONSCrosshairs.Crosshair<2>.FriendlyName"
+msgstr "Circle (5)"
+
+msgid "ONSDaredevilMessage.StuntInfoString1"
+msgstr "Daredevil!  Level "
+
+msgid "ONSDaredevilMessage.StuntInfoString2"
+msgstr ", "
+
+msgid "ONSDaredevilMessage.StuntInfoString3"
+msgstr "m"
+
+msgid "ONSDaredevilMessage.StuntInfoString4"
+msgstr "Spin: "
+
+msgid "ONSDaredevilMessage.StuntInfoString5"
+msgstr "Flip: "
+
+msgid "ONSDaredevilMessage.StuntInfoString6"
+msgstr "Roll: "
+
+msgid "ONSDaredevilMessage.StuntInfoString7"
+msgstr ", "
+
+msgid "ONSDaredevilMessage.StuntInfoString8"
+msgstr " secs"
+
+msgid "ONSDaredevilMessage.StuntDegrees"
+msgstr "°"
+
+msgid "ONSGrenadeAmmo.ItemName"
+msgstr "Grenades"
+
+msgid "ONSGrenadeAmmoPickup.PickupMessage"
+msgstr "You picked up some grenades"
+
+msgid "ONSGrenadeLauncher.Description"
+msgstr "The MGG Grenade Launcher fires magnetic sticky grenades, which will attach to enemy players and vehicles."
+
+msgid "ONSGrenadeLauncher.ItemName"
+msgstr "Grenade Launcher"
+
+msgid "ONSGrenadePickup.PickupMessage"
+msgstr "You got the Grenade Launcher."
+
+msgid "ONSHoverBike.VehiclePositionString"
+msgstr "in a Manta"
+
+msgid "ONSHoverBike.VehicleNameString"
+msgstr "Manta"
+
+msgid "ONSHoverTank.VehiclePositionString"
+msgstr "in a Goliath"
+
+msgid "ONSHoverTank.VehicleNameString"
+msgstr "Goliath"
+
+msgid "ONSLinkDesignMessage.SaveSetupString"
+msgstr "Successfully saved Link Setup."
+
+msgid "ONSLinkDesignMessage.LoadSetupString"
+msgstr "Successfully loaded Link Setup."
+
+msgid "ONSLinkDesignMessage.SaveFailedString"
+msgstr "You can't overwrite official Link Setups!"
+
+msgid "ONSLinkDesignMessage.LoadFailedString"
+msgstr "Failed to load Link Setup because no setup of that name exists."
+
+msgid "ONSLinkDesignMessage.DeleteSetupString"
+msgstr "Successfully deleted Link Setup."
+
+msgid "ONSLinkDesignMessage.DeleteOfficialFailedString"
+msgstr "You can't delete official Link Setups!"
+
+msgid "ONSLinkDesignMessage.DeleteNothingString"
+msgstr "Failed to delete Link Setup because no setup of that name exists."
+
+msgid "ONSLinkDesignMessage.NoPathToPowerCoreString"
+msgstr "Cannot save Link Setup: There must be a complete path between the PowerCores."
+
+msgid "ONSLinkDesignMessage.LoadFailedNoPathToCoreString"
+msgstr "Failed to load Link Setup because it does not have a complete path between the PowerCores."
+
+msgid "ONSMineAmmo.ItemName"
+msgstr "Parasite Mines"
+
+msgid "ONSMineAmmoPickup.PickupMessage"
+msgstr "You picked up some parasite mines"
+
+msgid "ONSMineLayer.Description"
+msgstr "The Spider Mine Layer is used for deploying spider mines, autonomous mobile mines that are highly effective against both foot soldiers and vehicles."
+
+msgid "ONSMineLayer.ItemName"
+msgstr "Mine Layer"
+
+msgid "ONSMineLayerPickup.PickupMessage"
+msgstr "You got the Mine Layer."
+
+msgid "ONSOnslaughtGame.ONSPropsDisplayText[0]"
+msgstr "Core Drain in Overtime"
+
+msgid "ONSOnslaughtGame.ONSPropsDisplayText[1]"
+msgstr "Random Link Setup After Reset"
+
+msgid "ONSOnslaughtGame.ONSPropsDisplayText[2]"
+msgstr "Teams Swap Sides After Reset"
+
+msgid "ONSOnslaughtGame.ONSPropDescText[0]"
+msgstr "In overtime, PowerCores lose a maximum of this much health every second."
+
+msgid "ONSOnslaughtGame.ONSPropDescText[1]"
+msgstr "After a reset, a new link setup will be chosen at random."
+
+msgid "ONSOnslaughtGame.ONSPropDescText[2]"
+msgstr "After a reset, teams will switch sides so they are defending the PowerCore they were previously attacking."
+
+msgid "ONSOnslaughtGame.ONSHints<0>"
+msgstr "If you receive a missile lock warning, try to get out of sight quickly!"
+
+msgid "ONSOnslaughtGame.ONSHints<1>"
+msgstr "The Raptor's missiles will automatically lock onto Mantas and other Raptors."
+
+msgid "ONSOnslaughtGame.ONSHints<2>"
+msgstr "In the Raptor press %JUMP% to fly higher and %DUCK% to fly lower."
+
+msgid "ONSOnslaughtGame.ONSHints<3>"
+msgstr "The Manta can rapidly descend to smash your enemies by pressing %DUCK% or %ALTFIRE%."
+
+msgid "ONSOnslaughtGame.ONSHints<4>"
+msgstr "Press %JUMP% to perform a 180 spin out in the Hellbender or Scorpion."
+
+msgid "ONSOnslaughtGame.ONSHints<5>"
+msgstr "The Manta is the only vehicle that has the ability to jump."
+
+msgid "ONSOnslaughtGame.ONSHints<6>"
+msgstr "When deployed, the Leviathan is highly vulnerable to air attacks."
+
+msgid "ONSOnslaughtGame.ONSHints<7>"
+msgstr "You can heal a friendly vehicle with the link gun alt-fire."
+
+msgid "ONSOnslaughtGame.ONSHints<8>"
+msgstr "You can heal a friendly PowerNode with the link gun alt-fire."
+
+msgid "ONSOnslaughtGame.ONSHints<9>"
+msgstr "It is impossible to heal the final PowerCore, so defend it at all costs!"
+
+msgid "ONSOnslaughtGame.ONSHints<10>"
+msgstr "Press %TOGGLERADARMAP% to toggle the radar map on and off."
+
+msgid "ONSOnslaughtGame.ONSHints<11>"
+msgstr "You can be hurt or killed by vehicles exploding near you."
+
+msgid "ONSOnslaughtGame.ONSHints<12>"
+msgstr "Enemy Spider Mines can be destroyed, but some weapons are better against them than others."
+
+msgid "ONSOnslaughtGame.ONSHints<13>"
+msgstr "Pressing %USE% on a PowerNode allows you to teleport to any PowerNode your team controls."
+
+msgid "ONSOnslaughtGame.ONSHints<14>"
+msgstr "You won't be able to spawn at a PowerNode that is under attack, even if your team controls it."
+
+msgid "ONSOnslaughtGame.ONSHints<15>"
+msgstr "If you die, any Spider Mines or Grenades you fired will explode."
+
+msgid "ONSOnslaughtGame.ONSHints<16>"
+msgstr "Press %VOICETALK% to voice chat with your team."
+
+msgid "ONSOnslaughtGame.ONSHints<17>"
+msgstr "%BASEPATH 0% will show the way to the nearest PowerNode or PowerCore the Red Team can attack, while %BASEPATH 1% will do the same for the Blue Team."
+
+msgid "ONSOnslaughtGame.ONSHints<18>"
+msgstr "Press %TOGGLEBEHINDVIEW% to switch between 1st and 3rd person mode in vehicles."
+
+msgid "ONSOnslaughtGame.ONSHints<19>"
+msgstr "AVRiL rockets will home into an occupied enemy vehicle as long as you keep your crosshair on it."
+
+msgid "ONSOnslaughtGame.ONSHints<20>"
+msgstr "When you find a target with the AVRiL, press alt-fire to zoom and lock your view to that target."
+
+msgid "ONSOnslaughtGame.ONSHints<21>"
+msgstr "The green light on top of the weaponlockers indicates that additional ammo is available at that locker."
+
+msgid "ONSOnslaughtGame.ONSHints<22>"
+msgstr "Attack PowerNodes that have the enemy team color sky beams above them."
+
+msgid "ONSOnslaughtGame.ONSHints<23>"
+msgstr "You cannot attack the PowerCore or PowerNodes if there is an energy shield present. Remove the shield by controlling a node that is linked to it."
+
+msgid "ONSOnslaughtGame.ONSHints<24>"
+msgstr "The Grenade Launcher shoots sticky grenades that attach themselves to vehicles and players. You must detonate them yourself with the alternate fire (press %ALTFIRE%)"
+
+msgid "ONSOnslaughtGame.ONSHints<25>"
+msgstr "The bomber that the Target Painter calls in can be shot down by enemy fire."
+
+msgid "ONSOnslaughtGame.ONSHints<26>"
+msgstr "In Onslaught, your team earns 2 points for winning before overtime and 1 point for a win during overtime."
+
+msgid "ONSOnslaughtGame.GameName"
+msgstr "Onslaught"
+
+msgid "ONSOnslaughtGame.Description"
+msgstr "Your team must take control over PowerNodes in a 'connect the dots' fashion to establish a direct line to the enemy PowerCore. Once you establish a link to the next PowerNode, you can destroy it if controlled by the enemy. Control the PowerNode for your team by touching it to start the build process (Use the linkgun alt-fire to speed things up). Once your team has a link to the enemy PowerCore, attack and destroy it."
+
+msgid "ONSOnslaughtMessage.RedTeamDominatesString"
+msgstr "Red Team Achieves Victory!"
+
+msgid "ONSOnslaughtMessage.BlueTeamDominatesString"
+msgstr "Blue Team Achieves Victory!"
+
+msgid "ONSOnslaughtMessage.RedTeamPowerCoreString"
+msgstr "Red Team PowerNode Constructed!"
+
+msgid "ONSOnslaughtMessage.BlueTeamPowerCoreString"
+msgstr "Blue Team PowerNode Constructed!"
+
+msgid "ONSOnslaughtMessage.VehicleLockedString"
+msgstr "Vehicle is Locked!"
+
+msgid "ONSOnslaughtMessage.InvincibleCoreString"
+msgstr "You Are Unable To Damage Unlinked PowerNodes!"
+
+msgid "ONSOnslaughtMessage.UnattainableNodeString"
+msgstr "You Are Unable To Obtain Unlinked PowerNodes!"
+
+msgid "ONSOnslaughtMessage.RedPowerCoreAttackedString"
+msgstr "Red Team PowerCore is under Attack!"
+
+msgid "ONSOnslaughtMessage.BluePowerCoreAttackedString"
+msgstr "Blue Team PowerCore is under Attack!"
+
+msgid "ONSOnslaughtMessage.RedPowerNodeAttackedString"
+msgstr "Red Team PowerNode is under Attack!"
+
+msgid "ONSOnslaughtMessage.BluePowerNodeAttackedString"
+msgstr "Blue Team PowerNode is under Attack!"
+
+msgid "ONSOnslaughtMessage.InWayOfVehicleSpawnString"
+msgstr "You are in the way of a vehicle spawning!"
+
+msgid "ONSOnslaughtMessage.MissileLockOnString"
+msgstr "Missile Lock-On!"
+
+msgid "ONSOnslaughtMessage.UnpoweredString"
+msgstr "Turret is Unpowered!"
+
+msgid "ONSOnslaughtMessage.RedPowerCoreDestroyedString"
+msgstr "Red PowerCore Destroyed"
+
+msgid "ONSOnslaughtMessage.BluePowerCoreDestroyedString"
+msgstr "Blue PowerCore Destroyed"
+
+msgid "ONSOnslaughtMessage.RedPowerNodeDestroyedString"
+msgstr "Red PowerNode Destroyed"
+
+msgid "ONSOnslaughtMessage.BluePowerNodeDestroyedString"
+msgstr "Blue PowerNode Destroyed"
+
+msgid "ONSOnslaughtMessage.RedPowerCoreCriticalString"
+msgstr "Red PowerCore is Critical!"
+
+msgid "ONSOnslaughtMessage.BluePowerCoreCriticalString"
+msgstr "Blue PowerCore is Critical!"
+
+msgid "ONSOnslaughtMessage.PressUseToTeleportString"
+msgstr "Press Use to teleport to another node"
+
+msgid "ONSOnslaughtMessage.RedPowerCoreVulnerableString"
+msgstr "Red PowerCore is Vulnerable!"
+
+msgid "ONSOnslaughtMessage.BluePowerCoreVulnerableString"
+msgstr "Blue PowerCore is Vulnerable!"
+
+msgid "ONSOnslaughtMessage.RedPowerNodeUnderConstructionString"
+msgstr "Red PowerNode under Construction!"
+
+msgid "ONSOnslaughtMessage.BluePowerNodeUnderConstructionString"
+msgstr "Blue PowerNode under Construction!"
+
+msgid "ONSOnslaughtMessage.RedPowerCoreDamagedString"
+msgstr "Red PowerCore is at 50%!"
+
+msgid "ONSOnslaughtMessage.BluePowerCoreDamagedString"
+msgstr "Blue PowerCore is at 50%!"
+
+msgid "ONSOnslaughtMessage.RedPowerNodeSeveredString"
+msgstr "Red PowerNode Isolated!"
+
+msgid "ONSOnslaughtMessage.BluePowerNodeSeveredString"
+msgstr "Blue PowerNode Isolated!"
+
+msgid "ONSOnslaughtMessage.PowerCoresAreDrainingString"
+msgstr "PowerCores are draining!"
+
+msgid "ONSOnslaughtMessage.UnhealablePowerCoreString"
+msgstr "You can't heal your PowerCore!"
+
+msgid "ONSOnslaughtMessage.AvrilLockOnString"
+msgstr "Incoming Heat-Seeking Missile!"
+
+msgid "ONSOnslaughtMessage.CameraDeploy"
+msgstr "Press Alt-Fire to deploy camera!"
+
+msgid "ONSOnslaughtMessage.MoveReticle"
+msgstr "Use Forward and Strafe to Aim Reticle"
+
+msgid "ONSOnslaughtMessage.SPMAAcquiredString"
+msgstr "SPMA Acquired"
+
+msgid "ONSPRV.VehiclePositionString"
+msgstr "in a HellBender"
+
+msgid "ONSPRV.VehicleNameString"
+msgstr "HellBender"
+
+msgid "ONSPRVRearGunPawn.VehiclePositionString"
+msgstr "in a HellBender's rear turret"
+
+msgid "ONSPRVRearGunPawn.VehicleNameString"
+msgstr "HellBender Rear Turret"
+
+msgid "ONSPRVSideGunPawn.VehiclePositionString"
+msgstr "in a HellBender's side turret"
+
+msgid "ONSPRVSideGunPawn.VehicleNameString"
+msgstr "HellBender Side Turret"
+
+msgid "ONSPowerCore.ObjectiveStringSuffix"
+msgstr " PowerCore"
+
+msgid "ONSPowerNode.NeutralString"
+msgstr "Neutral PowerNode"
+
+msgid "ONSPowerNode.ConstructingString"
+msgstr " Constructing PowerNode"
+
+msgid "ONSPowerNode.ObjectiveStringSuffix"
+msgstr " PowerNode"
+
+msgid "ONSRV.VehiclePositionString"
+msgstr "in a Scorpion"
+
+msgid "ONSRV.VehicleNameString"
+msgstr "Scorpion"
+
+msgid "ONSStationaryWeaponPawn.VehiclePositionString"
+msgstr "manning a turret"
+
+msgid "ONSStationaryWeaponPawn.VehicleNameString"
+msgstr "Energy Turret"
+
+msgid "ONSTankSecondaryTurretPawn.VehiclePositionString"
+msgstr "in a Goliath turret"
+
+msgid "ONSTankSecondaryTurretPawn.VehicleNameString"
+msgstr "Goliath Minigun Turret"
+
+msgid "ONSVehicleKillMessage.KillString[0]"
+msgstr "Road Kill!"
+
+msgid "ONSVehicleKillMessage.KillString[1]"
+msgstr "Hit and Run!"
+
+msgid "ONSVehicleKillMessage.KillString[2]"
+msgstr "Road Rage!"
+
+msgid "ONSVehicleKillMessage.KillString[3]"
+msgstr "Vehicular Manslaughter!"
+
+msgid "ONSVehicleKillMessage.KillString[4]"
+msgstr "Pancake!"
+
+msgid "ONSVehicleKillMessage.KillString[5]"
+msgstr "Eagle Eye!"
+
+msgid "ONSVehicleKillMessage.KillString[6]"
+msgstr "Top Gun!"
+
+msgid "ONSVehicleKillMessage.KillString[7]"
+msgstr "Fender Bender!"

@@ -1,0 +1,27 @@
+msgid ""
+msgstr ""
+"Language: it\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain\n"
+"Content-Transfer-Encoding: 8bit; charset=UTF-8\n"
+
+msgid "AdrenalinePickup.PickupMessage"
+msgstr "Adrenalina"
+
+msgid "MiniHealthPack.PickupMessage"
+msgstr "Hai raccolto una fiala curativa +"
+
+msgid "ShieldPickup.PickupMessage"
+msgstr "Hai raccolto una ricarica per lo schermo +"
+
+msgid "SuperHealthPack.PickupMessage"
+msgstr "Hai raccolto un kit medico grande +"
+
+msgid "SuperShieldPack.PickupMessage"
+msgstr "Hai raccolto una super ricarica per lo schermo +"
+
+msgid "TournamentHealth.PickupMessage"
+msgstr "Hai raccolto un kit medico +"
+
+msgid "UDamagePack.PickupMessage"
+msgstr "BONUS DANNI DOPPI!"

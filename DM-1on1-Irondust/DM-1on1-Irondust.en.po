@@ -1,0 +1,42 @@
+msgid ""
+msgstr ""
+"Language: en\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain\n"
+"Content-Transfer-Encoding: 8bit; charset=UTF-8\n"
+
+msgid "LevelInfo0.Title"
+msgstr "Irondust"
+
+msgid "LevelSummary.Title"
+msgstr "Irondust"
+
+msgid "LevelSummary.Description"
+msgstr "Piece of cake? Yeah you bet... Prepare to get dusted Ironman!"
+
+msgid "ZoneInfo1.LocationName"
+msgstr "Super Shield Lift"
+
+msgid "ZoneInfo10.LocationName"
+msgstr "Left Lift"
+
+msgid "ZoneInfo2.LocationName"
+msgstr "Right Lift"
+
+msgid "ZoneInfo4.LocationName"
+msgstr "Minigun Arches"
+
+msgid "ZoneInfo5.LocationName"
+msgstr "Link Gun Area"
+
+msgid "ZoneInfo6.LocationName"
+msgstr "Double Health"
+
+msgid "ZoneInfo7.LocationName"
+msgstr "Shield Area"
+
+msgid "ZoneInfo8.LocationName"
+msgstr "Circular Hall"
+
+msgid "ZoneInfo9.LocationName"
+msgstr "Catwalks"

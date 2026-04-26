@@ -1,0 +1,24 @@
+msgid ""
+msgstr ""
+"Language: en\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain\n"
+"Content-Transfer-Encoding: 8bit; charset=UTF-8\n"
+
+msgid "LevelInfo0.Title"
+msgstr "Roughinery"
+
+msgid "LevelSummary.Title"
+msgstr "Roughinery"
+
+msgid "LevelSummary.Description"
+msgstr "The remnant of an old refinery now serves as a location for your duels. Use its intricate layout to your advantage and don't lose track of your enemy."
+
+msgid "ZoneInfo1.LocationName"
+msgstr "Rocket Launcher Area"
+
+msgid "ZoneInfo2.LocationName"
+msgstr "Double Health Area"
+
+msgid "ZoneInfo3.LocationName"
+msgstr "Link Gun Area"

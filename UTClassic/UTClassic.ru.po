@@ -1,0 +1,87 @@
+msgid ""
+msgstr ""
+"Language: ru\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain\n"
+"Content-Transfer-Encoding: 8bit; charset=UTF-8\n"
+
+msgid "ClassicSniperAmmo.ItemName"
+msgstr "Снайперские пули"
+
+msgid "ClassicSniperAmmoPickup.PickupMessage"
+msgstr "Вы подобрали боеприпасы для Снайперской винтовки"
+
+msgid "ClassicSniperRifle.Description"
+msgstr "Эта снайперская винтовка с высокой начальной скоростью пули и 10-кратным оптическим прицелом смертоносна на любой дистанции, особенно при точном попадании в голову"
+
+msgid "ClassicSniperRifle.ItemName"
+msgstr "Снайперская винтовка (Sniper Rifle)"
+
+msgid "ClassicSniperRiflePickup.PickupMessage"
+msgstr "Вы подобрали Снайперскую винтовку"
+
+msgid "DamTypeClassicHeadshot.DeathString"
+msgstr "%k всадил пулю в голову %o."
+
+msgid "DamTypeClassicHeadshot.FemaleSuicide"
+msgstr "%o пустила себе пулю в лоб."
+
+msgid "DamTypeClassicHeadshot.MaleSuicide"
+msgstr "%o пустил себе пулю в лоб."
+
+msgid "DamTypeClassicSniper.DeathString"
+msgstr "%k проделал дыру в %o."
+
+msgid "DamTypeClassicSniper.FemaleSuicide"
+msgstr "%o выстрелила себе в ногу."
+
+msgid "DamTypeClassicSniper.MaleSuicide"
+msgstr "%o выстрелил себе в ногу."
+
+msgid "MutUTClassic.DJString"
+msgstr "Разрешить двойной прыжок"
+
+msgid "MutUTClassic.WDString"
+msgstr "Разрешить прыжки от стен"
+
+msgid "MutUTClassic.DDJString"
+msgstr "Разрешить прыжки от стен с двойным прыжком"
+
+msgid "MutUTClassic.DJHelp"
+msgstr "Если включено, игроки могут совершать двойной прыжок в высшей точке прыжка."
+
+msgid "MutUTClassic.WDHelp"
+msgstr "Если включено, игроки могут отскакивать от стен."
+
+msgid "MutUTClassic.DDJHelp"
+msgstr "Если включено, игроки могут совершать двойной прыжок в высшей точке отскока от стен."
+
+msgid "MutUTClassic.WeapString"
+msgstr "Модификатор оружейного урона"
+
+msgid "MutUTClassic.WeapHelp"
+msgstr "Если включено, всё оружие наносит больше урона."
+
+msgid "MutUTClassic.TranslocString"
+msgstr "Модификатор Транслокатора"
+
+msgid "MutUTClassic.TranslocHelp"
+msgstr "Если активно, Транслокатор перезаряжается быстрее."
+
+msgid "MutUTClassic.FriendlyName"
+msgstr "Классический UT"
+
+msgid "MutUTClassic.Description"
+msgstr "Классическое оружие и механика передвижения UT."
+
+msgid "MutUseLightning.FriendlyName"
+msgstr "Электрическое оружие"
+
+msgid "MutUseLightning.Description"
+msgstr "Заменяет все снайперские винтовки электрическим оружием."
+
+msgid "MutUseSniper.FriendlyName"
+msgstr "Снайперские винтовки"
+
+msgid "MutUseSniper.Description"
+msgstr "Заменяет всё электрическое оружие снайперскими винтовками."

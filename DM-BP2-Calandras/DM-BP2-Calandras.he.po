@@ -1,0 +1,15 @@
+msgid ""
+msgstr ""
+"Language: he\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain\n"
+"Content-Transfer-Encoding: 8bit; charset=UTF-8\n"
+
+msgid "LevelInfo0.Title"
+msgstr "DM-Calandras"
+
+msgid "LevelSummary.Title"
+msgstr "DM-Calandras"
+
+msgid "LevelSummary.Description"
+msgstr ".תוחפ הברה ןימזמו — שדח שומיש ןהלש םיינוציחה םיקלחל אצמנ ,רמשנ שדקמהש דועב .תונימזמו תופי םעפ ויה Calandras לש תורצחה"

@@ -1,0 +1,201 @@
+msgid ""
+msgstr ""
+"Language: en\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain\n"
+"Content-Transfer-Encoding: 8bit; charset=UTF-8\n"
+
+msgid "LevelInfo0.Title"
+msgstr "Grendelkeep"
+
+msgid "LevelInfo12.Title"
+msgstr "Grendelkeep"
+
+msgid "LevelInfo6.Title"
+msgstr "Grendelkeep"
+
+msgid "LevelSummary.Title"
+msgstr "Grendelkeep"
+
+msgid "LevelSummary.Description"
+msgstr "Prieth Callas was a hard, cruel man, fond of torturing his enemies before sending them to their deaths. He raised creatures of great size and ferocity, setting them against his prisoners in arenas of his own creation. Grendelkeep is the last of his diabolical constructions, left to fall into ruin after Callas was dragged from the battlements by his own men and fed to the creatures he bred in the dark kennels below. The rain has washed away the blood, but the evil that bred here has left a much deeper stain."
+
+msgid "ZoneInfo0.LocationName"
+msgstr "BLUE Main Room"
+
+msgid "ZoneInfo1.LocationName"
+msgstr "Great Room"
+
+msgid "ZoneInfo10.LocationName"
+msgstr "Center"
+
+msgid "ZoneInfo11.LocationName"
+msgstr "BLUE Main Hall"
+
+msgid "ZoneInfo12.LocationName"
+msgstr "Great Room"
+
+msgid "ZoneInfo13.LocationName"
+msgstr "BLUE Lower Flak Hall"
+
+msgid "ZoneInfo14.LocationName"
+msgstr "BLUE Lower Hall"
+
+msgid "ZoneInfo2.LocationName"
+msgstr "BLUE Base"
+
+msgid "ZoneInfo28.LocationName"
+msgstr "BLUE Spawn"
+
+msgid "ZoneInfo3.LocationName"
+msgstr "BLUE Spawn"
+
+msgid "ZoneInfo30.LocationName"
+msgstr "BLUE Main Room"
+
+msgid "ZoneInfo31.LocationName"
+msgstr "Great Room"
+
+msgid "ZoneInfo32.LocationName"
+msgstr "Great Room Hall"
+
+msgid "ZoneInfo33.LocationName"
+msgstr "Great Amp Hall"
+
+msgid "ZoneInfo34.LocationName"
+msgstr "Upper Rocket Hall"
+
+msgid "ZoneInfo35.LocationName"
+msgstr "Upper Rocket Hall"
+
+msgid "ZoneInfo36.LocationName"
+msgstr "Upper Rocket Hall"
+
+msgid "ZoneInfo37.LocationName"
+msgstr "Mini Hall"
+
+msgid "ZoneInfo38.LocationName"
+msgstr "Mini Hall"
+
+msgid "ZoneInfo39.LocationName"
+msgstr "Great Tower"
+
+msgid "ZoneInfo4.LocationName"
+msgstr "BLUE Main Room"
+
+msgid "ZoneInfo40.LocationName"
+msgstr "Sniper Nest"
+
+msgid "ZoneInfo41.LocationName"
+msgstr "Great Room Hall"
+
+msgid "ZoneInfo42.LocationName"
+msgstr "Lower Flak Hall"
+
+msgid "ZoneInfo43.LocationName"
+msgstr "Great Room Hall"
+
+msgid "ZoneInfo44.LocationName"
+msgstr "Great Room"
+
+msgid "ZoneInfo45.LocationName"
+msgstr "RED Lower Flak Hall"
+
+msgid "ZoneInfo47.LocationName"
+msgstr "Great Room"
+
+msgid "ZoneInfo48.LocationName"
+msgstr "Great Room Hall"
+
+msgid "ZoneInfo49.LocationName"
+msgstr "Great Amp Hall"
+
+msgid "ZoneInfo5.LocationName"
+msgstr "BLUE Spawn"
+
+msgid "ZoneInfo50.LocationName"
+msgstr "RED Main Room"
+
+msgid "ZoneInfo51.LocationName"
+msgstr "RED Main Room"
+
+msgid "ZoneInfo52.LocationName"
+msgstr "RED BASE"
+
+msgid "ZoneInfo53.LocationName"
+msgstr "RED Spawn"
+
+msgid "ZoneInfo54.LocationName"
+msgstr "RED Spawn"
+
+msgid "ZoneInfo55.LocationName"
+msgstr "RED Spawn"
+
+msgid "ZoneInfo56.LocationName"
+msgstr "RED Sniper Hall"
+
+msgid "ZoneInfo57.LocationName"
+msgstr "RED Sniper Hall"
+
+msgid "ZoneInfo58.LocationName"
+msgstr "RED round stairs"
+
+msgid "ZoneInfo59.LocationName"
+msgstr "Center"
+
+msgid "ZoneInfo6.LocationName"
+msgstr "BLUE Sniper Hall"
+
+msgid "ZoneInfo60.LocationName"
+msgstr "Upper Rocket Hall"
+
+msgid "ZoneInfo61.LocationName"
+msgstr "RED Main Hall"
+
+msgid "ZoneInfo62.LocationName"
+msgstr "Upper Rocket Hall"
+
+msgid "ZoneInfo64.LocationName"
+msgstr "RED Lower Hall"
+
+msgid "ZoneInfo65.LocationName"
+msgstr "RED Main Room"
+
+msgid "ZoneInfo66.LocationName"
+msgstr "Great Room"
+
+msgid "ZoneInfo67.LocationName"
+msgstr "Great Room"
+
+msgid "ZoneInfo68.LocationName"
+msgstr "Upper Rocket Hall"
+
+msgid "ZoneInfo69.LocationName"
+msgstr "Mini Hall"
+
+msgid "ZoneInfo7.LocationName"
+msgstr "BLUE Sniper Hall"
+
+msgid "ZoneInfo70.LocationName"
+msgstr "Mini Hall"
+
+msgid "ZoneInfo72.LocationName"
+msgstr "Sniper Nest"
+
+msgid "ZoneInfo73.LocationName"
+msgstr "Sniper Nest"
+
+msgid "ZoneInfo74.LocationName"
+msgstr "Great Room Hall"
+
+msgid "ZoneInfo76.LocationName"
+msgstr "Great Room Hall"
+
+msgid "ZoneInfo77.LocationName"
+msgstr "Great Room"
+
+msgid "ZoneInfo8.LocationName"
+msgstr "BLUE Round Stairs"
+
+msgid "ZoneInfo9.LocationName"
+msgstr "Center"

@@ -1,0 +1,48 @@
+msgid ""
+msgstr ""
+"Language: he\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain\n"
+"Content-Transfer-Encoding: 8bit; charset=UTF-8\n"
+
+msgid "LevelInfo0.Title"
+msgstr "Goliath"
+
+msgid "LevelSummary.Title"
+msgstr "Goliath"
+
+msgid "LevelSummary.Description"
+msgstr ".ןמצע תא תוקנמ םג אלא ,תורדבמ קר אל ןהש תוריז ורצי תונמדזמ הנירק תופילד .םירינרוטל תוירלופופ הנכה תוריזל וכפה ,לק קשנמ שאל תוניסח טעמכש ,תומרופטלפה .הנגה םגו היגרנא םג ןהיתחתמש תוגשגשמה תובשומל תוקפסמ Goliath תרדסמ תוילולסמ חוכ תונחת ,Calaban VII לעמ קחרה"
+
+msgid "Volume0.LocationName"
+msgstr "גגה לעש ידוסה חטשמה"
+
+msgid "Volume1.LocationName"
+msgstr "םימכחתמל תעבורמ Lowgrav תציפק תדוקנ"
+
+msgid "ZoneInfo0.LocationName"
+msgstr "Shock Rifle-ה רדח"
+
+msgid "ZoneInfo1.LocationName"
+msgstr "UDamage-ה לש העפוהה םלוא"
+
+msgid "ZoneInfo2.LocationName"
+msgstr "Minigun-ה רדח"
+
+msgid "ZoneInfo3.LocationName"
+msgstr "Health Vial לש העפוהה םלוא"
+
+msgid "ZoneInfo4.LocationName"
+msgstr "Lightning Gun-ה לש לודגה רדחה"
+
+msgid "ZoneInfo5.LocationName"
+msgstr "Super Shield-ה לש העפוהה םלוא"
+
+msgid "ZoneInfo6.LocationName"
+msgstr "Lightning Gun-ה לש לודגה רדחה"
+
+msgid "ZoneInfo7.LocationName"
+msgstr "םינותחתה םייעצמאה תומלואה"
+
+msgid "ZoneInfo8.LocationName"
+msgstr "םינוילעה םייעצמאה תומלואה"

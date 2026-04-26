@@ -1,0 +1,654 @@
+msgid ""
+msgstr ""
+"Language: ru\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain\n"
+"Content-Transfer-Encoding: 8bit; charset=UTF-8\n"
+
+msgid "DefaultMapListLoader.UseMapListPropsDisplayText"
+msgstr "Использовать списки карт"
+
+msgid "DefaultMapListLoader.UserMapListPropDescription"
+msgstr "Если опция активна, будут отображаться только карты из выбранных списков."
+
+msgid "KickInfoPage.PingText"
+msgstr "Пинг"
+
+msgid "KickInfoPage.ScoreText"
+msgstr "Счёт"
+
+msgid "KickInfoPage.IDText"
+msgstr "ID Игрока"
+
+msgid "KickInfoPage.IPText"
+msgstr "IP-адрес"
+
+msgid "KickInfoPage.KillsText"
+msgstr "Убийств"
+
+msgid "KickInfoPage.DeathsText"
+msgstr "Смертей"
+
+msgid "KickInfoPage.SuicidesText"
+msgstr "Самоубийств"
+
+msgid "KickInfoPage.MultiKillsText"
+msgstr "Мульти-убийств"
+
+msgid "KickInfoPage.SpreesText"
+msgstr "Серии убийств"
+
+msgid "KickInfoPage.ExitButton.Caption"
+msgstr "Закрыть"
+
+msgid "KickInfoPage.PlayerNameLabel.Caption"
+msgstr "Имя игрока"
+
+msgid "KickVoteMultiColumnList.ColumnHeadings<0>"
+msgstr "Имя игрока"
+
+msgid "KickVoteMultiColumnList.ColumnHeadings<1>"
+msgstr "Команда"
+
+msgid "KickVoteMultiColumnList.ColumnHeadings<2>"
+msgstr "ID"
+
+msgid "KickVoteMultiColumnList.ColumnHeadings<3>"
+msgstr "Голосов против"
+
+msgid "KickVoteMultiColumnList.ColumnHeadingHints<0>"
+msgstr "Имя игрока"
+
+msgid "KickVoteMultiColumnList.ColumnHeadingHints<1>"
+msgstr "Команда игрока"
+
+msgid "KickVoteMultiColumnList.ColumnHeadingHints<2>"
+msgstr "ID игрока"
+
+msgid "KickVoteMultiColumnList.ColumnHeadingHints<3>"
+msgstr "Количество голосов за исключение игрока из матча."
+
+msgid "KickVoteMultiColumnListBox.RCMenu.ContextItems<0>"
+msgstr "Голосовать за исключение игрока"
+
+msgid "KickVoteMultiColumnListBox.RCMenu.ContextItems<1>"
+msgstr "Посмотреть данные игрока"
+
+msgid "KickVoteMultiColumnListBox.RCMenu.ContextItems<2>"
+msgstr "[Администратор] выгнать с сервера"
+
+msgid "KickVoteMultiColumnListBox.RCMenu.ContextItems<3>"
+msgstr "[Администратор] забанить на сервере"
+
+msgid "KickVotingPage.lmsgKickVotingDisabled"
+msgstr "Извините, голосование за исключение было отключено администратором сервера."
+
+msgid "KickVotingPage.WindowName"
+msgstr "Голосовать за исключение"
+
+msgid "KickVotingPage.InfoButton.Caption"
+msgstr "Информация"
+
+msgid "KickVotingPage.KickButton.Caption"
+msgstr "Выгнать"
+
+msgid "MapInfoPage.MessageNoInfo"
+msgstr "Информация отсутствует!"
+
+msgid "MapInfoPage.AuthorText"
+msgstr "Автор"
+
+msgid "MapInfoPage.PlayerText"
+msgstr "игроки"
+
+msgid "MapInfoPage.lmsgLevelPreviewUnavailable"
+msgstr "Предпросмотр уровня недоступен"
+
+msgid "MapInfoPage.MapAuthorLabel.Caption"
+msgstr "Создатель карты"
+
+msgid "MapInfoPage.MapPlayersLabel.Caption"
+msgstr "Игроки"
+
+msgid "MapInfoPage.NoPreview.Caption"
+msgstr "Предпросмотр недоступен"
+
+msgid "MapVoteCountMultiColumnList.ColumnHeadings<0>"
+msgstr "Режим игры"
+
+msgid "MapVoteCountMultiColumnList.ColumnHeadings<1>"
+msgstr "Название карты"
+
+msgid "MapVoteCountMultiColumnList.ColumnHeadings<2>"
+msgstr "Голосование"
+
+msgid "MapVoteCountMultiColumnList.ColumnHeadingHints<0>"
+msgstr "Режим игры"
+
+msgid "MapVoteCountMultiColumnList.ColumnHeadingHints<1>"
+msgstr "Название карты"
+
+msgid "MapVoteCountMultiColumnList.ColumnHeadingHints<2>"
+msgstr "Количество голосов отданное за эту карту."
+
+msgid "MapVoteCountMultiColumnListBox.RCMenu.ContextItems<0>"
+msgstr "Голосовать за карту"
+
+msgid "MapVoteCountMultiColumnListBox.RCMenu.ContextItems<1>"
+msgstr "Посмотреть изображение и описание"
+
+msgid "MapVoteFooter.AcceptButton.Caption"
+msgstr "Принять"
+
+msgid "MapVoteFooter.AcceptButton.Hint"
+msgstr "Нажмите для подтверждения, если вы готовы и больше не планируете вносить изменения."
+
+msgid "MapVoteFooter.ChatEditbox.Caption"
+msgstr "Сказать"
+
+msgid "MapVoteFooter.CloseButton.Caption"
+msgstr "Закрыть"
+
+msgid "MapVoteFooter.MapvoteFooterBackground.Caption"
+msgstr "Чат"
+
+msgid "MapVoteFooter.SubmitButton.Caption"
+msgstr "Подтвердить"
+
+msgid "MapVoteGameConfigPage.lmsgNew"
+msgstr "Создать"
+
+msgid "MapVoteGameConfigPage.lmsgAdd"
+msgstr "Добавить"
+
+msgid "MapVoteGameConfigPage.WindowName"
+msgstr "Настройка голосования"
+
+msgid "MapVoteGameConfigPage.AcronymEditBox.Caption"
+msgstr "Аббревиатура"
+
+msgid "MapVoteGameConfigPage.AcronymEditBox.Hint"
+msgstr "Краткое сокращение, описание или аббревиатура, идентифицирующие настройки игры. Этот текст будет добавлен к названию карты в сообщениях о голосовании."
+
+msgid "MapVoteGameConfigPage.DefaultCheckBox.Caption"
+msgstr "По умолчанию (на пустом сервере)"
+
+msgid "MapVoteGameConfigPage.DefaultCheckBox.Hint"
+msgstr "Выбранная конфигурация будет установлена по умолчанию, если все игроки покинут сервер."
+
+msgid "MapVoteGameConfigPage.DeleteButton.Caption"
+msgstr "Удалить"
+
+msgid "MapVoteGameConfigPage.DeleteButton.Hint"
+msgstr "Удаление выбранной конфигурации."
+
+msgid "MapVoteGameConfigPage.GameClassComboBox.Caption"
+msgstr "Режим игры"
+
+msgid "MapVoteGameConfigPage.GameClassComboBox.Hint"
+msgstr "Выберите игровой режим для данной конфигурации."
+
+msgid "MapVoteGameConfigPage.GameConfigListBox.Hint"
+msgstr "Выберите конфигурацию для редактирования или удаления."
+
+msgid "MapVoteGameConfigPage.GameTitleEditBox.Caption"
+msgstr "Название игры"
+
+msgid "MapVoteGameConfigPage.GameTitleEditBox.Hint"
+msgstr "Выберите название для пользовательской конфигурации."
+
+msgid "MapVoteGameConfigPage.MutatorListBox.Hint"
+msgstr "Выберите каждый мутатор, который необходимо загружать с этой конфигурацей."
+
+msgid "MapVoteGameConfigPage.NewButton.Caption"
+msgstr "Создать"
+
+msgid "MapVoteGameConfigPage.NewButton.Hint"
+msgstr "Создать новую конфигурацию."
+
+msgid "MapVoteGameConfigPage.ParameterEditBox.Caption"
+msgstr "Параметры"
+
+msgid "MapVoteGameConfigPage.ParameterEditBox.Hint"
+msgstr "(Дополнительно) Список игровых параметров со значениями. Разделяйте их запятыми (напр. GoalScore=4,MinPlayers=4)"
+
+msgid "MapVoteGameConfigPage.PrefixEditBox.Caption"
+msgstr "Префиксы карты"
+
+msgid "MapVoteGameConfigPage.PrefixEditBox.Hint"
+msgstr "Список префиксов названий карт. Разделяйте их запятыми."
+
+msgid "MapVoteGameConfigPage.SBList.Caption"
+msgstr "Режимы игры"
+
+msgid "MapVoteGameConfigPage.SBList2.Caption"
+msgstr "Мутаторы"
+
+msgid "MapVoteMapListConfigPage.sbCaption"
+msgstr "Список ротации карт"
+
+msgid "MapVoteMapListConfigPage.WindowName"
+msgstr "Настройка списка карт для голосования"
+
+msgid "MapVoteMapListConfigPage.MapListCheckBox.Caption"
+msgstr "Использовать список ротации карт"
+
+msgid "MapVoteMapListConfigPage.MapListCheckBox.Hint"
+msgstr "Загружать карты из списков или по префиксу."
+
+msgid "MapVoteMapListConfigPage.MapListListBox.Hint"
+msgstr "Выберите типы списков карт для загрузки."
+
+msgid "MapVoteMapListConfigPage.MapListLoaderPrefixEditBox.Caption"
+msgstr "Префиксы карт"
+
+msgid "MapVoteMapListConfigPage.MapListLoaderPrefixEditBox.Hint"
+msgstr "Список префиксов названий карт. Если их несколько, разделяйте каждый запятой."
+
+msgid "MapVoteMultiColumnList.ColumnHeadings<0>"
+msgstr "Название карты"
+
+msgid "MapVoteMultiColumnList.ColumnHeadings<1>"
+msgstr "Сыграно (раз)"
+
+msgid "MapVoteMultiColumnList.ColumnHeadings<2>"
+msgstr "Прошло матчей"
+
+msgid "MapVoteMultiColumnList.ColumnHeadingHints<0>"
+msgstr "Название карты."
+
+msgid "MapVoteMultiColumnList.ColumnHeadingHints<1>"
+msgstr "Количество раз, сыгранное на этой карте."
+
+msgid "MapVoteMultiColumnList.ColumnHeadingHints<2>"
+msgstr "Сколько матчей прошло с тех пор, как вы играли на карте. Администраторы часто настраивают параметр ограничения, то есть карта может быть временно заблокирована или помечена как 'недавняя', чтобы игроки не выбирали одну и ту же локацию несколько раз подряд."
+
+msgid "MapVoteMultiColumnListBox.RCMenu.ContextItems<0>"
+msgstr "Голосовать за карту"
+
+msgid "MapVoteMultiColumnListBox.RCMenu.ContextItems<1>"
+msgstr "Посмотреть изображение и описание"
+
+msgid "MapVotingPage.lmsgMapVotingDisabled"
+msgstr "Извините, голосование за карту было отключено администратором сервера."
+
+msgid "MapVotingPage.lmsgReplicationNotFinished"
+msgstr "Идёт загрузка данных о картах. Пожалуйста, повторите попытку позже."
+
+msgid "MapVotingPage.lmsgMapDisabled"
+msgstr "Выбранная карта помечена как неактивная."
+
+msgid "MapVotingPage.lmsgTotalMaps"
+msgstr "%mapcount% всего карт"
+
+msgid "MapVotingPage.lmsgMode[0]"
+msgstr "Режим большинства"
+
+msgid "MapVotingPage.lmsgMode[1]"
+msgstr "Режимы большинства и исключения"
+
+msgid "MapVotingPage.lmsgMode[2]"
+msgstr "Режим популярности"
+
+msgid "MapVotingPage.lmsgMode[3]"
+msgstr "Режимы популярности и исключения"
+
+msgid "MapVotingPage.lmsgMode[4]"
+msgstr "Режимы большинства и накопления"
+
+msgid "MapVotingPage.lmsgMode[5]"
+msgstr "Режимы большинства, накопления и исключения"
+
+msgid "MapVotingPage.lmsgMode[6]"
+msgstr "Режимы популярности и накопления"
+
+msgid "MapVotingPage.lmsgMode[7]"
+msgstr "Режимы популярности, накопления и исключения"
+
+msgid "MapVotingPage.WindowName"
+msgstr "Голосование за карту"
+
+msgid "MapVotingPage.GameTypeCombo.Caption"
+msgstr "Фильтр игрового режима:"
+
+msgid "MatchConfig.lmsgLoadingMatchProfile"
+msgstr "Загружаются параметры матча."
+
+msgid "MatchConfig.lmsgRestoringDefaultProfile"
+msgstr "Восстанавливается профиль сервера по умолчанию."
+
+msgid "MatchConfig.lmsgDefaultNotAvailable"
+msgstr "Профиль по умолчанию недоступен."
+
+msgid "MatchSetupLoginPage.CancelButton.Caption"
+msgstr "Отмена"
+
+msgid "MatchSetupLoginPage.LoginButton.Caption"
+msgstr "Авторизация"
+
+msgid "MatchSetupLoginPage.PasswordEditBox.Caption"
+msgstr "Пароль"
+
+msgid "MatchSetupLoginPage.TitleLabel.Caption"
+msgstr "Авторизация для настройки"
+
+msgid "MatchSetupLoginPage.UserIDEditBox.Caption"
+msgstr "ID пользователя"
+
+msgid "MatchSetupLoginPanel.NoUsernameSpecified"
+msgstr "Для авторизации в меню настроек матча необходимо ввести имя пользователя."
+
+msgid "MatchSetupLoginPanel.NoPasswordSpecified"
+msgstr "Для авторизации в меню настроек матча необходимо ввести пароль."
+
+msgid "MatchSetupLoginPanel.InvalidLoginText"
+msgstr "Сбой попытки авторизации - неверный логин или пароль."
+
+msgid "MatchSetupLoginPanel.WaitingForLoginText"
+msgstr "Пожалуйста, ожидайте подтверждения авторизации..."
+
+msgid "MatchSetupLoginPanel.LoggedText"
+msgstr "Успешная авторизация в меню настроек!"
+
+msgid "MatchSetupLoginPanel.ButtonLoginText"
+msgstr "Авторизация"
+
+msgid "MatchSetupLoginPanel.ButtonLogoutText"
+msgstr "Выйти"
+
+msgid "MatchSetupLoginPanel.PleaseWaitText"
+msgstr "Передача данных завершится через несколько секунд..."
+
+msgid "MatchSetupLoginPanel.PanelCaption"
+msgstr "Авторизация"
+
+msgid "MatchSetupLoginPanel.CancelButton.Caption"
+msgstr "Отмена"
+
+msgid "MatchSetupLoginPanel.LoginButton.Caption"
+msgstr "Авторизация"
+
+msgid "MatchSetupLoginPanel.PasswordEditBox.Caption"
+msgstr "Пароль"
+
+msgid "MatchSetupLoginPanel.UserIDEditBox.Caption"
+msgstr "ID пользователя"
+
+msgid "MatchSetupMain.PanelCaption"
+msgstr "Общие"
+
+msgid "MatchSetupMain.CommandLineParamsBox.Caption"
+msgstr "Дополнительные параметры командной строки"
+
+msgid "MatchSetupMain.CommandLineParamsBox.Hint"
+msgstr "Укажите любые дополнительные параметры командной строки (необязательно)."
+
+msgid "MatchSetupMain.DemoRecBox.Caption"
+msgstr "Имя файла"
+
+msgid "MatchSetupMain.DemoRecBox.Hint"
+msgstr "Введите имя демо-записи, которую хотите записать для этого матча."
+
+msgid "MatchSetupMain.DemoRecCheckbox.Caption"
+msgstr "Записать демо"
+
+msgid "MatchSetupMain.DemoRecCheckbox.Hint"
+msgstr "Записать демо на стороне сервера для этого матча."
+
+msgid "MatchSetupMain.GameTypeCombo.Caption"
+msgstr "Режим игры"
+
+msgid "MatchSetupMain.GameTypeCombo.Hint"
+msgstr "Выберите режим игры для текущего матча."
+
+msgid "MatchSetupMain.TournamentCheckbox.Caption"
+msgstr "Режим Турнира"
+
+msgid "MatchSetupMain.TournamentCheckbox.Hint"
+msgstr "Все игроки должны подключиться к серверу до начала матча."
+
+msgid "MatchSetupMaps.PanelCaption"
+msgstr "Список карт"
+
+msgid "MatchSetupMaps.ActiveBackground.Caption"
+msgstr "Активные карты"
+
+msgid "MatchSetupMaps.AddAllButton.Caption"
+msgstr "Добавить все"
+
+msgid "MatchSetupMaps.AddAllButton.Hint"
+msgstr "Добавить все карты в ваш список."
+
+msgid "MatchSetupMaps.AddButton.Caption"
+msgstr "Добавить"
+
+msgid "MatchSetupMaps.AddButton.Hint"
+msgstr "Добавить выбранные карты в ваш список."
+
+msgid "MatchSetupMaps.InactiveBackground.Caption"
+msgstr "Неактивные карты"
+
+msgid "MatchSetupMaps.MoveDownButton.Caption"
+msgstr "Ниже"
+
+msgid "MatchSetupMaps.MoveDownButton.Hint"
+msgstr "Переместить карту ниже по списку."
+
+msgid "MatchSetupMaps.MoveUpButton.Caption"
+msgstr "Выше"
+
+msgid "MatchSetupMaps.MoveUpButton.Hint"
+msgstr "Переместить карту выше по списку."
+
+msgid "MatchSetupMaps.RemoveAllButton.Caption"
+msgstr "Убрать все"
+
+msgid "MatchSetupMaps.RemoveAllButton.Hint"
+msgstr "Убрать все карты из списка."
+
+msgid "MatchSetupMaps.RemoveButton.Caption"
+msgstr "Убрать"
+
+msgid "MatchSetupMaps.RemoveButton.Hint"
+msgstr "Убрать выбранные карты из вашего списка."
+
+msgid "MatchSetupMutator.PanelCaption"
+msgstr "Мутаторы"
+
+msgid "MatchSetupMutator.ActiveBackground.Caption"
+msgstr "Активные мутаторы"
+
+msgid "MatchSetupMutator.InactiveBackground.Caption"
+msgstr "Неактивные мутаторы"
+
+msgid "MatchSetupMutator.MutAddAllButton.Caption"
+msgstr "Добавить все"
+
+msgid "MatchSetupMutator.MutAddAllButton.Hint"
+msgstr "Добавить все мутаторы в список."
+
+msgid "MatchSetupMutator.MutAddButton.Caption"
+msgstr "Добавить"
+
+msgid "MatchSetupMutator.MutAddButton.Hint"
+msgstr "Добавить выбранные мутаторы в список."
+
+msgid "MatchSetupMutator.MutRemoveAllButton.Caption"
+msgstr "Убрать все"
+
+msgid "MatchSetupMutator.MutRemoveAllButton.Hint"
+msgstr "Убрать все мутаторы из списка."
+
+msgid "MatchSetupMutator.MutRemoveButton.Caption"
+msgstr "Убрать"
+
+msgid "MatchSetupMutator.MutRemoveButton.Hint"
+msgstr "Убрать выбранные мутаторы из списка."
+
+msgid "MatchSetupRules.PanelCaption"
+msgstr "Правила"
+
+msgid "PlayerInfoMultiColumnList.ColumnHeadings<0>"
+msgstr "-"
+
+msgid "PlayerInfoMultiColumnList.ColumnHeadings<1>"
+msgstr "-"
+
+msgid "VotingReplicationInfo.lmsgSavedAsDefaultSuccess"
+msgstr "Профиль успешно сохранён в качестве профиля по умолчанию."
+
+msgid "VotingReplicationInfo.lmsgNotAllAccepted"
+msgstr "Вы подтвердили текущие настройки. Ожидание подтверждения остальных участников..."
+
+msgid "xVotingHandler.lmsgInvalidPassword"
+msgstr "Введён неверный пароль !"
+
+msgid "xVotingHandler.lmsgMatchSetupPermission"
+msgstr "Извините, у вас недостаточно прав для использования настроек матча !"
+
+msgid "xVotingHandler.lmsgKickVote"
+msgstr "%playername1% голосует за исключение %playername2%"
+
+msgid "xVotingHandler.lmsgAnonymousKickVote"
+msgstr "Начинается голосование за исключение против %playername%"
+
+msgid "xVotingHandler.lmsgKickVoteAdmin"
+msgstr "%playername% попытался начать голосование за исключение администратора сервера !"
+
+msgid "xVotingHandler.lmsgMapWon"
+msgstr "%mapname% побеждает в голосовании!"
+
+msgid "xVotingHandler.lmsgMidGameVote"
+msgstr "Запущено досрочное голосование за карту !!!!"
+
+msgid "xVotingHandler.lmsgSpectatorsCantVote"
+msgstr "Извините, зрители не могут голосовать."
+
+msgid "xVotingHandler.lmsgMapVotedFor"
+msgstr "%playername% голосует за %mapname%"
+
+msgid "xVotingHandler.lmsgMapVotedForWithCount"
+msgstr "%playername% отдаёт %votecount% голоса(ов) за %mapname%"
+
+msgid "xVotingHandler.PropsDisplayText[0]"
+msgstr "Разрешить голосование за карту"
+
+msgid "xVotingHandler.PropsDisplayText[1]"
+msgstr "Открывать окно (GUI) автоматически"
+
+msgid "xVotingHandler.PropsDisplayText[2]"
+msgstr "Задержка появления счёта"
+
+msgid "xVotingHandler.PropsDisplayText[3]"
+msgstr "Режим популярности"
+
+msgid "xVotingHandler.PropsDisplayText[4]"
+msgstr "Режим накопления"
+
+msgid "xVotingHandler.PropsDisplayText[5]"
+msgstr "Режим исключения"
+
+msgid "xVotingHandler.PropsDisplayText[6]"
+msgstr "Минимум карт"
+
+msgid "xVotingHandler.PropsDisplayText[7]"
+msgstr "Защита от повторов"
+
+msgid "xVotingHandler.PropsDisplayText[8]"
+msgstr "Длительность голосования"
+
+msgid "xVotingHandler.PropsDisplayText[9]"
+msgstr "Процент досрочного голосования"
+
+msgid "xVotingHandler.PropsDisplayText[10]"
+msgstr "Текущий режим игры по умолчанию"
+
+msgid "xVotingHandler.PropsDisplayText[11]"
+msgstr "Разрешить голосование за исключение"
+
+msgid "xVotingHandler.PropsDisplayText[12]"
+msgstr "Процент голосования за исключение"
+
+msgid "xVotingHandler.PropsDisplayText[13]"
+msgstr "Анонимное голосование за исключение"
+
+msgid "xVotingHandler.PropsDisplayText[14]"
+msgstr "Разрешить изменение параметров матча"
+
+msgid "xVotingHandler.PropsDisplayText[15]"
+msgstr "Изменение настроек игры"
+
+msgid "xVotingHandler.PropsDisplayText[16]"
+msgstr "Изменение списка карт"
+
+msgid "xVotingHandler.PropDescription[0]"
+msgstr "Если включено, игроки смогут самостоятельно выбирать следующую карту путём голосования."
+
+msgid "xVotingHandler.PropDescription[1]"
+msgstr "Если включено, интерфейс голосования за карту будет автоматически появляться в конце каждого матча."
+
+msgid "xVotingHandler.PropDescription[2]"
+msgstr "Задаёт задержку в секундах после завершения каждой игры перед появлением интерфейса голосования"
+
+msgid "xVotingHandler.PropDescription[3]"
+msgstr "Если включено, вес голоса каждого игрока равен количеству набранных им очков."
+
+msgid "xVotingHandler.PropDescription[4]"
+msgstr "Если включено, голоса каждого игрока будут накапливаться от игры к игре, пока выбранная ими карта не победит."
+
+msgid "xVotingHandler.PropDescription[5]"
+msgstr "Если включено, сыгранные карты будут убираться из списка доступных до тех пор, пока в нём не останется X карт."
+
+msgid "xVotingHandler.PropDescription[6]"
+msgstr "Количество доступных карт, которые должны остаться в списке (в режиме исключения), прежде чем он будет сброшен."
+
+msgid "xVotingHandler.PropDescription[7]"
+msgstr "Количество недавно сыгранных карт, которые будут недоступны для голосования."
+
+msgid "xVotingHandler.PropDescription[8]"
+msgstr "Ограничивает время (в секундах), отведённое на голосование."
+
+msgid "xVotingHandler.PropDescription[9]"
+msgstr "Процент игроков, которые должны проголосовать, чтобы запустить досрочное голосование в середине матча."
+
+msgid "xVotingHandler.PropDescription[10]"
+msgstr "Если включено, и на сервере нет игроков, сервер оставит текущий игровой режим."
+
+msgid "xVotingHandler.PropDescription[11]"
+msgstr "Если включено, игроки смогут голосовать за исключение других игроков."
+
+msgid "xVotingHandler.PropDescription[12]"
+msgstr "Процент игроков, которые должны проголосовать против конкретного игрока, чтобы исключить его с сервера."
+
+msgid "xVotingHandler.PropDescription[13]"
+msgstr "Если включено, игроки могут голосовать за исключение, при этом никто не узнает, кто именно инициировал голосование."
+
+msgid "xVotingHandler.PropDescription[14]"
+msgstr "Включает меню настройки матча на сервере (для использования требуются действительные имя и пароль администратора)."
+
+msgid "xVotingHandler.PropDescription[15]"
+msgstr "Открывает экран настройки игровых параметров в меню голосования."
+
+msgid "xVotingHandler.PropDescription[16]"
+msgstr "Открывает экран настройки списков карт для голосования."
+
+msgid "xVotingHandler.lmsgAdminMapChange"
+msgstr "Администратор принудительно сменил карту на %mapname%"
+
+msgid "xVotingHandler.lmsgGameConfigColumnTitle[0]"
+msgstr "Режим игры"
+
+msgid "xVotingHandler.lmsgGameConfigColumnTitle[1]"
+msgstr "Префиксы карт"
+
+msgid "xVotingHandler.lmsgGameConfigColumnTitle[2]"
+msgstr "Аббревиатура"
+
+msgid "xVotingHandler.lmsgGameConfigColumnTitle[3]"
+msgstr "Название"
+
+msgid "xVotingHandler.lmsgGameConfigColumnTitle[4]"
+msgstr "Мутаторы"
+
+msgid "xVotingHandler.lmsgGameConfigColumnTitle[5]"
+msgstr "Настройки"

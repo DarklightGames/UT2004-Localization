@@ -1,0 +1,711 @@
+msgid ""
+msgstr ""
+"Language: he\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain\n"
+"Content-Transfer-Encoding: 8bit; charset=UTF-8\n"
+
+msgid "ACTION_DisableObjective.ActionString"
+msgstr "הרטמ תבשה"
+
+msgid "ACTION_DisableThisScript.ActionString"
+msgstr "הזה טפירקסה תא תבשה"
+
+msgid "ACTION_SetObjectiveActiveStatus.ActionString"
+msgstr "הרטמה לש תוליעפה בצמ תא הנש"
+
+msgid "Action_ChangeObjectiveTeam.ActionString"
+msgstr "קחשמה תרטמ לש הצובקה תא הנש"
+
+msgid "BombTargetMessage.TargetMessage"
+msgstr "תסנכנ הריסמ"
+
+msgid "CTFGame.CTFHints<0>"
+msgstr ".הלוחכה הצובקה סיסב לא ביתנה תא תוארל ידכ %BASEPATH 1%-בו המודאה הצובקה סיסב לא ביתנה תא תוארל ידכ %BASEPATH 0%-ב שמתשהל רשפא"
+
+msgid "CTFGame.CTFHints<1>"
+msgstr ".האושמה םוקימ לא דימ ךתוא תרגתשמ %A:TFIRE% לע הציחל וליאו ,האושמה תא הריזחמ %FIRE% לע תפסונ הציחל .רוטקולסנרטה לש האושמה תא רגשמ רוטקולסנרטב ירי"
+
+msgid "CTFGame.CTFHints<2>"
+msgstr ".לגדה תא ליפהל ךל םורגי לגדה תא אשונ התאש ןמזב רוטקולסנרטב שומיש"
+
+msgid "CTFGame.CTFHints<3>"
+msgstr ".ולש תימינפה המלצמה ךרד תופצל ךל תרשפאמ רוטקולסנרטה תא תקרזש ירחא %SWITCHWEAPON 10% לע הציחל"
+
+msgid "CTFGame.CTFHints<4>"
+msgstr ".ךלש םדוקה קשנה לא ךתוא ריזחת רוטקולסנרטה םע תרגתשהש ירחא ץוחל ןיידע %ALTFIRE%-ש ןמזב %FIRE% לע הציחל"
+
+msgid "CTFGame.Description"
+msgstr ".עיקבהל לכות ךלש הצובקהש ינפל )לפנש ירחא וב העיגנ ידי לע( וריזחהל שי ,חקלנ ךלש הצובקה לש לגדה םא .ותוא םירהל לוכי דחא לכו עקרקל לפונ לגדה ,גרהנ לגדה אשונ םא .םכלש לגדה לא ותרזחהו ביואה סיסבמ ביואה לגד תחיקל ידי לע עיקבהל תבייח ךלש הצובקה"
+
+msgid "CTFHUDMessage.YouHaveFlagString"
+msgstr "!סיסבל רוזח ,ךלצא לגדה"
+
+msgid "CTFHUDMessage.EnemyHasFlagString"
+msgstr "!ותוא רזחה ,םכלש לגדה תא שי ביואל"
+
+msgid "CTFMessage.ReturnBlue"
+msgstr "!לוחכה לגדה תא ריזחה"
+
+msgid "CTFMessage.ReturnRed"
+msgstr "!םודאה לגדה תא ריזחה"
+
+msgid "CTFMessage.ReturnedBlue"
+msgstr "!רזחוה לוחכה לגדה"
+
+msgid "CTFMessage.ReturnedRed"
+msgstr "!רזחוה םודאה לגדה"
+
+msgid "CTFMessage.CaptureBlue"
+msgstr "!לוחכה לגדה תא שבכ"
+
+msgid "CTFMessage.CaptureRed"
+msgstr "!םודאה לגדה תא שבכ"
+
+msgid "CTFMessage.DroppedBlue"
+msgstr "!לוחכה לגדה תא ליפה"
+
+msgid "CTFMessage.DroppedRed"
+msgstr "!םודאה לגדה תא ליפה"
+
+msgid "CTFMessage.HasBlue"
+msgstr "!לוחכה לגדה תא חקל"
+
+msgid "CTFMessage.HasRed"
+msgstr "!םודאה לגדה תא חקל"
+
+msgid "CinematicHud.FontArrayNames[0]"
+msgstr "UT2003Fonts.jFontLarge1024x768"
+
+msgid "CinematicHud.FontArrayNames[1]"
+msgstr "UT2003Fonts.jFontLarge800x600"
+
+msgid "CinematicHud.FontArrayNames[2]"
+msgstr "UT2003Fonts.jFontLarge"
+
+msgid "CinematicHud.FontArrayNames[3]"
+msgstr "UT2003Fonts.jFontMedium1024x768"
+
+msgid "CinematicHud.FontArrayNames[4]"
+msgstr "UT2003Fonts.jFontMedium800x600"
+
+msgid "CinematicHud.FontArrayNames[5]"
+msgstr "UT2003Fonts.jFontMedium"
+
+msgid "CinematicHud.FontArrayNames[6]"
+msgstr "UT2003Fonts.jFontSmall"
+
+msgid "CinematicHud.FontArrayNames[7]"
+msgstr "UT2003Fonts.jFontSmallText800x600"
+
+msgid "CinematicHud.FontArrayNames[8]"
+msgstr "UT2003Fonts.FontSmallText"
+
+msgid "ClassicAnnouncer.AnnouncerName"
+msgstr "UT2003"
+
+msgid "ConvoyGibbed.DeathString"
+msgstr ".הצקל רבעמ %o תא ףחד %k"
+
+msgid "CustomBotConfig.FavoriteWeapon"
+msgstr ":ףדעומ קשנ"
+
+msgid "CustomBotConfig.NoPreference"
+msgstr "קשנ תפדעה ןיא"
+
+msgid "DMMutator.DMMutPropsDisplayText[0]"
+msgstr "לע-תוריהמ"
+
+msgid "DMMutator.DMMutPropsDisplayText[1]"
+msgstr "ריוואב הטילש"
+
+msgid "DMMutator.DMMutDescText[0]"
+msgstr ".קחשמה תוריהמ תא דואמ לידגמ"
+
+msgid "DMMutator.DMMutDescText[1]"
+msgstr ".ריוואב םינקחשל שי הטילש המכ ןייצמ"
+
+msgid "DMStatsScreen.StatsString"
+msgstr "רובע תוישיא תוקיטסיטטס"
+
+msgid "DMStatsScreen.AwardsString"
+msgstr "םיסרפ"
+
+msgid "DMStatsScreen.FirstBloodString"
+msgstr "!ןושאר םד"
+
+msgid "DMStatsScreen.FlakMonkey"
+msgstr "!Flak ףוק"
+
+msgid "DMStatsScreen.Combowhore"
+msgstr "!ובמוק תנוז"
+
+msgid "DMStatsScreen.Headhunter"
+msgstr "!םישאר דייצ"
+
+msgid "DMStatsScreen.RoadRampage"
+msgstr "!תוסירד ףוריט"
+
+msgid "DMStatsScreen.DaredevilString"
+msgstr ":ןלולעפ"
+
+msgid "DMStatsScreen.FlagTouches"
+msgstr "לגדב תועיגנ"
+
+msgid "DMStatsScreen.FlagReturns"
+msgstr "לגד תורזחה"
+
+msgid "DMStatsScreen.GoalsScored"
+msgstr ":ושבכנש םירעש"
+
+msgid "DMStatsScreen.HatTrick"
+msgstr "!רעשולש"
+
+msgid "DMStatsScreen.KillString[0]"
+msgstr "!הלופכ הגירה"
+
+msgid "DMStatsScreen.KillString[1]"
+msgstr "!הגירה-יטלומ"
+
+msgid "DMStatsScreen.KillString[2]"
+msgstr "!הגירה-הגמ"
+
+msgid "DMStatsScreen.KillString[3]"
+msgstr "!הגירה-הרטלוא"
+
+msgid "DMStatsScreen.KillString[4]"
+msgstr "!תצלפמ תגירה"
+
+msgid "DMStatsScreen.KillString[5]"
+msgstr "!תכחוגמ הגירה"
+
+msgid "DMStatsScreen.KillString[6]"
+msgstr "!לזאזעל שודק"
+
+msgid "DMStatsScreen.AdrenalineCombos"
+msgstr "ןילנרדא לש םיאובמוק"
+
+msgid "DMStatsScreen.ComboNames[0]"
+msgstr "תוריהמ"
+
+msgid "DMStatsScreen.ComboNames[1]"
+msgstr "קרסרב"
+
+msgid "DMStatsScreen.ComboNames[2]"
+msgstr "יתנגה"
+
+msgid "DMStatsScreen.ComboNames[3]"
+msgstr "הארנ יתלב"
+
+msgid "DMStatsScreen.ComboNames[4]"
+msgstr "רחא"
+
+msgid "DMStatsScreen.KillsByWeapon"
+msgstr "םיקשנ תוקיטסיטטס"
+
+msgid "DMStatsScreen.CombatResults"
+msgstr "ברק תואצות"
+
+msgid "DMStatsScreen.Kills"
+msgstr "תוגירה"
+
+msgid "DMStatsScreen.Deaths"
+msgstr "תותימ"
+
+msgid "DMStatsScreen.Suicides"
+msgstr "תויודבאתה"
+
+msgid "DMStatsScreen.NextStatsString"
+msgstr "אבה ןקחשל F8 ץחל"
+
+msgid "DMStatsScreen.WeaponString"
+msgstr "קשנ"
+
+msgid "DMStatsScreen.DeathsBy"
+msgstr "ידי לע גרהנ"
+
+msgid "DMStatsScreen.deathsholding"
+msgstr "םע תותימ"
+
+msgid "DMStatsScreen.EfficiencyString"
+msgstr "תוליעי"
+
+msgid "DMStatsScreen.WaitingForStats"
+msgstr ".ליגרה HUD-ל רוזחל ידכ F3 ץחל .תרשהמ תוקיטסיטטסל ןיתממ"
+
+msgid "DMStatsScreen.KillsByVehicle"
+msgstr "םיבכר תוקיטסיטטס"
+
+msgid "DMStatsScreen.VehicleString"
+msgstr "בכר"
+
+msgid "DeathMatch.DMPropsDisplayText[0]"
+msgstr "תשרב הלחתה תייהשה"
+
+msgid "DeathMatch.DMPropsDisplayText[1]"
+msgstr "ילמינימ תשר ינקחש רפסמ"
+
+msgid "DeathMatch.DMPropsDisplayText[2]"
+msgstr "שדחמ הלעפה תייהשה"
+
+msgid "DeathMatch.DMPropsDisplayText[3]"
+msgstr "רינרוט קחשמ"
+
+msgid "DeathMatch.DMPropsDisplayText[4]"
+msgstr "םינכומ תויהל םיבייח םינקחשה"
+
+msgid "DeathMatch.DMPropsDisplayText[5]"
+msgstr "שדחמ העפוה הפכ"
+
+msgid "DeathMatch.DMPropsDisplayText[6]"
+msgstr "םיטובה תמר לש יטמוטוא ןונווכ"
+
+msgid "DeathMatch.DMPropsDisplayText[7]"
+msgstr "געל תואירק רשפא"
+
+msgid "DeathMatch.DMPropsDisplayText[8]"
+msgstr "העפוה תנגה ךשמ"
+
+msgid "DeathMatch.DMPropsDisplayText[9]"
+msgstr "רוטקולסנרט רשפא"
+
+msgid "DeathMatch.DMPropsDisplayText[10]"
+msgstr "תוצובקה לש םיניקסב שמתשה"
+
+msgid "DeathMatch.DMPropsDisplayText[11]"
+msgstr "הפמה לש לדחמה תורירבב שמתשה"
+
+msgid "DeathMatch.DMPropsDisplayText[12]"
+msgstr "תרחואמ הסינכ ףס"
+
+msgid "DeathMatch.DMPropsDisplayText[13]"
+msgstr "םינקחש תשגדה רשפא"
+
+msgid "DeathMatch.DMPropDescText[0]"
+msgstr ".ףרטצהל םיפסונ םינקחשל רשפאל ידכ קחשמה תליחת ינפל היהשה"
+
+msgid "DeathMatch.DMPropDescText[1]"
+msgstr ".ליחתי תשרה קחשמש ינפל ףרטצהל םיבייח םינקחש המכ"
+
+msgid "DeathMatch.DMPropDescText[2]"
+msgstr ".האבה הפמה תניעט ינפל קחשמ םויס רחאל ןיתממ תרשה ןמז המכ"
+
+msgid "DeathMatch.DMPropDescText[3]"
+msgstr "רינרוט קחשמ"
+
+msgid "DeathMatch.DMPropDescText[4]"
+msgstr ".קחשמה תליחת ינפל Ready לע ץוחלל םיבייח םינקחשה ,תלעפומ תורשפאה םא"
+
+msgid "DeathMatch.DMPropDescText[5]"
+msgstr ".תוומ רחאל דימ שדחמ עיפוהל םיצלאנ םינקחשה"
+
+msgid "DeathMatch.DMPropDescText[6]"
+msgstr ".ךלומ םהלש םיעוציבה יפל תיטמוטוא תמאתומ םיטובה תמר"
+
+msgid "DeathMatch.DMPropDescText[7]"
+msgstr ".תוטלקומ געל תואירקב שמתשהל םינקחשל רשפאמ"
+
+msgid "DeathMatch.DMPropDescText[8]"
+msgstr ".ורי אל דוע לכ ,םהלש שדחמ העפוהה רחאל םיניסח םינקחשה ןמז המכ ןייצמ"
+
+msgid "DeathMatch.DMPropDescText[9]"
+msgstr ".רוטקולסנרט םע וליחתי םינקחשה ,תלעפומ תורשפאה םא"
+
+msgid "DeathMatch.DMPropDescText[10]"
+msgstr ".רתוי םיקהוב םילוחכ וא םימודא םיניקס ויהי םינקחשל ,ןמוסמ םא"
+
+msgid "DeathMatch.DMPropDescText[11]"
+msgstr ".הפמב ןיוצמש יפכ םיטובה לש לדחמה תרירב רפסמב שמתשה"
+
+msgid "DeathMatch.DMPropDescText[12]"
+msgstr ".קחשמל סנכיהל דוע ולכוי אל םישדח םינקחשש ינפל דבאל לוכי ןקחשש יברמה םייחה רפסמ תא ןייצמ"
+
+msgid "DeathMatch.DMPropDescText[13]"
+msgstr ".םהלש הצובקה עבצב הליה שי םינקחשל ,קוחרמ"
+
+msgid "DeathMatch.YouDestroyed"
+msgstr "תדמשה"
+
+msgid "DeathMatch.DMHints<0>"
+msgstr ".%ALTFIRE% לע םיצחולשכ יפולח יריו %FIRE% לע םיצחולשכ ליגר ירי :ירי יבצמ ינש שי קשנ לכל"
+
+msgid "DeathMatch.DMHints<1>"
+msgstr ".תפסונ הפיחד לבקל ידכ הציפקה אישב הציפק לע בוש ץחל"
+
+msgid "DeathMatch.DMHints<2>"
+msgstr ".הזה ןוויכב ׳גדוד עצבל ךלש תומדל םורגת העונת שקמ לע הריהמו הלופכ הציחל"
+
+msgid "DeathMatch.DMHints<3>"
+msgstr ".ריוואב התאש ןמזב תוריקמ ׳גדוד עצבל םג רשפא"
+
+msgid "DeathMatch.DMHints<4>"
+msgstr ".%PREVWEAPON%-ו %NEXTWEAPON% תועצמאב ךלש קשנה ילכ ןיב לולגל וא ,םיאתמה קשנה רפסמ לע הציחלב קשנ ףילחהל רשפא"
+
+msgid "DeathMatch.DMHints<5>"
+msgstr ".קוש ןרק תועצמאב קוש רודכב םיעגופ רשאכ רצונש יתמצוע ץוציפ אוה קושה ובמוק"
+
+msgid "DeathMatch.DMHints<6>"
+msgstr ".הפופצ הלריפסב ןתוא תוריל ידכ תוטקרה רורחש ינפל ישארה יריה רותפכ לע ץחל ,תוטקרה רגשמ לש יפולחה יריב תוטקר ןעוט התאשכ"
+
+msgid "DeathMatch.DMHints<7>"
+msgstr ".%SHOWSCORES% לע הציחלב תע לכב תואצותה חול תא ריתסהל וא גיצהל רשפא"
+
+msgid "DeathMatch.DMHints<8>"
+msgstr ".ןוכנה העונתה ישקמ ףצר תרזעב ןילנרדא ובמוק ליעפהל לכות ,100-ל עיגמ ןילנרדאה דמ רשאכ .םירחא םיגשיהו םיביוא תגירה רובע ןילנרדא לבקמ התא"
+
+msgid "DeathMatch.DMHints<9>"
+msgstr ".תוישיא תוקיטסיטטס גיצי %SHOWSTATS%"
+
+msgid "DeathMatch.DMHints<10>"
+msgstr ".תקיודמ היירי תרזעב ביואה לש רמידיר יליט ליפהל רשפא"
+
+msgid "DeathMatch.DMHints<11>"
+msgstr ".םירחא םינקחשל טסקט תועדוה חולשל ידכ ךתעדוה תא דלקהו %TALK% לע ץחל"
+
+msgid "DeathMatch.DMHints<12>"
+msgstr ".%SPEECHMENUTOGGLE% לע הציחלב לוקה טירפת ךרד תורחא לוק תועדוה וא געל תואירק עימשהל רשפא"
+
+msgid "DeathMatch.DMHints<13>"
+msgstr ".ףדממ לופיל לוכי ךניא ,)%DUCK% לש הקזחה ידי-לע( תופפוכתה ןמזב"
+
+msgid "DeathMatch.Description"
+msgstr ".חצנמ רתויב הובגה תוגירהה רפסמ םע ןקחשה .גרהית וא גורה — םלוכ דגנ םלוכ"
+
+msgid "DestroyableObjective.ObjectiveName"
+msgstr "הדמשהל תנתינ הרטמ"
+
+msgid "DestroyableObjective.ObjectiveDescription"
+msgstr ".התוא תיבשהל ידכ הרטמה תא דמשה"
+
+msgid "DestroyableObjective.Objective_Info_Attacker"
+msgstr "הרטמ דמשה"
+
+msgid "DestroyableObjective.Objective_Info_Defender"
+msgstr "הרטמה לע ןגה"
+
+msgid "FemaleAnnouncer.AnnouncerName"
+msgstr "הבקנ"
+
+msgid "FirstBloodMessage.FirstBloodString"
+msgstr "!ןושאר םד"
+
+msgid "GameObjective.DestructionMessage"
+msgstr "!התבשוה הרטמה"
+
+msgid "GameObjective.LocationPrefix"
+msgstr "דיל"
+
+msgid "GameObjective.ObjectiveStringSuffix"
+msgstr "הצובקה סיסב "
+
+msgid "GameObjective.ObjectiveDescription"
+msgstr ".הרטמ תבשה"
+
+msgid "GameObjective.Objective_Info_Attacker"
+msgstr "הרטמ תבשה"
+
+msgid "GameObjective.Objective_Info_Defender"
+msgstr "הרטמה לע ןגה"
+
+msgid "GameObjective.UseDescription"
+msgstr "שמתשה"
+
+msgid "HoldObjective.ObjectiveName"
+msgstr "הקזחה תרטמ"
+
+msgid "HoldObjective.ObjectiveDescription"
+msgstr ".התוא תיבשהל ידכ הרטמה תא קזחהו עג"
+
+msgid "HoldObjective.Objective_Info_Attacker"
+msgstr "הרטמ קזחה"
+
+msgid "KeyPickup.PickupMessage"
+msgstr ".חתפמ תפסא"
+
+msgid "KillingSpreeMessage.EndSpreeNote"
+msgstr " לש תוגירהה ףצר תא רצע "
+
+msgid "KillingSpreeMessage.EndSelfSpree"
+msgstr "!ומצע תא גרה אוהש דע בוט הארנ"
+
+msgid "KillingSpreeMessage.EndFemaleSpree"
+msgstr "!המצע תא הגרה איהש דע בוט התארנ"
+
+msgid "KillingSpreeMessage.SpreeNote[0]"
+msgstr "!תוגירה ףצרב"
+
+msgid "KillingSpreeMessage.SpreeNote[1]"
+msgstr "!ףוריטב"
+
+msgid "KillingSpreeMessage.SpreeNote[2]"
+msgstr "!טלוש"
+
+msgid "KillingSpreeMessage.SpreeNote[3]"
+msgstr "!הריצעל ןתינ יתלב"
+
+msgid "KillingSpreeMessage.SpreeNote[4]"
+msgstr "!יהולא"
+
+msgid "KillingSpreeMessage.SpreeNote[5]"
+msgstr "!ירמגל ףרוטמ"
+
+msgid "KillingSpreeMessage.SelfSpreeNote[0]"
+msgstr "!תוגירה ףצר"
+
+msgid "KillingSpreeMessage.SelfSpreeNote[1]"
+msgstr "!ףוריט"
+
+msgid "KillingSpreeMessage.SelfSpreeNote[2]"
+msgstr "!טלוש"
+
+msgid "KillingSpreeMessage.SelfSpreeNote[3]"
+msgstr "!הריצעל ןתינ יתלב"
+
+msgid "KillingSpreeMessage.SelfSpreeNote[4]"
+msgstr "!יהולא"
+
+msgid "KillingSpreeMessage.SelfSpreeNote[5]"
+msgstr "!ירמגל ףרוטמ"
+
+msgid "LastSecondMessage.LastSecondRed"
+msgstr "!םימודאה לש ןורחאה עגרב הלצה"
+
+msgid "LastSecondMessage.LastSecondBlue"
+msgstr "!םילוחכה לש ןורחאה עגרב הלצה"
+
+msgid "MaleAnnouncer.AnnouncerName"
+msgstr "רכז"
+
+msgid "MessageTrigger.Message"
+msgstr "ילש העדוהה"
+
+msgid "MutBerserk.FriendlyName"
+msgstr "לע-קרזרב"
+
+msgid "MutBerserk.Description"
+msgstr ".ףוריטב םיקזחו םיריהמ םיקשנה"
+
+msgid "MutBigHead.FriendlyName"
+msgstr "לודג שאר"
+
+msgid "MutBigHead.Description"
+msgstr ".קחשמ התא בוט המכב יולת שארה לדוג"
+
+msgid "MutGameSpeed.FriendlyName"
+msgstr "קחשמ תוריהמ"
+
+msgid "MutGameSpeed.Description"
+msgstr ".קחשמה תוריהמ תא הנש"
+
+msgid "MutLowGrav.FriendlyName"
+msgstr "הכומנ הדיבכ"
+
+msgid "MutLowGrav.Description"
+msgstr ".הכומנ הדיבכ"
+
+msgid "MutMovementModifier.FriendlyName"
+msgstr "ריוואב הטילש"
+
+msgid "MutMovementModifier.Description"
+msgstr ".ריוואב םיענ םינקחש ובש ןפואה תא הנש"
+
+msgid "ProximityObjective.ObjectiveName"
+msgstr "הברק תרטמ"
+
+msgid "ProximityObjective.ObjectiveDescription"
+msgstr ".התוא תיבשהל ידכ הרטמב עג"
+
+msgid "ProximityObjective.Objective_Info_Attacker"
+msgstr "הרטמב עג"
+
+msgid "SexyFemaleAnnouncer.AnnouncerName"
+msgstr "Sexy"
+
+msgid "SquadAI.SupportString"
+msgstr "עייסמ"
+
+msgid "SquadAI.DefendString"
+msgstr "ןגמ"
+
+msgid "SquadAI.AttackString"
+msgstr "ףקות"
+
+msgid "SquadAI.HoldString"
+msgstr "הדמע קיזחמ"
+
+msgid "SquadAI.FreelanceString"
+msgstr "ישפוח"
+
+msgid "StartupMessage.Stage[0]"
+msgstr ".םירחאה םינקחשל ןיתממ"
+
+msgid "StartupMessage.Stage[1]"
+msgstr ".ןכומ התא .תונכומ תותואל ןיתממ"
+
+msgid "StartupMessage.Stage[2]"
+msgstr "3...ליחתהל דמוע קחשמה"
+
+msgid "StartupMessage.Stage[3]"
+msgstr "2...ליחתהל דמוע קחשמה"
+
+msgid "StartupMessage.Stage[4]"
+msgstr "1...ליחתהל דמוע קחשמה"
+
+msgid "StartupMessage.Stage[5]"
+msgstr "!ליחתה קחשמה"
+
+msgid "StartupMessage.Stage[6]"
+msgstr "!ליחתה קחשמה"
+
+msgid "StartupMessage.Stage[7]"
+msgstr "!הכראה"
+
+msgid "StartupMessage.NotReady"
+msgstr "![Fire] ץחל .ןכומ ךניא"
+
+msgid "StartupMessage.SinglePlayer"
+msgstr "!קחשמל ףרטצהל ידכ [Fire] ץחל"
+
+msgid "TeamGame.NearString"
+msgstr "דיל"
+
+msgid "TeamGame.BareHanded"
+msgstr "תוקיר םיידיב"
+
+msgid "TeamGame.TGPropsDisplayText[0]"
+msgstr "תוצובק םינזאמ םיטוב"
+
+msgid "TeamGame.TGPropsDisplayText[1]"
+msgstr "תוצובק םינזאמ םינקחש"
+
+msgid "TeamGame.TGPropsDisplayText[2]"
+msgstr "תיתודידי שא תמצוע"
+
+msgid "TeamGame.TGPropsDisplayText[3]"
+msgstr "תוצובק ןיב יטרפ טא׳צ"
+
+msgid "TeamGame.TGPropsDisplayText[4]"
+msgstr "יברמ הצובק לדוג"
+
+msgid "TeamGame.TGPropDescText[0]"
+msgstr ".תוצובקה ןיב ןוזיא לע רומשל ידכ הצובק ופילחי וא ופרטצי םיטוב"
+
+msgid "TeamGame.TGPropDescText[1]"
+msgstr ".םיסנכנ םה רשאכ רתוי הנטקה הצובקל ףרטצהל םיצלאנ םינקחש"
+
+msgid "TeamGame.TGPropDescText[2]"
+msgstr ".הזל הז םורגל הצובק התואמ םינקחש םילוכי קזנ המכ עבוק"
+
+msgid "TeamGame.TGPropDescText[3]"
+msgstr ".יטרפ טא׳צ רדח ותואל ףרטצהל םיאשר תובירי תוצובק ירבח םא עבוק"
+
+msgid "TeamGame.TGPropDescText[4]"
+msgstr ".הצובק לכב יברמה םינקחשה רפסמ"
+
+msgid "TeamGame.TGHints<0>"
+msgstr ".תלביקש טא׳צה תועדוה לכ םע ןולח גיצהל ידכ %INGAMECHAT%-ב שמתשהל רשפא ,ןקחש לש טא׳צ תעדוה תספספ םא"
+
+msgid "TeamGame.TGHints<1>"
+msgstr ".ולש Link Gun-ל יתועמשמ קוזיח לבקמ הצובקה רבח ,רוביחה ןמזב .Link Gun םיאשונש הצובק ירבחל רבחתהל ידכ Link Gun-ה לש יפולחה יריה ןרקב שמתשה"
+
+msgid "TeamGame.TGHints<2>"
+msgstr ".%THROWWEAPON% לע הציחלב הצובק רבחל ךלש יחכונה קשנה תא קורזל רשפא"
+
+msgid "TeamGame.TGHints<3>"
+msgstr ".הליגרה הבוהצה האושמה םוקמב שארה לעמ הקורי הצובק תאושמב ונמוסי Link Gun-ב םידיוצמש הצובק ירבח"
+
+msgid "TeamGame.TGHints<4>"
+msgstr ".ךלש הצובקה םע ילוק טא׳צב רבדל ידכ %VOICETALK% לע ץחל"
+
+msgid "TeamGame.TGHints<5>"
+msgstr ".הצובקב םירחאה םינקחשל טסקט תועדוה חולשל ידכ ךתעדוה תא דלקהו %TEAMTALK% לע ץחל"
+
+msgid "TeamGame.TGHints<6>"
+msgstr ".טסקט תועדוה לש תילוקה הארקהה תנוכת תא עמשה תורדגה טירפתב ליעפהל רשפא"
+
+msgid "TeamGame.Description"
+msgstr ".תחצנמ רתוי הובגה ללוכה תוגירהה רפסמ םע הצובקה .ברקה הדשב תונוילע לע תודדומתמ תוצובק יתש"
+
+msgid "TeamVoiceReplicationInfo.PublicChannelNames<0>"
+msgstr "ירוביצ"
+
+msgid "TeamVoiceReplicationInfo.PublicChannelNames<1>"
+msgstr "ימוקמ"
+
+msgid "TeamVoiceReplicationInfo.PublicChannelNames<2>"
+msgstr "יתצובק"
+
+msgid "TimerMessage.CountDownTrailer"
+msgstr "..."
+
+msgid "TriggeredObjective.ObjectiveName"
+msgstr "לעפומ דעי"
+
+msgid "TriggeredObjective.ObjectiveDescription"
+msgstr ".ותיבשהל ידכ דעיה תא לעפה"
+
+msgid "TriggeredObjective.Objective_Info_Attacker"
+msgstr "דעיה תא לעפה"
+
+msgid "TriggeredObjective.Objective_Info_Defender"
+msgstr "דעיה לע ןגה"
+
+msgid "UTClassicAnnouncer.AnnouncerName"
+msgstr "Classic UT"
+
+msgid "UnrealMPGameInfo.MPGIPropsDisplayText[0]"
+msgstr "םינקחש םומינימ"
+
+msgid "UnrealMPGameInfo.MPGIPropsDisplayText[1]"
+msgstr "קחשמה ףוסב היהשה"
+
+msgid "UnrealMPGameInfo.MPGIPropsDisplayText[2]"
+msgstr "םיטוב בצמ"
+
+msgid "UnrealMPGameInfo.MPGIPropsDisplayText[3]"
+msgstr "יטרפ טא'צ רשפא"
+
+msgid "UnrealMPGameInfo.MPGIPropDescText[0]"
+msgstr ".קחשמב קחשי הזה םיפתתשמה רפסמ תוחפלש חיטבהל ידכ ךירצ םא תרשה תא ואלמי םיטוב"
+
+msgid "UnrealMPGameInfo.MPGIPropDescText[1]"
+msgstr ".האבה הפמל רבעמה ינפל קחשמה םויס רחאל ןיתמהל ןמז המכ"
+
+msgid "UnrealMPGameInfo.MPGIPropDescText[2]"
+msgstr ".קחשמב םיטובה רפסמ עבקיי דציכ עבוק"
+
+msgid "UnrealMPGameInfo.MPGIPropDescText[3]"
+msgstr ".הז תרשב םייטרפ טא'צ ירדחל ףרטצהלו רוציל םישרומ תוחוקל םאה טלוש"
+
+msgid "UnrealMPGameInfo.BotModeText"
+msgstr "םיטובה לגסב שמתשה;2;הפמה לש לדחמה תורירבב שמתשה;1;רפסמ עבק;0"
+
+msgid "UnrealMPGameInfo.SPBotText"
+msgstr "םיטוב רפסמ"
+
+msgid "UnrealMPGameInfo.MPBotText"
+msgstr "םינקחש םומינימ"
+
+msgid "UnrealMPGameInfo.SPBotDesc"
+msgstr ".ךלש קחשמל ופרטציש םיטובה רפסמ תא עבק"
+
+msgid "UnrealMPGameInfo.MPBotDesc"
+msgstr ".קחשמב קחשי הזה םיפתתשמה רפסמ תוחפלש חיטבהל ידכ ךירצ םא תרשה תא ואלמי םיטוב"
+
+msgid "UnrealMPGameInfo.BotOptions[0]"
+msgstr "רפסמ עבק"
+
+msgid "UnrealMPGameInfo.BotOptions[1]"
+msgstr "הפמה לש לדחמה תורירבב שמתשה"
+
+msgid "UnrealMPGameInfo.BotOptions[2]"
+msgstr "םיטובה לגסב שמתשה"
+
+msgid "UnrealMPGameInfo.BotOptions[3]"
+msgstr "םיטוב דגנ םינקחש"
+
+msgid "UseObjective.ObjectiveDescription"
+msgstr ".ותיבשהל ידכ וב שמתשהו דעיה לא עגה"
+
+msgid "UseObjective.Objective_Info_Attacker"
+msgstr "דעיב שמתשה"

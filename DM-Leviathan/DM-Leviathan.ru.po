@@ -1,0 +1,45 @@
+msgid ""
+msgstr ""
+"Language: ru\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain\n"
+"Content-Transfer-Encoding: 8bit; charset=UTF-8\n"
+
+msgid "LevelInfo0.Title"
+msgstr "Leviathan"
+
+msgid "LevelSummary.Title"
+msgstr "Leviathan"
+
+msgid "ZoneInfo0.LocationName"
+msgstr "Северо-Восточный верхний коридор"
+
+msgid "ZoneInfo1.LocationName"
+msgstr "Главный зал"
+
+msgid "ZoneInfo10.LocationName"
+msgstr "Северо-Восточный коридор"
+
+msgid "ZoneInfo2.LocationName"
+msgstr "Северо-Восточный верхний коридор"
+
+msgid "ZoneInfo3.LocationName"
+msgstr "Северо-Западный коридор"
+
+msgid "ZoneInfo4.LocationName"
+msgstr "Западная камера"
+
+msgid "ZoneInfo5.LocationName"
+msgstr "Юго-Западный коридор"
+
+msgid "ZoneInfo6.LocationName"
+msgstr "Юго-Западный верхний коридор"
+
+msgid "ZoneInfo7.LocationName"
+msgstr "Юго-Восточный верхний коридор"
+
+msgid "ZoneInfo8.LocationName"
+msgstr "Юго-Восточный коридор"
+
+msgid "ZoneInfo9.LocationName"
+msgstr "Восточная камера"

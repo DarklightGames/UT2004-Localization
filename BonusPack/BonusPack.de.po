@@ -1,0 +1,183 @@
+msgid ""
+msgstr ""
+"Language: de\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain\n"
+"Content-Transfer-Encoding: 8bit; charset=UTF-8\n"
+
+msgid "ComboCrate.ExecMessage"
+msgstr "Getarnt!"
+
+msgid "ComboMiniMe.ExecMessage"
+msgstr "Geschrumpft!"
+
+msgid "DamTypeMutant.DeathString"
+msgstr "%o hat eine fatale Mutation durchgemacht!"
+
+msgid "DamTypeMutant.FemaleSuicide"
+msgstr "%o hat eine fatale Mutation durchgemacht!"
+
+msgid "DamTypeMutant.MaleSuicide"
+msgstr "%o hat eine fatale Mutation durchgemacht!"
+
+msgid "HudLMS.LivesRemainingString"
+msgstr "Restliche Leben"
+
+msgid "HudLMS.PlayersRemainString"
+msgstr "Restliche Spieler --"
+
+msgid "HudMutant.MutantRangeFontName"
+msgstr "UT2003Fonts.FontMono"
+
+msgid "HudMutant.BottomFeederText"
+msgstr "SCHLUSSLICHT"
+
+msgid "LMSMessage.YouAreCamperMessage"
+msgstr "Sie campen!"
+
+msgid "LMSMessage.SomeoneIsCamperMessage"
+msgstr " "
+
+msgid "LMSMessage.SomeoneIsCamperMessageTrailer"
+msgstr "campt!"
+
+msgid "MutCrateCombo.CamoDisplayText"
+msgstr "Tarnungs-Kombo"
+
+msgid "MutCrateCombo.MiniDisplayText"
+msgstr "Schrumpf-Kombo"
+
+msgid "MutCrateCombo.CamoDescText"
+msgstr "Bei Aktivierung tarnt diese Adrenalin-Kombo Sie mit der holografischen Projektion eines Felsens oder eines Gebäudeteils."
+
+msgid "MutCrateCombo.MiniDescText"
+msgstr "Bei Aktivierung macht diese Adrenalin-Kombo Sie kleiner."
+
+msgid "MutCrateCombo.FriendlyName"
+msgstr "Bonus-Kombos"
+
+msgid "MutCrateCombo.Description"
+msgstr "Fügt die Schrumpf-Kombo (LLLL) und die Tarnungs-Kombo (RRRR) hinzu."
+
+msgid "MutantMessage.YouAreMutantMessage"
+msgstr "Sie sind mutiert!"
+
+msgid "MutantMessage.SomeoneIsMutantMessage"
+msgstr " "
+
+msgid "MutantMessage.SomeoneIsMutantMessageTrailer"
+msgstr "ist mutiert!"
+
+msgid "MutantMessage.FFAMessage"
+msgstr "Erster Treffer verursacht Mutation!"
+
+msgid "MutantMessage.BottomFeederMessage"
+msgstr "Sie sind das Schlusslicht!"
+
+msgid "MutantMessage.NotBottomFeederMessage"
+msgstr "Kein Schlusslicht mehr!"
+
+msgid "MutantNameMessage.BottomFeederMesg"
+msgstr "(SCHLUSSLICHT)"
+
+msgid "ScoreBoardLMS.LivesText"
+msgstr "LEBEN"
+
+msgid "Tab_IALastManStanding.IARulesExtraLives.Caption"
+msgstr "Töten bringt Gesundheit"
+
+msgid "Tab_IALastManStanding.IARulesExtraLives.Hint"
+msgstr "Ist diese Option ausgewählt, wird ein Teil der Gesundheit des Spielers mit jedem Kill wiederhergestellt."
+
+msgid "Tab_IALastManStanding.IARulesLMSAllowAdrenaline.Caption"
+msgstr "Adrenalin erlauben"
+
+msgid "Tab_IALastManStanding.IARulesLMSAllowAdrenaline.Hint"
+msgstr "Wenn ausgewählt, können Spieler Adrenalin verwenden."
+
+msgid "Tab_IALastManStanding.IARulesLMSAllowPickups.Caption"
+msgstr "Pickups zulassen"
+
+msgid "Tab_IALastManStanding.IARulesLMSAllowPickups.Hint"
+msgstr "Ist diese Option ausgewählt, sind Pickups erlaubt."
+
+msgid "Tab_IALastManStanding.IARulesSuperWeaps.Caption"
+msgstr "Superwaffen erlauben"
+
+msgid "Tab_IALastManStanding.IARulesSuperWeaps.Hint"
+msgstr "Ist diese Option ausgewählt, sind Superwaffen-Pickups erlaubt."
+
+msgid "Tab_IAMutant.TargetScoreString"
+msgstr "Punktelimit"
+
+msgid "Tab_IAMutant.IARulesBottomFeeders.Caption"
+msgstr "Schlusslicht"
+
+msgid "Tab_IAMutant.IARulesBottomFeeders.Hint"
+msgstr "Wenn ausgewählt, kann/können der/die Spieler mit dem niedrigsten Rang jeden töten."
+
+msgid "xLastManStandingGame.LMSPropsDisplayText[0]"
+msgstr "Camping-Schwelle"
+
+msgid "xLastManStandingGame.LMSPropsDisplayText[1]"
+msgstr "Camper-Warnintervall"
+
+msgid "xLastManStandingGame.LMSPropsDisplayText[2]"
+msgstr "Gesundheit für Kills bekommen"
+
+msgid "xLastManStandingGame.LMSPropsDisplayText[3]"
+msgstr "Superwaffen erlauben"
+
+msgid "xLastManStandingGame.LMSPropsDisplayText[4]"
+msgstr "Camper-Alarm"
+
+msgid "xLastManStandingGame.LMSPropsDisplayText[5]"
+msgstr "Pickups zulassen"
+
+msgid "xLastManStandingGame.LMSPropsDisplayText[6]"
+msgstr "Adrenalin erlauben"
+
+msgid "xLastManStandingGame.LMSPropsDisplayText[7]"
+msgstr "Volle Munition"
+
+msgid "xLastManStandingGame.LMSPropDescText[0]"
+msgstr "Bestimmt, wie lange ein Spieler an einer Stelle stehen bleiben kann, bevor eine Camper-Warnung ausgelöst wird."
+
+msgid "xLastManStandingGame.LMSPropDescText[1]"
+msgstr "Gibt an, wie oft die Camper-Warnung wiedergegeben wird."
+
+msgid "xLastManStandingGame.LMSPropDescText[2]"
+msgstr "Wenn diese Option aktiviert ist, erhält der Spieler Gesundheit, nachdem er einen anderen Spieler getötet hat."
+
+msgid "xLastManStandingGame.LMSPropDescText[3]"
+msgstr "Wenn ausgewählt, sind Superwaffen im Arsenal des Spielers enthalten."
+
+msgid "xLastManStandingGame.LMSPropDescText[4]"
+msgstr "Ist diese Option aktiviert, wird ein Alarm ausgelöst, wenn ein Spieler sich zu lange an einer Position aufhält."
+
+msgid "xLastManStandingGame.LMSPropDescText[5]"
+msgstr "Wenn ausgewählt, sind Pickups in der Map verfügbar."
+
+msgid "xLastManStandingGame.LMSPropDescText[6]"
+msgstr "Wenn ausgewählt, werden Adrenalin-Kombos aktiviert."
+
+msgid "xLastManStandingGame.LMSPropDescText[7]"
+msgstr "Wenn diese Option aktiviert ist, beginnen die Spieler mit voller Munition für alle Waffen."
+
+msgid "xLastManStandingGame.GameName"
+msgstr "Last Man Standing"
+
+msgid "xLastManStandingGame.Description"
+msgstr "Jeder Spieler beginnt mit einer begrenzten Anzahl an Leben. Ziel ist es, am Ende als letzter Spieler übrig zu bleiben."
+
+msgid "xMutantGame.MutPropText"
+msgstr "Schlusslicht aktivieren"
+
+msgid "xMutantGame.MutDescText"
+msgstr "Wenn diese Option aktiviert ist, ist der Spieler mit dem niedrigsten Punktestand das Schlusslicht und kann andere Spieler töten."
+
+msgid "xMutantGame.GameName"
+msgstr "Mutant"
+
+msgid "xMutantGame.Description"
+msgstr "Der erste Spieler, der einen Frag schafft, wird der Mutant. Er wird von allen anderen gejagt, denn wer den Mutanten tötet, wird selbst zum Mutanten und erlangt übermenschliche Kräfte. Der Spieler mit der niedrigsten Punktzahl ist das Schlusslicht. Er kann aber auch andere Spieler töten."

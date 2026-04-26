@@ -1,0 +1,654 @@
+msgid ""
+msgstr ""
+"Language: he\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain\n"
+"Content-Transfer-Encoding: 8bit; charset=UTF-8\n"
+
+msgid "DefaultMapListLoader.UseMapListPropsDisplayText"
+msgstr "תופמ תומישרב שמתשה"
+
+msgid "DefaultMapListLoader.UserMapListPropDescription"
+msgstr ".תופמה תומש לכ תא גיצהל םוקמב תופמ תומישרב שומיש השעיי ,הליעפ וז תורשפא םא"
+
+msgid "KickInfoPage.PingText"
+msgstr "גניפ"
+
+msgid "KickInfoPage.ScoreText"
+msgstr "דוקינ"
+
+msgid "KickInfoPage.IDText"
+msgstr "ןקחש ההזמ"
+
+msgid "KickInfoPage.IPText"
+msgstr "IP תבותכ"
+
+msgid "KickInfoPage.KillsText"
+msgstr "תוגירה"
+
+msgid "KickInfoPage.DeathsText"
+msgstr "תותימ"
+
+msgid "KickInfoPage.SuicidesText"
+msgstr "תויודבאתה"
+
+msgid "KickInfoPage.MultiKillsText"
+msgstr "תובורמ תוגירה"
+
+msgid "KickInfoPage.SpreesText"
+msgstr "הגירה יפצר"
+
+msgid "KickInfoPage.ExitButton.Caption"
+msgstr "רוגס"
+
+msgid "KickInfoPage.PlayerNameLabel.Caption"
+msgstr "ןקחשה םש"
+
+msgid "KickVoteMultiColumnList.ColumnHeadings<0>"
+msgstr "ןקחש םש"
+
+msgid "KickVoteMultiColumnList.ColumnHeadings<1>"
+msgstr "הצובק"
+
+msgid "KickVoteMultiColumnList.ColumnHeadings<2>"
+msgstr "ההזמ"
+
+msgid "KickVoteMultiColumnList.ColumnHeadings<3>"
+msgstr "תולוק"
+
+msgid "KickVoteMultiColumnList.ColumnHeadingHints<0>"
+msgstr "ןקחשה םש"
+
+msgid "KickVoteMultiColumnList.ColumnHeadingHints<1>"
+msgstr "ןקחשה לש הצובקה"
+
+msgid "KickVoteMultiColumnList.ColumnHeadingHints<2>"
+msgstr "ןקחשה לש ההזמה רפסמ"
+
+msgid "KickVoteMultiColumnList.ColumnHeadingHints<3>"
+msgstr ".הז ןקחש דגנ ומשרנש החדהה תולוק רפסמ"
+
+msgid "KickVoteMultiColumnListBox.RCMenu.ContextItems<0>"
+msgstr "הז ןקחש חידהל עבצה"
+
+msgid "KickVoteMultiColumnListBox.RCMenu.ContextItems<1>"
+msgstr "ןקחש יטרפ גצה"
+
+msgid "KickVoteMultiColumnListBox.RCMenu.ContextItems<2>"
+msgstr "תרשהמ חדה [Admin]"
+
+msgid "KickVoteMultiColumnListBox.RCMenu.ContextItems<3>"
+msgstr "תרשהמ םוסח [Admin]"
+
+msgid "KickVotingPage.lmsgKickVotingDisabled"
+msgstr ".תרשה להנמ ידי-לע התבשוה החדה תעבצה ,החילס"
+
+msgid "KickVotingPage.WindowName"
+msgstr "החדה תעבצה"
+
+msgid "KickVotingPage.InfoButton.Caption"
+msgstr "עדימ"
+
+msgid "KickVotingPage.KickButton.Caption"
+msgstr "חדה"
+
+msgid "MapInfoPage.MessageNoInfo"
+msgstr "!ןימז עדימ ןיא"
+
+msgid "MapInfoPage.AuthorText"
+msgstr "רבחמ"
+
+msgid "MapInfoPage.PlayerText"
+msgstr "םינקחש"
+
+msgid "MapInfoPage.lmsgLevelPreviewUnavailable"
+msgstr "הנימז הניא הפמה לש המידקמ הגוצת"
+
+msgid "MapInfoPage.MapAuthorLabel.Caption"
+msgstr "רבחמ"
+
+msgid "MapInfoPage.MapPlayersLabel.Caption"
+msgstr "םינקחש"
+
+msgid "MapInfoPage.NoPreview.Caption"
+msgstr "המידקמ הגוצת ןיא"
+
+msgid "MapVoteCountMultiColumnList.ColumnHeadings<0>"
+msgstr "קחשמ גוס"
+
+msgid "MapVoteCountMultiColumnList.ColumnHeadings<1>"
+msgstr "הפמ םש"
+
+msgid "MapVoteCountMultiColumnList.ColumnHeadings<2>"
+msgstr "תולוק"
+
+msgid "MapVoteCountMultiColumnList.ColumnHeadingHints<0>"
+msgstr "קחשמה גוס"
+
+msgid "MapVoteCountMultiColumnList.ColumnHeadingHints<1>"
+msgstr "הפמה םש"
+
+msgid "MapVoteCountMultiColumnList.ColumnHeadingHints<2>"
+msgstr "וז הפמל ומשרנש תולוקה רפסמ"
+
+msgid "MapVoteCountMultiColumnListBox.RCMenu.ContextItems<0>"
+msgstr "וז הפמ רובע עבצה"
+
+msgid "MapVoteCountMultiColumnListBox.RCMenu.ContextItems<1>"
+msgstr "רואיתו ךסמ םוליצ גצה"
+
+msgid "MapVoteFooter.AcceptButton.Caption"
+msgstr "רשא"
+
+msgid "MapVoteFooter.AcceptButton.Hint"
+msgstr "םיפסונ םייוניש עיצהל הצור ךניאו תורדגהה לכמ הצורמ התאש רחאל ץחל"
+
+msgid "MapVoteFooter.ChatEditbox.Caption"
+msgstr "רומא"
+
+msgid "MapVoteFooter.CloseButton.Caption"
+msgstr "רוגס"
+
+msgid "MapVoteFooter.MapvoteFooterBackground.Caption"
+msgstr "טא'צ"
+
+msgid "MapVoteFooter.SubmitButton.Caption"
+msgstr "חלש"
+
+msgid "MapVoteGameConfigPage.lmsgNew"
+msgstr "שדח"
+
+msgid "MapVoteGameConfigPage.lmsgAdd"
+msgstr "ףסוה"
+
+msgid "MapVoteGameConfigPage.WindowName"
+msgstr "תופמ תעבצהל קחשמ יגוס תרוצת"
+
+msgid "MapVoteGameConfigPage.AcronymEditBox.Caption"
+msgstr "רוציק"
+
+msgid "MapVoteGameConfigPage.AcronymEditBox.Hint"
+msgstr ".העבצהה תועדוהב הפמה םשל ףסוותי אוה .קחשמה תרוצת תא םיהזמה תובית ישאר וא רצק רואית ,רוציק"
+
+msgid "MapVoteGameConfigPage.DefaultCheckBox.Caption"
+msgstr "לדחמ תרירב"
+
+msgid "MapVoteGameConfigPage.DefaultCheckBox.Hint"
+msgstr "תרשה תא ובזעי םינקחשה לכ םא לדחמה תרירב היהת הרחבנש קחשמה תרוצת"
+
+msgid "MapVoteGameConfigPage.DeleteButton.Caption"
+msgstr "קחמ"
+
+msgid "MapVoteGameConfigPage.DeleteButton.Hint"
+msgstr ".הרחבנש קחשמה תרוצת תא קחמ"
+
+msgid "MapVoteGameConfigPage.GameClassComboBox.Caption"
+msgstr "קחשמ תקלחמ"
+
+msgid "MapVoteGameConfigPage.GameClassComboBox.Hint"
+msgstr ".תרחבנה קחשמה תרוצת רובע קחשמ גוס רחב"
+
+msgid "MapVoteGameConfigPage.GameConfigListBox.Hint"
+msgstr ".הקיחמל וא הכירעל קחשמ תרוצת רחב"
+
+msgid "MapVoteGameConfigPage.GameTitleEditBox.Caption"
+msgstr "קחשמה תרתוכ"
+
+msgid "MapVoteGameConfigPage.GameTitleEditBox.Hint"
+msgstr ".קחשמה תרוצתל תישיא תמאתומ תרתוכ ןזה"
+
+msgid "MapVoteGameConfigPage.MutatorListBox.Hint"
+msgstr ".וזה קחשמה תרוצת םע ןעטיהל ךירצש Mutator לכ רחב"
+
+msgid "MapVoteGameConfigPage.NewButton.Caption"
+msgstr "שדח"
+
+msgid "MapVoteGameConfigPage.NewButton.Hint"
+msgstr ".השדח קחשמ תרוצת רוצ"
+
+msgid "MapVoteGameConfigPage.ParameterEditBox.Caption"
+msgstr "םירטמרפ"
+
+msgid "MapVoteGameConfigPage.ParameterEditBox.Hint"
+msgstr ")4=MinPlayers,4=: GoalScoreהמגודל( .קיספב םהיניב דירפהל שי .םיכרע םע קחשמה לש םירטמרפ תמישר )םדקתמ("
+
+msgid "MapVoteGameConfigPage.PrefixEditBox.Caption"
+msgstr "הפמ תומודיק"
+
+msgid "MapVoteGameConfigPage.PrefixEditBox.Hint"
+msgstr ".םיקיספב ןהיניב דירפהל שי .תופמ תומש לש תומודיק תמישר"
+
+msgid "MapVoteGameConfigPage.SBList.Caption"
+msgstr "קחשמ יגוס"
+
+msgid "MapVoteGameConfigPage.SBList2.Caption"
+msgstr "קחשמ ינשמ"
+
+msgid "MapVoteMapListConfigPage.sbCaption"
+msgstr "תופמ בבס תמישר"
+
+msgid "MapVoteMapListConfigPage.WindowName"
+msgstr "תופמ תעבצה תמישר תרוצת"
+
+msgid "MapVoteMapListConfigPage.MapListCheckBox.Caption"
+msgstr "תופמ בבס תמישרב שמתשה"
+
+msgid "MapVoteMapListConfigPage.MapListCheckBox.Hint"
+msgstr ".תמודיקה תועצמאב וא וניוצש תופמה תומישר ךותמ תופמ תומש ןעט"
+
+msgid "MapVoteMapListConfigPage.MapListListBox.Hint"
+msgstr ".תופמ תומש ןועטל שי ונממש תופמ תמישר גוס לכ רחב"
+
+msgid "MapVoteMapListConfigPage.MapListLoaderPrefixEditBox.Caption"
+msgstr "הפמ תומודיק"
+
+msgid "MapVoteMapListConfigPage.MapListLoaderPrefixEditBox.Hint"
+msgstr ".םיקיספב דירפהל שי ,תחאמ רתוי שי םא .תופמ תומש לש תומודיק תמישר"
+
+msgid "MapVoteMultiColumnList.ColumnHeadings<0>"
+msgstr "הפמ םש"
+
+msgid "MapVoteMultiColumnList.ColumnHeadings<1>"
+msgstr "הקחוש"
+
+msgid "MapVoteMultiColumnList.ColumnHeadings<2>"
+msgstr "ףצר"
+
+msgid "MapVoteMultiColumnList.ColumnHeadingHints<0>"
+msgstr "הפמה םש"
+
+msgid "MapVoteMultiColumnList.ColumnHeadingHints<1>"
+msgstr ".הקחוש הפמהש םימעפה רפסמ"
+
+msgid "MapVoteMultiColumnList.ColumnHeadingHints<2>"
+msgstr ".הנורחאל הקחוש וזה הפמהש זאמ וקחושש םיקחשמה רפסמ רמולכ ,ףצרה"
+
+msgid "MapVoteMultiColumnListBox.RCMenu.ContextItems<0>"
+msgstr "וז הפמ רובע עבצה"
+
+msgid "MapVoteMultiColumnListBox.RCMenu.ContextItems<1>"
+msgstr "רואיתו ךסמ םוליצ גצה"
+
+msgid "MapVotingPage.lmsgMapVotingDisabled"
+msgstr ".תרשה להנמ ידי-לע התבשוה תופמ תעבצה ,החילס"
+
+msgid "MapVotingPage.lmsgReplicationNotFinished"
+msgstr ".רתוי רחואמ בוש הסנ .תעצבתמ ןיידע תופמה ינותנ תדרוה"
+
+msgid "MapVotingPage.lmsgMapDisabled"
+msgstr ".תתבשומ הרחבנש הפמה"
+
+msgid "MapVotingPage.lmsgTotalMaps"
+msgstr "לוכה ךסב תופמ %%mapcount"
+
+msgid "MapVotingPage.lmsgMode[0]"
+msgstr "בור בצמ"
+
+msgid "MapVotingPage.lmsgMode[1]"
+msgstr "החדהו בור בצמ"
+
+msgid "MapVotingPage.lmsgMode[2]"
+msgstr "דוקינ בצמ"
+
+msgid "MapVotingPage.lmsgMode[3]"
+msgstr "החדהו דוקינ בצמ"
+
+msgid "MapVotingPage.lmsgMode[4]"
+msgstr "הריבצו בור בצמ"
+
+msgid "MapVotingPage.lmsgMode[5]"
+msgstr "החדהו הריבצ ,בור בצמ"
+
+msgid "MapVotingPage.lmsgMode[6]"
+msgstr "הריבצו דוקינ בצמ"
+
+msgid "MapVotingPage.lmsgMode[7]"
+msgstr "החדהו הריבצ ,דוקינ בצמ"
+
+msgid "MapVotingPage.WindowName"
+msgstr "תופמ תעבצה"
+
+msgid "MapVotingPage.GameTypeCombo.Caption"
+msgstr ":קחשמ גוס ןנס"
+
+msgid "MatchConfig.lmsgLoadingMatchProfile"
+msgstr ".תעכ תונעטנ קחשמה תורדגה"
+
+msgid "MatchConfig.lmsgRestoringDefaultProfile"
+msgstr ".לדחמ תרירבכ רדגומה תרשה ליפורפ תא רזחשמ"
+
+msgid "MatchConfig.lmsgDefaultNotAvailable"
+msgstr ".ןימז וניא לדחמה תרירב ליפורפ"
+
+msgid "MatchSetupLoginPage.CancelButton.Caption"
+msgstr "לוטיב"
+
+msgid "MatchSetupLoginPage.LoginButton.Caption"
+msgstr "רבחתה"
+
+msgid "MatchSetupLoginPage.PasswordEditBox.Caption"
+msgstr "המסיס"
+
+msgid "MatchSetupLoginPage.TitleLabel.Caption"
+msgstr "קחשמ תרדגהל תורבחתה"
+
+msgid "MatchSetupLoginPage.UserIDEditBox.Caption"
+msgstr "שמתשמ םש"
+
+msgid "MatchSetupLoginPanel.NoUsernameSpecified"
+msgstr ".שמתשמ םש קפסל ךילע ,קחשמ תרדגהל רבחתהל ידכ"
+
+msgid "MatchSetupLoginPanel.NoPasswordSpecified"
+msgstr ".המסיס קפסל ךילע ,קחשמ תרדגהל רבחתהל ידכ"
+
+msgid "MatchSetupLoginPanel.InvalidLoginText"
+msgstr ".םייוגש המסיסה וא שמתשמה םש - לשכנ תורבחתהה ןויסינ"
+
+msgid "MatchSetupLoginPanel.WaitingForLoginText"
+msgstr "...םיתמואמ ךלש תורבחתהה יטרפש ןמזב ןתמה אנא"
+
+msgid "MatchSetupLoginPanel.LoggedText"
+msgstr "!קחשמה תרדגהל החלצהב תרבחתה"
+
+msgid "MatchSetupLoginPanel.ButtonLoginText"
+msgstr "רבחתה"
+
+msgid "MatchSetupLoginPanel.ButtonLogoutText"
+msgstr "קתנתה"
+
+msgid "MatchSetupLoginPanel.PleaseWaitText"
+msgstr "...תוינש המכ ךשמית האלמה םינותנה תרבעה"
+
+msgid "MatchSetupLoginPanel.PanelCaption"
+msgstr "תורבחתה"
+
+msgid "MatchSetupLoginPanel.CancelButton.Caption"
+msgstr "לוטיב"
+
+msgid "MatchSetupLoginPanel.LoginButton.Caption"
+msgstr "רבחתה"
+
+msgid "MatchSetupLoginPanel.PasswordEditBox.Caption"
+msgstr "המסיס"
+
+msgid "MatchSetupLoginPanel.UserIDEditBox.Caption"
+msgstr "שמתשמ םש"
+
+msgid "MatchSetupMain.PanelCaption"
+msgstr "יללכ"
+
+msgid "MatchSetupMain.CommandLineParamsBox.Caption"
+msgstr "הדוקפה תרושל םיפסונ םירטמרפ"
+
+msgid "MatchSetupMain.CommandLineParamsBox.Hint"
+msgstr ")ילנויצפוא( הדוקפה תרושל םיפסונ םירטמרפ ןייצ"
+
+msgid "MatchSetupMain.DemoRecBox.Caption"
+msgstr "ץבוק םש"
+
+msgid "MatchSetupMain.DemoRecBox.Hint"
+msgstr "הזה קחשמה רובע טילקהל ךנוצרבש ומדה ץבוק םש תא ןזה"
+
+msgid "MatchSetupMain.DemoRecCheckbox.Caption"
+msgstr "המגדה טלקה"
+
+msgid "MatchSetupMain.DemoRecCheckbox.Hint"
+msgstr "הז קחשמ לש תרשה דצב ומד טלקה"
+
+msgid "MatchSetupMain.GameTypeCombo.Caption"
+msgstr "קחשמ גוס"
+
+msgid "MatchSetupMain.GameTypeCombo.Hint"
+msgstr "יחכונה קחשמב שמשיש קחשמה גוס תא רחב"
+
+msgid "MatchSetupMain.TournamentCheckbox.Caption"
+msgstr "רינרוט בצמ"
+
+msgid "MatchSetupMain.TournamentCheckbox.Hint"
+msgstr "ליחתהל לכוי קחשמהש ינפל תרשל םירבוחמ תויהל םיבייח םינקחשה לכ"
+
+msgid "MatchSetupMaps.PanelCaption"
+msgstr "תופמ תמישר"
+
+msgid "MatchSetupMaps.ActiveBackground.Caption"
+msgstr "תוליעפ תופמ"
+
+msgid "MatchSetupMaps.AddAllButton.Caption"
+msgstr "לוכה ףסוה"
+
+msgid "MatchSetupMaps.AddAllButton.Hint"
+msgstr "ךלש תופמה תמישרל תופמה לכ תא ףסוה"
+
+msgid "MatchSetupMaps.AddButton.Caption"
+msgstr "ףסוה"
+
+msgid "MatchSetupMaps.AddButton.Hint"
+msgstr "ךלש תופמה תמישרל ורחבנש תופמה תא ףסוה"
+
+msgid "MatchSetupMaps.InactiveBackground.Caption"
+msgstr "תוליעפ אל תופמ"
+
+msgid "MatchSetupMaps.MoveDownButton.Caption"
+msgstr "הטמל"
+
+msgid "MatchSetupMaps.MoveDownButton.Hint"
+msgstr "המישרב הטמל וז הפמ רבעה"
+
+msgid "MatchSetupMaps.MoveUpButton.Caption"
+msgstr "הלעמל"
+
+msgid "MatchSetupMaps.MoveUpButton.Hint"
+msgstr "המישרב הלעמל וז הפמ רבעה"
+
+msgid "MatchSetupMaps.RemoveAllButton.Caption"
+msgstr "לוכה רסה"
+
+msgid "MatchSetupMaps.RemoveAllButton.Hint"
+msgstr "ךלש תופמה תמישרמ תופמה לכ תא רסה"
+
+msgid "MatchSetupMaps.RemoveButton.Caption"
+msgstr "רסה"
+
+msgid "MatchSetupMaps.RemoveButton.Hint"
+msgstr "ךלש תופמה תמישרמ ורחבנש תופמה תא רסה"
+
+msgid "MatchSetupMutator.PanelCaption"
+msgstr "קחשמ ינשמ"
+
+msgid "MatchSetupMutator.ActiveBackground.Caption"
+msgstr "םיליעפ קחשמ ינשמ"
+
+msgid "MatchSetupMutator.InactiveBackground.Caption"
+msgstr "םיליעפ אל קחשמ ינשמ"
+
+msgid "MatchSetupMutator.MutAddAllButton.Caption"
+msgstr "לוכה ףסוה"
+
+msgid "MatchSetupMutator.MutAddAllButton.Hint"
+msgstr "המישרל Mutators-ה לכ תא ףסוה"
+
+msgid "MatchSetupMutator.MutAddButton.Caption"
+msgstr "ףסוה"
+
+msgid "MatchSetupMutator.MutAddButton.Hint"
+msgstr "המישרל ורחבנש Mutators-ה תא ףסוה"
+
+msgid "MatchSetupMutator.MutRemoveAllButton.Caption"
+msgstr "לוכה רסה"
+
+msgid "MatchSetupMutator.MutRemoveAllButton.Hint"
+msgstr "המישרהמ Mutators-ה לכ תא רסה"
+
+msgid "MatchSetupMutator.MutRemoveButton.Caption"
+msgstr "רסה"
+
+msgid "MatchSetupMutator.MutRemoveButton.Hint"
+msgstr "המישרהמ ורחבנש Mutators-ה תא רסה"
+
+msgid "MatchSetupRules.PanelCaption"
+msgstr "םיללכ"
+
+msgid "PlayerInfoMultiColumnList.ColumnHeadings<0>"
+msgstr "-"
+
+msgid "PlayerInfoMultiColumnList.ColumnHeadings<1>"
+msgstr "-"
+
+msgid "VotingReplicationInfo.lmsgSavedAsDefaultSuccess"
+msgstr "החלצהב לדחמ תרירבכ רמשנ ליפורפה"
+
+msgid "VotingReplicationInfo.lmsgNotAllAccepted"
+msgstr ".ורשאיש םישמתשמה ראשל ןיתממ ,תויחכונה תורדגהה תא תרשיא"
+
+msgid "xVotingHandler.lmsgInvalidPassword"
+msgstr "!הפקת הניא הנזוהש המסיסה"
+
+msgid "xVotingHandler.lmsgMatchSetupPermission"
+msgstr "!קחשמ תרדגהב שמתשהל האשרה ךל ןיא ,החילס"
+
+msgid "xVotingHandler.lmsgKickVote"
+msgstr "%%playername2 דגנ החדה תעבצה ביצה %%playername1"
+
+msgid "xVotingHandler.lmsgAnonymousKickVote"
+msgstr "%%playername דגנ החדה תעבצה הבצוה"
+
+msgid "xVotingHandler.lmsgKickVoteAdmin"
+msgstr "!תרשה להנמ דגנ החדה תעבצה שיגהל הסינ %%playername"
+
+msgid "xVotingHandler.lmsgMapWon"
+msgstr "!החצינ %%mapname"
+
+msgid "xVotingHandler.lmsgMidGameVote"
+msgstr "!!!!קחשמה עצמאב הפמ תעבצה הלחה"
+
+msgid "xVotingHandler.lmsgSpectatorsCantVote"
+msgstr ".עיבצהל םילוכי םניא םיפוצ ,החילס"
+
+msgid "xVotingHandler.lmsgMapVotedFor"
+msgstr "%%mapname רובע עיבצה %%playername"
+
+msgid "xVotingHandler.lmsgMapVotedForWithCount"
+msgstr "%%mapname רובע תולוק %%votecount ביצה %%playername"
+
+msgid "xVotingHandler.PropsDisplayText[0]"
+msgstr "תופמ תעבצה רשפא"
+
+msgid "xVotingHandler.PropsDisplayText[1]"
+msgstr "תיטמוטוא GUI חתפ"
+
+msgid "xVotingHandler.PropsDisplayText[2]"
+msgstr "תואצותה חול תייהשה"
+
+msgid "xVotingHandler.PropsDisplayText[3]"
+msgstr "דוקינ בצמ"
+
+msgid "xVotingHandler.PropsDisplayText[4]"
+msgstr "הריבצ בצמ"
+
+msgid "xVotingHandler.PropsDisplayText[5]"
+msgstr "החדה בצמ"
+
+msgid "xVotingHandler.PropsDisplayText[6]"
+msgstr "ילמינימ תופמ רפסמ"
+
+msgid "xVotingHandler.PropsDisplayText[7]"
+msgstr "הרזח תלבגמ"
+
+msgid "xVotingHandler.PropsDisplayText[8]"
+msgstr "העבצה ןמז תלבגמ"
+
+msgid "xVotingHandler.PropsDisplayText[9]"
+msgstr "קחשמ-עצמא תעבצה זוחא"
+
+msgid "xVotingHandler.PropsDisplayText[10]"
+msgstr "יחכונה קחשמה גוסל לדחמ תרירב"
+
+msgid "xVotingHandler.PropsDisplayText[11]"
+msgstr "החדה תעבצה רשפא"
+
+msgid "xVotingHandler.PropsDisplayText[12]"
+msgstr "החדה תעבצה זוחא"
+
+msgid "xVotingHandler.PropsDisplayText[13]"
+msgstr "תימינונא החדה תעבצה"
+
+msgid "xVotingHandler.PropsDisplayText[14]"
+msgstr "קחשמ תרדגה רשפא"
+
+msgid "xVotingHandler.PropsDisplayText[15]"
+msgstr "קחשמ תרוצת"
+
+msgid "xVotingHandler.PropsDisplayText[16]"
+msgstr "תופמ תמישר תרוצת"
+
+msgid "xVotingHandler.PropDescription[0]"
+msgstr ".תופמ רובע עיבצהל םילוכי םינקחש ,הליעפ וז תורשפא םא"
+
+msgid "xVotingHandler.PropDescription[1]"
+msgstr ".קחשמ לכ ףוסב תיטמוטוא חתפיי תופמה תעבצה קשממ ,הליעפ וז תורשפא םא"
+
+msgid "xVotingHandler.PropDescription[2]"
+msgstr ".העבצהה קשממ תחיתפ ינפל קחשמ לכ ףוסב ןיתמהל שיש תוינשה רפסמ תא רידגמ"
+
+msgid "xVotingHandler.PropDescription[3]"
+msgstr ".ולש דוקינל הוושה תולוק רפסמ לבקמ ןקחש לכ ,הליעפ וז תורשפא םא"
+
+msgid "xVotingHandler.PropDescription[4]"
+msgstr ".חצניש דע קחשמ לכב תולוק רובצי ןקחש לכ ,הליעפ וז תורשפא םא"
+
+msgid "xVotingHandler.PropDescription[5]"
+msgstr ".תופמ X תורתונש דע וקחושש רחאל תותבשומ תונימז תופמ ,הליעפ וז תורשפא םא"
+
+msgid "xVotingHandler.PropDescription[6]"
+msgstr ".תספאתמ המישרהש ינפל )החדה בצמב( תופמה תמישרב תורתונש תוליעפה תופמה רפסמ"
+
+msgid "xVotingHandler.PropDescription[7]"
+msgstr ".ןרובע עיבצהל ןתינ היהי אלש הנורחאל וקחושש תופמה רפסמ"
+
+msgid "xVotingHandler.PropDescription[8]"
+msgstr ".העבצהל רתומש )תוינשב( ןמזה ךשמ תא ליבגמ"
+
+msgid "xVotingHandler.PropDescription[9]"
+msgstr ".קחשמה עצמאב העבצה ליעפהל ידכ עיבצהל םיבייחש םינקחשה זוחא"
+
+msgid "xVotingHandler.PropDescription[10]"
+msgstr ".יחכונה קחשמה גוס לע ראשיי תרשה ,תרשה לע םינקחש ןיאו ,הליעפ וז תורשפא םא"
+
+msgid "xVotingHandler.PropDescription[11]"
+msgstr ".םירחא םינקחש תחדהל עיבצהל םילוכי םינקחש ,הליעפ וז תורשפא םא"
+
+msgid "xVotingHandler.PropDescription[12]"
+msgstr ".תרשה ןמ חדויש ידכ םיוסמ ןקחש דגנ עיבצהל םיבייחש םינקחשה זוחא"
+
+msgid "xVotingHandler.PropDescription[13]"
+msgstr ".עיבצה ימ עדי שיאש ילב החדהל עיבצהל םילוכי םינקחש ,הליעפ וז תורשפא םא"
+
+msgid "xVotingHandler.PropDescription[14]"
+msgstr "וז הנוכתב שמתשהל ידכ להנמ לש םיפקת המסיסו שמתשמ םש םישרדנ - תרשה לע קחשמ תרדגה רשפאמ"
+
+msgid "xVotingHandler.PropDescription[15]"
+msgstr "תופמה תעבצה לש קחשמה תרוצת ךסמ תא חתופ"
+
+msgid "xVotingHandler.PropDescription[16]"
+msgstr "תופמל העבצהה תמישר תרוצת ךסמ תא חתופ"
+
+msgid "xVotingHandler.lmsgAdminMapChange"
+msgstr "%%mapname לא הפמ רבעמ הפכ להנמה"
+
+msgid "xVotingHandler.lmsgGameConfigColumnTitle[0]"
+msgstr "קחשמ גוס"
+
+msgid "xVotingHandler.lmsgGameConfigColumnTitle[1]"
+msgstr "הפמ תומודיק"
+
+msgid "xVotingHandler.lmsgGameConfigColumnTitle[2]"
+msgstr "רוציק"
+
+msgid "xVotingHandler.lmsgGameConfigColumnTitle[3]"
+msgstr "םש"
+
+msgid "xVotingHandler.lmsgGameConfigColumnTitle[4]"
+msgstr "Mutators"
+
+msgid "xVotingHandler.lmsgGameConfigColumnTitle[5]"
+msgstr "תויורשפא"

@@ -1,0 +1,66 @@
+msgid ""
+msgstr ""
+"Language: en\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain\n"
+"Content-Transfer-Encoding: 8bit; charset=UTF-8\n"
+
+msgid "LevelInfo0.Title"
+msgstr "Atlantis"
+
+msgid "LevelSummary.Title"
+msgstr "Atlantis"
+
+msgid "LevelSummary.Description"
+msgstr "This great, mythical metropolis may have sunk to the darkest depths of the ocean, but that doesn't necessarily mean it's off limits to the Tournament. Even though it's located 20,000 leagues under the sea, strange Atlantean powers ensure that the competitors won't get so much as a toe wet."
+
+msgid "Volume0.LocationName"
+msgstr "DOM Point B"
+
+msgid "Volume1.LocationName"
+msgstr "DOM Point A"
+
+msgid "ZoneInfo0.LocationName"
+msgstr "Flak Cannon"
+
+msgid "ZoneInfo1.LocationName"
+msgstr "Rocket Launcher"
+
+msgid "ZoneInfo10.LocationName"
+msgstr "Rocket Launcher"
+
+msgid "ZoneInfo11.LocationName"
+msgstr "Rocket Launcher"
+
+msgid "ZoneInfo12.LocationName"
+msgstr "Rocket Launcher"
+
+msgid "ZoneInfo2.LocationName"
+msgstr "Rocket Launcher"
+
+msgid "ZoneInfo3.LocationName"
+msgstr "Flak Cannon"
+
+msgid "ZoneInfo4.LocationName"
+msgstr "Flak Cannon"
+
+msgid "ZoneInfo5.LocationName"
+msgstr "Central Chamber"
+
+msgid "ZoneInfo6.LocationName"
+msgstr "Flak Cannon"
+
+msgid "ZoneInfo7.LocationName"
+msgstr "Rocket Launcher"
+
+msgid "ZoneInfo8.LocationName"
+msgstr "Flak Cannon"
+
+msgid "ZoneInfo9.LocationName"
+msgstr "Rocket Launcher"
+
+msgid "xDomPointA0.ObjectiveName"
+msgstr "DPA"
+
+msgid "xDomPointB1.ObjectiveName"
+msgstr "DPB"

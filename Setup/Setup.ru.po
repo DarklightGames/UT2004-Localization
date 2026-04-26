@@ -1,0 +1,348 @@
+msgid ""
+msgstr ""
+"Language: ru\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain\n"
+"Content-Transfer-Encoding: 8bit; charset=UTF-8\n"
+
+msgid "Errors.MissingProductTitle"
+msgstr "%s не может быть %s в этой папке"
+
+msgid "Errors.MissingProductInstalled"
+msgstr "установлено"
+
+msgid "Errors.MissingProductPatched"
+msgstr "обновлено"
+
+msgid "Errors.MissingProductThis"
+msgstr "Это обновление"
+
+msgid "Errors.MissingProduct"
+msgstr "Для работы %s требуется, чтобы %s была предварительно установлена в папку. Пожалуйста, укажите существующую папку для %s или выйдите и установите её сейчас.\n\nДля получения информации о продукте вы можете перейти по ссылке ниже."
+
+msgid "Errors.OldVersion"
+msgstr "Для %s требуется %s версии %i или выше, однако на вашем компьютере обнаружена более старая версия (у вас установлена версия %i). Пожалуйста, установите %s версии %i или выше и повторите попытку. Для получения дополнительной информации вы можете перейти по ссылке ниже.\n\nПрограмма установки будет закрыта."
+
+msgid "Errors.FolderTitle"
+msgstr "Папка %s"
+
+msgid "Errors.FolderFormat"
+msgstr "Указанная папка %s недействительна. Пожалуйста, повторите попытку."
+
+msgid "Errors.CDKeyTitle"
+msgstr "Неверный CD-ключ"
+
+msgid "Errors.CDKeyFormat"
+msgstr "Введённый CD-ключ неверен.  Пожалуйста, сверьте ваш CD-ключ с номером, напечатанным на задней стороне руководства пользователя, и повторите попытку."
+
+msgid "Errors.AlreadyRunningTitle"
+msgstr "Не удаётся установить, пока приложение запущено."
+
+msgid "Errors.AlreadyRunning"
+msgstr "Чтобы продолжить процесс установки, пожалуйста, закройте все запущенные копии программы и нажмите 'ОК'. Для выхода нажмите 'Отмена'."
+
+msgid "Errors.WrongCdTitle"
+msgstr "Не удалось обнаружить нужные файлы на компакт-диске."
+
+msgid "Errors.WrongCd"
+msgstr "Ожидаемая версия %s (файл %s) не найдена в приводе CD-ROM.\n\nПожалуйста, убедитесь, что в привод вставлен соответствующий диск."
+
+msgid "Errors.MissingInstallerFile"
+msgstr "Файл установщика не найден"
+
+msgid "Errors.MissingReferenceFile"
+msgstr "Не найден файл для сравнения"
+
+msgid "Errors.MissingSourceFile"
+msgstr "Исходный файл не найден"
+
+msgid "Errors.FailedOpenSource"
+msgstr "Ошибка открытия исходного файла"
+
+msgid "Errors.FailedOpenDest"
+msgstr "Ошибка открытия целевого файла"
+
+msgid "Errors.FailedReadingSource"
+msgstr "Ошибка чтения исходного файла"
+
+msgid "Errors.FailedWritingDest"
+msgstr "Ошибка записи целевого файла"
+
+msgid "Errors.FailedLoadingUpdate"
+msgstr "Ошибка загрузки файла обновления"
+
+msgid "Errors.FailedReadingReference"
+msgstr "Ошибка чтения эталонного файла"
+
+msgid "Errors.FailedClosingSource"
+msgstr "Ошибка закрытия исходного файла"
+
+msgid "Errors.FailedClosingDest"
+msgstr "Ошибка закрытия целевого файла"
+
+msgid "Errors.FailedMakeDir"
+msgstr "Ошибка создания папки для целевого файла"
+
+msgid "Errors.AdviseBadMedia"
+msgstr "Исходный носитель может быть повреждён.  При установке с CD попробуйте очистить диск от загрязнений, проверьте состояние привода и повторите попытку."
+
+msgid "Errors.AdviseBadDownload"
+msgstr "Загруженные файлы обновления могут быть повреждены."
+
+msgid "Errors.AdviseBadDest"
+msgstr "Целевой диск может быть переполнен или содержать повреждённые сектора."
+
+msgid "Errors.PatchCorrupt"
+msgstr "Файл обновления %s повреждён.\n\n%s"
+
+msgid "Errors.CdFileMismatch"
+msgstr "Версия файла %s, найденная на CD-ROM, не соответствует ожидаемой. В связи с этим обновление %s невозможно."
+
+msgid "General.Space"
+msgstr "%i Мегабайт"
+
+msgid "General.Ready"
+msgstr "Всё готово к установке %s.\nВыбранная папка: %s\n\nНажмите 'Установить', чтобы начать. \nНажмите 'Отмена', если хотите выйти без установки %s."
+
+msgid "General.InstallCancel"
+msgstr "Отмена установки"
+
+msgid "General.CancelPrompt"
+msgstr "Внимание!  Отмена установки приведёт к тому, что %s не будет функционировать должным образом.  Вы действительно хотите отменить её?"
+
+msgid "General.DidCancel"
+msgstr "Установка была отменена.  Продукт не был успешно установлен и не будет функционировать должным образом."
+
+msgid "General.CdDescription"
+msgstr "Для установки обновления %s необходимо скопировать файлы с оригинального диска %s CD-ROM.\n\nПожалуйста, вставьте диск %s в привод и нажмите 'Далее'.  Если буква дисковода указана неверно, введите её ниже."
+
+msgid "General.CdDrive"
+msgstr "CD-ROM Привод"
+
+msgid "General.NotEnoughSpaceTitle"
+msgstr "Нельзя установить здесь"
+
+msgid "General.NotEnoughSpace"
+msgstr "На диске %s недостаточно свободного места для установки %s.  Пожалуйста, выберите диск с большим объёмом свободной памяти, либо завершите работу, освободите место и повторите попытку."
+
+msgid "General.Finish"
+msgstr "&Готово"
+
+msgid "General.RebootButton"
+msgstr "&Перезагрузка"
+
+msgid "General.ExitButton"
+msgstr "&Выйти"
+
+msgid "General.Abbreviation"
+msgstr "UT2004 Установка"
+
+msgid "General.CDPromptTitle"
+msgstr "Ожидание CD"
+
+msgid "General.CDPromptMessage"
+msgstr "Пожалуйста, вставьте CD-диск Unreal Tournament 2004 № %d"
+
+msgid "General.LastCDPromptMessage"
+msgstr "Пожалуйста, вставьте диск Unreal Tournament 2004 № 6"
+
+msgid "General.InstallQFE"
+msgstr "Программе установки Unreal Tournament 2004 требуется обновление DirectX 8.1.  Пожалуйста, следуйте инструкциям в открывшемся диалоговом окне."
+
+msgid "General.ECEPromptTitle"
+msgstr "Ожидание CD"
+
+msgid "General.ECEPromptMessage"
+msgstr "Пожалуйста, вставьте установочный диск мода № 1"
+
+msgid "IDDIALOG_FilerPageAutoPlay.IDC_Play"
+msgstr "&Играть"
+
+msgid "IDDIALOG_FilerPageAutoPlay.IDC_Reinstall"
+msgstr "&Установить"
+
+msgid "IDDIALOG_FilerPageAutoPlay.IDC_Uninstall"
+msgstr "&Удалить"
+
+msgid "IDDIALOG_FilerPageAutoPlay.IDC_ReleaseNotes"
+msgstr "Заметки &о выпуске"
+
+msgid "IDDIALOG_FilerPageAutoPlay.IDC_Web"
+msgstr "Веб-сайт &Unreal Tournament 2004"
+
+msgid "IDDIALOG_FilerPageAutoPlay.IDC_Complete"
+msgstr "Установка успешно завершена!"
+
+msgid "IDDIALOG_FilerPageAutoPlay.IDC_CompleteReboot"
+msgstr "Установка успешно завершена!\nПеред запуском игры необходимо перезагрузить компьютер."
+
+msgid "IDDIALOG_FilerPageWelcome.IDC_WelcomePrompt"
+msgstr "Вы собираетесь установить %s на свой компьютер.\n\nНажмите 'Далее', чтобы начать установку, или 'Отмена' в любое время для выхода.\n\nИнформация в поле ниже содержит веб-ссылки, по которым можно получить дополнительные сведения."
+
+msgid "IDDIALOG_FilerPageWelcome.IDC_WelcomePromptUpdate"
+msgstr "Эта программа обновит вашу копию %s до версии %s.\n\nНажмите 'Далее' для запуска установки или 'Отмена' в любое время для выхода.\n\nИнформация в поле ниже содержит веб-ссылки, по которым можно получить дополнительные сведения."
+
+msgid "IDDIALOG_FilerPageWelcome.IDC_LanguagePrompt"
+msgstr "&Язык"
+
+msgid "IDDIALOG_FilerPageLicense.IDC_LicenseText"
+msgstr "Пожалуйста, ознакомьтесь со следующим лицензионным соглашением, которое заменяет версию, поставлявшуюся с игрой.  Установка данной программы требует вашего согласия с условиями лицензии."
+
+msgid "IDDIALOG_FilerPageLicense.IDC_LicenseQuestion"
+msgstr "Принимаете ли вы условия вышеуказанного лицензионного соглашения?  Нажмите 'Я согласен' или 'Отмена'."
+
+msgid "IDDIALOG_FilerPageComponents.IDC_ComponentsText"
+msgstr "Выберите компоненты, которые желаете установить."
+
+msgid "IDDIALOG_FilerPageComponents.IDC_ComponentsPrompt"
+msgstr "&Компоненты:"
+
+msgid "IDDIALOG_FilerPageComponents.IDC_DiskSpaceFrame"
+msgstr "Место на диске"
+
+msgid "IDDIALOG_FilerPageComponents.IDC_DescriptionFrame"
+msgstr "Описание"
+
+msgid "IDDIALOG_FilerPageComponents.IDC_SpaceRequiredMessage"
+msgstr "Требуется:"
+
+msgid "IDDIALOG_FilerPageComponents.IDC_SpaceAvailableMessage"
+msgstr "Доступно:"
+
+msgid "IDDIALOG_FilerPageUninstallComponents.IDC_ComponentsText"
+msgstr "Выберите компоненты, которые желаете удалить."
+
+msgid "IDDIALOG_FilerPageUninstallComponents.IDC_ComponentsPrompt"
+msgstr "&Компоненты:"
+
+msgid "IDDIALOG_FilerPageUninstallComponents.IDC_DependenciesFrame"
+msgstr "Зависимости"
+
+msgid "IDDIALOG_FilerPageUninstallComponents.IDC_DependenciesText"
+msgstr "Продолжение приведёт к удалению следующих компонентов: %s"
+
+msgid "IDDIALOG_FilerPageFolder.IDC_FolderDescription"
+msgstr "Программа установки установит %s в следующую папку.\n\nЧтобы выполнить установку в эту папку, нажмите 'Далее'.\n\nЧтобы установить в другую папку, введите её полный путь, включая букву диска, например: C:\\НоваяПапка"
+
+msgid "IDDIALOG_FilerPageFolder.IDC_FolderDescriptionPatch"
+msgstr "Программа установки обновит существующую копию %s в следующей папке.\n\nЧтобы продолжить, нажмите 'Далее'.\n\nЕсли у вас установлено более одной копии игры, введите полный путь к папке с нужной версией, включая букву диска, например: C:\\ПапкаИгры"
+
+msgid "IDDIALOG_FilerPageFolder.IDC_FolderDescriptionMissing"
+msgstr "Программа установки обновит существующую копию %s.\n\nВведите полный путь к папке с установленной игрой, включая букву диска, например: C:\\ПапкаИгры"
+
+msgid "IDDIALOG_FilerPageFolder.IDC_FolderHolder"
+msgstr "Папка назначения"
+
+msgid "IDDIALOG_FilerPageFolder.IDC_Browse"
+msgstr "&Обзор"
+
+msgid "IDDIALOG_FilerPageFolder.IDC_Default"
+msgstr "&Сброс"
+
+msgid "IDDIALOG_FilerPageFolder.IDC_SpaceAvailableMessage"
+msgstr "Доступное место на диске:"
+
+msgid "IDDIALOG_FilerPageFolder.IDC_FullSpaceRequiredMessage"
+msgstr "Для базовой установки требуется:"
+
+msgid "IDDIALOG_FilerPageCDKey.IDC_CDKeyDescription"
+msgstr "Введите 20-значный CD-ключ, указанный на обратной стороне вашего руководства пользователя. Вводите ключ в точности так, как он указан, включая дефисы.\n\nCD-ключ должен быть введён в формате XXXXX-XXXXX-XXXXX-XXXXX\n\nПосле ввода CD-ключа нажмите 'Далее' для продолжения."
+
+msgid "IDDIALOG_FilerPageCDKey.IDC_CDKeyHolder"
+msgstr "CD-ключ"
+
+msgid "IDDIALOG_FilerPageInstallProgress.IDC_InstallText"
+msgstr "Установка файлов..."
+
+msgid "IDDIALOG_FilerPageInstallProgress.IDC_InstallingText"
+msgstr "Устанавливается:"
+
+msgid "IDDIALOG_FilerPageInstallProgress.IDC_ProgressText"
+msgstr "Прогресс файла:"
+
+msgid "IDDIALOG_FilerPageInstallProgress.IDC_TotalText"
+msgstr "Общий прогресс:"
+
+msgid "IDDIALOG_FilerPageUninstallProgress.IDC_InstallText"
+msgstr "Удаление файлов..."
+
+msgid "IDDIALOG_FilerPageUninstallProgress.IDC_InstallingText"
+msgstr "Удаляется:"
+
+msgid "IDDIALOG_FilerPageUninstallProgress.IDC_ProgressText"
+msgstr "Прогресс файла:"
+
+msgid "IDDIALOG_FilerPageUninstallProgress.IDC_TotalText"
+msgstr "Общий прогресс:"
+
+msgid "IDDIALOG_Restart.IDC_Restart"
+msgstr "&Перезагрузить Windows"
+
+msgid "IDDIALOG_Restart.IDC_RestartMessage"
+msgstr "Для завершения установки необходимо перезагрузить Windows."
+
+msgid "IDDIALOG_Restart.IDC_RestartText"
+msgstr "Перед перезагрузкой закройте все приложения, включая сеансы MS-DOS, и сохраните текущие документы. Извлеките все дискеты из дисководов. Затем нажмите кнопку 'Перезагрузить Windows'."
+
+msgid "IDDIALOG_Restart.IDC_Complete"
+msgstr "После перезагрузки Windows установка будет завершена."
+
+msgid "IDDIALOG_Restart.IDC_Exit"
+msgstr "&Готово"
+
+msgid "IDDIALOG_WizardDialog.IDC_WizardDialog"
+msgstr "Установщик Unreal"
+
+msgid "IDDIALOG_FailedRequirement.IDC_FailedRequirement"
+msgstr "Установка данного продукта в эту папку невозможна."
+
+msgid "IDDIALOG_FailedRequirement.IDC_FailedMessage"
+msgstr "Для работы этого продукта необходимо, чтобы в папке был предварительно установлен требуемый продукт. Пожалуйста, укажите папку, где он находится, либо выйдите и выполните его установку сейчас.\n\nВы можете перейти по веб-ссылке ниже для получения дополнительной информации."
+
+msgid "IDDIALOG_FailedRequirement.IDC_ProductHolder"
+msgstr "Требуемый продукт:"
+
+msgid "IDDIALOG_ProductInfo.IDC_ProductHolder"
+msgstr "Продукт"
+
+msgid "IDDIALOG_ProductInfo.IDC_ProductText"
+msgstr "Продукт:"
+
+msgid "IDDIALOG_ProductInfo.IDC_VersionText"
+msgstr "Версия:"
+
+msgid "IDDIALOG_ProductInfo.IDC_DeveloperText"
+msgstr "Разработчик:"
+
+msgid "IDDIALOG_FilerPageUninstall.IDC_UninstallPrompt"
+msgstr "Будут удалены следующие компоненты:"
+
+msgid "IDDIALOG_FilerPageUninstall.IDC_UninstallQuestion"
+msgstr "Вы действительно хотите удалить выбранные компоненты?"
+
+msgid "IDDIALOG_AutopatchPageGo.IDC_AutoUpdateText"
+msgstr "Авто-обновление файлов..."
+
+msgid "IDDIALOG_AutopatchPageGo.IDC_UpdatingText"
+msgstr "Попытка загрузки..."
+
+msgid "IDDIALOG_AutopatchPageGo.IDC_ProgressText"
+msgstr "Прогресс загрузки"
+
+msgid "IDDIALOG_AutopatchPageGo.IDC_Manual"
+msgstr "Нажмите здесь, чтобы перейти на страницу ручной загрузки через Интернет"
+
+msgid "IDDIALOG_AutopatchPageGo.ManualDownloadPage"
+msgstr "https://github.com/OldUnreal/UT2004Patches/releases"
+
+msgid "IDDIALOG_AutopatchPageGo.CancelText"
+msgstr "До завершения автоматического обновления вам будут доступны только одиночная игра и игра по локальной сети (LAN). Вы действительно хотите отменить автоматическое обновление?"
+
+msgid "IDDIALOG_AutopatchPageGo.ContactingText"
+msgstr "Соединение с сервером: "
+
+msgid "IDDIALOG_AutopatchPageGo.DownloadingText"
+msgstr "Загрузка файла: "
+
+msgid "IDDIALOG_AutopatchPageGo.SuccessText"
+msgstr "Файлы успешно загружены. Нажмите 'Готово' для установки обновления."

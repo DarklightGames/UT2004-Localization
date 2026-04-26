@@ -1,0 +1,27 @@
+msgid ""
+msgstr ""
+"Language: fr\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain\n"
+"Content-Transfer-Encoding: 8bit; charset=UTF-8\n"
+
+msgid "AdrenalinePickup.PickupMessage"
+msgstr "Adrénaline"
+
+msgid "MiniHealthPack.PickupMessage"
+msgstr "Ampoule de soins chargée"
+
+msgid "ShieldPickup.PickupMessage"
+msgstr "Boucliers chargés"
+
+msgid "SuperHealthPack.PickupMessage"
+msgstr "Baril de santé"
+
+msgid "SuperShieldPack.PickupMessage"
+msgstr "Super bouclier chargé"
+
+msgid "TournamentHealth.PickupMessage"
+msgstr "Santé chargée"
+
+msgid "UDamagePack.PickupMessage"
+msgstr "DOUBLE DEGAT"

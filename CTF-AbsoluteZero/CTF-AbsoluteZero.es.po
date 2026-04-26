@@ -1,0 +1,99 @@
+msgid ""
+msgstr ""
+"Language: es\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain\n"
+"Content-Transfer-Encoding: 8bit; charset=UTF-8\n"
+
+msgid "LevelInfo0.Title"
+msgstr "Cero Absoluto"
+
+msgid "LevelSummary.Title"
+msgstr "Cero Absoluto"
+
+msgid "LevelSummary.Description"
+msgstr "Cero absoluto se construyó para ser un puesto científico de estudio de la deriva glacial. Con los años, el calentamiento global y los masivos temblores de tierra casi arrancaron la base de sus cimientos. Los investigadores y los científicos fueron evacuados con rapidez y Liandri no perdió tiempo en comprar la base para el torneo. La cálida recepción que te dará tu equipo puede ayudar a resistir las temperaturas bajo cero, pero no te pongas demasiado cómodo, el enemigo te tiene preparado algo mucho más frío..."
+
+msgid "Volume0.LocationName"
+msgstr "Sala Inferior de Generador Rojo"
+
+msgid "Volume1.LocationName"
+msgstr "Sala Inferior de Generador Azul"
+
+msgid "Volume10.LocationName"
+msgstr "Corredor Inferior Azul"
+
+msgid "Volume11.LocationName"
+msgstr "Corredor Inferior Rojo"
+
+msgid "Volume12.LocationName"
+msgstr "Sala de Bandera Roja"
+
+msgid "Volume13.LocationName"
+msgstr "Sala de Bandera Azul"
+
+msgid "Volume14.LocationName"
+msgstr "Lado A Pasillo Superior Azul"
+
+msgid "Volume15.LocationName"
+msgstr "Lado B Pasillo Superior Azul"
+
+msgid "Volume16.LocationName"
+msgstr "Escaleras de Bandera Azul"
+
+msgid "Volume17.LocationName"
+msgstr "Lado A Pasillo Superior Rojo"
+
+msgid "Volume18.LocationName"
+msgstr "Lado B Pasillo Superior Rojo"
+
+msgid "Volume19.LocationName"
+msgstr "Escaleras de Bandera Roja"
+
+msgid "Volume2.LocationName"
+msgstr "Sala Superior de Generador Azul"
+
+msgid "Volume20.LocationName"
+msgstr "Corredor Superior Rojo"
+
+msgid "Volume21.LocationName"
+msgstr "Corredor Superior Azul"
+
+msgid "Volume23.LocationName"
+msgstr "Puente del Emisor de Iones"
+
+msgid "Volume24.LocationName"
+msgstr "Puente del Redentor"
+
+msgid "Volume25.LocationName"
+msgstr "Torre Francotirador Azul: Lado del Redentor"
+
+msgid "Volume26.LocationName"
+msgstr "Torre Francotirador Azul: Lado del Emisor de Iones"
+
+msgid "Volume27.LocationName"
+msgstr "Torre Francotirador Roja: Lado del Redentor"
+
+msgid "Volume28.LocationName"
+msgstr "Torre Francotirador Roja: Lado del Emisor de Iones"
+
+msgid "Volume29.LocationName"
+msgstr "Exteriores Base Azul"
+
+msgid "Volume3.LocationName"
+msgstr "Sala Superior de Generador Rojo"
+
+msgid "Volume30.LocationName"
+msgstr "Exteriores Base Roja"
+
+msgid "Volume6.LocationName"
+msgstr "Lado B Pasillo Inferior Rojo"
+
+msgid "Volume7.LocationName"
+msgstr "Lado A Pasillo Inferior Rojo"
+
+msgid "Volume8.LocationName"
+msgstr "Lado B Pasillo Inferior Azul"
+
+msgid "Volume9.LocationName"
+msgstr "Lado A Pasillo Inferior Azul"

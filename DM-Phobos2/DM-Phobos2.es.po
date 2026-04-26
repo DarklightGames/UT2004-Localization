@@ -1,0 +1,99 @@
+msgid ""
+msgstr ""
+"Language: es\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain\n"
+"Content-Transfer-Encoding: 8bit; charset=UTF-8\n"
+
+msgid "LevelInfo0.Title"
+msgstr "Luna Fobos 2"
+
+msgid "LevelSummary.Title"
+msgstr "Luna Fobos 2"
+
+msgid "Volume1.LocationName"
+msgstr "Sala Enlazadora"
+
+msgid "Volume2.LocationName"
+msgstr "Torre"
+
+msgid "ZoneInfo0.LocationName"
+msgstr "Espacio"
+
+msgid "ZoneInfo1.LocationName"
+msgstr "Pasillo Ametralladora"
+
+msgid "ZoneInfo10.LocationName"
+msgstr "Sala de Lanzacohetes"
+
+msgid "ZoneInfo11.LocationName"
+msgstr "Pasillo Ametralladora"
+
+msgid "ZoneInfo12.LocationName"
+msgstr "Sala de Bio Rifle"
+
+msgid "ZoneInfo13.LocationName"
+msgstr "Pasillo Ametralladora"
+
+msgid "ZoneInfo14.LocationName"
+msgstr "Pasillo del Rifle de Choque"
+
+msgid "ZoneInfo15.LocationName"
+msgstr "Central"
+
+msgid "ZoneInfo16.LocationName"
+msgstr "Sala de Arma Eléctrica"
+
+msgid "ZoneInfo17.LocationName"
+msgstr "Sala de la Mochila de Salud"
+
+msgid "ZoneInfo18.LocationName"
+msgstr "Pasillo de Arma Eléctrica"
+
+msgid "ZoneInfo19.LocationName"
+msgstr "Central"
+
+msgid "ZoneInfo2.LocationName"
+msgstr "Sala de la Mochila de Salud"
+
+msgid "ZoneInfo20.LocationName"
+msgstr "Pasillo de Antiaéreo"
+
+msgid "ZoneInfo21.LocationName"
+msgstr "Pasillo de Antiaéreo"
+
+msgid "ZoneInfo22.LocationName"
+msgstr "Pasillo de Antiaéreo"
+
+msgid "ZoneInfo23.LocationName"
+msgstr "Pasillo del Rifle de Choque"
+
+msgid "ZoneInfo24.LocationName"
+msgstr "Central"
+
+msgid "ZoneInfo25.LocationName"
+msgstr "Pasillo de Escudo"
+
+msgid "ZoneInfo26.LocationName"
+msgstr "Sala de Bio Rifle"
+
+msgid "ZoneInfo3.LocationName"
+msgstr "Sala de la Mochila de Salud"
+
+msgid "ZoneInfo4.LocationName"
+msgstr "Sala de la Mochila de Salud"
+
+msgid "ZoneInfo5.LocationName"
+msgstr "Corredor de Bio Rifle"
+
+msgid "ZoneInfo6.LocationName"
+msgstr "Sala Enlazadora"
+
+msgid "ZoneInfo7.LocationName"
+msgstr "Central"
+
+msgid "ZoneInfo8.LocationName"
+msgstr "Pasillo del Rifle de Choque"
+
+msgid "ZoneInfo9.LocationName"
+msgstr "Pasillo de Antiaéreo"

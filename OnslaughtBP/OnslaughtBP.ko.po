@@ -1,0 +1,81 @@
+msgid ""
+msgstr ""
+"Language: ko\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain\n"
+"Content-Transfer-Encoding: 8bit; charset=UTF-8\n"
+
+msgid "DamTypeArtilleryShell.DeathString"
+msgstr "%k´ÔÀÌ %oÀÇ Çà·Ä¿¡ °ø°ÝÀ» ÆÛº×½À´Ï´Ù."
+
+msgid "DamTypeArtilleryShell.FemaleSuicide"
+msgstr "%o ´ÔÀÌ ½º½º·Î ÀÚ»ìÇß½À´Ï´Ù."
+
+msgid "DamTypeArtilleryShell.MaleSuicide"
+msgstr "%o´ÔÀÌ ½º½º·Î ÀÚ»ìÇß½À´Ï´Ù."
+
+msgid "DamTypeONSCicadaLaser.DeathString"
+msgstr "%k´ÔÀÌ ¹«±â·Î %o´ÔÀ» ½ú½À´Ï´Ù.."
+
+msgid "DamTypeONSCicadaLaser.FemaleSuicide"
+msgstr "%o´ÔÀÌ ÀÚ»ìÇß½À´Ï´Ù.."
+
+msgid "DamTypeONSCicadaLaser.MaleSuicide"
+msgstr "%o ´ÔÀÌ ÀÚ»ìÇß½À´Ï´Ù."
+
+msgid "DamTypeONSCicadaRocket.DeathString"
+msgstr "%k´ÔÀÌ %o´ÔÀ» Á¶±Ý ¸ÂÃè½À´Ï´Ù."
+
+msgid "DamTypeONSCicadaRocket.FemaleSuicide"
+msgstr "%o´ÔÀÌ ½º½º·Î ÀÚ»ìÇß½À´Ï´Ù.."
+
+msgid "DamTypeONSCicadaRocket.MaleSuicide"
+msgstr "%o´ÔÀÌ ½º½º·Î ÀÚ»ìÇß½À´Ï´Ù. ."
+
+msgid "DamTypeShockTankProximityExplosion.DeathString"
+msgstr "%o´ÔÀÌ %k´ÔÀÇ ÆÈ¶óµò¿¡ ³Ê¹« °¡±îÀÌ ÀÖ½À´Ï´Ù."
+
+msgid "DamTypeShockTankShockBall.DeathString"
+msgstr "%o´ÔÀÌ %k´ÔÀÇ ÆÈ¶óµò °ø°ÝÀ» ÇÇÇÏÁö ¸øÇß½À´Ï´Ù."
+
+msgid "MutVehiclePickups.FriendlyName"
+msgstr "Â÷·®ÀÇ ÁÖ¾î´ã±â"
+
+msgid "MutVehiclePickups.Description"
+msgstr "Â÷·®Àº ¾ÆÀÌÅÛÀ» ÁÖ¿ö ¿îÀüÀÚ¿¡°Ô Àü´ÞÇÕ´Ï´Ù."
+
+msgid "ONSArtillery.VehiclePositionString"
+msgstr "SPMAÀÇ ¾ÈÂÊ"
+
+msgid "ONSArtillery.VehicleNameString"
+msgstr "SPMA"
+
+msgid "ONSArtillerySideGunPawn.VehiclePositionString"
+msgstr "SPMAÂÊÀÇ Æ÷Å¾ ¾È"
+
+msgid "ONSArtillerySideGunPawn.VehicleNameString"
+msgstr "SPMAÂÊÀÇ Æ÷Å¾"
+
+msgid "ONSDualACGatlingGunPawn.LockedMsg"
+msgstr " ÀÎÄ¿¹Ö "
+
+msgid "ONSDualACGatlingGunPawn.VehiclePositionString"
+msgstr "½Ã»ç´ÙÀÇ Æ÷Å¾ ¾È"
+
+msgid "ONSDualACGatlingGunPawn.VehicleNameString"
+msgstr "½Ã»ç´Ù ·¹ÀÌÀú Æ÷Å¾"
+
+msgid "ONSDualAttackCraft.LockedMsg"
+msgstr " Àá±è "
+
+msgid "ONSDualAttackCraft.VehiclePositionString"
+msgstr "½Ã»ç´Ù ¾ÈÂÊ"
+
+msgid "ONSDualAttackCraft.VehicleNameString"
+msgstr "½Ã»ç´Ù"
+
+msgid "ONSShockTank.VehiclePositionString"
+msgstr "ÆÈ¶óµò ¾ÈÂÊ"
+
+msgid "ONSShockTank.VehicleNameString"
+msgstr "ÆÈ¶óµò"

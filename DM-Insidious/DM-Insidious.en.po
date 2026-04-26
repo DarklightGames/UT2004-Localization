@@ -1,0 +1,63 @@
+msgid ""
+msgstr ""
+"Language: en\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain\n"
+"Content-Transfer-Encoding: 8bit; charset=UTF-8\n"
+
+msgid "LevelInfo0.Title"
+msgstr "Insidious"
+
+msgid "LevelInfo0.LevelEnterText"
+msgstr "DM-Insidious"
+
+msgid "LevelSummary.Title"
+msgstr "Insidious"
+
+msgid "LevelSummary.LevelEnterText"
+msgstr "DM-Insidious"
+
+msgid "ZoneInfo0.LocationName"
+msgstr "Wall Tanks"
+
+msgid "ZoneInfo1.LocationName"
+msgstr "Bio Hall"
+
+msgid "ZoneInfo10.LocationName"
+msgstr "Eastern Lower Halls"
+
+msgid "ZoneInfo11.LocationName"
+msgstr "Flak Hall"
+
+msgid "ZoneInfo12.LocationName"
+msgstr "Bio Hall"
+
+msgid "ZoneInfo13.LocationName"
+msgstr "Cloning Tanks"
+
+msgid "ZoneInfo14.LocationName"
+msgstr "Northern Upper Halls"
+
+msgid "ZoneInfo15.LocationName"
+msgstr "Flak Hall"
+
+msgid "ZoneInfo2.LocationName"
+msgstr "Cloning Tanks"
+
+msgid "ZoneInfo3.LocationName"
+msgstr "Cloning Tanks"
+
+msgid "ZoneInfo4.LocationName"
+msgstr "Western Lower Halls"
+
+msgid "ZoneInfo6.LocationName"
+msgstr "Southern Upper Halls"
+
+msgid "ZoneInfo7.LocationName"
+msgstr "Wall Tanks"
+
+msgid "ZoneInfo8.LocationName"
+msgstr "Wall Tanks"
+
+msgid "ZoneInfo9.LocationName"
+msgstr "Fan Room"

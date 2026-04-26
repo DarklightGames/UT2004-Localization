@@ -1,0 +1,105 @@
+msgid ""
+msgstr ""
+"Language: ru\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain\n"
+"Content-Transfer-Encoding: 8bit; charset=UTF-8\n"
+
+msgid "Setup.LocalProduct"
+msgstr "Демоверсия Unreal Tournament 2003"
+
+msgid "Setup.DefaultFolder"
+msgstr "C:\UT2003Demo"
+
+msgid "Setup.ReadMe"
+msgstr "Help\ReadMe-Demo.int.txt"
+
+msgid "Setup.SetupWindowTitle"
+msgstr "Unreal Tournament 2003 Demo Setup"
+
+msgid "Setup.AutoplayWindowTitle"
+msgstr " Unreal Tournament 2003"
+
+msgid "Setup.ProductURL"
+msgstr "http://www.unrealtournament2003.com/"
+
+msgid "Setup.VersionURL"
+msgstr "http://unreal.epicgames.com/versions.htm"
+
+msgid "Setup.Developer"
+msgstr "Epic Games"
+
+msgid "Setup.DeveloperURL"
+msgstr "http://www.epicgames.com/"
+
+msgid "Setup.Logo"
+msgstr "Help\InstallerLogo.bmp"
+
+msgid "Setup.License"
+msgstr "License.int"
+
+msgid "General.PlayLevelCommand"
+msgstr "&Запуск уровня UT2003"
+
+msgid "General.OpenLinkCommand"
+msgstr "&Открыть ссылку UT2003"
+
+msgid "General.InstallModuleCommand"
+msgstr "&Установить модуль UT2003"
+
+msgid "General.EditLevelCommand"
+msgstr "&Редактировать уровень UT2003"
+
+msgid "UnrealGameContentGroup.Caption"
+msgstr "Игровой контент"
+
+msgid "UnrealGameContentGroup.Description"
+msgstr "Требуется установка."
+
+msgid "GameGroup.Caption"
+msgstr "Демоверсия Unreal Tournament 2003"
+
+msgid "GameGroup.Description"
+msgstr "Требуется установка."
+
+msgid "DirectXGroup.Caption"
+msgstr "DirectX 8.1"
+
+msgid "DirectXGroup.Description"
+msgstr "Дополнительные драйверы Microsoft DirectX 8.1 для улучшения графики, звука и поддержки джойстика."
+
+msgid "OpenALGroup.Caption"
+msgstr "OpenAL"
+
+msgid "OpenALGroup.Description"
+msgstr "Требуется для аппаратного ускорения 3D-звука."
+
+msgid "Win2000XPGroup.Caption"
+msgstr "Windows 2000/XP Direct3D"
+
+msgid "Win2000XPGroup.Description"
+msgstr "Требуется для Windows 2000/XP [временная мера, не для финальной версии]."
+
+msgid "EditorGroup.Caption"
+msgstr "Unreal Editor"
+
+msgid "EditorGroup.Description"
+msgstr "Редактор миров Unreal для создания собственных трёхмерных окружений. Только для опытных пользователей; установка по выбору."
+
+msgid "PlayShortcut.Caption"
+msgstr "Запустить демоверсию UT2003"
+
+msgid "SafeModeShortcut.Caption"
+msgstr "Запуск демо UT2003 в безопасном режиме"
+
+msgid "EditorShortcut.Caption"
+msgstr "Редактор UT2003"
+
+msgid "DocumentationShortcut.Caption"
+msgstr "Документация"
+
+msgid "WebShortcut.Caption"
+msgstr "Веб-страница UT2003"
+
+msgid "UninstallShortcut.Caption"
+msgstr "Удаление Unreal Tournament 2003"

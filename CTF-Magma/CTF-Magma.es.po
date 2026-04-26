@@ -1,0 +1,78 @@
+msgid ""
+msgstr ""
+"Language: es\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain\n"
+"Content-Transfer-Encoding: 8bit; charset=UTF-8\n"
+
+msgid "LevelInfo0.Title"
+msgstr "Magma"
+
+msgid "LevelSummary.Title"
+msgstr "Magma"
+
+msgid "Volume0.LocationName"
+msgstr "Interior de Base Azul"
+
+msgid "Volume1.LocationName"
+msgstr "Interior de Base Roja"
+
+msgid "Volume10.LocationName"
+msgstr "Pasarelas Base Roja"
+
+msgid "Volume11.LocationName"
+msgstr "Pasarelas Base Azul"
+
+msgid "Volume2.LocationName"
+msgstr "Parte Superior Base Roja"
+
+msgid "Volume3.LocationName"
+msgstr "Parte Superior Base Azul"
+
+msgid "Volume4.LocationName"
+msgstr "Torre Roja"
+
+msgid "Volume5.LocationName"
+msgstr "Torre Azul"
+
+msgid "Volume6.LocationName"
+msgstr "Parte Inferior Torre Azul"
+
+msgid "Volume7.LocationName"
+msgstr "Parte Inferior Torre Roja"
+
+msgid "Volume8.LocationName"
+msgstr "Debajo de Base Roja"
+
+msgid "Volume9.LocationName"
+msgstr "Debajo de Base Azul"
+
+msgid "WaterVolume0.LocationName"
+msgstr "Pozo de lava"
+
+msgid "ZoneInfo0.LocationName"
+msgstr "Cueva"
+
+msgid "ZoneInfo1.LocationName"
+msgstr "Lado Azul"
+
+msgid "ZoneInfo2.LocationName"
+msgstr "Cueva"
+
+msgid "ZoneInfo3.LocationName"
+msgstr "Cueva"
+
+msgid "ZoneInfo4.LocationName"
+msgstr "Cueva"
+
+msgid "ZoneInfo5.LocationName"
+msgstr "Cueva"
+
+msgid "ZoneInfo6.LocationName"
+msgstr "Cueva"
+
+msgid "ZoneInfo7.LocationName"
+msgstr "cueva"
+
+msgid "ZoneInfo8.LocationName"
+msgstr "Lado Rojo"

@@ -1,0 +1,201 @@
+msgid ""
+msgstr ""
+"Language: es\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain\n"
+"Content-Transfer-Encoding: 8bit; charset=UTF-8\n"
+
+msgid "LevelInfo0.Title"
+msgstr "Bastión de Grendel"
+
+msgid "LevelInfo12.Title"
+msgstr "Bastión de Grendel"
+
+msgid "LevelInfo6.Title"
+msgstr "Bastión de Grendel"
+
+msgid "LevelSummary.Title"
+msgstr "Bastión de Grendel"
+
+msgid "LevelSummary.Description"
+msgstr "Prieth Callas fue un hombre cruel y duro, aficionado a torturar a sus enemigos antes de acabar definitivamente con ellos. Crió seres de gran tamaño y ferocidad, arrojándolos contra sus prisioneros en estadios que él mismo diseñó. El Bastión de Grendel es la última de sus diabólicas creaciones, abandonada desde que Callas fue arrojado desde las almenas por sus propios hombres y fue ofrecido como comida a las criaturas que criaba en las oscuras perreras subterráneas. La lluvia ha borrado la sangre, pero el mal que creció allí tiene raíces mucho más profundas."
+
+msgid "ZoneInfo0.LocationName"
+msgstr "Sala Principal AZUL"
+
+msgid "ZoneInfo1.LocationName"
+msgstr "Gran Sala"
+
+msgid "ZoneInfo10.LocationName"
+msgstr "Centro"
+
+msgid "ZoneInfo11.LocationName"
+msgstr "Corredor Principal AZUL"
+
+msgid "ZoneInfo12.LocationName"
+msgstr "Gran Sala"
+
+msgid "ZoneInfo13.LocationName"
+msgstr "Corredor Antiaéreo Inferior AZUL"
+
+msgid "ZoneInfo14.LocationName"
+msgstr "Corredor Inferior AZUL"
+
+msgid "ZoneInfo2.LocationName"
+msgstr "Base AZUL"
+
+msgid "ZoneInfo28.LocationName"
+msgstr "Reaparición AZUL"
+
+msgid "ZoneInfo3.LocationName"
+msgstr "Reaparición AZUL"
+
+msgid "ZoneInfo30.LocationName"
+msgstr "Sala principal AZUL"
+
+msgid "ZoneInfo31.LocationName"
+msgstr "Gran Sala"
+
+msgid "ZoneInfo32.LocationName"
+msgstr "Corredor Gran Sala"
+
+msgid "ZoneInfo33.LocationName"
+msgstr "Corredor Sala Doble Daño"
+
+msgid "ZoneInfo34.LocationName"
+msgstr "Corredor Superior Cohetes"
+
+msgid "ZoneInfo35.LocationName"
+msgstr "Corredor Superior Cohetes"
+
+msgid "ZoneInfo36.LocationName"
+msgstr "Corredor Superior Cohetes"
+
+msgid "ZoneInfo37.LocationName"
+msgstr "Mini Corredor"
+
+msgid "ZoneInfo38.LocationName"
+msgstr "Mini Corredor"
+
+msgid "ZoneInfo39.LocationName"
+msgstr "Gran Torre"
+
+msgid "ZoneInfo4.LocationName"
+msgstr "Sala Principal AZUL"
+
+msgid "ZoneInfo40.LocationName"
+msgstr "Nido de Francotirador"
+
+msgid "ZoneInfo41.LocationName"
+msgstr "Corredor Gran Sala"
+
+msgid "ZoneInfo42.LocationName"
+msgstr "Corredor Antiaéreo Inferior"
+
+msgid "ZoneInfo43.LocationName"
+msgstr "Corredor Gran Sala"
+
+msgid "ZoneInfo44.LocationName"
+msgstr "Gran Sala"
+
+msgid "ZoneInfo45.LocationName"
+msgstr "Corredor Antiaéreo Inferior ROJO"
+
+msgid "ZoneInfo47.LocationName"
+msgstr "Gran Sala"
+
+msgid "ZoneInfo48.LocationName"
+msgstr "Corredor Gran Sala"
+
+msgid "ZoneInfo49.LocationName"
+msgstr "Corredor Sala Doble Daño"
+
+msgid "ZoneInfo5.LocationName"
+msgstr "Reaparición AZUL"
+
+msgid "ZoneInfo50.LocationName"
+msgstr "Sala principal ROJA"
+
+msgid "ZoneInfo51.LocationName"
+msgstr "Sala principal ROJA"
+
+msgid "ZoneInfo52.LocationName"
+msgstr "Base ROJA"
+
+msgid "ZoneInfo53.LocationName"
+msgstr "Reaparición ROJA"
+
+msgid "ZoneInfo54.LocationName"
+msgstr "Reaparición ROJA"
+
+msgid "ZoneInfo55.LocationName"
+msgstr "Reaparición ROJA"
+
+msgid "ZoneInfo56.LocationName"
+msgstr "Corredor Francotirador ROJO"
+
+msgid "ZoneInfo57.LocationName"
+msgstr "Corredor Francotirador ROJO"
+
+msgid "ZoneInfo58.LocationName"
+msgstr "Escaleras Caracol ROJAS"
+
+msgid "ZoneInfo59.LocationName"
+msgstr "Centro"
+
+msgid "ZoneInfo6.LocationName"
+msgstr "Nido de Francotirador AZUL"
+
+msgid "ZoneInfo60.LocationName"
+msgstr "Corredor Superior Cohetes"
+
+msgid "ZoneInfo61.LocationName"
+msgstr "Corredor Principal ROJO"
+
+msgid "ZoneInfo62.LocationName"
+msgstr "Corredor Superior Cohetes"
+
+msgid "ZoneInfo64.LocationName"
+msgstr "Salón Inferior ROJO"
+
+msgid "ZoneInfo65.LocationName"
+msgstr "Sala Principal ROJA"
+
+msgid "ZoneInfo66.LocationName"
+msgstr "Gran Sala"
+
+msgid "ZoneInfo67.LocationName"
+msgstr "Gran Sala"
+
+msgid "ZoneInfo68.LocationName"
+msgstr "Corredor Superior Cohetes"
+
+msgid "ZoneInfo69.LocationName"
+msgstr "Mini Corredor"
+
+msgid "ZoneInfo7.LocationName"
+msgstr "Corredor Francotirador AZUL"
+
+msgid "ZoneInfo70.LocationName"
+msgstr "Mini Corredor"
+
+msgid "ZoneInfo72.LocationName"
+msgstr "Nido de Francotirador"
+
+msgid "ZoneInfo73.LocationName"
+msgstr "Nido de Francotirador"
+
+msgid "ZoneInfo74.LocationName"
+msgstr "Corredor Gran Sala"
+
+msgid "ZoneInfo76.LocationName"
+msgstr "Corredor Gran Sala"
+
+msgid "ZoneInfo77.LocationName"
+msgstr "Gran Sala"
+
+msgid "ZoneInfo8.LocationName"
+msgstr "Escaleras Caracol AZUL"
+
+msgid "ZoneInfo9.LocationName"
+msgstr "Centro"

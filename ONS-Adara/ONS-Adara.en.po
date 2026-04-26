@@ -1,0 +1,69 @@
+msgid ""
+msgstr ""
+"Language: en\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain\n"
+"Content-Transfer-Encoding: 8bit; charset=UTF-8\n"
+
+msgid "LevelInfo0.Title"
+msgstr "Adara Canyon"
+
+msgid "LevelSummary.Title"
+msgstr "Adara Canyon"
+
+msgid "LevelSummary.Description"
+msgstr "Seismic tremors and eons of erosion forged this battlefield. Adara Canyon is nature at its most awe-inspiring. But don't let the beauty fool you. Long drops claim lives and the corridor-like nature of the canyon makes AVRiL avoidance somewhat difficult."
+
+msgid "Volume0.LocationName"
+msgstr "Eastern Falls"
+
+msgid "Volume1.LocationName"
+msgstr "Western Falls"
+
+msgid "Volume10.LocationName"
+msgstr "Blue Support Node (5)"
+
+msgid "Volume11.LocationName"
+msgstr "South Node (3)"
+
+msgid "Volume13.LocationName"
+msgstr "Red Prime Node (1)"
+
+msgid "Volume14.LocationName"
+msgstr "Red Power Core"
+
+msgid "Volume15.LocationName"
+msgstr "Red Support Node (7)"
+
+msgid "Volume16.LocationName"
+msgstr "North Node (4)"
+
+msgid "Volume17.LocationName"
+msgstr "Center Node (6)"
+
+msgid "Volume2.LocationName"
+msgstr "Eastern Base"
+
+msgid "Volume3.LocationName"
+msgstr "Western Base"
+
+msgid "Volume4.LocationName"
+msgstr "Northern Bridge Passage"
+
+msgid "Volume5.LocationName"
+msgstr "Southern Bridge Passage"
+
+msgid "Volume6.LocationName"
+msgstr "Bridge"
+
+msgid "Volume7.LocationName"
+msgstr "Central Island"
+
+msgid "Volume8.LocationName"
+msgstr "Blue Prime Node (2)"
+
+msgid "Volume9.LocationName"
+msgstr "Blue Power Core"
+
+msgid "ZoneInfo0.LocationName"
+msgstr "Canyon"

@@ -1,0 +1,3597 @@
+msgid ""
+msgstr ""
+"Language: he\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain\n"
+"Content-Transfer-Encoding: 8bit; charset=UTF-8\n"
+
+msgid "AdminPlayerList.ColumnHeadings<0>"
+msgstr "ןקחש םש"
+
+msgid "AdminPlayerList.ColumnHeadings<1>"
+msgstr "ידוחיי ההזמ"
+
+msgid "AdminPlayerList.ColumnHeadings<2>"
+msgstr "IP"
+
+msgid "Browser_AddBuddy.AddBuddyDesc.Caption"
+msgstr "רבח ףסוה"
+
+msgid "Browser_AddBuddy.BuddyEntryBox.Caption"
+msgstr " :רבח םש"
+
+msgid "Browser_AddBuddy.CancelButton.Caption"
+msgstr "לוטיב"
+
+msgid "Browser_AddBuddy.OkButton.Caption"
+msgstr "רושיא"
+
+msgid "Browser_BuddyList.ColumnHeadings<0>"
+msgstr "רבח םש"
+
+msgid "Browser_IRC.SystemLabel"
+msgstr "תכרעמ"
+
+msgid "Browser_IRC.LeaveChannelCaption"
+msgstr "ץורע בוזע"
+
+msgid "Browser_IRC.LeavePrivateCaptionHead"
+msgstr " רוגס"
+
+msgid "Browser_IRC.ChooseNewNickText"
+msgstr "שדח טא'צ יוניכ רחב"
+
+msgid "Browser_IRC.MyBackButton.Caption"
+msgstr "רוזח"
+
+msgid "Browser_IRC.MyChangeNickButton.Caption"
+msgstr "יוניכ הנש"
+
+msgid "Browser_IconKey.DialogText.Caption"
+msgstr "תרש ילמס ארקמ"
+
+msgid "Browser_IconKey.OkButton.Caption"
+msgstr "רושיא"
+
+msgid "Browser_MOTD.VersionString"
+msgstr "הסרג"
+
+msgid "Browser_MOTD.MyBackButton.Caption"
+msgstr "רוזח"
+
+msgid "Browser_MOTD.MyRefreshButton.Caption"
+msgstr "ןנער"
+
+msgid "Browser_MOTD.MyUpgradeButton.Caption"
+msgstr "גרדש"
+
+msgid "Browser_OpenIP.CancelButton.Caption"
+msgstr "לוטיב"
+
+msgid "Browser_OpenIP.IpEntryBox.Caption"
+msgstr " IP: תבותכ"
+
+msgid "Browser_OpenIP.OkButton.Caption"
+msgstr "רושיא"
+
+msgid "Browser_OpenIP.OpenIPDesc.Caption"
+msgstr "השדח IP תבותכ ןזה"
+
+msgid "Browser_Page.StartQueryString"
+msgstr "ישארה תרשל התליאש עצבמ"
+
+msgid "Browser_Page.AuthFailString"
+msgstr "לשכנ תומיאה"
+
+msgid "Browser_Page.ConnFailString"
+msgstr "בוש הסנמ - לשכנ רוביחה"
+
+msgid "Browser_Page.ConnTimeoutString"
+msgstr "גפ רוביחל הנתמהה ןמז"
+
+msgid "Browser_Page.QueryCompleteString"
+msgstr "!המלשוה התליאשה"
+
+msgid "Browser_Page.RefreshCompleteString"
+msgstr "!םלשוה ןונערה"
+
+msgid "Browser_Page.ReadyString"
+msgstr "ןכומ"
+
+msgid "Browser_PlayersList.ColumnHeadings<0>"
+msgstr "ןקחש םש"
+
+msgid "Browser_PlayersList.ColumnHeadings<1>"
+msgstr "דוקינ"
+
+msgid "Browser_PlayersList.ColumnHeadings<2>"
+msgstr "הקיטסיטטס ההזמ"
+
+msgid "Browser_PlayersList.ColumnHeadings<3>"
+msgstr "גניפ"
+
+msgid "Browser_Prefs.ViewStatsStrings[0]"
+msgstr "םיתרשה לכ"
+
+msgid "Browser_Prefs.ViewStatsStrings[1]"
+msgstr "הקיטסיטטס יתרש קר"
+
+msgid "Browser_Prefs.ViewStatsStrings[2]"
+msgstr "הקיטסיטטס יתרש אלל"
+
+msgid "Browser_Prefs.MutatorModeStrings[0]"
+msgstr "קחשמה ינשמ לכ"
+
+msgid "Browser_Prefs.MutatorModeStrings[1]"
+msgstr "קחשמ ינשמ אלל"
+
+msgid "Browser_Prefs.MutatorModeStrings[2]"
+msgstr "הזה קחשמה הנשמ"
+
+msgid "Browser_Prefs.MutatorModeStrings[3]"
+msgstr "הזה קחשמה הנשמ אל"
+
+msgid "Browser_Prefs.WeaponStayStrings[0]"
+msgstr "םיתרשה לכ"
+
+msgid "Browser_Prefs.WeaponStayStrings[1]"
+msgstr "םיראשנש םיקשנ םע םיתרש קר"
+
+msgid "Browser_Prefs.WeaponStayStrings[2]"
+msgstr "םיראשנש םיקשנ םע םיתרש אלל"
+
+msgid "Browser_Prefs.TranslocatorStrings[0]"
+msgstr "םיתרשה לכ"
+
+msgid "Browser_Prefs.TranslocatorStrings[1]"
+msgstr "רוטקולסנרט יתרש קר"
+
+msgid "Browser_Prefs.TranslocatorStrings[2]"
+msgstr "רוטקולסנרט יתרש אלל"
+
+msgid "Browser_Prefs.CustomQuery.Caption"
+msgstr "תישיא תמאתומ התליאש"
+
+msgid "Browser_Prefs.FilterTitle.Caption"
+msgstr ":םיתרש ןוניס תויורשפא"
+
+msgid "Browser_Prefs.MaxGamespeed.Caption"
+msgstr "םומיסקמ"
+
+msgid "Browser_Prefs.MinGamespeed.Caption"
+msgstr "תילמינימ קחשמ תוריהמ"
+
+msgid "Browser_Prefs.MutatorModeCombo.Caption"
+msgstr "קחשמ ינשמ"
+
+msgid "Browser_Prefs.MyBackButton.Caption"
+msgstr "רוזח"
+
+msgid "Browser_Prefs.MyKeyButton.Caption"
+msgstr "םילמס ארקמ"
+
+msgid "Browser_Prefs.NoBotServersCheckBox.Caption"
+msgstr "םיטוב םע םיתרש אלל"
+
+msgid "Browser_Prefs.NoEmptyCheckBox.Caption"
+msgstr "םיקיר םיתרש אלל"
+
+msgid "Browser_Prefs.NoFullCheckBox.Caption"
+msgstr "םיאלמ םיתרש אלל"
+
+msgid "Browser_Prefs.NoPasswdCheckBox.Caption"
+msgstr "המסיס ינגומ םיתרש אלל"
+
+msgid "Browser_Prefs.OnlyStandardCheckBox.Caption"
+msgstr "םייטרדנטס םיתרש קר"
+
+msgid "Browser_Prefs.StatsViewCombo.Caption"
+msgstr "הקיטסיטטס יתרש"
+
+msgid "Browser_Prefs.TranslocatorCombo.Caption"
+msgstr "רוטקולסנרט"
+
+msgid "Browser_Prefs.WeaponStayCombo.Caption"
+msgstr "םיראשנ םיקשנ"
+
+msgid "Browser_RulesList.TrueString"
+msgstr "לעפומ"
+
+msgid "Browser_RulesList.FalseString"
+msgstr "תבשומ"
+
+msgid "Browser_RulesList.ServerModeString"
+msgstr "תרש בצמ"
+
+msgid "Browser_RulesList.DedicatedString"
+msgstr "ידועיי תרש"
+
+msgid "Browser_RulesList.NonDedicatedString"
+msgstr "ידועיי אל תרש"
+
+msgid "Browser_RulesList.AdminNameString"
+msgstr "תרשה להנמ"
+
+msgid "Browser_RulesList.AdminEmailString"
+msgstr "להנמ ליימיא"
+
+msgid "Browser_RulesList.PasswordString"
+msgstr "המסיס שרוד"
+
+msgid "Browser_RulesList.GameStatsString"
+msgstr "UT2004 תוקיטסיטטס"
+
+msgid "Browser_RulesList.GameSpeedString"
+msgstr "קחשמ תוריהמ"
+
+msgid "Browser_RulesList.MutatorString"
+msgstr "קחשמ הנשמ"
+
+msgid "Browser_RulesList.BalanceTeamsString"
+msgstr "תוצובק םינזאמ םיטוב"
+
+msgid "Browser_RulesList.PlayersBalanceTeamsString"
+msgstr "תוצובק ןוזיא"
+
+msgid "Browser_RulesList.FriendlyFireString"
+msgstr "תיתודידי שא"
+
+msgid "Browser_RulesList.GoalScoreString"
+msgstr "דעי דוקינ"
+
+msgid "Browser_RulesList.TimeLimitString"
+msgstr "ןמז תלבגמ"
+
+msgid "Browser_RulesList.MinPlayersString"
+msgstr ")םיטוב( םינקחש םומינימ"
+
+msgid "Browser_RulesList.TranslocatorString"
+msgstr "רוטקולסנרט"
+
+msgid "Browser_RulesList.WeaponStayString"
+msgstr "םיראשנ םיקשנ"
+
+msgid "Browser_RulesList.ColumnHeadings<0>"
+msgstr "הרדגה"
+
+msgid "Browser_RulesList.ColumnHeadings<1>"
+msgstr "ךרע"
+
+msgid "Browser_ServerListPageBase.AddFavoriteButton.Caption"
+msgstr "םיפדעומל ףסוה"
+
+msgid "Browser_ServerListPageBase.BackButton.Caption"
+msgstr "רוזח"
+
+msgid "Browser_ServerListPageBase.JoinButton.Caption"
+msgstr "ףרטצה"
+
+msgid "Browser_ServerListPageBase.RefreshButton.Caption"
+msgstr "המישר ןנער"
+
+msgid "Browser_ServerListPageBase.SpectateButton.Caption"
+msgstr "הפצ"
+
+msgid "Browser_ServerListPageBuddy.AddBuddyCaption"
+msgstr "רבח ףסוה"
+
+msgid "Browser_ServerListPageBuddy.RemoveBuddyCaption"
+msgstr "רבח רסה"
+
+msgid "Browser_ServerListPageFavorites.RemoveFavoriteCaption"
+msgstr "ףדעומ רסה"
+
+msgid "Browser_ServerListPageFavorites.AddIPCaption"
+msgstr "IP ףסוה"
+
+msgid "Browser_ServerListPageFavorites.RePingCaption"
+msgstr "המישרה תא שדחמ גנפ"
+
+msgid "Browser_ServerListPageMS.QueryFinHead"
+msgstr " :ולבקתה !המלשוה התליאשה"
+
+msgid "Browser_ServerListPageMS.QueryFinTail"
+msgstr "םיתרש "
+
+msgid "Browser_ServerListPageMS.PingRecvString"
+msgstr "םיתרשל ping עצבמ"
+
+msgid "Browser_ServerListPageMS.MustUpgradeString"
+msgstr ".תושדחה ףד תא ןנער .ןימז גורדש שי"
+
+msgid "Browser_ServerListPageMS.RefreshFinHead"
+msgstr " !םלשוה Ping-ה"
+
+msgid "Browser_ServerListPageMS.RefreshFinMid"
+msgstr " Servers, "
+
+msgid "Browser_ServerListPageMS.RefreshFinTail"
+msgstr "םינקחש "
+
+msgid "Browser_ServerListPageMS.RePingServersCaption"
+msgstr "המישרה תא שדחמ גנפ"
+
+msgid "Browser_ServerListPageMS.RefreshCaption"
+msgstr "המישר ןנער"
+
+msgid "Browser_ServerListPageMSCustom.MyGameTypeLabel.Caption"
+msgstr "קחשמ גוס"
+
+msgid "Browser_ServersList.IconDescriptions<0>"
+msgstr "המסיסב ןגומ"
+
+msgid "Browser_ServersList.IconDescriptions<1>"
+msgstr "הליעפ הקיטסיטטס"
+
+msgid "Browser_ServersList.IconDescriptions<2>"
+msgstr "הנורחאה הסרגה"
+
+msgid "Browser_ServersList.IconDescriptions<3>"
+msgstr "גרזאמ תרש"
+
+msgid "Browser_ServersList.IconDescriptions<4>"
+msgstr "ביגטסניא"
+
+msgid "Browser_ServersList.IconDescriptions<5>"
+msgstr "יטרדנטס תרש"
+
+msgid "Browser_ServersList.IconDescriptions<6>"
+msgstr "UT Classic"
+
+msgid "Browser_ServersList.ColumnHeadings<1>"
+msgstr "תרשה םש"
+
+msgid "Browser_ServersList.ColumnHeadings<2>"
+msgstr "הפמ"
+
+msgid "Browser_ServersList.ColumnHeadings<3>"
+msgstr "םינקחש"
+
+msgid "Browser_ServersList.ColumnHeadings<4>"
+msgstr "גניפ"
+
+msgid "DefaultCrosshairs.Crosshair<0>.FriendlyName"
+msgstr "(1) בלצ"
+
+msgid "DefaultCrosshairs.Crosshair<1>.FriendlyName"
+msgstr "(2) בלצ"
+
+msgid "DefaultCrosshairs.Crosshair<2>.FriendlyName"
+msgstr "(3) בלצ"
+
+msgid "DefaultCrosshairs.Crosshair<3>.FriendlyName"
+msgstr "(4) בלצ"
+
+msgid "DefaultCrosshairs.Crosshair<4>.FriendlyName"
+msgstr "(5) בלצ"
+
+msgid "DefaultCrosshairs.Crosshair<5>.FriendlyName"
+msgstr "הדוקנ"
+
+msgid "DefaultCrosshairs.Crosshair<6>.FriendlyName"
+msgstr "עיבצמ"
+
+msgid "DefaultCrosshairs.Crosshair<7>.FriendlyName"
+msgstr "(1) הדאירט"
+
+msgid "DefaultCrosshairs.Crosshair<8>.FriendlyName"
+msgstr "(2) הדאירט"
+
+msgid "DefaultCrosshairs.Crosshair<9>.FriendlyName"
+msgstr "(3) הדאירט"
+
+msgid "DefaultCrosshairs.Crosshair<10>.FriendlyName"
+msgstr "(1) םיירגוס"
+
+msgid "DefaultCrosshairs.Crosshair<11>.FriendlyName"
+msgstr "(2) םיירגוס"
+
+msgid "DefaultCrosshairs.Crosshair<12>.FriendlyName"
+msgstr "(1) לוגיע"
+
+msgid "DefaultCrosshairs.Crosshair<13>.FriendlyName"
+msgstr "(2) לוגיע"
+
+msgid "ExtendedConsole.AddedCurrentHead"
+msgstr ":ףסונ תרשה"
+
+msgid "ExtendedConsole.AddedCurrentTail"
+msgstr "!םיפדעומל"
+
+msgid "ExtendedConsole.ServerFullMsg"
+msgstr "אלמ תעכ תרשה"
+
+msgid "ExtendedConsole.SMStateName[0]"
+msgstr "רוביד טירפת"
+
+msgid "ExtendedConsole.SMStateName[1]"
+msgstr "ילוק טא'צ"
+
+msgid "ExtendedConsole.SMStateName[2]"
+msgstr "רושיא"
+
+msgid "ExtendedConsole.SMStateName[3]"
+msgstr "תיתודידי שא"
+
+msgid "ExtendedConsole.SMStateName[4]"
+msgstr "הדוקפ"
+
+msgid "ExtendedConsole.SMStateName[5]"
+msgstr "רחא"
+
+msgid "ExtendedConsole.SMStateName[6]"
+msgstr "תורגתה"
+
+msgid "ExtendedConsole.SMStateName[7]"
+msgstr "תורגתה תייצמינא"
+
+msgid "ExtendedConsole.SMStateName[8]"
+msgstr "ןקחש תריחב"
+
+msgid "ExtendedConsole.SMChannelOptions[0]"
+msgstr "ףרטצה"
+
+msgid "ExtendedConsole.SMChannelOptions[1]"
+msgstr "בוזע"
+
+msgid "ExtendedConsole.SMChannelOptions[2]"
+msgstr "רבד"
+
+msgid "ExtendedConsole.SMAllString"
+msgstr "]םלוכ["
+
+msgid "ExtendedConsole.SMMoreString"
+msgstr "]דוע["
+
+msgid "GUIController.DesignModeHints<0>.Key"
+msgstr " Key"
+
+msgid "GUIController.DesignModeHints<0>.Description"
+msgstr "רואית                                "
+
+msgid "GUIController.DesignModeHints<1>.Key"
+msgstr " (F1)"
+
+msgid "GUIController.DesignModeHints<1>.Description"
+msgstr "הז הרזע ךסמ גצה                                "
+
+msgid "GUIController.DesignModeHints<2>.Key"
+msgstr " Ctrl + Alt + D"
+
+msgid "GUIController.DesignModeHints<2>.Description"
+msgstr "בוציע בצמ ףלחה                      "
+
+msgid "GUIController.DesignModeHints<3>.Key"
+msgstr " Ctrl + Alt + E"
+
+msgid "GUIController.DesignModeHints<3>.Description"
+msgstr "םינייפאמ ךרוע בצמ ףלחה                      "
+
+msgid "GUIController.DesignModeHints<4>.Key"
+msgstr " [Ctrl +] H"
+
+msgid "GUIController.DesignModeHints<4>.Description"
+msgstr "דקומב/ליעפ עדימ ףלחה                          "
+
+msgid "GUIController.DesignModeHints<5>.Key"
+msgstr " [Ctrl +] I"
+
+msgid "GUIController.DesignModeHints<5>.Description"
+msgstr "יביטקארטניא בצמ ףלחה                          "
+
+msgid "GUIController.DesignModeHints<6>.Key"
+msgstr " [Ctrl +] P"
+
+msgid "GUIController.DesignModeHints<6>.Description"
+msgstr "דקומב/ליעפ טירפ רובע תואלמ MenuOwner תוארשרש ףלחה                          "
+
+msgid "GUIController.DesignModeHints<7>.Key"
+msgstr " [Ctrl +] C"
+
+msgid "GUIController.DesignModeHints<7>.Description"
+msgstr "חולל MoveControl םוקימ תא קתעה                          "
+
+msgid "GUIController.DesignModeHints<8>.Key"
+msgstr " [Ctrl +] X"
+
+msgid "GUIController.DesignModeHints<8>.Description"
+msgstr "חולל MoveControl תא אציי                          "
+
+msgid "GUIController.DesignModeHints<9>.Key"
+msgstr " [Ctrl +] U"
+
+msgid "GUIController.DesignModeHints<9>.Description"
+msgstr "בצעמב םינייפאמה ןולח תא ןנער                          "
+
+msgid "GUIController.DesignModeHints<10>.Key"
+msgstr " [Ctrl +] Up/Down/Left/Right"
+
+msgid "GUIController.DesignModeHints<10>.Description"
+msgstr "םיצחה ישקמ תרזעב MoveControl תא זזה         "
+
+msgid "GUIController.DesignModeHints<11>.Key"
+msgstr " [Ctrl +] +/-"
+
+msgid "GUIController.DesignModeHints<11>.Description"
+msgstr "MoveControl הבוג תא הנש                        "
+
+msgid "GUIController.DesignModeHints<12>.Key"
+msgstr " [Ctrl +] Num+/Num-"
+
+msgid "GUIController.DesignModeHints<12>.Description"
+msgstr "רחבנה ביכרה בחור תא הנש                  "
+
+msgid "GUIController.DesignModeHints<13>.Key"
+msgstr " [Ctrl +] WheelUp"
+
+msgid "GUIController.DesignModeHints<13>.Description"
+msgstr "MoveControl לש MoveControl menuowner-ל תא עבק                    "
+
+msgid "GUIController.DesignModeHints<14>.Key"
+msgstr " [Ctrl +] WheenDown"
+
+msgid "GUIController.DesignModeHints<14>.Description"
+msgstr "MoveControl לש דקומבש ביכרל MoveControl תא עבק                  "
+
+msgid "GUIController.DesignModeHints<15>.Key"
+msgstr " [(Ctrl + Alt) +] MouseX/Y+LMouse"
+
+msgid "GUIController.DesignModeHints<15>.Description"
+msgstr "רבכעה תרזעב MoveControl תא זזה    "
+
+msgid "GUIController.DesignModeHints<16>.Key"
+msgstr " (Shift)"
+
+msgid "GUIController.DesignModeHints<16>.Description"
+msgstr "בוציעה בצמ ינווחמ לכ תא רתסה                             "
+
+msgid "GUIController.DesignModeHints<17>.Key"
+msgstr " (Ctrl + Alt)"
+
+msgid "GUIController.DesignModeHints<17>.Description"
+msgstr "דוקימ תרשרש גצה                        "
+
+msgid "GUIController.DesignModeHints<18>.Key"
+msgstr " [Ctrl +] Tab"
+
+msgid "GUIController.DesignModeHints<18>.Description"
+msgstr "שדח MoveControl רחב                        "
+
+msgid "GUIController.DesignModeHints<19>.Key"
+msgstr " [Ctrl +] LMouse"
+
+msgid "GUIController.DesignModeHints<19>.Description"
+msgstr "שדח MoveControl רחב                     "
+
+msgid "GUIQuestionPage.ButtonNames<0>"
+msgstr "רושיא"
+
+msgid "GUIQuestionPage.ButtonNames<1>"
+msgstr "לוטיב"
+
+msgid "GUIQuestionPage.ButtonNames<2>"
+msgstr "בוש הסנ"
+
+msgid "GUIQuestionPage.ButtonNames<3>"
+msgstr "ךשמה"
+
+msgid "GUIQuestionPage.ButtonNames<4>"
+msgstr "ןכ"
+
+msgid "GUIQuestionPage.ButtonNames<5>"
+msgstr "אל"
+
+msgid "GUIQuestionPage.ButtonNames<6>"
+msgstr "לטב"
+
+msgid "GUIQuestionPage.ButtonNames<7>"
+msgstr "םלעתה"
+
+msgid "HudBTeamDeathMatch.LinkEstablishedMessage"
+msgstr "רצונ רושיק"
+
+msgid "HudBase.InstructionFontName"
+msgstr "UT2003Fonts.jFontMono800x600"
+
+msgid "HudBase.LevelActionLoading"
+msgstr "...ןעוט"
+
+msgid "HudBase.LevelActionPaused"
+msgstr "ההשומ"
+
+msgid "HudBase.LevelActionFontName"
+msgstr "UT2003Fonts.FontMedium"
+
+msgid "HudBase.WonMatchPostFix"
+msgstr "!קחשמב חצינ "
+
+msgid "HudBase.WaitingToSpawn"
+msgstr "!קחשמל ףרטצהל ידכ [Fire] ץחל"
+
+msgid "HudBase.AtMenus"
+msgstr "טירפתה תא רוגסל ידכ [ESC] ץחל"
+
+msgid "HudBase.YouveWonTheMatch"
+msgstr "!קחשמב תחצינ"
+
+msgid "HudBase.YouveLostTheMatch"
+msgstr ".קחשמב תדספה"
+
+msgid "HudBase.NowViewing"
+msgstr "-ב תעכ הפוצ"
+
+msgid "HudBase.ScoreText"
+msgstr "דוקינ"
+
+msgid "HudBase.InitialViewingString"
+msgstr "רחא ןקחשב תופצל ידכ Fire לע ץחל"
+
+msgid "HudBase.ProgressFontName"
+msgstr "UT2003Fonts.FontMedium"
+
+msgid "HudBase.FontArrayNames[0]"
+msgstr "UT2003Fonts.FontEurostile37"
+
+msgid "HudBase.FontArrayNames[1]"
+msgstr "UT2003Fonts.FontEurostile29"
+
+msgid "HudBase.FontArrayNames[2]"
+msgstr "UT2003Fonts.FontEurostile24"
+
+msgid "HudBase.FontArrayNames[3]"
+msgstr "UT2003Fonts.FontEurostile21"
+
+msgid "HudBase.FontArrayNames[4]"
+msgstr "UT2003Fonts.FontEurostile17"
+
+msgid "HudBase.FontArrayNames[5]"
+msgstr "UT2003Fonts.FontEurostile14"
+
+msgid "HudBase.FontArrayNames[6]"
+msgstr "UT2003Fonts.FontEurostile12"
+
+msgid "HudBase.FontArrayNames[7]"
+msgstr "UT2003Fonts.FontEurostile9"
+
+msgid "HudBase.FontArrayNames[8]"
+msgstr "UT2003Fonts.FontSmallText"
+
+msgid "HudCTeamDeathMatch.LinkEstablishedMessage"
+msgstr "רצונ רושיק"
+
+msgid "IRCLink.InvalidAddressText"
+msgstr ".תלטובמ הלועפה ,הניקת אל תרש תבותכ"
+
+msgid "IRCLink.ErrorBindingText"
+msgstr ".לטבמ ,ימוקמ טרופ תרישקב האיגש"
+
+msgid "IRCLink.ResolveFailedText"
+msgstr ".לטבמ ,תרשה תבותכ ןורתפב לשכנ"
+
+msgid "IRCLink.ConnectedText"
+msgstr ".רבוחמ"
+
+msgid "IRCLink.ConnectingToText"
+msgstr "לא רבחתמ"
+
+msgid "IRCLink.TimeOutError"
+msgstr ".תרשל רוביחל הנתמהה ןמז גפ"
+
+msgid "IRCLink.InviteString"
+msgstr "ףרטצהל ךתוא ןימזמ"
+
+msgid "IRCLink.NickInUseText"
+msgstr "שומישב רבכ יוניכה"
+
+msgid "IRCLink.NickInvalidText"
+msgstr "ןיקת וניא יוניכה"
+
+msgid "IRC_NewNick.NewNickEntry.Caption"
+msgstr " :שדח יוניכ"
+
+msgid "IRC_NewNick.OkButton.Caption"
+msgstr "רושיא"
+
+msgid "IRC_Page.HasLeftText"
+msgstr "בזע"
+
+msgid "IRC_Page.HasJoinedText"
+msgstr "ףרטצה"
+
+msgid "IRC_Page.WasKickedByText"
+msgstr "ידי לע קרזנ"
+
+msgid "IRC_Page.NowKnownAsText"
+msgstr "םשב תעכ רכומ"
+
+msgid "IRC_Page.QuitText"
+msgstr "האיצי"
+
+msgid "IRC_Page.SetsModeText"
+msgstr "בצמ רידגמ"
+
+msgid "IRC_Page.NewTopicText"
+msgstr "אשונ"
+
+msgid "IRC_System.NotInAChannelText"
+msgstr "!ץורעב אצמנ אל"
+
+msgid "IRC_System.KickedFromText"
+msgstr "-מ תקרזנ"
+
+msgid "IRC_System.ByText"
+msgstr "ידי לע"
+
+msgid "IRC_System.IsAwayText"
+msgstr "ןימז אל"
+
+msgid "IRC_System.ConnectText"
+msgstr "רבחתה"
+
+msgid "IRC_System.DisconnectText"
+msgstr "קתנתה"
+
+msgid "IRC_System.MyChannelLabel.Caption"
+msgstr "ץורע"
+
+msgid "IRC_System.MyJoinChannelButton.Caption"
+msgstr "ץורעל ףרטצה"
+
+msgid "IRC_System.MyRemoveChannelButton.Caption"
+msgstr "ץורע רסה"
+
+msgid "IRC_System.MyRemoveServerButton.Caption"
+msgstr "תרש רסה"
+
+msgid "IRC_System.MyServerLabel.Caption"
+msgstr "תרש"
+
+msgid "JoeTest.TestButton1.Caption"
+msgstr "ןולח רוגס"
+
+msgid "JoeTest.TitleText.Caption"
+msgstr "Joe לש םיהדמה הקידבה קשממ"
+
+msgid "JoeTestPanelA.TestButtonA.Caption"
+msgstr "ואוו"
+
+msgid "JoeTestPanelA.TestButtonB.Caption"
+msgstr "לזאזעל"
+
+msgid "ScoreBoardDeathMatch.RankText"
+msgstr "גוריד"
+
+msgid "ScoreBoardDeathMatch.PlayerText"
+msgstr "ןקחש"
+
+msgid "ScoreBoardDeathMatch.PointsText"
+msgstr "דוקינ"
+
+msgid "ScoreBoardDeathMatch.TimeText"
+msgstr ":ןמז"
+
+msgid "ScoreBoardDeathMatch.PingText"
+msgstr ":גניפ"
+
+msgid "ScoreBoardDeathMatch.PLText"
+msgstr "P/L:"
+
+msgid "ScoreBoardDeathMatch.DeathsText"
+msgstr "תותימ"
+
+msgid "ScoreBoardDeathMatch.AdminText"
+msgstr "להנמ"
+
+msgid "ScoreBoardDeathMatch.NetText"
+msgstr "תשר"
+
+msgid "ScoreBoardDeathMatch.FooterText"
+msgstr ":ףלחש ןמז"
+
+msgid "ScoreBoardDeathMatch.MatchIDText"
+msgstr "UT2004 Stats-ב קחשמ ההזמ"
+
+msgid "ScoreBoardDeathMatch.OutText"
+msgstr "ץוחב"
+
+msgid "ScoreBoardDeathMatch.OutFireText"
+msgstr ".םירחא םינקחשב תופצל ידכ Fire לע ץחל .ץוחב התא   "
+
+msgid "ScoreBoardDeathMatch.ReadyText"
+msgstr "ןכומ"
+
+msgid "ScoreBoardDeathMatch.NotReadyText"
+msgstr "ןכומ אל"
+
+msgid "ScoreBoardDeathMatch.SkillLevel[0]"
+msgstr "ליחתמ"
+
+msgid "ScoreBoardDeathMatch.SkillLevel[1]"
+msgstr "עצוממ"
+
+msgid "ScoreBoardDeathMatch.SkillLevel[2]"
+msgstr "הסונמ"
+
+msgid "ScoreBoardDeathMatch.SkillLevel[3]"
+msgstr "ןמוימ"
+
+msgid "ScoreBoardDeathMatch.SkillLevel[4]"
+msgstr "איקב"
+
+msgid "ScoreBoardDeathMatch.SkillLevel[5]"
+msgstr "ןמא"
+
+msgid "ScoreBoardDeathMatch.SkillLevel[6]"
+msgstr "ישונא אל"
+
+msgid "ScoreBoardDeathMatch.SkillLevel[7]"
+msgstr "יהולא"
+
+msgid "ScoreBoardDeathMatch.MaxLives"
+msgstr ":םייח םומיסקמ"
+
+msgid "ScoreBoardDeathMatch.FragLimit"
+msgstr "Frags: תלבגמ"
+
+msgid "ScoreBoardDeathMatch.FPH"
+msgstr "העש/תודוקנ"
+
+msgid "ScoreBoardDeathMatch.GameType"
+msgstr "קחשמ"
+
+msgid "ScoreBoardDeathMatch.MapName"
+msgstr "-ב "
+
+msgid "ScoreBoardDeathMatch.Restart"
+msgstr "!שדחמ דלוויהל ידכ Fire ץחל .תגרהנ   "
+
+msgid "ScoreBoardDeathMatch.Continue"
+msgstr "!ךישמהל ידכ [Fire] ץחל "
+
+msgid "ScoreBoardDeathMatch.Ended"
+msgstr ".םייתסה קחשמה"
+
+msgid "ScoreBoardDeathMatch.TimeLimit"
+msgstr ":רתונ ןמז"
+
+msgid "ScoreBoardDeathMatch.Spacer"
+msgstr " "
+
+msgid "ScoreBoardTeamDeathMatch.FragLimit"
+msgstr ":דוקינ תלבגמ"
+
+msgid "ServerBrowser.MutantTypeName"
+msgstr "Mutant"
+
+msgid "ServerBrowser.InvasionTypeName"
+msgstr "Invasion"
+
+msgid "ServerBrowser.LMSTypeName"
+msgstr "Last Man Standing"
+
+msgid "ServerBrowser.MutantType"
+msgstr "xMutantGame"
+
+msgid "ServerBrowser.InvasionType"
+msgstr "Invasion"
+
+msgid "ServerBrowser.LMSType"
+msgstr "xLastManStanding"
+
+msgid "ServerBrowser.MyBRServerListPage.PageCaption"
+msgstr "Bombing Run"
+
+msgid "ServerBrowser.MyBuddiesPage.PageCaption"
+msgstr "םירבח"
+
+msgid "ServerBrowser.MyCTFServerListPage.PageCaption"
+msgstr "CTF"
+
+msgid "ServerBrowser.MyCustomServerListPage.PageCaption"
+msgstr "תישיא םאתומ"
+
+msgid "ServerBrowser.MyDMServerListPage.PageCaption"
+msgstr "DM"
+
+msgid "ServerBrowser.MyDomServerListPage.PageCaption"
+msgstr "הלופכ הטילש"
+
+msgid "ServerBrowser.MyFavoritesPage.PageCaption"
+msgstr "םיפדעומ"
+
+msgid "ServerBrowser.MyIRCPage.PageCaption"
+msgstr "טא'צ"
+
+msgid "ServerBrowser.MyLANPage.PageCaption"
+msgstr "LAN"
+
+msgid "ServerBrowser.MyMOTDPage.PageCaption"
+msgstr "תושדח"
+
+msgid "ServerBrowser.MyPrefsPage.PageCaption"
+msgstr "ןנסמ"
+
+msgid "ServerBrowser.MyTDMServerListPage.PageCaption"
+msgstr "יתצובק תוומ ברק"
+
+msgid "ServerBrowser.ServerBrowserHeader.Caption"
+msgstr "םיתרשה ןפדפד"
+
+msgid "Tab_AdminPlayerList.AdminPlayerBan.Caption"
+msgstr "Ban"
+
+msgid "Tab_AdminPlayerList.AdminPlayerBan.Hint"
+msgstr "הז ןקחשל Ban"
+
+msgid "Tab_AdminPlayerList.AdminPlayerKick.Caption"
+msgstr "הצוחה רבעה"
+
+msgid "Tab_AdminPlayerList.AdminPlayerKick.Hint"
+msgstr "הז ןקחשל Kick"
+
+msgid "Tab_AudioSettings.AudioModes[0]"
+msgstr "הנכותב ידממ-תלת וידוא"
+
+msgid "Tab_AudioSettings.AudioModes[1]"
+msgstr "הרמוחב ידממ-תלת וידוא"
+
+msgid "Tab_AudioSettings.AudioModes[2]"
+msgstr "+ EAX הרמוחב ידממ-תלת וידוא"
+
+msgid "Tab_AudioSettings.AudioModes[3]"
+msgstr "חוטב בצמ"
+
+msgid "Tab_AudioSettings.VoiceModes[0]"
+msgstr "לוכה"
+
+msgid "Tab_AudioSettings.VoiceModes[1]"
+msgstr "תויטמוטוא תויורגתה אלל"
+
+msgid "Tab_AudioSettings.VoiceModes[2]"
+msgstr "תויורגתה אלל"
+
+msgid "Tab_AudioSettings.VoiceModes[3]"
+msgstr "אלל"
+
+msgid "Tab_AudioSettings.AnnounceModes[0]"
+msgstr "אלל"
+
+msgid "Tab_AudioSettings.AnnounceModes[1]"
+msgstr "ילמינימ"
+
+msgid "Tab_AudioSettings.AnnounceModes[2]"
+msgstr "לוכה"
+
+msgid "Tab_AudioSettings.AudioAnnounce.Caption"
+msgstr "תוזרכה"
+
+msgid "Tab_AudioSettings.AudioAnnounce.Hint"
+msgstr ".קחשמב תוזרכהה תומכ תא רידגמ"
+
+msgid "Tab_AudioSettings.AudioAnnouncerPack.Caption"
+msgstr "זורכה לוק"
+
+msgid "Tab_AudioSettings.AudioAnnouncerPack.Hint"
+msgstr ".ברעה לש קחשמל זורכה תא רחב"
+
+msgid "Tab_AudioSettings.AudioAutoTaunt.Caption"
+msgstr "תיטמוטוא תורגתה"
+
+msgid "Tab_AudioSettings.AudioAutoTaunt.Hint"
+msgstr ".תיטמוטוא םיביריב תורגתהל ךלש ןקחשל רשפאמ"
+
+msgid "Tab_AudioSettings.AudioEffectsVolumeLabel.Caption"
+msgstr "םיטקפא תמצוע"
+
+msgid "Tab_AudioSettings.AudioEffectsVolumeSlider.Hint"
+msgstr ".קחשמב לוקה יטקפא לכ תמצוע תא הנשמ"
+
+msgid "Tab_AudioSettings.AudioLowDetail.Caption"
+msgstr "ךומנ לילצ טוריפ"
+
+msgid "Tab_AudioSettings.AudioLowDetail.Hint"
+msgstr ".לילצה תוכיא תא דירומ"
+
+msgid "Tab_AudioSettings.AudioMatureTaunts.Caption"
+msgstr "תורגוב תויורגתה"
+
+msgid "Tab_AudioSettings.AudioMatureTaunts.Hint"
+msgstr ".רתוי תוטוב תורעה רשפאמ"
+
+msgid "Tab_AudioSettings.AudioMessageBeep.Caption"
+msgstr "העדוה לילצ"
+
+msgid "Tab_AudioSettings.AudioMessageBeep.Hint"
+msgstr ".םירחא םינקחשמ טסקט תעדוה תלבק תעב ףוצפצ עימשמ"
+
+msgid "Tab_AudioSettings.AudioMode.Caption"
+msgstr "וידוא בצמ"
+
+msgid "Tab_AudioSettings.AudioMode.Hint"
+msgstr ".וידואה תכרעמ בצמ תא הנשמ"
+
+msgid "Tab_AudioSettings.AudioMusicVolumeLabel.Caption"
+msgstr "הקיזומ תמצוע"
+
+msgid "Tab_AudioSettings.AudioMusicVolumeSlider.Hint"
+msgstr ".עקרה תקיזומ תמצוע תא הנשמ"
+
+msgid "Tab_AudioSettings.AudioPlayVoices.Caption"
+msgstr "תולוק ןגנ"
+
+msgid "Tab_AudioSettings.AudioPlayVoices.Hint"
+msgstr ".ונגוני תוילוק תועדוה יגוס וליא רידגמ"
+
+msgid "Tab_AudioSettings.AudioReverseStereo.Caption"
+msgstr "ואירטס ךופה"
+
+msgid "Tab_AudioSettings.AudioReverseStereo.Hint"
+msgstr ".ןימיו לאמש עמשה יצורע ןיב ףילחמ"
+
+msgid "Tab_AudioSettings.AudioVoiceVolumeLabel.Caption"
+msgstr "זורכה תמצוע"
+
+msgid "Tab_AudioSettings.AudioVoiceVolumeSlider.Hint"
+msgstr ".קחשמב תוילוקה תועדוהה לכ תמצוע תא הנשמ"
+
+msgid "Tab_ControlSettings.Bindings<0>.KeyLabel"
+msgstr "העונת"
+
+msgid "Tab_ControlSettings.Bindings<1>.KeyLabel"
+msgstr "המידק"
+
+msgid "Tab_ControlSettings.Bindings<2>.KeyLabel"
+msgstr "הרוחא"
+
+msgid "Tab_ControlSettings.Bindings<3>.KeyLabel"
+msgstr "הלאמש הזוזת"
+
+msgid "Tab_ControlSettings.Bindings<4>.KeyLabel"
+msgstr "הנימי הזוזת"
+
+msgid "Tab_ControlSettings.Bindings<5>.KeyLabel"
+msgstr "הציפק"
+
+msgid "Tab_ControlSettings.Bindings<6>.KeyLabel"
+msgstr "הכילה"
+
+msgid "Tab_ControlSettings.Bindings<7>.KeyLabel"
+msgstr "תופפוכתה"
+
+msgid "Tab_ControlSettings.Bindings<8>.KeyLabel"
+msgstr "תידיצ הזוזת תפלחה"
+
+msgid "Tab_ControlSettings.Bindings<9>.KeyLabel"
+msgstr "טבמ"
+
+msgid "Tab_ControlSettings.Bindings<10>.KeyLabel"
+msgstr "הלאמש הנפ"
+
+msgid "Tab_ControlSettings.Bindings<11>.KeyLabel"
+msgstr "הנימי הנפ"
+
+msgid "Tab_ControlSettings.Bindings<12>.KeyLabel"
+msgstr "הלעמל טבה"
+
+msgid "Tab_ControlSettings.Bindings<13>.KeyLabel"
+msgstr "הטמל טבה"
+
+msgid "Tab_ControlSettings.Bindings<14>.KeyLabel"
+msgstr "טבמ זכרמ"
+
+msgid "Tab_ControlSettings.Bindings<15>.KeyLabel"
+msgstr "םיקשנ"
+
+msgid "Tab_ControlSettings.Bindings<16>.KeyLabel"
+msgstr "ירי"
+
+msgid "Tab_ControlSettings.Bindings<17>.KeyLabel"
+msgstr "יפולח ירי"
+
+msgid "Tab_ControlSettings.Bindings<18>.KeyLabel"
+msgstr "קשנ קורז"
+
+msgid "Tab_ControlSettings.Bindings<19>.KeyLabel"
+msgstr "רתויב בוטה קשנה"
+
+msgid "Tab_ControlSettings.Bindings<20>.KeyLabel"
+msgstr "אבה קשנ"
+
+msgid "Tab_ControlSettings.Bindings<21>.KeyLabel"
+msgstr "םדוק קשנ"
+
+msgid "Tab_ControlSettings.Bindings<22>.KeyLabel"
+msgstr "ןורחא קשנ"
+
+msgid "Tab_ControlSettings.Bindings<23>.KeyLabel"
+msgstr "קשנ תריחב"
+
+msgid "Tab_ControlSettings.Bindings<24>.KeyLabel"
+msgstr "לע-קשנ"
+
+msgid "Tab_ControlSettings.Bindings<25>.KeyLabel"
+msgstr "Shield Gun"
+
+msgid "Tab_ControlSettings.Bindings<26>.KeyLabel"
+msgstr "Assault Rifle"
+
+msgid "Tab_ControlSettings.Bindings<27>.KeyLabel"
+msgstr "Bio-Rifle"
+
+msgid "Tab_ControlSettings.Bindings<28>.KeyLabel"
+msgstr "Shock Rifle"
+
+msgid "Tab_ControlSettings.Bindings<29>.KeyLabel"
+msgstr "Link Gun"
+
+msgid "Tab_ControlSettings.Bindings<30>.KeyLabel"
+msgstr "Minigun"
+
+msgid "Tab_ControlSettings.Bindings<31>.KeyLabel"
+msgstr "Flak Cannon"
+
+msgid "Tab_ControlSettings.Bindings<32>.KeyLabel"
+msgstr "Rocket Launcher"
+
+msgid "Tab_ControlSettings.Bindings<33>.KeyLabel"
+msgstr "Lightning Rifle"
+
+msgid "Tab_ControlSettings.Bindings<34>.KeyLabel"
+msgstr "Translocator"
+
+msgid "Tab_ControlSettings.Bindings<35>.KeyLabel"
+msgstr "תרושקת"
+
+msgid "Tab_ControlSettings.Bindings<36>.KeyLabel"
+msgstr "רומא"
+
+msgid "Tab_ControlSettings.Bindings<37>.KeyLabel"
+msgstr "הצובקל רומא"
+
+msgid "Tab_ControlSettings.Bindings<38>.KeyLabel"
+msgstr "רוביד טירפת"
+
+msgid "Tab_ControlSettings.Bindings<39>.KeyLabel"
+msgstr "תויורגתה"
+
+msgid "Tab_ControlSettings.Bindings<40>.KeyLabel"
+msgstr "ןגא תפיחד"
+
+msgid "Tab_ControlSettings.Bindings<41>.KeyLabel"
+msgstr "ןבשי תכמ"
+
+msgid "Tab_ControlSettings.Bindings<42>.KeyLabel"
+msgstr "ןורג ךותיח"
+
+msgid "Tab_ControlSettings.Bindings<43>.KeyLabel"
+msgstr "HUD"
+
+msgid "Tab_ControlSettings.Bindings<44>.KeyLabel"
+msgstr "HUD לדגה"
+
+msgid "Tab_ControlSettings.Bindings<45>.KeyLabel"
+msgstr "HUD ןטקה"
+
+msgid "Tab_ControlSettings.Bindings<46>.KeyLabel"
+msgstr "תונוש"
+
+msgid "Tab_ControlSettings.Bindings<47>.KeyLabel"
+msgstr "ההשה"
+
+msgid "Tab_ControlSettings.Bindings<48>.KeyLabel"
+msgstr "ךסמ םוליצ"
+
+msgid "Tab_ControlSettings.Bindings<49>.KeyLabel"
+msgstr "טירפת"
+
+msgid "Tab_ControlSettings.Bindings<50>.KeyLabel"
+msgstr "דוקינ חול"
+
+msgid "Tab_ControlSettings.Bindings<51>.KeyLabel"
+msgstr "דוקינ חול תפלחה"
+
+msgid "Tab_ControlSettings.Bindings<52>.KeyLabel"
+msgstr "קחשמב טא'צ"
+
+msgid "Tab_ControlSettings.Bindings<53>.KeyLabel"
+msgstr "תרשה לע עדימ"
+
+msgid "Tab_ControlSettings.Labels<0>"
+msgstr "העונת"
+
+msgid "Tab_ControlSettings.Labels<1>"
+msgstr "המידק"
+
+msgid "Tab_ControlSettings.Labels<2>"
+msgstr "הרוחא"
+
+msgid "Tab_ControlSettings.Labels<3>"
+msgstr "הלאמש הזוזת"
+
+msgid "Tab_ControlSettings.Labels<4>"
+msgstr "הנימי הזוזת"
+
+msgid "Tab_ControlSettings.Labels<5>"
+msgstr "הציפק"
+
+msgid "Tab_ControlSettings.Labels<6>"
+msgstr "הכילה"
+
+msgid "Tab_ControlSettings.Labels<7>"
+msgstr "תופפוכתה"
+
+msgid "Tab_ControlSettings.Labels<8>"
+msgstr "תידיצ הזוזת תפלחה"
+
+msgid "Tab_ControlSettings.Labels<9>"
+msgstr "טבמ"
+
+msgid "Tab_ControlSettings.Labels<10>"
+msgstr "הלאמש הנפ"
+
+msgid "Tab_ControlSettings.Labels<11>"
+msgstr "הנימי הנפ"
+
+msgid "Tab_ControlSettings.Labels<12>"
+msgstr "הלעמל טבה"
+
+msgid "Tab_ControlSettings.Labels<13>"
+msgstr "הטמל טבה"
+
+msgid "Tab_ControlSettings.Labels<14>"
+msgstr "טבמ זכרמ"
+
+msgid "Tab_ControlSettings.Labels<15>"
+msgstr "םיקשנ"
+
+msgid "Tab_ControlSettings.Labels<16>"
+msgstr "ירי"
+
+msgid "Tab_ControlSettings.Labels<17>"
+msgstr "יפולח ירי"
+
+msgid "Tab_ControlSettings.Labels<18>"
+msgstr "קשנ קורז"
+
+msgid "Tab_ControlSettings.Labels<19>"
+msgstr "רתויב בוטה קשנה"
+
+msgid "Tab_ControlSettings.Labels<20>"
+msgstr "אבה קשנ"
+
+msgid "Tab_ControlSettings.Labels<21>"
+msgstr "םדוק קשנ"
+
+msgid "Tab_ControlSettings.Labels<22>"
+msgstr "ןורחא קשנ"
+
+msgid "Tab_ControlSettings.Labels<23>"
+msgstr "קשנ תריחב"
+
+msgid "Tab_ControlSettings.Labels<24>"
+msgstr "לע-קשנ"
+
+msgid "Tab_ControlSettings.Labels<25>"
+msgstr "Shield Gun"
+
+msgid "Tab_ControlSettings.Labels<26>"
+msgstr "Assault Rifle"
+
+msgid "Tab_ControlSettings.Labels<27>"
+msgstr "Bio-Rifle"
+
+msgid "Tab_ControlSettings.Labels<28>"
+msgstr "Shock Rifle"
+
+msgid "Tab_ControlSettings.Labels<29>"
+msgstr "Link Gun"
+
+msgid "Tab_ControlSettings.Labels<30>"
+msgstr "Minigun"
+
+msgid "Tab_ControlSettings.Labels<31>"
+msgstr "Flak Cannon"
+
+msgid "Tab_ControlSettings.Labels<32>"
+msgstr "Rocket Launcher"
+
+msgid "Tab_ControlSettings.Labels<33>"
+msgstr "Lightning Rifle"
+
+msgid "Tab_ControlSettings.Labels<34>"
+msgstr "Translocator"
+
+msgid "Tab_ControlSettings.Labels<35>"
+msgstr "תרושקת"
+
+msgid "Tab_ControlSettings.Labels<36>"
+msgstr "רומא"
+
+msgid "Tab_ControlSettings.Labels<37>"
+msgstr "הצובקל רומא"
+
+msgid "Tab_ControlSettings.Labels<38>"
+msgstr "רוביד טירפת"
+
+msgid "Tab_ControlSettings.Labels<39>"
+msgstr "תויורגתה"
+
+msgid "Tab_ControlSettings.Labels<40>"
+msgstr "ןגא תפיחד"
+
+msgid "Tab_ControlSettings.Labels<41>"
+msgstr "ןבשי תכמ"
+
+msgid "Tab_ControlSettings.Labels<42>"
+msgstr "ןורג ךותיח"
+
+msgid "Tab_ControlSettings.Labels<43>"
+msgstr "HUD"
+
+msgid "Tab_ControlSettings.Labels<44>"
+msgstr "HUD לדגה"
+
+msgid "Tab_ControlSettings.Labels<45>"
+msgstr "HUD ןטקה"
+
+msgid "Tab_ControlSettings.Labels<46>"
+msgstr "תונוש"
+
+msgid "Tab_ControlSettings.Labels<47>"
+msgstr "ההשה"
+
+msgid "Tab_ControlSettings.Labels<48>"
+msgstr "ךסמ םוליצ"
+
+msgid "Tab_ControlSettings.Labels<49>"
+msgstr "טירפת"
+
+msgid "Tab_ControlSettings.Labels<50>"
+msgstr "דוקינ חול"
+
+msgid "Tab_ControlSettings.Labels<51>"
+msgstr "דוקינ חול תפלחה"
+
+msgid "Tab_ControlSettings.Labels<52>"
+msgstr "קחשמב טא'צ"
+
+msgid "Tab_ControlSettings.Labels<53>"
+msgstr "תרשה לע עדימ"
+
+msgid "Tab_ControlSettings.Header"
+msgstr "["
+
+msgid "Tab_ControlSettings.Footer"
+msgstr "] Perform this action "
+
+msgid "Tab_ControlSettings.KeyConfigAliasLabel.Caption"
+msgstr "הלועפ"
+
+msgid "Tab_ControlSettings.KeyConfigAliasLabel2.Caption"
+msgstr "1 שקמ"
+
+msgid "Tab_ControlSettings.KeyConfigAliasLabel3.Caption"
+msgstr "2 שקמ"
+
+msgid "Tab_ControlSettings.KeyConfigKeyList.Hint"
+msgstr "הרדגהל הלועפ רחב"
+
+msgid "Tab_ControlSettings.KeyResetButton.Caption"
+msgstr "סופיא"
+
+msgid "Tab_ControlSettings.KeyResetButton.Hint"
+msgstr "לדחמה תרירב יכרעל םישקמ ספא"
+
+msgid "Tab_DetailSettings.DetailLevels[0]"
+msgstr "רתויב ךומנה"
+
+msgid "Tab_DetailSettings.DetailLevels[1]"
+msgstr "רתוי ךומנ"
+
+msgid "Tab_DetailSettings.DetailLevels[2]"
+msgstr "ךומנ"
+
+msgid "Tab_DetailSettings.DetailLevels[3]"
+msgstr "ליגר"
+
+msgid "Tab_DetailSettings.DetailLevels[4]"
+msgstr "הובג"
+
+msgid "Tab_DetailSettings.DetailLevels[5]"
+msgstr "רתוי הובג"
+
+msgid "Tab_DetailSettings.DetailLevels[6]"
+msgstr "רתויב הובגה"
+
+msgid "Tab_DetailSettings.DetailActorDetail.Caption"
+msgstr "םלוע טוריפ"
+
+msgid "Tab_DetailSettings.DetailActorDetail.Hint"
+msgstr ".םיילנויצפוא םיטקפאו הירטמואיג לש טוריפה תמר תא הנשמ"
+
+msgid "Tab_DetailSettings.DetailBlob.Caption"
+msgstr "Blob יללצב שמתשה"
+
+msgid "Tab_DetailSettings.DetailBlob.Hint"
+msgstr ".םישלח םיבשחמל ץלמומ .Blob יללצ רשפא"
+
+msgid "Tab_DetailSettings.DetailCharacterDetail.Caption"
+msgstr "תויומד טוריפ"
+
+msgid "Tab_DetailSettings.DetailCharacterDetail.Hint"
+msgstr ".רדנורי תויומד לש טוריפ המכ הנשמ"
+
+msgid "Tab_DetailSettings.DetailCharacterShadows.Caption"
+msgstr "תויומד יללצ"
+
+msgid "Tab_DetailSettings.DetailCharacterShadows.Hint"
+msgstr ".תויומד יללצ רשפאמ"
+
+msgid "Tab_DetailSettings.DetailCoronas.Caption"
+msgstr "רוא תוליה"
+
+msgid "Tab_DetailSettings.DetailCoronas.Hint"
+msgstr ".Coronas רשפאמ"
+
+msgid "Tab_DetailSettings.DetailDecalStay.Caption"
+msgstr "Decals-ה ךשמ"
+
+msgid "Tab_DetailSettings.DetailDecalStay.Hint"
+msgstr ".םיקשנ לש העיגפה ינמיס םיראשנ ןמז המכ הנשמ"
+
+msgid "Tab_DetailSettings.DetailDecals.Caption"
+msgstr "Decals"
+
+msgid "Tab_DetailSettings.DetailDecals.Hint"
+msgstr ".םיקשנמ העיגפ ינמיס רשפאמ"
+
+msgid "Tab_DetailSettings.DetailDecoLayers.Caption"
+msgstr "הייחמצ"
+
+msgid "Tab_DetailSettings.DetailDecoLayers.Hint"
+msgstr ".תפסונ תיביטרוקד הייחמצו אשד רשפאמ"
+
+msgid "Tab_DetailSettings.DetailDetailTextures.Caption"
+msgstr "טוריפ תורוטסקט"
+
+msgid "Tab_DetailSettings.DetailDetailTextures.Hint"
+msgstr ".טוריפ תורוטסקט רשפאמ"
+
+msgid "Tab_DetailSettings.DetailDynamicLighting.Caption"
+msgstr "תימניד הרואת"
+
+msgid "Tab_DetailSettings.DetailDynamicLighting.Hint"
+msgstr ".םיימניד תורוא רשפאמ"
+
+msgid "Tab_DetailSettings.DetailPhysics.Caption"
+msgstr "הקיזיפ טוריפ"
+
+msgid "Tab_DetailSettings.DetailPhysics.Hint"
+msgstr ".הקיזיפה תייצלומיס לש טוריפה תמר תא הנשמ"
+
+msgid "Tab_DetailSettings.DetailProjectors.Caption"
+msgstr "םינרקמ"
+
+msgid "Tab_DetailSettings.DetailProjectors.Hint"
+msgstr ".Projectors רשפאמ"
+
+msgid "Tab_DetailSettings.DetailTrilinear.Caption"
+msgstr "יווק-תלת ןוניס"
+
+msgid "Tab_DetailSettings.DetailTrilinear.Hint"
+msgstr ".םיקזח םיבשחמל ץלמומ ,Trilinear ןוניס רשפא"
+
+msgid "Tab_DetailSettings.DetailWorldDetail.Caption"
+msgstr "תורוטסקט טוריפ"
+
+msgid "Tab_DetailSettings.DetailWorldDetail.Hint"
+msgstr ".רדנורי םלועה לש טוריפ המכ הנשמ"
+
+msgid "Tab_GameSettings.CrosshairNames[0]"
+msgstr "רתסומ"
+
+msgid "Tab_GameSettings.CrosshairNames[1]"
+msgstr "(1) בלצ"
+
+msgid "Tab_GameSettings.CrosshairNames[2]"
+msgstr "(2) בלצ"
+
+msgid "Tab_GameSettings.CrosshairNames[3]"
+msgstr "(3) בלצ"
+
+msgid "Tab_GameSettings.CrosshairNames[4]"
+msgstr "(4) בלצ"
+
+msgid "Tab_GameSettings.CrosshairNames[5]"
+msgstr "(5) בלצ"
+
+msgid "Tab_GameSettings.CrosshairNames[6]"
+msgstr "הדוקנ"
+
+msgid "Tab_GameSettings.CrosshairNames[7]"
+msgstr "עיבצמ"
+
+msgid "Tab_GameSettings.CrosshairNames[8]"
+msgstr "(1) הדאירט"
+
+msgid "Tab_GameSettings.CrosshairNames[9]"
+msgstr "(2) הדאירט"
+
+msgid "Tab_GameSettings.CrosshairNames[10]"
+msgstr "(3) הדאירט"
+
+msgid "Tab_GameSettings.CrosshairNames[11]"
+msgstr "(1) םיירגוס"
+
+msgid "Tab_GameSettings.CrosshairNames[12]"
+msgstr "(2) םיירגוס"
+
+msgid "Tab_GameSettings.CrosshairNames[13]"
+msgstr "(1) לוגיע"
+
+msgid "Tab_GameSettings.CrosshairNames[14]"
+msgstr "(2) לוגיע"
+
+msgid "Tab_GameSettings.GameAutoAim.Caption"
+msgstr "יטמוטוא ןווכ"
+
+msgid "Tab_GameSettings.GameAutoAim.Hint"
+msgstr ".)םיפתתשמ-ברב ןימז אל( ןווכל ךל רוזעי UT2004-ש ידכ וז תורשפא לעפה"
+
+msgid "Tab_GameSettings.GameCrossHair.Caption"
+msgstr "תנווכ"
+
+msgid "Tab_GameSettings.GameCrossHair.Hint"
+msgstr "!ךלש תנווכה תא רחב"
+
+msgid "Tab_GameSettings.GameDeathMsgs.Caption"
+msgstr "לוסנוקב תוומ תועדוה אלל"
+
+msgid "Tab_GameSettings.GameDeathMsgs.Hint"
+msgstr "לוסנוקב תוומ תועדוה לע חוויד הבכ"
+
+msgid "Tab_GameSettings.GameDodging.Caption"
+msgstr "׳גדוד"
+
+msgid "Tab_GameSettings.GameDodging.Hint"
+msgstr ".םידחוימ תוקמחתה יכלהמ לטבל ידכ וז תורשפא הבכ"
+
+msgid "Tab_GameSettings.GameHudCrossHairA.Hint"
+msgstr ".ךלש תנווכה עבצ תא הנשמ"
+
+msgid "Tab_GameSettings.GameHudCrossHairALabel.Caption"
+msgstr ":תופיקש"
+
+msgid "Tab_GameSettings.GameHudCrossHairB.Hint"
+msgstr ".ךלש תנווכה עבצ תא הנשמ"
+
+msgid "Tab_GameSettings.GameHudCrossHairBLabel.Caption"
+msgstr ":לוחכ"
+
+msgid "Tab_GameSettings.GameHudCrossHairG.Hint"
+msgstr ".ךלש תנווכה עבצ תא הנשמ"
+
+msgid "Tab_GameSettings.GameHudCrossHairGLabel.Caption"
+msgstr ":קורי"
+
+msgid "Tab_GameSettings.GameHudCrossHairR.Hint"
+msgstr ".ךלש תנווכה עבצ תא הנשמ"
+
+msgid "Tab_GameSettings.GameHudCrossHairRLabel.Caption"
+msgstr ":םודא"
+
+msgid "Tab_GameSettings.GameReduceGore.Caption"
+msgstr "Gore תחפה"
+
+msgid "Tab_GameSettings.GameReduceGore.Hint"
+msgstr ".הארתש םירביאהו םדה תומכ תא תיחפהל ידכ וז תורשפא לעפה"
+
+msgid "Tab_GameSettings.GameScreenFlashes.Caption"
+msgstr "ךסמ יקזבה"
+
+msgid "Tab_GameSettings.GameScreenFlashes.Hint"
+msgstr ".עגפנ התאשכ ךסמ יקזבה לטבל ידכ וז תורשפא הבכ"
+
+msgid "Tab_GameSettings.GameWeaponBob.Caption"
+msgstr "קשנ תדונת"
+
+msgid "Tab_GameSettings.GameWeaponBob.Hint"
+msgstr ".העונת ןמזב הטמלו הלעמל דנדנתהל ךלש קשנהמ ענומ"
+
+msgid "Tab_HudSettings.CrosshairNames[0]"
+msgstr "רתסומ"
+
+msgid "Tab_HudSettings.CrosshairNames[1]"
+msgstr "(1) בלצ"
+
+msgid "Tab_HudSettings.CrosshairNames[2]"
+msgstr "(2) בלצ"
+
+msgid "Tab_HudSettings.CrosshairNames[3]"
+msgstr "(3) בלצ"
+
+msgid "Tab_HudSettings.CrosshairNames[4]"
+msgstr "(4) בלצ"
+
+msgid "Tab_HudSettings.CrosshairNames[5]"
+msgstr "(5) בלצ"
+
+msgid "Tab_HudSettings.CrosshairNames[6]"
+msgstr "הדוקנ"
+
+msgid "Tab_HudSettings.CrosshairNames[7]"
+msgstr "עיבצמ"
+
+msgid "Tab_HudSettings.CrosshairNames[8]"
+msgstr "(1) הדאירט"
+
+msgid "Tab_HudSettings.CrosshairNames[9]"
+msgstr "(2) הדאירט"
+
+msgid "Tab_HudSettings.CrosshairNames[10]"
+msgstr "(3) הדאירט"
+
+msgid "Tab_HudSettings.CrosshairNames[11]"
+msgstr "(1) םיירגוס"
+
+msgid "Tab_HudSettings.CrosshairNames[12]"
+msgstr "(2) םיירגוס"
+
+msgid "Tab_HudSettings.CrosshairNames[13]"
+msgstr "(1) לוגיע"
+
+msgid "Tab_HudSettings.CrosshairNames[14]"
+msgstr "(2) לוגיע"
+
+msgid "Tab_HudSettings.GameHudMessageCount.Caption"
+msgstr "יברמ טא'צ תועדוה רפסמ"
+
+msgid "Tab_HudSettings.GameHudMessageOffset.Caption"
+msgstr "תועדוה טנופ לדוג"
+
+msgid "Tab_HudSettings.GameHudMessageScale.Caption"
+msgstr "טא'צ טנופ לדוג"
+
+msgid "Tab_HudSettings.GameHudOpacity.Hint"
+msgstr ".HUD-ה לש תופיקשה תמר תא הנשמ"
+
+msgid "Tab_HudSettings.GameHudOpacityLabel.Caption"
+msgstr "HUD תופיקש"
+
+msgid "Tab_HudSettings.GameHudScale.Hint"
+msgstr ".HUD-ה לש תופיקשה תמר תא הנשמ"
+
+msgid "Tab_HudSettings.GameHudScaleLabel.Caption"
+msgstr "HUD לש הדימ הנק"
+
+msgid "Tab_HudSettings.GameHudShowEnemyNames.Caption"
+msgstr "םיביוא תומש גצה"
+
+msgid "Tab_HudSettings.GameHudShowPersonalInfo.Caption"
+msgstr "ישיא עדימ גצה"
+
+msgid "Tab_HudSettings.GameHudShowPortraits.Caption"
+msgstr "תואנקויד גצה"
+
+msgid "Tab_HudSettings.GameHudShowScore.Caption"
+msgstr "דוקינ גצה"
+
+msgid "Tab_HudSettings.GameHudShowWeaponBar.Caption"
+msgstr "םיקשנ לגרס גצה"
+
+msgid "Tab_HudSettings.GameHudShowWeaponInfo.Caption"
+msgstr "קשנ לע עדימ גצה"
+
+msgid "Tab_HudSettings.GameHudVisible.Caption"
+msgstr "HUD רתסה"
+
+msgid "Tab_HudSettings.GameHudVisible.Hint"
+msgstr ".HUD-ה תגוצת תא הבכת וא קילדת וז תורשפא"
+
+msgid "Tab_IABombingRun.GoalScoreText"
+msgstr "דוקינ תלבגמ"
+
+msgid "Tab_IACaptureTheFlag.GoalScoreText"
+msgstr "תוסיפת תלבגמ"
+
+msgid "Tab_IADeathMatch.GoalScoreText"
+msgstr "תוגירה תלבגמ"
+
+msgid "Tab_IADeathMatch.IARulesAutoAdjustSkill.Caption"
+msgstr "תיטמוטוא תונמוימ םאתה"
+
+msgid "Tab_IADeathMatch.IARulesAutoAdjustSkill.Hint"
+msgstr ".ךלשל םהלש תונמוימה תא ומיאתי םיטובה ,הליעפ וז תורשפא רשאכ"
+
+msgid "Tab_IADoubleDomination.GoalScoreText"
+msgstr "דוקינ תלבגמ"
+
+msgid "Tab_IForceSettings.InputAutoAim.Caption"
+msgstr "יטמוטוא ןווכ"
+
+msgid "Tab_IForceSettings.InputAutoAim.Hint"
+msgstr ".דיחי ןקחש יקחשמב בשחוממ עייסמ ןונווכ ליעפת וז תורשפא תלעפה"
+
+msgid "Tab_IForceSettings.InputAutoSlope.Caption"
+msgstr "יטמוטוא עופיש"
+
+msgid "Tab_IForceSettings.InputAutoSlope.Hint"
+msgstr ".עופיש לע התאשכ הטמל/הלעמל תיטמוטוא הטי ךלש טבמה ,הליעפ וז תורשפא רשאכ"
+
+msgid "Tab_IForceSettings.InputDodgeTime.Caption"
+msgstr "׳גדודל הלופכ הציחל ןמז"
+
+msgid "Tab_IForceSettings.InputDodgeTime.Hint"
+msgstr "Dodge עצבל ידכ הלופכ הציחל ץוחלל ךילע רהמ המכ עבוק"
+
+msgid "Tab_IForceSettings.InputIFDamageEffects.Caption"
+msgstr "קזנ יטקפא"
+
+msgid "Tab_IForceSettings.InputIFDamageEffects.Hint"
+msgstr ".גפוס התאש קזנה תא שיגרהל ידכ וז תורשפא הבכ/לעפה"
+
+msgid "Tab_IForceSettings.InputIFGUIEffects.Caption"
+msgstr "GUI יטקפא"
+
+msgid "Tab_IForceSettings.InputIFGUIEffects.Hint"
+msgstr ".GUI-ה תא שיגרהל ידכ וז תורשפא הבכ/לעפה"
+
+msgid "Tab_IForceSettings.InputIFPickupEffects.Caption"
+msgstr "ףוסיא יטקפא"
+
+msgid "Tab_IForceSettings.InputIFPickupEffects.Hint"
+msgstr ".ףסוא התאש םיטירפה תא שיגרהל ידכ וז תורשפא הבכ/לעפה"
+
+msgid "Tab_IForceSettings.InputIFWeaponEffects.Caption"
+msgstr "קשנ יטקפא"
+
+msgid "Tab_IForceSettings.InputIFWeaponEffects.Hint"
+msgstr ".הרוי התאש םיקשנה תא שיגרהל ידכ וז תורשפא הבכ/לעפה"
+
+msgid "Tab_IForceSettings.InputIForceLabel.Caption"
+msgstr "TouchSense Force Feedback"
+
+msgid "Tab_IForceSettings.InputInvertMouse.Caption"
+msgstr "רבכע ךופה"
+
+msgid "Tab_IForceSettings.InputInvertMouse.Hint"
+msgstr ".ךפהתי רבכעה לש Y-ה ריצ ,הליעפ וז תורשפא רשאכ"
+
+msgid "Tab_IForceSettings.InputMenuSensitivity.Caption"
+msgstr ")םיטירפת( רבכע תושיגר"
+
+msgid "Tab_IForceSettings.InputMenuSensitivity.Hint"
+msgstr "םיטירפתה ךותב רבכעה תוריהמ תא ןווכ"
+
+msgid "Tab_IForceSettings.InputMouseAccel.Caption"
+msgstr "רבכע תצואת ףס"
+
+msgid "Tab_IForceSettings.InputMouseAccel.Hint"
+msgstr "הצואת תלעפומש ינפל תשרדנ העונת המכ עובקל ידכ ןווכ"
+
+msgid "Tab_IForceSettings.InputMouseLag.Caption"
+msgstr "רבכע בוכיע תחפה"
+
+msgid "Tab_IForceSettings.InputMouseLag.Hint"
+msgstr ".רבכעב בוכיעה תא תיחפת וז תורשפא תלעפה"
+
+msgid "Tab_IForceSettings.InputMouseSensitivity.Caption"
+msgstr ")קחשמב( רבכע תושיגר"
+
+msgid "Tab_IForceSettings.InputMouseSensitivity.Hint"
+msgstr "רבכעה תושיגר תא ןווכ"
+
+msgid "Tab_IForceSettings.InputMouseSmoothing.Caption"
+msgstr "רבכע תקלחה"
+
+msgid "Tab_IForceSettings.InputMouseSmoothing.Hint"
+msgstr ".רבכעה תועונת תא תיטמוטוא קילחהל ידכ וז תורשפא לעפה"
+
+msgid "Tab_IForceSettings.InputSliderLabel1.Caption"
+msgstr ")קחשמב( רבכע תושיגר"
+
+msgid "Tab_IForceSettings.InputSliderLabel2.Caption"
+msgstr ")םיטירפת( רבכע תושיגר"
+
+msgid "Tab_IForceSettings.InputUseJoystick.Caption"
+msgstr "קיטסיו'ג רשפא"
+
+msgid "Tab_IForceSettings.InputUseJoystick.Hint"
+msgstr ".קיטסיו'גב הכימת רשפאל ידכ וז תורשפא לעפה"
+
+msgid "Tab_InstantActionBaseRules.PercentText"
+msgstr "זוחא"
+
+msgid "Tab_InstantActionBaseRules.IARulesAllowWeaponThrow.Caption"
+msgstr "קשנ תקירז רשפא"
+
+msgid "Tab_InstantActionBaseRules.IARulesAllowWeaponThrow.Hint"
+msgstr ".ולש יחכונה קשנה תא קורזל לכוי ןקחשה ,תנמוסמ וז תורשפא רשאכ"
+
+msgid "Tab_InstantActionBaseRules.IARulesBrightSkins.Caption"
+msgstr "םיריהב םיניקס"
+
+msgid "Tab_InstantActionBaseRules.IARulesBrightSkins.Hint"
+msgstr ".ליגרהמ םיריהבל Skins-ה תא ךופהי תרשה ,תנמוסמ וז תורשפא רשאכ"
+
+msgid "Tab_InstantActionBaseRules.IARulesFriendlyFireLabel.Caption"
+msgstr "תיתודידי שא"
+
+msgid "Tab_InstantActionBaseRules.IARulesFriendlyFireSlider.Hint"
+msgstr ".הצובקה ירבחל םרוג התאש קזנה תומכב תטלוש וז תורשפא"
+
+msgid "Tab_InstantActionBaseRules.IARulesGameSpeedLabel.Caption"
+msgstr "קחשמ תוריהמ"
+
+msgid "Tab_InstantActionBaseRules.IARulesGameSpeedSlider.Hint"
+msgstr ".קחשמה להנתי הבש תוריהמב תטלוש וז תורשפא"
+
+msgid "Tab_InstantActionBaseRules.IARulesGoalScore.Caption"
+msgstr "דעי דוקינ"
+
+msgid "Tab_InstantActionBaseRules.IARulesGoalScore.Hint"
+msgstr ".גשוי הז ףס רשאכ םייתסי קחשמה"
+
+msgid "Tab_InstantActionBaseRules.IARulesMaxLives.Caption"
+msgstr "םייח םומיסקמ"
+
+msgid "Tab_InstantActionBaseRules.IARulesMaxLives.Hint"
+msgstr ".הז םימעפ רפסמ קר שדחמ דלוויהל לכות ,0 וניא הז ךרע םא"
+
+msgid "Tab_InstantActionBaseRules.IARulesTimeLimit.Caption"
+msgstr "ןמז תלבגמ"
+
+msgid "Tab_InstantActionBaseRules.IARulesTimeLimit.Hint"
+msgstr ".הז תוקד רפסמ ירחא םייתסי קחשמה"
+
+msgid "Tab_InstantActionBaseRules.IARulesTranslocator.Caption"
+msgstr "רוטקולסנרט לולכ"
+
+msgid "Tab_InstantActionBaseRules.IARulesTranslocator.Hint"
+msgstr ".Translocators רשפאל ידכ וז תורשפא לעפה"
+
+msgid "Tab_InstantActionBaseRules.IARulesWeaponStay.Caption"
+msgstr "םיראשנ םיקשנ"
+
+msgid "Tab_InstantActionBaseRules.IARulesWeaponStay.Hint"
+msgstr ".ףוסיאל םינימז ויהי דימת םיקשנ ,הליעפ וז תורשפא רשאכ"
+
+msgid "Tab_InstantActionBotConfig.IABotConfigBlueAdd.Hint"
+msgstr "הלוחכה הצובקל טוב ףסוה"
+
+msgid "Tab_InstantActionBotConfig.IABotConfigBlueList.Hint"
+msgstr ".הלוחכה הצובקה לש לגסה"
+
+msgid "Tab_InstantActionBotConfig.IABotConfigBlueName.Caption"
+msgstr "הלוחכ הצובק"
+
+msgid "Tab_InstantActionBotConfig.IABotConfigBlueRemove.Hint"
+msgstr "הלוחכה הצובקהמ טוב רסה"
+
+msgid "Tab_InstantActionBotConfig.IABotConfigCharList.Hint"
+msgstr "הצובקל הפסוהל טוב רחב"
+
+msgid "Tab_InstantActionBotConfig.IABotConfigConfig.Caption"
+msgstr "ףסונ עדימ"
+
+msgid "Tab_InstantActionBotConfig.IABotConfigConfig.Hint"
+msgstr "הזה טובה לע ףסונ עדימ הלג"
+
+msgid "Tab_InstantActionBotConfig.IABotConfigDMName.Caption"
+msgstr "תוומ ברק"
+
+msgid "Tab_InstantActionBotConfig.IABotConfigDoConfig.Caption"
+msgstr "תישיא םאתה"
+
+msgid "Tab_InstantActionBotConfig.IABotConfigDoConfig.Hint"
+msgstr "הזה טובה לש AI-ה ינייפאמ תא הנש"
+
+msgid "Tab_InstantActionBotConfig.IABotConfigRedAdd.Hint"
+msgstr "המודאה הצובקל טוב ףסוה"
+
+msgid "Tab_InstantActionBotConfig.IABotConfigRedList.Hint"
+msgstr ".המודאה הצובקה לש לגסה"
+
+msgid "Tab_InstantActionBotConfig.IABotConfigRedName.Caption"
+msgstr "המודא הצובק"
+
+msgid "Tab_InstantActionBotConfig.IABotConfigRedRemove.Hint"
+msgstr "המודאה הצובקהמ טוב רסה"
+
+msgid "Tab_InstantActionMain.DifficultyLevels[0]"
+msgstr "ליחתמ"
+
+msgid "Tab_InstantActionMain.DifficultyLevels[1]"
+msgstr "עצוממ"
+
+msgid "Tab_InstantActionMain.DifficultyLevels[2]"
+msgstr "הסונמ"
+
+msgid "Tab_InstantActionMain.DifficultyLevels[3]"
+msgstr "ןמוימ"
+
+msgid "Tab_InstantActionMain.DifficultyLevels[4]"
+msgstr "איקב"
+
+msgid "Tab_InstantActionMain.DifficultyLevels[5]"
+msgstr "ןמא"
+
+msgid "Tab_InstantActionMain.DifficultyLevels[6]"
+msgstr "ישונא אל"
+
+msgid "Tab_InstantActionMain.DifficultyLevels[7]"
+msgstr "יהולא"
+
+msgid "Tab_InstantActionMain.MessageNoInfo"
+msgstr "!ןימז עדימ ןיא"
+
+msgid "Tab_InstantActionMain.IAMain_BotCount.Caption"
+msgstr "םיטוב רפסמ"
+
+msgid "Tab_InstantActionMain.IAMain_BotCount.Hint"
+msgstr ".םתיא קחשל ךנוצרבש םיטובה רפסמ תא רחב"
+
+msgid "Tab_InstantActionMain.IAMain_BotSkill.Caption"
+msgstr "םיטוב תונמוימ"
+
+msgid "Tab_InstantActionMain.IAMain_BotSkill.Hint"
+msgstr ".םתיא קחשל ךנוצרבש םיטובה לש תונמוימה תמר תא רחב"
+
+msgid "Tab_InstantActionMain.IAMain_GameType.Caption"
+msgstr ":קחשמ גוס"
+
+msgid "Tab_InstantActionMain.IAMain_GameType.Hint"
+msgstr ".קחשל ךנוצרבש קחשמה גוס תא רחב"
+
+msgid "Tab_InstantActionMain.IAMain_MapAuthor.Caption"
+msgstr "הקידב"
+
+msgid "Tab_InstantActionMain.IAMain_MapList.Hint"
+msgstr "קחשמל הפמה תא רחב"
+
+msgid "Tab_InstantActionMain.IAMain_MapName.Caption"
+msgstr "הקידב"
+
+msgid "Tab_InstantActionMain.IAMain_MapPlayers.Caption"
+msgstr "םינקחש 8 דע 4 רובע יבטימ"
+
+msgid "Tab_InstantActionMain.IAMain_UseCustomBots.Caption"
+msgstr "תישיא םימאתומ םיטובב שמתשה"
+
+msgid "Tab_InstantActionMain.IAMain_UseCustomBots.Hint"
+msgstr ".קחשל םיטוב וליא םע רוחבל ידכ םיטובה תינושלב שמתשהל לכות ,הליעפ וז תורשפא רשאכ"
+
+msgid "Tab_InstantActionMain.IAMain_UseMapBots.Caption"
+msgstr "הפמה לש םיטובה רפסמב שמתשה"
+
+msgid "Tab_InstantActionMain.IAMain_UseMapBots.Hint"
+msgstr ".הפמל םיאתמ םיטוב רפסמ שמשי ,הליעפ וז תורשפא רשאכ"
+
+msgid "Tab_InstantActionMapList.IAMapListAdd.Caption"
+msgstr "ףסוה"
+
+msgid "Tab_InstantActionMapList.IAMapListAdd.Hint"
+msgstr "ךלש תופמה תמישרל וז הפמ ףסוה"
+
+msgid "Tab_InstantActionMapList.IAMapListAll.Caption"
+msgstr "לוכה ףסוה"
+
+msgid "Tab_InstantActionMapList.IAMapListAll.Hint"
+msgstr "ךלש תופמה תמישרל תופמה לכ תא ףסוה"
+
+msgid "Tab_InstantActionMapList.IAMapListAvilLabel.Caption"
+msgstr "תונימז תופמ תמישר"
+
+msgid "Tab_InstantActionMapList.IAMapListClear.Caption"
+msgstr "לוכה רסה"
+
+msgid "Tab_InstantActionMapList.IAMapListClear.Hint"
+msgstr "ךלש תופמה תמישרמ תופמה לכ תא רסה"
+
+msgid "Tab_InstantActionMapList.IAMapListCurMapList.Hint"
+msgstr "ורחבנש תופמ"
+
+msgid "Tab_InstantActionMapList.IAMapListDown.Caption"
+msgstr "הטמל"
+
+msgid "Tab_InstantActionMapList.IAMapListDown.Hint"
+msgstr "המישרב הטמל וז הפמ רבעה"
+
+msgid "Tab_InstantActionMapList.IAMapListFullMapList.Hint"
+msgstr "תונימז תופמ"
+
+msgid "Tab_InstantActionMapList.IAMapListRemove.Caption"
+msgstr "רסה"
+
+msgid "Tab_InstantActionMapList.IAMapListRemove.Hint"
+msgstr "ךלש תופמה תמישרמ וז הפמ רסה"
+
+msgid "Tab_InstantActionMapList.IAMapListSelectedLabel.Caption"
+msgstr "תורחבנ תופמ תמישר"
+
+msgid "Tab_InstantActionMapList.IAMapListUp.Caption"
+msgstr "הלעמל"
+
+msgid "Tab_InstantActionMapList.IAMapListUp.Hint"
+msgstr "המישרב הלעמל וז הפמ רבעה"
+
+msgid "Tab_InstantActionMutators.IAMutatorAdd.Caption"
+msgstr "ףסוה"
+
+msgid "Tab_InstantActionMutators.IAMutatorAdd.Hint"
+msgstr ".קחשמל Mutators-ה תמישרל הריחבה תא ףיסומ"
+
+msgid "Tab_InstantActionMutators.IAMutatorAll.Caption"
+msgstr "לוכה ףסוה"
+
+msgid "Tab_InstantActionMutators.IAMutatorAll.Hint"
+msgstr ".קחשמל Mutators-ה תמישרל Mutators-ה לכ תא ףיסומ"
+
+msgid "Tab_InstantActionMutators.IAMutatorAvailList.Hint"
+msgstr ".םינימזה Mutators-ה ולא"
+
+msgid "Tab_InstantActionMutators.IAMutatorAvilLabel.Caption"
+msgstr "םינימז קחשמ ינשמ"
+
+msgid "Tab_InstantActionMutators.IAMutatorClear.Caption"
+msgstr "לוכה רסה"
+
+msgid "Tab_InstantActionMutators.IAMutatorClear.Hint"
+msgstr ".קחשמל Mutators-ה תמישרמ Mutators-ה לכ תא ריסמ"
+
+msgid "Tab_InstantActionMutators.IAMutatorConfig.Caption"
+msgstr "קחשמ הנשמ רדגה"
+
+msgid "Tab_InstantActionMutators.IAMutatorConfig.Hint"
+msgstr "רחבנש Mutator-ה תא רדגה"
+
+msgid "Tab_InstantActionMutators.IAMutatorRemove.Caption"
+msgstr "רסה"
+
+msgid "Tab_InstantActionMutators.IAMutatorRemove.Hint"
+msgstr ".קחשמל Mutators-ה תמישרמ הריחבה תא ריסמ"
+
+msgid "Tab_InstantActionMutators.IAMutatorSelectedLabel.Caption"
+msgstr "םיליעפ קחשמ ינשמ"
+
+msgid "Tab_InstantActionMutators.IAMutatorSelectedList.Hint"
+msgstr ".םתיא קחשתש Mutators-ה ולא"
+
+msgid "Tab_MultiplayerHostMain.MessageNoInfo"
+msgstr "!ןימז עדימ ןיא"
+
+msgid "Tab_MultiplayerHostMain.IAMain_MapAuthor.Caption"
+msgstr "הקידב"
+
+msgid "Tab_MultiplayerHostMain.IAMain_MapPlayers.Caption"
+msgstr "םינקחש 8 דע 4 רובע יבטימ"
+
+msgid "Tab_MultiplayerHostMain.MPHostListAdd.Caption"
+msgstr "ףסוה"
+
+msgid "Tab_MultiplayerHostMain.MPHostListAdd.Hint"
+msgstr "ךלש תופמה תמישרל וז הפמ ףסוה"
+
+msgid "Tab_MultiplayerHostMain.MPHostListAll.Caption"
+msgstr "לוכה ףסוה"
+
+msgid "Tab_MultiplayerHostMain.MPHostListAll.Hint"
+msgstr "ךלש תופמה תמישרל תופמה לכ תא ףסוה"
+
+msgid "Tab_MultiplayerHostMain.MPHostListClear.Caption"
+msgstr "לוכה רסה"
+
+msgid "Tab_MultiplayerHostMain.MPHostListClear.Hint"
+msgstr "ךלש תופמה תמישרמ תופמה לכ תא רסה"
+
+msgid "Tab_MultiplayerHostMain.MPHostListCurMapList.Hint"
+msgstr "קחשמל הפמה תא רחב"
+
+msgid "Tab_MultiplayerHostMain.MPHostListDown.Caption"
+msgstr "הטמל"
+
+msgid "Tab_MultiplayerHostMain.MPHostListDown.Hint"
+msgstr "המישרב הטמל וז הפמ רבעה"
+
+msgid "Tab_MultiplayerHostMain.MPHostListFullMapList.Hint"
+msgstr "קחשמל הפמה תא רחב"
+
+msgid "Tab_MultiplayerHostMain.MPHostListRemove.Caption"
+msgstr "רסה"
+
+msgid "Tab_MultiplayerHostMain.MPHostListRemove.Hint"
+msgstr "ךלש תופמה תמישרמ וז הפמ רסה"
+
+msgid "Tab_MultiplayerHostMain.MPHostListUp.Caption"
+msgstr "הלעמל"
+
+msgid "Tab_MultiplayerHostMain.MPHostListUp.Hint"
+msgstr "המישרב הלעמל וז הפמ רבעה"
+
+msgid "Tab_MultiplayerHostMain.MPHostMapName.Caption"
+msgstr "הקידב"
+
+msgid "Tab_MultiplayerHostMain.MPHost_GameType.Caption"
+msgstr ":קחשמ גוס"
+
+msgid "Tab_MultiplayerHostMain.MPHost_GameType.Hint"
+msgstr ".קחשל ךנוצרבש קחשמה גוס תא רחב"
+
+msgid "Tab_MultiplayerHostServerSettings.MPServerAdminEmail.Caption"
+msgstr "להנמ ליימיא"
+
+msgid "Tab_MultiplayerHostServerSettings.MPServerAdminEmail.Hint"
+msgstr ".םיתרשה ןפדפדב גצות להנמה לש ליימיאה תבותכ"
+
+msgid "Tab_MultiplayerHostServerSettings.MPServerAdminName.Caption"
+msgstr "להנמ םש"
+
+msgid "Tab_MultiplayerHostServerSettings.MPServerAdminName.Hint"
+msgstr ".םיתרשה ןפדפדב גצוי להנמה םש"
+
+msgid "Tab_MultiplayerHostServerSettings.MPServerAdminPW.Caption"
+msgstr "להנמ תמסיס"
+
+msgid "Tab_MultiplayerHostServerSettings.MPServerAdminPW.Hint"
+msgstr ".להנמכ תרשל תורבחתהל תשמשמ להנמה תמסיס"
+
+msgid "Tab_MultiplayerHostServerSettings.MPServerAdvertise.Caption"
+msgstr "תרש םסרפ"
+
+msgid "Tab_MultiplayerHostServerSettings.MPServerAdvertise.Hint"
+msgstr ".טנרטניאה יתרש ןפדפדב ךלש תרשה תא םסרפמ"
+
+msgid "Tab_MultiplayerHostServerSettings.MPServerAllowBehindView.Caption"
+msgstr "רוחאמ טבמ רשפא"
+
+msgid "Tab_MultiplayerHostServerSettings.MPServerAllowBehindView.Hint"
+msgstr ".'behindview 1' לוסנוקה תדוקפב שומיש רשפאי תרשה ,תנמוסמ וז תורשפא רשאכ"
+
+msgid "Tab_MultiplayerHostServerSettings.MPServerBalanceTeams.Caption"
+msgstr "תוצובק ןוזיא"
+
+msgid "Tab_MultiplayerHostServerSettings.MPServerBalanceTeams.Hint"
+msgstr ".תרשל םיפרטצמש םינקחשל תיטמוטוא תוצובק ךיישמ"
+
+msgid "Tab_MultiplayerHostServerSettings.MPServerCollectStats.Caption"
+msgstr "םינקחש תוקיטסיטטס ףוסא"
+
+msgid "Tab_MultiplayerHostServerSettings.MPServerCollectStats.Hint"
+msgstr ".UT2004 לש תוקיטסיטטסה רתאב ךלש תרשהמ םינקחש תוקיטסיטטס םסרפמ"
+
+msgid "Tab_MultiplayerHostServerSettings.MPServerDedicated.Caption"
+msgstr "ידועיי תרש"
+
+msgid "Tab_MultiplayerHostServerSettings.MPServerDedicated.Hint"
+msgstr ".Dedicated Server ליעפת ,הליעפ וז תורשפא רשאכ"
+
+msgid "Tab_MultiplayerHostServerSettings.MPServerLanGame.Caption"
+msgstr "LAN קחשמ"
+
+msgid "Tab_MultiplayerHostServerSettings.MPServerLanGame.Hint"
+msgstr ".תימוקמ תשרב םינקחש רובע תשרב שומישה תא בטממ"
+
+msgid "Tab_MultiplayerHostServerSettings.MPServerMOTD1.Caption"
+msgstr "1 םויה תעדוה"
+
+msgid "Tab_MultiplayerHostServerSettings.MPServerMOTD1.Hint"
+msgstr ".תרשל םיפרטצמ םהשכ םויה תעדוה תא םיאור םינקחש"
+
+msgid "Tab_MultiplayerHostServerSettings.MPServerMOTD2.Caption"
+msgstr "2 םויה תעדוה"
+
+msgid "Tab_MultiplayerHostServerSettings.MPServerMOTD2.Hint"
+msgstr ".תרשל םיפרטצמ םהשכ םויה תעדוה תא םיאור םינקחש"
+
+msgid "Tab_MultiplayerHostServerSettings.MPServerMOTD3.Caption"
+msgstr "3 םויה תעדוה"
+
+msgid "Tab_MultiplayerHostServerSettings.MPServerMOTD3.Hint"
+msgstr ".תרשל םיפרטצמ םהשכ םויה תעדוה תא םיאור םינקחש"
+
+msgid "Tab_MultiplayerHostServerSettings.MPServerMOTD4.Caption"
+msgstr "4 םויה תעדוה"
+
+msgid "Tab_MultiplayerHostServerSettings.MPServerMOTD4.Hint"
+msgstr ".תרשל םיפרטצמ םהשכ םויה תעדוה תא םיאור םינקחש"
+
+msgid "Tab_MultiplayerHostServerSettings.MPServerMaxPlayers.Caption"
+msgstr "יברמ םינקחש רפסמ"
+
+msgid "Tab_MultiplayerHostServerSettings.MPServerMaxPlayers.Hint"
+msgstr ".תינמז-וב תרשל ףרטצהל םילוכיש םינקחשה רפסמ תא ליבגמ"
+
+msgid "Tab_MultiplayerHostServerSettings.MPServerMaxSpecs.Caption"
+msgstr "יברמ םיפוצ רפסמ"
+
+msgid "Tab_MultiplayerHostServerSettings.MPServerMaxSpecs.Hint"
+msgstr ".תינמז-וב תרשל ףרטצהל םילוכיש םיפוצה רפסמ תא ליבגמ"
+
+msgid "Tab_MultiplayerHostServerSettings.MPServerMinPlayers.Caption"
+msgstr "ילמינימ םינקחש רפסמ"
+
+msgid "Tab_MultiplayerHostServerSettings.MPServerMinPlayers.Hint"
+msgstr ".םומינימהמ םינקחש תוחפ שי םא קחשמל ופרטצי םיטוב"
+
+msgid "Tab_MultiplayerHostServerSettings.MPServerName.Caption"
+msgstr "תרשה םש"
+
+msgid "Tab_MultiplayerHostServerSettings.MPServerName.Hint"
+msgstr ".םיתרשה ןפדפדב גצוי תרשה םש"
+
+msgid "Tab_MultiplayerHostServerSettings.MPServerPW.Caption"
+msgstr "קחשמ תמסיס"
+
+msgid "Tab_MultiplayerHostServerSettings.MPServerPW.Hint"
+msgstr ".ךלש תרשל ףרטצהל ידכ קחשמה תמסיס תא גרזהל םיבייח םינקחש"
+
+msgid "Tab_MultiplayerHostServerSettings.MPServerPlayersMustBeReady.Caption"
+msgstr "םינכומ תויהל םיבייח םינקחש"
+
+msgid "Tab_MultiplayerHostServerSettings.MPServerPlayersMustBeReady.Hint"
+msgstr ".ליחתי קחשמהש ינפל FIRE ץוחלל ושרדיי םינקחשה לכ ,תנמוסמ וז תורשפא רשאכ"
+
+msgid "Tab_MultiplayerHostServerSettings.MPServerUseCustomBots.Caption"
+msgstr "תישיא םימאתומ םיטובב שמתשה"
+
+msgid "Tab_MultiplayerHostServerSettings.MPServerUseCustomBots.Hint"
+msgstr ".קחשל םיטוב וליא םע רוחבל ידכ םיטובה תינושלב שמתשהל לכות ,הליעפ וז תורשפא רשאכ"
+
+msgid "Tab_MultiplayerHostServerSettings.MPServerUseDefaults.Caption"
+msgstr "הפמה לש לדחמה תורירבב שמתשה"
+
+msgid "Tab_MultiplayerHostServerSettings.MPServerUseDefaults.Hint"
+msgstr ".םינקחש םומיסקמ/םומינימל הפמה לש לדחמה תרירב תורדגהב שמתשמ"
+
+msgid "Tab_MultiplayerHostServerSettings.MPServerUseWebAdmin.Caption"
+msgstr "תשר לוהינ"
+
+msgid "Tab_MultiplayerHostServerSettings.MPServerUseWebAdmin.Hint"
+msgstr ".טנרטניאה ךרד קוחרמ לוהינ רשפאמ"
+
+msgid "Tab_MultiplayerHostServerSettings.MPServerWebPort.Caption"
+msgstr "תשר לוהינ טרופ"
+
+msgid "Tab_MultiplayerHostServerSettings.MPServerWebPort.Hint"
+msgstr ".WebAdmin-ה רתאל תורבחתהל שמשמה טרופה"
+
+msgid "Tab_MultiplayerHostServerSettings.MPServer_BotSkill.Caption"
+msgstr "םיטוב תונמוימ"
+
+msgid "Tab_MultiplayerHostServerSettings.MPServer_BotSkill.Hint"
+msgstr ".םתיא קחשל ךנוצרבש םיטובה לש תונמוימה תמר תא רחב"
+
+msgid "Tab_NetworkSettings.NetSpeedText[0]"
+msgstr "םדומ"
+
+msgid "Tab_NetworkSettings.NetSpeedText[1]"
+msgstr "ISDN"
+
+msgid "Tab_NetworkSettings.NetSpeedText[2]"
+msgstr "/ADSLםילבכ"
+
+msgid "Tab_NetworkSettings.NetSpeedText[3]"
+msgstr "LAN/T1"
+
+msgid "Tab_NetworkSettings.StatsURL"
+msgstr "http://ut2003stats.epicgames.com/"
+
+msgid "Tab_NetworkSettings.EpicIDMsg"
+msgstr ":אוה ךלש ידוחייה ההזמה"
+
+msgid "Tab_NetworkSettings.EpicID.Caption"
+msgstr ":אוה ךלש ידוחייה ההזמה"
+
+msgid "Tab_NetworkSettings.InvalidWarning.Caption"
+msgstr ".םיוות 6 תוחפל המסיסהו ,םיוות 4 תוחפל לש ךרואב תויהל בייח שמתשמה םש .םיניקת םניא תוקיטסיטטסל ךלש המסיסה וא שמתשמה םש"
+
+msgid "Tab_NetworkSettings.NetworkDynamicNetspeed.Caption"
+msgstr "תימניד תשר תוריהמ"
+
+msgid "Tab_NetworkSettings.NetworkDynamicNetspeed.Hint"
+msgstr ".םייטיא םירוביחב ימניד ןפואב ךלש Netspeed-ה תא םאתה"
+
+msgid "Tab_NetworkSettings.OnlineNetSpeed.Caption"
+msgstr "רוביח"
+
+msgid "Tab_NetworkSettings.OnlineNetSpeed.Hint"
+msgstr "?ךלש רוביחה ריהמ המכ"
+
+msgid "Tab_NetworkSettings.OnlineStatDesc.Caption"
+msgstr "תוילבולג UT2003 תוקיטסיטטס"
+
+msgid "Tab_NetworkSettings.OnlineStatsName.Caption"
+msgstr "הקיטסיטטסל שמתשמ םש"
+
+msgid "Tab_NetworkSettings.OnlineStatsName.Hint"
+msgstr "!UT Stats רובע שומישל םש רחב"
+
+msgid "Tab_NetworkSettings.OnlineStatsPW.Caption"
+msgstr "הקיטסיטטס תמסיס"
+
+msgid "Tab_NetworkSettings.OnlineStatsPW.Hint"
+msgstr "!ךלש UT Stats תא חטבאתש המסיס רחב"
+
+msgid "Tab_NetworkSettings.OnlineTrackStats.Caption"
+msgstr "תוקיטסיטטס רחא בוקע"
+
+msgid "Tab_NetworkSettings.OnlineTrackStats.Hint"
+msgstr ".תנווקמה גורידה תכרעמל ףרטצהל ידכ וז תורשפא לעפה"
+
+msgid "Tab_NetworkSettings.ViewOnlineStats.Caption"
+msgstr "הקיטסיטטס גצה"
+
+msgid "Tab_NetworkSettings.ViewOnlineStats.Hint"
+msgstr ".UT לש תוקיטסיטטסה רתא תא חותפל ידכ ץחל"
+
+msgid "Tab_PlayerSettings.HandNames[0]"
+msgstr "ןימי"
+
+msgid "Tab_PlayerSettings.HandNames[1]"
+msgstr "רתסומ"
+
+msgid "Tab_PlayerSettings.HandNames[2]"
+msgstr "לאמש"
+
+msgid "Tab_PlayerSettings.HandNames[3]"
+msgstr "זכרמ"
+
+msgid "Tab_PlayerSettings.TeamNames[0]"
+msgstr "םודא"
+
+msgid "Tab_PlayerSettings.TeamNames[1]"
+msgstr "לוחכ"
+
+msgid "Tab_PlayerSettings.ShowBioCaption"
+msgstr "היפרגויב"
+
+msgid "Tab_PlayerSettings.Show3DViewCaption"
+msgstr "D3 תגוצת"
+
+msgid "Tab_PlayerSettings.Player3DView.Caption"
+msgstr "D3 תגוצת"
+
+msgid "Tab_PlayerSettings.Player3DView.Hint"
+msgstr ".תומדה לש היפרגויבל D3 תגוצת ןיב ףלחה"
+
+msgid "Tab_PlayerSettings.PlayerCharList.Hint"
+msgstr ".קחשת הבש תומדה תא הנשמ"
+
+msgid "Tab_PlayerSettings.PlayerFOV.Caption"
+msgstr "לדחמ תרירב FOV"
+
+msgid "Tab_PlayerSettings.PlayerFOV.Hint"
+msgstr ".קחשמה ןמזב ךלש הייארה הדש תא הנשי הז ךרע"
+
+msgid "Tab_PlayerSettings.PlayerHand.Caption"
+msgstr "קשנ"
+
+msgid "Tab_PlayerSettings.PlayerHand.Hint"
+msgstr ".יולג ךלש קשנה םא הנשמ"
+
+msgid "Tab_PlayerSettings.PlayerName.Caption"
+msgstr "םש"
+
+msgid "Tab_PlayerSettings.PlayerName.Hint"
+msgstr ".קחשת ובש יוניכה תא הנשמ"
+
+msgid "Tab_PlayerSettings.PlayerOGG.Caption"
+msgstr "העמשה תמישר"
+
+msgid "Tab_PlayerSettings.PlayerOGG.Hint"
+msgstr ".OGG לש העמשהה תמישר תא רדגה"
+
+msgid "Tab_PlayerSettings.PlayerSmallWeap.Caption"
+msgstr "םינטק םיקשנ"
+
+msgid "Tab_PlayerSettings.PlayerSmallWeap.Hint"
+msgstr ".ןושאר ףוגב ךלש קשנה תא ןיטקמ"
+
+msgid "Tab_PlayerSettings.PlayerTeam.Caption"
+msgstr "תפדעומ הצובק"
+
+msgid "Tab_PlayerSettings.PlayerTeam.Hint"
+msgstr ".לדחמ תרירבכ קחשת הבש הצובקה תא הנשמ"
+
+msgid "Tab_SPLadderQualify.DMLabel0.Caption"
+msgstr "ךירדמ"
+
+msgid "Tab_SPLadderQualify.DMLabel1.Caption"
+msgstr "דחא לע דחא"
+
+msgid "Tab_SPLadderQualify.DMLabel2.Caption"
+msgstr "דחא לע דחא"
+
+msgid "Tab_SPLadderQualify.DMLabel3a.Caption"
+msgstr "םימחר אלל"
+
+msgid "Tab_SPLadderQualify.DMLabel3b.Caption"
+msgstr "תוומ ברק"
+
+msgid "Tab_SPLadderQualify.DMLabel4a.Caption"
+msgstr "םינקחש השימח"
+
+msgid "Tab_SPLadderQualify.DMLabel4b.Caption"
+msgstr "תוומ ברק"
+
+msgid "Tab_SPLadderQualify.DMLabel5a.Caption"
+msgstr "ךלש הצובקה תא רחב"
+
+msgid "Tab_SPLadderQualify.DMLabel5b.Caption"
+msgstr "םתוא סבה זאו"
+
+msgid "Tab_SPLadderQualify.MapInfoName.Caption"
+msgstr "קחשמ רחבנ אל"
+
+msgid "Tab_SPLadderTeam.BRLabel.Caption"
+msgstr "Bombing Run"
+
+msgid "Tab_SPLadderTeam.CTFLabel.Caption"
+msgstr "לגדה תדיכל"
+
+msgid "Tab_SPLadderTeam.DOMLabel.Caption"
+msgstr "הטילש"
+
+msgid "Tab_SPLadderTeam.MapInfoName.Caption"
+msgstr "קחשמ רחבנ אל"
+
+msgid "Tab_SPLadderTeam.TDMLabel.Caption"
+msgstr "יתצובק תוומ ברק"
+
+msgid "Tab_SPProfileLoad.Difficulties[0]"
+msgstr "ליחתמ"
+
+msgid "Tab_SPProfileLoad.Difficulties[1]"
+msgstr "עצוממ"
+
+msgid "Tab_SPProfileLoad.Difficulties[2]"
+msgstr "הסונמ"
+
+msgid "Tab_SPProfileLoad.Difficulties[3]"
+msgstr "ןמוימ"
+
+msgid "Tab_SPProfileLoad.Difficulties[4]"
+msgstr "איקב"
+
+msgid "Tab_SPProfileLoad.Difficulties[5]"
+msgstr "ןמא"
+
+msgid "Tab_SPProfileLoad.Difficulties[6]"
+msgstr "ישונא אל"
+
+msgid "Tab_SPProfileLoad.Difficulties[7]"
+msgstr "יהולא"
+
+msgid "Tab_SPProfileLoad.DeleteMessage"
+msgstr "?הז ליפורפ קוחמל ךנוצרבש חוטב התא םאה||'%%prof' לש ליפורפה תא קוחמל דמוע התא"
+
+msgid "Tab_SPProfileLoad.SPPLLblProfiles.Caption"
+msgstr "םיליפורפ תמישר"
+
+msgid "Tab_SPProfileLoad.SPPLLblStats.Caption"
+msgstr "ליפורפ תוקיטסיטטס"
+
+msgid "Tab_SPProfileLoad.btnDelete.Caption"
+msgstr "ליפורפ קחמ"
+
+msgid "Tab_SPProfileLoad.btnDelete.Hint"
+msgstr "עגרכ רחבנש ליפורפה תא קחמ"
+
+msgid "Tab_SPProfileLoad.btnLoad.Caption"
+msgstr "ליפורפ ןעט"
+
+msgid "Tab_SPProfileLoad.btnLoad.Hint"
+msgstr "רחבנש ליפורפה תא ןעט"
+
+msgid "Tab_SPProfileLoad.btnNew.Caption"
+msgstr "שדח ליפורפ"
+
+msgid "Tab_SPProfileLoad.btnNew.Hint"
+msgstr "ליפורפה תריצי טירפתל רובע"
+
+msgid "Tab_SPProfileLoad.imagePlayerSkin.Hint"
+msgstr "ךלש תומדה הארמ"
+
+msgid "Tab_SPProfileLoad.imageTeamSymbol.Hint"
+msgstr "ךלש הצובקה לש למסה"
+
+msgid "Tab_SPProfileLoad.lboxProfile.Hint"
+msgstr "ליפורפ רחב"
+
+msgid "Tab_SPProfileLoad.moebDeaths.Caption"
+msgstr " :תותימ"
+
+msgid "Tab_SPProfileLoad.moebDeaths.Hint"
+msgstr "התמ וזה תומדהש םימעפה רפסמ"
+
+msgid "Tab_SPProfileLoad.moebDifficulty.Caption"
+msgstr " :ישוק תמר"
+
+msgid "Tab_SPProfileLoad.moebDifficulty.Hint"
+msgstr "הזה רינרוטה לש ישוקה גוריד"
+
+msgid "Tab_SPProfileLoad.moebGoals.Caption"
+msgstr " :םירעש"
+
+msgid "Tab_SPProfileLoad.moebGoals.Hint"
+msgstr "העיקבה וזה תומדהש םירעשה רפסמ"
+
+msgid "Tab_SPProfileLoad.moebKills.Caption"
+msgstr " :םילוסיח"
+
+msgid "Tab_SPProfileLoad.moebKills.Hint"
+msgstr "וזה תומדה לש םילוסיחה רפסמ"
+
+msgid "Tab_SPProfileLoad.moebMatches.Caption"
+msgstr " :םיקחשמ"
+
+msgid "Tab_SPProfileLoad.moebMatches.Hint"
+msgstr "הקחיש וזה תומדהש םיקחשמה רפסמ"
+
+msgid "Tab_SPProfileLoad.moebPlayerName.Caption"
+msgstr " :ןקחש םש"
+
+msgid "Tab_SPProfileLoad.moebPlayerName.Hint"
+msgstr "ךלש תומדה םש"
+
+msgid "Tab_SPProfileLoad.moebTeamName.Caption"
+msgstr " :הצובק םש"
+
+msgid "Tab_SPProfileLoad.moebTeamName.Hint"
+msgstr "ךלש הצובקה םש"
+
+msgid "Tab_SPProfileLoad.moebWins.Caption"
+msgstr " :תונוחצינ"
+
+msgid "Tab_SPProfileLoad.moebWins.Hint"
+msgstr "החצינ וזה תומדהש םיקחשמה רפסמ"
+
+msgid "Tab_SPProfileNew.DefaultName"
+msgstr "ןקחש"
+
+msgid "Tab_SPProfileNew.DefaultTeamName"
+msgstr "הצובק"
+
+msgid "Tab_SPProfileNew.Err_ProfileExists"
+msgstr "!%%prof םשב ליפורפ םייק רבכ"
+
+msgid "Tab_SPProfileNew.Err_CantCreateProfile"
+msgstr ".הלשכנ ליפורפה תריצי"
+
+msgid "Tab_SPProfileNew.btnBack.Caption"
+msgstr "רוזח"
+
+msgid "Tab_SPProfileNew.btnBack.Hint"
+msgstr "םדוקה טירפתל רוזח"
+
+msgid "Tab_SPProfileNew.btnDefaults.Caption"
+msgstr "לדחמ תורירבל רזחה"
+
+msgid "Tab_SPProfileNew.btnDefaults.Hint"
+msgstr "לדחמה תרירב יכרעל הז ליפורפ רזחה"
+
+msgid "Tab_SPProfileNew.btnNextSkin.Hint"
+msgstr "ךלש תומדל שדח הארמ רחוב"
+
+msgid "Tab_SPProfileNew.btnNextSymbol.Hint"
+msgstr "ךלש הצובקל שדח למס רחוב"
+
+msgid "Tab_SPProfileNew.btnPrevSkin.Hint"
+msgstr "ךלש תומדל שדח הארמ רחוב"
+
+msgid "Tab_SPProfileNew.btnPrevSymbol.Hint"
+msgstr "ךלש הצובקל שדח למס רחוב"
+
+msgid "Tab_SPProfileNew.btnSaveProfile.Caption"
+msgstr "ליפורפ רוצ"
+
+msgid "Tab_SPProfileNew.btnSaveProfile.Hint"
+msgstr "ולא תורדגה םע ליפורפ רוצ"
+
+msgid "Tab_SPProfileNew.clistPlayerSkins.Hint"
+msgstr "תונשל ידכ םיצחה ישקמב שמתשה ,ךלש תומדה הארמ"
+
+msgid "Tab_SPProfileNew.ilTeamSymbols.Hint"
+msgstr "תונשל ידכ םיצחה ישקמב שמתשה ;ךלש הצובקה לש למסה"
+
+msgid "Tab_SPProfileNew.lblCharacter.Caption"
+msgstr "תומד|רחב"
+
+msgid "Tab_SPProfileNew.lblTeamSymbol.Caption"
+msgstr "הצובק למס|רחב"
+
+msgid "Tab_SPProfileNew.mocbDifficulty.Caption"
+msgstr " :ישוק תמר"
+
+msgid "Tab_SPProfileNew.mocbDifficulty.Hint"
+msgstr "ךלש רגתאה תא תישיא םאתה"
+
+msgid "Tab_SPProfileNew.moebPlayerName.Caption"
+msgstr " :ןקחש םש"
+
+msgid "Tab_SPProfileNew.moebPlayerName.Hint"
+msgstr "ךלש תומדה םש"
+
+msgid "Tab_SPProfileNew.moebTeamName.Caption"
+msgstr " :הצובק םש"
+
+msgid "Tab_SPProfileNew.moebTeamName.Hint"
+msgstr "ךלש הצובקה םש"
+
+msgid "Tab_SPRoster.MessageNoInfo"
+msgstr ".ןימז עדימ ןיא"
+
+msgid "Tab_SPRoster.PostStatsMessage"
+msgstr "הקיטסיטטס"
+
+msgid "Tab_SPRoster.SPCharData.Hint"
+msgstr "הצובקה ירבח ליפורפ"
+
+msgid "Tab_SPRoster.SPMatchData.Caption"
+msgstr "קחשמ ינותנ ןיא >= קחשמ ליפורפ ןיא"
+
+msgid "Tab_SPRoster.SPRosterCharList.Hint"
+msgstr "אבה קחשמב קחשיש הצובק רבח רחב"
+
+msgid "Tab_SPRoster.btnMate1.Hint"
+msgstr "הז לגסל רחבנש הצובקה רבח תא הצקה"
+
+msgid "Tab_SPRoster.btnMate2.Hint"
+msgstr "הז לגסל רחבנש הצובקה רבח תא הצקה"
+
+msgid "Tab_SPRoster.btnMate3.Hint"
+msgstr "הז לגסל רחבנש הצובקה רבח תא הצקה"
+
+msgid "Tab_SPRoster.btnMate4.Hint"
+msgstr "הז לגסל רחבנש הצובקה רבח תא הצקה"
+
+msgid "Tab_SPRoster.cboMate1.Hint"
+msgstr "קחשמה ךלהמב לוקה טירפת ךרד תונשל ןתינ - החיתפ תדמע רדגה"
+
+msgid "Tab_SPRoster.cboMate2.Hint"
+msgstr "קחשמה ךלהמב לוקה טירפת ךרד תונשל ןתינ - החיתפ תדמע רדגה"
+
+msgid "Tab_SPRoster.cboMate3.Hint"
+msgstr "קחשמה ךלהמב לוקה טירפת ךרד תונשל ןתינ - החיתפ תדמע רדגה"
+
+msgid "Tab_SPRoster.cboMate4.Hint"
+msgstr "קחשמה ךלהמב לוקה טירפת ךרד תונשל ןתינ - החיתפ תדמע רדגה"
+
+msgid "Tab_SPRoster.lblMate1.Caption"
+msgstr "םש"
+
+msgid "Tab_SPRoster.lblMate2.Caption"
+msgstr "םש"
+
+msgid "Tab_SPRoster.lblMate3.Caption"
+msgstr "םש"
+
+msgid "Tab_SPRoster.lblMate4.Caption"
+msgstr "םש"
+
+msgid "Tab_SPRoster.lblNA1.Caption"
+msgstr "ןימז אל םוקמ"
+
+msgid "Tab_SPRoster.lblNA2.Caption"
+msgstr "ןימז אל םוקמ"
+
+msgid "Tab_SPRoster.lblNA3.Caption"
+msgstr "ןימז אל םוקמ"
+
+msgid "Tab_SPRoster.lblNA4.Caption"
+msgstr "ןימז אל םוקמ"
+
+msgid "Tab_SPTutorials.SelectMessage"
+msgstr "רובע ךירדמב קחשל ידכ ץחל"
+
+msgid "Tab_ServerInfo.DefaultText"
+msgstr "רתויב ינכדעה יאלטה תא ץירי תרשהש תשרוד וז הנוכת||...תרשהמ םיללכ לבקמ"
+
+msgid "Tab_ServerInfo.ServerInfoLabel.Caption"
+msgstr "םיללכ"
+
+msgid "Tab_ServerMOTD.ServerAdminEmail.Caption"
+msgstr ":ליימיא      "
+
+msgid "Tab_ServerMOTD.ServerAdminEmail.Hint"
+msgstr "םילעבה םע רשק רוציל ךיא"
+
+msgid "Tab_ServerMOTD.ServerAdminName.Caption"
+msgstr ":להנמ םש"
+
+msgid "Tab_ServerMOTD.ServerAdminName.Hint"
+msgstr "תרשה לש םילעבה"
+
+msgid "Tab_ServerMOTD.ServerMOTDLabel.Caption"
+msgstr "םויה תעדוה"
+
+msgid "Tab_ServerMapList.DefaultText"
+msgstr "רתויב ינכדעה יאלטה תא ץירי תרשהש תשרוד וז הנוכת||...תרשהמ תופמה בבס תא לבקמ"
+
+msgid "Tab_ServerMapList.ServerInfoLabel.Caption"
+msgstr "תופמ"
+
+msgid "Tab_SpeechBinder.SpeechLabel"
+msgstr "יוטיב"
+
+msgid "Tab_VideoSettings.BitDepthText[0]"
+msgstr "16-ביט עבצ"
+
+msgid "Tab_VideoSettings.BitDepthText[1]"
+msgstr "32-ביט עבצ"
+
+msgid "Tab_VideoSettings.BrightDesc1.Caption"
+msgstr "-ש ךכ Gamma-ה תרדגה תא ןווכ"
+
+msgid "Tab_VideoSettings.BrightDesc2.Caption"
+msgstr ".ןיטולחל רוחש היהי עובירה"
+
+msgid "Tab_VideoSettings.BrightnessLabel.Caption"
+msgstr "תוריהב"
+
+msgid "Tab_VideoSettings.BrightnessSlider.Hint"
+msgstr ".ךלש ךסמל םיאתתש ךכ תוריהבה תא ןווכל ידכ ןווחמב שמתשה"
+
+msgid "Tab_VideoSettings.ContrastLabel.Caption"
+msgstr "טסרטנוק"
+
+msgid "Tab_VideoSettings.ContrastSlider.Hint"
+msgstr ".ךלש ךסמל םיאתיש ךכ טסרטנוקה תא ןווכל ידכ ןווחמב שמתשה"
+
+msgid "Tab_VideoSettings.GammaLabel.Caption"
+msgstr "המאג"
+
+msgid "Tab_VideoSettings.GammaSlider.Hint"
+msgstr ".ךלש ךסמל םיאתתש ךכ Gamma-ה תא ןווכל ידכ ןווחמב שמתשה"
+
+msgid "Tab_VideoSettings.VideoApply.Caption"
+msgstr "םייוניש לחה"
+
+msgid "Tab_VideoSettings.VideoApply.Hint"
+msgstr ".ךלש ואדיווה תורדגה לע םייונישה לכ תא לחה"
+
+msgid "Tab_VideoSettings.VideoColorDepth.Caption"
+msgstr "עבצ קמוע"
+
+msgid "Tab_VideoSettings.VideoColorDepth.Hint"
+msgstr ".תינמז-וב גצויש יברמה םיעבצה רפסמ תא רחב"
+
+msgid "Tab_VideoSettings.VideoFullScreen.Caption"
+msgstr "אלמ ךסמ"
+
+msgid "Tab_VideoSettings.VideoFullScreen.Hint"
+msgstr ".אלמ ךסמב קחשמה תא ץירהל ידכ וז הבית ןמס"
+
+msgid "Tab_VideoSettings.VideoResolution.Caption"
+msgstr "היצולוזר"
+
+msgid "Tab_VideoSettings.VideoResolution.Hint"
+msgstr ".קחשל הצרת הבש ואדיווה תייצולוזר תא רחב"
+
+msgid "Tab_WeaponPref.WeaponAutoSwitch.Caption"
+msgstr "ףוסיא תעב ףלחה"
+
+msgid "Tab_WeaponPref.WeaponAutoSwitch.Hint"
+msgstr ".רתוי בוט קשנ ףסוא התאשכ תיטמוטוא קשנ ףלחה"
+
+msgid "Tab_WeaponPref.WeaponDefaults.Caption"
+msgstr "לדחמ תורירב"
+
+msgid "Tab_WeaponPref.WeaponDefaults.Hint"
+msgstr "לדחמה תרירבל םיקשנה לש תויופידעה ירדס תא רזחה"
+
+msgid "Tab_WeaponPref.WeaponPrefWeapDown.Caption"
+msgstr "תופידע דרוה"
+
+msgid "Tab_WeaponPref.WeaponPrefWeapDown.Hint"
+msgstr ".רתויב בוטה קשנה תריחב תעב הז קשנ לש תופידעה תא ןטקה"
+
+msgid "Tab_WeaponPref.WeaponPrefWeapList.Hint"
+msgstr "םיקשנל רדס רחב"
+
+msgid "Tab_WeaponPref.WeaponPrefWeapUp.Caption"
+msgstr "תופידע הלעה"
+
+msgid "Tab_WeaponPref.WeaponPrefWeapUp.Hint"
+msgstr ".רתויב בוטה קשנה תריחב תעב הז קשנ לש תופידעה תא לדגה"
+
+msgid "Tab_WeaponPref.WeaponPriorityLabel.Caption"
+msgstr "םיקשנ תופידע"
+
+msgid "Tab_WeaponPref.WeaponSwap.Caption"
+msgstr "ירי בצמ ףלחה"
+
+msgid "Tab_WeaponPref.WeaponSwap.Hint"
+msgstr ".רחבנה קשנב יריה בצמ תא ףילחהל ידכ וז הבית ןמס"
+
+msgid "TestGFXButtonPage.lblClientBound.Caption"
+msgstr "?חוקלל רושק"
+
+msgid "TestGFXButtonPage.lblImgAlign.Caption"
+msgstr "טירפת בצמ"
+
+msgid "TestGFXButtonPage.lblImgSelect.Caption"
+msgstr "הנומת רחב"
+
+msgid "TestGFXButtonPage.lblImgStyle.Caption"
+msgstr "הנומת ןונגס"
+
+msgid "TestImagePage.AddImage.Caption"
+msgstr "ףסוה"
+
+msgid "TestImagePage.ImageAlign.Caption"
+msgstr "רושיי"
+
+msgid "TestImagePage.ImageRenderStyle.Caption"
+msgstr "רודניר ןונגס"
+
+msgid "TestImagePage.ImageStyle.Caption"
+msgstr "הנומת ןונגס"
+
+msgid "TestImagePage.SelectImage.Caption"
+msgstr "הנומת רחב"
+
+msgid "TestVignette.LoadingFontName"
+msgstr "UT2003Fonts.FontLarge"
+
+msgid "TestVignette.LoadingString"
+msgstr ". . . ן ע ו ט . . ."
+
+msgid "UT2AdminMenu.AdminBackButton.Caption"
+msgstr "רוגס"
+
+msgid "UT2AdminMenu.AdminBackButton.Hint"
+msgstr "הז טירפת רוגס"
+
+msgid "UT2AdminMenu.AdminInfoHeader.Caption"
+msgstr "קחשמה ךותב להנמ טירפת"
+
+msgid "UT2ArenaConfig.DialogText.Caption"
+msgstr "קשנ תריז"
+
+msgid "UT2ArenaConfig.DialogText2.Caption"
+msgstr ".ךלש ברקה תריז תא אלמיש קשנה תא רחב"
+
+msgid "UT2ArenaConfig.OkButton.Caption"
+msgstr "רושיא"
+
+msgid "UT2ArenaConfig.WeaponSelect.Caption"
+msgstr "קשנ"
+
+msgid "UT2BadCDKeyMsg.BadCDLabel.Caption"
+msgstr "רחא ןקחש ידי לע שומישב אצמנ וא ןיקת וניא ךלש CD-ה חתפמ"
+
+msgid "UT2BadCDKeyMsg.BadCDOk.Caption"
+msgstr "רושיא"
+
+msgid "UT2BotConfigPage.NoInformation"
+msgstr "!ןימז עדימ ןיא"
+
+msgid "UT2BotConfigPage.BotAccuracySlider.Caption"
+msgstr "קויד"
+
+msgid "UT2BotConfigPage.BotAccuracySlider.Hint"
+msgstr ".הז טוב לש קוידה גוריד תא רידגמ"
+
+msgid "UT2BotConfigPage.BotAggrSlider.Caption"
+msgstr "תויביסרגא"
+
+msgid "UT2BotConfigPage.BotAggrSlider.Hint"
+msgstr ".הז טוב לש תויביסרגאה גוריד תא רידגמ"
+
+msgid "UT2BotConfigPage.BotCStyleSlider.Caption"
+msgstr "המיחל ןונגס"
+
+msgid "UT2BotConfigPage.BotCStyleSlider.Hint"
+msgstr ".הז טוב לש המיחלה ןונגס תא ןווכמ"
+
+msgid "UT2BotConfigPage.BotCfgName.Caption"
+msgstr "עודי אל"
+
+msgid "UT2BotConfigPage.BotJumpy.Caption"
+msgstr "ינצפוק"
+
+msgid "UT2BotConfigPage.BotJumpy.Hint"
+msgstr ".קחשמה ךלהמב הברה ץופקי הזה טובה םא טלוש"
+
+msgid "UT2BotConfigPage.BotReactionSlider.Caption"
+msgstr "הבוגת ןמז"
+
+msgid "UT2BotConfigPage.BotReactionSlider.Hint"
+msgstr ".הז טוב לש הבוגתה תוריהמ תא ןווכמ"
+
+msgid "UT2BotConfigPage.BotStrafeSlider.Caption"
+msgstr "דצ תעונת תלוכי"
+
+msgid "UT2BotConfigPage.BotStrafeSlider.Hint"
+msgstr ".הז טוב לש Strafing-ה תלוכי תא ןווכמ"
+
+msgid "UT2BotConfigPage.BotTacticsSlider.Caption"
+msgstr "הקיטקט"
+
+msgid "UT2BotConfigPage.BotTacticsSlider.Hint"
+msgstr ".הז טוב לש יתצובקה קחשמה תועדומ תא ןווכמ"
+
+msgid "UT2BotConfigPage.BotWeapon.Caption"
+msgstr "ףדעומ קשנ"
+
+msgid "UT2BotConfigPage.BotWeapon.Hint"
+msgstr ".ףידעי הז טוב קשנ הזיא רחב"
+
+msgid "UT2BotConfigPage.OkButton.Caption"
+msgstr "רושיא"
+
+msgid "UT2BotConfigPage.ResetButton.Caption"
+msgstr "סופיא"
+
+msgid "UT2BotInfoPage.NoInformation"
+msgstr "!ןימז עדימ ןיא"
+
+msgid "UT2BotInfoPage.OkButton.Caption"
+msgstr "רושיא"
+
+msgid "UT2BotInfoPage.lblName.Caption"
+msgstr "עודי אל"
+
+msgid "UT2BotInfoPage.lblRace.Caption"
+msgstr "עודי אל"
+
+msgid "UT2BotInfoPage.myPB.Caption"
+msgstr "קויד"
+
+msgid "UT2BotInfoPage.myPB2.Caption"
+msgstr "תוזירז"
+
+msgid "UT2BotInfoPage.myPB3.Caption"
+msgstr "הקיטקט"
+
+msgid "UT2BotInfoPage.myPB4.Caption"
+msgstr "תויביסרגא"
+
+msgid "UT2BotInfoPage.myPB5.Caption"
+msgstr "..."
+
+msgid "UT2Congratulations.BackButton.Caption"
+msgstr "ךשמה"
+
+msgid "UT2Congratulations.CongratsHeader.Caption"
+msgstr "בוט לזמ"
+
+msgid "UT2DefaultFont.FontArrayNames<0>"
+msgstr "UT2003Fonts.FontNeuzeit9"
+
+msgid "UT2DeferChangeRes.DialogText.Caption"
+msgstr ".טירפתה לש םומינימה תייצולוזרמ הכומנ תרחבש היצולוזרה"
+
+msgid "UT2DeferChangeRes.DialogText2.Caption"
+msgstr ".קחשמל סנכיתש האבה םעפב לחות איה"
+
+msgid "UT2DeferChangeRes.OkButton.Caption"
+msgstr "רושיא"
+
+msgid "UT2DemoQuitPage.BuyButton.Caption"
+msgstr "הנק"
+
+msgid "UT2DemoQuitPage.QuitButton.Caption"
+msgstr "האיצי"
+
+msgid "UT2DraftTeam.ClearConfirmMessage"
+msgstr "?חוטב התא םאה .ךלש יחכונה לגסה תא ןקורת וז הלועפ"
+
+msgid "UT2DraftTeam.EnterConfirmMessage"
+msgstr "?רינרוטל סנכיהל ןכומ התא םאה"
+
+msgid "UT2DraftTeam.StatsMessage"
+msgstr "הקיטסיטטס"
+
+msgid "UT2DraftTeam.SPDTAuto.Caption"
+msgstr "תיטמוטוא אלמ"
+
+msgid "UT2DraftTeam.SPDTAuto.Hint"
+msgstr "תיטמוטוא ךלש הצובקה תא אלמ"
+
+msgid "UT2DraftTeam.SPDTCharData.Hint"
+msgstr "הצובקה ירבח ליפורפ"
+
+msgid "UT2DraftTeam.SPDTClear.Caption"
+msgstr "הקנ"
+
+msgid "UT2DraftTeam.SPDTClear.Hint"
+msgstr "ךלש הצובקה לגס תא הקנ"
+
+msgid "UT2DraftTeam.SPDTDraft.Caption"
+msgstr "רחב"
+
+msgid "UT2DraftTeam.SPDTDraft.Hint"
+msgstr "ךלש הצובקל וז תומד ףסוה"
+
+msgid "UT2DraftTeam.SPDTEnter.Caption"
+msgstr "קחש"
+
+msgid "UT2DraftTeam.SPDTEnter.Hint"
+msgstr "וז הצובק םע רינרוטל סנכיה"
+
+msgid "UT2DraftTeam.SPDTHeader.Caption"
+msgstr "ךלש הצובקה תא רחב | דיחי ןקחש"
+
+msgid "UT2DraftTeam.SPDTLblChoose.Caption"
+msgstr "הצובק רבח רחב"
+
+msgid "UT2DraftTeam.SPDTMatchData.Caption"
+msgstr "קחשמ ינותנ ןיא >= קחשמ ליפורפ ןיא"
+
+msgid "UT2DraftTeam.SPDTPicLeft.Hint"
+msgstr "הצובק רבח רחב"
+
+msgid "UT2DraftTeam.SPDTPicRight.Hint"
+msgstr "הצובק רבח רחב"
+
+msgid "UT2DraftTeam.SPDTPortrait.Hint"
+msgstr "הצובק רבח רחב"
+
+msgid "UT2DraftTeam.SPDTRelease.Caption"
+msgstr "ררחש"
+
+msgid "UT2DraftTeam.SPDTRelease.Hint"
+msgstr "ךלש הצובקהמ וז תומד רסה"
+
+msgid "UT2DraftTeam.SPDTRosterCharList.Hint"
+msgstr "אבה קחשמב קחשיש הצובק רבח רחב"
+
+msgid "UT2GetPassword.GetPassFail.Caption"
+msgstr "לוטיב"
+
+msgid "UT2GetPassword.GetPassLabel.Caption"
+msgstr ".הז תרשב קחשל ידכ המסיס תשרדנ"
+
+msgid "UT2GetPassword.GetPassPW.Caption"
+msgstr "תרש תמסיס"
+
+msgid "UT2GetPassword.GetPassRetry.Caption"
+msgstr "בוש הסנ"
+
+msgid "UT2HeaderFont.FontArrayNames<0>"
+msgstr "UT2003Fonts.FontEurostile14"
+
+msgid "UT2HeaderFont.FontArrayNames<1>"
+msgstr "UT2003Fonts.FontEurostile17"
+
+msgid "UT2HeaderFont.FontArrayNames<2>"
+msgstr "UT2003Fonts.FontEurostile21"
+
+msgid "UT2IRCFont.FontArrayNames<0>"
+msgstr "UT2003Fonts.FontNeuzeit9"
+
+msgid "UT2IRCFont.FontArrayNames<1>"
+msgstr "UT2003Fonts.FontNeuzeit9"
+
+msgid "UT2IRCFont.FontArrayNames<2>"
+msgstr "UT2003Fonts.FontNeuzeit9"
+
+msgid "UT2IRCFont.FontArrayNames<3>"
+msgstr "UT2003Fonts.FontNeuzeit11"
+
+msgid "UT2InstantActionPage.MainTabLabel"
+msgstr "הפמ רחב"
+
+msgid "UT2InstantActionPage.MainTabHint"
+msgstr "...קחשמה גוס תאו החיתפה תפמ תא רחב"
+
+msgid "UT2InstantActionPage.RulesTabLabel"
+msgstr "קחשמ יללכ"
+
+msgid "UT2InstantActionPage.RulesTabHint"
+msgstr "...יחכונה קחשמה גוס תא רדגה"
+
+msgid "UT2InstantActionPage.MutatorTabLabel"
+msgstr "Mutators"
+
+msgid "UT2InstantActionPage.MutatorTabHint"
+msgstr "...שומישל Mutators רדגהו רחב"
+
+msgid "UT2InstantActionPage.MapListTabLabel"
+msgstr "תופמ תמישר"
+
+msgid "UT2InstantActionPage.MapListTabHint"
+msgstr "...קחשמל תופמה תמישר תא רדגה"
+
+msgid "UT2InstantActionPage.BotConfigTabLabel"
+msgstr "םיטוב תורדגה"
+
+msgid "UT2InstantActionPage.BotConfigTabHint"
+msgstr "...ןשסב ופתתשיש םיטובה תא רדגה"
+
+msgid "UT2InstantActionPage.PlayerTabLabel"
+msgstr "ןקחש"
+
+msgid "UT2InstantActionPage.PlayerTabHint"
+msgstr "...UT2003-ב ךלש ראטוואה תא רדגה"
+
+msgid "UT2InstantActionPage.IAPageBackButton.Caption"
+msgstr "רוזח"
+
+msgid "UT2InstantActionPage.IAPageBackButton.Hint"
+msgstr "םדוקה טירפתל רוזח"
+
+msgid "UT2InstantActionPage.IAPageHeader.Caption"
+msgstr "תידיימ הלועפ"
+
+msgid "UT2InstantActionPage.IAPagePlayButton.Caption"
+msgstr "קחש"
+
+msgid "UT2InstantActionPage.IAPagePlayButton.Hint"
+msgstr "ולא תורדגה םע קחשמ לחתה"
+
+msgid "UT2InstantActionPage.IAPageSpecButton.Caption"
+msgstr "הפצ"
+
+msgid "UT2InstantActionPage.IAPageSpecButton.Hint"
+msgstr "ולא תורדגה םע קחשמב הפצ"
+
+msgid "UT2LargeFont.FontArrayNames<0>"
+msgstr "UT2003Fonts.FontEurostile24"
+
+msgid "UT2LargeFont.FontArrayNames<1>"
+msgstr "UT2003Fonts.FontEurostile29"
+
+msgid "UT2LargeFont.FontArrayNames<2>"
+msgstr "UT2003Fonts.FontEurostile37"
+
+msgid "UT2LoadingWeapons.LoadWeapText.Caption"
+msgstr "םיקשנ ינותנ דסמ ןעוט"
+
+msgid "UT2LoadingWeaponsArena.LoadWeapText.Caption"
+msgstr "םיקשנ ינותנ דסמ ןעוט"
+
+msgid "UT2MainMenu.HostButton.Caption"
+msgstr "םיפתתשמ-בר קחשמ חרא"
+
+msgid "UT2MainMenu.HostButton.Hint"
+msgstr "ךלש קחשמל ףרטצהל םירחא ןמזהו תרש לחתה"
+
+msgid "UT2MainMenu.InstantActionButton.Caption"
+msgstr "תידיימ הלועפ"
+
+msgid "UT2MainMenu.InstantActionButton.Hint"
+msgstr "ןומיא קחשמ קחש"
+
+msgid "UT2MainMenu.MultiplayerButton.Caption"
+msgstr "/LANתשרב קחש"
+
+msgid "UT2MainMenu.MultiplayerButton.Hint"
+msgstr "טנרטניאה וא LAN-ה ךרד םיישונא םיבירי דגנ קחש"
+
+msgid "UT2MainMenu.QuitButton.Caption"
+msgstr "אצ"
+
+msgid "UT2MainMenu.QuitButton.Hint"
+msgstr "Unreal Tournament 2003-מ אצ"
+
+msgid "UT2MainMenu.SettingsButton.Caption"
+msgstr "תורדגה"
+
+msgid "UT2MainMenu.SettingsButton.Hint"
+msgstr "ךלש תורדגההו הטילשה תא הנש"
+
+msgid "UT2MainMenu.SinglePlayerButton.Caption"
+msgstr "דיחי ןקחש"
+
+msgid "UT2MainMenu.SinglePlayerButton.Hint"
+msgstr "רינרוטה ךרואל קחש"
+
+msgid "UT2MenuFont.FontArrayNames<0>"
+msgstr "UT2003Fonts.FontNeuzeit9"
+
+msgid "UT2MenuFont.FontArrayNames<1>"
+msgstr "UT2003Fonts.FontNeuzeit11"
+
+msgid "UT2MenuFont.FontArrayNames<2>"
+msgstr "UT2003Fonts.FontNeuzeit11"
+
+msgid "UT2MenuFont.FontArrayNames<3>"
+msgstr "UT2003Fonts.FontNeuzeit14"
+
+msgid "UT2MidGameFont.FontArrayNames<0>"
+msgstr "UT2003Fonts.FontEurostile17"
+
+msgid "UT2MidGameFont.FontArrayNames<1>"
+msgstr "UT2003Fonts.FontEurostile14"
+
+msgid "UT2MidGameFont.FontArrayNames<2>"
+msgstr "UT2003Fonts.FontEurostile11"
+
+msgid "UT2MidGameFont.FontArrayNames<3>"
+msgstr "UT2003Fonts.FontEurostile11"
+
+msgid "UT2MidGameFont.FontArrayNames<4>"
+msgstr "UT2003Fonts.FontEurostile9"
+
+msgid "UT2MidGameFont.FontArrayNames<5>"
+msgstr "UT2003Fonts.FontNeuzeit9"
+
+msgid "UT2MidGameFont.FontArrayNames<6>"
+msgstr "UT2003Fonts.FontSmallText"
+
+msgid "UT2MidGameMenu.LeaveMPButtonText"
+msgstr "קתנתה"
+
+msgid "UT2MidGameMenu.LeaveSPButtonText"
+msgstr "רתוו"
+
+msgid "UT2MidGameMenu.LeaveEntryButtonText"
+msgstr "םיתרשה ןפדפד"
+
+msgid "UT2MidGameMenu.AddFavoriteButton.Caption"
+msgstr "םיפדעומל ףסוה"
+
+msgid "UT2MidGameMenu.BrowserButton.Caption"
+msgstr "םיתרשה ןפדפד"
+
+msgid "UT2MidGameMenu.ChangeTeamButton.Caption"
+msgstr "הצובק ףלחה"
+
+msgid "UT2MidGameMenu.ContMatchButton.Caption"
+msgstr "ךשמה"
+
+msgid "UT2MidGameMenu.QuitGameButton.Caption"
+msgstr "UT2003-מ אצ"
+
+msgid "UT2MidGameMenu.SettingsButton.Caption"
+msgstr "תורדגה"
+
+msgid "UT2MultiplayerHostPage.MainTabLabel"
+msgstr "הפמו קחשמ"
+
+msgid "UT2MultiplayerHostPage.MainTabHint"
+msgstr "...קחשמה גוס תאו החיתפה תפמ תא רחב"
+
+msgid "UT2MultiplayerHostPage.RulesTabLabel"
+msgstr "קחשמ יללכ"
+
+msgid "UT2MultiplayerHostPage.RulesTabHint"
+msgstr "...יחכונה קחשמה גוס תא רדגה"
+
+msgid "UT2MultiplayerHostPage.MutatorsTabLabel"
+msgstr "Mutators"
+
+msgid "UT2MultiplayerHostPage.MutatorsTabHint"
+msgstr "...שומישל Mutators רדגהו רחב"
+
+msgid "UT2MultiplayerHostPage.ServerTabLabel"
+msgstr "תרש"
+
+msgid "UT2MultiplayerHostPage.ServerTabHint"
+msgstr "...תרשל תויפיצפסה תורדגהה לכ תא רדגה"
+
+msgid "UT2MultiplayerHostPage.BotTabLabel"
+msgstr "םיטוב תורדגה"
+
+msgid "UT2MultiplayerHostPage.BotTabHint"
+msgstr "...ןשסב ופתתשיש םיטובה תא רדגה"
+
+msgid "UT2MultiplayerHostPage.HostBackButton.Caption"
+msgstr "רוזח"
+
+msgid "UT2MultiplayerHostPage.HostBackButton.Hint"
+msgstr "םדוקה טירפתל רוזחו םייוניש לטב"
+
+msgid "UT2MultiplayerHostPage.HostHeader.Caption"
+msgstr "םיפתתשמ הבורמ קחשמ חרא"
+
+msgid "UT2MultiplayerHostPage.HostPlayButton.Caption"
+msgstr "לחתה"
+
+msgid "UT2MultiplayerHostPage.HostPlayButton.Hint"
+msgstr "תרשה תא לחתה"
+
+msgid "UT2NetworkStatusMsg.NetStatOk.Caption"
+msgstr "רושיא"
+
+msgid "UT2PerformWarn.DialogText.Caption"
+msgstr "הרהזא"
+
+msgid "UT2PerformWarn.DialogText2.Caption"
+msgstr ".ךלש םיעוציבב עוגפל לולע עצבמ התאש יונישה"
+
+msgid "UT2PerformWarn.OkButton.Caption"
+msgstr "רושיא"
+
+msgid "UT2QuitPage.NoButton.Caption"
+msgstr "אל"
+
+msgid "UT2QuitPage.QuitDesc.Caption"
+msgstr "?תאצל ךנוצרבש חוטב התא םאה"
+
+msgid "UT2QuitPage.YesButton.Caption"
+msgstr "ןכ"
+
+msgid "UT2SP_DraftEventPage.MessageDraft"
+msgstr ".ליבוהל יואר התאש תחכוהש ירחא קר ךא|--יתצובקה רינרוטה יבלשל סנכיה זאו|,םינימזה םיישפוחה םינקחשה ךותמ ךלש הצובקה תא רחב|.רינרוטל ךלשמ הצובק םיקהל תוכזב תיכזו|,תומדקומה בבסב ךבל ץמוא תא תחכוה"
+
+msgid "UT2SP_DraftEventPage.MessageDraftTitle"
+msgstr "רינרוטל אבה ךורב"
+
+msgid "UT2SP_LadderEventPage.SPLEPMap.Caption"
+msgstr "ךירדמב הפצ"
+
+msgid "UT2SP_LadderEventPage.SPLEPOK.Caption"
+msgstr "ךשמה"
+
+msgid "UT2SP_LadderEventPage.SPLEPtitle.Caption"
+msgstr "!תוכרב"
+
+msgid "UT2SP_LadderLoading.StatNames[0]"
+msgstr "דגנ"
+
+msgid "UT2SP_LadderLoading.StatNames[1]"
+msgstr "קויד"
+
+msgid "UT2SP_LadderLoading.StatNames[2]"
+msgstr "תויביסרגא"
+
+msgid "UT2SP_LadderLoading.StatNames[3]"
+msgstr "תוזירז"
+
+msgid "UT2SP_LadderLoading.StatNames[4]"
+msgstr "הקיטקט"
+
+msgid "UT2SP_LadderLoading.LoadingMessage"
+msgstr "...ןעוט"
+
+msgid "UT2SP_PlayerTradePage.MessageTitle"
+msgstr "הפלחהל תונמדזה | דיחי ןקחש"
+
+msgid "UT2SP_PlayerTradePage.MessageTradeConfirm"
+msgstr "?%%new-ב %%old תא ףילחהל ךנוצרבש חוטב התא םאה"
+
+msgid "UT2SP_PlayerTradePage.MessageTradeInfo"
+msgstr ".%%player רובע הפלחה ךל העצוה"
+
+msgid "UT2SP_PlayerTradePage.MessageTradeCancel"
+msgstr "?הפלחהה תא לטבל ךנוצרבש חוטב התא םאה"
+
+msgid "UT2SP_PlayerTradePage.CaptionBack"
+msgstr "רוזח"
+
+msgid "UT2SP_PlayerTradePage.MessageTradePicHint"
+msgstr "הפלחהל ןימז הז ןקחש"
+
+msgid "UT2SP_PlayerTradePage.SPPTSwap.Caption"
+msgstr "ףלחה"
+
+msgid "UT2SP_PlayerTradePage.SPPTSwap.Hint"
+msgstr "ליעפה הצובקה רבח םע וז תומד ףלחה"
+
+msgid "UT2ServerInfo.PanelCaption<0>"
+msgstr "MOTD"
+
+msgid "UT2ServerInfo.PanelCaption<1>"
+msgstr "םיללכ"
+
+msgid "UT2ServerInfo.PanelCaption<2>"
+msgstr "תופמ"
+
+msgid "UT2ServerInfo.PanelHint<0>"
+msgstr "םויה תעדוה"
+
+msgid "UT2ServerInfo.PanelHint<1>"
+msgstr "קחשמ יללכ"
+
+msgid "UT2ServerInfo.PanelHint<2>"
+msgstr "תופמ בבס"
+
+msgid "UT2ServerInfo.ServerBackButton.Caption"
+msgstr "רוגס"
+
+msgid "UT2ServerInfo.ServerBackButton.Hint"
+msgstr "הז טירפת רוגס"
+
+msgid "UT2ServerListFont.FontArrayNames<0>"
+msgstr "UT2003Fonts.FontNeuzeit9"
+
+msgid "UT2ServerListFont.FontArrayNames<1>"
+msgstr "UT2003Fonts.FontNeuzeit9"
+
+msgid "UT2ServerListFont.FontArrayNames<2>"
+msgstr "UT2003Fonts.FontNeuzeit9"
+
+msgid "UT2ServerListFont.FontArrayNames<3>"
+msgstr "UT2003Fonts.FontNeuzeit11"
+
+msgid "UT2SettingsPage.VideoTabLabel"
+msgstr "ואדיו"
+
+msgid "UT2SettingsPage.VideoTabHint"
+msgstr "...תוריהבה תא הנשו היצולוזרה תא רחב"
+
+msgid "UT2SettingsPage.DetailsTabLabel"
+msgstr "טוריפ"
+
+msgid "UT2SettingsPage.DetailsTabHint"
+msgstr "...רתוי הובג םימיירפ בצקל וא רתוי הבוט הקיפרגל טוריפה תורדגה תא ןווכ"
+
+msgid "UT2SettingsPage.AudioTabLabel"
+msgstr "וידוא"
+
+msgid "UT2SettingsPage.AudioTabHint"
+msgstr "...ךלש וידואה תייווח תא ןווכ"
+
+msgid "UT2SettingsPage.PlayerTabLabel"
+msgstr "ןקחש"
+
+msgid "UT2SettingsPage.PlayerTabHint"
+msgstr "...UT2003-ב ךלש ראטוואה תא רדגה"
+
+msgid "UT2SettingsPage.NetworkTabLabel"
+msgstr "תשר"
+
+msgid "UT2SettingsPage.NetworkTabHint"
+msgstr "...LAN-ו ןווקמ קחשמל UT2003 תא רדגה"
+
+msgid "UT2SettingsPage.ControlsTabLabel"
+msgstr "הטילש"
+
+msgid "UT2SettingsPage.ControlsTabHint"
+msgstr "...ךלש הטילשה תא רדגה"
+
+msgid "UT2SettingsPage.IForceTabLabel"
+msgstr "טלק"
+
+msgid "UT2SettingsPage.IForceTabHint"
+msgstr "...תונוש טלק תויורשפא רדגה"
+
+msgid "UT2SettingsPage.WeaponsTabLabel"
+msgstr "םיקשנ"
+
+msgid "UT2SettingsPage.WeaponsTabHint"
+msgstr "...ךלש םיקשנה תורדגהו תויופידע תא ןווכ"
+
+msgid "UT2SettingsPage.GameTabLabel"
+msgstr "קחשמ"
+
+msgid "UT2SettingsPage.GameTabHint"
+msgstr "...קחשמל תורושקה תונוש תורדגה ןווכ"
+
+msgid "UT2SettingsPage.HudTabLabel"
+msgstr "HUD"
+
+msgid "UT2SettingsPage.HudTabHint"
+msgstr "...ךלש HUD-ה תא תישיא םאתה"
+
+msgid "UT2SettingsPage.SpeechBinderTabLabel"
+msgstr "רוביד"
+
+msgid "UT2SettingsPage.SpeechBinderTabHint"
+msgstr "...םישקמל תועדוה רשק"
+
+msgid "UT2SettingsPage.BackButton.Caption"
+msgstr "רוזח"
+
+msgid "UT2SettingsPage.BackButton.Hint"
+msgstr "םדוקה טירפתל רוזח"
+
+msgid "UT2SettingsPage.SettingHeader.Caption"
+msgstr "תורדגה"
+
+msgid "UT2SinglePlayerMain.MessageLadderAvailable"
+msgstr ".תעכ ןימז םלוסה"
+
+msgid "UT2SinglePlayerMain.MessageLadderComplete"
+msgstr ".םלשוה םלוסה"
+
+msgid "UT2SinglePlayerMain.MessageCreateProfileFirst"
+msgstr ".קחשמה ינפל ליפורפ ןועטל וא רוציל ךילע"
+
+msgid "UT2SinglePlayerMain.TabNameProfileNew"
+msgstr "ליפורפ רוצ"
+
+msgid "UT2SinglePlayerMain.TabNameProfileLoad"
+msgstr "םיליפורפ להנ"
+
+msgid "UT2SinglePlayerMain.TabNameQualification"
+msgstr "תומדקומ"
+
+msgid "UT2SinglePlayerMain.TabNameLadder"
+msgstr "םלוס"
+
+msgid "UT2SinglePlayerMain.TabNameRoster"
+msgstr "לגס"
+
+msgid "UT2SinglePlayerMain.TabNameTutorials"
+msgstr "םיכירדמ"
+
+msgid "UT2SinglePlayerMain.TabHintProfileNew"
+msgstr "שדח דיחי ןקחש ןייפמק רוצ"
+
+msgid "UT2SinglePlayerMain.TabHintProfileLoad"
+msgstr "ךלש םימייקה דיחיה ןקחשה ינייפמק תא להנ"
+
+msgid "UT2SinglePlayerMain.TabHintQualification"
+msgstr "Unreal Tournament-ל ליפעהל ידכ תישיא תורחת"
+
+msgid "UT2SinglePlayerMain.TabHintLadder"
+msgstr "Unreal Tournament-ב תיתצובק תורחת"
+
+msgid "UT2SinglePlayerMain.TabHintRoster"
+msgstr "אבה קחשמל ךלש בכרהה תא להנ"
+
+msgid "UT2SinglePlayerMain.TabHintTutorials"
+msgstr "קחשמ גוס לכל םיכירדמב הפצ"
+
+msgid "UT2SinglePlayerMain.SPBack.Caption"
+msgstr "טירפת"
+
+msgid "UT2SinglePlayerMain.SPBack.Hint"
+msgstr "ישארה טירפתל רוזח"
+
+msgid "UT2SinglePlayerMain.SPPageHeader.Caption"
+msgstr "דיחי ןקחש"
+
+msgid "UT2SinglePlayerMain.SPPlay.Caption"
+msgstr "קחש"
+
+msgid "UT2SinglePlayerMain.SPPlay.Hint"
+msgstr "רחבנש קחשמב קחש"
+
+msgid "UT2SmallFont.FontArrayNames<0>"
+msgstr "UT2003Fonts.FontNeuzeit9"
+
+msgid "UT2SmallFont.FontArrayNames<1>"
+msgstr "UT2003Fonts.FontNeuzeit11"
+
+msgid "UT2SmallFont.FontArrayNames<2>"
+msgstr "UT2003Fonts.FontNeuzeit11"
+
+msgid "UT2SmallFont.FontArrayNames<3>"
+msgstr "UT2003Fonts.FontNeuzeit14"
+
+msgid "UT2SmallHeaderFont.FontArrayNames<0>"
+msgstr "UT2003Fonts.FontNeuzeit8"
+
+msgid "UT2SmallHeaderFont.FontArrayNames<1>"
+msgstr "UT2003Fonts.FontEurostile9"
+
+msgid "UT2SmallHeaderFont.FontArrayNames<2>"
+msgstr "UT2003Fonts.FontEurostile12"
+
+msgid "UT2SmallHeaderFont.FontArrayNames<3>"
+msgstr "UT2003Fonts.FontEurostile14"
+
+msgid "UT2StatsPrompt.NoButton.Caption"
+msgstr "אל"
+
+msgid "UT2StatsPrompt.PromptDesc.Caption"
+msgstr " תא ליעפת םא קר הז תרשל ףרטצהל לכות\"\"Track Stats\"\"?הקיטסיטטסל המסיסהו שמתשמה םש תא וישכע רידגהל ךנוצרב םאה||.תתבשומ הקיטסיטטסה םהבש םיתרשל קר רבחתהל לכות עגרכ .הקיטסיטטסל םיידוחיי המסיסו שמתשמ םש רידגתו "
+
+msgid "UT2StatsPrompt.PromptHeader.Caption"
+msgstr "!לעפומ UT2003stats הז תרשב"
+
+msgid "UT2StatsPrompt.YesButton.Caption"
+msgstr "ןכ"
+
+msgid "UT2StatusMsg.NetStatOk.Caption"
+msgstr "רושיא"
+
+msgid "UT2VideoChangeOK.RestoreTextPre"
+msgstr " דועב ורזחושי תוירוקמה תורדגהה("
+
+msgid "UT2VideoChangeOK.RestoreTextPost"
+msgstr ")תוינש "
+
+msgid "UT2VideoChangeOK.RestoreTextSingular"
+msgstr ")תחא היינש דועב ורזחושי תוירוקמה תורדגהה("
+
+msgid "UT2VideoChangeOK.AcceptButton.Caption"
+msgstr "תורדגה רומש"
+
+msgid "UT2VideoChangeOK.BackButton.Caption"
+msgstr "תורדגה רזחש"
+
+msgid "UT2VideoChangeOK.VideoOKDesc.Caption"
+msgstr "?ולא תורדגה לבקל"
+
+msgid "UT2VideoChangeOK.VideoOkTimerDesc.Caption"
+msgstr ")תוינש 15 דועב ורזחושי תוירוקמה תורדגהה("
+
+msgid "moButton.ButtonCaption"
+msgstr "ךורע"

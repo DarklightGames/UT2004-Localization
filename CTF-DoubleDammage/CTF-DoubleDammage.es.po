@@ -1,0 +1,195 @@
+msgid ""
+msgstr ""
+"Language: es\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain\n"
+"Content-Transfer-Encoding: 8bit; charset=UTF-8\n"
+
+msgid "LevelInfo0.Title"
+msgstr "Represa Doble"
+
+msgid "LevelSummary.Title"
+msgstr "Represa Doble"
+
+msgid "LevelSummary.Description"
+msgstr "Hay quien dice que tendrías que estar loco para jugar en lo más alto de una presa en pleno invierno. Por aquí, a esa gente la llamamos ''víctimas''."
+
+msgid "PhysicsVolume1.LocationName"
+msgstr "Campo Helado"
+
+msgid "ZoneInfo0.LocationName"
+msgstr "Sala de Bandera Azul"
+
+msgid "ZoneInfo11.LocationName"
+msgstr "Sala Trasera Azul"
+
+msgid "ZoneInfo20.LocationName"
+msgstr "Sala Trasera Azul"
+
+msgid "ZoneInfo24.LocationName"
+msgstr "Sala de Bandera Roja"
+
+msgid "ZoneInfo29.LocationName"
+msgstr "Sala Trasera Roja"
+
+msgid "ZoneInfo30.LocationName"
+msgstr "Corredor de Entrada Azul"
+
+msgid "ZoneInfo37.LocationName"
+msgstr "Vestíbulo Azul"
+
+msgid "ZoneInfo40.LocationName"
+msgstr "Corredor Superior Izquierdo Azul"
+
+msgid "ZoneInfo41.LocationName"
+msgstr "Corredor Superior Izquierdo Azul"
+
+msgid "ZoneInfo42.LocationName"
+msgstr "Corredor Superior Derecho Azul"
+
+msgid "ZoneInfo43.LocationName"
+msgstr "Corredor Superior Derecho Azul"
+
+msgid "ZoneInfo44.LocationName"
+msgstr "Ascensor de Francotirador Rojo"
+
+msgid "ZoneInfo45.LocationName"
+msgstr "Sala Trasera Roja"
+
+msgid "ZoneInfo46.LocationName"
+msgstr "Sala Trasera Roja"
+
+msgid "ZoneInfo47.LocationName"
+msgstr "Corredor de Entrada Rojo"
+
+msgid "ZoneInfo48.LocationName"
+msgstr "Vestíbulo Rojo"
+
+msgid "ZoneInfo49.LocationName"
+msgstr "Corredor Superior Izquierdo Rojo"
+
+msgid "ZoneInfo5.LocationName"
+msgstr "Sala Trasera Azul"
+
+msgid "ZoneInfo50.LocationName"
+msgstr "Corredor Superior Izquierdo Rojo"
+
+msgid "ZoneInfo51.LocationName"
+msgstr "Corredor Superior Derecho Rojo"
+
+msgid "ZoneInfo52.LocationName"
+msgstr "Corredor Superior Derecho Rojo"
+
+msgid "ZoneInfo53.LocationName"
+msgstr "Corredor Superior Derecho Rojo"
+
+msgid "ZoneInfo54.LocationName"
+msgstr "Vestíbulo Rojo"
+
+msgid "ZoneInfo56.LocationName"
+msgstr "Vestíbulo Superior Rojo"
+
+msgid "ZoneInfo57.LocationName"
+msgstr "Vestíbulo Superior Rojo"
+
+msgid "ZoneInfo58.LocationName"
+msgstr "Corredor Superior Izquierdo Rojo"
+
+msgid "ZoneInfo59.LocationName"
+msgstr "Corredor Izquierdo Rojo"
+
+msgid "ZoneInfo6.LocationName"
+msgstr "Ascensor de Francotirador Azul"
+
+msgid "ZoneInfo60.LocationName"
+msgstr "Corredor Superior Derecho Azul"
+
+msgid "ZoneInfo61.LocationName"
+msgstr "Vestíbulo Rojo"
+
+msgid "ZoneInfo62.LocationName"
+msgstr "Vestíbulo Rojo"
+
+msgid "ZoneInfo63.LocationName"
+msgstr "Corredor Izquierdo Rojo"
+
+msgid "ZoneInfo64.LocationName"
+msgstr "Corredor Izquierdo Rojo"
+
+msgid "ZoneInfo65.LocationName"
+msgstr "Corredor Izquierdo Rojo"
+
+msgid "ZoneInfo66.LocationName"
+msgstr "Vestíbulo Azul"
+
+msgid "ZoneInfo67.LocationName"
+msgstr "Corredor Derecho Rojo"
+
+msgid "ZoneInfo68.LocationName"
+msgstr "Corredor Derecho Rojo"
+
+msgid "ZoneInfo69.LocationName"
+msgstr "Vestíbulo Rojo"
+
+msgid "ZoneInfo7.LocationName"
+msgstr "Exteriores"
+
+msgid "ZoneInfo70.LocationName"
+msgstr "Vestíbulo Azul"
+
+msgid "ZoneInfo71.LocationName"
+msgstr "Sala de Almacenamiento Roja"
+
+msgid "ZoneInfo72.LocationName"
+msgstr "Sala de Almacenamiento Roja"
+
+msgid "ZoneInfo73.LocationName"
+msgstr "Sala de Almacenamiento Roja"
+
+msgid "ZoneInfo74.LocationName"
+msgstr "Corredor Derecho Rojo"
+
+msgid "ZoneInfo75.LocationName"
+msgstr "Vestíbulo Superior Azul"
+
+msgid "ZoneInfo76.LocationName"
+msgstr "Vestíbulo Superior Azul"
+
+msgid "ZoneInfo77.LocationName"
+msgstr "Corredor Superior Izquierdo Azul"
+
+msgid "ZoneInfo78.LocationName"
+msgstr "Corredor Izquierdo Azul"
+
+msgid "ZoneInfo79.LocationName"
+msgstr "Vestíbulo Azul"
+
+msgid "ZoneInfo80.LocationName"
+msgstr "Vestíbulo Azul"
+
+msgid "ZoneInfo81.LocationName"
+msgstr "Corredor Izquierdo Azul"
+
+msgid "ZoneInfo82.LocationName"
+msgstr "Corredor Izquierdo Azul"
+
+msgid "ZoneInfo83.LocationName"
+msgstr "Corredor Izquierdo Azul"
+
+msgid "ZoneInfo84.LocationName"
+msgstr "Corredor Derecho Azul"
+
+msgid "ZoneInfo85.LocationName"
+msgstr "Corredor Derecho Azul"
+
+msgid "ZoneInfo87.LocationName"
+msgstr "Sala de Almacenamiento Azul"
+
+msgid "ZoneInfo88.LocationName"
+msgstr "Sala de Almacenamiento Azul"
+
+msgid "ZoneInfo89.LocationName"
+msgstr "Sala de Almacenamiento Azul"
+
+msgid "ZoneInfo90.LocationName"
+msgstr "Corredor Derecho Azul"

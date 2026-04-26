@@ -1,0 +1,84 @@
+msgid ""
+msgstr ""
+"Language: es\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain\n"
+"Content-Transfer-Encoding: 8bit; charset=UTF-8\n"
+
+msgid "LevelInfo0.Title"
+msgstr "Geotermia"
+
+msgid "LevelSummary.Title"
+msgstr "Geotermia"
+
+msgid "Volume0.LocationName"
+msgstr "Pasarela Media"
+
+msgid "WaterVolume5.LocationName"
+msgstr "Agua Azules"
+
+msgid "WaterVolume7.LocationName"
+msgstr "Agua Rojos"
+
+msgid "ZoneInfo0.LocationName"
+msgstr "Sala de Bandera ROJA"
+
+msgid "ZoneInfo1.LocationName"
+msgstr "Sala de Máquinas Base ROJA"
+
+msgid "ZoneInfo10.LocationName"
+msgstr "Sala de Máquinas Base AZUL"
+
+msgid "ZoneInfo11.LocationName"
+msgstr "Sala de Agua AZUL"
+
+msgid "ZoneInfo12.LocationName"
+msgstr "Sala de Bandera ROJA"
+
+msgid "ZoneInfo13.LocationName"
+msgstr "Centro"
+
+msgid "ZoneInfo14.LocationName"
+msgstr "Entrada Superior Base ROJA"
+
+msgid "ZoneInfo15.LocationName"
+msgstr "Entrada Inferior Base AZUL"
+
+msgid "ZoneInfo19.LocationName"
+msgstr "Entrada Superior Base AZUL"
+
+msgid "ZoneInfo2.LocationName"
+msgstr "Sala de Agua ROJA"
+
+msgid "ZoneInfo20.LocationName"
+msgstr "Entrada Superior Base AZUL"
+
+msgid "ZoneInfo23.LocationName"
+msgstr "Entrada Superior Base AZUL"
+
+msgid "ZoneInfo24.LocationName"
+msgstr "Sala de Bandera AZUL"
+
+msgid "ZoneInfo25.LocationName"
+msgstr "Sala de Bandera AZUL"
+
+msgid "ZoneInfo26.LocationName"
+msgstr "Entrada Superior Base AZUL"
+
+msgid "ZoneInfo4.LocationName"
+msgstr "Entrada Inferior Base ROJA"
+
+msgid "ZoneInfo5.LocationName"
+msgstr "Entrada Superior Base ROJA"
+
+msgid "ZoneInfo6.LocationName"
+msgstr "Entrada Superior Base ROJA"
+
+msgid "ZoneInfo7.LocationName"
+msgstr "Sala de Bandera AZUL"
+
+msgid "ZoneInfo8.LocationName"
+msgstr "Entrada Superior Base ROJA"
+
+msgid "ZoneInfo9.LocationName"
+msgstr "Sala de Bandera ROJA"

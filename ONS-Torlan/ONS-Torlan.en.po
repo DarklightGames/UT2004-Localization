@@ -1,0 +1,57 @@
+msgid ""
+msgstr ""
+"Language: en\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain\n"
+"Content-Transfer-Encoding: 8bit; charset=UTF-8\n"
+
+msgid "LevelInfo0.Title"
+msgstr "Torlan"
+
+msgid "LevelSummary.Title"
+msgstr "Torlan"
+
+msgid "LevelSummary.Description"
+msgstr "Set on the dried outskirts of a lush jungle continent, two factions clash in fierce combat for control of a major communications tower and its adjacent power supply. With the dam holding back the waters from the nearby jungle, the dried out riverbed running across the battlefield allows for an easy attack route into enemy territory and could provide a decisive victor with ownership of the enormous Comm-tower as the reward."
+
+msgid "Volume0.LocationName"
+msgstr "Blue Base"
+
+msgid "Volume1.LocationName"
+msgstr "Central Canyon"
+
+msgid "Volume11.LocationName"
+msgstr "Central Canyon"
+
+msgid "Volume12.LocationName"
+msgstr "Red Prime Node (2)"
+
+msgid "Volume13.LocationName"
+msgstr "Tower Bridge"
+
+msgid "Volume14.LocationName"
+msgstr "Center Node (3)"
+
+msgid "Volume2.LocationName"
+msgstr "Red Base"
+
+msgid "Volume3.LocationName"
+msgstr "Blue Tower"
+
+msgid "Volume4.LocationName"
+msgstr "Red Tower"
+
+msgid "Volume6.LocationName"
+msgstr "Red Goliath Node (1)"
+
+msgid "Volume7.LocationName"
+msgstr "Blue Goliath Node (5)"
+
+msgid "Volume8.LocationName"
+msgstr "Blue Prime Node (4)"
+
+msgid "Volume9.LocationName"
+msgstr "Central Tower"
+
+msgid "ZoneInfo0.LocationName"
+msgstr "Outside"

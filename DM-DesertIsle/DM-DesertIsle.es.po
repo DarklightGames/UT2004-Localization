@@ -1,0 +1,30 @@
+msgid ""
+msgstr ""
+"Language: es\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain\n"
+"Content-Transfer-Encoding: 8bit; charset=UTF-8\n"
+
+msgid "LevelInfo0.Title"
+msgstr "Isla Desierta"
+
+msgid "LevelSummary.Title"
+msgstr "Isla Desierta"
+
+msgid "LevelSummary.Description"
+msgstr "Bajo el sol abrasador, un pequeño arroyo supone la vida misma en esta isla verde del océano de arena. ¿Qué quedará cuando sus aguas se tiñan de rojo?"
+
+msgid "Volume0.LocationName"
+msgstr "Final del Río"
+
+msgid "Volume1.LocationName"
+msgstr "La Colina"
+
+msgid "Volume2.LocationName"
+msgstr "Inicio del Río"
+
+msgid "Volume3.LocationName"
+msgstr "Mitad del Río"
+
+msgid "ZoneInfo0.LocationName"
+msgstr "=Desierto="

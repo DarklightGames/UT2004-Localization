@@ -1,0 +1,96 @@
+msgid ""
+msgstr ""
+"Language: es\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain\n"
+"Content-Transfer-Encoding: 8bit; charset=UTF-8\n"
+
+msgid "LevelInfo0.Title"
+msgstr "Orbital 2"
+
+msgid "LevelSummary.Title"
+msgstr "Orbital 2"
+
+msgid "ZoneInfo0.LocationName"
+msgstr "Sala de Bandera Azul"
+
+msgid "ZoneInfo1.LocationName"
+msgstr "Sala de Bandera Azul"
+
+msgid "ZoneInfo10.LocationName"
+msgstr "Sala Central"
+
+msgid "ZoneInfo11.LocationName"
+msgstr "Corredores Ametralladora Azules"
+
+msgid "ZoneInfo12.LocationName"
+msgstr "Corredores Inferiores Azules"
+
+msgid "ZoneInfo13.LocationName"
+msgstr "Corredores Superiores Azules"
+
+msgid "ZoneInfo14.LocationName"
+msgstr "Corredores Inferiores Azules"
+
+msgid "ZoneInfo15.LocationName"
+msgstr "Corredor de Enlazadora Rojo"
+
+msgid "ZoneInfo16.LocationName"
+msgstr "Corredores Superiores Rojos"
+
+msgid "ZoneInfo17.LocationName"
+msgstr "Sala de Bandera Roja"
+
+msgid "ZoneInfo18.LocationName"
+msgstr "Corredores Superiores Rojos"
+
+msgid "ZoneInfo19.LocationName"
+msgstr "Sala de Antiaéreo Roja"
+
+msgid "ZoneInfo2.LocationName"
+msgstr "Sala de Bandera Azul"
+
+msgid "ZoneInfo20.LocationName"
+msgstr "Corredores Inferiores Rojos"
+
+msgid "ZoneInfo21.LocationName"
+msgstr "Corredores Ametralladora Rojos"
+
+msgid "ZoneInfo22.LocationName"
+msgstr "Sala de Bandera Roja"
+
+msgid "ZoneInfo23.LocationName"
+msgstr "Sala de Bandera Roja"
+
+msgid "ZoneInfo24.LocationName"
+msgstr "Sala de Bandera Roja"
+
+msgid "ZoneInfo25.LocationName"
+msgstr "Corredores Inferiores Rojos"
+
+msgid "ZoneInfo26.LocationName"
+msgstr "Corredores Superiores Rojos"
+
+msgid "ZoneInfo27.LocationName"
+msgstr "Corredores Ametralladora Rojos"
+
+msgid "ZoneInfo3.LocationName"
+msgstr "Sala de Bandera Azul"
+
+msgid "ZoneInfo4.LocationName"
+msgstr "Sala Central"
+
+msgid "ZoneInfo5.LocationName"
+msgstr "Corredores Superiores Azules"
+
+msgid "ZoneInfo6.LocationName"
+msgstr "Sala de Antiaéreo Azul"
+
+msgid "ZoneInfo7.LocationName"
+msgstr "Corredores Ametralladora Azules"
+
+msgid "ZoneInfo8.LocationName"
+msgstr "Corredores Superiores Azules"
+
+msgid "ZoneInfo9.LocationName"
+msgstr "Corredores Superiores Azules"

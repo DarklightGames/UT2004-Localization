@@ -1,0 +1,33 @@
+msgid ""
+msgstr ""
+"Language: ru\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain\n"
+"Content-Transfer-Encoding: 8bit; charset=UTF-8\n"
+
+msgid "LevelInfo0.Title"
+msgstr "Flux 2"
+
+msgid "LevelSummary.Title"
+msgstr "Flux 2"
+
+msgid "Volume5.LocationName"
+msgstr "Задняя аллея"
+
+msgid "Volume6.LocationName"
+msgstr "Длинный прыжковый трамплин"
+
+msgid "Volume7.LocationName"
+msgstr "Длинный прыжковый трамплин"
+
+msgid "Volume8.LocationName"
+msgstr "Фронтальная зона"
+
+msgid "Volume9.LocationName"
+msgstr "Проходная зона"
+
+msgid "ZoneInfo0.LocationName"
+msgstr "Внутри"
+
+msgid "ZoneInfo1.LocationName"
+msgstr "Снаружи"

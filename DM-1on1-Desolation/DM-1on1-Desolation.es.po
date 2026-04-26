@@ -1,0 +1,33 @@
+msgid ""
+msgstr ""
+"Language: es\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain\n"
+"Content-Transfer-Encoding: 8bit; charset=UTF-8\n"
+
+msgid "LevelInfo0.Title"
+msgstr "Soledad"
+
+msgid "LevelSummary.Title"
+msgstr "Soledad"
+
+msgid "LevelSummary.Description"
+msgstr "Buscando aislamiento, un artista construyó su nuevo hogar en un rascacielos desde el que poder escapar de la civilización. En la parte más alta de su hogar dispuso su museo privado de arte, arte que nunca podría ver el público hasta su trágica muerte. Al lado de su cuerpo en descomposición, los artistas decidieron que su museo se convertiría en un estadio 1 contra 1 del torneo, el único entretenimiento que se acercaba a su fascinación por el arte. Ya no es el rascacielos más alto ni más grande, ahora se lo conoce como la Torre de la desolación."
+
+msgid "ZoneInfo0.LocationName"
+msgstr "Fuentes de Vidriera"
+
+msgid "ZoneInfo1.LocationName"
+msgstr "Estatua de Mujer"
+
+msgid "ZoneInfo2.LocationName"
+msgstr "Sala de Rifle de Choque"
+
+msgid "ZoneInfo3.LocationName"
+msgstr "Gran Escena de Vidriera"
+
+msgid "ZoneInfo4.LocationName"
+msgstr "Cámara de Antiaéreo"
+
+msgid "ZoneInfo5.LocationName"
+msgstr "Pintura Superior"

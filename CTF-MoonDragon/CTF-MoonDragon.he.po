@@ -1,0 +1,60 @@
+msgid ""
+msgstr ""
+"Language: he\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain\n"
+"Content-Transfer-Encoding: 8bit; charset=UTF-8\n"
+
+msgid "LevelInfo0.Title"
+msgstr "Moon Dragon"
+
+msgid "LevelSummary.Title"
+msgstr "Moon Dragon"
+
+msgid "LevelSummary.Description"
+msgstr ".םיצימא םימחול ןיב תוברק םיללוחתמ ,חריה ןוקרד רהב הובג יובח ,הקיתעה האירוק יקמעמב"
+
+msgid "Volume10.LocationName"
+msgstr "םודאה לגדה רדח"
+
+msgid "Volume11.LocationName"
+msgstr "םודאה סיסבה תוסינכ"
+
+msgid "Volume12.LocationName"
+msgstr "תיזכרמה הרעמה"
+
+msgid "Volume14.LocationName"
+msgstr "לוחכה Shield-ה לש דצה"
+
+msgid "Volume17.LocationName"
+msgstr "לוחכה סיסבה תוסינכ"
+
+msgid "Volume18.LocationName"
+msgstr "לוחכה זכרמה"
+
+msgid "Volume19.LocationName"
+msgstr "לוחכה רצבמה רוזא"
+
+msgid "Volume20.LocationName"
+msgstr "םודאה רצבמה רוזא"
+
+msgid "Volume21.LocationName"
+msgstr "תיזכרמה הרעמה"
+
+msgid "Volume3.LocationName"
+msgstr "םודאה זכרמה"
+
+msgid "Volume6.LocationName"
+msgstr "םודאה Shield-ה לש דצה"
+
+msgid "Volume7.LocationName"
+msgstr "םודאה דצב ביתנה"
+
+msgid "Volume8.LocationName"
+msgstr "לוחכה דצב ביתנה"
+
+msgid "Volume9.LocationName"
+msgstr "לוחכה לגדה רדח"
+
+msgid "xBlueFlagBase1.ObjectiveName"
+msgstr "לוחכה לגדה"

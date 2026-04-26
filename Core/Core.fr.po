@@ -1,0 +1,234 @@
+msgid ""
+msgstr ""
+"Language: fr\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain\n"
+"Content-Transfer-Encoding: 8bit; charset=UTF-8\n"
+
+msgid "Errors.Unknown"
+msgstr "Err. inconnue"
+
+msgid "Errors.Aborted"
+msgstr "Annulé"
+
+msgid "Errors.ExportOpen"
+msgstr "Erreur d'export de %s : ne peut ouvrir '%s'"
+
+msgid "Errors.ExportWrite"
+msgstr "Erreur d'export de %s : ne peut écrire '%s'"
+
+msgid "Errors.FileNotFound"
+msgstr "%s' introuvable"
+
+msgid "Errors.ObjectNotFound"
+msgstr "Objet '%s %s.%s' introuvable"
+
+msgid "Errors.PackageNotFound"
+msgstr "Fichier de '%s' introuvable"
+
+msgid "Errors.PackageResolveFailed"
+msgstr "Imp. résoudre nom d'ens."
+
+msgid "Errors.FilenameToPackage"
+msgstr "Imposs. convertir nom '%s' vers nom d'ens."
+
+msgid "Errors.Sandbox"
+msgstr "Ensemble '%s' inaccessible dans cette sandbox"
+
+msgid "Errors.PackageVersion"
+msgstr "Disparité de version de '%s'"
+
+msgid "Errors.FailedLoad"
+msgstr "Echec charg. '%s' : %s"
+
+msgid "Errors.ConfigNotFound"
+msgstr "%s' introuvable dans fichier config."
+
+msgid "Errors.LoadClassMismatch"
+msgstr "%s pas classe fille de %s.%s"
+
+msgid "Errors.NotDll"
+msgstr "%s' pas un ensemble DLL ; export '%s' introuvable"
+
+msgid "Errors.NotInDll"
+msgstr "%s' introuv. dans '%s.dll'"
+
+msgid "Errors.FailedLoadPackage"
+msgstr "Echec charg. ensemble : %s"
+
+msgid "Errors.FailedLoadObject"
+msgstr "Echec charg. '%s %s.%s': %s"
+
+msgid "Errors.TransientImport"
+msgstr "Obj. transitoire importé : %s"
+
+msgid "Errors.FailedSavePrivate"
+msgstr "Imposs. sauvegarder %s : graphe lié à objet externe privé %s"
+
+msgid "Errors.FailedImportPrivate"
+msgstr "Import objet privé %s %s imposs."
+
+msgid "Errors.FailedCreate"
+msgstr "%s %s introuv. pour création"
+
+msgid "Errors.FailedImport"
+msgstr "%s introuv. dans '%s'"
+
+msgid "Errors.FailedSaveFile"
+msgstr "Erreur sauv. de '%s' : %s"
+
+msgid "Errors.SaveWarning"
+msgstr "Erreur sauv. '%s'"
+
+msgid "Errors.NotPackaged"
+msgstr "Objet hors ensemble : %s %s"
+
+msgid "Errors.NotWithin"
+msgstr "Objet %s %s créé dans %s au lieu de %s"
+
+msgid "Errors.Abstract"
+msgstr "Imposs. créer objet %s : classe %s abstraite"
+
+msgid "Errors.NoReplace"
+msgstr "Imp. remplacer %s par %s"
+
+msgid "Errors.NoFindImport"
+msgstr "%s' introuvable pour import"
+
+msgid "Errors.ReadFileFailed"
+msgstr "Echec lecture '%s' pour import"
+
+msgid "Errors.SeekFailed"
+msgstr "Err. rech. fichier"
+
+msgid "Errors.OpenFailed"
+msgstr "Err. ouv. fichier"
+
+msgid "Errors.WriteFailed"
+msgstr "Err. écr. fichier"
+
+msgid "Errors.ReadEof"
+msgstr "Lect. au-delà fin fich."
+
+msgid "Errors.IniReadOnly"
+msgstr "Fichier %s protégé en écr. ; sauv. paramètres imposs."
+
+msgid "Errors.UrlFailed"
+msgstr "Echec lancement URL"
+
+msgid "Errors.Warning"
+msgstr "Avert."
+
+msgid "Errors.Question"
+msgstr "Question"
+
+msgid "Errors.OutOfMemory"
+msgstr "Mémoire virtuelle insuffisante. Pour éviter cela, libérez de l'espace sur le disque dur principal."
+
+msgid "Errors.History"
+msgstr "Histoire"
+
+msgid "Errors.Assert"
+msgstr "Echec décl. : %s [Fich : %s] [Ligne : %i]"
+
+msgid "Errors.Debug"
+msgstr "Echec décl. débog : %s [Fich : %s] [Ligne : %i]"
+
+msgid "Errors.LinkerExists"
+msgstr "Liaison de '%s' déjà existante"
+
+msgid "Errors.BinaryFormat"
+msgstr "%s' contient données non reconnaissables"
+
+msgid "Errors.SerialSize"
+msgstr "%s : Diff. taille série : %i reçu, %i attendu"
+
+msgid "Errors.ExportIndex"
+msgstr "Mauv. ind export %i/%i"
+
+msgid "Errors.ImportIndex"
+msgstr "Mauv. ind import %i/%i"
+
+msgid "Errors.Password"
+msgstr "Code non rec."
+
+msgid "Errors.Exec"
+msgstr "Comm. non reconnue"
+
+msgid "Errors.BadProperty"
+msgstr "'%s' : Prop. mauv. ou manq. '%s'"
+
+msgid "Errors.MisingIni"
+msgstr "Fichier ini manq.: %s"
+
+msgid "General.Product"
+msgstr "Unreal"
+
+msgid "General.Engine"
+msgstr "Unreal Engine"
+
+msgid "General.Copyright"
+msgstr "Copyright 2004 Epic Games, Inc."
+
+msgid "General.True"
+msgstr "Vrai"
+
+msgid "General.False"
+msgstr "Faux"
+
+msgid "General.None"
+msgstr "Rien"
+
+msgid "General.Yes"
+msgstr "Oui"
+
+msgid "General.No"
+msgstr "Non"
+
+msgid "Language.Language"
+msgstr "Français"
+
+msgid "Language.LangId"
+msgstr "12"
+
+msgid "Language.SubLangId"
+msgstr "0"
+
+msgid "Progress.Saving"
+msgstr "Sauvegarde fichier %s..."
+
+msgid "Progress.Loading"
+msgstr "Charg. fich. %s..."
+
+msgid "Progress.Closing"
+msgstr "Fermet."
+
+msgid "Public.Object"
+msgstr "(Name=Core.HelloWorldCommandlet,Class=Class,MetaClass=Core.Commandlet)"
+
+msgid "Public.Preferences"
+msgstr "(Caption=\"File System\",Parent=\"Advanced\",Class=Core.System,Immediate=True)"
+
+msgid "Query.OldVersion"
+msgstr "Le fichier %s a été sauvegardé par une version antérieure incompatible. Sa lecture va probablement échouer et peut causer un plantage. Voulez-vous la tenter ?"
+
+msgid "Query.Name"
+msgstr "Nom :"
+
+msgid "Query.Password"
+msgstr "Code :"
+
+msgid "Query.PassPrompt"
+msgstr "Tapez nom et code :"
+
+msgid "Query.PassDlg"
+msgstr "Vérif. ident."
+
+msgid "Query.Overwrite"
+msgstr "Le fichier '%s' doit être mis à jour. Ecraser la version existante ?"
+
+msgid "Query.OverwriteReadOnly"
+msgstr "'%s' est en lecture seule. Tenter de l'écraser ?"
+
+msgid "Query.CheckoutPerforce"
+msgstr "'%s' est en lecture seule. L'exclure de Perforce ?"

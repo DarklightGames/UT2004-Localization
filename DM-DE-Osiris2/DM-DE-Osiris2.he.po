@@ -1,0 +1,51 @@
+msgid ""
+msgstr ""
+"Language: he\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain\n"
+"Content-Transfer-Encoding: 8bit; charset=UTF-8\n"
+
+msgid "LevelInfo0.Title"
+msgstr "Osiris 2"
+
+msgid "LevelSummary.Title"
+msgstr "Osiris 2"
+
+msgid "LevelSummary.Description"
+msgstr ".םחליהל ןמזה עיגה .הגירהה תא לביקש הז אוה התא אלש איה ךלש הדיחיה הטרחה .ךיביוא רופסניאמ דחא דוע לש ותומ תא תנמסמש תישונא אל החרצ תעקוב תחתמש םירבקבש הכשחה ךותמ .שבי םדו תיטטסורטקלא הקירפ לש חיר ףידמ ריוואה .ןוירשל תחתמ תדרגמש ךרוע לע תספסוחמ הבכש רצויו ךלש העיזה םע בברעתמ לוחה"
+
+msgid "ZoneInfo0.LocationName"
+msgstr "יעקרק-תתה שדקמה"
+
+msgid "ZoneInfo1.LocationName"
+msgstr "םינוילעה תונורדסמה"
+
+msgid "ZoneInfo10.LocationName"
+msgstr "Flak Cannon-ה רדח"
+
+msgid "ZoneInfo11.LocationName"
+msgstr "ןותחתה ןורדסמה"
+
+msgid "ZoneInfo2.LocationName"
+msgstr "םינוילעה תונורדסמה"
+
+msgid "ZoneInfo3.LocationName"
+msgstr "תישארה רצחה"
+
+msgid "ZoneInfo4.LocationName"
+msgstr "Super Shield-ה רדח"
+
+msgid "ZoneInfo5.LocationName"
+msgstr "םינוילעה תונורדסמה"
+
+msgid "ZoneInfo6.LocationName"
+msgstr "םינוילעה תונורדסמה"
+
+msgid "ZoneInfo7.LocationName"
+msgstr "ןותחתה ןורדסמה"
+
+msgid "ZoneInfo8.LocationName"
+msgstr "Shock Rifle-ה רדח"
+
+msgid "ZoneInfo9.LocationName"
+msgstr "Rocket Launcher-ה רבק"

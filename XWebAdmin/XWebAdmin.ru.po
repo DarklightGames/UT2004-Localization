@@ -1,0 +1,357 @@
+msgid ""
+msgstr ""
+"Language: ru\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain\n"
+"Content-Transfer-Encoding: 8bit; charset=UTF-8\n"
+
+msgid "Public.Object.Name"
+msgstr "XWebAdmin.UnrealAdminPage"
+
+msgid "Public.Object.Class"
+msgstr "Class"
+
+msgid "Public.Object.MetaClass"
+msgstr "XWebAdmin.WebSkin"
+
+msgid "ClassicUT.DisplayName"
+msgstr "Классический UT"
+
+msgid "UT2K3Skin.DisplayName"
+msgstr "Стандартный UT2K4"
+
+msgid "UT2K3Stats.DisplayName"
+msgstr "Статистика UT2K3"
+
+msgid "UTServerAdmin.Accept"
+msgstr "Принять"
+
+msgid "UTServerAdmin.Deny"
+msgstr "Отмена"
+
+msgid "UTServerAdmin.Update"
+msgstr "Обновить"
+
+msgid "UTServerAdmin.Custom"
+msgstr "Польз."
+
+msgid "UTServerAdmin.Error"
+msgstr "Ошибка"
+
+msgid "UTServerAdmin.NoneText"
+msgstr "Пусто"
+
+msgid "UTServerAdmin.SwitchText"
+msgstr "Изменить"
+
+msgid "UTServerAdmin.DeleteText"
+msgstr "Удалить"
+
+msgid "UTServerAdmin.NewText"
+msgstr "Новый"
+
+msgid "UTServerAdmin.Edit"
+msgstr "Править"
+
+msgid "UTServerAdmin.WaitTitle"
+msgstr "Пожалуйста подождите"
+
+msgid "UTServerAdmin.MapChanging"
+msgstr "Сервер меняет карту. Пожалуйста, подождите 10 - 15 секунд прежде чем сервер закончит."
+
+msgid "UTServerAdmin.MapChangingTo"
+msgstr "Сервер меняет карту на '%MapName%'. Пожалуйста, подождите 10 - 15 секунд прежде чем сервер закончит."
+
+msgid "UTServerAdmin.AccessDeniedText"
+msgstr "Доступ запрещён"
+
+msgid "UTServerAdmin.ErrorAuthenticating"
+msgstr "Произошла ошибка во время авторизации!"
+
+msgid "UTServerAdmin.NoPrivs"
+msgstr "Ваших прав недостаточно для просмотра этой страницы."
+
+msgid "UTServerAdmin.LoadingGames"
+msgstr "Загружаются игровые режимы"
+
+msgid "UTServerAdmin.LoadingMaps"
+msgstr "Загружаются доступные карты"
+
+msgid "UTServerAdmin.Initialized"
+msgstr "%class% инициализирован на порте %port%"
+
+msgid "UnrealAdminPage.DisplayName"
+msgstr "Страница администратора Unreal"
+
+msgid "WebSkin.DisplayName"
+msgstr "Какой-то скин"
+
+msgid "xWebQueryAdmins.NoteUserHomePage"
+msgstr "Добро пожаловать на &amp; страницу управления"
+
+msgid "xWebQueryAdmins.NoteAccountPage"
+msgstr "Здесь вы можете изменить пароль, если необходимо. Также, вы можете видеть все права, предоставленные вам менеджером"
+
+msgid "xWebQueryAdmins.NoteUserAddPage"
+msgstr "В качестве администратора этого сервера вы можете добавлять новых администраторов и наделять их привилегиями. Убедитесь, что установленный пароль достаточно сложный."
+
+msgid "xWebQueryAdmins.NoteUserEditPage"
+msgstr "В качестве администратора этого сервера вы можете изменять информацию и привилегии другого подконтрольного администратора."
+
+msgid "xWebQueryAdmins.NoteUsersBrowsePage"
+msgstr "Здесь вы можете видеть подконтрольных вам администраторов и управлять их привилегиями и группами."
+
+msgid "xWebQueryAdmins.NoteGroupAddPage"
+msgstr "Вы можете создавать новые группы, которые будут иметь общий набор привилегий. Вы можете наделить одинаковыми полномочиями сразу нескольких администраторов одной группы."
+
+msgid "xWebQueryAdmins.NoteGroupEditPage"
+msgstr "Вы можете изменять привилегии, привязанные к группе. Помните, что можно меня только привилегии, установленные вами."
+
+msgid "xWebQueryAdmins.NoteGroupsBrowsePage"
+msgstr "Здесь отображается полный список управляемых вами групп. Нажмите на имя группы, чтобы внести изменения."
+
+msgid "xWebQueryAdmins.NoteGroupAccessPage"
+msgstr "Здесь вы можете выбрать, в каких группах будет состоять выбранный вами администратор. Это определит его полномочия."
+
+msgid "xWebQueryAdmins.NoteMGroupAccessPage"
+msgstr "Здесь вы можете определить, какими группами может управлять администратор. Он сможет добавлять новых администраторов самостоятельно."
+
+msgid "xWebQueryAdmins.NameText"
+msgstr "Название"
+
+msgid "xWebQueryAdmins.Deleting"
+msgstr "удаляется"
+
+msgid "xWebQueryAdmins.Group"
+msgstr "группа"
+
+msgid "xWebQueryAdmins.Groups"
+msgstr "Группы"
+
+msgid "xWebQueryAdmins.User"
+msgstr "Пользователь"
+
+msgid "xWebQueryAdmins.Modify"
+msgstr "Изменить"
+
+msgid "xWebQueryAdmins.Managed"
+msgstr "Управляется "
+
+msgid "xWebQueryAdmins.Privileges"
+msgstr "Привилегии"
+
+msgid "xWebQueryAdmins.SecurityLevel"
+msgstr "Уровень безопасности"
+
+msgid "xWebQueryAdmins.AdminPageTitle"
+msgstr "Управление пользователями &amp; и группами"
+
+msgid "xWebQueryAdmins.AdminHomeTitle"
+msgstr "Домашняя страница администратора"
+
+msgid "xWebQueryAdmins.AdminAccountTitle"
+msgstr "Аккаунт"
+
+msgid "xWebQueryAdmins.BrowseUsersTitle"
+msgstr "Обзор доступных пользователей"
+
+msgid "xWebQueryAdmins.BrowseGroupsTitle"
+msgstr "Обзор доступных групп"
+
+msgid "xWebQueryAdmins.AddUserTitle"
+msgstr "Добавить нового администратора"
+
+msgid "xWebQueryAdmins.AddUserButton"
+msgstr "Добавить администратора"
+
+msgid "xWebQueryAdmins.AddGroupTitle"
+msgstr "Добавить новую группу для управления"
+
+msgid "xWebQueryAdmins.AddGroupButton"
+msgstr "Добавить группу"
+
+msgid "xWebQueryAdmins.EditUserTitle"
+msgstr "Изменить администратора"
+
+msgid "xWebQueryAdmins.EditUserButton"
+msgstr "Изменить администратора"
+
+msgid "xWebQueryAdmins.EditGroupTitle"
+msgstr "Изменить подконтрольную группу"
+
+msgid "xWebQueryAdmins.EditGroupButton"
+msgstr "Изменить группу"
+
+msgid "xWebQueryAdmins.ModifyUserGroup"
+msgstr "Изменить группы для"
+
+msgid "xWebQueryAdmins.ModifyMUserGroup"
+msgstr "Изменить подконтрольные группы для"
+
+msgid "xWebQueryAdmins.UserRemoved"
+msgstr "'%UserName%' был исключён!"
+
+msgid "xWebQueryAdmins.GroupRemoved"
+msgstr "Группа '%GroupName%' была удалена!"
+
+msgid "xWebQueryAdmins.AdminNotFound"
+msgstr "Администратор не найден"
+
+msgid "xWebQueryAdmins.GroupNotFound"
+msgstr "Группа не найдена"
+
+msgid "xWebQueryAdmins.PrivTitle"
+msgstr "Недостаточно прав"
+
+msgid "xWebQueryAdmins.NoneText"
+msgstr "*** Пусто ***"
+
+msgid "xWebQueryAdmins.NoneItemText"
+msgstr "** Нечего отобразить из %Item%**"
+
+msgid "xWebQueryAdmins.PasswordError"
+msgstr "Неверные символы в пароле или пароль менее 6 символов."
+
+msgid "xWebQueryAdmins.InsufficientPrivs"
+msgstr "Ваших привелегий недостаточно для %Action% объекта %Item%."
+
+msgid "xWebQueryAdmins.InvalidItem"
+msgstr "Задано неверное имя для объекта %Item%!"
+
+msgid "xWebQueryAdmins.InvalidCharacters"
+msgstr "Название объекта %Item% содержит ошибку!"
+
+msgid "xWebQueryAdmins.NameExists"
+msgstr "Необходимо задать уникальное имя для"
+
+msgid "xWebQueryAdmins.YouMustSelect"
+msgstr "Необходимо выбрать"
+
+msgid "xWebQueryAdmins.DoesNotExist"
+msgstr "Объект %Item% не существует!"
+
+msgid "xWebQueryAdmins.CouldNotCreate"
+msgstr "Произошла ошибка при создании"
+
+msgid "xWebQueryAdmins.NegSecLevel"
+msgstr "Отрицательный уровень безопасности невозможен!"
+
+msgid "xWebQueryAdmins.CannotAssignHigher"
+msgstr "Вы не можете установить уровень безопасности выше вашего"
+
+msgid "xWebQueryAdmins.CannotAssignPrivs"
+msgstr "Вы не можете назначать полномочия"
+
+msgid "xWebQueryCurrent.BadGameType"
+msgstr "Неподдерживаемый режим игры"
+
+msgid "xWebQueryCurrent.CurrentLinks[0]"
+msgstr "Текущая игра"
+
+msgid "xWebQueryCurrent.CurrentLinks[1]"
+msgstr "Список игроков"
+
+msgid "xWebQueryCurrent.CurrentLinks[2]"
+msgstr "Серверная консоль"
+
+msgid "xWebQueryCurrent.CurrentLinks[3]"
+msgstr "Мутаторы"
+
+msgid "xWebQueryCurrent.CurrentLinks[4]"
+msgstr "Боты"
+
+msgid "xWebQueryCurrent.CurrentLinks[5]"
+msgstr "Перезапустить карту"
+
+msgid "xWebQueryCurrent.NoBotsTitle"
+msgstr "Боты недоступны"
+
+msgid "xWebQueryCurrent.KickButtonText[0]"
+msgstr "Исключить"
+
+msgid "xWebQueryCurrent.KickButtonText[1]"
+msgstr "Забанить"
+
+msgid "xWebQueryCurrent.KickButtonText[2]"
+msgstr "Исключить/Забанить"
+
+msgid "xWebQueryCurrent.NoPlayersConnected"
+msgstr "** Ни один игрок не присоединился **"
+
+msgid "xWebQueryCurrent.SelectedMutators"
+msgstr "Выбранные мутаторы"
+
+msgid "xWebQueryCurrent.PickMutators"
+msgstr "Выбрать желаемые мутаторы"
+
+msgid "xWebQueryCurrent.GameTypeUnsupported"
+msgstr "Режим игры '%GameType%' не использует обычных ботов."
+
+msgid "xWebQueryCurrent.NoBots"
+msgstr "Вы не можете добавлять ботов во время активной записи мировой статистики."
+
+msgid "xWebQueryCurrent.Added"
+msgstr "добавлен."
+
+msgid "xWebQueryCurrent.Removed"
+msgstr "удалён."
+
+msgid "xWebQueryCurrent.BotStatus"
+msgstr "боты: %Action%"
+
+msgid "xWebQueryCurrent.SingleBotStatus"
+msgstr "боты: %Action%"
+
+msgid "xWebQueryCurrent.ConsoleUserlist"
+msgstr "Получение или настройка аккаунтов администраторов или групп запрещено через веб-консоль. Это действие будет записано."
+
+msgid "xWebQueryCurrent.NoteGamePage"
+msgstr "Вы можете просматривать или выбирать карты других режимов через комбо-окно. Выбор карт других режимов автоматически переносит вас на сервер выбранного режима."
+
+msgid "xWebQueryCurrent.NotePlayersPage"
+msgstr "Для просмотра глобального ID подключенных игроков, измените значение bBanbyID в секции [Engine.AccessControl] вашего ini файла на 'True'. Боты не банятся."
+
+msgid "xWebQueryCurrent.NoteConsolePage"
+msgstr "Вы можете общаться с игроками в матче, вводя текст в поле и нажав 'Отправить'. Также можно вводить консольные команды для управления сервером. Игровые сообщения отображаются в окне логов, за исключением чата команды."
+
+msgid "xWebQueryCurrent.NoteMutatorsPage"
+msgstr "Выберите мутаторы, которые вы хотите использовать после перезапуска сервера"
+
+msgid "xWebQueryCurrent.NoteBotsPage"
+msgstr "Вы можете добавлять ботов после начала игры. Добавление ботов влияет на параметр MinPlayers и может изменять это значение. Если статистика активна, вы можете добавлять ботов только если они участвуют в игре."
+
+msgid "xWebQueryDefaults.DefaultsMapsLink"
+msgstr "Карты"
+
+msgid "xWebQueryDefaults.DefaultsIPPolicyLink"
+msgstr "Политика доступа"
+
+msgid "xWebQueryDefaults.DefaultsRestartLink"
+msgstr "Перезапустить уровень"
+
+msgid "xWebQueryDefaults.IDBan"
+msgstr "(Глобальный бан)"
+
+msgid "xWebQueryDefaults.DefaultsVotingGameConfigLink"
+msgstr "Конфигурация голосования"
+
+msgid "xWebQueryDefaults.ActiveMapNotFound"
+msgstr "Активная карта не найдена: "
+
+msgid "xWebQueryDefaults.InactiveMapNotFound"
+msgstr "Неактивная карта не найдена: "
+
+msgid "xWebQueryDefaults.CannotModify"
+msgstr "** Вы не можете изменять параметры в этом разделе **"
+
+msgid "xWebQueryDefaults.NoteMapsPage"
+msgstr "Чтобы сохранить изменённый список карт, нажмите 'Сохранить'. Для добавления списка в ротацию сервера, нажмите 'Использовать'."
+
+msgid "xWebQueryDefaults.NoteRulesPage"
+msgstr "Параметры игры можно изменить на этой странице. Некоторые параметры могу распространяться на несколько игровых режимов."
+
+msgid "xWebQueryDefaults.NotePolicyPage"
+msgstr "Любой забаненный игрок автоматически добавляется в этот список. Вы сможете добавлять баны вручную только для IP-адресов."
+
+msgid "xWebQueryDefaults.NoteVotingGameConfigPage"
+msgstr "Игровые конфигурации для голосования за карты могут настраиваться на этой странице."

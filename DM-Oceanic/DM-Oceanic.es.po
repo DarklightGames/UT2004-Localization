@@ -1,0 +1,51 @@
+msgid ""
+msgstr ""
+"Language: es\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain\n"
+"Content-Transfer-Encoding: 8bit; charset=UTF-8\n"
+
+msgid "LevelInfo0.Title"
+msgstr "Oceánico"
+
+msgid "LevelSummary.Title"
+msgstr "Oceánico"
+
+msgid "ZoneInfo0.LocationName"
+msgstr "Centro Arriba"
+
+msgid "ZoneInfo1.LocationName"
+msgstr "Pasadizo L 1"
+
+msgid "ZoneInfo10.LocationName"
+msgstr "Rifle de Choque"
+
+msgid "ZoneInfo11.LocationName"
+msgstr "Rifle de Choque"
+
+msgid "ZoneInfo12.LocationName"
+msgstr "Cañón Antiaéreo"
+
+msgid "ZoneInfo13.LocationName"
+msgstr "Sala de Lanzacohetes"
+
+msgid "ZoneInfo2.LocationName"
+msgstr "Centro Arriba"
+
+msgid "ZoneInfo3.LocationName"
+msgstr "Centro Abajo"
+
+msgid "ZoneInfo4.LocationName"
+msgstr "Centro Arriba"
+
+msgid "ZoneInfo6.LocationName"
+msgstr "Ametralladora"
+
+msgid "ZoneInfo7.LocationName"
+msgstr "Sala Central"
+
+msgid "ZoneInfo8.LocationName"
+msgstr "Pasadizo L 2"
+
+msgid "ZoneInfo9.LocationName"
+msgstr "Centro Abajo"

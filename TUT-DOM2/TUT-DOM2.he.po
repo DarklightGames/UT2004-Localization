@@ -1,0 +1,60 @@
+msgid ""
+msgstr ""
+"Language: he\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain\n"
+"Content-Transfer-Encoding: 8bit; charset=UTF-8\n"
+
+msgid "LevelInfo0.Title"
+msgstr "Domination Tutorial"
+
+msgid "LevelSummary.Title"
+msgstr "Domination Tutorial"
+
+msgid "ZoneInfo0.LocationName"
+msgstr "ימינפה זכרמה"
+
+msgid "ZoneInfo1.LocationName"
+msgstr "B ירוחאה ןורדסמה"
+
+msgid "ZoneInfo14.LocationName"
+msgstr "ץוחב"
+
+msgid "ZoneInfo15.LocationName"
+msgstr "ימינפה זכרמה"
+
+msgid "ZoneInfo16.LocationName"
+msgstr "הלוחכה העפוהה"
+
+msgid "ZoneInfo17.LocationName"
+msgstr "A ימדקה ןורדסמה"
+
+msgid "ZoneInfo18.LocationName"
+msgstr "A ימדקה ןורדסמה"
+
+msgid "ZoneInfo19.LocationName"
+msgstr "A רדח"
+
+msgid "ZoneInfo20.LocationName"
+msgstr "A ירוחאה ןורדסמה"
+
+msgid "ZoneInfo3.LocationName"
+msgstr "ימינפה זכרמה"
+
+msgid "ZoneInfo4.LocationName"
+msgstr "ימינפה זכרמה"
+
+msgid "ZoneInfo5.LocationName"
+msgstr "ימינפה זכרמה"
+
+msgid "ZoneInfo6.LocationName"
+msgstr "B ימדקה ןורדסמה"
+
+msgid "ZoneInfo7.LocationName"
+msgstr "המודאה העפוהה"
+
+msgid "ZoneInfo8.LocationName"
+msgstr "B ימדקה ןורדסמה"
+
+msgid "ZoneInfo9.LocationName"
+msgstr "B רדח"

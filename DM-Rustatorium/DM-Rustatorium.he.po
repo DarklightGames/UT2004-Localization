@@ -1,0 +1,18 @@
+msgid ""
+msgstr ""
+"Language: he\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain\n"
+"Content-Transfer-Encoding: 8bit; charset=UTF-8\n"
+
+msgid "LevelInfo0.Title"
+msgstr "Rustatorium"
+
+msgid "LevelSummary.Title"
+msgstr "Rustatorium"
+
+msgid "LevelSummary.Description"
+msgstr "?חצנמכ Rustatorium-ה ןמ אצתש וא ,רותב אבה היהת התא םאה .ןיימדל רשפאש יפכמ םייח רתוי הבג הזה ברחהו רדוקה םוקמה ,היצזיליוויצה לש היתומולחל תורבקה תיב"
+
+msgid "ZoneInfo0.LocationName"
+msgstr "ץוחב"

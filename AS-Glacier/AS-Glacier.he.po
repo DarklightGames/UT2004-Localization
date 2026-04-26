@@ -1,0 +1,378 @@
+msgid ""
+msgstr ""
+"Language: he\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain\n"
+"Content-Transfer-Encoding: 8bit; charset=UTF-8\n"
+
+msgid "DestroyableObjective1.ObjectiveName"
+msgstr "ינשמה רכסה ירקב"
+
+msgid "DestroyableObjective1.DestructionMessage"
+msgstr "תבשוה ינשמה רכסה"
+
+msgid "DestroyableObjective1.ObjectiveDescription"
+msgstr "רכסה ירקב תא דמשה"
+
+msgid "DestroyableObjective1.Objective_Info_Attacker"
+msgstr "ינשמה רכסה תא תבשה"
+
+msgid "DestroyableObjective1.Objective_Info_Defender"
+msgstr "ינשמה רכסה לע ןגה"
+
+msgid "DestroyableObjective5.ObjectiveName"
+msgstr "ישארה רכסה ירקב"
+
+msgid "DestroyableObjective5.DestructionMessage"
+msgstr "תבשוה ישארה רכסה"
+
+msgid "DestroyableObjective5.ObjectiveDescription"
+msgstr "רכסה ירקב תא דמשה"
+
+msgid "DestroyableObjective5.Objective_Info_Attacker"
+msgstr "ישארה רכסה תא תבשה"
+
+msgid "DestroyableObjective5.Objective_Info_Defender"
+msgstr "ישארה רכסה לע ןגה"
+
+msgid "DestroyableObjective_SM1.ObjectiveName"
+msgstr "ןסחמה רעש"
+
+msgid "DestroyableObjective_SM1.DestructionMessage"
+msgstr "דמשוה ןסחמה רעש"
+
+msgid "DestroyableObjective_SM1.ObjectiveDescription"
+msgstr "ךכרד תא םימסוחש ןסחמה ירעש תא דמשה"
+
+msgid "DestroyableObjective_SM1.Objective_Info_Attacker"
+msgstr "ןסחמה רעש תא דמשה"
+
+msgid "DestroyableObjective_SM1.Objective_Info_Defender"
+msgstr "ןסחמה רעש לע ןגה"
+
+msgid "DestroyableObjective_SM2.ObjectiveName"
+msgstr "ףדהה רעש"
+
+msgid "DestroyableObjective_SM2.DestructionMessage"
+msgstr "!ץרפנ ףדהה רעש"
+
+msgid "DestroyableObjective_SM2.ObjectiveDescription"
+msgstr "סיסבה תאיצי תא םסוחש ףדהה רעש תא דמשה"
+
+msgid "DestroyableObjective_SM2.Objective_Info_Attacker"
+msgstr "ףדהה רעש תא דמשה"
+
+msgid "DestroyableObjective_SM2.Objective_Info_Defender"
+msgstr "ףדהה רעש לע ןגה"
+
+msgid "DestroyableObjective_SM3.ObjectiveName"
+msgstr "השיגה תרהנמ תותלד"
+
+msgid "DestroyableObjective_SM3.DestructionMessage"
+msgstr "ודמשוה השיגה תרהנמ תותלד"
+
+msgid "DestroyableObjective_SM3.ObjectiveDescription"
+msgstr "חוכה תנחת לש השיגה תותלד תא דימשהל ידכ Ion-ה קנטב שמתשה"
+
+msgid "DestroyableObjective_SM3.Objective_Info_Attacker"
+msgstr "השיגה תותלד תא דמשה"
+
+msgid "DestroyableObjective_SM3.Objective_Info_Defender"
+msgstr "השיגה תותלד לע ןגה"
+
+msgid "HoldObjective0.ObjectiveName"
+msgstr "Ion-ה תביל גתמ"
+
+msgid "HoldObjective0.DestructionMessage"
+msgstr "לעפוה Ion-ה תביל גתמ"
+
+msgid "HoldObjective0.ObjectiveDescription"
+msgstr "Ion-ה תביל תא ליעפהל ידכ הבילה תוידי תא ךושמ"
+
+msgid "HoldObjective0.Objective_Info_Attacker"
+msgstr "Ion-ה תביל תא לעפה"
+
+msgid "HoldObjective0.Objective_Info_Defender"
+msgstr "Ion-ה תביל לע ןגה"
+
+msgid "HoldObjective2.ObjectiveName"
+msgstr "החטבאה רעש ירקב"
+
+msgid "HoldObjective2.DestructionMessage"
+msgstr "חתפנ החטבאה רעש"
+
+msgid "HoldObjective2.ObjectiveDescription"
+msgstr "החטבאה רעש תא חותפל ידכ חוכה תידי תא ךושמ"
+
+msgid "HoldObjective2.Objective_Info_Attacker"
+msgstr "החטבאה רעש תא חתפ"
+
+msgid "HoldObjective2.Objective_Info_Defender"
+msgstr "חוכה תנחת לע ןגה"
+
+msgid "HoldObjective4.ObjectiveName"
+msgstr "רשגה ירקב"
+
+msgid "HoldObjective4.DestructionMessage"
+msgstr "םרוה רשגה"
+
+msgid "HoldObjective4.ObjectiveDescription"
+msgstr "רשגה תא םירהל ידכ הרקבה תביתב שמתשה"
+
+msgid "HoldObjective4.Objective_Info_Attacker"
+msgstr "Ion-ה תביל תא לעפה"
+
+msgid "HoldObjective4.Objective_Info_Defender"
+msgstr "Ion-ה תביל לע ןגה"
+
+msgid "HoldObjective5.ObjectiveName"
+msgstr "Ion-ה תביל גתמ"
+
+msgid "HoldObjective5.DestructionMessage"
+msgstr "לעפוה Ion-ה תביל גתמ"
+
+msgid "HoldObjective5.ObjectiveDescription"
+msgstr "Ion-ה תביל תא ליעפהל ידכ הבילה תוידי תא ךושמ"
+
+msgid "HoldObjective5.Objective_Info_Attacker"
+msgstr "Ion-ה תביל תא לעפה"
+
+msgid "HoldObjective5.Objective_Info_Defender"
+msgstr "Ion-ה תביל לע ןגה"
+
+msgid "LevelInfo0.Title"
+msgstr "ןוחרק"
+
+msgid "LevelSummary.Title"
+msgstr "ןוחרק"
+
+msgid "LevelSummary.Description"
+msgstr ".םש חותיפב היהש םדקתמה ןוי-המזלפה קנט תא ץלחל םג אלא ,ןקתמה תא דימשהל קר אל החילצה Axon .NEG-ה לש תיליעה ThunderCrash תדיחי הקפיסש הנגהה תורמל ,Axon Research Corporation לש הפיקת חוכ ידיב דמשוהו ףקתוה Izanagi Corporation Lamdon 3-ב לש רקחמה ןקתמ ,ןבורב תויאשחה םידיגאתה תומחלמ לש םילודגה הזועתה יעצבממ דחאב"
+
+msgid "ProximityObjective0.ObjectiveName"
+msgstr "סיסבל הרידח"
+
+msgid "ProximityObjective0.DestructionMessage"
+msgstr "ץרפנ סיסבה"
+
+msgid "ProximityObjective0.ObjectiveDescription"
+msgstr "סיסבה לא רודחל ידכ סיסבה ירעש ךרד רבע"
+
+msgid "ProximityObjective0.Objective_Info_Attacker"
+msgstr "סיסבה לא רודח"
+
+msgid "ProximityObjective0.Objective_Info_Defender"
+msgstr "סיסבה לע ןגה"
+
+msgid "ProximityObjective1.ObjectiveName"
+msgstr "סיסבל הרידח"
+
+msgid "ProximityObjective1.DestructionMessage"
+msgstr "ץרפנ סיסבה"
+
+msgid "ProximityObjective1.ObjectiveDescription"
+msgstr "סיסבה לא רודחל ידכ סיסבה ירעש ךרד רבע"
+
+msgid "ProximityObjective1.Objective_Info_Attacker"
+msgstr "סיסבה לא רודח"
+
+msgid "ProximityObjective1.Objective_Info_Defender"
+msgstr "סיסבה לע ןגה"
+
+msgid "ProximityObjective9.ObjectiveName"
+msgstr "סיסבה תאיצי"
+
+msgid "ProximityObjective9.DestructionMessage"
+msgstr "טלמנ קנטה"
+
+msgid "ProximityObjective9.ObjectiveDescription"
+msgstr "סיסבה ןמ קנטה תא אצוה"
+
+msgid "ProximityObjective9.Objective_Info_Attacker"
+msgstr "סיסבה ןמ טלמיה"
+
+msgid "ProximityObjective9.Objective_Info_Defender"
+msgstr "טלמיהל קנטה ןמ ענמ"
+
+msgid "SceneSubtitles0.SubTitles<0>"
+msgstr "דמשוהו ףקתוה Izanagi Corporation Lamdon 3-ב לש רקחמה ןקתמ ,ןבורב תויאשחה םידיגאתה תומחלמ לש םילודגה הזועתה יעצבממ דחאב"
+
+msgid "SceneSubtitles0.SubTitles<1>"
+msgstr ".NEG-ה לש תיליעה ThunderCrash תדיחי הקפיסש הנגהה תורמל ,Axon Research Corporation לש הפיקת חוכ ידיב"
+
+msgid "SceneSubtitles0.SubTitles<2>"
+msgstr ".םש חותיפב היהש םדקתמה ןוי-המזלפה קנט תא ץלחל םג אלא ,ןקתמה תא דימשהל קר אל החילצה Axon .המישמ התוא תא רזחשמ הז שיחרת"
+
+msgid "SceneSubtitles0.SubTitles<3>"
+msgstr ".רתאה לכ תא דימשהלו ןוי-המזלפה קנט תא בונגל ,ןקתמה לא רודחל ךילע"
+
+msgid "SceneSubtitles0.SubTitles<4>"
+msgstr ".הסינכל ךומסב םימקוממ סיסבל השיגה רשג ירקבש בל םיש .אופקה םגאה תא תוצחל הליחת ךילע סיסבה לא רודחל ידכ"
+
+msgid "SceneSubtitles0.SubTitles<5>"
+msgstr ".סיסבה ךות לא ךלש הצובקה ירבח לש ךרדה תא תיתועמשמ רצקת רשגה תמרה"
+
+msgid "SceneSubtitles0.SubTitles<6>"
+msgstr ".הלאה םיגתמה ינש תלעפה תועצמאב רתי-סמוע בצמל Ion-ה תביל תא איבהל םכילע ,סיסבה ךותב םתאש עגרב"
+
+msgid "SceneSubtitles0.SubTitles<7>"
+msgstr ".Ion-ה קנט תא בונגל םכל רשפאיו תואיציה לכ תא חתפי ,סיסבה לש םינושארה םוריחה ילוקוטורפ תא ליעפי רבדה"
+
+msgid "SceneSubtitles0.SubTitles<8>"
+msgstr ".םיירטקלאורדיהה םירכסה ינשמ תורישי Ion-ה תביל תא הניזמ חוכה תנחת .חוכה תנחת רבעל השיגה תרהנמב וכישמה ,קנטה תא םתגשהש רחאל"
+
+msgid "SceneSubtitles0.SubTitles<9>"
+msgstr ".חוכה תנחתב םימקוממ החטבאה רעש לש םירקבה .החטבאה רעש תא חותפל שי םירכסה לא עיגהל ידכ"
+
+msgid "SceneSubtitles0.SubTitles<10>"
+msgstr ".םיירטקלאורדיהה םירכסה ינשב הפצהה ימותסש תא חותפל שי"
+
+msgid "SceneSubtitles0.SubTitles<11>"
+msgstr ".Ion-ה תביל ךותב תרשרש תבוגת רוציל ידכ קיפסתש חתמ תציפקל םורגי רבדה"
+
+msgid "SceneSubtitles0.SubTitles<12>"
+msgstr ".סיסבה תואיצי לכ תא חתפיו לעפוי ינשה םוריחה לוקוטורפ ,וחתפיי הפצהה ירעשש רחאל"
+
+msgid "SceneSubtitles0.SubTitles<13>"
+msgstr ".תינוציחה המוחה ךרד איה סיסבה ןמ טלמיהל הדיחיה ךרדה .דבלב דחא דעי רתונ ,םיחותפ הפצהה ירעש רשאכ"
+
+msgid "SceneSubtitles0.SubTitles<14>"
+msgstr ".ןיטולחל םיעיגפ יתלב םניא םה ,תאז םע .הפקתה לכ ףודהל ידכ םיחשקומש ףדה ירעש שי תינוציחה המוחב"
+
+msgid "SceneSubtitles0.SubTitles<15>"
+msgstr ".שפוחה לא קנטה תא אצוה ,וסרהיי םירעשה רשאכ .םתוא דימשהל ידכ קיפסהל תורומא תורישי תועיגפ המכ ,Ion-ה קנט חתות לש הגירחה המצועה לשב"
+
+msgid "TriggeredObjective2.ObjectiveName"
+msgstr "Ion-ה קנט"
+
+msgid "TriggeredObjective2.DestructionMessage"
+msgstr "ספתנ קנטה"
+
+msgid "TriggeredObjective2.Objective_Info_Attacker"
+msgstr "קנטה לע טלתשה"
+
+msgid "TriggeredObjective2.Objective_Info_Defender"
+msgstr "קנטה לע ןגה"
+
+msgid "Volume0.LocationName"
+msgstr "קנטה רגנאה תאיצי"
+
+msgid "Volume1.LocationName"
+msgstr "סיסבה לש ילאמשה רוזאה"
+
+msgid "Volume10.LocationName"
+msgstr "סיסבה לש ינמיה רוזאה"
+
+msgid "Volume11.LocationName"
+msgstr "Ion-ה תביל"
+
+msgid "Volume12.LocationName"
+msgstr "חוכה תנחת םינפ"
+
+msgid "Volume13.LocationName"
+msgstr "ינשמה רכסה םינפ"
+
+msgid "Volume14.LocationName"
+msgstr "ינשמה רכסה םינפ"
+
+msgid "Volume15.LocationName"
+msgstr "ישארה רכסה םינפ"
+
+msgid "Volume16.LocationName"
+msgstr "ישארה רכסה םינפ"
+
+msgid "Volume2.LocationName"
+msgstr "ינשמה רכסה ריק"
+
+msgid "Volume3.LocationName"
+msgstr "סיסבה לש ילאמשה רוזאה"
+
+msgid "Volume4.LocationName"
+msgstr "ינמיה סיסבה רוזא"
+
+msgid "Volume6.LocationName"
+msgstr "ישארה רכסה ריק"
+
+msgid "Volume7.LocationName"
+msgstr "סיסבה תאיצי"
+
+msgid "Volume8.LocationName"
+msgstr "סיסבה תסינכ"
+
+msgid "Volume9.LocationName"
+msgstr "רשגה"
+
+msgid "ZoneInfo0.LocationName"
+msgstr "ץוחב"
+
+msgid "ZoneInfo1.LocationName"
+msgstr "ןוסחאה רוזא"
+
+msgid "ZoneInfo10.LocationName"
+msgstr "ילאמשה לדגמה תסינכ"
+
+msgid "ZoneInfo11.LocationName"
+msgstr "ילאמשה לדגמה ןורדסמ"
+
+msgid "ZoneInfo12.LocationName"
+msgstr "קנטה רגנאה"
+
+msgid "ZoneInfo13.LocationName"
+msgstr "סיסבל הסינכה תרהנמ"
+
+msgid "ZoneInfo14.LocationName"
+msgstr "קנטה רגנאה"
+
+msgid "ZoneInfo15.LocationName"
+msgstr "Ion-ה תביל"
+
+msgid "ZoneInfo16.LocationName"
+msgstr "השיגה תרהנמ"
+
+msgid "ZoneInfo17.LocationName"
+msgstr "חוכה תנחת לש הרקבה רדח"
+
+msgid "ZoneInfo18.LocationName"
+msgstr "סיסבה תאיצי לש הרקבה רדח"
+
+msgid "ZoneInfo19.LocationName"
+msgstr "חוכה תנחת ןורדסמ"
+
+msgid "ZoneInfo2.LocationName"
+msgstr "ינמיה לדגמה תסינכ"
+
+msgid "ZoneInfo20.LocationName"
+msgstr "הנותחתה חוכה תנחת"
+
+msgid "ZoneInfo21.LocationName"
+msgstr "ןסחמה"
+
+msgid "ZoneInfo22.LocationName"
+msgstr "ינשמה רכסה לש הרקבה רדח"
+
+msgid "ZoneInfo23.LocationName"
+msgstr "ישארה רכסה לש הרקבה רדח"
+
+msgid "ZoneInfo24.LocationName"
+msgstr "ישארה רכסה לש תיפצתה רדח"
+
+msgid "ZoneInfo25.LocationName"
+msgstr "Ion-ה תביל"
+
+msgid "ZoneInfo26.LocationName"
+msgstr "ינשמה רכסה לש תיפצתה רדח"
+
+msgid "ZoneInfo27.LocationName"
+msgstr "סיסבה תאיצי לש הרקבה רדח"
+
+msgid "ZoneInfo3.LocationName"
+msgstr "Ion-ה תביל"
+
+msgid "ZoneInfo4.LocationName"
+msgstr "ילאמשה לדגמה ןורדסמ"
+
+msgid "ZoneInfo5.LocationName"
+msgstr "הנוילעה חוכה תנחת"
+
+msgid "ZoneInfo8.LocationName"
+msgstr "ינמיה לדגמה ןורדסמ"

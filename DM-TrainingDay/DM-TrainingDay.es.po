@@ -1,0 +1,21 @@
+msgid ""
+msgstr ""
+"Language: es\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain\n"
+"Content-Transfer-Encoding: 8bit; charset=UTF-8\n"
+
+msgid "LevelInfo0.Title"
+msgstr "Día de Entrenamiento"
+
+msgid "LevelSummary.Title"
+msgstr "Día de Entrenamiento"
+
+msgid "ZoneInfo12.LocationName"
+msgstr "Pasadizo Central"
+
+msgid "ZoneInfo13.LocationName"
+msgstr "Sección Nordeste"
+
+msgid "ZoneInfo74.LocationName"
+msgstr "Sección SudOeste"

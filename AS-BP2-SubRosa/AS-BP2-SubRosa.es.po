@@ -1,0 +1,228 @@
+msgid ""
+msgstr ""
+"Language: es\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain\n"
+"Content-Transfer-Encoding: 8bit; charset=UTF-8\n"
+
+msgid "ASCriticalObjectiveVolume0.LocationName"
+msgstr "Oficina Central"
+
+msgid "ASCriticalObjectiveVolume1.LocationName"
+msgstr "Cerrojo Derecho"
+
+msgid "ASCriticalObjectiveVolume2.LocationName"
+msgstr "Cerrojo Izquierdo"
+
+msgid "ASCriticalObjectiveVolume3.LocationName"
+msgstr "Cerrojo Izquierdo"
+
+msgid "ASCriticalObjectiveVolume4.LocationName"
+msgstr "Cerrojo Derecho"
+
+msgid "ASCriticalObjectiveVolume5.LocationName"
+msgstr "Dentro de la Bóveda"
+
+msgid "ASCriticalObjectiveVolume6.LocationName"
+msgstr "Terminal de Radio"
+
+msgid "ASOBJ_EnergyCore_Delivery0.Objective_Info_Attacker"
+msgstr "Carga la Unidad de Datos en la Terminal de Cómputo"
+
+msgid "ASOBJ_EnergyCore_Delivery0.Objective_Info_Defender"
+msgstr "Protege la Terminal de Cómputo"
+
+msgid "ASOBJ_EnergyCore_Delivery1.DestructionMessage"
+msgstr "¡Antena Realineada!"
+
+msgid "ASOBJ_EnergyCore_Delivery1.Objective_Info_Attacker"
+msgstr "Vuelve a Alinear la Antena"
+
+msgid "ASOBJ_EnergyCore_Delivery1.Objective_Info_Defender"
+msgstr "Protege la Antena"
+
+msgid "ASOBJ_EnergyCore_Spawn0.PlayerDroppedMessage"
+msgstr " ha soltado la Unidad de Datos!"
+
+msgid "ASOBJ_EnergyCore_Spawn0.DroppedMessage"
+msgstr "¡Unidad de Datos caída!"
+
+msgid "ASOBJ_EnergyCore_Spawn0.EnergyCorePickedUp"
+msgstr "¡Unidad de Datos recogida!"
+
+msgid "ASOBJ_EnergyCore_Spawn0.PlayerPickedUpEnergyCore"
+msgstr " ha recogido la Unidad de Datos!"
+
+msgid "ASOBJ_EnergyCore_Spawn0.PlayerCoreReset"
+msgstr "¡La Unidad de Datos ha vuelto a su lugar de origen!"
+
+msgid "ASOBJ_EnergyCore_Spawn0.ObjectiveName"
+msgstr "La Demostración"
+
+msgid "ASOBJ_EnergyCore_Spawn0.DestructionMessage"
+msgstr "¡La Unidad de Datos ha sido robada!"
+
+msgid "ASOBJ_EnergyCore_Spawn0.ObjectiveDescription"
+msgstr "Unidad de Datos"
+
+msgid "ASOBJ_EnergyCore_Spawn0.Objective_Info_Attacker"
+msgstr "¡Obtén la Unidad de Datos!"
+
+msgid "ASOBJ_EnergyCore_Spawn0.Objective_Info_Defender"
+msgstr "¡Protege la Unidad de Datos!"
+
+msgid "ASOBJ_EnergyCore_Spawn1.PlayerDroppedMessage"
+msgstr " ha soltado la Unidad de Datos!"
+
+msgid "ASOBJ_EnergyCore_Spawn1.DroppedMessage"
+msgstr "¡Unidad de Datos caída!"
+
+msgid "ASOBJ_EnergyCore_Spawn1.EnergyCorePickedUp"
+msgstr "¡Unidad de Datos recogida!"
+
+msgid "ASOBJ_EnergyCore_Spawn1.PlayerPickedUpEnergyCore"
+msgstr " ha recogido la Unidad de Datos!"
+
+msgid "ASOBJ_EnergyCore_Spawn1.ObjectiveName"
+msgstr "La Demostración"
+
+msgid "ASOBJ_EnergyCore_Spawn1.DestructionMessage"
+msgstr "¡La Unidad de Datos ha sido robada!"
+
+msgid "ASOBJ_EnergyCore_Spawn1.ObjectiveDescription"
+msgstr "Unidad de Datos"
+
+msgid "ASOBJ_EnergyCore_Spawn1.Objective_Info_Attacker"
+msgstr "¡Obtén la Unidad de Datos!"
+
+msgid "ASOBJ_EnergyCore_Spawn1.Objective_Info_Defender"
+msgstr "¡Protege la Unidad de Datos!"
+
+msgid "DestroyableObjective_SM0.DestructionMessage"
+msgstr "¡Cerradura de Puerta Destruida!"
+
+msgid "DestroyableObjective_SM0.Objective_Info_Attacker"
+msgstr "Destruye los Controles de la Puerta Principal"
+
+msgid "DestroyableObjective_SM0.Objective_Info_Defender"
+msgstr "Protege los Controles de la Puerta Principal"
+
+msgid "DestroyableObjective_SM1.ObjectiveName"
+msgstr "Escudo de Datos"
+
+msgid "DestroyableObjective_SM1.DestructionMessage"
+msgstr "¡Escudo de Datos Destruido!"
+
+msgid "DestroyableObjective_SM1.ObjectiveDescription"
+msgstr "Destruye el Escudo de Datos."
+
+msgid "DestroyableObjective_SM1.Objective_Info_Attacker"
+msgstr "Destruye el Escudo de Datos"
+
+msgid "DestroyableObjective_SM1.Objective_Info_Defender"
+msgstr "Defiende el Escudo de Datos"
+
+msgid "DestroyableObjective_SM2.DestructionMessage"
+msgstr "¡Cerradura de Puerta Destruida!"
+
+msgid "DestroyableObjective_SM2.Objective_Info_Attacker"
+msgstr "Destruye los Controles de la Puerta Principal"
+
+msgid "DestroyableObjective_SM2.Objective_Info_Defender"
+msgstr "Protege los Controles de la Puerta Principal"
+
+msgid "DestroyableObjective_SM4.DestructionMessage"
+msgstr "¡Puerta Principal Destruida!"
+
+msgid "DestroyableObjective_SM4.Objective_Info_Attacker"
+msgstr "Destruye la Puerta Principal"
+
+msgid "DestroyableObjective_SM4.Objective_Info_Defender"
+msgstr "Protege la Puerta Principal"
+
+msgid "HoldObjective1.DestructionMessage"
+msgstr "¡Cerradura de la Bóveda Abierta!"
+
+msgid "HoldObjective1.Objective_Info_Attacker"
+msgstr "Usa las Llaves para Abrir la Bóveda"
+
+msgid "HoldObjective1.Objective_Info_Defender"
+msgstr "Protege la Entrada a la Bóveda"
+
+msgid "HoldObjective2.DestructionMessage"
+msgstr "¡Cerradura de la Bóveda Abierta!"
+
+msgid "HoldObjective2.Objective_Info_Attacker"
+msgstr "Usa las Llaves para Abrir la Bóveda"
+
+msgid "HoldObjective2.Objective_Info_Defender"
+msgstr "Protege la Entrada a la Bóveda"
+
+msgid "HoldObjective3.DestructionMessage"
+msgstr "¡Las Llaves han sido Robadas!"
+
+msgid "HoldObjective3.Objective_Info_Attacker"
+msgstr "Obtén las llaves de la Oficina Central"
+
+msgid "HoldObjective3.Objective_Info_Defender"
+msgstr "Protege la Oficina Central"
+
+msgid "LevelInfo0.Title"
+msgstr "Sub Rosa"
+
+msgid "LevelSummary.Title"
+msgstr "Sub Rosa"
+
+msgid "LevelSummary.Description"
+msgstr "Cada rosa tiene espinas, e incluso los mundos más prístinos pueden ocultar intenciones siniestras."
+
+msgid "SceneSubtitles0.SubTitles<0>"
+msgstr "Este escenario recrea la invasión por parte de las fuerzas del N.G.T. al complejo de Información Central de Liandri."
+
+msgid "SceneSubtitles0.SubTitles<1>"
+msgstr "El Nuevo Gobierno de la Tierra había descubierto que Liandri estaba transfiriendo datos sobre experimentación con fines bélicos por todo su complejo, y envió a sus mejores hombres a recolectar tales investigaciones."
+
+msgid "SceneSubtitles0.SubTitles<2>"
+msgstr "Primero, deberás ingresar al complejo y destruir la puerta principal que lleva al jardín."
+
+msgid "SceneSubtitles0.SubTitles<4>"
+msgstr "Luego, deberás destruir los controles frontales para ingresar a la instalación principal."
+
+msgid "SceneSubtitles0.SubTitles<6>"
+msgstr "Una vez dentro, deberás llegar a las oficinas centrales para obtener las llaves hacia la bóveda."
+
+msgid "SceneSubtitles0.SubTitles<8>"
+msgstr "Luego, utiliza las llaves para abrir las puertas de la bóveda."
+
+msgid "SceneSubtitles0.SubTitles<10>"
+msgstr "Una vez dentro de la bóveda, deberás destruir el escudo protector alrededor de la Unidad de Datos."
+
+msgid "SceneSubtitles0.SubTitles<11>"
+msgstr "Luego, deberás llevar la Unidad de Datos a la Estación de Acceso para poder realinear la Antena."
+
+msgid "SceneSubtitles0.SubTitles<13>"
+msgstr "Finalmente, deberás cargar los datos actualizados de la Antena a la Terminal, y transmitir los datos de armas al N.G.T."
+
+msgid "ZoneInfo0.LocationName"
+msgstr "Afueras"
+
+msgid "ZoneInfo1.LocationName"
+msgstr "Sala Principal"
+
+msgid "ZoneInfo2.LocationName"
+msgstr "Oficina"
+
+msgid "ZoneInfo3.LocationName"
+msgstr "Cerraduras de Bóveda"
+
+msgid "ZoneInfo4.LocationName"
+msgstr "Cerraduras de Bóveda"
+
+msgid "ZoneInfo5.LocationName"
+msgstr "Cerraduras de Bóveda"
+
+msgid "ZoneInfo6.LocationName"
+msgstr "Dentro de la Bóveda"
+
+msgid "ZoneInfo7.LocationName"
+msgstr "Terminal de Radio"

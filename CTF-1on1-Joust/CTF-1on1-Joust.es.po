@@ -1,0 +1,15 @@
+msgid ""
+msgstr ""
+"Language: es\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain\n"
+"Content-Transfer-Encoding: 8bit; charset=UTF-8\n"
+
+msgid "LevelInfo0.Title"
+msgstr "Justas"
+
+msgid "LevelSummary.Title"
+msgstr "Justas"
+
+msgid "LevelSummary.Description"
+msgstr "El caos y la muerte esperan a quienes se detengan a respirar. No pienses... no pares... ni siquiera parpadees. Bienvenido a la evolución futurística del antiguo arte de las justas."

@@ -1,0 +1,30 @@
+msgid ""
+msgstr ""
+"Language: en\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain\n"
+"Content-Transfer-Encoding: 8bit; charset=UTF-8\n"
+
+msgid "LevelInfo0.Title"
+msgstr "DesertIsle"
+
+msgid "LevelSummary.Title"
+msgstr "DesertIsle"
+
+msgid "LevelSummary.Description"
+msgstr "Under a searing sun, one little stream means life itself to this island of green in an ocean of sand. What will be left when its waters run red?"
+
+msgid "Volume0.LocationName"
+msgstr "River End"
+
+msgid "Volume1.LocationName"
+msgstr "The Hill"
+
+msgid "Volume2.LocationName"
+msgstr "River Start"
+
+msgid "Volume3.LocationName"
+msgstr "River Middle"
+
+msgid "ZoneInfo0.LocationName"
+msgstr "=Desert="

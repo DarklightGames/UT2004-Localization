@@ -1,0 +1,123 @@
+msgid ""
+msgstr ""
+"Language: en\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain\n"
+"Content-Transfer-Encoding: 8bit; charset=UTF-8\n"
+
+msgid "LevelInfo0.Title"
+msgstr "Twin Tombs"
+
+msgid "LevelSummary.Title"
+msgstr "Twin Tombs"
+
+msgid "ZoneInfo0.LocationName"
+msgstr "Blue upper hallway"
+
+msgid "ZoneInfo1.LocationName"
+msgstr "Blue base"
+
+msgid "ZoneInfo11.LocationName"
+msgstr "Red base"
+
+msgid "ZoneInfo12.LocationName"
+msgstr "Red lower hallway"
+
+msgid "ZoneInfo13.LocationName"
+msgstr "Red jump pads"
+
+msgid "ZoneInfo15.LocationName"
+msgstr "Blue jump pads"
+
+msgid "ZoneInfo16.LocationName"
+msgstr "Red upper hallway"
+
+msgid "ZoneInfo17.LocationName"
+msgstr "Red roof top"
+
+msgid "ZoneInfo18.LocationName"
+msgstr "Blue lower hallway"
+
+msgid "ZoneInfo19.LocationName"
+msgstr "Blue upper hallway"
+
+msgid "ZoneInfo2.LocationName"
+msgstr "Outside Area"
+
+msgid "ZoneInfo21.LocationName"
+msgstr "Red lower hallway"
+
+msgid "ZoneInfo23.LocationName"
+msgstr "Red lower hallway"
+
+msgid "ZoneInfo24.LocationName"
+msgstr "Blue rooftop"
+
+msgid "ZoneInfo26.LocationName"
+msgstr "Red base"
+
+msgid "ZoneInfo27.LocationName"
+msgstr "Blue lower hallway"
+
+msgid "ZoneInfo28.LocationName"
+msgstr "Blue foyer"
+
+msgid "ZoneInfo29.LocationName"
+msgstr "Blue foyer"
+
+msgid "ZoneInfo3.LocationName"
+msgstr "Red foyer"
+
+msgid "ZoneInfo30.LocationName"
+msgstr "Blue upper hallway"
+
+msgid "ZoneInfo31.LocationName"
+msgstr "Blue upper hallway"
+
+msgid "ZoneInfo32.LocationName"
+msgstr "Blue upper hallway"
+
+msgid "ZoneInfo33.LocationName"
+msgstr "Blue base"
+
+msgid "ZoneInfo34.LocationName"
+msgstr "Blue upper hallway"
+
+msgid "ZoneInfo35.LocationName"
+msgstr "Blue lower hallway"
+
+msgid "ZoneInfo36.LocationName"
+msgstr "Blue base"
+
+msgid "ZoneInfo37.LocationName"
+msgstr "Blue lower hallway"
+
+msgid "ZoneInfo38.LocationName"
+msgstr "Blue upper hallway"
+
+msgid "ZoneInfo39.LocationName"
+msgstr "Red upper hallway"
+
+msgid "ZoneInfo4.LocationName"
+msgstr "Red foyer"
+
+msgid "ZoneInfo40.LocationName"
+msgstr "Blue roof top"
+
+msgid "ZoneInfo42.LocationName"
+msgstr "Red lower hallway"
+
+msgid "ZoneInfo43.LocationName"
+msgstr "Red rooftop"
+
+msgid "ZoneInfo5.LocationName"
+msgstr "Red upper hallway"
+
+msgid "ZoneInfo6.LocationName"
+msgstr "Red upper hallway"
+
+msgid "ZoneInfo8.LocationName"
+msgstr "Red base"
+
+msgid "ZoneInfo9.LocationName"
+msgstr "Red upper hallway"

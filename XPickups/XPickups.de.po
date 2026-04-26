@@ -1,0 +1,27 @@
+msgid ""
+msgstr ""
+"Language: de\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain\n"
+"Content-Transfer-Encoding: 8bit; charset=UTF-8\n"
+
+msgid "AdrenalinePickup.PickupMessage"
+msgstr "Adrenalin"
+
+msgid "MiniHealthPack.PickupMessage"
+msgstr "Gesundheitsflakon aufgesammelt +"
+
+msgid "ShieldPickup.PickupMessage"
+msgstr "Satz Schilde aufgesammelt +"
+
+msgid "SuperHealthPack.PickupMessage"
+msgstr "Großes Fass Gesundheit aufgesammelt +"
+
+msgid "SuperShieldPack.PickupMessage"
+msgstr "Satz Superschilde aufgesammelt +"
+
+msgid "TournamentHealth.PickupMessage"
+msgstr "Satz Gesundheit aufgesammelt +"
+
+msgid "UDamagePack.PickupMessage"
+msgstr "DOUBLE DAMAGE!"

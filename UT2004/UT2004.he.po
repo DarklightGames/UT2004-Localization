@@ -1,0 +1,21 @@
+msgid ""
+msgstr ""
+"Language: he\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain\n"
+"Content-Transfer-Encoding: 8bit; charset=UTF-8\n"
+
+msgid "General.Start"
+msgstr ")לעפומUnreal Tournament 2004 ("
+
+msgid "General.Exit"
+msgstr ")רגסנUnreal Tournament 2004 ("
+
+msgid "General.Run"
+msgstr ")לעופUnreal Tournament 2004 ("
+
+msgid "General.Product"
+msgstr "Unreal Tournament 2004"
+
+msgid "General.Abbreviation"
+msgstr "UT2004"

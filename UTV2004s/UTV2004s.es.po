@@ -1,0 +1,15 @@
+msgid ""
+msgstr ""
+"Language: es\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain\n"
+"Content-Transfer-Encoding: 8bit; charset=UTF-8\n"
+
+msgid "Public.Object"
+msgstr "(Class=Class,MetaClass=Engine.Mutator,Name=UTV2004s.utvMutator,Description="Necesario para que UTV2004 sea compatible en modo "Vista Completa"")"
+
+msgid "utvMutator.FriendlyName"
+msgstr "UTV2004S"
+
+msgid "utvMutator.Description"
+msgstr "Necesario para que UTV2004 sea compatible en modo \"Vista Completa\""

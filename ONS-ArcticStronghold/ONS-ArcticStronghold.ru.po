@@ -1,0 +1,81 @@
+msgid ""
+msgstr ""
+"Language: ru\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain\n"
+"Content-Transfer-Encoding: 8bit; charset=UTF-8\n"
+
+msgid "LevelInfo0.Title"
+msgstr "Arctic Stronghold"
+
+msgid "LevelSummary.Title"
+msgstr "Arctic Stronghold"
+
+msgid "LevelSummary.Description"
+msgstr "На высоте 24 000 футов, за плотной завесой ослепительного тумана и вечной метели, Арктический бастион был идеальной площадкой для подпольных военных экспериментов против Скаарджей. Теперь, став ареной для 'Натиска', он предлагает множество дорог к вражеской базе и бесконечное число троп к верной гибели для всех, кто оплошает или проявит беспечность."
+
+msgid "Volume0.LocationName"
+msgstr "База Красных"
+
+msgid "Volume1.LocationName"
+msgstr "База Красных"
+
+msgid "Volume10.LocationName"
+msgstr "База Синих"
+
+msgid "Volume11.LocationName"
+msgstr "База Синих"
+
+msgid "Volume12.LocationName"
+msgstr "База Синих"
+
+msgid "Volume13.LocationName"
+msgstr "Под Восточным мостом"
+
+msgid "Volume14.LocationName"
+msgstr "База Синих"
+
+msgid "Volume15.LocationName"
+msgstr "Северный узел (4)"
+
+msgid "Volume16.LocationName"
+msgstr "Восточный узел (2)"
+
+msgid "Volume17.LocationName"
+msgstr "Центральный узел (5)"
+
+msgid "Volume18.LocationName"
+msgstr "Южный узел (1)"
+
+msgid "Volume19.LocationName"
+msgstr "Западный узел (3)"
+
+msgid "Volume2.LocationName"
+msgstr "База Красных"
+
+msgid "Volume20.LocationName"
+msgstr "Мост"
+
+msgid "Volume3.LocationName"
+msgstr "База Красных"
+
+msgid "Volume4.LocationName"
+msgstr "База Красных"
+
+msgid "Volume5.LocationName"
+msgstr "База Красных"
+
+msgid "Volume6.LocationName"
+msgstr "База Красных"
+
+msgid "Volume7.LocationName"
+msgstr "База Синих"
+
+msgid "Volume8.LocationName"
+msgstr "База Синих"
+
+msgid "Volume9.LocationName"
+msgstr "База Синих"
+
+msgid "ZoneInfo0.LocationName"
+msgstr "Снаружи"

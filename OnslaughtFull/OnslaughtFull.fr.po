@@ -1,0 +1,75 @@
+msgid ""
+msgstr ""
+"Language: fr\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain\n"
+"Content-Transfer-Encoding: 8bit; charset=UTF-8\n"
+
+msgid "DamTypeIonTankBlast.DeathString"
+msgstr "%o a été OBLITERE(E)"
+
+msgid "DamTypeIonTankBlast.FemaleSuicide"
+msgstr "%o a été OBLITERE(E)"
+
+msgid "DamTypeIonTankBlast.MaleSuicide"
+msgstr "%o a été OBLITERE(E)"
+
+msgid "DamTypeMASCannon.DeathString"
+msgstr "%o a été VAPORISE(E) par %k !"
+
+msgid "DamTypeMASCannon.FemaleSuicide"
+msgstr "%o a été VAPORISEE !"
+
+msgid "DamTypeMASCannon.MaleSuicide"
+msgstr "%o a été VAPORISE !"
+
+msgid "MutVehicleArena.ArenaDisplayText"
+msgstr "Engin d'arène"
+
+msgid "MutVehicleArena.ArenaDescText"
+msgstr "Indique quel type d'engin sera employé durant le match."
+
+msgid "MutVehicleArena.FriendlyName"
+msgstr "Arène d'engin"
+
+msgid "MutVehicleArena.Description"
+msgstr "Remplace tous les engins de la map par un type particulier de véhicule."
+
+msgid "ONSBomber.VehiclePositionString"
+msgstr "dans un DragonFly"
+
+msgid "ONSBomber.VehicleNameString"
+msgstr "DragonFly"
+
+msgid "ONSGenericSD.VehiclePositionString"
+msgstr "Indisposé(e)"
+
+msgid "ONSGenericSD.VehicleNameString"
+msgstr "TC-1200"
+
+msgid "ONSHoverTank_IonPlasma.VehiclePositionString"
+msgstr "dans un char à plasma ionique"
+
+msgid "ONSHoverTank_IonPlasma.VehicleNameString"
+msgstr "Char à plasma ionique"
+
+msgid "ONSMASSideGunPawn.VehiclePositionString"
+msgstr "dans une tourelle de Leviathan"
+
+msgid "ONSMASSideGunPawn.VehicleNameString"
+msgstr "Tourelle de Leviathan"
+
+msgid "ONSMobileAssaultStation.VehiclePositionString"
+msgstr "dans un Leviathan"
+
+msgid "ONSMobileAssaultStation.VehicleNameString"
+msgstr "Leviathan"
+
+msgid "ONSPainter.Description"
+msgstr "L'illuminateur de cibles, similaire au pointeur ionique, expédie un laser à faible énergie inoffensif grâce à son tir primaire. En revanche, contrairement au pointeur ionique, cette arme appelle un bombardier qui larguera des bombes devant l'utilisateur, autour de la cible désignée. Ces bombes incinéreront la cible et tout ce qui aura la malchance de se trouver à proximité."
+
+msgid "ONSPainter.ItemName"
+msgstr "Illuminateur de cibles"
+
+msgid "ONSPainterPickup.PickupMessage"
+msgstr "Vous avez l'illuminateur de cibles"

@@ -1,0 +1,15 @@
+msgid ""
+msgstr ""
+"Language: he\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain\n"
+"Content-Transfer-Encoding: 8bit; charset=UTF-8\n"
+
+msgid "LevelInfo0.Title"
+msgstr "Joust"
+
+msgid "LevelSummary.Title"
+msgstr "Joust"
+
+msgid "LevelSummary.Description"
+msgstr ".הקיתעה גניטסוא׳גה תונמאל הגילה לש תינדיתעה הסרגל אבה ךורב .ץמצמת לא וליפא ...רוצעת לא ...בושחת לא .המישנ רידסהל ידכ רצועש ימ לכל םיניתממ תוומו סואכ"

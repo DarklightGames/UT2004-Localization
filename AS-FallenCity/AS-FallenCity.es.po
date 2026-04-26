@@ -1,0 +1,213 @@
+msgid ""
+msgstr ""
+"Language: es\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain\n"
+"Content-Transfer-Encoding: 8bit; charset=UTF-8\n"
+
+msgid "ASCriticalObjectiveVolume2.LocationName"
+msgstr "Entrada de la estación de metro"
+
+msgid "ASCriticalObjectiveVolume3.LocationName"
+msgstr "Metro"
+
+msgid "ASCriticalObjectiveVolume4.LocationName"
+msgstr "Estación de andén"
+
+msgid "Action_DISPLAYMESSAGE0.Message"
+msgstr "5..."
+
+msgid "Action_DISPLAYMESSAGE1.Message"
+msgstr "4..."
+
+msgid "Action_DISPLAYMESSAGE2.Message"
+msgstr "3..."
+
+msgid "Action_DISPLAYMESSAGE3.Message"
+msgstr "2..."
+
+msgid "Action_DISPLAYMESSAGE4.Message"
+msgstr "1..."
+
+msgid "DestroyableObjective_SM0.ObjectiveName"
+msgstr "Cerradura de la puerta"
+
+msgid "DestroyableObjective_SM0.DestructionMessage"
+msgstr "¡Cerradura de puerta destruida!"
+
+msgid "DestroyableObjective_SM0.ObjectiveDescription"
+msgstr "Destruye la cerradura de la puerta"
+
+msgid "DestroyableObjective_SM0.Objective_Info_Attacker"
+msgstr "Destruye la cerradura de la puerta"
+
+msgid "DestroyableObjective_SM0.Objective_Info_Defender"
+msgstr "Defiende la cerradura de la puerta"
+
+msgid "DestroyableObjective_SM1.ObjectiveName"
+msgstr "Barricada"
+
+msgid "DestroyableObjective_SM1.DestructionMessage"
+msgstr "¡Barricada destruida!"
+
+msgid "DestroyableObjective_SM1.ObjectiveDescription"
+msgstr "Destruye la barricada"
+
+msgid "DestroyableObjective_SM1.Objective_Info_Attacker"
+msgstr "Destruye la barricada"
+
+msgid "DestroyableObjective_SM1.Objective_Info_Defender"
+msgstr "Defiende la barricada"
+
+msgid "DestroyableObjective_SM2.ObjectiveName"
+msgstr "Cerradura de la puerta"
+
+msgid "DestroyableObjective_SM2.DestructionMessage"
+msgstr "¡Cerradura de puerta destruida!"
+
+msgid "DestroyableObjective_SM2.ObjectiveDescription"
+msgstr "Destruye la cerradura de la puerta"
+
+msgid "DestroyableObjective_SM2.Objective_Info_Attacker"
+msgstr "Destruye la cerradura de la puerta"
+
+msgid "DestroyableObjective_SM2.Objective_Info_Defender"
+msgstr "Defiende la cerradura de la puerta"
+
+msgid "HoldObjective0.ObjectiveName"
+msgstr "Explosivo Nº2"
+
+msgid "HoldObjective0.DestructionMessage"
+msgstr "¡Los explosivos han sido colocados!"
+
+msgid "HoldObjective0.ObjectiveDescription"
+msgstr "Coloca un explosivo"
+
+msgid "HoldObjective0.Objective_Info_Attacker"
+msgstr "Destruye el centro de mando"
+
+msgid "HoldObjective0.Objective_Info_Defender"
+msgstr "Defiende el centro de mando"
+
+msgid "HoldObjective1.ObjectiveName"
+msgstr "Puesto avanzado"
+
+msgid "HoldObjective1.DestructionMessage"
+msgstr "¡Puesto avanzado tomado!"
+
+msgid "HoldObjective1.ObjectiveDescription"
+msgstr "Toma el puesto avanzado"
+
+msgid "HoldObjective1.Objective_Info_Attacker"
+msgstr "Asegura el puesto avanzado"
+
+msgid "HoldObjective1.Objective_Info_Defender"
+msgstr "Defiende el puesto avanzado"
+
+msgid "HoldObjective2.ObjectiveName"
+msgstr "Explosivo Nº1"
+
+msgid "HoldObjective2.DestructionMessage"
+msgstr "¡Los explosivos han sido colocados!"
+
+msgid "HoldObjective2.ObjectiveDescription"
+msgstr "Coloca un explosivo"
+
+msgid "HoldObjective2.Objective_Info_Attacker"
+msgstr "Destruye el centro de mando"
+
+msgid "HoldObjective2.Objective_Info_Defender"
+msgstr "Defiende el centro de mando"
+
+msgid "LevelInfo0.Title"
+msgstr "La Ciudad En Ruinas"
+
+msgid "LevelSummary.Title"
+msgstr "La Ciudad En Ruinas"
+
+msgid "LevelSummary.Description"
+msgstr "Al terminar la guerra entre humanos y Skaarj, muchas ciudades de la Tierra estaban en ruinas. Cuando el Nuevo Gobierno de la Tierra intentó imponer su autoridad sobre estas zonas, se tuvieron que enfrentar a muchos grupos rebeldes, a menudo financiados de forma encubierta por las grandes corporaciones que habían establecido bases en las ciudades destruidas. Este escenario recrea la destrucción de un centro de mando rebelde por parte de las fuerzas del N.G.T.. Para mantener la coherencia histórica del combate, el punto de inserción de los atacantes está algo alejado del centro de mando, ya que había mucha protección antiaérea alrededor del búnker."
+
+msgid "SceneSubtitles1.SubTitles<0>"
+msgstr "Al terminar la guerra entre humanos y Skaarj, muchas ciudades de la Tierra estaban en ruinas. Cuando el Nuevo Gobierno de la Tierra intentó imponer su autoridad sobre esas zonas,"
+
+msgid "SceneSubtitles1.SubTitles<1>"
+msgstr "se tuvieron que enfrentar a muchos grupos rebeldes, a menudo financiados de forma encubierta por las grandes corporaciones que habían establecido bases en las ciudades destruidas."
+
+msgid "SceneSubtitles1.SubTitles<2>"
+msgstr "Este escenario recrea la destrucción de un centro de mando rebelde por parte de las fuerzas del N.G.T.."
+
+msgid "SceneSubtitles1.SubTitles<3>"
+msgstr "Para mantener la coherencia histórica del combate, el punto de inserción de los atacantes está algo alejado del centro de mando, ya que alrededor del búnker había mucha protección antiaérea."
+
+msgid "SceneSubtitles1.SubTitles<4>"
+msgstr "Lo primero que deben hacer los atacantes es abrirse camino por las calles, a pie, y acabar con cualquier resistencia que encuentren. Los atacantes deben destruir la barricada para pasar al siguiente objetivo."
+
+msgid "SceneSubtitles1.SubTitles<5>"
+msgstr "Luego, deberán cargarse el puesto de avanzada. Cuando la zona esté despejada, un cargamento será lanzado para ayudarte a continuar."
+
+msgid "SceneSubtitles1.SubTitles<6>"
+msgstr "Los defensores están guarnecidos en un búnker reforzado. Tendrás que pasar a través de ellos y conseguir infiltrarte en el búnker para llegar al punto de control."
+
+msgid "SceneSubtitles1.SubTitles<7>"
+msgstr "Llega al punto de control subterráneo y coloca explosivos para destruir toda la base. Esto debería acabar con la resistencia."
+
+msgid "Trigger_ASMessageTrigger0.Message"
+msgstr "¡Infiltración en el Búnker!"
+
+msgid "Trigger_ASMessageTrigger2.Message"
+msgstr "¡Centro de mando destruido!"
+
+msgid "Trigger_ASMessageTrigger3.Message"
+msgstr "¡¡¡Explosivos colocados!!!"
+
+msgid "Volume0.LocationName"
+msgstr "Puesto avanzado"
+
+msgid "Volume1.LocationName"
+msgstr "Zona de inserción de atacantes"
+
+msgid "Volume10.LocationName"
+msgstr "Escaleras"
+
+msgid "Volume11.LocationName"
+msgstr "Andén de estación de metro"
+
+msgid "Volume12.LocationName"
+msgstr "Tejado de estación"
+
+msgid "Volume13.LocationName"
+msgstr "Respiraderos"
+
+msgid "Volume14.LocationName"
+msgstr "Metro"
+
+msgid "Volume15.LocationName"
+msgstr "Vías del metro"
+
+msgid "Volume2.LocationName"
+msgstr "Puesto de exploración"
+
+msgid "Volume3.LocationName"
+msgstr "Avenida Caudle"
+
+msgid "Volume4.LocationName"
+msgstr "Zona de inserción de atacantes"
+
+msgid "Volume5.LocationName"
+msgstr "Andén"
+
+msgid "Volume6.LocationName"
+msgstr "Paso de la estatua"
+
+msgid "Volume7.LocationName"
+msgstr "Paso de la estatua"
+
+msgid "Volume8.LocationName"
+msgstr "Camino de los arcos"
+
+msgid "Volume9.LocationName"
+msgstr "Taquilla del metro"
+
+msgid "ZoneInfo0.LocationName"
+msgstr "Ciudad destruida"

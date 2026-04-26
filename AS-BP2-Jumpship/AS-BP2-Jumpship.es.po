@@ -1,0 +1,333 @@
+msgid ""
+msgstr ""
+"Language: es\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain\n"
+"Content-Transfer-Encoding: 8bit; charset=UTF-8\n"
+
+msgid "ASCriticalObjectiveVolume1.LocationName"
+msgstr "Control de Válvula de Refrigeración"
+
+msgid "ASCriticalObjectiveVolume2.LocationName"
+msgstr "Consola de Teletransportador"
+
+msgid "ASCriticalObjectiveVolume3.LocationName"
+msgstr "Control del Motor de Salto A"
+
+msgid "ASCriticalObjectiveVolume4.LocationName"
+msgstr "Control del Motor de Salto B"
+
+msgid "ASCriticalObjectiveVolume5.LocationName"
+msgstr "Consola de Cómputo Central"
+
+msgid "DestroyableObjective_SM0.DestructionMessage"
+msgstr "¡Control de la Válvula de Refrigeración Destruido!"
+
+msgid "DestroyableObjective_SM0.ObjectiveDescription"
+msgstr "Destruye el Regulador de Control Térmico para enfriar los motores de la Nave de Salto."
+
+msgid "DestroyableObjective_SM0.Objective_Info_Attacker"
+msgstr "Destruye el Regulador de Control Térmico"
+
+msgid "DestroyableObjective_SM0.Objective_Info_Defender"
+msgstr "Protege el Regulador de Control Térmico"
+
+msgid "DestroyableObjective_SM1.ObjectiveName"
+msgstr "Válvula de Presión"
+
+msgid "DestroyableObjective_SM1.DestructionMessage"
+msgstr "¡Válvula de Presión destruida!"
+
+msgid "DestroyableObjective_SM1.ObjectiveDescription"
+msgstr "Destruye las Válvula de Presión Hidráulica para liberar la Nave de Salto."
+
+msgid "DestroyableObjective_SM1.Objective_Info_Attacker"
+msgstr "Destruye las Válvulas Hidráulicas"
+
+msgid "DestroyableObjective_SM1.Objective_Info_Defender"
+msgstr "Protege las Válvulas Hidráulicas"
+
+msgid "DestroyableObjective_SM2.ObjectiveName"
+msgstr "Válvula de Presión"
+
+msgid "DestroyableObjective_SM2.DestructionMessage"
+msgstr "¡Válvula de Presión destruida!"
+
+msgid "DestroyableObjective_SM2.ObjectiveDescription"
+msgstr "Destruye las Válvula de Presión Hidráulica para liberar la Nave de Salto."
+
+msgid "DestroyableObjective_SM2.Objective_Info_Attacker"
+msgstr "Destruye las Válvulas Hidráulicas"
+
+msgid "DestroyableObjective_SM2.Objective_Info_Defender"
+msgstr "Protege las Válvulas Hidráulicas"
+
+msgid "DestroyableObjective_SM3.ObjectiveName"
+msgstr "Válvula de Presión"
+
+msgid "DestroyableObjective_SM3.DestructionMessage"
+msgstr "¡Válvula de Presión destruida!"
+
+msgid "DestroyableObjective_SM3.ObjectiveDescription"
+msgstr "Destruye las Válvula de Presión Hidráulica para liberar la Nave de Salto."
+
+msgid "DestroyableObjective_SM3.Objective_Info_Attacker"
+msgstr "Destruye las Válvulas Hidráulicas"
+
+msgid "DestroyableObjective_SM3.Objective_Info_Defender"
+msgstr "Protege las Válvulas Hidráulicas"
+
+msgid "DestroyableObjective_SM4.ObjectiveName"
+msgstr "Válvula de Presión"
+
+msgid "DestroyableObjective_SM4.DestructionMessage"
+msgstr "¡Válvula de Presión destruida!"
+
+msgid "DestroyableObjective_SM4.ObjectiveDescription"
+msgstr "Destruye las Válvula de Presión Hidráulica para liberar la Nave de Salto."
+
+msgid "DestroyableObjective_SM4.Objective_Info_Attacker"
+msgstr "Destruye las Válvulas Hidráulicas"
+
+msgid "DestroyableObjective_SM4.Objective_Info_Defender"
+msgstr "Protege las Válvulas Hidráulicas"
+
+msgid "DestroyableObjective_SM5.ObjectiveName"
+msgstr "Bloqueo de Computadora"
+
+msgid "DestroyableObjective_SM5.DestructionMessage"
+msgstr "¡Bloqueo de Computadora destruido!"
+
+msgid "DestroyableObjective_SM5.ObjectiveDescription"
+msgstr "Destruye los Enrutadores computacionales para obtener el control de navegación de la Nave de Salto."
+
+msgid "DestroyableObjective_SM5.Objective_Info_Attacker"
+msgstr "Destruye los Enrutadores Computacionales"
+
+msgid "DestroyableObjective_SM5.Objective_Info_Defender"
+msgstr "Protege los Enrutadores Computacionales"
+
+msgid "DestroyableObjective_SM6.ObjectiveName"
+msgstr "Bloqueo de Computadora"
+
+msgid "DestroyableObjective_SM6.DestructionMessage"
+msgstr "¡Bloqueo de Computadora destruido!"
+
+msgid "DestroyableObjective_SM6.ObjectiveDescription"
+msgstr "Destruye los Enrutadores computacionales para obtener el control de navegación de la Nave de Salto."
+
+msgid "DestroyableObjective_SM6.Objective_Info_Attacker"
+msgstr "Destruye los Enrutadores Computacionales"
+
+msgid "DestroyableObjective_SM6.Objective_Info_Defender"
+msgstr "Protege los Enrutadores Computacionales"
+
+msgid "HoldObjective0.DestructionMessage"
+msgstr "¡Motor Activado!"
+
+msgid "HoldObjective0.ObjectiveDescription"
+msgstr "Mantén presionado el interruptor para activar el Motor de Salto."
+
+msgid "HoldObjective0.Objective_Info_Attacker"
+msgstr "Activa los Motores de Salto"
+
+msgid "HoldObjective0.Objective_Info_Defender"
+msgstr "Evita que los Motores de Salto sean activados"
+
+msgid "HoldObjective1.DestructionMessage"
+msgstr "¡Motor Activado!"
+
+msgid "HoldObjective1.ObjectiveDescription"
+msgstr "Mantén presionado el interruptor para activar el Motor de Salto."
+
+msgid "HoldObjective1.Objective_Info_Attacker"
+msgstr "Activa los Motores de Salto"
+
+msgid "HoldObjective1.Objective_Info_Defender"
+msgstr "Evita que los Motores de Salto sean activados"
+
+msgid "HoldObjective2.ObjectiveName"
+msgstr "Terminal Central de Cómputos"
+
+msgid "HoldObjective2.DestructionMessage"
+msgstr "¡Terminal Programada!"
+
+msgid "HoldObjective2.ObjectiveDescription"
+msgstr "Mantén presionada la consola de cómputos para programar las coordenadas de salto."
+
+msgid "HoldObjective2.Objective_Info_Attacker"
+msgstr "Programa las Coordenadas de Salto"
+
+msgid "HoldObjective2.Objective_Info_Defender"
+msgstr "Evita la programación de las Coordenadas de Salto."
+
+msgid "LevelInfo0.Title"
+msgstr "Nave de Salto BP2"
+
+msgid "LevelSummary.Title"
+msgstr "Nave de Salto BP2"
+
+msgid "LevelSummary.Description"
+msgstr "Durante el apogeo de las Guerras Corporativas, los científicos de la Corporación Liandri crearon un prototipo de Buque de Guerra capaz de realizar sus propios saltos sin la necesidad de un portal de salto. Sin embargo, poco antes de su viaje inaugural, los espías de la Corporación Izanagi se enteraron del prototipo de la Nave de Salto y lanzaron una operación para robarlo. Este escenario recrea la batalla histórica en la que las fuerzas de Izanagi se infiltraron en el prototipo de Nave de Salto Liandri, activaron sus motores y dieron un salto exitoso al espacio de Izanagi."
+
+msgid "ProximityObjective0.ObjectiveName"
+msgstr "Bahía de Aterrizaje"
+
+msgid "ProximityObjective0.DestructionMessage"
+msgstr "¡Los atacantes han entrado en la Nave de Salto!"
+
+msgid "ProximityObjective0.ObjectiveDescription"
+msgstr "Vuela a la Bahía Delantera para entrar en la Nave de Salto."
+
+msgid "ProximityObjective0.Objective_Info_Attacker"
+msgstr "Entra en la Nave de Salto"
+
+msgid "ProximityObjective0.Objective_Info_Defender"
+msgstr "Evita que los Atacantes Entren en la Nave de Salto"
+
+msgid "SceneSubtitles0.SubTitles<0>"
+msgstr "Durante el apogeo de las Guerras Corporativas, los científicos de la Corporación Liandri crearon un prototipo de Buque de Guerra capaz de realizar sus propios saltos sin la necesidad de un portal de salto."
+
+msgid "SceneSubtitles0.SubTitles<1>"
+msgstr "Sin embargo, poco antes de su viaje inaugural, los espías de la Corporación Izanagi se enteraron del prototipo de la Nave de Salto y lanzaron una operación para robarlo. El éxito de la misión le daría a la Corporación Izanagi una ventaja significativa durante las Guerras."
+
+msgid "SceneSubtitles0.SubTitles<2>"
+msgstr "Este escenario recrea la batalla histórica en la que las fuerzas de Izanagi se infiltraron en el prototipo de Nave de Salto Liandri, activaron sus motores y dieron un salto exitoso al espacio de Izanagi."
+
+msgid "SceneSubtitles0.SubTitles<3>"
+msgstr "La Nave de Salto recibe su potencia desde el dique de construcción. Cuatro brazos de sostenimiento la amarran al dique."
+
+msgid "SceneSubtitles0.SubTitles<4>"
+msgstr "Destruye las válvulas hidráulicas que controlan cada brazo para hacer que la Nave de Salto recurra a su potencia interior y libérala del dique."
+
+msgid "SceneSubtitles0.SubTitles<5>"
+msgstr "Una vez que las cuatro válvulas hayan sido destruidas, ingresa a la Nave de Salto a través de la Bahía de Aterrizaje."
+
+msgid "SceneSubtitles0.SubTitles<7>"
+msgstr "Destruye el Regulador de Control Térmico para enfriar los Motores de Salto. Esto permitirá que puedan ser activados de forma segura."
+
+msgid "SceneSubtitles0.SubTitles<9>"
+msgstr "Utiliza esta consola para activar los sistemas de navegación internos de la Nave."
+
+msgid "SceneSubtitles0.SubTitles<11>"
+msgstr "Utiliza estas palancas para inyectar el líquido refrigerante al motor y así desactivar el cerrojo de seguridad en ambos Motores de Salto."
+
+msgid "SceneSubtitles0.SubTitles<13>"
+msgstr "El puente de la Nave está fuertemente fortificado para un ataque directo, así que necesitarás acceder a la computadora central, ubicada en lo más profundo del núcleo de la Nave."
+
+msgid "SceneSubtitles0.SubTitles<14>"
+msgstr "Una vez que hayas alcanzado la computadora, utiliza esta consola para redirigir la potencia del puente e ingresar las nuevas coordenadas de salto."
+
+msgid "SceneSubtitles0.SubTitles<15>"
+msgstr "Finalmente, destruye ambas computadoras de redirección. Esto desactivará todos los protocolos de seguridad restantes, activará la Nave de Salto, y finalizará la partida."
+
+msgid "TriggeredObjective0.ObjectiveName"
+msgstr "Controles de la Sala del Teletransportador"
+
+msgid "TriggeredObjective0.DestructionMessage"
+msgstr "¡Teletransportadores Activados!"
+
+msgid "TriggeredObjective0.ObjectiveDescription"
+msgstr "Activa los sistemas de navegación internos de la Nave."
+
+msgid "TriggeredObjective0.Objective_Info_Attacker"
+msgstr "Activa la Computadora de Navegación"
+
+msgid "TriggeredObjective0.Objective_Info_Defender"
+msgstr "Evita que la Computadora de Navegación sea activada"
+
+msgid "ZoneInfo0.LocationName"
+msgstr "En el Espacio"
+
+msgid "ZoneInfo1.LocationName"
+msgstr "Pasillo de Bahía de Aterrizaje 1"
+
+msgid "ZoneInfo10.LocationName"
+msgstr "Sala del Motor de Salto A"
+
+msgid "ZoneInfo11.LocationName"
+msgstr "Puente de Nave"
+
+msgid "ZoneInfo12.LocationName"
+msgstr "Pasillo de Bahía de Aterrizaje 1"
+
+msgid "ZoneInfo13.LocationName"
+msgstr "Pasillo de Bahía de Aterrizaje 2"
+
+msgid "ZoneInfo14.LocationName"
+msgstr "Pasillo de Bahía de Aterrizaje 2"
+
+msgid "ZoneInfo15.LocationName"
+msgstr "Control de Refrigeración"
+
+msgid "ZoneInfo16.LocationName"
+msgstr "Sala de Teletransportador"
+
+msgid "ZoneInfo17.LocationName"
+msgstr "Sala de Teletransportador"
+
+msgid "ZoneInfo18.LocationName"
+msgstr "Sala de Motor de Salto A"
+
+msgid "ZoneInfo19.LocationName"
+msgstr "Sala de Motor de Salto B"
+
+msgid "ZoneInfo2.LocationName"
+msgstr "Hangar"
+
+msgid "ZoneInfo20.LocationName"
+msgstr "En el Espacio"
+
+msgid "ZoneInfo22.LocationName"
+msgstr "Sala de Motor de Salto B"
+
+msgid "ZoneInfo24.LocationName"
+msgstr "Motor de Salto A"
+
+msgid "ZoneInfo25.LocationName"
+msgstr "Motor de Salto B"
+
+msgid "ZoneInfo27.LocationName"
+msgstr "Hangar"
+
+msgid "ZoneInfo28.LocationName"
+msgstr "Sala de Computadora Central"
+
+msgid "ZoneInfo29.LocationName"
+msgstr "Núcleo de Computadora Central"
+
+msgid "ZoneInfo3.LocationName"
+msgstr "Hangar"
+
+msgid "ZoneInfo30.LocationName"
+msgstr "Núcleo de Computadora Central"
+
+msgid "ZoneInfo31.LocationName"
+msgstr "Núcleo de Computadora Central"
+
+msgid "ZoneInfo35.LocationName"
+msgstr "Control de Refrigerante"
+
+msgid "ZoneInfo36.LocationName"
+msgstr "Núcleo de Computadora Central"
+
+msgid "ZoneInfo37.LocationName"
+msgstr "Control de Refrigeración"
+
+msgid "ZoneInfo4.LocationName"
+msgstr "Bahía de Aterrizaje 1"
+
+msgid "ZoneInfo5.LocationName"
+msgstr "Hangar"
+
+msgid "ZoneInfo6.LocationName"
+msgstr "Hangar"
+
+msgid "ZoneInfo7.LocationName"
+msgstr "Hangar"
+
+msgid "ZoneInfo8.LocationName"
+msgstr "Bahía de Aterrizaje 2"
+
+msgid "ZoneInfo9.LocationName"
+msgstr "Hangar"

@@ -1,0 +1,141 @@
+msgid ""
+msgstr ""
+"Language: he\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain\n"
+"Content-Transfer-Encoding: 8bit; charset=UTF-8\n"
+
+msgid "BlockingVolume3.LocationName"
+msgstr "םיימשב"
+
+msgid "BlockingVolume61.LocationName"
+msgstr "םיימשב"
+
+msgid "LevelInfo0.Title"
+msgstr "Deck 17"
+
+msgid "LevelSummary.Title"
+msgstr "Deck 17"
+
+msgid "LevelSummary.Description"
+msgstr ".Deck 16 לש טהולה ןכשה ...המגאמל קוקיזה תיב - Deck 17 לא סנכיה"
+
+msgid "Volume0.LocationName"
+msgstr "(Shield Pack) ןותחתה סלפמה - D17 תוילעמ"
+
+msgid "Volume10.LocationName"
+msgstr "(Link Gun) ברעמה - D17 לש ישארה רדחה"
+
+msgid "Volume4.LocationName"
+msgstr "(UDamage) ךומנה ינופצה ףדמה - ישארה רדחה"
+
+msgid "Volume5.LocationName"
+msgstr "(Shield Pack) יחרזמה ףדמה - D17 לש ישארה רדחה"
+
+msgid "Volume6.LocationName"
+msgstr ")תואירב תוליבח (2 ןותחתה סלפמה - D17 תוילעמ"
+
+msgid "Volume7.LocationName"
+msgstr "(Minigun) עצמאה - D17 לש ישארה רדחה"
+
+msgid "Volume8.LocationName"
+msgstr "(Rocket Launcher) תיקנעה הבלה תכירב"
+
+msgid "ZoneInfo25.LocationName"
+msgstr ")לבגומ רוזאDeck 16 ("
+
+msgid "ZoneInfo30.LocationName"
+msgstr "םותכה ןורדסמה לש לוקיעה"
+
+msgid "ZoneInfo32.LocationName"
+msgstr "(Rocket Launcher) לוחכה רדחה"
+
+msgid "ZoneInfo37.LocationName"
+msgstr "ןוילעה ןורדסמה"
+
+msgid "ZoneInfo40.LocationName"
+msgstr "(Lightning Gun) הנוילעה הנטקה הבלה תכירב"
+
+msgid "ZoneInfo41.LocationName"
+msgstr "תוילעמה דיל הטילפה ררוואמל תחתמ"
+
+msgid "ZoneInfo43.LocationName"
+msgstr "Deck 16-ל תלבגומה הסינכה"
+
+msgid "ZoneInfo45.LocationName"
+msgstr "D17/D16 תמוצל הסינכה"
+
+msgid "ZoneInfo47.LocationName"
+msgstr ")לבגומ רוזאDeck 16 ("
+
+msgid "ZoneInfo48.LocationName"
+msgstr ")לבגומ רוזאDeck 16 ("
+
+msgid "ZoneInfo49.LocationName"
+msgstr ")לבגומ רוזאDeck 16 ("
+
+msgid "ZoneInfo50.LocationName"
+msgstr "D17/D16 (Bio-Rifle) תמוצ"
+
+msgid "ZoneInfo51.LocationName"
+msgstr ")לבגומ רוזאDeck 16 ("
+
+msgid "ZoneInfo52.LocationName"
+msgstr ")לבגומ רוזאDeck 16 ("
+
+msgid "ZoneInfo53.LocationName"
+msgstr "יחרזמה ןוילעה סלפמה - תוילעמה דיל"
+
+msgid "ZoneInfo54.LocationName"
+msgstr "(Flak Cannon) ןוילעה ןורדסמה"
+
+msgid "ZoneInfo55.LocationName"
+msgstr "ןוילעה ןורדסמה לש T-ה עטק"
+
+msgid "ZoneInfo56.LocationName"
+msgstr "ןוילעה ןורדסמל תישארה הסינכה"
+
+msgid "ZoneInfo57.LocationName"
+msgstr "ןוילעה סלפמה - תוילעמה"
+
+msgid "ZoneInfo58.LocationName"
+msgstr "(Redeemer) תוילעמה לעמ"
+
+msgid "ZoneInfo59.LocationName"
+msgstr "(Shock Rifle) ןותחתה סלפמה - תוילעמה"
+
+msgid "ZoneInfo60.LocationName"
+msgstr "(Shock Rifle) ןותחתה סלפמה - תוילעמה"
+
+msgid "ZoneInfo61.LocationName"
+msgstr "חרזמ - המודאה תילעמה ןורדסמ"
+
+msgid "ZoneInfo62.LocationName"
+msgstr "ברעמ - המודאה תילעמה ןורדסמ"
+
+msgid "ZoneInfo63.LocationName"
+msgstr "תיקנעה הבלה תכירב"
+
+msgid "ZoneInfo69.LocationName"
+msgstr "(Super Shield Pack) קנעה הבלה רוב"
+
+msgid "ZoneInfo70.LocationName"
+msgstr "(Bio-Rifle) יחרזמה ףדמה - ישארה רדחה"
+
+msgid "ZoneInfo71.LocationName"
+msgstr "עצמאה - ישארה רדחה"
+
+msgid "ZoneInfo73.LocationName"
+msgstr "(Shock Rifle) ךומנה ינופצה ףדמה - ישארה רדחה"
+
+msgid "ZoneInfo74.LocationName"
+msgstr "(Lightning Gun) םיפלצה ףדמ - ישארה רדחה"
+
+msgid "ZoneInfo76.LocationName"
+msgstr ")תואירב תוליבח (2 הובגה ינופצה ןורדסמה"
+
+msgid "ZoneInfo77.LocationName"
+msgstr "(Flak Cannon) הנותחתה הנטקה הבלה תכירב"
+
+msgid "ZoneInfo78.LocationName"
+msgstr "םותכה ןורדסמה לש תרושיה"

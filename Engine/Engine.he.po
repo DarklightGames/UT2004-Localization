@@ -1,0 +1,1233 @@
+msgid ""
+msgstr ""
+"Language: he\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain\n"
+"Content-Transfer-Encoding: 8bit; charset=UTF-8\n"
+
+msgid "Public.Object.Name"
+msgstr "Engine.ExportCacheCommandlet"
+
+msgid "Public.Object.Class"
+msgstr "Class"
+
+msgid "Public.Object.MetaClass"
+msgstr "Core.Commandlet"
+
+msgid "Public.Preferences.Caption"
+msgstr "החיתפ תונצס לע גוליד"
+
+msgid "Public.Preferences.Parent"
+msgstr "םדקתמ"
+
+msgid "Public.Preferences.Class"
+msgstr "Engine.Engine"
+
+msgid "Public.Preferences.Immediate"
+msgstr "True"
+
+msgid "Public.Preferences.Category"
+msgstr "NoPrecache"
+
+msgid "Errors.Unknown"
+msgstr "העודי אל האיגש"
+
+msgid "Errors.Aborted"
+msgstr "לטוב"
+
+msgid "Errors.ExportOpen"
+msgstr "%s ץבוקה תא חותפל ןתינ אל :%s אוצייב האיגש"
+
+msgid "Errors.ExportWrite"
+msgstr "%s ץבוקה תא בותכל ןתינ אל :%s אוצייב האיגש"
+
+msgid "Errors.FileNotFound"
+msgstr "%s ץבוקה תא אוצמל ןתינ אל"
+
+msgid "Errors.ObjectNotFound"
+msgstr "'%s.%s %s' טקייבואה רותיאב לשכנ"
+
+msgid "Errors.PackageNotFound"
+msgstr "%s הליבחה רובע ץבוק אוצמל ןתינ אל"
+
+msgid "Errors.PackageResolveFailed"
+msgstr "הליבחה םש תא חנעפל ןתינ אל"
+
+msgid "Errors.FilenameToPackage"
+msgstr "הליבח םשל %s ץבוקה םש תא רימהל ןתינ אל"
+
+msgid "Errors.Sandbox"
+msgstr "וז sandbox תביבס ךותב השיגנ הניא %s הליבחה"
+
+msgid "Errors.PackageVersion"
+msgstr "%s הליבחה תסרגב המאתה־יא"
+
+msgid "Errors.FailedLoad"
+msgstr "%s :הלשכנ %s תניעט"
+
+msgid "Errors.ConfigNotFound"
+msgstr "תורדגהה ץבוקב %s תא אוצמל ןתינ אל"
+
+msgid "Errors.LoadClassMismatch"
+msgstr "%s.%s לש תב־תקלחמ הניא %s"
+
+msgid "Errors.NotDll"
+msgstr "%s אוצייה תא אוצמל ןתינ אל ;DLL תליבח הניא %s"
+
+msgid "Errors.NotInDll"
+msgstr "'dll.%s' ךותב %s תא אוצמל ןתינ אל"
+
+msgid "Errors.FailedLoadPackage"
+msgstr "%s :הלשכנ הליבחה תניעט"
+
+msgid "Errors.FailedLoadObject"
+msgstr "%s :הלשכנ '%s.%s %s' תניעט"
+
+msgid "Errors.TransientImport"
+msgstr "%s :ינמז טקייבוא אבוי"
+
+msgid "Errors.FailedSavePrivate"
+msgstr "%s ץבוקב יטרפ טקייבוא רומשל ןויסינ"
+
+msgid "Errors.LocalizationError"
+msgstr "%s :היצזילקול תאיגש"
+
+msgid "Errors.Exec"
+msgstr ".הווצא ץבוק וא הלעפהל תנתינ תינכות ,תינוציח וא תימינפ הדוקפכ ההוז אל %s"
+
+msgid "Errors.NoRoom"
+msgstr "שדחמ ךרעמה תבחרה תעב %i רובע %i יונפ םוקמ ןיא :%s"
+
+msgid "Errors.StringTooLong"
+msgstr "ידמ הכורא תזורחמ"
+
+msgid "Errors.RanOutOfVertices"
+msgstr "םיקיספ דוביע תעב םיירפב םידוקדוקה ורמגנ"
+
+msgid "Errors.SerializeMismatch"
+msgstr "%s %i %i :הביתכל האירק ןיב המאתה־יא Serialize:"
+
+msgid "Errors.ExpressionFieldPath"
+msgstr "%i/%i הדש לע עיבצמ וניא יוטיבב הדש ביתנ"
+
+msgid "Errors.PropertyNotFound"
+msgstr "'%s' הנבמב '%s' הדש אוצמל ןתינ אל :%s ExportText"
+
+msgid "Errors.ImportText"
+msgstr "%s טקייבואה תנוכת חותינ תעב תזורחמה ףוסל רבעמ ):%sImportText ("
+
+msgid "Errors.ImportTextMissingParen"
+msgstr "%s טקייבואה תנוכת חותינ תעב '%s' ירחא = וא , וא ) רסח ):%sImportText ("
+
+msgid "Errors.ImportTextBadName"
+msgstr "%s טקייבואה תנוכת חותינ תעב '%s' ירחא םש חתנל ןתינ אל ):%sImportText ("
+
+msgid "Errors.ImportTextMissingName"
+msgstr "%s טקייבואה תנוכת חותינ תעב '%s' ירחא הדש םש רסח ):%sImportText ("
+
+msgid "Errors.ImportTextUnexpected"
+msgstr "%s טקייבואה תנוכת חותינ תעב יופצ וניא '%s' ):%sImportText ("
+
+msgid "Errors.ImportTextMissingQuote"
+msgstr "%s טקייבואה תנוכת חותינ תעב '%s' ירחא הריגס תואכרמ רסח ):%sImportText ("
+
+msgid "Errors.ImportTextMissingString"
+msgstr "%s טקייבואה תנוכת חותינ תעב '%s' ירחא תזורחמ ךרע רסח ):%sImportText ("
+
+msgid "Errors.ImportTextMissingField"
+msgstr "%s טקייבואה תנוכת חותינ תעב '%s' ירחא הדש רסח ):%sImportText ("
+
+msgid "Errors.ImportTextMissingValue"
+msgstr "%s טקייבואה תנוכת חותינ תעב '%s' ירחא ךרע רסח ):%sImportText ("
+
+msgid "Errors.ImportTextPortFlags"
+msgstr "םיכמתנ םניא %i Port ילגד ):%sImportText ("
+
+msgid "Errors.NoParent"
+msgstr "בא טקייבוא ןיא %s־ל"
+
+msgid "Errors.CannotRenameTo"
+msgstr "%s-ל %s םש תא תונשל ןתינ אל"
+
+msgid "Errors.CannotRenameTransient"
+msgstr "%s ינמז טקייבואל םש תונשל ןתינ אל"
+
+msgid "Errors.NoOuterForTransient"
+msgstr "םייק טקייבוא/הצובק/הליבחל ץוחמ %s לא %s ינמז טקייבואל םש תונשל ןתינ אל"
+
+msgid "Errors.PackageCantFindFile"
+msgstr "%s תא אוצמל הלוכי אל הליבח"
+
+msgid "Errors.ConfigNotSaved"
+msgstr "רמשנ אל %s לש תורדגהה ץבוק"
+
+msgid "Errors.ErrorSavingConfig"
+msgstr "תורדגהה ץבוק תרימשב האיגש :%s"
+
+msgid "Errors.LocalizationFailed"
+msgstr ")%s( %s תניעטב לשכנ :%s"
+
+msgid "Errors.IniReadOnly"
+msgstr "%s :דבלב האירקל INI ץבוק"
+
+msgid "Errors.DebugfConfigError"
+msgstr "%s רובע %s תורדגה תאיגש"
+
+msgid "Errors.DataSize"
+msgstr "םיתב %i"
+
+msgid "Errors.History"
+msgstr "הירוטסיה %i"
+
+msgid "Errors.Yes"
+msgstr "ןכ"
+
+msgid "Errors.No"
+msgstr "אל"
+
+msgid "Errors.True"
+msgstr "תמא"
+
+msgid "Errors.False"
+msgstr "רקש"
+
+msgid "Errors.None"
+msgstr "אלל"
+
+msgid "Errors.Auto"
+msgstr "יטמוטוא"
+
+msgid "Errors.Seconds"
+msgstr "תוינש"
+
+msgid "Errors.Minutes"
+msgstr "תוקד"
+
+msgid "Errors.Hours"
+msgstr "תועש"
+
+msgid "Errors.Days"
+msgstr "םימי"
+
+msgid "Errors.Weeks"
+msgstr "תועובש"
+
+msgid "Errors.Months"
+msgstr "םישדוח"
+
+msgid "Errors.Years"
+msgstr "םינש"
+
+msgid "Errors.Enable"
+msgstr "רשפא"
+
+msgid "Errors.Disable"
+msgstr "לטב"
+
+msgid "Errors.Disabled"
+msgstr "תבשומ"
+
+msgid "Errors.Incompatible"
+msgstr "םאות וניא %s"
+
+msgid "Errors.Compatible"
+msgstr "םאות %s"
+
+msgid "Errors.Brilliant"
+msgstr "קירבמ"
+
+msgid "Errors.Crisp"
+msgstr "דח"
+
+msgid "Errors.High"
+msgstr "הובג"
+
+msgid "Errors.Low"
+msgstr "ךומנ"
+
+msgid "Errors.VeryHigh"
+msgstr "דואמ הובג"
+
+msgid "Errors.VeryLow"
+msgstr "דואמ ךומנ"
+
+msgid "Errors.Custom"
+msgstr "תישיא םאתומ"
+
+msgid "Errors.On"
+msgstr "ליעפ"
+
+msgid "Errors.Off"
+msgstr "יובכ"
+
+msgid "Errors.UnknownError"
+msgstr "העודי אל האיגש"
+
+msgid "Errors.Properties"
+msgstr "םינייפאמ"
+
+msgid "Errors.Parameters"
+msgstr "םירטמרפ"
+
+msgid "Errors.Options"
+msgstr "תויורשפא"
+
+msgid "Errors.Warning"
+msgstr "הרהזא"
+
+msgid "Errors.Error"
+msgstr "האיגש"
+
+msgid "Errors.Success"
+msgstr "החלצה"
+
+msgid "Errors.NoneText"
+msgstr "אלל"
+
+msgid "Errors.Default"
+msgstr "לדחמ תרירב"
+
+msgid "Errors.RestartRequired"
+msgstr "שדחמ הלעפה תשרדנ"
+
+msgid "Errors.ApplyText"
+msgstr "לחה"
+
+msgid "Errors.CancelText"
+msgstr "לוטיב"
+
+msgid "Errors.OkText"
+msgstr "רושיא"
+
+msgid "Errors.YesText"
+msgstr "ןכ"
+
+msgid "Errors.NoText"
+msgstr "אל"
+
+msgid "Errors.RetryText"
+msgstr "בוש הסנ"
+
+msgid "Errors.IgnoreText"
+msgstr "םלעתה"
+
+msgid "Errors.AbortText"
+msgstr "לטב"
+
+msgid "Errors.ContinueText"
+msgstr "ךשמה"
+
+msgid "Errors.FinishText"
+msgstr "םויס"
+
+msgid "Errors.BackText"
+msgstr "רוזח"
+
+msgid "Errors.NextText"
+msgstr "אבה"
+
+msgid "Errors.ExitText"
+msgstr "האיצי"
+
+msgid "Errors.Connecting"
+msgstr "מתחבר... (F10 לביטול)"
+
+msgid "Errors.Listening"
+msgstr "ממתין ללקוחות..."
+
+msgid "Errors.Loading"
+msgstr "טוען"
+
+msgid "Errors.Saving"
+msgstr "שומר"
+
+msgid "Errors.Paused"
+msgstr "הושהה על-ידי %s"
+
+msgid "Errors.ReceiveFile"
+msgstr "מקבל את %s (F10 מבטל)"
+
+msgid "Errors.ReceiveOptionalFile"
+msgstr "מקבל את הקובץ האופציונלי %s (לחץ על F10 כדי לדלג)"
+
+msgid "Errors.ReceiveSize"
+msgstr "גודל %iK, הושלם %3.1f%%"
+
+msgid "Errors.ConnectingText"
+msgstr "):לוטיבל (F10 רבחתמ"
+
+msgid "Errors.ConnectingURL"
+msgstr "%s://%s/%s"
+
+msgid "Errors.CorruptConnect"
+msgstr "קובצי המשחק אינם תואמים!"
+
+msgid "UpgradeDrivers.OutdatedDrivers"
+msgstr "אתה משתמש בדרייברים ישנים של כרטיס המסך שעלולים לא לעבוד היטב עם המשחק."
+
+msgid "UpgradeDrivers.OursOrWeb"
+msgstr "בחר כן כדי להתקין דרייברים מעודכנים מה-CD שלנו, או לא כדי לעבור לאתר היצרן."
+
+msgid "UpgradeDrivers.InsertCD"
+msgstr "אנא הכנס את דיסק 3 של Unreal Tournament"
+
+msgid "UpgradeDrivers.NvidiaURL"
+msgstr "http://www.nvidia.com/content/drivers/drivers.asp"
+
+msgid "UpgradeDrivers.AtiURL"
+msgstr "http://www.ati.com/support/driver.html"
+
+msgid "UpgradeDrivers.CDButton"
+msgstr "שדרג מה-CD"
+
+msgid "UpgradeDrivers.WebButton"
+msgstr "שדרג מהאינטרנט"
+
+msgid "UpgradeDrivers.cancelButton"
+msgstr "אל תשדרג"
+
+msgid "MasterMD5Commandlet.HelpCmd"
+msgstr "mastermd5"
+
+msgid "MasterMD5Commandlet.HelpOneLiner"
+msgstr "נהל את מסד נתוני ה-MD5 הראשי"
+
+msgid "MasterMD5Commandlet.HelpUsage"
+msgstr "mastermd5 [-option..] <params>"
+
+msgid "MasterMD5Commandlet.HelpWebLink"
+msgstr "http://unreal.epicgames.com/servertips.htm"
+
+msgid "MasterMD5Commandlet.HelpParm[0]"
+msgstr "-c"
+
+msgid "MasterMD5Commandlet.HelpDesc[0]"
+msgstr "יוצר מסד נתוני MD5 חדש"
+
+msgid "MasterMD5Commandlet.HelpParm[1]"
+msgstr "-a"
+
+msgid "MasterMD5Commandlet.HelpDesc[1]"
+msgstr "מוסיף חבילות חדשות למסד הנתונים"
+
+msgid "MasterMD5Commandlet.HelpParm[2]"
+msgstr "-s"
+
+msgid "MasterMD5Commandlet.HelpDesc[2]"
+msgstr "מציג את מסד הנתונים הנוכחי."
+
+msgid "MasterMD5Commandlet.HelpParm[3]"
+msgstr "-r"
+
+msgid "MasterMD5Commandlet.HelpDesc[3]"
+msgstr "כופה את גרסת כל הרשומות לערך <param>"
+
+msgid "UModUnpackCommandlet.HelpCmd"
+msgstr "umodunpack"
+
+msgid "UModUnpackCommandlet.HelpOneLiner"
+msgstr "חלץ קובצי UMOD"
+
+msgid "UModUnpackCommandlet.HelpUsage"
+msgstr "umodunpack [-option] <filename>"
+
+msgid "UModUnpackCommandlet.HelpWebLink"
+msgstr "http://unreal.epicgames.com/servertips.htm"
+
+msgid "UModUnpackCommandlet.HelpParm[0]"
+msgstr "-x"
+
+msgid "UModUnpackCommandlet.HelpDesc[0]"
+msgstr "חלץ קבצים מתוך <filename>"
+
+msgid "UModUnpackCommandlet.HelpParm[1]"
+msgstr "-l"
+
+msgid "UModUnpackCommandlet.HelpDesc[1]"
+msgstr "הצג את הקבצים שב-<filename> בלי לחלץ אותם."
+
+msgid "ServerCommandlet.HelpCmd"
+msgstr "server"
+
+msgid "ServerCommandlet.HelpOneLiner"
+msgstr "שרת משחק רשת"
+
+msgid "ServerCommandlet.HelpUsage"
+msgstr "server map.unr[?game=gametype] [-option...] [parm=value]..."
+
+msgid "ServerCommandlet.HelpWebLink"
+msgstr "http://unreal.epicgames.com/servertips.htm"
+
+msgid "ServerCommandlet.HelpParm[0]"
+msgstr "Log"
+
+msgid "ServerCommandlet.HelpDesc[0]"
+msgstr "ציין את קובץ הלוג שייווצר"
+
+msgid "ServerCommandlet.HelpParm[1]"
+msgstr "AllAdmin"
+
+msgid "ServerCommandlet.HelpDesc[1]"
+msgstr "הענק לכל השחקנים הרשאות מנהל"
+
+msgid "ExportCacheCommandlet.HelpCmd"
+msgstr "exportcache"
+
+msgid "ExportCacheCommandlet.HelpOneLIner"
+msgstr "יוצר רשומות מטמון עבור החבילות שצוינו."
+
+msgid "ExportCacheCommandlet.HelpUsage"
+msgstr "exportcache [-a] [-y] [-v] <package.ext> [package.ext...] [destfilename.ucl]"
+
+msgid "ExportCacheCommandlet.HelpWebLink"
+msgstr "http://unreal.epicgames.com/unrealcaching.htm"
+
+msgid "ExportCacheCommandlet.HelpParm[0]"
+msgstr "-a"
+
+msgid "ExportCacheCommandlet.HelpParm[1]"
+msgstr "-y"
+
+msgid "ExportCacheCommandlet.HelpParm[2]"
+msgstr "-v"
+
+msgid "ExportCacheCommandlet.HelpParm[3]"
+msgstr "package.ext"
+
+msgid "ExportCacheCommandlet.HelpParm[4]"
+msgstr "destfilename.ucl"
+
+msgid "ExportCacheCommandlet.HelpDesc[0]"
+msgstr "עדכן רשומות תואמות ב-destfilename.ucl והוסף כל רשומה חדשה."
+
+msgid "ExportCacheCommandlet.HelpDesc[1]"
+msgstr "ענה אוטומטית 'Yes' לכל שאלה במהלך הפעולה."
+
+msgid "ExportCacheCommandlet.HelpDesc[2]"
+msgstr "פלט מפורט (אל ucc.log)"
+
+msgid "ExportCacheCommandlet.HelpDesc[3]"
+msgstr "רשימת חבילות מופרדת ברווחים (כולל סיומת) שיש לייצא. Wildcards נתמכים. אין צורך בנתיבים."
+
+msgid "ExportCacheCommandlet.HelpDesc[4]"
+msgstr "קובץ היעד לרשומות המיוצאות. שם ברירת המחדל הוא שם החבילה המיוצאת. כדי לייצא כמה חבילות לקובץ ‎.ucl‎ יחיד, יש לציין שם קובץ יעד."
+
+msgid "AccessControl.IPBanned"
+msgstr ".הז תרשב המסחנ ךלש IP-ה תבותכ"
+
+msgid "AccessControl.WrongPassword"
+msgstr ".היוגש תנזהש המסיסה"
+
+msgid "AccessControl.NeedPassword"
+msgstr ".הז קחשמל ףרטצהל ידכ המסיס גרזהל ךילע"
+
+msgid "AccessControl.SessionBanned"
+msgstr ".יחכונה קחשמה ןשסמ המסחנ ךלש IP-ה תבותכ"
+
+msgid "AccessControl.KickedMsg"
+msgstr ".קחשמה ןמ חוכב תרסוה"
+
+msgid "AccessControl.DefaultKickReason"
+msgstr "הביס הניוצ אל"
+
+msgid "AccessControl.IdleKickReason"
+msgstr ".תוליעפ רסוח לשב תפעוה"
+
+msgid "AccessControl.ACDisplayText[0]"
+msgstr "קחשמ תמסיס"
+
+msgid "AccessControl.ACDisplayText[1]"
+msgstr "השיג תוינידמ"
+
+msgid "AccessControl.ACDisplayText[2]"
+msgstr "להנמ תמסיס"
+
+msgid "AccessControl.ACDisplayText[3]"
+msgstr "תורבחתה תייהשה"
+
+msgid "AccessControl.ACDescText[0]"
+msgstr ".הז תרשל ףרטצהל ידכ התוא גרזהל וכרטצי םינקחש ,וז המסיס הרדגוה םא"
+
+msgid "AccessControl.ACDescText[1]"
+msgstr ".ומסחנש תובותכ יחווט וא IP תובותכ ןייצמ"
+
+msgid "AccessControl.ACDescText[2]"
+msgstr ".הז תרשב להנמ תואשרה םע תורבחתהל השורדה המסיסה"
+
+msgid "AccessControl.ACDescText[3]"
+msgstr ".בוש תוסנל לכויש ינפל לשוכ תורבחתה ןויסינ רחאל ןיתמהל שמתשמה לעש תוינשה רפסמ"
+
+msgid "AdminBase.Msg_PlayerList"
+msgstr ":םינקחש תמישר"
+
+msgid "AdminBase.Msg_AllGameMaps"
+msgstr "רובע )ףיסוהל ןתינש( תוניקת תופמ"
+
+msgid "AdminBase.Msg_AllMapLists"
+msgstr ".%gametype% רובע תונימז תופמ תומישר"
+
+msgid "AdminBase.Msg_MapRotationList"
+msgstr ".%maplist% תופמה תמישר רובע תוליעפ תופמ"
+
+msgid "AdminBase.Msg_NoMapsAdded"
+msgstr ".%maplist% תופמה תמישרל תופמ ופסונ אל"
+
+msgid "AdminBase.Msg_AddedMapToList"
+msgstr "תופמה תמישרל החלצהב ופסונ תופמה"
+
+msgid "AdminBase.Msg_NoMapsRemoved"
+msgstr ".%maplist% תופמה תמישרמ תופמ ורסוה אל"
+
+msgid "AdminBase.Msg_RemovedFromList"
+msgstr "תופמה תמישרמ החלצהב ורסוה תופמה"
+
+msgid "AdminBase.Msg_PlayerBanned"
+msgstr "הז תרשב םסחנ %Player%"
+
+msgid "AdminBase.Msg_SessionBanned"
+msgstr "הז קחשמל םסחנ %Player%"
+
+msgid "AdminBase.Msg_PlayerKicked"
+msgstr "ףעוה %Player%"
+
+msgid "AdminBase.Msg_NextMapNotFound"
+msgstr "הפמ התוא תא שדחמ ליעפמ ;האצמנ אל האבה הפמה"
+
+msgid "AdminBase.Msg_ChangingMapTo"
+msgstr "%NextMap%-ל הפמ ףילחמ"
+
+msgid "AdminBase.Msg_NoMapInRotation"
+msgstr ".%maplist% רובע תופמ ורדגוה אל"
+
+msgid "AdminBase.Msg_NoMapsFound"
+msgstr ".%maplist% תופמה תמישרב תומאות תופמ ואצמנ אל"
+
+msgid "AdminBase.Msg_MapIsInRotation"
+msgstr "%maplist%-ב תומאות תופמ"
+
+msgid "AdminBase.Msg_MapNotInRotation"
+msgstr ".%maplist%-מ קלח ןניאש תומאות תופמ"
+
+msgid "AdminBase.Msg_UnknownParam"
+msgstr "%Value% :רכומ אל רטמרפ"
+
+msgid "AdminBase.Msg_NoParamsFound"
+msgstr "!םירטמרפ ואצמנ אל"
+
+msgid "AdminBase.Msg_ParamModified"
+msgstr "חילצה יונישה"
+
+msgid "AdminBase.Msg_ParamNotModified"
+msgstr "רטמרפה תא תונשל היה ןתינ אל"
+
+msgid "AdminBase.Msg_MapListAdded"
+msgstr "קחשמה גוסל החלצהב הפסונ %listname% תופמה תמישר"
+
+msgid "AdminBase.Msg_MapListRemoved"
+msgstr "קחשמה גוסמ החלצהב הרסוה %listname% תופמה תמישר"
+
+msgid "AdminBase.Msg_EditingMapList"
+msgstr "תופמה תמישר תא ךרוע תעכ"
+
+msgid "Ammo.PickupMessage"
+msgstr ".תשומחת טעמ תפסא"
+
+msgid "BroadcastHandler.BHDisplayText[0]"
+msgstr "םיפוצ קתשה"
+
+msgid "BroadcastHandler.BHDisplayText[1]"
+msgstr "םיפוצ דרפה"
+
+msgid "BroadcastHandler.BHDescText[0]"
+msgstr ".קחשמה ךלהמב חחושל םיפוצמ עונמל ידכ וז תורשפא ןמס"
+
+msgid "BroadcastHandler.BHDescText[1]"
+msgstr ".םינקחש טא׳צל םיפוצ טא׳צ ןיב דירפהל ידכ וז תורשפא ןמס"
+
+msgid "Canvas.TinyFontName"
+msgstr "UT2003Fonts.FontMono"
+
+msgid "Canvas.SmallFontName"
+msgstr "UT2003Fonts.FontMono"
+
+msgid "Canvas.MedFontName"
+msgstr "UT2003Fonts.FontMono800x600"
+
+msgid "ChatRoomMessage.AnonText"
+msgstr "והשימ"
+
+msgid "ChatRoomMessage.ChatRoomString[0]"
+msgstr "'%title%' :אצמנ אלש וא ןיקת אל ץורע"
+
+msgid "ChatRoomMessage.ChatRoomString[1]"
+msgstr "'%title%' ץורעב רבח רבכ"
+
+msgid "ChatRoomMessage.ChatRoomString[2]"
+msgstr "!המסיס שרוד '%title%' ץורעה"
+
+msgid "ChatRoomMessage.ChatRoomString[3]"
+msgstr "'%title%' ץורעה רובע היוגש המסיס הניוצ"
+
+msgid "ChatRoomMessage.ChatRoomString[4]"
+msgstr "'%title%' ץורעהמ תמסחנ"
+
+msgid "ChatRoomMessage.ChatRoomString[5]"
+msgstr "!אלמ ץורעה .'%title%' ץורעל ףרטצהל ןתינ אל"
+
+msgid "ChatRoomMessage.ChatRoomString[6]"
+msgstr "'%title%' ץורעל ףרטצהל האשרה ךל ןיא"
+
+msgid "ChatRoomMessage.ChatRoomString[7]"
+msgstr "'%title%' ץורעל החלצהב תפרטצה"
+
+msgid "ChatRoomMessage.ChatRoomString[8]"
+msgstr "'%title%' ץורעה תא תבזע"
+
+msgid "ChatRoomMessage.ChatRoomString[9]"
+msgstr "'%title%' ץורעב רבדמ תעכ"
+
+msgid "ChatRoomMessage.ChatRoomString[10]"
+msgstr "'%title%' ץורעב דוע רבדמ ךניא"
+
+msgid "ChatRoomMessage.ChatRoomString[11]"
+msgstr "'%title%' ץורעל ףרטצה '%pri%'"
+
+msgid "ChatRoomMessage.ChatRoomString[12]"
+msgstr "'%title%' ץורעה תא בזע '%pri%'"
+
+msgid "ChatRoomMessage.ChatRoomString[13]"
+msgstr "ךלש ישיאה טא'צה ץורעמ החלצהב םסחנ '%pri%'"
+
+msgid "ChatRoomMessage.ChatRoomString[14]"
+msgstr "ןיוצש ההזמה םע ןקחש אצמנ אל .הלשכנ ילוקה טא'צה תמיסח"
+
+msgid "ChatRoomMessage.ChatRoomString[15]"
+msgstr "הז תרשב לעפומ וניא ילוק טא'צ"
+
+msgid "Crushed.DeathString"
+msgstr ".%k ידיב ץחמנ %o"
+
+msgid "Crushed.FemaleSuicide"
+msgstr ".הצחמנ %o"
+
+msgid "Crushed.MaleSuicide"
+msgstr ".ץחמנ %o"
+
+msgid "DamRanOver.DeathString"
+msgstr ".%o תא סרד %k"
+
+msgid "DamRanOver.FemaleSuicide"
+msgstr "המצע ידי-לע הסרדנ %o"
+
+msgid "DamRanOver.MaleSuicide"
+msgstr "ומצע ידי-לע סרדנ %o"
+
+msgid "DamTypeTelefragged.DeathString"
+msgstr ".%k ךרד רגוש %o"
+
+msgid "DamTypeTelefragged.FemaleSuicide"
+msgstr "%k ידי-לע הגרפלטוה %o"
+
+msgid "DamTypeTelefragged.MaleSuicide"
+msgstr "%k ידי-לע גרפלטוה %o"
+
+msgid "DamageType.DeathString"
+msgstr ".%k ידיב גרהנ %o"
+
+msgid "DamageType.FemaleSuicide"
+msgstr ".המצע תא הגרה %o"
+
+msgid "DamageType.MaleSuicide"
+msgstr ".ומצע תא גרה %o"
+
+msgid "FailedConnect.FailMessage[0]"
+msgstr ".המסיס תשרדנ .הלשכנ קחשמל תופרטצהה"
+
+msgid "FailedConnect.FailMessage[1]"
+msgstr ".היוגש המסיס .הלשכנ קחשמל תופרטצהה"
+
+msgid "FailedConnect.FailMessage[2]"
+msgstr ".ליחתה רבכ קחשמה .הלשכנ קחשמל תופרטצהה"
+
+msgid "FailedConnect.FailMessage[3]"
+msgstr ".הלשכנ קחשמל תופרטצהה"
+
+msgid "FellLava.DeathString"
+msgstr ".עובטל %o-ל םרג %k"
+
+msgid "FellLava.FemaleSuicide"
+msgstr "הפרשנו הקסרתה %o"
+
+msgid "FellLava.MaleSuicide"
+msgstr "ףרשנו קסרתה %o"
+
+msgid "GameInfo.bAlternateMode"
+msgstr "False"
+
+msgid "GameInfo.GoreLevelText[0]"
+msgstr "םיקסורמ םירביא אלל"
+
+msgid "GameInfo.GoreLevelText[1]"
+msgstr "םיתחפומ םיקסורמ םירביא"
+
+msgid "GameInfo.GoreLevelText[2]"
+msgstr "םיאלמ םיקסורמ םירביא"
+
+msgid "GameInfo.DefaultPlayerName"
+msgstr "ןקחש"
+
+msgid "GameInfo.GameName"
+msgstr "קחשמ"
+
+msgid "GameInfo.GIPropsDisplayText[0]"
+msgstr "םיטובה תמר"
+
+msgid "GameInfo.GIPropsDisplayText[1]"
+msgstr "םיראשנ םיקשנ"
+
+msgid "GameInfo.GIPropsDisplayText[2]"
+msgstr "םיקסורמ םירביא תחפה"
+
+msgid "GameInfo.GIPropsDisplayText[3]"
+msgstr "קחשמ תוריהמ"
+
+msgid "GameInfo.GIPropsDisplayText[4]"
+msgstr "יברמ םיפוצ רפסמ"
+
+msgid "GameInfo.GIPropsDisplayText[5]"
+msgstr "יברמ םינקחש רפסמ"
+
+msgid "GameInfo.GIPropsDisplayText[6]"
+msgstr "דעי דוקינ"
+
+msgid "GameInfo.GIPropsDisplayText[7]"
+msgstr "יברמ םייח רפסמ"
+
+msgid "GameInfo.GIPropsDisplayText[8]"
+msgstr "ןמז תלבגמ"
+
+msgid "GameInfo.GIPropsDisplayText[9]"
+msgstr "ימלוע תוקיטסיטטס םושיר"
+
+msgid "GameInfo.GIPropsDisplayText[10]"
+msgstr "קשנ תקירז רשפא"
+
+msgid "GameInfo.GIPropsDisplayText[11]"
+msgstr "רוחאמ טבמ רשפא"
+
+msgid "GameInfo.GIPropsDisplayText[12]"
+msgstr "להנמל הריצע רשפא"
+
+msgid "GameInfo.GIPropsDisplayText[13]"
+msgstr "םיליעפ אל םינקחש תחדהל ןמז"
+
+msgid "GameInfo.GIPropsDisplayText[14]"
+msgstr "הגוצתה תא םידיערמ םיקשנ"
+
+msgid "GameInfo.GIPropDescText[0]"
+msgstr ".םיביריה םיטובה לש תונמוימה תמר תא עבק"
+
+msgid "GameInfo.GIPropDescText[1]"
+msgstr ".ףוסיאל םינימז ויהי דימת םיקשנ ,הליעפ וז תורשפא רשאכ"
+
+msgid "GameInfo.GIPropDescText[2]"
+msgstr ".הארתש םירביאהו םדה תומכ תא תיחפהל ידכ וז תורשפא רשפא"
+
+msgid "GameInfo.GIPropDescText[3]"
+msgstr ".קחשמב ןמזה תומדקתה בצק תא עבוק"
+
+msgid "GameInfo.GIPropDescText[4]"
+msgstr ".קחשמב תופצל םילוכיש יברמה םיפוצה רפסמ תא עבוק"
+
+msgid "GameInfo.GIPropDescText[5]"
+msgstr ".הז תרשל ףרטצהל םילוכיש יברמה םינקחשה רפסמ תא עבוק"
+
+msgid "GameInfo.GIPropDescText[6]"
+msgstr ".הז דוקינל עיגמ והשימשכ םייתסמ קחשמה"
+
+msgid "GameInfo.GIPropDescText[7]"
+msgstr ".םתומ רחאל שדחתהל םילוכי םינקחשש םימעפה רפסמ תא ליבגמ"
+
+msgid "GameInfo.GIPropDescText[8]"
+msgstr ".הז קחשמ תוקד רפסמ רחאל םייתסמ קחשמה"
+
+msgid "GameInfo.GIPropDescText[9]"
+msgstr ".UT2004 לש ימלועה תוקיטסיטטסה תרשל קחשמ תוקיטסיטטס חולשל ידכ וז תורשפא רשפא"
+
+msgid "GameInfo.GIPropDescText[10]"
+msgstr ".םהלש יחכונה קשנה תא קורזל םילוכי םינקחש ,הליעפ וז תורשפא רשאכ"
+
+msgid "GameInfo.GIPropDescText[11]"
+msgstr ".ישילש ףוג טבמל רובעל םילוכי םינקחש םא עבוק"
+
+msgid "GameInfo.GIPropDescText[12]"
+msgstr ".קחשמה תא תוהשהל םילוכי םילהנמ םא עבוק"
+
+msgid "GameInfo.GIPropDescText[13]"
+msgstr ".ליעפ אל ןקחש תרשהמ םיחידמש ינפל ןיתמהל ןמז המכ ןייצמ"
+
+msgid "GameInfo.GIPropDescText[14]"
+msgstr ".יריה ןמזב הגוצתה תא םידיערמ םיקשנהמ קלח ,הליעפ וז תורשפא רשאכ"
+
+msgid "GameInfo.GIPropsExtras[0]"
+msgstr "יהולא;000000.7;ישונא-לע;000000.6;ןמא;000000.5;רשכומ;000000.4;ןמוימ;000000.3;הסונמ;000000.2;עצוממ;000000.1;ליחתמ;000000.0"
+
+msgid "GameInfo.NoBindString"
+msgstr "]אלל["
+
+msgid "GameMessage.SwitchLevelMessage"
+msgstr "םיבלש ףילחמ"
+
+msgid "GameMessage.LeftMessage"
+msgstr ".קחשמהמ אצי "
+
+msgid "GameMessage.FailedTeamMessage"
+msgstr ".ןקחשה רובע הצובק אוצמל היה ןתינ אל"
+
+msgid "GameMessage.FailedPlaceMessage"
+msgstr ".הלחתה תדוקנ אוצמל היה ןתינ אל"
+
+msgid "GameMessage.FailedSpawnMessage"
+msgstr ".ןקחשה תא רוציל היה ןתינ אל"
+
+msgid "GameMessage.EnteredMessage"
+msgstr ".קחשמל סנכנ "
+
+msgid "GameMessage.MaxedOutMessage"
+msgstr ".אלמ רבכ תרשה"
+
+msgid "GameMessage.OvertimeMessage"
+msgstr "!!!ימואתפ תוומ תכראה .יקוחה ןמזה םויסב ןויווש"
+
+msgid "GameMessage.GlobalNameChange"
+msgstr "-ל ומש תא הניש"
+
+msgid "GameMessage.NewTeamMessage"
+msgstr "לא תעכ רבע"
+
+msgid "GameMessage.NoNameChange"
+msgstr ".שומישב אצמנ רבכ םשה"
+
+msgid "GameMessage.VoteStarted"
+msgstr ".העבצה ליחתה"
+
+msgid "GameMessage.VotePassed"
+msgstr ".הרבע העבצהה"
+
+msgid "GameMessage.MustHaveStats"
+msgstr ".הז תרשל ףרטצהל ידכ תוקיטסיטטס ליעפהל שי"
+
+msgid "GameMessage.CantBeSpectator"
+msgstr ".תעכ הפוצל ךופהל לוכי ךניא ,םירעטצמ"
+
+msgid "GameMessage.CantBePlayer"
+msgstr ".תעכ ליעפ ןקחשל ךופהל לוכי ךניא ,םירעטצמ"
+
+msgid "GameMessage.BecameSpectator"
+msgstr ".הפוצל ךפה"
+
+msgid "GameMessage.NewPlayerMessage"
+msgstr ".קחשמל סנכנ שדח ןקחש"
+
+msgid "GameMessage.KickWarning"
+msgstr "!תוליעפ רסוח לשב ףעומ תויהל דמוע התא"
+
+msgid "GameMessage.NewSpecMessage"
+msgstr ".קחשמל סנכנ שדח הפוצ"
+
+msgid "GameMessage.SpecEnteredMessage"
+msgstr ".הפוצכ סנכנ "
+
+msgid "GameMessage.SomeoneBecameSpectator"
+msgstr ".הפוצל ךפה והשימ"
+
+msgid "GameProfile.PositionName[0]"
+msgstr "יטמוטוא ךויש"
+
+msgid "GameProfile.PositionName[1]"
+msgstr "הנגה"
+
+msgid "GameProfile.PositionName[2]"
+msgstr "הפקתה"
+
+msgid "GameProfile.PositionName[3]"
+msgstr "תוטטוש"
+
+msgid "GameProfile.PositionName[4]"
+msgstr "הכימת"
+
+msgid "GameReplicationInfo.GRIPropsDisplayText[0]"
+msgstr "תרש םש"
+
+msgid "GameReplicationInfo.GRIPropsDisplayText[1]"
+msgstr "להנמה םש"
+
+msgid "GameReplicationInfo.GRIPropsDisplayText[2]"
+msgstr "להנמה ל״אוד"
+
+msgid "GameReplicationInfo.GRIPropsDisplayText[3]"
+msgstr "םויה תעדוה"
+
+msgid "GameReplicationInfo.GRIPropsDisplayText[4]"
+msgstr "FQDN"
+
+msgid "GameReplicationInfo.GRIPropDescText[0]"
+msgstr ".םיתרשה ןפדפדב גצומה תרשה םש"
+
+msgid "GameReplicationInfo.GRIPropDescText[1]"
+msgstr ".תרשה להנמ םש"
+
+msgid "GameReplicationInfo.GRIPropDescText[2]"
+msgstr ".תרשה להנמ לש ל״אודה תבותכ"
+
+msgid "GameReplicationInfo.GRIPropDescText[3]"
+msgstr ".םויה תעדוה"
+
+msgid "GameReplicationInfo.GRIPropDescText[4]"
+msgstr ")יטטס IPv4-ב םישמתשמ אל םא( אלמ םוחת םש"
+
+msgid "Gibbed.DeathString"
+msgstr ".ףוג ירביא לש רטמב ץצופתה %o"
+
+msgid "Gibbed.FemaleSuicide"
+msgstr "ףוג ירביא לש רטמל הצצופתה %o"
+
+msgid "Gibbed.MaleSuicide"
+msgstr "ףוג ירביא לש רטמל ץצופתה %o"
+
+msgid "HUD.ProgressFontName"
+msgstr "UT2003Fonts.FontEurostile12"
+
+msgid "HUD.FontArrayNames[0]"
+msgstr "Engine.DefaultFont"
+
+msgid "HUD.FontArrayNames[1]"
+msgstr "Engine.DefaultFont"
+
+msgid "HUD.FontArrayNames[2]"
+msgstr "Engine.DefaultFont"
+
+msgid "HUD.FontArrayNames[3]"
+msgstr "Engine.DefaultFont"
+
+msgid "HUD.FontArrayNames[4]"
+msgstr "Engine.DefaultFont"
+
+msgid "HUD.FontArrayNames[5]"
+msgstr "Engine.DefaultFont"
+
+msgid "HUD.FontArrayNames[6]"
+msgstr "Engine.DefaultFont"
+
+msgid "HUD.FontArrayNames[7]"
+msgstr "Engine.DefaultFont"
+
+msgid "HUD.FontArrayNames[8]"
+msgstr "Engine.DefaultFont"
+
+msgid "Info.RulesGroup"
+msgstr "םיללכ"
+
+msgid "Info.GameGroup"
+msgstr "קחשמ"
+
+msgid "Info.ServerGroup"
+msgstr "תרש"
+
+msgid "Info.ChatGroup"
+msgstr "טא׳צ"
+
+msgid "Info.BotsGroup"
+msgstr "םיטוב"
+
+msgid "Info.MapVoteGroup"
+msgstr "תופמ תעבצה"
+
+msgid "Info.KickVoteGroup"
+msgstr "החדה תעבצה"
+
+msgid "LevelInfo.Title"
+msgstr "תרתוכ אלל"
+
+msgid "MaplistManager.DefaultListName"
+msgstr "לדחמ תרירב"
+
+msgid "MaplistManager.InvalidGameType"
+msgstr ".קחמנ אל int.-ה ץבוק לבא ,קחמנ u.‎ ץבוקש רמוא הז ללכ ךרדב .ןועטל היה ןתינ אל"
+
+msgid "MaplistManager.ReallyInvalidGameType"
+msgstr ".'%gametype%' שקובמה קחשמה גוס תא ןועטל היה ןתינ אל"
+
+msgid "MaplistManager.DefaultListExists"
+msgstr "!לדחמ תרירב תמישר שי רבכ קחשמה גוסל"
+
+msgid "MatSubAction.Desc"
+msgstr "N/A"
+
+msgid "Pickup.PickupMessage"
+msgstr ".טירפ תפסא"
+
+msgid "PlayerController.QuickSaveString"
+msgstr "הריהמ הרימש"
+
+msgid "PlayerController.NoPauseMessage"
+msgstr "קחשמה תא תוהשהל רשפא יא"
+
+msgid "PlayerController.ViewingFrom"
+msgstr "-מ הפוצ תעכ"
+
+msgid "PlayerController.OwnCamera"
+msgstr "ךלש המלצמהמ הפוצ תעכ"
+
+msgid "PlayerReplicationInfo.StringDead"
+msgstr "תמ"
+
+msgid "PlayerReplicationInfo.StringSpectating"
+msgstr "הפוצ"
+
+msgid "PlayerReplicationInfo.StringUnknown"
+msgstr "עודי אל"
+
+msgid "StreamPlaylistManager.DefaultPlaylistName"
+msgstr "השדח העמשה תמישר"
+
+msgid "SubActionCameraEffect.Desc"
+msgstr "המלצמ טקפא"
+
+msgid "SubActionCameraShake.Desc"
+msgstr "הדיער"
+
+msgid "SubActionFOV.Desc"
+msgstr "הייאר הדש"
+
+msgid "SubActionFade.Desc"
+msgstr "םועמע"
+
+msgid "SubActionGameSpeed.Desc"
+msgstr "קחשמה תוריהמ"
+
+msgid "SubActionOrientation.Desc"
+msgstr "ןוויכ"
+
+msgid "SubActionSceneSpeed.Desc"
+msgstr "הנצסה תוריהמ"
+
+msgid "SubActionSubTitle.Desc"
+msgstr "תיבותכ"
+
+msgid "SubActionTrigger.Desc"
+msgstr "ליעפמ"
+
+msgid "Suicided.DeathString"
+msgstr ".תצרפמב הקל %o"
+
+msgid "Suicided.FemaleSuicide"
+msgstr ".תצרפמב התקל %o"
+
+msgid "Suicided.MaleSuicide"
+msgstr ".תצרפמב הקל %o"
+
+msgid "TeamInfo.TeamName"
+msgstr "הצובק"
+
+msgid "TeamInfo.ColorNames[0]"
+msgstr "םודא"
+
+msgid "TeamInfo.ColorNames[1]"
+msgstr "לוחכ"
+
+msgid "TeamInfo.ColorNames[2]"
+msgstr "קורי"
+
+msgid "TeamInfo.ColorNames[3]"
+msgstr "בהז"
+
+msgid "Vehicle.VehiclePositionString"
+msgstr "בכרב"
+
+msgid "Vehicle.VehicleNameString"
+msgstr "בכר"
+
+msgid "VoiceChatReplicationInfo.PublicChannelNames<0>"
+msgstr "ירוביצ"
+
+msgid "VoiceChatReplicationInfo.PublicChannelNames<1>"
+msgstr "ימוקמ"
+
+msgid "VoiceChatReplicationInfo.VCDisplayText[0]"
+msgstr "ילוק טא׳צ רשפא"
+
+msgid "VoiceChatReplicationInfo.VCDisplayText[1]"
+msgstr "ימוקמ ץורע רשפא"
+
+msgid "VoiceChatReplicationInfo.VCDisplayText[2]"
+msgstr "ימוקמ טא׳צ חווט"
+
+msgid "VoiceChatReplicationInfo.VCDisplayText[3]"
+msgstr "ימוקמ טא׳צ סוידר"
+
+msgid "VoiceChatReplicationInfo.VCDisplayText[4]"
+msgstr "םירתומ תילוק החיש ידדוקמ"
+
+msgid "VoiceChatReplicationInfo.VCDisplayText[5]"
+msgstr "LAN-ב םירתומ תילוק החיש ידדוקמ"
+
+msgid "VoiceChatReplicationInfo.VCDescText[0]"
+msgstr ".תרשב ילוק טא׳צ רשפא"
+
+msgid "VoiceChatReplicationInfo.VCDescText[1]"
+msgstr ".תידיימה הביבסבש םינקחשה לכל לוק רדשל םינקחשל רשפאמה ,ימוקמ ילוק טא׳צ ץורע רצוויי םא עבוק"
+
+msgid "VoiceChatReplicationInfo.VCDescText[2]"
+msgstr ".ימוקמה ץורעב רודיש עומשל ןתינ ובש יברמה קחרמה"
+
+msgid "VoiceChatReplicationInfo.VCDescText[3]"
+msgstr ".ךועדל םיליחתמ םיימוקמ םירודיש ובש קחרמה"
+
+msgid "VoiceChatReplicationInfo.VCDescText[4]"
+msgstr ".טנרטניא יקחשמב ושמשי וליאו תרשב םימייק םידדוקמ וליא רדגה"
+
+msgid "VoiceChatReplicationInfo.VCDescText[5]"
+msgstr ".תימוקמ תשר יקחשמב ושמשי וליאו תרשב םימייק םידדוקמ וליא רדגה"
+
+msgid "VoiceChatReplicationInfo.InstalledCodec<0>.CodecName"
+msgstr "ספ בחור תוחפ"
+
+msgid "VoiceChatReplicationInfo.InstalledCodec<0>.CodecDescription"
+msgstr ".רורב תוחפ לילצה ךא ,ספ בחור תוחפב שמתשמ - (4.8kbps)"
+
+msgid "VoiceChatReplicationInfo.InstalledCodec<1>.CodecName"
+msgstr "רתוי הבוט תוכיא"
+
+msgid "VoiceChatReplicationInfo.InstalledCodec<1>.CodecDescription"
+msgstr ".הברהב רורב לילצה ךא ,ספ בחור רתויב שמתשמ - (9.6kbps)"
+
+msgid "Volume.LocationName"
+msgstr "ןיוצ אל"
+
+msgid "Weapon.MessageNoAmmo"
+msgstr "חסר תחמושת "
+
+msgid "WeaponPickup.PickupMessage"
+msgstr ".קשנ תלביק"
+
+msgid "XBoxPlayerInput.LookPresets[0].PresetName"
+msgstr "יראיניל"
+
+msgid "XBoxPlayerInput.LookPresets[1].PresetName"
+msgstr "ילאיצננופסקא"
+
+msgid "XBoxPlayerInput.LookPresets[2].PresetName"
+msgstr "ידירביה"
+
+msgid "XBoxPlayerInput.LookPresets[3].PresetName"
+msgstr "תישיא םאתומ"
+
+msgid "fell.DeathString"
+msgstr ".הצקל רבעמ %o תא ףחד %k"
+
+msgid "fell.FemaleSuicide"
+msgstr "ןטק שתכמ הריאשה %o"
+
+msgid "fell.MaleSuicide"
+msgstr "ןטק שתכמ ריאשה %o"

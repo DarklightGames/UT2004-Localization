@@ -1,0 +1,27 @@
+msgid ""
+msgstr ""
+"Language: es\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain\n"
+"Content-Transfer-Encoding: 8bit; charset=UTF-8\n"
+
+msgid "LevelInfo0.Title"
+msgstr "El Depósito de Chatarra"
+
+msgid "LevelInfo0.LevelEnterText"
+msgstr "Bienvenidos al Planeta de la Chatarra"
+
+msgid "LevelSummary.Title"
+msgstr "El Depósito de Chatarra"
+
+msgid "LevelSummary.Description"
+msgstr "Durante eones, aquí han venido a parar los deshechos de la sociedad. Tus amigos y tú solo haréis más grande la pila."
+
+msgid "LevelSummary.LevelEnterText"
+msgstr "Bienvenidos al Planeta de la Chatarra"
+
+msgid "ZoneInfo0.LocationName"
+msgstr "Perdido en la Chatarra"
+
+msgid "ZoneInfo1.LocationName"
+msgstr "Perdido en la Chatarra"

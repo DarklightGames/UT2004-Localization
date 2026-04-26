@@ -1,0 +1,381 @@
+msgid ""
+msgstr ""
+"Language: ru\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain\n"
+"Content-Transfer-Encoding: 8bit; charset=UTF-8\n"
+
+msgid "ACTION_ASOpenSentinel.ActionString"
+msgstr "Пробудить стража"
+
+msgid "ACTION_ASSetPlayerSpawnArea.ActionString"
+msgstr "Установить зону возрождения"
+
+msgid "ACTION_ASTeleportToSpawnArea.ActionString"
+msgstr "телепортироваться в зону возрождения"
+
+msgid "ACTION_PlayExplosionSound.ActionString"
+msgstr "Проиграть звук взрыва"
+
+msgid "ACTION_PlayerViewShake.ActionString"
+msgstr "Тряска вида игрока"
+
+msgid "ASGameInfo.ASPropsDisplayText[0]"
+msgstr "Пары раундов"
+
+msgid "ASGameInfo.ASPropsDisplayText[1]"
+msgstr "Лимит времени раунда"
+
+msgid "ASGameInfo.ASPropsDisplayText[2]"
+msgstr "Сбросить таймер"
+
+msgid "ASGameInfo.ASPropsDisplayText[3]"
+msgstr "Время до прибытия подкрепления"
+
+msgid "ASGameInfo.ASPropsDisplayText[4]"
+msgstr "Время разминки"
+
+msgid "ASGameInfo.ASPropDescText[0]"
+msgstr "Количество пар раундов (Атака и Защита) для этого матча."
+
+msgid "ASGameInfo.ASPropDescText[1]"
+msgstr "Определяет длительность раундов."
+
+msgid "ASGameInfo.ASPropDescText[2]"
+msgstr "Определяет длительность перерыва между раундами."
+
+msgid "ASGameInfo.ASPropDescText[3]"
+msgstr "Определяет длительность перерыва между подкреплениями."
+
+msgid "ASGameInfo.ASPropDescText[4]"
+msgstr "Определяет время, отведённое на разминку в онлайн-матче (в секундах)"
+
+msgid "ASGameInfo.ASHints<0>"
+msgstr "Путевая точка на интерфейсе (HUD) указывает на местоположение цели."
+
+msgid "ASGameInfo.ASHints<1>"
+msgstr "Внимательно слушайте сигналы тревоги и следите за индикаторами: если объект под угрозой, экран оповестит вас об этом."
+
+msgid "ASGameInfo.ASHints<2>"
+msgstr "При активации новой зоны возрождения нажмите %SWITCHWEAPON 10%, чтобы мгновенно переместиться туда."
+
+msgid "ASGameInfo.ASHints<3>"
+msgstr "Нажмите %BASEPATH 0% или %BASEPATH 1%, чтобы выделить текущую цель, проложить путь к ней и открыть список задач."
+
+msgid "ASGameInfo.ASHints<4>"
+msgstr "Следите за обратным отсчётом возрождения, чтобы знать, когда ждать подкрепления."
+
+msgid "ASGameInfo.ASHints<5>"
+msgstr "Некоторые виды оружия эффективнее других при уничтожении вражеских Паучьих мин."
+
+msgid "ASGameInfo.ASHints<6>"
+msgstr "Вы можете получить ранение или погибнуть при взрыве техники рядом с вами."
+
+msgid "ASGameInfo.ASHints<7>"
+msgstr "Вы можете починить союзную технику с помощью альтернативного режима огня Связующей пушки."
+
+msgid "ASGameInfo.ASHints<8>"
+msgstr "Если вы погибнете, все установленные вами Паучьи мины или брошенные гранаты взорвутся."
+
+msgid "ASGameInfo.ASHints<9>"
+msgstr "Зелёный свет над оружейными стойками означает, что в них доступен дополнительный боезапас."
+
+msgid "ASGameInfo.ASHints<10>"
+msgstr "Все турели могут приближать изображение при нажатии %MOVEFORWARD% и удалять при нажатии %MOVEBACKWARD%."
+
+msgid "ASGameInfo.ASHints<11>"
+msgstr "Связующие турели обладают теми же свойствами, что и Связующая пушка."
+
+msgid "ASGameInfo.ASHints<12>"
+msgstr "Ионная пушка и Ионный плазма-танк при зарядке помечают свою цель лазерным лучом."
+
+msgid "ASGameInfo.ASHints<13>"
+msgstr "Вы можете переключаться между дистанционно управляемыми турелями нажатием %NEXTWEAPON% и %PREVWEAPON%."
+
+msgid "ASGameInfo.ASHints<14>"
+msgstr "В космическом истребителе вы можете переключаться между целями нажатием %NEXTWEAPON% и %PREVWEAPON%."
+
+msgid "ASGameInfo.ASHints<15>"
+msgstr "Различные трофеи можно получить за уничтожение ключевой техники (или турели), выполнение задания или успешную атаку."
+
+msgid "ASGameInfo.ASHints<16>"
+msgstr "Трофей выдаётся игроку, завершившему выполнение задания, но очки за него распределяются между всеми участниками."
+
+msgid "ASGameInfo.ASHints<17>"
+msgstr "Нажмите %TOGGLEBEHINDVIEW%, чтобы переключаться между видом от первого и третьего лица в технике."
+
+msgid "ASGameInfo.GameName"
+msgstr "Штурм"
+
+msgid "ASGameInfo.Description"
+msgstr "В каждом раунде одна команда берёт на себя роль атакующих, а другая - защищающихся, воссоздавая известные (или печально известные) сценарии. После пары раундов команда, наиболее успешно выступившая в роли атакующих, получает очко."
+
+msgid "ASGameReplicationInfo.ERW_PracticeRoundEndedStr"
+msgstr "Разминка окончено. Приготовьтесь!"
+
+msgid "ASGameReplicationInfo.ERW_RedAttackedStr"
+msgstr "Красная команда провела успешную атаку!"
+
+msgid "ASGameReplicationInfo.ERW_BlueAttackedStr"
+msgstr "Синяя команда провела успешную атаку!"
+
+msgid "ASGameReplicationInfo.ERW_RedDefendedStr"
+msgstr "Красная команда успешно оборонилась!"
+
+msgid "ASGameReplicationInfo.ERW_BlueDefendedStr"
+msgstr "Синяя команда успешно оборонилась!"
+
+msgid "ASGameReplicationInfo.ERW_RedMoreObjectivesStr"
+msgstr "Красная команда зарабатывает очко (по кол-ву целей)."
+
+msgid "ASGameReplicationInfo.ERW_BlueMoreObjectivesStr"
+msgstr "Синяя команда зарабатывает очко (по кол-ву целей)."
+
+msgid "ASGameReplicationInfo.ERW_RedMoreProgressStr"
+msgstr "Красная команда зарабатывает очко (ближе к цели)."
+
+msgid "ASGameReplicationInfo.ERW_BlueMoreProgressStr"
+msgstr "Синяя команда зарабатывает очко (ближе к цели)."
+
+msgid "ASGameReplicationInfo.ERW_RedGotSameOBJFasterStr"
+msgstr "Красная команда зарабатывает очко (за скорость)."
+
+msgid "ASGameReplicationInfo.ERW_BlueGotSameOBJFasterStr"
+msgstr "Синяя команда зарабатывает очко (за скорость)."
+
+msgid "ASGameReplicationInfo.ERW_DrawStr"
+msgstr "Ничья"
+
+msgid "ASOBJ_EnergyCore_Delivery.ObjectiveName"
+msgstr "Доставка энергетического ядра"
+
+msgid "ASOBJ_EnergyCore_Spawn.PlayerDroppedMessage"
+msgstr " теряет Энергетическое ядро!"
+
+msgid "ASOBJ_EnergyCore_Spawn.DroppedMessage"
+msgstr "Энергоядро потеряно!"
+
+msgid "ASOBJ_EnergyCore_Spawn.EnergyCorePickedUp"
+msgstr "Энергоядро подобрано!"
+
+msgid "ASOBJ_EnergyCore_Spawn.PlayerPickedUpEnergyCore"
+msgstr " подбирает Энергоядро!"
+
+msgid "ASOBJ_EnergyCore_Spawn.PlayerCoreReset"
+msgstr "Энергоядро возвращено!"
+
+msgid "ASOBJ_EnergyCore_Spawn.ObjectiveName"
+msgstr "Точка появления Энергетического ядра"
+
+msgid "ASTurret.VehiclePositionString"
+msgstr "управляет Энергетической турелью"
+
+msgid "ASTurret.VehicleNameString"
+msgstr "Энергетическая турель"
+
+msgid "ASTurret_Minigun.VehiclePositionString"
+msgstr "управляет Миниган-турелью"
+
+msgid "ASTurret_Minigun.VehicleNameString"
+msgstr "Миниган-турель"
+
+msgid "ASVehicle_Sentinel.VehicleNameString"
+msgstr "Страж"
+
+msgid "ASVehicle_Sentinel_Ceiling.VehicleNameString"
+msgstr "Потолочный страж"
+
+msgid "ASVehicle_Sentinel_Floor.VehicleNameString"
+msgstr "Наземный страж"
+
+msgid "ASVehicle_SpaceFighter.Text_Speed"
+msgstr "Скорость:"
+
+msgid "Ammo_Dummy.ItemName"
+msgstr "Манекен"
+
+msgid "DamTypeExploBarrel.DeathString"
+msgstr "%k устранил %o взрывом бочки."
+
+msgid "DamTypeExploBarrel.FemaleSuicide"
+msgstr "%o была слишком близко к взорванной ею бочке."
+
+msgid "DamTypeExploBarrel.MaleSuicide"
+msgstr "%o была слишком близко к взорванной им бочке."
+
+msgid "DamTypeMinigunTurretBullet.DeathString"
+msgstr "%k низверг свинцовый дождь из Миниган-турели на голову %o"
+
+msgid "DamTypeMinigunTurretBullet.FemaleSuicide"
+msgstr "%o попала под свинцовый дождь."
+
+msgid "DamTypeMinigunTurretBullet.MaleSuicide"
+msgstr "%o попал под свинцовый дождь."
+
+msgid "DamTypeSentinelLaser.DeathString"
+msgstr "%k щедро угостил %o порцией плазмы."
+
+msgid "DamTypeSentinelLaser.FemaleSuicide"
+msgstr "%o поджарилась собственным зарядом плазмы."
+
+msgid "DamTypeSentinelLaser.MaleSuicide"
+msgstr "%o поджарился собственным зарядом плазмы."
+
+msgid "DestroyVehicleObjective.ObjectiveName"
+msgstr "Уничтожение техники"
+
+msgid "DestroyVehicleObjective.ObjectiveDescription"
+msgstr "Уничтожьте цель, чтобы обезвредить её."
+
+msgid "DestroyVehicleObjective.Objective_Info_Attacker"
+msgstr "Уничтожьте вражескую технику"
+
+msgid "DestroyVehicleObjective.Objective_Info_Defender"
+msgstr "Защищайте технику от атак противника"
+
+msgid "GameObject_EnergyCore.PlayerDroppedMessage"
+msgstr " теряет Энергоядро!"
+
+msgid "GameObject_EnergyCore.DroppedMessage"
+msgstr "Энергоядро потеряно!"
+
+msgid "GameObject_EnergyCore.EnergyCorePickedUp"
+msgstr "Энергоядро подобрано!"
+
+msgid "GameObject_EnergyCore.PlayerPickedUpEnergyCore"
+msgstr " подбирает Энергоядро!"
+
+msgid "GameObject_EnergyCore.PlayerCoreReset"
+msgstr "Энергоядро возвращено!"
+
+msgid "HUD_Assault.IP_Bracket_Open"
+msgstr "["
+
+msgid "HUD_Assault.IP_Bracket_Close"
+msgstr "]"
+
+msgid "HUD_Assault.Cardinal_North"
+msgstr "С"
+
+msgid "HUD_Assault.Cardinal_East"
+msgstr "В"
+
+msgid "HUD_Assault.Cardinal_South"
+msgstr "Ю"
+
+msgid "HUD_Assault.Cardinal_West"
+msgstr "З"
+
+msgid "HUD_Assault.NoGameReplicationInfoString"
+msgstr "Загрузка данных сервера..."
+
+msgid "HUD_Assault.MetersString"
+msgstr "м"
+
+msgid "HUD_Assault.TargetString"
+msgstr "Цель:"
+
+msgid "HUD_Assault.NoTargetString"
+msgstr "Нет цели"
+
+msgid "HUD_Assault.PracticeRoundString"
+msgstr "Раунд разминки"
+
+msgid "InfoPod.POD_Message"
+msgstr "-= информационная капсула =-"
+
+msgid "Message_ASKillMessages.KillString[0]"
+msgstr "Ас!"
+
+msgid "Message_ASKillMessages.KillString[1]"
+msgstr "Утилизатор!"
+
+msgid "Message_ASKillMessages.KillString[2]"
+msgstr "Точка появления транспорта заблокирована! Предупреждение: 5 секунд"
+
+msgid "Message_ASKillMessages.KillString[3]"
+msgstr "Точка появления транспорта заблокирована! Предупреждение: 4 секунды"
+
+msgid "Message_ASKillMessages.KillString[4]"
+msgstr "Точка появления транспорта заблокирована! Предупреждение: 3 секунды"
+
+msgid "Message_ASKillMessages.KillString[5]"
+msgstr "Точка появления транспорта заблокирована! Предупреждение: 2 секунды"
+
+msgid "Message_ASKillMessages.KillString[6]"
+msgstr "Точка появления транспорта заблокирована! Предупреждение: 1 секунда"
+
+msgid "Message_ASKillMessages.KillString[7]"
+msgstr "Вы покидаете поля боя!"
+
+msgid "Message_AssaultTeamRole.Message_PostLogin_Attacker"
+msgstr "Вы атакуете!"
+
+msgid "Message_AssaultTeamRole.Message_PostLogin_Defender"
+msgstr "Вы защищаетесь!"
+
+msgid "Message_Awards.Msg[0]"
+msgstr "Вы достигли цели!"
+
+msgid "Message_Awards.Msg[1]"
+msgstr "достигает цели!"
+
+msgid "ObjectiveProgressDisplay.HeaderText"
+msgstr "Цели задания"
+
+msgid "ObjectiveProgressDisplay.OptionalObjectivePrefix"
+msgstr "*"
+
+msgid "ObjectiveProgressDisplay.ObjTimesString"
+msgstr "x"
+
+msgid "ObjectiveProgressDisplay.TextCutSuffix"
+msgstr "..."
+
+msgid "ObjectiveProgressDisplay.SpaceSeparator"
+msgstr " "
+
+msgid "ObjectiveProgressDisplay.PrimaryObjectivePrefix"
+msgstr "-"
+
+msgid "ScoreBoard_Assault.RemainingRoundTime"
+msgstr "Время до конца раунда:"
+
+msgid "ScoreBoard_Assault.CurrentRound"
+msgstr "Раунд:"
+
+msgid "ScoreBoard_Assault.RoundSeparator"
+msgstr "/"
+
+msgid "ScoreBoard_Assault.Defender"
+msgstr "( Защитник )"
+
+msgid "ScoreBoard_Assault.Attacker"
+msgstr "( Атакующий )"
+
+msgid "ScoreBoard_Assault.WaitForReinforcements"
+msgstr "   Вы погибли. Подкрепление через"
+
+msgid "ScoreBoard_Assault.WaitingToSpawnReinforcements"
+msgstr "Ожидание подкреплений..."
+
+msgid "ScoreBoard_Assault.AutoRespawn"
+msgstr "Автоматическое появление через..."
+
+msgid "ScoreBoard_Assault.YouWonRound"
+msgstr "Вы одержали победу в раунде!"
+
+msgid "ScoreBoard_Assault.YouLostRound"
+msgstr "Вы потерпели поражение в раунде."
+
+msgid "ScoreBoard_Assault.PracticeRoundOver"
+msgstr "Разминка завершена."
+
+msgid "Trigger_ASMessageTrigger.Message"
+msgstr "Моё сообщение"
+
+msgid "Weapon_Sentinel.ItemName"
+msgstr "Орудие Стража"
+
+msgid "Weapon_Turret_Minigun.ItemName"
+msgstr "Орудие Турели"

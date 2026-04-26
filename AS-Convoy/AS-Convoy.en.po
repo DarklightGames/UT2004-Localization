@@ -1,0 +1,243 @@
+msgid ""
+msgstr ""
+"Language: en\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain\n"
+"Content-Transfer-Encoding: 8bit; charset=UTF-8\n"
+
+msgid "Action_DISPLAYMESSAGE10.Message"
+msgstr "2..."
+
+msgid "Action_DISPLAYMESSAGE11.Message"
+msgstr "1..."
+
+msgid "Action_DISPLAYMESSAGE12.Message"
+msgstr "The doors are now open!"
+
+msgid "Action_DISPLAYMESSAGE4.Message"
+msgstr "The attackers have infiltrated the repair vessel!"
+
+msgid "Action_DISPLAYMESSAGE6.Message"
+msgstr "The attackers have reached the weapon trailer!"
+
+msgid "Action_DISPLAYMESSAGE7.Message"
+msgstr "5..."
+
+msgid "Action_DISPLAYMESSAGE8.Message"
+msgstr "4..."
+
+msgid "Action_DISPLAYMESSAGE9.Message"
+msgstr "3..."
+
+msgid "HoldObjective1.DestructionMessage"
+msgstr "The forward weapon cache has been stolen!"
+
+msgid "HoldObjective1.ObjectiveDescription"
+msgstr "Open the panel to advance closer."
+
+msgid "HoldObjective1.Objective_Info_Attacker"
+msgstr "Open the panel"
+
+msgid "HoldObjective1.Objective_Info_Defender"
+msgstr "Defend the panel"
+
+msgid "HoldObjective2.DestructionMessage"
+msgstr "The boarding platform has been extended!"
+
+msgid "HoldObjective2.ObjectiveDescription"
+msgstr "Extend the boarding platform to continue your advance."
+
+msgid "HoldObjective2.Objective_Info_Attacker"
+msgstr "Extend the boarding platform"
+
+msgid "HoldObjective2.Objective_Info_Defender"
+msgstr "Defend the boarding platform"
+
+msgid "HoldObjective3.DestructionMessage"
+msgstr "The N.E.X.U.S. missiles have been secured!"
+
+msgid "HoldObjective3.ObjectiveDescription"
+msgstr "Retrieve the N.E.X.U.S. missiles and your mission is complete!"
+
+msgid "HoldObjective3.Objective_Info_Attacker"
+msgstr "Retrieve the N.E.X.U.S. missiles"
+
+msgid "HoldObjective3.Objective_Info_Defender"
+msgstr "Defend the N.E.X.U.S. missiles"
+
+msgid "HoldObjective4.DestructionMessage"
+msgstr "Side doors have been opened!"
+
+msgid "HoldObjective4.ObjectiveDescription"
+msgstr "Use the side door switch in order to proceed"
+
+msgid "HoldObjective4.Objective_Info_Attacker"
+msgstr "Open the side doors"
+
+msgid "HoldObjective4.Objective_Info_Defender"
+msgstr "Defend the side door switch"
+
+msgid "HoldObjective5.DestructionMessage"
+msgstr "The explosives are in place!"
+
+msgid "HoldObjective5.ObjectiveDescription"
+msgstr "Place explosives on the rear door to gain access to the repair vessel."
+
+msgid "HoldObjective5.Objective_Info_Attacker"
+msgstr "Place explosives on the door"
+
+msgid "HoldObjective5.Objective_Info_Defender"
+msgstr "Defend the door"
+
+msgid "HoldObjective6.DestructionMessage"
+msgstr "Reinforcements are on the way!"
+
+msgid "HoldObjective6.ObjectiveDescription"
+msgstr "Open the rear door of the repair vessel to advance."
+
+msgid "HoldObjective6.Objective_Info_Attacker"
+msgstr "Open rear door"
+
+msgid "HoldObjective6.Objective_Info_Defender"
+msgstr "Defend rear door"
+
+msgid "InfoPod0.POD_Message"
+msgstr "! ! ! S T A N D    B A C K ! ! !"
+
+msgid "InfoPod19.POD_Message"
+msgstr "DROP DOWN HERE"
+
+msgid "InfoPod20.POD_Message"
+msgstr "DROP DOWN HERE"
+
+msgid "InfoPod21.POD_Message"
+msgstr "DROP DOWN HERE"
+
+msgid "InfoPod30.POD_Message"
+msgstr "! ! ! S T A N D    B A C K ! ! !"
+
+msgid "LevelInfo0.Title"
+msgstr "Convoy"
+
+msgid "LevelInfo9.Title"
+msgstr "Convoy"
+
+msgid "LevelSummary.Title"
+msgstr "Convoy"
+
+msgid "LevelSummary.Description"
+msgstr "This scenario is a recreation of the recovery of the N.E.X.U.S. prototype missiles by the NEG military, after they were stolen by the Hellions. NEG forces pinpointed the location of the cache due to a hidden homing device on these devastating weapons of mass destruction. The exact location of the missiles could only be pinpointed during the short period when they were being transferred from one location to another above ground on Taron, and the military had no choice but to strike at this time."
+
+msgid "SceneSubtitles0.SubTitles<0>"
+msgstr "This scenario is a recreation of the recovery of the N.E.X.U.S. prototype missiles by the NEG military, after they were stolen by the Hellions."
+
+msgid "SceneSubtitles0.SubTitles<1>"
+msgstr "NEG forces pinpointed the location of the cache due to a hidden homing device on these devastating weapons of mass destruction."
+
+msgid "SceneSubtitles0.SubTitles<2>"
+msgstr "The exact location of the missiles could only be pinpointed during the short period when they were being transferred from one location to another above ground on Taron, and the military had no choice but to strike at this time."
+
+msgid "SceneSubtitles0.SubTitles<3>"
+msgstr "The attackers must first make their way to the Hellions' boarding platform, manipulate the controls, and extend the platform to allow the advance to continue."
+
+msgid "SceneSubtitles0.SubTitles<5>"
+msgstr "At this point, it may be a good idea for the attackers to remove this control panel and convert the trailer circuitry to work for them instead of the Hellions. It will allow for a faster advance and an upgrade in weaponry."
+
+msgid "SceneSubtitles0.SubTitles<7>"
+msgstr "The attackers must cross the boarding platform, reach the rear door, and plant explosives on the door to gain access to the inside of the Hellion repair vessel."
+
+msgid "SceneSubtitles0.SubTitles<9>"
+msgstr "In order to make a quicker advance, open the rear doors of the Repair Vessel. This will allow the attackers to start much closer to the next objective."
+
+msgid "SceneSubtitles0.SubTitles<11>"
+msgstr "One word of caution. There is a gasoline tanker within the repair vessel, watch your fire or it may explode, making progress far more difficult."
+
+msgid "SceneSubtitles0.SubTitles<13>"
+msgstr "The attackers need to flip this switch in order to be able to proceed any further. This will allow them to control the side doors to proceed to the final objective."
+
+msgid "SceneSubtitles0.SubTitles<15>"
+msgstr "The attackers must make it to the weapon trailer. Once inside, they must hold this switch to retrieve the N.E.X.U.S. missiles."
+
+msgid "Trigger_ASMessageTrigger0.Message"
+msgstr "Air strike inbound! Seek shelter immediately!"
+
+msgid "TriggeredObjective0.DestructionMessage"
+msgstr "The N.E.X.U.S. trailer has been opened!"
+
+msgid "TriggeredObjective0.ObjectiveDescription"
+msgstr "Reach the N.E.X.U.S. missile trailer and open it"
+
+msgid "TriggeredObjective0.Objective_Info_Attacker"
+msgstr "Reach the N.E.X.U.S. missile trailer"
+
+msgid "TriggeredObjective0.Objective_Info_Defender"
+msgstr "Defend the N.E.X.U.S. missile trailer"
+
+msgid "Volume1.LocationName"
+msgstr "Attacker vehicle"
+
+msgid "Volume12.LocationName"
+msgstr "Rear sniper tower"
+
+msgid "Volume13.LocationName"
+msgstr "Rear sniper tower"
+
+msgid "Volume14.LocationName"
+msgstr "Minigun platform"
+
+msgid "Volume15.LocationName"
+msgstr "Minigun platform"
+
+msgid "Volume16.LocationName"
+msgstr "Forward sniping tower"
+
+msgid "Volume17.LocationName"
+msgstr "Forward sniping tower"
+
+msgid "Volume2.LocationName"
+msgstr "Cargo trailer"
+
+msgid "Volume3.LocationName"
+msgstr "Boarding platform vehicle"
+
+msgid "Volume4.LocationName"
+msgstr "Forward weapon cache"
+
+msgid "Volume5.LocationName"
+msgstr "Pipe trailer"
+
+msgid "Volume6.LocationName"
+msgstr "Weapon trailer vehicle"
+
+msgid "Volume7.LocationName"
+msgstr "Weapon trailer roof"
+
+msgid "Volume8.LocationName"
+msgstr "Boarding platform"
+
+msgid "Volume9.LocationName"
+msgstr "Boarding platform"
+
+msgid "ZoneInfo1.LocationName"
+msgstr "Outside"
+
+msgid "ZoneInfo2.LocationName"
+msgstr "Repair vessel bridge"
+
+msgid "ZoneInfo3.LocationName"
+msgstr "Repair vessel upper deck"
+
+msgid "ZoneInfo4.LocationName"
+msgstr "Repair vessel upper deck"
+
+msgid "ZoneInfo6.LocationName"
+msgstr "Door"
+
+msgid "ZoneInfo7.LocationName"
+msgstr "Repair vessel"
+
+msgid "ZoneInfo8.LocationName"
+msgstr "Weapon trailer inside"
+
+msgid "ZoneInfo9.LocationName"
+msgstr "Outside"

@@ -1,0 +1,156 @@
+msgid ""
+msgstr ""
+"Language: ru\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain\n"
+"Content-Transfer-Encoding: 8bit; charset=UTF-8\n"
+
+msgid "LevelInfo0.Title"
+msgstr "Urban"
+
+msgid "LevelSummary.Title"
+msgstr "Urban"
+
+msgid "LevelSummary.Description"
+msgstr "Ранее являясь вершиной современной цивилизации, этот плотно застроенный городской центр стал жертвой преступности, коррупции и гражданской войны. Ныне опустевший, он стал пристанищем для беззакония и криминального подполья. Организаторы LMC ухватились за возможность владеть этим престижным участком недвижимости. Вместо того чтобы сровнять территорию с землёй и построить новую арену, они решили доверить демонтаж самим бойцам арены."
+
+msgid "Volume0.LocationName"
+msgstr "База Синих"
+
+msgid "Volume2.LocationName"
+msgstr "Центральный узел (5)"
+
+msgid "Volume3.LocationName"
+msgstr "Главный узел Синих (3)"
+
+msgid "Volume4.LocationName"
+msgstr "Подземный узел Синих (2)"
+
+msgid "Volume5.LocationName"
+msgstr "Узел Левиафана Синих (7)"
+
+msgid "Volume6.LocationName"
+msgstr "База Красных"
+
+msgid "Volume7.LocationName"
+msgstr "Главный узел Красных (4)"
+
+msgid "Volume8.LocationName"
+msgstr "Подземный узел Красных (1)"
+
+msgid "Volume9.LocationName"
+msgstr "Узел Левиафана Красных (6)"
+
+msgid "ZoneInfo0.LocationName"
+msgstr "Канализация"
+
+msgid "ZoneInfo10.LocationName"
+msgstr "Кодл авеню (Запад)"
+
+msgid "ZoneInfo11.LocationName"
+msgstr "Восточные руины"
+
+msgid "ZoneInfo12.LocationName"
+msgstr "Кодл авеню (Восток)"
+
+msgid "ZoneInfo13.LocationName"
+msgstr "Кодл авеню (Восток)"
+
+msgid "ZoneInfo14.LocationName"
+msgstr "Бульвар Блезински"
+
+msgid "ZoneInfo15.LocationName"
+msgstr "Вход на базу Синих"
+
+msgid "ZoneInfo16.LocationName"
+msgstr "Вход на базу Синих"
+
+msgid "ZoneInfo17.LocationName"
+msgstr "Вход на базу Синих"
+
+msgid "ZoneInfo18.LocationName"
+msgstr "Вход на базу Синих"
+
+msgid "ZoneInfo2.LocationName"
+msgstr "Внутренний двор Левиафана Синих"
+
+msgid "ZoneInfo20.LocationName"
+msgstr "Бульвар Блезински (Восток)"
+
+msgid "ZoneInfo21.LocationName"
+msgstr "Западные руины"
+
+msgid "ZoneInfo22.LocationName"
+msgstr "Бульвар Блезински (Запад)"
+
+msgid "ZoneInfo23.LocationName"
+msgstr "Бульвар Блезински (Запад)"
+
+msgid "ZoneInfo24.LocationName"
+msgstr "Внутренний двор Левиафана Красных"
+
+msgid "ZoneInfo25.LocationName"
+msgstr "Спуск в метро Красных"
+
+msgid "ZoneInfo26.LocationName"
+msgstr "Метро Синих"
+
+msgid "ZoneInfo27.LocationName"
+msgstr "Метро Синих"
+
+msgid "ZoneInfo28.LocationName"
+msgstr "Передовая база Синих"
+
+msgid "ZoneInfo29.LocationName"
+msgstr "Энергоядро Синих"
+
+msgid "ZoneInfo3.LocationName"
+msgstr "Посад. площадка Раптора"
+
+msgid "ZoneInfo30.LocationName"
+msgstr "Точка сброса (Северо-Запад)"
+
+msgid "ZoneInfo31.LocationName"
+msgstr "Точка сброса (Юго-Запад)"
+
+msgid "ZoneInfo32.LocationName"
+msgstr "Метро Красных"
+
+msgid "ZoneInfo33.LocationName"
+msgstr "Метро Красных"
+
+msgid "ZoneInfo34.LocationName"
+msgstr "Передовая база Красных"
+
+msgid "ZoneInfo35.LocationName"
+msgstr "Энергоядро Красных"
+
+msgid "ZoneInfo36.LocationName"
+msgstr "Точка сброса (Юго-Восток)"
+
+msgid "ZoneInfo37.LocationName"
+msgstr "Точка сброса (Северо-Восток)"
+
+msgid "ZoneInfo38.LocationName"
+msgstr "Канализация"
+
+msgid "ZoneInfo4.LocationName"
+msgstr "Кодл авеню"
+
+msgid "ZoneInfo40.LocationName"
+msgstr "Канализация"
+
+msgid "ZoneInfo5.LocationName"
+msgstr "Вход на базу Красных"
+
+msgid "ZoneInfo6.LocationName"
+msgstr "Вход на базу Красных"
+
+msgid "ZoneInfo7.LocationName"
+msgstr "Вход на базу Красных"
+
+msgid "ZoneInfo8.LocationName"
+msgstr "Вход на базу Красных"
+
+msgid "ZoneInfo9.LocationName"
+msgstr "Спуск в метро Синих"

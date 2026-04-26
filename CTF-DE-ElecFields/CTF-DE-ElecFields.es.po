@@ -1,0 +1,105 @@
+msgid ""
+msgstr ""
+"Language: es\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain\n"
+"Content-Transfer-Encoding: 8bit; charset=UTF-8\n"
+
+msgid "LevelInfo0.Title"
+msgstr "Campos Eléctricos"
+
+msgid "LevelSummary.Title"
+msgstr "Campos Eléctricos"
+
+msgid "LevelSummary.Description"
+msgstr "Desde su presentación en la pasada temporada, las torres estáticas del curso de Marakan han probado ser uno de los lugares más populares de los Torneos. Mientras los participantes se abren camino sangrientamente hasta la victoria, se revela la auténtica naturaleza de los gladiadores modernos. Sin embargo, ya sea que los combatientes compitan en competiciones de tipo CLB o Carrera de bombardeo, deberán tener en cuenta una cosa mientras combaten en los venenosos cielos del Purgatorio: el camino hacia abajo es realmente largo."
+
+msgid "Volume0.LocationName"
+msgstr "Frente Azul"
+
+msgid "Volume1.LocationName"
+msgstr "Zona de Reaparición Azul"
+
+msgid "Volume10.LocationName"
+msgstr "Rampa de Base Roja"
+
+msgid "Volume11.LocationName"
+msgstr "Rampa de Base Roja"
+
+msgid "Volume12.LocationName"
+msgstr "Rampa Inferior Frontal Azul"
+
+msgid "Volume13.LocationName"
+msgstr "Rampa Inferior Frontal Roja"
+
+msgid "Volume14.LocationName"
+msgstr "Rampa Inferior Frontal Azul"
+
+msgid "Volume15.LocationName"
+msgstr "Rampa Inferior Frontal Azul"
+
+msgid "Volume16.LocationName"
+msgstr "Rampa Inferior Frontal Roja"
+
+msgid "Volume17.LocationName"
+msgstr "Rampa Inferior Frontal Roja"
+
+msgid "Volume18.LocationName"
+msgstr "Zona Media Superior"
+
+msgid "Volume19.LocationName"
+msgstr "Área de la Torre"
+
+msgid "Volume2.LocationName"
+msgstr "Zona Media Inferior"
+
+msgid "Volume20.LocationName"
+msgstr "Rampa Superior Frontal Azul"
+
+msgid "Volume21.LocationName"
+msgstr "Rampa Superior Frontal Azul"
+
+msgid "Volume22.LocationName"
+msgstr "Rampa Superior Frontal Azul"
+
+msgid "Volume23.LocationName"
+msgstr "Rampa Superior Frontal Roja"
+
+msgid "Volume24.LocationName"
+msgstr "Rampa Superior Frontal Roja"
+
+msgid "Volume25.LocationName"
+msgstr "Rampa Superior Frontal Roja"
+
+msgid "Volume26.LocationName"
+msgstr "Rampa Inferior Frontal Roja"
+
+msgid "Volume27.LocationName"
+msgstr "Rampa Inferior Frontal Azul"
+
+msgid "Volume28.LocationName"
+msgstr "Base Azul"
+
+msgid "Volume3.LocationName"
+msgstr "Zona de Reaparición Roja"
+
+msgid "Volume4.LocationName"
+msgstr "Frente Rojo"
+
+msgid "Volume5.LocationName"
+msgstr "Rampa de Base Azul"
+
+msgid "Volume6.LocationName"
+msgstr "Rampa de Base Azul"
+
+msgid "Volume7.LocationName"
+msgstr "Base Roja"
+
+msgid "Volume8.LocationName"
+msgstr "Frente Rojo"
+
+msgid "Volume9.LocationName"
+msgstr "Frente Azul"
+
+msgid "ZoneInfo0.LocationName"
+msgstr "Exteriores"

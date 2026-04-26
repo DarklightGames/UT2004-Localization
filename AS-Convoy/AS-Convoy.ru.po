@@ -1,0 +1,243 @@
+msgid ""
+msgstr ""
+"Language: ru\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain\n"
+"Content-Transfer-Encoding: 8bit; charset=UTF-8\n"
+
+msgid "Action_DISPLAYMESSAGE10.Message"
+msgstr "2..."
+
+msgid "Action_DISPLAYMESSAGE11.Message"
+msgstr "1..."
+
+msgid "Action_DISPLAYMESSAGE12.Message"
+msgstr "Двери открыты!"
+
+msgid "Action_DISPLAYMESSAGE4.Message"
+msgstr "Атакующие на борту ремонтного корабля!"
+
+msgid "Action_DISPLAYMESSAGE6.Message"
+msgstr "Атакующие достигли оружейного трейлера!"
+
+msgid "Action_DISPLAYMESSAGE7.Message"
+msgstr "5..."
+
+msgid "Action_DISPLAYMESSAGE8.Message"
+msgstr "4..."
+
+msgid "Action_DISPLAYMESSAGE9.Message"
+msgstr "3..."
+
+msgid "HoldObjective1.DestructionMessage"
+msgstr "Передовой оружейный склад перешёл под контроль противника!"
+
+msgid "HoldObjective1.ObjectiveDescription"
+msgstr "Вскройте панель для дальнейшего продвижения."
+
+msgid "HoldObjective1.Objective_Info_Attacker"
+msgstr "Вскройте панель"
+
+msgid "HoldObjective1.Objective_Info_Defender"
+msgstr "Защищайте панель"
+
+msgid "HoldObjective2.DestructionMessage"
+msgstr "Абордажная платформа выдвинута!"
+
+msgid "HoldObjective2.ObjectiveDescription"
+msgstr "Выдвиньте абордажную платформу для продолжения наступления.."
+
+msgid "HoldObjective2.Objective_Info_Attacker"
+msgstr "Выдвиньте абордажную платформу"
+
+msgid "HoldObjective2.Objective_Info_Defender"
+msgstr "Защищайте абордажную платформу"
+
+msgid "HoldObjective3.DestructionMessage"
+msgstr "Ракеты N.E.X.U.S. взяты под контроль!"
+
+msgid "HoldObjective3.ObjectiveDescription"
+msgstr "Захватите ракеты N.E.X.U.S. для успешного завершения задания!"
+
+msgid "HoldObjective3.Objective_Info_Attacker"
+msgstr "Захватите ракеты N.E.X.U.S."
+
+msgid "HoldObjective3.Objective_Info_Defender"
+msgstr "Защищайте ракеты N.E.X.U.S."
+
+msgid "HoldObjective4.DestructionMessage"
+msgstr "Боковые двери разблокированы!"
+
+msgid "HoldObjective4.ObjectiveDescription"
+msgstr "Используйте переключатель боковой двери для продолжения."
+
+msgid "HoldObjective4.Objective_Info_Attacker"
+msgstr "Откройте боковые двери"
+
+msgid "HoldObjective4.Objective_Info_Defender"
+msgstr "Защищайте переключатель боковых дверей"
+
+msgid "HoldObjective5.DestructionMessage"
+msgstr "Взрывчатка установлена!"
+
+msgid "HoldObjective5.ObjectiveDescription"
+msgstr "Заминируйте заднюю дверь, чтобы прорваться на ремонтное судно."
+
+msgid "HoldObjective5.Objective_Info_Attacker"
+msgstr "Установите взрывчатку"
+
+msgid "HoldObjective5.Objective_Info_Defender"
+msgstr "Обороняйте дверь"
+
+msgid "HoldObjective6.DestructionMessage"
+msgstr "Подкрепления на подходе!"
+
+msgid "HoldObjective6.ObjectiveDescription"
+msgstr "Откройте заднюю дверь ремонтного судна для продвижения."
+
+msgid "HoldObjective6.Objective_Info_Attacker"
+msgstr "Вскройте дверь"
+
+msgid "HoldObjective6.Objective_Info_Defender"
+msgstr "Обороняйте дверь"
+
+msgid "InfoPod0.POD_Message"
+msgstr "! ! ! В С Е М    Н А З А Д ! ! !"
+
+msgid "InfoPod19.POD_Message"
+msgstr "СПУСК ЗДЕСЬ"
+
+msgid "InfoPod20.POD_Message"
+msgstr "СПУСК ЗДЕСЬ"
+
+msgid "InfoPod21.POD_Message"
+msgstr "СПУСК ЗДЕСЬ"
+
+msgid "InfoPod30.POD_Message"
+msgstr "! ! ! В С Е М    Н А З А Д ! ! !"
+
+msgid "LevelInfo0.Title"
+msgstr "Convoy"
+
+msgid "LevelInfo9.Title"
+msgstr "Convoy"
+
+msgid "LevelSummary.Title"
+msgstr "Convoy"
+
+msgid "LevelSummary.Description"
+msgstr "Данный сценарий воссоздаёт операцию N.E.G. по возвращению прототипов ракет N.E.X.U.S., похищенных кланом Hellions. Силы N.E.G. обнаружили местоположение схрона благодаря скрытому радиомаяку, установленному на этих разрушительных видах оружия массового поражения. Точное местоположение ракет удалось определить лишь в короткий промежуток времени, когда их перевозили по поверхности планеты Тарон, поэтому у военных не оставалось иного выбора, кроме как атаковать немедленно."
+
+msgid "SceneSubtitles0.SubTitles<0>"
+msgstr "Данный сценарий воссоздаёт операцию N.E.G. по возвращению прототипов ракет N.E.X.U.S., похищенных кланом Hellions."
+
+msgid "SceneSubtitles0.SubTitles<1>"
+msgstr "Силы N.E.G. обнаружили местоположение схрона благодаря скрытому маяку на этих разрушительных ракетах."
+
+msgid "SceneSubtitles0.SubTitles<2>"
+msgstr "Ракеты удалось засечь лишь в короткий период их транспортировки по поверхности планеты Тарон, поэтому военным пришлось атаковать немедленно."
+
+msgid "SceneSubtitles0.SubTitles<3>"
+msgstr "Атакующим необходимо добраться до абордажной платформы Hellions, найти пульт управления и выдвинуть платформу для дальнейшего продвижения."
+
+msgid "SceneSubtitles0.SubTitles<5>"
+msgstr "Рекомендуется взломать эту панель управления и перенастроить электронику трейлера на сторону N.E.G. Это позволит ускорить продвижение и получить доступ к улучшенному вооружению."
+
+msgid "SceneSubtitles0.SubTitles<7>"
+msgstr "Пересеките абордажную платформу, доберитесь до кормового люка и установите взрывчатку, чтобы проникнуть внутрь ремонтного судна Hellions."
+
+msgid "SceneSubtitles0.SubTitles<9>"
+msgstr "Чтобы ускорить наступление, откройте кормовые шлюзы ремонтного судна — это позволит возрождаться намного ближе к следующей цели."
+
+msgid "SceneSubtitles0.SubTitles<11>"
+msgstr "Осторожно! Внутри судна находится бензовоз. Следите за огнем: взрыв цистерны значительно затруднит продвижение."
+
+msgid "SceneSubtitles0.SubTitles<13>"
+msgstr "Активируйте этот переключатель, чтобы открыть боковые двери и продолжить движение к финальной цели."
+
+msgid "SceneSubtitles0.SubTitles<15>"
+msgstr "Прорвитесь к оружейному трейлеру. Оказавшись внутри, удерживайте переключатель, чтобы забрать ракеты N.E.X.U.S."
+
+msgid "Trigger_ASMessageTrigger0.Message"
+msgstr "Авиаудар! Срочно найдите укрытие!"
+
+msgid "TriggeredObjective0.DestructionMessage"
+msgstr "Трейлер с грузом N.E.X.U.S. вскрыт!"
+
+msgid "TriggeredObjective0.ObjectiveDescription"
+msgstr "Доберитесь до трейлера с ракетами N.E.X.U.S. и откройте его"
+
+msgid "TriggeredObjective0.Objective_Info_Attacker"
+msgstr "Доберитесь до трейлера с ракетами N.E.X.U.S."
+
+msgid "TriggeredObjective0.Objective_Info_Defender"
+msgstr "Защищайте трейлер с ракетами N.E.X.U.S."
+
+msgid "Volume1.LocationName"
+msgstr "Транспорт атакующих"
+
+msgid "Volume12.LocationName"
+msgstr "Кормовая снайперская позиция"
+
+msgid "Volume13.LocationName"
+msgstr "Кормовая снайперская позиция"
+
+msgid "Volume14.LocationName"
+msgstr "Платформа с Миниганом"
+
+msgid "Volume15.LocationName"
+msgstr "Платформа с Миниганом"
+
+msgid "Volume16.LocationName"
+msgstr "Передовая снайперская позиция"
+
+msgid "Volume17.LocationName"
+msgstr "Передовая снайперская позиция"
+
+msgid "Volume2.LocationName"
+msgstr "Грузовой трейлер"
+
+msgid "Volume3.LocationName"
+msgstr "Транспортная абордажная платформа"
+
+msgid "Volume4.LocationName"
+msgstr "Передовой склад вооружения"
+
+msgid "Volume5.LocationName"
+msgstr "Прицеп с трубами"
+
+msgid "Volume6.LocationName"
+msgstr "Трейлер с вооружением"
+
+msgid "Volume7.LocationName"
+msgstr "Крыша трейлера с вооружением"
+
+msgid "Volume8.LocationName"
+msgstr "Абордажная платформа"
+
+msgid "Volume9.LocationName"
+msgstr "Абордажная платформа"
+
+msgid "ZoneInfo1.LocationName"
+msgstr "Снаружи"
+
+msgid "ZoneInfo2.LocationName"
+msgstr "Мостик ремонтного судна"
+
+msgid "ZoneInfo3.LocationName"
+msgstr "Верхняя палуба ремонтного судна"
+
+msgid "ZoneInfo4.LocationName"
+msgstr "Верхняя палуба ремонтного судна"
+
+msgid "ZoneInfo6.LocationName"
+msgstr "Дверь"
+
+msgid "ZoneInfo7.LocationName"
+msgstr "Ремонтное судно"
+
+msgid "ZoneInfo8.LocationName"
+msgstr "Трейлер с вооружением (внутри)"
+
+msgid "ZoneInfo9.LocationName"
+msgstr "Снаружи"

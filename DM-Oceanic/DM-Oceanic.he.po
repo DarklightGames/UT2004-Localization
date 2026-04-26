@@ -1,0 +1,51 @@
+msgid ""
+msgstr ""
+"Language: he\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain\n"
+"Content-Transfer-Encoding: 8bit; charset=UTF-8\n"
+
+msgid "LevelInfo0.Title"
+msgstr "Oceanic"
+
+msgid "LevelSummary.Title"
+msgstr "Oceanic"
+
+msgid "ZoneInfo0.LocationName"
+msgstr "ןוילעה עצמאה"
+
+msgid "ZoneInfo1.LocationName"
+msgstr "L 1 ןורדסמ"
+
+msgid "ZoneInfo10.LocationName"
+msgstr "Shock Rifle-ה רוזא"
+
+msgid "ZoneInfo11.LocationName"
+msgstr "Shock Rifle-ה רוזא"
+
+msgid "ZoneInfo12.LocationName"
+msgstr "Flak Cannon-ה רוזא"
+
+msgid "ZoneInfo13.LocationName"
+msgstr "Rocket Launcher-ה רדח"
+
+msgid "ZoneInfo2.LocationName"
+msgstr "ןוילעה עצמאה"
+
+msgid "ZoneInfo3.LocationName"
+msgstr "ןותחתה עצמאה"
+
+msgid "ZoneInfo4.LocationName"
+msgstr "ןוילעה עצמאה"
+
+msgid "ZoneInfo6.LocationName"
+msgstr "Minigun-ה רוזא"
+
+msgid "ZoneInfo7.LocationName"
+msgstr "יעצמאה רדחה"
+
+msgid "ZoneInfo8.LocationName"
+msgstr "L 2 ןורדסמ"
+
+msgid "ZoneInfo9.LocationName"
+msgstr "ןותחתה עצמאה"

@@ -1,0 +1,75 @@
+msgid ""
+msgstr ""
+"Language: es\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain\n"
+"Content-Transfer-Encoding: 8bit; charset=UTF-8\n"
+
+msgid "LevelInfo0.Title"
+msgstr "Corrugación"
+
+msgid "LevelSummary.Title"
+msgstr "Corrugación"
+
+msgid "LevelSummary.Description"
+msgstr "Tras muchos años de batalla de torneo, este estadio está empezando a consumirse por los sucesivos impactos de los cohetes y los rifles de choque. Añade tu contribución para terminar de destruirlo."
+
+msgid "ZoneInfo1.LocationName"
+msgstr "Zona de Incinerador"
+
+msgid "ZoneInfo10.LocationName"
+msgstr "Zona Oeste"
+
+msgid "ZoneInfo11.LocationName"
+msgstr "Entrada a la Alcantarilla"
+
+msgid "ZoneInfo12.LocationName"
+msgstr "Zona de Alcantarilla Este"
+
+msgid "ZoneInfo13.LocationName"
+msgstr "Zona Sur"
+
+msgid "ZoneInfo14.LocationName"
+msgstr "Zona de Alcantarilla Este"
+
+msgid "ZoneInfo15.LocationName"
+msgstr "Atrio"
+
+msgid "ZoneInfo16.LocationName"
+msgstr "Zona de Incinerador"
+
+msgid "ZoneInfo17.LocationName"
+msgstr "Escalera Norte"
+
+msgid "ZoneInfo18.LocationName"
+msgstr "Corredor Este"
+
+msgid "ZoneInfo19.LocationName"
+msgstr "Zona Este"
+
+msgid "ZoneInfo2.LocationName"
+msgstr "Alcantarilla Central"
+
+msgid "ZoneInfo20.LocationName"
+msgstr "Zona Alcantarilla Sur"
+
+msgid "ZoneInfo3.LocationName"
+msgstr "Hueco del Ascensor Oeste"
+
+msgid "ZoneInfo4.LocationName"
+msgstr "Alcantarilla Sudeste"
+
+msgid "ZoneInfo5.LocationName"
+msgstr "Corredor Curvado SudOeste"
+
+msgid "ZoneInfo6.LocationName"
+msgstr "Zona Este"
+
+msgid "ZoneInfo7.LocationName"
+msgstr "Zona Central"
+
+msgid "ZoneInfo8.LocationName"
+msgstr "Corredor Curvado Este"
+
+msgid "ZoneInfo9.LocationName"
+msgstr "Zona de Bombeo"

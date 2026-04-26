@@ -1,0 +1,30 @@
+msgid ""
+msgstr ""
+"Language: es\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain\n"
+"Content-Transfer-Encoding: 8bit; charset=UTF-8\n"
+
+msgid "LevelInfo0.Title"
+msgstr "Desierto Árido"
+
+msgid "LevelSummary.Title"
+msgstr "Desierto Árido"
+
+msgid "LevelSummary.Description"
+msgstr "El camino termina aquí. Solo las puntas salientes de las antiguas mesetas te protegerán de los elementos... y en este caso, los elementos son los proyectiles de los tanques."
+
+msgid "ZoneInfo0.LocationName"
+msgstr "Garage Rojo Principal"
+
+msgid "ZoneInfo1.LocationName"
+msgstr "Exterior"
+
+msgid "ZoneInfo2.LocationName"
+msgstr "Garage Rojo Principal"
+
+msgid "ZoneInfo3.LocationName"
+msgstr "Garage Azul Principal"
+
+msgid "ZoneInfo4.LocationName"
+msgstr "Garage Azul Principal"

@@ -1,0 +1,51 @@
+msgid ""
+msgstr ""
+"Language: es\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain\n"
+"Content-Transfer-Encoding: 8bit; charset=UTF-8\n"
+
+msgid "LevelInfo0.Title"
+msgstr "Mezclador"
+
+msgid "LevelSummary.Title"
+msgstr "Mezclador"
+
+msgid "LevelSummary.Description"
+msgstr "Aquí solo olerás muerte y el humo de las armas."
+
+msgid "ZoneInfo0.LocationName"
+msgstr "Tubería"
+
+msgid "ZoneInfo1.LocationName"
+msgstr "Cámara de Escudo"
+
+msgid "ZoneInfo10.LocationName"
+msgstr "Ametralladora"
+
+msgid "ZoneInfo11.LocationName"
+msgstr "Lanzacohetes"
+
+msgid "ZoneInfo12.LocationName"
+msgstr "Doble Daño"
+
+msgid "ZoneInfo13.LocationName"
+msgstr "Ascensor"
+
+msgid "ZoneInfo14.LocationName"
+msgstr "Ascensor"
+
+msgid "ZoneInfo3.LocationName"
+msgstr "Tuberías"
+
+msgid "ZoneInfo5.LocationName"
+msgstr "Arma Eléctrica"
+
+msgid "ZoneInfo6.LocationName"
+msgstr "Arma Enlazadora"
+
+msgid "ZoneInfo7.LocationName"
+msgstr "Sótano"
+
+msgid "ZoneInfo9.LocationName"
+msgstr "Rifle de Choque"

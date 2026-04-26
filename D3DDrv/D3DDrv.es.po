@@ -1,0 +1,27 @@
+msgid ""
+msgstr ""
+"Language: es\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain\n"
+"Content-Transfer-Encoding: 8bit; charset=UTF-8\n"
+
+msgid "Public.Object"
+msgstr "(Name=D3DDrv.D3DRenderDevice,Class=Class,MetaClass=Engine.RenderDevice,Autodetect=)"
+
+msgid "Public.Preferences.Caption"
+msgstr "Direct3D"
+
+msgid "Public.Preferences.Parent"
+msgstr "Rendering"
+
+msgid "Public.Preferences.Class"
+msgstr "D3DDrv.D3DRenderDevice"
+
+msgid "Public.Preferences.Immediate"
+msgstr "True"
+
+msgid "D3DRenderDevice.ClassCaption"
+msgstr "Direct3D"
+
+msgid "D3DRenderDevice.AskInstalled"
+msgstr "¿Quieres usar Direct3D?"

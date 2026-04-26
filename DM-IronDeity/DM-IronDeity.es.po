@@ -1,0 +1,51 @@
+msgid ""
+msgstr ""
+"Language: es\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain\n"
+"Content-Transfer-Encoding: 8bit; charset=UTF-8\n"
+
+msgid "LevelInfo0.Title"
+msgstr "Deidad de Hierro"
+
+msgid "LevelSummary.Title"
+msgstr "Deidad de Hierro"
+
+msgid "LevelSummary.Description"
+msgstr "Este estadio grande e imponente es más apropiado para dos equipos de combatientes de tamaño medio. Procura que no te pillen corriendo por la estrecha sala del ventilador y asegúrate de controlar el Doble Daño. Por último, ¡estate atento al Redentor oculto!"
+
+msgid "ZoneInfo0.LocationName"
+msgstr "Cerca del Arma Eléctrica"
+
+msgid "ZoneInfo1.LocationName"
+msgstr "Rampa Inferior"
+
+msgid "ZoneInfo10.LocationName"
+msgstr "Sala de Bajo FPS"
+
+msgid "ZoneInfo11.LocationName"
+msgstr "Cerca del Doble Daño"
+
+msgid "ZoneInfo12.LocationName"
+msgstr "Armario"
+
+msgid "ZoneInfo2.LocationName"
+msgstr "Cerca del Arma Enlazadora"
+
+msgid "ZoneInfo3.LocationName"
+msgstr "Ametralladora"
+
+msgid "ZoneInfo4.LocationName"
+msgstr "Doble Daño"
+
+msgid "ZoneInfo5.LocationName"
+msgstr "Sala de Antiaéreo"
+
+msgid "ZoneInfo7.LocationName"
+msgstr "Cuarto de Baño"
+
+msgid "ZoneInfo8.LocationName"
+msgstr "Armario"
+
+msgid "ZoneInfo9.LocationName"
+msgstr "Cerca del Rifle de Choque"

@@ -1,0 +1,177 @@
+msgid ""
+msgstr ""
+"Language: en\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain\n"
+"Content-Transfer-Encoding: 8bit; charset=UTF-8\n"
+
+msgid "ASOBJ_EnergyCore_Delivery0.DestructionMessage"
+msgstr "Vehicle has been repaired!"
+
+msgid "ASOBJ_EnergyCore_Delivery0.ObjectiveDescription"
+msgstr "Deliver the Power Core to repair the vehicle."
+
+msgid "ASOBJ_EnergyCore_Delivery0.Objective_Info_Attacker"
+msgstr "Return the Core to the vehicle"
+
+msgid "ASOBJ_EnergyCore_Delivery0.Objective_Info_Defender"
+msgstr "Prevent the Attackers from returning the Core"
+
+msgid "ASOBJ_EnergyCore_Spawn0.ObjectiveDescription"
+msgstr "You need to pick up the Energy Core and return it to your vehicle in order to repair it."
+
+msgid "ASOBJ_EnergyCore_Spawn0.Objective_Info_Attacker"
+msgstr "Find the Energy Core"
+
+msgid "ASOBJ_EnergyCore_Spawn0.Objective_Info_Defender"
+msgstr "Protect the Energy Core"
+
+msgid "HoldObjective0.DestructionMessage"
+msgstr "Checkpoint gate opened!"
+
+msgid "HoldObjective0.ObjectiveDescription"
+msgstr "Stand at the switch to open the gate."
+
+msgid "HoldObjective0.Objective_Info_Attacker"
+msgstr "Open the checkpoint gate"
+
+msgid "HoldObjective0.Objective_Info_Defender"
+msgstr "Protect the checkpoint switch."
+
+msgid "HoldObjective1.DestructionMessage"
+msgstr "Drawbridge is down!"
+
+msgid "HoldObjective1.ObjectiveDescription"
+msgstr "Stand at the switch to lower the bridge."
+
+msgid "HoldObjective1.Objective_Info_Attacker"
+msgstr "Lower the bridge"
+
+msgid "HoldObjective1.Objective_Info_Defender"
+msgstr "Defend the bridge switch"
+
+msgid "LevelInfo0.Title"
+msgstr "Junkyard Escape"
+
+msgid "LevelSummary.Title"
+msgstr "Junkyard Escape"
+
+msgid "LevelSummary.Description"
+msgstr "This scenario is based on an infamous episode of a popular Holovision program. In the original episode, two teams of mechanics were competing to make their vehicle operational and escape the junkyard. The unexpected twist occurred when the losing team pulled out some makeshift weapons and pounded the other team into oblivion before they could make their escape. Since there was no explicit rule forbidding violence in the competition, they were declared the winners, and a new Tournament classic was born."
+
+msgid "ProximityObjective0.DestructionMessage"
+msgstr "Attackers escaped from the Junkyard!"
+
+msgid "ProximityObjective0.ObjectiveDescription"
+msgstr "Escape from the Junkyard."
+
+msgid "ProximityObjective0.Objective_Info_Attacker"
+msgstr "Proceed to the main gates"
+
+msgid "ProximityObjective0.Objective_Info_Defender"
+msgstr "Protect the main gates"
+
+msgid "ProximityObjective2.DestructionMessage"
+msgstr "Bridge has been crossed!"
+
+msgid "ProximityObjective2.ObjectiveDescription"
+msgstr "Cross the bridge to progress."
+
+msgid "ProximityObjective2.Objective_Info_Attacker"
+msgstr "Cross the bridge"
+
+msgid "ProximityObjective2.Objective_Info_Defender"
+msgstr "Defend the bridge"
+
+msgid "ProximityObjective3.DestructionMessage"
+msgstr "Checkpoint secured!"
+
+msgid "ProximityObjective3.ObjectiveDescription"
+msgstr "Secure the checkpoint to progress."
+
+msgid "ProximityObjective3.Objective_Info_Attacker"
+msgstr "Secure the checkpoint"
+
+msgid "ProximityObjective3.Objective_Info_Defender"
+msgstr "Protect the checkpoint"
+
+msgid "SceneSubtitles0.SubTitles<0>"
+msgstr "This scenario is based on an infamous episode of a popular Holovision program."
+
+msgid "SceneSubtitles0.SubTitles<1>"
+msgstr "In the original episode, two teams of mechanics were competing to make their vehicle operational and escape the junkyard."
+
+msgid "SceneSubtitles0.SubTitles<2>"
+msgstr "The unexpected twist occurred when the losing team pulled out some makeshift weapons and pounded the other team into oblivion before they could make their escape."
+
+msgid "SceneSubtitles0.SubTitles<3>"
+msgstr "Since there was no explicit rule forbidding violence in the competition, they were declared the winners, and a new Tournament classic was born."
+
+msgid "SceneSubtitles0.SubTitles<4>"
+msgstr "You must find and return the vehicle energy core which is in the interior of the junkyard, and return it to your vehicle."
+
+msgid "SceneSubtitles0.SubTitles<5>"
+msgstr "Once your vehicle is operational, you must drive it through the junkyard and out through the main gate."
+
+msgid "SceneSubtitles0.SubTitles<6>"
+msgstr "To cross the drawbridge, you must lower it by pressing this lever."
+
+msgid "SceneSubtitles0.SubTitles<7>"
+msgstr "Once the bridge is crossed, you must now reach the check point."
+
+msgid "SceneSubtitles0.SubTitles<8>"
+msgstr "You can do so, by following this path and opening the gates to the checkpoint."
+
+msgid "SceneSubtitles0.SubTitles<9>"
+msgstr "It is also possible to use this magnet. While being a much shorter path, it is more risky and exposed."
+
+msgid "SceneSubtitles0.SubTitles<10>"
+msgstr "Once the checkpoint is reached, make your way to the main gate in order to escape."
+
+msgid "Volume10.LocationName"
+msgstr "Magnet hill"
+
+msgid "Volume11.LocationName"
+msgstr "Magnet shortcut"
+
+msgid "Volume12.LocationName"
+msgstr "Pipe stack"
+
+msgid "Volume13.LocationName"
+msgstr "Junk tunnel"
+
+msgid "Volume14.LocationName"
+msgstr "Car crusher"
+
+msgid "Volume15.LocationName"
+msgstr "Drive-In"
+
+msgid "Volume16.LocationName"
+msgstr "Checkpoint"
+
+msgid "Volume17.LocationName"
+msgstr "Bathing"
+
+msgid "Volume18.LocationName"
+msgstr "Communication tower"
+
+msgid "Volume19.LocationName"
+msgstr "Main gate"
+
+msgid "Volume4.LocationName"
+msgstr "Core tower"
+
+msgid "Volume5.LocationName"
+msgstr "Defense hill"
+
+msgid "Volume7.LocationName"
+msgstr "Bridge"
+
+msgid "Volume8.LocationName"
+msgstr "Garage"
+
+msgid "Volume9.LocationName"
+msgstr "Fire pit"
+
+msgid "ZoneInfo1.LocationName"
+msgstr "Junkyard"

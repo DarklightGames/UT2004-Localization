@@ -1,0 +1,42 @@
+msgid ""
+msgstr ""
+"Language: en\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain\n"
+"Content-Transfer-Encoding: 8bit; charset=UTF-8\n"
+
+msgid "LevelInfo0.Title"
+msgstr "Aswan"
+
+msgid "LevelSummary.Title"
+msgstr "Aswan"
+
+msgid "LevelSummary.Description"
+msgstr "Deep in the heart of the Ocean of Dunes, a small oasis of civilization welcomes the weary traveler. Any who step through the gates of the Temple of Aswan are welcome, though none may leave without taking part in the trials. The Anubans have used the trials as a means to test their prospective competitors for hundreds of years. Success means fame and glory, failure means the scavengers pick the meat from your bones. Are you really that thirsty?"
+
+msgid "ZoneInfo0.LocationName"
+msgstr "Middle"
+
+msgid "ZoneInfo1.LocationName"
+msgstr "B-BackRoom"
+
+msgid "ZoneInfo2.LocationName"
+msgstr "A-BackRoom"
+
+msgid "ZoneInfo3.LocationName"
+msgstr "A-FlakCannon"
+
+msgid "ZoneInfo4.LocationName"
+msgstr "A-RocketLauncher"
+
+msgid "ZoneInfo5.LocationName"
+msgstr "B-FlakCannon"
+
+msgid "ZoneInfo6.LocationName"
+msgstr "B-RocketLauncher"
+
+msgid "ZoneInfo7.LocationName"
+msgstr "BlueSpawn"
+
+msgid "ZoneInfo8.LocationName"
+msgstr "RedSpawn"

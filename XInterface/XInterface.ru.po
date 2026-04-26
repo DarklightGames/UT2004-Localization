@@ -1,0 +1,3603 @@
+msgid ""
+msgstr ""
+"Language: ru\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain\n"
+"Content-Transfer-Encoding: 8bit; charset=UTF-8\n"
+
+msgid "AdminPlayerList.ColumnHeadings<0>"
+msgstr "Имя игрока"
+
+msgid "AdminPlayerList.ColumnHeadings<1>"
+msgstr "Уникальный ID"
+
+msgid "AdminPlayerList.ColumnHeadings<2>"
+msgstr "IP-адрес"
+
+msgid "Browser_AddBuddy.AddBuddyDesc.Caption"
+msgstr "Добавить друга"
+
+msgid "Browser_AddBuddy.BuddyEntryBox.Caption"
+msgstr "Имя друга: "
+
+msgid "Browser_AddBuddy.CancelButton.Caption"
+msgstr "ОТМЕНА"
+
+msgid "Browser_AddBuddy.OkButton.Caption"
+msgstr "ОК"
+
+msgid "Browser_BuddyList.ColumnHeadings<0>"
+msgstr "Имя друга"
+
+msgid "Browser_IRC.SystemLabel"
+msgstr "Система"
+
+msgid "Browser_IRC.LeaveChannelCaption"
+msgstr "ПОКИНУТЬ КАНАЛ"
+
+msgid "Browser_IRC.LeavePrivateCaptionHead"
+msgstr "ЗАКРЫТЬ "
+
+msgid "Browser_IRC.ChooseNewNickText"
+msgstr "Выберите новый никнейм для чата"
+
+msgid "Browser_IRC.MyBackButton.Caption"
+msgstr "НАЗАД"
+
+msgid "Browser_IRC.MyChangeNickButton.Caption"
+msgstr "ИЗМЕНИТЬ НИКНЕЙМ"
+
+msgid "Browser_IconKey.DialogText.Caption"
+msgstr "Условные обозначения иконок сервера"
+
+msgid "Browser_IconKey.OkButton.Caption"
+msgstr "ОК"
+
+msgid "Browser_MOTD.VersionString"
+msgstr "Вер."
+
+msgid "Browser_MOTD.MyBackButton.Caption"
+msgstr "НАЗАД"
+
+msgid "Browser_MOTD.MyRefreshButton.Caption"
+msgstr "ПЕРЕЗАГРУЗИТЬ"
+
+msgid "Browser_MOTD.MyUpgradeButton.Caption"
+msgstr "ОБНОВИТЬ"
+
+msgid "Browser_OpenIP.CancelButton.Caption"
+msgstr "ОТМЕНА"
+
+msgid "Browser_OpenIP.IpEntryBox.Caption"
+msgstr "IP-адрес: "
+
+msgid "Browser_OpenIP.OkButton.Caption"
+msgstr "ОК"
+
+msgid "Browser_OpenIP.OpenIPDesc.Caption"
+msgstr "Введите новый IP-адрес"
+
+msgid "Browser_Page.StartQueryString"
+msgstr "Опрашиваю главный сервер"
+
+msgid "Browser_Page.AuthFailString"
+msgstr "Во время авторизации произошла ошибка"
+
+msgid "Browser_Page.ConnFailString"
+msgstr "Соединение прервано - повторная попытка"
+
+msgid "Browser_Page.ConnTimeoutString"
+msgstr "Превышено время ожидания"
+
+msgid "Browser_Page.QueryCompleteString"
+msgstr "Опрос завершён!"
+
+msgid "Browser_Page.RefreshCompleteString"
+msgstr "Обновление выполнено!"
+
+msgid "Browser_Page.ReadyString"
+msgstr "Готово"
+
+msgid "Browser_PlayersList.ColumnHeadings<0>"
+msgstr "Имя игрока"
+
+msgid "Browser_PlayersList.ColumnHeadings<1>"
+msgstr "Счёт"
+
+msgid "Browser_PlayersList.ColumnHeadings<2>"
+msgstr "Статистика ID"
+
+msgid "Browser_PlayersList.ColumnHeadings<3>"
+msgstr "Пинг"
+
+msgid "Browser_Prefs.ViewStatsStrings[0]"
+msgstr "Любой сервер"
+
+msgid "Browser_Prefs.ViewStatsStrings[1]"
+msgstr "Только сервер со статистикой"
+
+msgid "Browser_Prefs.ViewStatsStrings[2]"
+msgstr "Сервер без статистики"
+
+msgid "Browser_Prefs.MutatorModeStrings[0]"
+msgstr "Любые мутаторы"
+
+msgid "Browser_Prefs.MutatorModeStrings[1]"
+msgstr "Без мутаторов"
+
+msgid "Browser_Prefs.MutatorModeStrings[2]"
+msgstr "Выбранные мутаторы"
+
+msgid "Browser_Prefs.MutatorModeStrings[3]"
+msgstr "Исключить эти мутаторы"
+
+msgid "Browser_Prefs.WeaponStayStrings[0]"
+msgstr "Любой сервер"
+
+msgid "Browser_Prefs.WeaponStayStrings[1]"
+msgstr "Только сервера без исчезающего оружия"
+
+msgid "Browser_Prefs.WeaponStayStrings[2]"
+msgstr "Сервера с исчезающим оружием"
+
+msgid "Browser_Prefs.TranslocatorStrings[0]"
+msgstr "Любой сервер"
+
+msgid "Browser_Prefs.TranslocatorStrings[1]"
+msgstr "Только сервера с Транслокаторами"
+
+msgid "Browser_Prefs.TranslocatorStrings[2]"
+msgstr "Сервера без Транслокаторов"
+
+msgid "Browser_Prefs.CustomQuery.Caption"
+msgstr "Настраиваемый опрос"
+
+msgid "Browser_Prefs.FilterTitle.Caption"
+msgstr "Настройка фильтрации сервера:"
+
+msgid "Browser_Prefs.MaxGamespeed.Caption"
+msgstr "Максимум"
+
+msgid "Browser_Prefs.MinGamespeed.Caption"
+msgstr "Минимальная скорость игры"
+
+msgid "Browser_Prefs.MutatorModeCombo.Caption"
+msgstr "Мутаторы"
+
+msgid "Browser_Prefs.MyBackButton.Caption"
+msgstr "НАЗАД"
+
+msgid "Browser_Prefs.MyKeyButton.Caption"
+msgstr "ИКОНКИ"
+
+msgid "Browser_Prefs.NoBotServersCheckBox.Caption"
+msgstr "Сервера без ботов"
+
+msgid "Browser_Prefs.NoEmptyCheckBox.Caption"
+msgstr "Исключить пустые серверы"
+
+msgid "Browser_Prefs.NoFullCheckBox.Caption"
+msgstr "Исключить полные серверы"
+
+msgid "Browser_Prefs.NoPasswdCheckBox.Caption"
+msgstr "Исключить сервера с паролем"
+
+msgid "Browser_Prefs.OnlyStandardCheckBox.Caption"
+msgstr "Только стандартные серверы"
+
+msgid "Browser_Prefs.StatsViewCombo.Caption"
+msgstr "Сервера со статистикой"
+
+msgid "Browser_Prefs.TranslocatorCombo.Caption"
+msgstr "Транслокатор"
+
+msgid "Browser_Prefs.WeaponStayCombo.Caption"
+msgstr "Оружие не исчезает"
+
+msgid "Browser_RulesList.TrueString"
+msgstr "Активно"
+
+msgid "Browser_RulesList.FalseString"
+msgstr "Отключено"
+
+msgid "Browser_RulesList.ServerModeString"
+msgstr "Режим сервера"
+
+msgid "Browser_RulesList.DedicatedString"
+msgstr "Выделенный"
+
+msgid "Browser_RulesList.NonDedicatedString"
+msgstr "Локальный"
+
+msgid "Browser_RulesList.AdminNameString"
+msgstr "Администратор сервера"
+
+msgid "Browser_RulesList.AdminEmailString"
+msgstr "Почта администратора"
+
+msgid "Browser_RulesList.PasswordString"
+msgstr "Требуется пароль"
+
+msgid "Browser_RulesList.GameStatsString"
+msgstr "Статистика UT2004"
+
+msgid "Browser_RulesList.GameSpeedString"
+msgstr "Скорость игры"
+
+msgid "Browser_RulesList.MutatorString"
+msgstr "Мутатор"
+
+msgid "Browser_RulesList.BalanceTeamsString"
+msgstr "Сбалансировать команды ботами"
+
+msgid "Browser_RulesList.PlayersBalanceTeamsString"
+msgstr "Сбалансировать команды"
+
+msgid "Browser_RulesList.FriendlyFireString"
+msgstr "Огонь по своим"
+
+msgid "Browser_RulesList.GoalScoreString"
+msgstr "Лимит очков"
+
+msgid "Browser_RulesList.TimeLimitString"
+msgstr "Лимит времени"
+
+msgid "Browser_RulesList.MinPlayersString"
+msgstr "Минимум игроков (боты)"
+
+msgid "Browser_RulesList.TranslocatorString"
+msgstr "Транслокатор"
+
+msgid "Browser_RulesList.WeaponStayString"
+msgstr "Оружие не исчезает"
+
+msgid "Browser_RulesList.ColumnHeadings<0>"
+msgstr "Настройки"
+
+msgid "Browser_RulesList.ColumnHeadings<1>"
+msgstr "Значение"
+
+msgid "Browser_ServerListPageBase.AddFavoriteButton.Caption"
+msgstr "ДОБАВИТЬ В ИЗБРАННОЕ"
+
+msgid "Browser_ServerListPageBase.BackButton.Caption"
+msgstr "НАЗАД"
+
+msgid "Browser_ServerListPageBase.JoinButton.Caption"
+msgstr "ПРИСОЕДИНИТЬСЯ"
+
+msgid "Browser_ServerListPageBase.RefreshButton.Caption"
+msgstr "ОБНОВИТЬ СПИСОК"
+
+msgid "Browser_ServerListPageBase.SpectateButton.Caption"
+msgstr "НАБЛЮДАТЬ"
+
+msgid "Browser_ServerListPageBuddy.AddBuddyCaption"
+msgstr "ДОБАВИТЬ ДРУГА"
+
+msgid "Browser_ServerListPageBuddy.RemoveBuddyCaption"
+msgstr "УДАЛИТЬ ДРУГА"
+
+msgid "Browser_ServerListPageFavorites.RemoveFavoriteCaption"
+msgstr "УДАЛИТЬ ИЗ ИЗБРАННОГО"
+
+msgid "Browser_ServerListPageFavorites.AddIPCaption"
+msgstr "ДОБАВИТЬ IP"
+
+msgid "Browser_ServerListPageFavorites.RePingCaption"
+msgstr "ПЕРЕПРОВЕРИТЬ СВЯЗЬ"
+
+msgid "Browser_ServerListPageMS.QueryFinHead"
+msgstr "Опрос завершён! Получено: "
+
+msgid "Browser_ServerListPageMS.QueryFinTail"
+msgstr " серверов"
+
+msgid "Browser_ServerListPageMS.PingRecvString"
+msgstr "Проверяю отклики серверов"
+
+msgid "Browser_ServerListPageMS.MustUpgradeString"
+msgstr "Доступно новое обновление. Пожалуйста, перезапустите страницу с новостями."
+
+msgid "Browser_ServerListPageMS.RefreshFinHead"
+msgstr "Отклики получены! "
+
+msgid "Browser_ServerListPageMS.RefreshFinMid"
+msgstr " серверов, "
+
+msgid "Browser_ServerListPageMS.RefreshFinTail"
+msgstr " игроков"
+
+msgid "Browser_ServerListPageMS.RePingServersCaption"
+msgstr "ПОВТОРНЫЙ ОПРОС СПИСКА"
+
+msgid "Browser_ServerListPageMS.RefreshCaption"
+msgstr "ОБНОВИТЬ СПИСОК"
+
+msgid "Browser_ServerListPageMSCustom.MyGameTypeLabel.Caption"
+msgstr "Режим игры"
+
+msgid "Browser_ServersList.IconDescriptions<0>"
+msgstr "Защищён паролем"
+
+msgid "Browser_ServersList.IconDescriptions<1>"
+msgstr "Статистика вкл."
+
+msgid "Browser_ServersList.IconDescriptions<2>"
+msgstr "Актуальная версия"
+
+msgid "Browser_ServersList.IconDescriptions<3>"
+msgstr "Сервер-клиент"
+
+msgid "Browser_ServersList.IconDescriptions<4>"
+msgstr "Мгновенная смерть (InstaGib)"
+
+msgid "Browser_ServersList.IconDescriptions<5>"
+msgstr "Стандартный сервер"
+
+msgid "Browser_ServersList.IconDescriptions<6>"
+msgstr "Классический UT"
+
+msgid "Browser_ServersList.ColumnHeadings<1>"
+msgstr "Название сервера"
+
+msgid "Browser_ServersList.ColumnHeadings<2>"
+msgstr "Карта"
+
+msgid "Browser_ServersList.ColumnHeadings<3>"
+msgstr "Игроки"
+
+msgid "Browser_ServersList.ColumnHeadings<4>"
+msgstr "Пинг"
+
+msgid "DefaultCrosshairs.Crosshair<0>.FriendlyName"
+msgstr "Перекрестие (1)"
+
+msgid "DefaultCrosshairs.Crosshair<1>.FriendlyName"
+msgstr "Перекрестие (2)"
+
+msgid "DefaultCrosshairs.Crosshair<2>.FriendlyName"
+msgstr "Перекрестие (3)"
+
+msgid "DefaultCrosshairs.Crosshair<3>.FriendlyName"
+msgstr "Перекрестие (4)"
+
+msgid "DefaultCrosshairs.Crosshair<4>.FriendlyName"
+msgstr "Перекрестие (5)"
+
+msgid "DefaultCrosshairs.Crosshair<5>.FriendlyName"
+msgstr "Точка"
+
+msgid "DefaultCrosshairs.Crosshair<6>.FriendlyName"
+msgstr "Указатель"
+
+msgid "DefaultCrosshairs.Crosshair<7>.FriendlyName"
+msgstr "Триада (1)"
+
+msgid "DefaultCrosshairs.Crosshair<8>.FriendlyName"
+msgstr "Триада (2)"
+
+msgid "DefaultCrosshairs.Crosshair<9>.FriendlyName"
+msgstr "Триада (3)"
+
+msgid "DefaultCrosshairs.Crosshair<10>.FriendlyName"
+msgstr "Квадратный (1)"
+
+msgid "DefaultCrosshairs.Crosshair<11>.FriendlyName"
+msgstr "Квадратный (2)"
+
+msgid "DefaultCrosshairs.Crosshair<12>.FriendlyName"
+msgstr "Круглый (1)"
+
+msgid "DefaultCrosshairs.Crosshair<13>.FriendlyName"
+msgstr "Круглый (2)"
+
+msgid "ExtendedConsole.AddedCurrentHead"
+msgstr "Добавлен сервер:"
+
+msgid "ExtendedConsole.AddedCurrentTail"
+msgstr "в избранное!"
+
+msgid "ExtendedConsole.ServerFullMsg"
+msgstr "Сервер заполнен"
+
+msgid "ExtendedConsole.SMStateName[0]"
+msgstr "Меню общения"
+
+msgid "ExtendedConsole.SMStateName[1]"
+msgstr "Голосовой чат"
+
+msgid "ExtendedConsole.SMStateName[2]"
+msgstr "Подтверждение"
+
+msgid "ExtendedConsole.SMStateName[3]"
+msgstr "Огонь по своим"
+
+msgid "ExtendedConsole.SMStateName[4]"
+msgstr "Приказ"
+
+msgid "ExtendedConsole.SMStateName[5]"
+msgstr "Другое"
+
+msgid "ExtendedConsole.SMStateName[6]"
+msgstr "Насмешки"
+
+msgid "ExtendedConsole.SMStateName[7]"
+msgstr "Анимации насмешек"
+
+msgid "ExtendedConsole.SMStateName[8]"
+msgstr "Выбор игрока"
+
+msgid "ExtendedConsole.SMChannelOptions[0]"
+msgstr "Присоединиться"
+
+msgid "ExtendedConsole.SMChannelOptions[1]"
+msgstr "Покинуть"
+
+msgid "ExtendedConsole.SMChannelOptions[2]"
+msgstr "Говорить"
+
+msgid "ExtendedConsole.SMAllString"
+msgstr "[ВСЕ]"
+
+msgid "ExtendedConsole.SMMoreString"
+msgstr "[БОЛЬШЕ]"
+
+msgid "GUIController.DesignModeHints<0>.Key"
+msgstr " клавиша"
+
+msgid "GUIController.DesignModeHints<0>.Description"
+msgstr "                                описание"
+
+msgid "GUIController.DesignModeHints<1>.Key"
+msgstr " (F1)"
+
+msgid "GUIController.DesignModeHints<1>.Description"
+msgstr "                                Просмотр справки"
+
+msgid "GUIController.DesignModeHints<2>.Key"
+msgstr " Ctrl + Alt + D"
+
+msgid "GUIController.DesignModeHints<2>.Description"
+msgstr "                      Переключение режима редактирования"
+
+msgid "GUIController.DesignModeHints<3>.Key"
+msgstr " Ctrl + Alt + E"
+
+msgid "GUIController.DesignModeHints<3>.Description"
+msgstr "                      Переключение режима редактирования собственности"
+
+msgid "GUIController.DesignModeHints<4>.Key"
+msgstr " [Ctrl +] H"
+
+msgid "GUIController.DesignModeHints<4>.Description"
+msgstr "                          Переключение информации между активной/в фокусе"
+
+msgid "GUIController.DesignModeHints<5>.Key"
+msgstr " [Ctrl +] I"
+
+msgid "GUIController.DesignModeHints<5>.Description"
+msgstr "                          Переключение интерактивного режима"
+
+msgid "GUIController.DesignModeHints<6>.Key"
+msgstr " [Ctrl +] P"
+
+msgid "GUIController.DesignModeHints<6>.Description"
+msgstr "                          Переключение иерархии MenuOwner для объектов в статусе активный/в фокусе"
+
+msgid "GUIController.DesignModeHints<7>.Key"
+msgstr " [Ctrl +] C"
+
+msgid "GUIController.DesignModeHints<7>.Description"
+msgstr "                          Копировать позицию MoveControl в буфер обмена"
+
+msgid "GUIController.DesignModeHints<8>.Key"
+msgstr " [Ctrl +] X"
+
+msgid "GUIController.DesignModeHints<8>.Description"
+msgstr "                          Экспортировать MoveControl в буфер обмена"
+
+msgid "GUIController.DesignModeHints<9>.Key"
+msgstr " [Ctrl +] U"
+
+msgid "GUIController.DesignModeHints<9>.Description"
+msgstr "                          Обновить окно свойств"
+
+msgid "GUIController.DesignModeHints<10>.Key"
+msgstr " [Ctrl +] Вверх/Вниз/Влево/Вправо"
+
+msgid "GUIController.DesignModeHints<10>.Description"
+msgstr "         Переместить MoveControl с помощью клавиш"
+
+msgid "GUIController.DesignModeHints<11>.Key"
+msgstr " [Ctrl +] +/-"
+
+msgid "GUIController.DesignModeHints<11>.Description"
+msgstr "                        Изменить размер MoveControl по вертикали"
+
+msgid "GUIController.DesignModeHints<12>.Key"
+msgstr " [Ctrl +] Num+/Num-"
+
+msgid "GUIController.DesignModeHints<12>.Description"
+msgstr "                  Изменить размер MoveControl по горизонтали"
+
+msgid "GUIController.DesignModeHints<13>.Key"
+msgstr " [Ctrl +] WheelUp"
+
+msgid "GUIController.DesignModeHints<13>.Description"
+msgstr "                    Привязать MoveControl к объекту MenuOwner"
+
+msgid "GUIController.DesignModeHints<14>.Key"
+msgstr " [Ctrl +] WheenDown"
+
+msgid "GUIController.DesignModeHints<14>.Description"
+msgstr "                  Привязать MoveControl к элементу в фокусе"
+
+msgid "GUIController.DesignModeHints<15>.Key"
+msgstr " [(Ctrl + Alt) +] MouseX/Y+LMouse"
+
+msgid "GUIController.DesignModeHints<15>.Description"
+msgstr "    Переместить MoveControl с помощью мыши"
+
+msgid "GUIController.DesignModeHints<16>.Key"
+msgstr " (Shift)"
+
+msgid "GUIController.DesignModeHints<16>.Description"
+msgstr "                             Скрыть все индикаторы дизайнера"
+
+msgid "GUIController.DesignModeHints<17>.Key"
+msgstr " (Ctrl + Alt)"
+
+msgid "GUIController.DesignModeHints<17>.Description"
+msgstr "                        Отобразить иерархию в фокусе"
+
+msgid "GUIController.DesignModeHints<18>.Key"
+msgstr " [Ctrl +] Tab"
+
+msgid "GUIController.DesignModeHints<18>.Description"
+msgstr "                        Выбрать новый MoveControl"
+
+msgid "GUIController.DesignModeHints<19>.Key"
+msgstr " [Ctrl +] LMouse"
+
+msgid "GUIController.DesignModeHints<19>.Description"
+msgstr "                     Выбрать новый MoveControl"
+
+msgid "GUIQuestionPage.ButtonNames<0>"
+msgstr "Ок"
+
+msgid "GUIQuestionPage.ButtonNames<1>"
+msgstr "Отменить"
+
+msgid "GUIQuestionPage.ButtonNames<2>"
+msgstr "Повторить"
+
+msgid "GUIQuestionPage.ButtonNames<3>"
+msgstr "Продолжить"
+
+msgid "GUIQuestionPage.ButtonNames<4>"
+msgstr "Да"
+
+msgid "GUIQuestionPage.ButtonNames<5>"
+msgstr "Нет"
+
+msgid "GUIQuestionPage.ButtonNames<6>"
+msgstr "Прервать"
+
+msgid "GUIQuestionPage.ButtonNames<7>"
+msgstr "Игнорировать"
+
+msgid "HudBTeamDeathMatch.LinkEstablishedMessage"
+msgstr "СВЯЗЬ УСТАНОВЛЕНА"
+
+msgid "HudBase.InstructionFontName"
+msgstr "UT2003Fonts.jFontMono800x600"
+
+msgid "HudBase.LevelActionLoading"
+msgstr "ЗАГРУЗКА..."
+
+msgid "HudBase.LevelActionPaused"
+msgstr "ПАУЗА"
+
+msgid "HudBase.LevelActionFontName"
+msgstr "UT2003Fonts.FontMedium"
+
+msgid "HudBase.WonMatchPostFix"
+msgstr " победила в матче!"
+
+msgid "HudBase.WaitingToSpawn"
+msgstr "Нажмите [Cтрельба], чтобы присоединиться к матчу!"
+
+msgid "HudBase.AtMenus"
+msgstr "Нажмите [Esc] для закрытия меню"
+
+msgid "HudBase.YouveWonTheMatch"
+msgstr "Вы победили в матче!"
+
+msgid "HudBase.YouveLostTheMatch"
+msgstr "Вы потерпели поражение в матче."
+
+msgid "HudBase.NowViewing"
+msgstr "Наблюдение за"
+
+msgid "HudBase.ScoreText"
+msgstr "Счёт"
+
+msgid "HudBase.InitialViewingString"
+msgstr "Нажмите [Стрельба] для наблюдения за другим игроком"
+
+msgid "HudBase.ProgressFontName"
+msgstr "UT2003Fonts.FontMedium"
+
+msgid "HudBase.FontArrayNames[0]"
+msgstr "UT2003Fonts.FontEurostile37"
+
+msgid "HudBase.FontArrayNames[1]"
+msgstr "UT2003Fonts.FontEurostile29"
+
+msgid "HudBase.FontArrayNames[2]"
+msgstr "UT2003Fonts.FontEurostile24"
+
+msgid "HudBase.FontArrayNames[3]"
+msgstr "UT2003Fonts.FontEurostile21"
+
+msgid "HudBase.FontArrayNames[4]"
+msgstr "UT2003Fonts.FontEurostile17"
+
+msgid "HudBase.FontArrayNames[5]"
+msgstr "UT2003Fonts.FontEurostile14"
+
+msgid "HudBase.FontArrayNames[6]"
+msgstr "UT2003Fonts.FontEurostile12"
+
+msgid "HudBase.FontArrayNames[7]"
+msgstr "UT2003Fonts.FontEurostile9"
+
+msgid "HudBase.FontArrayNames[8]"
+msgstr "UT2003Fonts.FontSmallText"
+
+msgid "HudCTeamDeathMatch.LinkEstablishedMessage"
+msgstr "СВЯЗЬ УСТАНОВЛЕНА"
+
+msgid "IRCLink.InvalidAddressText"
+msgstr "Некорректный адрес сервера, идёт отмена."
+
+msgid "IRCLink.ErrorBindingText"
+msgstr "Ошибка привязки локального порта, идёт отмена."
+
+msgid "IRCLink.ResolveFailedText"
+msgstr "Не удалось разрешить адрес сервера, идёт отмена."
+
+msgid "IRCLink.ConnectedText"
+msgstr "Подключено."
+
+msgid "IRCLink.ConnectingToText"
+msgstr "Подключение к"
+
+msgid "IRCLink.TimeOutError"
+msgstr "Превышено время ожидания сервера."
+
+msgid "IRCLink.InviteString"
+msgstr "приглашает вас присоединиться"
+
+msgid "IRCLink.NickInUseText"
+msgstr "Имя уже используется"
+
+msgid "IRCLink.NickInvalidText"
+msgstr "Недопустимое имя пользователя"
+
+msgid "IRC_NewNick.NewNickEntry.Caption"
+msgstr "Новый никнейм: "
+
+msgid "IRC_NewNick.OkButton.Caption"
+msgstr "ОК"
+
+msgid "IRC_Page.HasLeftText"
+msgstr "вышел"
+
+msgid "IRC_Page.HasJoinedText"
+msgstr "присоединился"
+
+msgid "IRC_Page.WasKickedByText"
+msgstr "был исключён"
+
+msgid "IRC_Page.NowKnownAsText"
+msgstr "также известный как"
+
+msgid "IRC_Page.QuitText"
+msgstr "Выход"
+
+msgid "IRC_Page.SetsModeText"
+msgstr "устанавливает режим"
+
+msgid "IRC_Page.NewTopicText"
+msgstr "Тема"
+
+msgid "IRC_System.NotInAChannelText"
+msgstr "Не в канале!"
+
+msgid "IRC_System.KickedFromText"
+msgstr "Вас исключили из"
+
+msgid "IRC_System.ByText"
+msgstr "пользователем"
+
+msgid "IRC_System.IsAwayText"
+msgstr "отошёл"
+
+msgid "IRC_System.ConnectText"
+msgstr "ПРИСОЕДИНИТЬСЯ"
+
+msgid "IRC_System.DisconnectText"
+msgstr "ОТКЛЮЧИТЬСЯ"
+
+msgid "IRC_System.MyChannelLabel.Caption"
+msgstr "Канал"
+
+msgid "IRC_System.MyJoinChannelButton.Caption"
+msgstr "ПРИСОЕДИНИТЬСЯ К КАНАЛУ"
+
+msgid "IRC_System.MyRemoveChannelButton.Caption"
+msgstr "УДАЛИТЬ КАНАЛ"
+
+msgid "IRC_System.MyRemoveServerButton.Caption"
+msgstr "УДАЛИТЬ СЕРВЕР"
+
+msgid "IRC_System.MyServerLabel.Caption"
+msgstr "Сервер"
+
+msgid "JoeTest.TestButton1.Caption"
+msgstr "Закрыть окно"
+
+msgid "JoeTest.TitleText.Caption"
+msgstr "Невероятный тест GUI Джо"
+
+msgid "JoeTestPanelA.TestButtonA.Caption"
+msgstr "Вау"
+
+msgid "JoeTestPanelA.TestButtonB.Caption"
+msgstr "Блин"
+
+msgid "ScoreBoardDeathMatch.RankText"
+msgstr "РАНГ"
+
+msgid "ScoreBoardDeathMatch.PlayerText"
+msgstr "ИГРОК"
+
+msgid "ScoreBoardDeathMatch.PointsText"
+msgstr "СЧЁТ"
+
+msgid "ScoreBoardDeathMatch.TimeText"
+msgstr "ВРЕМЯ:"
+
+msgid "ScoreBoardDeathMatch.PingText"
+msgstr "ПИНГ:"
+
+msgid "ScoreBoardDeathMatch.PLText"
+msgstr "П/П:"
+
+msgid "ScoreBoardDeathMatch.DeathsText"
+msgstr "СМЕРТЕЙ"
+
+msgid "ScoreBoardDeathMatch.AdminText"
+msgstr "АДМИН"
+
+msgid "ScoreBoardDeathMatch.NetText"
+msgstr "СЕТЬ"
+
+msgid "ScoreBoardDeathMatch.FooterText"
+msgstr "Прошло времени:"
+
+msgid "ScoreBoardDeathMatch.MatchIDText"
+msgstr "ID матча в статистике UT2004"
+
+msgid "ScoreBoardDeathMatch.OutText"
+msgstr "ВЫБЫЛ"
+
+msgid "ScoreBoardDeathMatch.OutFireText"
+msgstr "   вы ВЫБЫЛИ. Нажмите [Стрельба] для наблюдения за другими игроками."
+
+msgid "ScoreBoardDeathMatch.ReadyText"
+msgstr "ГОТОВ"
+
+msgid "ScoreBoardDeathMatch.NotReadyText"
+msgstr "НЕ ГОТОВ"
+
+msgid "ScoreBoardDeathMatch.SkillLevel[0]"
+msgstr "НОВИЧОК"
+
+msgid "ScoreBoardDeathMatch.SkillLevel[1]"
+msgstr "ОБЫЧНЫЙ"
+
+msgid "ScoreBoardDeathMatch.SkillLevel[2]"
+msgstr "ОПЫТНЫЙ"
+
+msgid "ScoreBoardDeathMatch.SkillLevel[3]"
+msgstr "ЭКСПЕРТ"
+
+msgid "ScoreBoardDeathMatch.SkillLevel[4]"
+msgstr "АДЕПТ"
+
+msgid "ScoreBoardDeathMatch.SkillLevel[5]"
+msgstr "МАСТЕР"
+
+msgid "ScoreBoardDeathMatch.SkillLevel[6]"
+msgstr "НЕЛЮДЬ"
+
+msgid "ScoreBoardDeathMatch.SkillLevel[7]"
+msgstr "БОГОПОДОБНЫЙ"
+
+msgid "ScoreBoardDeathMatch.MaxLives"
+msgstr "МАКСИМУМ ВОЗРОЖДЕНИЙ:"
+
+msgid "ScoreBoardDeathMatch.FragLimit"
+msgstr "ЛИМИТ УБИЙСТВ:"
+
+msgid "ScoreBoardDeathMatch.FPH"
+msgstr "О/Ч"
+
+msgid "ScoreBoardDeathMatch.GameType"
+msgstr "ИГРА"
+
+msgid "ScoreBoardDeathMatch.MapName"
+msgstr " на "
+
+msgid "ScoreBoardDeathMatch.Restart"
+msgstr "   Вас убили! Нажмите [Стрельба] для возрождения!"
+
+msgid "ScoreBoardDeathMatch.Continue"
+msgstr "Нажмите [Стрельба] для продолжения!"
+
+msgid "ScoreBoardDeathMatch.Ended"
+msgstr "Матч завершён!"
+
+msgid "ScoreBoardDeathMatch.TimeLimit"
+msgstr "ОСТАВШЕЕСЯ ВРЕМЯ:"
+
+msgid "ScoreBoardDeathMatch.Spacer"
+msgstr " "
+
+msgid "ScoreBoardTeamDeathMatch.FragLimit"
+msgstr "ЛИМТ ОЧКОВ:"
+
+msgid "ServerBrowser.MutantTypeName"
+msgstr "Мутация"
+
+msgid "ServerBrowser.InvasionTypeName"
+msgstr "Вторжение"
+
+msgid "ServerBrowser.LMSTypeName"
+msgstr "Последний выживший"
+
+msgid "ServerBrowser.MutantType"
+msgstr "xMutantGame"
+
+msgid "ServerBrowser.InvasionType"
+msgstr "Invasion"
+
+msgid "ServerBrowser.LMSType"
+msgstr "xLastManStanding"
+
+msgid "ServerBrowser.MyBRServerListPage.PageCaption"
+msgstr "Бомбовый забег"
+
+msgid "ServerBrowser.MyBuddiesPage.PageCaption"
+msgstr "Друзья"
+
+msgid "ServerBrowser.MyCTFServerListPage.PageCaption"
+msgstr "Захват флага"
+
+msgid "ServerBrowser.MyCustomServerListPage.PageCaption"
+msgstr "Пользовательский"
+
+msgid "ServerBrowser.MyDMServerListPage.PageCaption"
+msgstr "Бой насмерть"
+
+msgid "ServerBrowser.MyDomServerListPage.PageCaption"
+msgstr "Двойное доминирование"
+
+msgid "ServerBrowser.MyFavoritesPage.PageCaption"
+msgstr "Избранное"
+
+msgid "ServerBrowser.MyIRCPage.PageCaption"
+msgstr "Чат"
+
+msgid "ServerBrowser.MyLANPage.PageCaption"
+msgstr "LAN"
+
+msgid "ServerBrowser.MyMOTDPage.PageCaption"
+msgstr "Новости"
+
+msgid "ServerBrowser.MyPrefsPage.PageCaption"
+msgstr "Фильтр"
+
+msgid "ServerBrowser.MyTDMServerListPage.PageCaption"
+msgstr "Командный бой насмерть"
+
+msgid "ServerBrowser.ServerBrowserHeader.Caption"
+msgstr "Список серверов"
+
+msgid "Tab_AdminPlayerList.AdminPlayerBan.Caption"
+msgstr "Бан"
+
+msgid "Tab_AdminPlayerList.AdminPlayerBan.Hint"
+msgstr "Заблокировать игрока"
+
+msgid "Tab_AdminPlayerList.AdminPlayerKick.Caption"
+msgstr "Выгнать"
+
+msgid "Tab_AdminPlayerList.AdminPlayerKick.Hint"
+msgstr "Исключить игрока"
+
+msgid "Tab_AudioSettings.AudioModes[0]"
+msgstr "Программный 3D-звук"
+
+msgid "Tab_AudioSettings.AudioModes[1]"
+msgstr "Аппаратный 3D-звук"
+
+msgid "Tab_AudioSettings.AudioModes[2]"
+msgstr "Аппаратный 3D-звук + EAX"
+
+msgid "Tab_AudioSettings.AudioModes[3]"
+msgstr "Безопасный режим"
+
+msgid "Tab_AudioSettings.VoiceModes[0]"
+msgstr "Все"
+
+msgid "Tab_AudioSettings.VoiceModes[1]"
+msgstr "Без автонасмешек"
+
+msgid "Tab_AudioSettings.VoiceModes[2]"
+msgstr "Без насмешек"
+
+msgid "Tab_AudioSettings.VoiceModes[3]"
+msgstr "Ничего"
+
+msgid "Tab_AudioSettings.AnnounceModes[0]"
+msgstr "Ничего"
+
+msgid "Tab_AudioSettings.AnnounceModes[1]"
+msgstr "Минимально"
+
+msgid "Tab_AudioSettings.AnnounceModes[2]"
+msgstr "Все"
+
+msgid "Tab_AudioSettings.AudioAnnounce.Caption"
+msgstr "Оповещения"
+
+msgid "Tab_AudioSettings.AudioAnnounce.Hint"
+msgstr "Изменяет количество внутриигровых оповещений."
+
+msgid "Tab_AudioSettings.AudioAnnouncerPack.Caption"
+msgstr "Голос диктора"
+
+msgid "Tab_AudioSettings.AudioAnnouncerPack.Hint"
+msgstr "Выберите ведущего сегодняшней игры."
+
+msgid "Tab_AudioSettings.AudioAutoTaunt.Caption"
+msgstr "Автонасмешки"
+
+msgid "Tab_AudioSettings.AudioAutoTaunt.Hint"
+msgstr "Ваш персонаж будет самостоятельно провоцировать противников."
+
+msgid "Tab_AudioSettings.AudioEffectsVolumeLabel.Caption"
+msgstr "Громкость эффектов"
+
+msgid "Tab_AudioSettings.AudioEffectsVolumeSlider.Hint"
+msgstr "Изменяет громкость всех внутриигровых эффектов."
+
+msgid "Tab_AudioSettings.AudioLowDetail.Caption"
+msgstr "Снизить качество звука"
+
+msgid "Tab_AudioSettings.AudioLowDetail.Hint"
+msgstr "Понижает качества звука для маломощных ПК или медленных интернет соединений."
+
+msgid "Tab_AudioSettings.AudioMatureTaunts.Caption"
+msgstr "Насмешки без цензуры"
+
+msgid "Tab_AudioSettings.AudioMatureTaunts.Hint"
+msgstr "Разрешает комментирование непристойными фразами."
+
+msgid "Tab_AudioSettings.AudioMessageBeep.Caption"
+msgstr "Звуковое оповещение сообщений"
+
+msgid "Tab_AudioSettings.AudioMessageBeep.Hint"
+msgstr "Добавляет звук при получении сообщения от другого игрока."
+
+msgid "Tab_AudioSettings.AudioMode.Caption"
+msgstr "Режим звука"
+
+msgid "Tab_AudioSettings.AudioMode.Hint"
+msgstr "Изменяет системный режим звука."
+
+msgid "Tab_AudioSettings.AudioMusicVolumeLabel.Caption"
+msgstr "Громкость музыки"
+
+msgid "Tab_AudioSettings.AudioMusicVolumeSlider.Hint"
+msgstr "Изменяет громкость фоновой музыки."
+
+msgid "Tab_AudioSettings.AudioPlayVoices.Caption"
+msgstr "Голоса"
+
+msgid "Tab_AudioSettings.AudioPlayVoices.Hint"
+msgstr "Определяет типы голосовых сообщений для проигрывания."
+
+msgid "Tab_AudioSettings.AudioReverseStereo.Caption"
+msgstr "Инвертировать стерео"
+
+msgid "Tab_AudioSettings.AudioReverseStereo.Hint"
+msgstr "Меняет местами левый и правый аудиоканалы."
+
+msgid "Tab_AudioSettings.AudioVoiceVolumeLabel.Caption"
+msgstr "Громкость диктора"
+
+msgid "Tab_AudioSettings.AudioVoiceVolumeSlider.Hint"
+msgstr "Изменяет громкость всех голосовых сообщений в игре."
+
+msgid "Tab_ControlSettings.Bindings<0>.KeyLabel"
+msgstr "Передвижение"
+
+msgid "Tab_ControlSettings.Bindings<1>.KeyLabel"
+msgstr "Вперёд"
+
+msgid "Tab_ControlSettings.Bindings<2>.KeyLabel"
+msgstr "Назад"
+
+msgid "Tab_ControlSettings.Bindings<3>.KeyLabel"
+msgstr "Движение влево"
+
+msgid "Tab_ControlSettings.Bindings<4>.KeyLabel"
+msgstr "Движение вправо"
+
+msgid "Tab_ControlSettings.Bindings<5>.KeyLabel"
+msgstr "Прыжок"
+
+msgid "Tab_ControlSettings.Bindings<6>.KeyLabel"
+msgstr "Ходьба"
+
+msgid "Tab_ControlSettings.Bindings<7>.KeyLabel"
+msgstr "Присед"
+
+msgid "Tab_ControlSettings.Bindings<8>.KeyLabel"
+msgstr "Переключение движения боком"
+
+msgid "Tab_ControlSettings.Bindings<9>.KeyLabel"
+msgstr "Взгляд"
+
+msgid "Tab_ControlSettings.Bindings<10>.KeyLabel"
+msgstr "Повернуться налево"
+
+msgid "Tab_ControlSettings.Bindings<11>.KeyLabel"
+msgstr "Повернуться направо"
+
+msgid "Tab_ControlSettings.Bindings<12>.KeyLabel"
+msgstr "Посмотреть вверх"
+
+msgid "Tab_ControlSettings.Bindings<13>.KeyLabel"
+msgstr "Посмотреть вниз"
+
+msgid "Tab_ControlSettings.Bindings<14>.KeyLabel"
+msgstr "Центрировать взгляд"
+
+msgid "Tab_ControlSettings.Bindings<15>.KeyLabel"
+msgstr "Оружие"
+
+msgid "Tab_ControlSettings.Bindings<16>.KeyLabel"
+msgstr "Стрельба"
+
+msgid "Tab_ControlSettings.Bindings<17>.KeyLabel"
+msgstr "Альт. режим стрельбы"
+
+msgid "Tab_ControlSettings.Bindings<18>.KeyLabel"
+msgstr "Выбросить оружие"
+
+msgid "Tab_ControlSettings.Bindings<19>.KeyLabel"
+msgstr "Лучшее оружие"
+
+msgid "Tab_ControlSettings.Bindings<20>.KeyLabel"
+msgstr "След. оружие"
+
+msgid "Tab_ControlSettings.Bindings<21>.KeyLabel"
+msgstr "Пред. оружие"
+
+msgid "Tab_ControlSettings.Bindings<22>.KeyLabel"
+msgstr "Последнее исп. оружие"
+
+msgid "Tab_ControlSettings.Bindings<23>.KeyLabel"
+msgstr "Выбор оружия"
+
+msgid "Tab_ControlSettings.Bindings<24>.KeyLabel"
+msgstr "Супероружие"
+
+msgid "Tab_ControlSettings.Bindings<25>.KeyLabel"
+msgstr "Щитовая пушка"
+
+msgid "Tab_ControlSettings.Bindings<26>.KeyLabel"
+msgstr "Штурмовая винтовка"
+
+msgid "Tab_ControlSettings.Bindings<27>.KeyLabel"
+msgstr "Биовинтовка"
+
+msgid "Tab_ControlSettings.Bindings<28>.KeyLabel"
+msgstr "Шоковая винтовка"
+
+msgid "Tab_ControlSettings.Bindings<29>.KeyLabel"
+msgstr "Связующая пушка"
+
+msgid "Tab_ControlSettings.Bindings<30>.KeyLabel"
+msgstr "Миниган"
+
+msgid "Tab_ControlSettings.Bindings<31>.KeyLabel"
+msgstr "Осколочная пушка"
+
+msgid "Tab_ControlSettings.Bindings<32>.KeyLabel"
+msgstr "Ракетная установка"
+
+msgid "Tab_ControlSettings.Bindings<33>.KeyLabel"
+msgstr "Громобой"
+
+msgid "Tab_ControlSettings.Bindings<34>.KeyLabel"
+msgstr "Транслокатор"
+
+msgid "Tab_ControlSettings.Bindings<35>.KeyLabel"
+msgstr "Общение"
+
+msgid "Tab_ControlSettings.Bindings<36>.KeyLabel"
+msgstr "Сказать"
+
+msgid "Tab_ControlSettings.Bindings<37>.KeyLabel"
+msgstr "Сказать команде"
+
+msgid "Tab_ControlSettings.Bindings<38>.KeyLabel"
+msgstr "Меню общения"
+
+msgid "Tab_ControlSettings.Bindings<39>.KeyLabel"
+msgstr "Насмешки"
+
+msgid "Tab_ControlSettings.Bindings<40>.KeyLabel"
+msgstr "Вращение таза"
+
+msgid "Tab_ControlSettings.Bindings<41>.KeyLabel"
+msgstr "Шлепок по заднице"
+
+msgid "Tab_ControlSettings.Bindings<42>.KeyLabel"
+msgstr "Перерезать глотку"
+
+msgid "Tab_ControlSettings.Bindings<43>.KeyLabel"
+msgstr "Интерфейс (HUD)"
+
+msgid "Tab_ControlSettings.Bindings<44>.KeyLabel"
+msgstr "Увеличить размер интерфейса"
+
+msgid "Tab_ControlSettings.Bindings<45>.KeyLabel"
+msgstr "Уменьшить размер интерфейса"
+
+msgid "Tab_ControlSettings.Bindings<46>.KeyLabel"
+msgstr "Прочее"
+
+msgid "Tab_ControlSettings.Bindings<47>.KeyLabel"
+msgstr "Пауза"
+
+msgid "Tab_ControlSettings.Bindings<48>.KeyLabel"
+msgstr "Снимок экрана"
+
+msgid "Tab_ControlSettings.Bindings<49>.KeyLabel"
+msgstr "Меню"
+
+msgid "Tab_ControlSettings.Bindings<50>.KeyLabel"
+msgstr "Таблица результатов"
+
+msgid "Tab_ControlSettings.Bindings<51>.KeyLabel"
+msgstr "Перекл. таблицы результатов"
+
+msgid "Tab_ControlSettings.Bindings<52>.KeyLabel"
+msgstr "Внутриигровой чат"
+
+msgid "Tab_ControlSettings.Bindings<53>.KeyLabel"
+msgstr "Информация о сервере"
+
+msgid "Tab_ControlSettings.Labels<0>"
+msgstr "Передвижение"
+
+msgid "Tab_ControlSettings.Labels<1>"
+msgstr "Вперёд"
+
+msgid "Tab_ControlSettings.Labels<2>"
+msgstr "Назад"
+
+msgid "Tab_ControlSettings.Labels<3>"
+msgstr "Движение влево"
+
+msgid "Tab_ControlSettings.Labels<4>"
+msgstr "Движение вправо"
+
+msgid "Tab_ControlSettings.Labels<5>"
+msgstr "Прыжок"
+
+msgid "Tab_ControlSettings.Labels<6>"
+msgstr "Ходьба"
+
+msgid "Tab_ControlSettings.Labels<7>"
+msgstr "Присед"
+
+msgid "Tab_ControlSettings.Labels<8>"
+msgstr "Переключение движения боком"
+
+msgid "Tab_ControlSettings.Labels<9>"
+msgstr "Взгляд"
+
+msgid "Tab_ControlSettings.Labels<10>"
+msgstr "Повернуться налево"
+
+msgid "Tab_ControlSettings.Labels<11>"
+msgstr "Повернуться направо"
+
+msgid "Tab_ControlSettings.Labels<12>"
+msgstr "Посмотреть вверх"
+
+msgid "Tab_ControlSettings.Labels<13>"
+msgstr "Посмотреть вниз"
+
+msgid "Tab_ControlSettings.Labels<14>"
+msgstr "Центрировать взгляд"
+
+msgid "Tab_ControlSettings.Labels<15>"
+msgstr "Оружие"
+
+msgid "Tab_ControlSettings.Labels<16>"
+msgstr "Стрельба"
+
+msgid "Tab_ControlSettings.Labels<17>"
+msgstr "Альт. режим стрельбы"
+
+msgid "Tab_ControlSettings.Labels<18>"
+msgstr "Выбросить оружие"
+
+msgid "Tab_ControlSettings.Labels<19>"
+msgstr "Лучшее оружие"
+
+msgid "Tab_ControlSettings.Labels<20>"
+msgstr "След. оружие"
+
+msgid "Tab_ControlSettings.Labels<21>"
+msgstr "Пред. оружие"
+
+msgid "Tab_ControlSettings.Labels<22>"
+msgstr "Последнее исп. оружие"
+
+msgid "Tab_ControlSettings.Labels<23>"
+msgstr "Выбор оружия"
+
+msgid "Tab_ControlSettings.Labels<24>"
+msgstr "Супероружие"
+
+msgid "Tab_ControlSettings.Labels<25>"
+msgstr "Щитовая пушка"
+
+msgid "Tab_ControlSettings.Labels<26>"
+msgstr "Штурмовая винтовка"
+
+msgid "Tab_ControlSettings.Labels<27>"
+msgstr "Биовинтовка"
+
+msgid "Tab_ControlSettings.Labels<28>"
+msgstr "Шоковая винтовка"
+
+msgid "Tab_ControlSettings.Labels<29>"
+msgstr "Связующая пушка"
+
+msgid "Tab_ControlSettings.Labels<30>"
+msgstr "Миниган"
+
+msgid "Tab_ControlSettings.Labels<31>"
+msgstr "Осколочная пушка"
+
+msgid "Tab_ControlSettings.Labels<32>"
+msgstr "Ракетная установка"
+
+msgid "Tab_ControlSettings.Labels<33>"
+msgstr "Громобой"
+
+msgid "Tab_ControlSettings.Labels<34>"
+msgstr "Транслокатор"
+
+msgid "Tab_ControlSettings.Labels<35>"
+msgstr "Общение"
+
+msgid "Tab_ControlSettings.Labels<36>"
+msgstr "Сказать"
+
+msgid "Tab_ControlSettings.Labels<37>"
+msgstr "Сказать команде"
+
+msgid "Tab_ControlSettings.Labels<38>"
+msgstr "Меню общения"
+
+msgid "Tab_ControlSettings.Labels<39>"
+msgstr "Насмешки"
+
+msgid "Tab_ControlSettings.Labels<40>"
+msgstr "Вращение таза"
+
+msgid "Tab_ControlSettings.Labels<41>"
+msgstr "Шлепок по заднице"
+
+msgid "Tab_ControlSettings.Labels<42>"
+msgstr "Перерезать глотку"
+
+msgid "Tab_ControlSettings.Labels<43>"
+msgstr "Интерфейс (HUD)"
+
+msgid "Tab_ControlSettings.Labels<44>"
+msgstr "Увеличить размер интерфейса"
+
+msgid "Tab_ControlSettings.Labels<45>"
+msgstr "Уменьшить размер интерфейса"
+
+msgid "Tab_ControlSettings.Labels<46>"
+msgstr "Прочее"
+
+msgid "Tab_ControlSettings.Labels<47>"
+msgstr "Пауза"
+
+msgid "Tab_ControlSettings.Labels<48>"
+msgstr "Снимок экрана"
+
+msgid "Tab_ControlSettings.Labels<49>"
+msgstr "Меню"
+
+msgid "Tab_ControlSettings.Labels<50>"
+msgstr "Таблица результатов"
+
+msgid "Tab_ControlSettings.Labels<51>"
+msgstr "Перекл. таблицы результатов"
+
+msgid "Tab_ControlSettings.Labels<52>"
+msgstr "Внутриигровой чат"
+
+msgid "Tab_ControlSettings.Labels<53>"
+msgstr "Информация о сервере"
+
+msgid "Tab_ControlSettings.Header"
+msgstr "["
+
+msgid "Tab_ControlSettings.Footer"
+msgstr "] Выполняет это действие: "
+
+msgid "Tab_ControlSettings.KeyConfigAliasLabel.Caption"
+msgstr "Действие"
+
+msgid "Tab_ControlSettings.KeyConfigAliasLabel2.Caption"
+msgstr "Клавиша 1"
+
+msgid "Tab_ControlSettings.KeyConfigAliasLabel3.Caption"
+msgstr "Клавиша 2"
+
+msgid "Tab_ControlSettings.KeyConfigKeyList.Hint"
+msgstr "Выберите клавишу для настройки."
+
+msgid "Tab_ControlSettings.KeyResetButton.Caption"
+msgstr "СБРОС"
+
+msgid "Tab_ControlSettings.KeyResetButton.Hint"
+msgstr "Сбросить клавиши до значений по умолчанию."
+
+msgid "Tab_DetailSettings.DetailLevels[0]"
+msgstr "Самый низкий"
+
+msgid "Tab_DetailSettings.DetailLevels[1]"
+msgstr "Ниже"
+
+msgid "Tab_DetailSettings.DetailLevels[2]"
+msgstr "Низкий"
+
+msgid "Tab_DetailSettings.DetailLevels[3]"
+msgstr "Нормальный"
+
+msgid "Tab_DetailSettings.DetailLevels[4]"
+msgstr "Высокий"
+
+msgid "Tab_DetailSettings.DetailLevels[5]"
+msgstr "Выше"
+
+msgid "Tab_DetailSettings.DetailLevels[6]"
+msgstr "Наивысший"
+
+msgid "Tab_DetailSettings.DetailWorldDetail.Caption"
+msgstr "Детализация мира"
+
+msgid "Tab_DetailSettings.DetailWorldDetail.Hint"
+msgstr "Изменяет уровень детализации для объектов необязательной геометрии и эффектов."
+
+msgid "Tab_DetailSettings.DetailBlob.Caption"
+msgstr "Использовать упрощённые тени"
+
+msgid "Tab_DetailSettings.DetailBlob.Hint"
+msgstr "Заменяет тени овалами на земле.  Опция рекомендуется для включения на маломощных ПК."
+
+msgid "Tab_DetailSettings.DetailCharacterDetail.Caption"
+msgstr "Детализация персонажей"
+
+msgid "Tab_DetailSettings.DetailCharacterDetail.Hint"
+msgstr "Изменяет уровень детализации прорисовки персонажей."
+
+msgid "Tab_DetailSettings.DetailCharacterShadows.Caption"
+msgstr "Тени персонажей"
+
+msgid "Tab_DetailSettings.DetailCharacterShadows.Hint"
+msgstr "Включает тени персонажей."
+
+msgid "Tab_DetailSettings.DetailCoronas.Caption"
+msgstr "Ореолы"
+
+msgid "Tab_DetailSettings.DetailCoronas.Hint"
+msgstr "Включает визуальный эффект, который имитирует свечение и блики вокруг ярких объектов (мягкое сияние или полупрозрачное кольцо (гало) вокруг источника света)."
+
+msgid "Tab_DetailSettings.DetailDecalStay.Caption"
+msgstr "Время существования декалей"
+
+msgid "Tab_DetailSettings.DetailDecalStay.Hint"
+msgstr "Изменяет время существования следов от попаданий оружия, остающихся на поверхностях."
+
+msgid "Tab_DetailSettings.DetailDecals.Caption"
+msgstr "Декали"
+
+msgid "Tab_DetailSettings.DetailDecals.Hint"
+msgstr "Включает отображение следов от попаданий оружия на поверхностях."
+
+msgid "Tab_DetailSettings.DetailDecoLayers.Caption"
+msgstr "Растительность"
+
+msgid "Tab_DetailSettings.DetailDecoLayers.Hint"
+msgstr "Включает отображение травы и прочих декоративных растений на уровнях."
+
+msgid "Tab_DetailSettings.DetailDetailTextures.Caption"
+msgstr "Текстуры высокого качества"
+
+msgid "Tab_DetailSettings.DetailDetailTextures.Hint"
+msgstr "Включает высокую детализацию текстур."
+
+msgid "Tab_DetailSettings.DetailDynamicLighting.Caption"
+msgstr "Динамическое освещение"
+
+msgid "Tab_DetailSettings.DetailDynamicLighting.Hint"
+msgstr "Активирует динамическое освещение. В отличие от статического освещения (которое заранее 'запечено' в текстуры карты), динамический свет создаётся объектами прямо во время игры."
+
+msgid "Tab_DetailSettings.DetailPhysics.Caption"
+msgstr "Детализация физики"
+
+msgid "Tab_DetailSettings.DetailPhysics.Hint"
+msgstr "Изменяет качество симуляции физики на более детализированный."
+
+msgid "Tab_DetailSettings.DetailProjectors.Caption"
+msgstr "Проекции"
+
+msgid "Tab_DetailSettings.DetailProjectors.Hint"
+msgstr "Разрешить проекции - технологию, которая 'проецирует' 2D-изображение на 3D-поверхности."
+
+msgid "Tab_DetailSettings.DetailTrilinear.Caption"
+msgstr "Трилинейная фильтрация"
+
+msgid "Tab_DetailSettings.DetailTrilinear.Hint"
+msgstr "Делает переходы между близкими и дальними текстурами плавными и убирает чёткие границы на стыке текстур. Рекомендуется для производительных ПК."
+
+msgid "Tab_DetailSettings.DetailTextureDetail.Caption"
+msgstr "Детализация текстур"
+
+msgid "Tab_DetailSettings.DetailTextureDetail.Hint"
+msgstr "Изменяет детализацию объекты игрового мира на более высокую."
+
+msgid "Tab_GameSettings.CrosshairNames[0]"
+msgstr "Скрыт"
+
+msgid "Tab_GameSettings.CrosshairNames[1]"
+msgstr "Перекрестие (1)"
+
+msgid "Tab_GameSettings.CrosshairNames[2]"
+msgstr "Перекрестие (2)"
+
+msgid "Tab_GameSettings.CrosshairNames[3]"
+msgstr "Перекрестие (3)"
+
+msgid "Tab_GameSettings.CrosshairNames[4]"
+msgstr "Перекрестие (4)"
+
+msgid "Tab_GameSettings.CrosshairNames[5]"
+msgstr "Перекрестие (5)"
+
+msgid "Tab_GameSettings.CrosshairNames[6]"
+msgstr "Точка"
+
+msgid "Tab_GameSettings.CrosshairNames[7]"
+msgstr "Указатель"
+
+msgid "Tab_GameSettings.CrosshairNames[8]"
+msgstr "Триада (1)"
+
+msgid "Tab_GameSettings.CrosshairNames[9]"
+msgstr "Триада (2)"
+
+msgid "Tab_GameSettings.CrosshairNames[10]"
+msgstr "Триада (3)"
+
+msgid "Tab_GameSettings.CrosshairNames[11]"
+msgstr "Квадратный (1)"
+
+msgid "Tab_GameSettings.CrosshairNames[12]"
+msgstr "Квадратный (2)"
+
+msgid "Tab_GameSettings.CrosshairNames[13]"
+msgstr "Круглый (1)"
+
+msgid "Tab_GameSettings.CrosshairNames[14]"
+msgstr "Круглый (2)"
+
+msgid "Tab_GameSettings.GameAutoAim.Caption"
+msgstr "Помощь в прицеливании"
+
+msgid "Tab_GameSettings.GameAutoAim.Hint"
+msgstr "Включите эту опцию, чтобы активировать помощь в прицеливании (недоступно в сетевой игре)."
+
+msgid "Tab_GameSettings.GameCrossHair.Caption"
+msgstr "Прицел"
+
+msgid "Tab_GameSettings.GameCrossHair.Hint"
+msgstr "Пожалуйста, выберите желаемый прицел!"
+
+msgid "Tab_GameSettings.GameDeathMsgs.Caption"
+msgstr "Скрыть лог смертей в консоли"
+
+msgid "Tab_GameSettings.GameDeathMsgs.Hint"
+msgstr "Отключает вывод сообщений о гибели игроков в консоли."
+
+msgid "Tab_GameSettings.GameDodging.Caption"
+msgstr "Уклонение"
+
+msgid "Tab_GameSettings.GameDodging.Hint"
+msgstr "Отключите эту опцию, чтобы не использовать специальные приёмы уклонения."
+
+msgid "Tab_GameSettings.GameHudCrossHairA.Hint"
+msgstr "Изменяет цвет вашего прицела."
+
+msgid "Tab_GameSettings.GameHudCrossHairALabel.Caption"
+msgstr "Непрозрачность:"
+
+msgid "Tab_GameSettings.GameHudCrossHairB.Hint"
+msgstr "Настройка интенсивности синего цвета вашего прицела."
+
+msgid "Tab_GameSettings.GameHudCrossHairBLabel.Caption"
+msgstr "Синий:"
+
+msgid "Tab_GameSettings.GameHudCrossHairG.Hint"
+msgstr "Настройка интенсивности зелёного цвета вашего прицела."
+
+msgid "Tab_GameSettings.GameHudCrossHairGLabel.Caption"
+msgstr "Зелёный:"
+
+msgid "Tab_GameSettings.GameHudCrossHairR.Hint"
+msgstr "Настройка интенсивности красного цвета вашего прицела."
+
+msgid "Tab_GameSettings.GameHudCrossHairRLabel.Caption"
+msgstr "Красный:"
+
+msgid "Tab_GameSettings.GameReduceGore.Caption"
+msgstr "Уменьшить жестокость"
+
+msgid "Tab_GameSettings.GameReduceGore.Hint"
+msgstr "Включите эту опцию, чтобы уменьшить количество крови и ошмётков"
+
+msgid "Tab_GameSettings.GameScreenFlashes.Caption"
+msgstr "Вспышки экрана"
+
+msgid "Tab_GameSettings.GameScreenFlashes.Hint"
+msgstr "Отключите эту опцию, чтобы убрать вспышки экрана при получении урона."
+
+msgid "Tab_GameSettings.GameWeaponBob.Caption"
+msgstr "Откл. покачивание оружия"
+
+msgid "Tab_GameSettings.GameWeaponBob.Hint"
+msgstr "Убирает покачивание оружия во время движения."
+
+msgid "Tab_HudSettings.CrosshairNames[0]"
+msgstr "Скрыт"
+
+msgid "Tab_HudSettings.CrosshairNames[1]"
+msgstr "Перекрестие (1)"
+
+msgid "Tab_HudSettings.CrosshairNames[2]"
+msgstr "Перекрестие (2)"
+
+msgid "Tab_HudSettings.CrosshairNames[3]"
+msgstr "Перекрестие (3)"
+
+msgid "Tab_HudSettings.CrosshairNames[4]"
+msgstr "Перекрестие (4)"
+
+msgid "Tab_HudSettings.CrosshairNames[5]"
+msgstr "Перекрестие (5)"
+
+msgid "Tab_HudSettings.CrosshairNames[6]"
+msgstr "Точка"
+
+msgid "Tab_HudSettings.CrosshairNames[7]"
+msgstr "Указатель"
+
+msgid "Tab_HudSettings.CrosshairNames[8]"
+msgstr "Триада (1)"
+
+msgid "Tab_HudSettings.CrosshairNames[9]"
+msgstr "Триада (2)"
+
+msgid "Tab_HudSettings.CrosshairNames[10]"
+msgstr "Триада (3)"
+
+msgid "Tab_HudSettings.CrosshairNames[11]"
+msgstr "Квадратный (1)"
+
+msgid "Tab_HudSettings.CrosshairNames[12]"
+msgstr "Квадратный (2)"
+
+msgid "Tab_HudSettings.CrosshairNames[13]"
+msgstr "Круглый (1)"
+
+msgid "Tab_HudSettings.CrosshairNames[14]"
+msgstr "Круглый (2)"
+
+msgid "Tab_HudSettings.GameHudMessageCount.Caption"
+msgstr "Максимальное число символов в чате"
+
+msgid "Tab_HudSettings.GameHudMessageOffset.Caption"
+msgstr "Размер шрифта сообщений"
+
+msgid "Tab_HudSettings.GameHudMessageScale.Caption"
+msgstr "Размер шрифта текстового чата"
+
+msgid "Tab_HudSettings.GameHudOpacity.Hint"
+msgstr "Настройка непрозрачности пользовательского интерфейса (HUD)."
+
+msgid "Tab_HudSettings.GameHudOpacityLabel.Caption"
+msgstr "Непрозрачность интерфейса (HUD)"
+
+msgid "Tab_HudSettings.GameHudScale.Hint"
+msgstr "Изменяет размер пользовательского интерфейса (HUD)."
+
+msgid "Tab_HudSettings.GameHudScaleLabel.Caption"
+msgstr "Размер пользовательского интерфейса (HUD)"
+
+msgid "Tab_HudSettings.GameHudShowEnemyNames.Caption"
+msgstr "Отображать имена противников"
+
+msgid "Tab_HudSettings.GameHudShowPersonalInfo.Caption"
+msgstr "Отображение статистики состояния"
+
+msgid "Tab_HudSettings.GameHudShowPortraits.Caption"
+msgstr "Отображение портретов"
+
+msgid "Tab_HudSettings.GameHudShowScore.Caption"
+msgstr "Показывать счёт"
+
+msgid "Tab_HudSettings.GameHudShowWeaponBar.Caption"
+msgstr "Показывать панель оружия"
+
+msgid "Tab_HudSettings.GameHudShowWeaponInfo.Caption"
+msgstr "Показывать боезапас"
+
+msgid "Tab_HudSettings.GameHudVisible.Caption"
+msgstr "Скрыть интерфейс (HUD)"
+
+msgid "Tab_HudSettings.GameHudVisible.Hint"
+msgstr "Эта опция переключает отображение интрефейса (HUD)."
+
+msgid "Tab_IABombingRun.GoalScoreText"
+msgstr "Лимит очков"
+
+msgid "Tab_IACaptureTheFlag.GoalScoreText"
+msgstr "Лимит захвата"
+
+msgid "Tab_IADeathMatch.GoalScoreText"
+msgstr "Лимит убийств"
+
+msgid "Tab_IADeathMatch.IARulesAutoAdjustSkill.Caption"
+msgstr "Автоподбор навыка"
+
+msgid "Tab_IADeathMatch.IARulesAutoAdjustSkill.Hint"
+msgstr "При включении этой опции боты будут подстраивать свой навык под ваш уровень игры."
+
+msgid "Tab_IADoubleDomination.GoalScoreText"
+msgstr "Лимит очков"
+
+msgid "Tab_IForceSettings.InputAutoAim.Caption"
+msgstr "Помощь в прицеливании"
+
+msgid "Tab_IForceSettings.InputAutoAim.Hint"
+msgstr "Включение этой опции активирует помощь компьютера при прицеливании в одиночной игре."
+
+msgid "Tab_IForceSettings.InputAutoSlope.Caption"
+msgstr "Автонаклон"
+
+msgid "Tab_IForceSettings.InputAutoSlope.Hint"
+msgstr "Если включено, ваш взгляд будет автоматически наклоняться вверх или вниз при движении по склону."
+
+msgid "Tab_IForceSettings.InputDodgeTime.Caption"
+msgstr "Задержка двойного нажатия для уклонения"
+
+msgid "Tab_IForceSettings.InputDodgeTime.Hint"
+msgstr "Эта настройка определяет, насколько быстро вы должны нажать клавишу второй раз, чтобы персонаж совершил уклонение."
+
+msgid "Tab_IForceSettings.InputIFDamageEffects.Caption"
+msgstr "Эффекты повреждений"
+
+msgid "Tab_IForceSettings.InputIFDamageEffects.Hint"
+msgstr "Включите или отключите эту опцию, чтобы тактильно ощущать получаемый урон."
+
+msgid "Tab_IForceSettings.InputIFGUIEffects.Caption"
+msgstr "Эффекты интерфейса (GUI)"
+
+msgid "Tab_IForceSettings.InputIFGUIEffects.Hint"
+msgstr "Включите или выключите эту опцию, чтобы ощущать тактильную отдачу интерфейса для геймпадов."
+
+msgid "Tab_IForceSettings.InputIFPickupEffects.Caption"
+msgstr "Эффекты подбора"
+
+msgid "Tab_IForceSettings.InputIFPickupEffects.Hint"
+msgstr "Включите или выключите эту опцию, чтобы ощущать тактильную отдачу при подборе предметов."
+
+msgid "Tab_IForceSettings.InputIFWeaponEffects.Caption"
+msgstr "Эффекты оружия"
+
+msgid "Tab_IForceSettings.InputIFWeaponEffects.Hint"
+msgstr "Включите или выключите эту опцию, чтобы ощущать тактильную отдачу при стрельбе."
+
+msgid "Tab_IForceSettings.InputIForceLabel.Caption"
+msgstr "Виброотдача (TouchSense Force Feedback)"
+
+msgid "Tab_IForceSettings.InputInvertMouse.Caption"
+msgstr "Инверсия мышь"
+
+msgid "Tab_IForceSettings.InputInvertMouse.Hint"
+msgstr "При включении, ось мыши Y будет инвертирована."
+
+msgid "Tab_IForceSettings.InputMenuSensitivity.Caption"
+msgstr "Чувствительность мыши (в меню)"
+
+msgid "Tab_IForceSettings.InputMenuSensitivity.Hint"
+msgstr "Изменяет скорость мыши при навигации в меню."
+
+msgid "Tab_IForceSettings.InputMouseAccel.Caption"
+msgstr "Порог ускорения мыши"
+
+msgid "Tab_IForceSettings.InputMouseAccel.Hint"
+msgstr "Настройка порога скорости, при превышении которого начинает действовать ускорение мыши."
+
+msgid "Tab_IForceSettings.InputMouseLag.Caption"
+msgstr "Снижение задержки ввода"
+
+msgid "Tab_IForceSettings.InputMouseLag.Hint"
+msgstr "Включение этой опции уменьшит задержку (input lag) мыши."
+
+msgid "Tab_IForceSettings.InputMouseSensitivity.Caption"
+msgstr "Чувствительность мыши (в игре)"
+
+msgid "Tab_IForceSettings.InputMouseSensitivity.Hint"
+msgstr "Изменяет скорость мыши во время игры."
+
+msgid "Tab_IForceSettings.InputMouseSmoothStr.Caption"
+msgstr "Интенсивность сглаживания мыши"
+
+msgid "Tab_IForceSettings.InputMouseSmoothStr.Hint"
+msgstr "Регулировка степени сглаживания, применяемого к движениям мыши."
+
+msgid "Tab_IForceSettings.InputMouseSmoothing.Caption"
+msgstr "Сглаживание мыши"
+
+msgid "Tab_IForceSettings.InputMouseSmoothing.Hint"
+msgstr "Включите эту опцию для автоматического сглаживания движений мыши."
+
+msgid "Tab_IForceSettings.InputSliderLabel1.Caption"
+msgstr "Чувствительность мыши (в игре)"
+
+msgid "Tab_IForceSettings.InputSliderLabel2.Caption"
+msgstr "Чувствительность мыши (в меню)"
+
+msgid "Tab_IForceSettings.InputUseJoystick.Caption"
+msgstr "Включить геймпад"
+
+msgid "Tab_IForceSettings.InputUseJoystick.Hint"
+msgstr "Включить поддержку управления с помощью геймпада."
+
+msgid "Tab_InstantActionBaseRules.PercentText"
+msgstr "%%"
+
+msgid "Tab_InstantActionBaseRules.IARulesAllowWeaponThrow.Caption"
+msgstr "Разрешить выбрасывать оружие"
+
+msgid "Tab_InstantActionBaseRules.IARulesAllowWeaponThrow.Hint"
+msgstr "Позволяет игроку выбрасывать текущее оружие."
+
+msgid "Tab_InstantActionBaseRules.IARulesBrightSkins.Caption"
+msgstr "Яркие облики"
+
+msgid "Tab_InstantActionBaseRules.IARulesBrightSkins.Hint"
+msgstr "Если выбрано, сервер сделает модели игроков ярче обычного."
+
+msgid "Tab_InstantActionBaseRules.IARulesFriendlyFireLabel.Caption"
+msgstr "Огонь по своим"
+
+msgid "Tab_InstantActionBaseRules.IARulesFriendlyFireSlider.Hint"
+msgstr "Этот параметр определяет уровень урона по товарищам по команде."
+
+msgid "Tab_InstantActionBaseRules.IARulesGameSpeedLabel.Caption"
+msgstr "Скорость игры"
+
+msgid "Tab_InstantActionBaseRules.IARulesGameSpeedSlider.Hint"
+msgstr "Этот параметр управляет скоростью игрового процесса."
+
+msgid "Tab_InstantActionBaseRules.IARulesGoalScore.Caption"
+msgstr "Лимит очков"
+
+msgid "Tab_InstantActionBaseRules.IARulesGoalScore.Hint"
+msgstr "Игра закончится при достижении этого порога."
+
+msgid "Tab_InstantActionBaseRules.IARulesMaxLives.Caption"
+msgstr "Лимит возрождений"
+
+msgid "Tab_InstantActionBaseRules.IARulesMaxLives.Hint"
+msgstr "Если значение не равно 0, количество ваших возрождений в матче будет ограничено."
+
+msgid "Tab_InstantActionBaseRules.IARulesTimeLimit.Caption"
+msgstr "Лимит времени"
+
+msgid "Tab_InstantActionBaseRules.IARulesTimeLimit.Hint"
+msgstr "Игра завершится по истечении указанного времени (в минутах)."
+
+msgid "Tab_InstantActionBaseRules.IARulesTranslocator.Caption"
+msgstr "Разрешить Транслокатор"
+
+msgid "Tab_InstantActionBaseRules.IARulesTranslocator.Hint"
+msgstr "Параметр позволяет игрокам использовать Транслокаторы."
+
+msgid "Tab_InstantActionBaseRules.IARulesWeaponStay.Caption"
+msgstr "Оружие не исчезает"
+
+msgid "Tab_InstantActionBaseRules.IARulesWeaponStay.Hint"
+msgstr "Если активно, оружие всегда будет доступно для подбора."
+
+msgid "Tab_InstantActionBotConfig.IABotConfigBlueAdd.Hint"
+msgstr "Добавить бота в синюю команду."
+
+msgid "Tab_InstantActionBotConfig.IABotConfigBlueList.Hint"
+msgstr "Состав синей команды."
+
+msgid "Tab_InstantActionBotConfig.IABotConfigBlueName.Caption"
+msgstr "Синяя команда"
+
+msgid "Tab_InstantActionBotConfig.IABotConfigBlueRemove.Hint"
+msgstr "Удалить бота из синей команды."
+
+msgid "Tab_InstantActionBotConfig.IABotConfigCharList.Hint"
+msgstr "Выберите бота для добавления в синюю команду."
+
+msgid "Tab_InstantActionBotConfig.IABotConfigConfig.Caption"
+msgstr "Больше информации"
+
+msgid "Tab_InstantActionBotConfig.IABotConfigConfig.Hint"
+msgstr "Узнайте больше о выбранном боте."
+
+msgid "Tab_InstantActionBotConfig.IABotConfigDMName.Caption"
+msgstr "Бой насмерть"
+
+msgid "Tab_InstantActionBotConfig.IABotConfigDoConfig.Caption"
+msgstr "Изменить"
+
+msgid "Tab_InstantActionBotConfig.IABotConfigDoConfig.Hint"
+msgstr "Изменение поведения ИИ этого бота."
+
+msgid "Tab_InstantActionBotConfig.IABotConfigRedAdd.Hint"
+msgstr "Добавить бота в красную команду."
+
+msgid "Tab_InstantActionBotConfig.IABotConfigRedList.Hint"
+msgstr "Состав красной команды."
+
+msgid "Tab_InstantActionBotConfig.IABotConfigRedName.Caption"
+msgstr "Красная команда"
+
+msgid "Tab_InstantActionBotConfig.IABotConfigRedRemove.Hint"
+msgstr "Удалить бота из красной команды."
+
+msgid "Tab_InstantActionMain.DifficultyLevels[0]"
+msgstr "Новичок"
+
+msgid "Tab_InstantActionMain.DifficultyLevels[1]"
+msgstr "Обычный"
+
+msgid "Tab_InstantActionMain.DifficultyLevels[2]"
+msgstr "Опытный"
+
+msgid "Tab_InstantActionMain.DifficultyLevels[3]"
+msgstr "Эксперт"
+
+msgid "Tab_InstantActionMain.DifficultyLevels[4]"
+msgstr "Адепт"
+
+msgid "Tab_InstantActionMain.DifficultyLevels[5]"
+msgstr "Мастер"
+
+msgid "Tab_InstantActionMain.DifficultyLevels[6]"
+msgstr "Нелюдь"
+
+msgid "Tab_InstantActionMain.DifficultyLevels[7]"
+msgstr "Богоподобный"
+
+msgid "Tab_InstantActionMain.MessageNoInfo"
+msgstr "Информация отсутствует!"
+
+msgid "Tab_InstantActionMain.IAMain_BotCount.Caption"
+msgstr "Количество ботов"
+
+msgid "Tab_InstantActionMain.IAMain_BotCount.Hint"
+msgstr "Укажите количество ботов в матче."
+
+msgid "Tab_InstantActionMain.IAMain_BotSkill.Caption"
+msgstr "Уровень ИИ бота"
+
+msgid "Tab_InstantActionMain.IAMain_BotSkill.Hint"
+msgstr "Выберите уровень сложности ботов, с которыми хотите играть."
+
+msgid "Tab_InstantActionMain.IAMain_GameType.Caption"
+msgstr "Режим игры:"
+
+msgid "Tab_InstantActionMain.IAMain_GameType.Hint"
+msgstr "Выберите желаемый режим игры."
+
+msgid "Tab_InstantActionMain.IAMain_MapAuthor.Caption"
+msgstr "Автор"
+
+msgid "Tab_InstantActionMain.IAMain_MapList.Hint"
+msgstr "Выбрать карту для игры"
+
+msgid "Tab_InstantActionMain.IAMain_MapName.Caption"
+msgstr "Название карты"
+
+msgid "Tab_InstantActionMain.IAMain_MapPlayers.Caption"
+msgstr "Рекомендуется для 4-8 игроков"
+
+msgid "Tab_InstantActionMain.IAMain_UseCustomBots.Caption"
+msgstr "Свои боты"
+
+msgid "Tab_InstantActionMain.IAMain_UseCustomBots.Hint"
+msgstr "Позволяет вручную выбирать ботов для игры на соответствующие вкладке."
+
+msgid "Tab_InstantActionMain.IAMain_UseMapBots.Caption"
+msgstr "Кол-во ограничено картой"
+
+msgid "Tab_InstantActionMain.IAMain_UseMapBots.Hint"
+msgstr "Автоматически подбирать число ботов в зависимости от размера карты."
+
+msgid "Tab_InstantActionMapList.IAMapListAdd.Caption"
+msgstr "Добавить"
+
+msgid "Tab_InstantActionMapList.IAMapListAdd.Hint"
+msgstr "Добавить карту в ваш список."
+
+msgid "Tab_InstantActionMapList.IAMapListAll.Caption"
+msgstr "Добавить все"
+
+msgid "Tab_InstantActionMapList.IAMapListAll.Hint"
+msgstr "Добавить все карты в ваш список."
+
+msgid "Tab_InstantActionMapList.IAMapListAvilLabel.Caption"
+msgstr "Список доступных карт"
+
+msgid "Tab_InstantActionMapList.IAMapListClear.Caption"
+msgstr "Удалить все"
+
+msgid "Tab_InstantActionMapList.IAMapListClear.Hint"
+msgstr "Удалить все карты из вашего списка."
+
+msgid "Tab_InstantActionMapList.IAMapListCurMapList.Hint"
+msgstr "Выбранные карты"
+
+msgid "Tab_InstantActionMapList.IAMapListDown.Caption"
+msgstr "Ниже"
+
+msgid "Tab_InstantActionMapList.IAMapListDown.Hint"
+msgstr "Переместить выбранную карту ниже по списку."
+
+msgid "Tab_InstantActionMapList.IAMapListFullMapList.Hint"
+msgstr "Доступные карты"
+
+msgid "Tab_InstantActionMapList.IAMapListRemove.Caption"
+msgstr "Удалить"
+
+msgid "Tab_InstantActionMapList.IAMapListRemove.Hint"
+msgstr "Удалить выбранную карту из вашего списка."
+
+msgid "Tab_InstantActionMapList.IAMapListSelectedLabel.Caption"
+msgstr "Список выбранных карт"
+
+msgid "Tab_InstantActionMapList.IAMapListUp.Caption"
+msgstr "Выше"
+
+msgid "Tab_InstantActionMapList.IAMapListUp.Hint"
+msgstr "Переместить эту карту выше по списку."
+
+msgid "Tab_InstantActionMutators.IAMutatorAdd.Caption"
+msgstr "Добавить"
+
+msgid "Tab_InstantActionMutators.IAMutatorAdd.Hint"
+msgstr "Добавляет выбранные мутаторы в список используемых."
+
+msgid "Tab_InstantActionMutators.IAMutatorAll.Caption"
+msgstr "Добавить все"
+
+msgid "Tab_InstantActionMutators.IAMutatorAll.Hint"
+msgstr "Добавляет все мутаторы в список используемых."
+
+msgid "Tab_InstantActionMutators.IAMutatorAvailList.Hint"
+msgstr "Это список доступных для выбора мутаторов."
+
+msgid "Tab_InstantActionMutators.IAMutatorAvilLabel.Caption"
+msgstr "Доступные мутаторы"
+
+msgid "Tab_InstantActionMutators.IAMutatorClear.Caption"
+msgstr "Удалить все"
+
+msgid "Tab_InstantActionMutators.IAMutatorClear.Hint"
+msgstr "Удаляет все мутаторы из списка используемых."
+
+msgid "Tab_InstantActionMutators.IAMutatorConfig.Caption"
+msgstr "Настроить мутаторы"
+
+msgid "Tab_InstantActionMutators.IAMutatorConfig.Hint"
+msgstr "Настройка выбранных мутаторов."
+
+msgid "Tab_InstantActionMutators.IAMutatorRemove.Caption"
+msgstr "Удалить"
+
+msgid "Tab_InstantActionMutators.IAMutatorRemove.Hint"
+msgstr "Удаляет выбранные мутаторы из списка используемых."
+
+msgid "Tab_InstantActionMutators.IAMutatorSelectedLabel.Caption"
+msgstr "Активные мутаторы"
+
+msgid "Tab_InstantActionMutators.IAMutatorSelectedList.Hint"
+msgstr "Мутаторы, с которыми вы будете играть."
+
+msgid "Tab_MultiplayerHostMain.MessageNoInfo"
+msgstr "Информация отсутствует!"
+
+msgid "Tab_MultiplayerHostMain.IAMain_MapAuthor.Caption"
+msgstr "Автор"
+
+msgid "Tab_MultiplayerHostMain.IAMain_MapPlayers.Caption"
+msgstr "Рекомендуется для 4-8 игроков."
+
+msgid "Tab_MultiplayerHostMain.MPHostListAdd.Caption"
+msgstr "Добавить"
+
+msgid "Tab_MultiplayerHostMain.MPHostListAdd.Hint"
+msgstr "Добавить карту в ваш список."
+
+msgid "Tab_MultiplayerHostMain.MPHostListAll.Caption"
+msgstr "Добавить все"
+
+msgid "Tab_MultiplayerHostMain.MPHostListAll.Hint"
+msgstr "Добавить все карты в ваш список."
+
+msgid "Tab_MultiplayerHostMain.MPHostListClear.Caption"
+msgstr "Удалить все"
+
+msgid "Tab_MultiplayerHostMain.MPHostListClear.Hint"
+msgstr "Удалить все карты из вашего списка."
+
+msgid "Tab_MultiplayerHostMain.MPHostListCurMapList.Hint"
+msgstr "Выбрать карту для игры."
+
+msgid "Tab_MultiplayerHostMain.MPHostListDown.Caption"
+msgstr "Ниже"
+
+msgid "Tab_MultiplayerHostMain.MPHostListDown.Hint"
+msgstr "Переместить выбранную карту ниже по списку."
+
+msgid "Tab_MultiplayerHostMain.MPHostListFullMapList.Hint"
+msgstr "Выбрать карту для игры."
+
+msgid "Tab_MultiplayerHostMain.MPHostListRemove.Caption"
+msgstr "Удалить"
+
+msgid "Tab_MultiplayerHostMain.MPHostListRemove.Hint"
+msgstr "Удалить выбранную карту из вашего списка."
+
+msgid "Tab_MultiplayerHostMain.MPHostListUp.Caption"
+msgstr "Выше"
+
+msgid "Tab_MultiplayerHostMain.MPHostListUp.Hint"
+msgstr "Переместить эту карту выше по списку."
+
+msgid "Tab_MultiplayerHostMain.MPHostMapName.Caption"
+msgstr "Название карты"
+
+msgid "Tab_MultiplayerHostMain.MPHost_GameType.Caption"
+msgstr "Режим игры:"
+
+msgid "Tab_MultiplayerHostMain.MPHost_GameType.Hint"
+msgstr "Выберите желаемый режим игры."
+
+msgid "Tab_MultiplayerHostServerSettings.MPServerAdminEmail.Caption"
+msgstr "Почта администратора"
+
+msgid "Tab_MultiplayerHostServerSettings.MPServerAdminEmail.Hint"
+msgstr "Адрес электронной почты администратора будет виден всем игрокам в списке серверов."
+
+msgid "Tab_MultiplayerHostServerSettings.MPServerAdminName.Caption"
+msgstr "Имя администратора."
+
+msgid "Tab_MultiplayerHostServerSettings.MPServerAdminName.Hint"
+msgstr "Имя администратора будет видно всем игрокам в списке серверов."
+
+msgid "Tab_MultiplayerHostServerSettings.MPServerAdminPW.Caption"
+msgstr "Пароль администратора"
+
+msgid "Tab_MultiplayerHostServerSettings.MPServerAdminPW.Hint"
+msgstr "Пароль администратора используется для авторизации на сервере и управления его настройками."
+
+msgid "Tab_MultiplayerHostServerSettings.MPServerAdvertise.Caption"
+msgstr "Публичный сервер"
+
+msgid "Tab_MultiplayerHostServerSettings.MPServerAdvertise.Hint"
+msgstr "Показывать сервер в глобальном списке."
+
+msgid "Tab_MultiplayerHostServerSettings.MPServerAllowBehindView.Caption"
+msgstr "Разрешить вид от третьего лица"
+
+msgid "Tab_MultiplayerHostServerSettings.MPServerAllowBehindView.Hint"
+msgstr "Если выбрано, сервер разрешит игрокам использовать консольную команду 'behindview 1' для вида от третьего лица."
+
+msgid "Tab_MultiplayerHostServerSettings.MPServerBalanceTeams.Caption"
+msgstr "Сбалансировать команды"
+
+msgid "Tab_MultiplayerHostServerSettings.MPServerBalanceTeams.Hint"
+msgstr "Автоматически распределяет игроков по командам при подключении."
+
+msgid "Tab_MultiplayerHostServerSettings.MPServerCollectStats.Caption"
+msgstr "Собирать статистику игроков"
+
+msgid "Tab_MultiplayerHostServerSettings.MPServerCollectStats.Hint"
+msgstr "Отправлять данные игроков на центральный сервер статистики UT2004."
+
+msgid "Tab_MultiplayerHostServerSettings.MPServerDedicated.Caption"
+msgstr "Выделенный сервер"
+
+msgid "Tab_MultiplayerHostServerSettings.MPServerDedicated.Hint"
+msgstr "Если выбрано, запускает выделенный сервер."
+
+msgid "Tab_MultiplayerHostServerSettings.MPServerLanGame.Caption"
+msgstr "Локальная игра (LAN)"
+
+msgid "Tab_MultiplayerHostServerSettings.MPServerLanGame.Hint"
+msgstr "Оптимизирует сетевой трафик для игры по локальной сети."
+
+msgid "Tab_MultiplayerHostServerSettings.MPServerMOTD1.Caption"
+msgstr "MOTD 1"
+
+msgid "Tab_MultiplayerHostServerSettings.MPServerMOTD1.Hint"
+msgstr "Игроки видят 'сообщение дня' при подключении к серверу."
+
+msgid "Tab_MultiplayerHostServerSettings.MPServerMOTD2.Caption"
+msgstr "MOTD 2"
+
+msgid "Tab_MultiplayerHostServerSettings.MPServerMOTD2.Hint"
+msgstr "Игроки видят 'сообщение дня' при подключении к серверу."
+
+msgid "Tab_MultiplayerHostServerSettings.MPServerMOTD3.Caption"
+msgstr "MOTD 3"
+
+msgid "Tab_MultiplayerHostServerSettings.MPServerMOTD3.Hint"
+msgstr "Игроки видят 'сообщение дня' при подключении к серверу."
+
+msgid "Tab_MultiplayerHostServerSettings.MPServerMOTD4.Caption"
+msgstr "MOTD 4"
+
+msgid "Tab_MultiplayerHostServerSettings.MPServerMOTD4.Hint"
+msgstr "Игроки видят 'сообщение дня' при подключении к серверу."
+
+msgid "Tab_MultiplayerHostServerSettings.MPServerMaxPlayers.Caption"
+msgstr "Максимальное кол-во игроков"
+
+msgid "Tab_MultiplayerHostServerSettings.MPServerMaxPlayers.Hint"
+msgstr "Ограничивает максимальное количество игроков, которые могут одновременно находиться на сервере."
+
+msgid "Tab_MultiplayerHostServerSettings.MPServerMaxSpecs.Caption"
+msgstr "Максимальное кол-во зрителей"
+
+msgid "Tab_MultiplayerHostServerSettings.MPServerMaxSpecs.Hint"
+msgstr "Ограничивает максимальное количество зрителей, которые могут одновременно находиться на сервере."
+
+msgid "Tab_MultiplayerHostServerSettings.MPServerMinPlayers.Caption"
+msgstr "Минимальное кол-во игроков"
+
+msgid "Tab_MultiplayerHostServerSettings.MPServerMinPlayers.Hint"
+msgstr "Автоматически добавлять ботов для поддержания минимального числа участников."
+
+msgid "Tab_MultiplayerHostServerSettings.MPServerName.Caption"
+msgstr "Название сервера"
+
+msgid "Tab_MultiplayerHostServerSettings.MPServerName.Hint"
+msgstr "Название сервера будет отображаться в списке серверов."
+
+msgid "Tab_MultiplayerHostServerSettings.MPServerPW.Caption"
+msgstr "Пароль"
+
+msgid "Tab_MultiplayerHostServerSettings.MPServerPW.Hint"
+msgstr "Для входа на сервер игрокам потребуется ввести этот пароль."
+
+msgid "Tab_MultiplayerHostServerSettings.MPServerPlayersMustBeReady.Caption"
+msgstr "Ожидание готовности игроков"
+
+msgid "Tab_MultiplayerHostServerSettings.MPServerPlayersMustBeReady.Hint"
+msgstr "Если параметр активен, для начала игры каждый игрок обязан подтвердить готовность нажатием кнопки 'ОГОНЬ'."
+
+msgid "Tab_MultiplayerHostServerSettings.MPServerUseCustomBots.Caption"
+msgstr "Свои боты"
+
+msgid "Tab_MultiplayerHostServerSettings.MPServerUseCustomBots.Hint"
+msgstr "Позволяет вручную выбирать ботов для игры на соответствующие вкладке."
+
+msgid "Tab_MultiplayerHostServerSettings.MPServerUseDefaults.Caption"
+msgstr "Использовать базовые настройки карты"
+
+msgid "Tab_MultiplayerHostServerSettings.MPServerUseDefaults.Hint"
+msgstr "Использовать стандартные настройки минимума и максимума игроков для этой карты."
+
+msgid "Tab_MultiplayerHostServerSettings.MPServerUseWebAdmin.Caption"
+msgstr "Удалённое управление"
+
+msgid "Tab_MultiplayerHostServerSettings.MPServerUseWebAdmin.Hint"
+msgstr "Разрешить удалённое администрирование сервера через интернет."
+
+msgid "Tab_MultiplayerHostServerSettings.MPServerWebPort.Caption"
+msgstr "Порт управления"
+
+msgid "Tab_MultiplayerHostServerSettings.MPServerWebPort.Hint"
+msgstr "Порт для подключения к веб-интерфейсу администрирования."
+
+msgid "Tab_MultiplayerHostServerSettings.MPServer_BotSkill.Caption"
+msgstr "Уровень ИИ бота"
+
+msgid "Tab_MultiplayerHostServerSettings.MPServer_BotSkill.Hint"
+msgstr "Выберите уровень сложности ботов, с которыми хотите играть."
+
+msgid "Tab_NetworkSettings.NetSpeedText[0]"
+msgstr "Модем"
+
+msgid "Tab_NetworkSettings.NetSpeedText[1]"
+msgstr "ISDN"
+
+msgid "Tab_NetworkSettings.NetSpeedText[2]"
+msgstr "Кабель/ADSL"
+
+msgid "Tab_NetworkSettings.NetSpeedText[3]"
+msgstr "LAN/T1"
+
+msgid "Tab_NetworkSettings.StatsURL"
+msgstr "http://ut2003stats.epicgames.com/"
+
+msgid "Tab_NetworkSettings.EpicIDMsg"
+msgstr "Ваш уникальный ID:"
+
+msgid "Tab_NetworkSettings.EpicID.Caption"
+msgstr "Ваш уникальный ID:"
+
+msgid "Tab_NetworkSettings.InvalidWarning.Caption"
+msgstr "Неверное имя пользователя или пароль для статистики. Имя должно содержать не менее 4 символов, а пароль - не менее 6."
+
+msgid "Tab_NetworkSettings.NetworkDynamicNetspeed.Caption"
+msgstr "Адаптивная пропускная способность"
+
+msgid "Tab_NetworkSettings.NetworkDynamicNetspeed.Hint"
+msgstr "Позволяет игре автоматически изменять скорость передачи данных для оптимизации сетевого соединения в зависимости от качества связи."
+
+msgid "Tab_NetworkSettings.OnlineNetSpeed.Caption"
+msgstr "Скорость сети"
+
+msgid "Tab_NetworkSettings.OnlineNetSpeed.Hint"
+msgstr "Насколько быстрая скорость вашего интернет-соединения?"
+
+msgid "Tab_NetworkSettings.OnlineStatDesc.Caption"
+msgstr "Глобальная статистика UT2004"
+
+msgid "Tab_NetworkSettings.OnlineStatsName.Caption"
+msgstr "Имя пользователя"
+
+msgid "Tab_NetworkSettings.OnlineStatsName.Hint"
+msgstr "Пожалуйста, выберите имя пользователя для использования в статистике UT2004!"
+
+msgid "Tab_NetworkSettings.OnlineStatsPW.Caption"
+msgstr "Пароль"
+
+msgid "Tab_NetworkSettings.OnlineStatsPW.Hint"
+msgstr "Пожалуйста, задайте надёжный пароль для доступа к вашей статистике UT2004!"
+
+msgid "Tab_NetworkSettings.OnlineTrackStats.Caption"
+msgstr "Отслеживание статистики"
+
+msgid "Tab_NetworkSettings.OnlineTrackStats.Hint"
+msgstr "Включите эту опцию, чтобы присоединиться к рейтинговой онлайн системе."
+
+msgid "Tab_NetworkSettings.ViewOnlineStats.Caption"
+msgstr "Просмотр статистики"
+
+msgid "Tab_NetworkSettings.ViewOnlineStats.Hint"
+msgstr "Нажмите, чтобы перейти на сайт со статистикой UT2004."
+
+msgid "Tab_PlayerSettings.HandNames[0]"
+msgstr "Справа"
+
+msgid "Tab_PlayerSettings.HandNames[1]"
+msgstr "Скрыто"
+
+msgid "Tab_PlayerSettings.HandNames[2]"
+msgstr "Слева"
+
+msgid "Tab_PlayerSettings.HandNames[3]"
+msgstr "По центру"
+
+msgid "Tab_PlayerSettings.TeamNames[0]"
+msgstr "Красный"
+
+msgid "Tab_PlayerSettings.TeamNames[1]"
+msgstr "Синий"
+
+msgid "Tab_PlayerSettings.ShowBioCaption"
+msgstr "Био"
+
+msgid "Tab_PlayerSettings.Show3DViewCaption"
+msgstr "Просмотр в 3D"
+
+msgid "Tab_PlayerSettings.Player3DView.Caption"
+msgstr "Просмотр в 3D"
+
+msgid "Tab_PlayerSettings.Player3DView.Hint"
+msgstr "Переключиться между 3D обзром персонажа и его биографией."
+
+msgid "Tab_PlayerSettings.PlayerCharList.Hint"
+msgstr "Заменяет выбранного персонажа для игры."
+
+msgid "Tab_PlayerSettings.PlayerFOV.Caption"
+msgstr "Поле зрения (FOV) по умолчанию"
+
+msgid "Tab_PlayerSettings.PlayerFOV.Hint"
+msgstr "Данный параметр определяет ширину поля зрения во время игры."
+
+msgid "Tab_PlayerSettings.PlayerHand.Caption"
+msgstr "Отображение оружия"
+
+msgid "Tab_PlayerSettings.PlayerHand.Hint"
+msgstr "Изменяет видимость вашего оружия на экране."
+
+msgid "Tab_PlayerSettings.PlayerName.Caption"
+msgstr "Имя игрока"
+
+msgid "Tab_PlayerSettings.PlayerName.Hint"
+msgstr "Изменяет ваш псевдоним (никнейм) в игре."
+
+msgid "Tab_PlayerSettings.PlayerOGG.Caption"
+msgstr "Плейлист"
+
+msgid "Tab_PlayerSettings.PlayerOGG.Hint"
+msgstr "Позволяет создать и отредактировать список ваших музыкальных файлов в формате OGG для прослушивания в игре."
+
+msgid "Tab_PlayerSettings.PlayerSmallWeap.Caption"
+msgstr "Компактное оружие"
+
+msgid "Tab_PlayerSettings.PlayerSmallWeap.Hint"
+msgstr "Уменьшает размер модели оружия в руках."
+
+msgid "Tab_PlayerSettings.PlayerTeam.Caption"
+msgstr "Предпочитаемая команда"
+
+msgid "Tab_PlayerSettings.PlayerTeam.Hint"
+msgstr "Выбирает команду (сторону/цвет), за которую вы будете играть по умолчанию."
+
+msgid "Tab_SPLadderQualify.DMLabel0.Caption"
+msgstr "Обучение"
+
+msgid "Tab_SPLadderQualify.DMLabel1.Caption"
+msgstr "Один на один"
+
+msgid "Tab_SPLadderQualify.DMLabel2.Caption"
+msgstr "Один на один"
+
+msgid "Tab_SPLadderQualify.DMLabel3a.Caption"
+msgstr "Каждый сам за себя"
+
+msgid "Tab_SPLadderQualify.DMLabel3b.Caption"
+msgstr "Бой насмерть"
+
+msgid "Tab_SPLadderQualify.DMLabel4a.Caption"
+msgstr "Стычка пятерых"
+
+msgid "Tab_SPLadderQualify.DMLabel4b.Caption"
+msgstr "Бой насмерть"
+
+msgid "Tab_SPLadderQualify.DMLabel5a.Caption"
+msgstr "Собери свою команду"
+
+msgid "Tab_SPLadderQualify.DMLabel5b.Caption"
+msgstr "и одолей их"
+
+msgid "Tab_SPLadderQualify.MapInfoName.Caption"
+msgstr "Матч не выбран"
+
+msgid "Tab_SPLadderTeam.BRLabel.Caption"
+msgstr "БОМБОВЫЙ ЗАБЕГ"
+
+msgid "Tab_SPLadderTeam.CTFLabel.Caption"
+msgstr "ЗАХВАТ ФЛАГА"
+
+msgid "Tab_SPLadderTeam.DOMLabel.Caption"
+msgstr "ДОМИНИРОВАНИЕ"
+
+msgid "Tab_SPLadderTeam.MapInfoName.Caption"
+msgstr "Матч не выбран"
+
+msgid "Tab_SPLadderTeam.TDMLabel.Caption"
+msgstr "КОМАНДНЫЙ БОЙ НАСМЕРТЬ"
+
+msgid "Tab_SPProfileLoad.Difficulties[0]"
+msgstr "Новичок"
+
+msgid "Tab_SPProfileLoad.Difficulties[1]"
+msgstr "Обычный"
+
+msgid "Tab_SPProfileLoad.Difficulties[2]"
+msgstr "Опытный"
+
+msgid "Tab_SPProfileLoad.Difficulties[3]"
+msgstr "Эксперт"
+
+msgid "Tab_SPProfileLoad.Difficulties[4]"
+msgstr "Адепт"
+
+msgid "Tab_SPProfileLoad.Difficulties[5]"
+msgstr "Мастер"
+
+msgid "Tab_SPProfileLoad.Difficulties[6]"
+msgstr "Нелюдь"
+
+msgid "Tab_SPProfileLoad.Difficulties[7]"
+msgstr "Богоподобный"
+
+msgid "Tab_SPProfileLoad.DeleteMessage"
+msgstr "Вы собираетесь удалить профиль '%profile%'||Вы действительно хотите навсегда удалить этот профиль?"
+
+msgid "Tab_SPProfileLoad.SPPLLblProfiles.Caption"
+msgstr "СПИСОК ПРОФИЛЕЙ"
+
+msgid "Tab_SPProfileLoad.SPPLLblStats.Caption"
+msgstr "СТАТИСТИКА ПРОФИЛЯ"
+
+msgid "Tab_SPProfileLoad.btnDelete.Caption"
+msgstr "УДАЛИТЬ ПРОФИЛЬ"
+
+msgid "Tab_SPProfileLoad.btnDelete.Hint"
+msgstr "Удалить текущий профиль."
+
+msgid "Tab_SPProfileLoad.btnLoad.Caption"
+msgstr "ЗАГРУЗИТЬ ПРОФИЛЬ"
+
+msgid "Tab_SPProfileLoad.btnLoad.Hint"
+msgstr "Загрузить выбранный профиль."
+
+msgid "Tab_SPProfileLoad.btnNew.Caption"
+msgstr "НОВЫЙ ПРОФИЛЬ"
+
+msgid "Tab_SPProfileLoad.btnNew.Hint"
+msgstr "Перейти в меню создания профиля."
+
+msgid "Tab_SPProfileLoad.imagePlayerSkin.Hint"
+msgstr "Внешность вашего персонажа."
+
+msgid "Tab_SPProfileLoad.imageTeamSymbol.Hint"
+msgstr "Символ вашей команды."
+
+msgid "Tab_SPProfileLoad.lboxProfile.Hint"
+msgstr "Выберите профиль."
+
+msgid "Tab_SPProfileLoad.moebDeaths.Caption"
+msgstr "Смертей: "
+
+msgid "Tab_SPProfileLoad.moebDeaths.Hint"
+msgstr "Общее количество смертей этого персонажа."
+
+msgid "Tab_SPProfileLoad.moebDifficulty.Caption"
+msgstr "Сложность: "
+
+msgid "Tab_SPProfileLoad.moebDifficulty.Hint"
+msgstr "Уровень сложности турнира."
+
+msgid "Tab_SPProfileLoad.moebGoals.Caption"
+msgstr "Голов: "
+
+msgid "Tab_SPProfileLoad.moebGoals.Hint"
+msgstr "Количество голов, забитых этим персонажем."
+
+msgid "Tab_SPProfileLoad.moebKills.Caption"
+msgstr "Убийств: "
+
+msgid "Tab_SPProfileLoad.moebKills.Hint"
+msgstr "Количество убийств, совершённых этим персонажем."
+
+msgid "Tab_SPProfileLoad.moebMatches.Caption"
+msgstr "Матчей: "
+
+msgid "Tab_SPProfileLoad.moebMatches.Hint"
+msgstr "Количество матчей, сыгранных этим персонажем."
+
+msgid "Tab_SPProfileLoad.moebPlayerName.Caption"
+msgstr "Имя персонажа: "
+
+msgid "Tab_SPProfileLoad.moebPlayerName.Hint"
+msgstr "Имя вашего персонажа."
+
+msgid "Tab_SPProfileLoad.moebTeamName.Caption"
+msgstr "Название команды: "
+
+msgid "Tab_SPProfileLoad.moebTeamName.Hint"
+msgstr "Название вашей команды."
+
+msgid "Tab_SPProfileLoad.moebWins.Caption"
+msgstr "Побед: "
+
+msgid "Tab_SPProfileLoad.moebWins.Hint"
+msgstr "Количество матчей, выигранных этим персонажем."
+
+msgid "Tab_SPProfileNew.DefaultName"
+msgstr "Игрок"
+
+msgid "Tab_SPProfileNew.DefaultTeamName"
+msgstr "Команда"
+
+msgid "Tab_SPProfileNew.Err_ProfileExists"
+msgstr "Профиль '%profile%' уже существует!"
+
+msgid "Tab_SPProfileNew.Err_CantCreateProfile"
+msgstr "Не удалось создать профиль."
+
+msgid "Tab_SPProfileNew.btnBack.Caption"
+msgstr "НАЗАД"
+
+msgid "Tab_SPProfileNew.btnBack.Hint"
+msgstr "Вернуться в предыдущее меню."
+
+msgid "Tab_SPProfileNew.btnDefaults.Caption"
+msgstr "СБРОСИТЬ НАСТРОЙКИ"
+
+msgid "Tab_SPProfileNew.btnDefaults.Hint"
+msgstr "Вернуть этот профиль к настройкам по умолчанию."
+
+msgid "Tab_SPProfileNew.btnNextSkin.Hint"
+msgstr "Выбор новой внешности вашего персонажа."
+
+msgid "Tab_SPProfileNew.btnNextSymbol.Hint"
+msgstr "Выбор нового символа команды."
+
+msgid "Tab_SPProfileNew.btnPrevSkin.Hint"
+msgstr "Выбор новой внешности вашего персонажа."
+
+msgid "Tab_SPProfileNew.btnPrevSymbol.Hint"
+msgstr "Выбор нового символа команды."
+
+msgid "Tab_SPProfileNew.btnSaveProfile.Caption"
+msgstr "СОЗДАТЬ ПРОФИЛЬ"
+
+msgid "Tab_SPProfileNew.btnSaveProfile.Hint"
+msgstr "Создать профиль с этими настройками."
+
+msgid "Tab_SPProfileNew.clistPlayerSkins.Hint"
+msgstr "Изменяйте внешность персонажа с помощью стрелок."
+
+msgid "Tab_SPProfileNew.ilTeamSymbols.Hint"
+msgstr "Выберите символ вашей команды с помощью стрелок."
+
+msgid "Tab_SPProfileNew.lblCharacter.Caption"
+msgstr "Выбор|Персонаж"
+
+msgid "Tab_SPProfileNew.lblTeamSymbol.Caption"
+msgstr "Выбор|Символ команды"
+
+msgid "Tab_SPProfileNew.mocbDifficulty.Caption"
+msgstr "Сложность: "
+
+msgid "Tab_SPProfileNew.mocbDifficulty.Hint"
+msgstr "Настройте свой уровень сложности."
+
+msgid "Tab_SPProfileNew.moebPlayerName.Caption"
+msgstr "Имя персонажа: "
+
+msgid "Tab_SPProfileNew.moebPlayerName.Hint"
+msgstr "Имя вашего персонажа."
+
+msgid "Tab_SPProfileNew.moebTeamName.Caption"
+msgstr "Название команды: "
+
+msgid "Tab_SPProfileNew.moebTeamName.Hint"
+msgstr "Название вашей команды."
+
+msgid "Tab_SPRoster.MessageNoInfo"
+msgstr "Информация отсутствует."
+
+msgid "Tab_SPRoster.PostStatsMessage"
+msgstr "Статистика"
+
+msgid "Tab_SPRoster.SPCharData.Hint"
+msgstr "Профили членов команды."
+
+msgid "Tab_SPRoster.SPMatchData.Caption"
+msgstr "Профиль не загружен => Данные матча недоступны"
+
+msgid "Tab_SPRoster.SPRosterCharList.Hint"
+msgstr "Выберите напарника для следующего матча."
+
+msgid "Tab_SPRoster.btnMate1.Hint"
+msgstr "Включить выбранного участника в этот состав."
+
+msgid "Tab_SPRoster.btnMate2.Hint"
+msgstr "Включить выбранного участника в этот состав."
+
+msgid "Tab_SPRoster.btnMate3.Hint"
+msgstr "Включить выбранного участника в этот состав."
+
+msgid "Tab_SPRoster.btnMate4.Hint"
+msgstr "Включить выбранного участника в этот состав."
+
+msgid "Tab_SPRoster.cboMate1.Hint"
+msgstr "Установить начальную позицию (можно изменить через меню команд во время матча)."
+
+msgid "Tab_SPRoster.cboMate2.Hint"
+msgstr "Установить начальную позицию (можно изменить через меню команд во время матча)."
+
+msgid "Tab_SPRoster.cboMate3.Hint"
+msgstr "Установить начальную позицию (можно изменить через меню команд во время матча)."
+
+msgid "Tab_SPRoster.cboMate4.Hint"
+msgstr "Установить начальную позицию (можно изменить через меню команд во время матча)."
+
+msgid "Tab_SPRoster.lblMate1.Caption"
+msgstr "Имя"
+
+msgid "Tab_SPRoster.lblMate2.Caption"
+msgstr "Имя"
+
+msgid "Tab_SPRoster.lblMate3.Caption"
+msgstr "Имя"
+
+msgid "Tab_SPRoster.lblMate4.Caption"
+msgstr "Имя"
+
+msgid "Tab_SPRoster.lblNA1.Caption"
+msgstr "СЛОТ НЕДОСТУПЕН"
+
+msgid "Tab_SPRoster.lblNA2.Caption"
+msgstr "СЛОТ НЕДОСТУПЕН"
+
+msgid "Tab_SPRoster.lblNA3.Caption"
+msgstr "СЛОТ НЕДОСТУПЕН"
+
+msgid "Tab_SPRoster.lblNA4.Caption"
+msgstr "СЛОТ НЕДОСТУПЕН"
+
+msgid "Tab_SPTutorials.SelectMessage"
+msgstr "Нажмите, чтобы пройти обучение для"
+
+msgid "Tab_ServerInfo.DefaultText"
+msgstr "Получение правил с сервера...||Для работы этой функции требуется наличие актуальной версии обновления на стороне сервера."
+
+msgid "Tab_ServerInfo.ServerInfoLabel.Caption"
+msgstr "Правила"
+
+msgid "Tab_ServerMOTD.ServerAdminEmail.Caption"
+msgstr "     E-mail"
+
+msgid "Tab_ServerMOTD.ServerAdminEmail.Hint"
+msgstr "Связь с владельцем сервера."
+
+msgid "Tab_ServerMOTD.ServerAdminName.Caption"
+msgstr "Имя администратора:"
+
+msgid "Tab_ServerMOTD.ServerAdminName.Hint"
+msgstr "Владелец сервера."
+
+msgid "Tab_ServerMOTD.ServerMOTDLabel.Caption"
+msgstr "Сообщение дня"
+
+msgid "Tab_ServerMapList.DefaultText"
+msgstr "Получение ротации карт с сервера...||Для работы этой функции требуется наличие актуальной версии обновления на стороне сервера."
+
+msgid "Tab_ServerMapList.ServerInfoLabel.Caption"
+msgstr "Карты"
+
+msgid "Tab_SpeechBinder.SpeechLabel"
+msgstr "Фраза"
+
+msgid "Tab_VideoSettings.BitDepthText[0]"
+msgstr "16-бит"
+
+msgid "Tab_VideoSettings.BitDepthText[1]"
+msgstr "32-бит"
+
+msgid "Tab_VideoSettings.BrightDesc1.Caption"
+msgstr "Отрегулируйте гамму так,"
+
+msgid "Tab_VideoSettings.BrightDesc2.Caption"
+msgstr "чтобы квадрат стал полностью чёрным."
+
+msgid "Tab_VideoSettings.BrightnessLabel.Caption"
+msgstr "Яркость"
+
+msgid "Tab_VideoSettings.BrightnessSlider.Hint"
+msgstr "Перемещайте слайдер, чтобы выбрать наиболее подходящую яркость для вашего экрана."
+
+msgid "Tab_VideoSettings.ContrastLabel.Caption"
+msgstr "Контраст"
+
+msgid "Tab_VideoSettings.ContrastSlider.Hint"
+msgstr "Перемещайте слайдер, чтобы установить наиболее подходящий уровень контрастности для вашего экрана."
+
+msgid "Tab_VideoSettings.GammaLabel.Caption"
+msgstr "Гамма"
+
+msgid "Tab_VideoSettings.GammaSlider.Hint"
+msgstr "Перемещайте слайдер, чтобы установить наиболее подходящий уровень гаммы для вашего экрана."
+
+msgid "Tab_VideoSettings.VideoApply.Caption"
+msgstr "Применить изменения"
+
+msgid "Tab_VideoSettings.VideoApply.Hint"
+msgstr "Применить все изменения для ваших настроек."
+
+msgid "Tab_VideoSettings.VideoColorDepth.Caption"
+msgstr "Глубина цвета"
+
+msgid "Tab_VideoSettings.VideoColorDepth.Hint"
+msgstr "Определяет глубину цветопередачи и плавность градиентов. На современных системах 16-битный режим может привести к графическим артефактам и некорректной работе интерфейса."
+
+msgid "Tab_VideoSettings.VideoFullScreen.Caption"
+msgstr "Полноэкранный режим"
+
+msgid "Tab_VideoSettings.VideoFullScreen.Hint"
+msgstr "Включите эту опцию, чтобы запустить игру в эксклюзивном полноэкранном режиме."
+
+msgid "Tab_VideoSettings.VideoResolution.Caption"
+msgstr "Разрешение экрана"
+
+msgid "Tab_VideoSettings.VideoResolution.Hint"
+msgstr "Выберите подходящее разрешение экрана для комфортной игры."
+
+msgid "Tab_WeaponPref.WeaponAutoSwitch.Caption"
+msgstr "Смена оружия при подборе"
+
+msgid "Tab_WeaponPref.WeaponAutoSwitch.Hint"
+msgstr "Автоматически менять оружие при подборе более мощного."
+
+msgid "Tab_WeaponPref.WeaponDefaults.Caption"
+msgstr "По умолчанию"
+
+msgid "Tab_WeaponPref.WeaponDefaults.Hint"
+msgstr "Сброс всех приоритетов и предпочтений к значениям по умолчанию."
+
+msgid "Tab_WeaponPref.WeaponPrefWeapDown.Caption"
+msgstr "Снизить приоритет"
+
+msgid "Tab_WeaponPref.WeaponPrefWeapDown.Hint"
+msgstr "Понизить приоритет этого оружия при автоматическом выборе лучшего."
+
+msgid "Tab_WeaponPref.WeaponPrefWeapList.Hint"
+msgstr "Выбрать порядок оружия"
+
+msgid "Tab_WeaponPref.WeaponPrefWeapUp.Caption"
+msgstr "Повысить приоритет"
+
+msgid "Tab_WeaponPref.WeaponPrefWeapUp.Hint"
+msgstr "Повысить приоритет этого оружия при автоматическом выборе лучшего."
+
+msgid "Tab_WeaponPref.WeaponPriorityLabel.Caption"
+msgstr "Приоритет оружия"
+
+msgid "Tab_WeaponPref.WeaponSwap.Caption"
+msgstr "Инвертировать режим стрельбы"
+
+msgid "Tab_WeaponPref.WeaponSwap.Hint"
+msgstr "Отметьте этот пункт, чтобы поменять местами основной и альтернативный режимы стрельбы для выбранного оружия."
+
+msgid "TestGFXButtonPage.lblClientBound.Caption"
+msgstr "Привязка к клиенту ?"
+
+msgid "TestGFXButtonPage.lblImgAlign.Caption"
+msgstr "Статус меню"
+
+msgid "TestGFXButtonPage.lblImgSelect.Caption"
+msgstr "Выбрать изображение"
+
+msgid "TestGFXButtonPage.lblImgStyle.Caption"
+msgstr "Стиль изображения"
+
+msgid "TestImagePage.AddImage.Caption"
+msgstr "Добавить"
+
+msgid "TestImagePage.ImageAlign.Caption"
+msgstr "Выровнять"
+
+msgid "TestImagePage.ImageRenderStyle.Caption"
+msgstr "Стиль визуализации"
+
+msgid "TestImagePage.ImageStyle.Caption"
+msgstr "Стиль изображения"
+
+msgid "TestImagePage.SelectImage.Caption"
+msgstr "Выбрать изображение"
+
+msgid "TestVignette.LoadingFontName"
+msgstr "UT2003Fonts.FontLarge"
+
+msgid "TestVignette.LoadingString"
+msgstr ". . . З А Г Р У З К А . . ."
+
+msgid "UT2AdminMenu.AdminBackButton.Caption"
+msgstr "Закрыть"
+
+msgid "UT2AdminMenu.AdminBackButton.Hint"
+msgstr "Закрыть это меню."
+
+msgid "UT2AdminMenu.AdminInfoHeader.Caption"
+msgstr "Внутриигровое меню администратора"
+
+msgid "UT2ArenaConfig.DialogText.Caption"
+msgstr "Оружие на арене"
+
+msgid "UT2ArenaConfig.DialogText2.Caption"
+msgstr "Выберите оружие, которое будет использоваться на вашей арене."
+
+msgid "UT2ArenaConfig.OkButton.Caption"
+msgstr "ОК"
+
+msgid "UT2ArenaConfig.WeaponSelect.Caption"
+msgstr "Оружие"
+
+msgid "UT2BadCDKeyMsg.BadCDLabel.Caption"
+msgstr "Ваш CD-ключ неверный или уже используется другим игроком."
+
+msgid "UT2BadCDKeyMsg.BadCDOk.Caption"
+msgstr "ОК"
+
+msgid "UT2BotConfigPage.NoInformation"
+msgstr "Информация отсутствует!"
+
+msgid "UT2BotConfigPage.BotAccuracySlider.Caption"
+msgstr "Меткость"
+
+msgid "UT2BotConfigPage.BotAccuracySlider.Hint"
+msgstr "Настраивает показатель меткости выбранного бота."
+
+msgid "UT2BotConfigPage.BotAggrSlider.Caption"
+msgstr "Агрессивность"
+
+msgid "UT2BotConfigPage.BotAggrSlider.Hint"
+msgstr "Настраивает уровень агрессии выбранного бота."
+
+msgid "UT2BotConfigPage.BotCStyleSlider.Caption"
+msgstr "Боевой стиль"
+
+msgid "UT2BotConfigPage.BotCStyleSlider.Hint"
+msgstr "Изменяет стиль ведения боя выбранного бота."
+
+msgid "UT2BotConfigPage.BotCfgName.Caption"
+msgstr "Неизвестно"
+
+msgid "UT2BotConfigPage.BotJumpy.Caption"
+msgstr "Попрыгунчик"
+
+msgid "UT2BotConfigPage.BotJumpy.Hint"
+msgstr "Контролирует насколько часто прыгает бот на протяжении всей игры."
+
+msgid "UT2BotConfigPage.BotReactionSlider.Caption"
+msgstr "Скорость реакции"
+
+msgid "UT2BotConfigPage.BotReactionSlider.Hint"
+msgstr "Изменяет скорость реакции выбранного бота."
+
+msgid "UT2BotConfigPage.BotStrafeSlider.Caption"
+msgstr "Возможность уклонения"
+
+msgid "UT2BotConfigPage.BotStrafeSlider.Hint"
+msgstr "Определяет возможность движения (виляния) выбранного бота из стороны в сторону."
+
+msgid "UT2BotConfigPage.BotTacticsSlider.Caption"
+msgstr "Тактичность"
+
+msgid "UT2BotConfigPage.BotTacticsSlider.Hint"
+msgstr "\"Определяет склонность выбранного бота к командной игре."
+
+msgid "UT2BotConfigPage.BotWeapon.Caption"
+msgstr "Предпочитаемое оружие"
+
+msgid "UT2BotConfigPage.BotWeapon.Hint"
+msgstr "Выберите оружие, которому выбранный бот будет отдавать наибольший приоритет."
+
+msgid "UT2BotConfigPage.OkButton.Caption"
+msgstr "ОК"
+
+msgid "UT2BotConfigPage.ResetButton.Caption"
+msgstr "Сброс"
+
+msgid "UT2BotInfoPage.NoInformation"
+msgstr "Информация отсутствует!"
+
+msgid "UT2BotInfoPage.OkButton.Caption"
+msgstr "ОК"
+
+msgid "UT2BotInfoPage.lblName.Caption"
+msgstr "Неизвестно"
+
+msgid "UT2BotInfoPage.lblRace.Caption"
+msgstr "Неизвестно"
+
+msgid "UT2BotInfoPage.myPB.Caption"
+msgstr "Меткость"
+
+msgid "UT2BotInfoPage.myPB2.Caption"
+msgstr "Ловкость"
+
+msgid "UT2BotInfoPage.myPB3.Caption"
+msgstr "Тактичность"
+
+msgid "UT2BotInfoPage.myPB4.Caption"
+msgstr "Агрессивность"
+
+msgid "UT2BotInfoPage.myPB5.Caption"
+msgstr "..."
+
+msgid "UT2Congratulations.BackButton.Caption"
+msgstr "Продолжить"
+
+msgid "UT2Congratulations.CongratsHeader.Caption"
+msgstr "ПОЗДРАВЛЯЕМ"
+
+msgid "UT2DefaultFont.FontArrayNames<0>"
+msgstr "UT2003Fonts.FontNeuzeit9"
+
+msgid "UT2DeferChangeRes.DialogText.Caption"
+msgstr "Выбранное разрешение ниже минимального разрешения меню."
+
+msgid "UT2DeferChangeRes.DialogText2.Caption"
+msgstr "Изменения вступят в силу при входе в матч."
+
+msgid "UT2DeferChangeRes.OkButton.Caption"
+msgstr "ОК"
+
+msgid "UT2DemoQuitPage.BuyButton.Caption"
+msgstr "Купить"
+
+msgid "UT2DemoQuitPage.QuitButton.Caption"
+msgstr "Выйти"
+
+msgid "UT2DraftTeam.ClearConfirmMessage"
+msgstr "Это действие сбросит ваш текущий состав. Вы уверены?"
+
+msgid "UT2DraftTeam.EnterConfirmMessage"
+msgstr "Вы готовы принять участие в турнире?"
+
+msgid "UT2DraftTeam.StatsMessage"
+msgstr "Статистика"
+
+msgid "UT2DraftTeam.SPDTAuto.Caption"
+msgstr "АВТОЗАПОЛНЕНИЕ"
+
+msgid "UT2DraftTeam.SPDTAuto.Hint"
+msgstr "Автоматический выбор членов команды."
+
+msgid "UT2DraftTeam.SPDTCharData.Hint"
+msgstr "Профили членов команды."
+
+msgid "UT2DraftTeam.SPDTClear.Caption"
+msgstr "ОЧИСТИТЬ"
+
+msgid "UT2DraftTeam.SPDTClear.Hint"
+msgstr "Сбросить текущий состав команды."
+
+msgid "UT2DraftTeam.SPDTDraft.Caption"
+msgstr "ОТБОР"
+
+msgid "UT2DraftTeam.SPDTDraft.Hint"
+msgstr "Нанять этого персонажа в свою команду."
+
+msgid "UT2DraftTeam.SPDTEnter.Caption"
+msgstr "ИГРАТЬ"
+
+msgid "UT2DraftTeam.SPDTEnter.Hint"
+msgstr "Начать турнир текущим составом."
+
+msgid "UT2DraftTeam.SPDTHeader.Caption"
+msgstr "Одиночная игра | Соберите команду"
+
+msgid "UT2DraftTeam.SPDTLblChoose.Caption"
+msgstr "Выберите напарника"
+
+msgid "UT2DraftTeam.SPDTMatchData.Caption"
+msgstr "Профиль не загружен => Данные матча недоступны"
+
+msgid "UT2DraftTeam.SPDTPicLeft.Hint"
+msgstr "Выбор напарника."
+
+msgid "UT2DraftTeam.SPDTPicRight.Hint"
+msgstr "Выбор напарника."
+
+msgid "UT2DraftTeam.SPDTPortrait.Hint"
+msgstr "Выбор напарника."
+
+msgid "UT2DraftTeam.SPDTRelease.Caption"
+msgstr "УВОЛИТЬ"
+
+msgid "UT2DraftTeam.SPDTRelease.Hint"
+msgstr "Исключить этого персонажа из состава команды."
+
+msgid "UT2DraftTeam.SPDTRosterCharList.Hint"
+msgstr "Выберите напарника для следующего матча."
+
+msgid "UT2GetPassword.GetPassFail.Caption"
+msgstr "Отмена"
+
+msgid "UT2GetPassword.GetPassLabel.Caption"
+msgstr "Требуется пароль для игры на этом сервере."
+
+msgid "UT2GetPassword.GetPassPW.Caption"
+msgstr "Пароль"
+
+msgid "UT2GetPassword.GetPassRetry.Caption"
+msgstr "Повторить"
+
+msgid "UT2HeaderFont.FontArrayNames<0>"
+msgstr "UT2003Fonts.FontEurostile14"
+
+msgid "UT2HeaderFont.FontArrayNames<1>"
+msgstr "UT2003Fonts.FontEurostile17"
+
+msgid "UT2HeaderFont.FontArrayNames<2>"
+msgstr "UT2003Fonts.FontEurostile21"
+
+msgid "UT2IRCFont.FontArrayNames<0>"
+msgstr "UT2003Fonts.FontNeuzeit9"
+
+msgid "UT2IRCFont.FontArrayNames<1>"
+msgstr "UT2003Fonts.FontNeuzeit9"
+
+msgid "UT2IRCFont.FontArrayNames<2>"
+msgstr "UT2003Fonts.FontNeuzeit9"
+
+msgid "UT2IRCFont.FontArrayNames<3>"
+msgstr "UT2003Fonts.FontNeuzeit11"
+
+msgid "UT2InstantActionPage.MainTabLabel"
+msgstr "Выбор карты"
+
+msgid "UT2InstantActionPage.MainTabHint"
+msgstr "Выберите карту и режим игры..."
+
+msgid "UT2InstantActionPage.RulesTabLabel"
+msgstr "Правила игры"
+
+msgid "UT2InstantActionPage.RulesTabHint"
+msgstr "Настройка текущего режима..."
+
+msgid "UT2InstantActionPage.MutatorTabLabel"
+msgstr "Мутаторы"
+
+msgid "UT2InstantActionPage.MutatorTabHint"
+msgstr "Выбор и настройка мутаторов для игры..."
+
+msgid "UT2InstantActionPage.MapListTabLabel"
+msgstr "Список карт"
+
+msgid "UT2InstantActionPage.MapListTabHint"
+msgstr "Настройка списка карт для игры..."
+
+msgid "UT2InstantActionPage.BotConfigTabLabel"
+msgstr "Настройка ботов"
+
+msgid "UT2InstantActionPage.BotConfigTabHint"
+msgstr "Настройка поведения ИИ для игровой сессии..."
+
+msgid "UT2InstantActionPage.PlayerTabLabel"
+msgstr "Игрок"
+
+msgid "UT2InstantActionPage.PlayerTabHint"
+msgstr "Измените вашего персонажа UT2004..."
+
+msgid "UT2InstantActionPage.IAPageBackButton.Caption"
+msgstr "НАЗАД"
+
+msgid "UT2InstantActionPage.IAPageBackButton.Hint"
+msgstr "Вернуться в предыдущее меню."
+
+msgid "UT2InstantActionPage.IAPageHeader.Caption"
+msgstr "Быстрая схватка"
+
+msgid "UT2InstantActionPage.IAPagePlayButton.Caption"
+msgstr "ИГРАТЬ"
+
+msgid "UT2InstantActionPage.IAPagePlayButton.Hint"
+msgstr "Начать матч с выбранными настройками."
+
+msgid "UT2InstantActionPage.IAPageSpecButton.Caption"
+msgstr "НАБЛЮДАТЬ"
+
+msgid "UT2InstantActionPage.IAPageSpecButton.Hint"
+msgstr "Наблюдать за матчем с выбранными настройками."
+
+msgid "UT2LargeFont.FontArrayNames<0>"
+msgstr "UT2003Fonts.FontEurostile24"
+
+msgid "UT2LargeFont.FontArrayNames<1>"
+msgstr "UT2003Fonts.FontEurostile29"
+
+msgid "UT2LargeFont.FontArrayNames<2>"
+msgstr "UT2003Fonts.FontEurostile37"
+
+msgid "UT2LoadingWeapons.LoadWeapText.Caption"
+msgstr "Загрузка оружейной базы данных"
+
+msgid "UT2LoadingWeaponsArena.LoadWeapText.Caption"
+msgstr "Загрузка оружейной базы данных"
+
+msgid "UT2MainMenu.HostButton.Caption"
+msgstr "СОЗДАТЬ СЕТЕВУЮ ИГРУ"
+
+msgid "UT2MainMenu.HostButton.Hint"
+msgstr "Запуск игрового сервера с возможностью подключения других участников."
+
+msgid "UT2MainMenu.InstantActionButton.Caption"
+msgstr "БЫСТРАЯ СХВАТКА"
+
+msgid "UT2MainMenu.InstantActionButton.Hint"
+msgstr "Сыграйте разминочный матч."
+
+msgid "UT2MainMenu.MultiplayerButton.Caption"
+msgstr "ИГРАТЬ ПО СЕТИ"
+
+msgid "UT2MainMenu.MultiplayerButton.Hint"
+msgstr "Сразитесь с другими игроками по локальной сети (LAN) или через интернет."
+
+msgid "UT2MainMenu.QuitButton.Caption"
+msgstr "ВЫЙТИ"
+
+msgid "UT2MainMenu.QuitButton.Hint"
+msgstr "Выйти из Unreal Tournament 2004"
+
+msgid "UT2MainMenu.SettingsButton.Caption"
+msgstr "НАСТРОЙКИ"
+
+msgid "UT2MainMenu.SettingsButton.Hint"
+msgstr "Изменяйте ваше управление и прочие настройки."
+
+msgid "UT2MainMenu.SinglePlayerButton.Caption"
+msgstr "ОДИНОЧНАЯ ИГРА"
+
+msgid "UT2MainMenu.SinglePlayerButton.Hint"
+msgstr "Сыграйте в одиночную кампанию Unreal Tournament и попытайтесь одержать победу в Турнире."
+
+msgid "UT2MenuFont.FontArrayNames<0>"
+msgstr "UT2003Fonts.FontNeuzeit9"
+
+msgid "UT2MenuFont.FontArrayNames<1>"
+msgstr "UT2003Fonts.FontNeuzeit11"
+
+msgid "UT2MenuFont.FontArrayNames<2>"
+msgstr "UT2003Fonts.FontNeuzeit11"
+
+msgid "UT2MenuFont.FontArrayNames<3>"
+msgstr "UT2003Fonts.FontNeuzeit14"
+
+msgid "UT2MidGameFont.FontArrayNames<0>"
+msgstr "UT2003Fonts.FontEurostile17"
+
+msgid "UT2MidGameFont.FontArrayNames<1>"
+msgstr "UT2003Fonts.FontEurostile14"
+
+msgid "UT2MidGameFont.FontArrayNames<2>"
+msgstr "UT2003Fonts.FontEurostile11"
+
+msgid "UT2MidGameFont.FontArrayNames<3>"
+msgstr "UT2003Fonts.FontEurostile11"
+
+msgid "UT2MidGameFont.FontArrayNames<4>"
+msgstr "UT2003Fonts.FontEurostile9"
+
+msgid "UT2MidGameFont.FontArrayNames<5>"
+msgstr "UT2003Fonts.FontNeuzeit9"
+
+msgid "UT2MidGameFont.FontArrayNames<6>"
+msgstr "UT2003Fonts.FontSmallText"
+
+msgid "UT2MidGameMenu.LeaveMPButtonText"
+msgstr "ОТКЛЮЧИТЬСЯ"
+
+msgid "UT2MidGameMenu.LeaveSPButtonText"
+msgstr "СДАТЬСЯ"
+
+msgid "UT2MidGameMenu.LeaveEntryButtonText"
+msgstr "СПИСОК СЕРВЕРОВ"
+
+msgid "UT2MidGameMenu.AddFavoriteButton.Caption"
+msgstr "В ИЗБРАННОЕ"
+
+msgid "UT2MidGameMenu.BrowserButton.Caption"
+msgstr "СПИСОК СЕРВЕРОВ"
+
+msgid "UT2MidGameMenu.ChangeTeamButton.Caption"
+msgstr "СМЕНА КОМАНДЫ"
+
+msgid "UT2MidGameMenu.ContMatchButton.Caption"
+msgstr "ПРОДОЛЖИТЬ"
+
+msgid "UT2MidGameMenu.QuitGameButton.Caption"
+msgstr "ВЫЙТИ ИЗ UT2004"
+
+msgid "UT2MidGameMenu.SettingsButton.Caption"
+msgstr "НАСТРОЙКИ"
+
+msgid "UT2MultiplayerHostPage.MainTabLabel"
+msgstr "Игра и карта"
+
+msgid "UT2MultiplayerHostPage.MainTabHint"
+msgstr "Выберите карту и режим игры..."
+
+msgid "UT2MultiplayerHostPage.RulesTabLabel"
+msgstr "Правила игры"
+
+msgid "UT2MultiplayerHostPage.RulesTabHint"
+msgstr "Настройка текущего режима..."
+
+msgid "UT2MultiplayerHostPage.MutatorsTabLabel"
+msgstr "Мутаторы"
+
+msgid "UT2MultiplayerHostPage.MutatorsTabHint"
+msgstr "Выбор и настройка мутаторов для игры..."
+
+msgid "UT2MultiplayerHostPage.ServerTabLabel"
+msgstr "Сервер"
+
+msgid "UT2MultiplayerHostPage.ServerTabHint"
+msgstr "Настройка специфических параметров сервера..."
+
+msgid "UT2MultiplayerHostPage.BotTabLabel"
+msgstr "Настройка ботов"
+
+msgid "UT2MultiplayerHostPage.BotTabHint"
+msgstr "Настройка поведения ИИ для игровой сессии..."
+
+msgid "UT2MultiplayerHostPage.HostBackButton.Caption"
+msgstr "НАЗАД"
+
+msgid "UT2MultiplayerHostPage.HostBackButton.Hint"
+msgstr "Отменить изменения и вернуться в предыдущее меню."
+
+msgid "UT2MultiplayerHostPage.HostHeader.Caption"
+msgstr "Создать сетевую игру"
+
+msgid "UT2MultiplayerHostPage.HostPlayButton.Caption"
+msgstr "ЗАПУСТИТЬ"
+
+msgid "UT2MultiplayerHostPage.HostPlayButton.Hint"
+msgstr "Запуск сервера."
+
+msgid "UT2NetworkStatusMsg.NetStatOk.Caption"
+msgstr "ОК"
+
+msgid "UT2PerformWarn.DialogText.Caption"
+msgstr "ВНИМАНИЕ"
+
+msgid "UT2PerformWarn.DialogText2.Caption"
+msgstr "Внесённые изменения могут негативно сказаться производительности вашей игры."
+
+msgid "UT2PerformWarn.OkButton.Caption"
+msgstr "ОК"
+
+msgid "UT2QuitPage.NoButton.Caption"
+msgstr "НЕТ"
+
+msgid "UT2QuitPage.QuitDesc.Caption"
+msgstr "Желаете выйти?"
+
+msgid "UT2QuitPage.YesButton.Caption"
+msgstr "ДА"
+
+msgid "UT2SP_DraftEventPage.MessageDraft"
+msgstr "Вы доказали свою доблесть в отборочном туре|и заслужили право собрать собственную команду для участия в турнире.|Соберите команду из числа доступных агентов,|а затем выступите в командных состязаниях--|но сперва докажите, что вы достойны быть лидером."
+
+msgid "UT2SP_DraftEventPage.MessageDraftTitle"
+msgstr "Добро пожаловать в Турнир"
+
+msgid "UT2SP_LadderEventPage.SPLEPMap.Caption"
+msgstr "ПОСМОТРЕТЬ ОБУЧЕНИЕ"
+
+msgid "UT2SP_LadderEventPage.SPLEPOK.Caption"
+msgstr "ПРОДОЛЖИТЬ"
+
+msgid "UT2SP_LadderEventPage.SPLEPtitle.Caption"
+msgstr "ПОЗДРАВЛЯЕМ!"
+
+msgid "UT2SP_LadderLoading.StatNames[0]"
+msgstr "ПРОТИВ"
+
+msgid "UT2SP_LadderLoading.StatNames[1]"
+msgstr "Меткость"
+
+msgid "UT2SP_LadderLoading.StatNames[2]"
+msgstr "Агрессивность"
+
+msgid "UT2SP_LadderLoading.StatNames[3]"
+msgstr "Ловкость"
+
+msgid "UT2SP_LadderLoading.StatNames[4]"
+msgstr "Тактичность"
+
+msgid "UT2SP_LadderLoading.LoadingMessage"
+msgstr "Загрузка..."
+
+msgid "UT2SP_PlayerTradePage.MessageTitle"
+msgstr "Одиночная игра | Предложение о сделке"
+
+msgid "UT2SP_PlayerTradePage.MessageTradeConfirm"
+msgstr "Вы уверены, что хотите обменять %old% на %new%?"
+
+msgid "UT2SP_PlayerTradePage.MessageTradeInfo"
+msgstr "Поступило предложение об обмене %player%."
+
+msgid "UT2SP_PlayerTradePage.MessageTradeCancel"
+msgstr "Вы уверены, что хотите прервать сделку?"
+
+msgid "UT2SP_PlayerTradePage.CaptionBack"
+msgstr "НАЗАД"
+
+msgid "UT2SP_PlayerTradePage.MessageTradePicHint"
+msgstr "Этот игрок доступен для обмена."
+
+msgid "UT2SP_PlayerTradePage.SPPTSwap.Caption"
+msgstr "ОБМЕН"
+
+msgid "UT2SP_PlayerTradePage.SPPTSwap.Hint"
+msgstr "Обменять этого персонажа на активного напарника."
+
+msgid "UT2ServerInfo.PanelCaption<0>"
+msgstr "MOTD"
+
+msgid "UT2ServerInfo.PanelCaption<1>"
+msgstr "Правила"
+
+msgid "UT2ServerInfo.PanelCaption<2>"
+msgstr "Карты"
+
+msgid "UT2ServerInfo.PanelHint<0>"
+msgstr "Сообщение дня"
+
+msgid "UT2ServerInfo.PanelHint<1>"
+msgstr "Правила игры"
+
+msgid "UT2ServerInfo.PanelHint<2>"
+msgstr "Ротация карт"
+
+msgid "UT2ServerInfo.ServerBackButton.Caption"
+msgstr "Закрыть"
+
+msgid "UT2ServerInfo.ServerBackButton.Hint"
+msgstr "Закрыть это меню"
+
+msgid "UT2ServerListFont.FontArrayNames<0>"
+msgstr "UT2003Fonts.FontNeuzeit9"
+
+msgid "UT2ServerListFont.FontArrayNames<1>"
+msgstr "UT2003Fonts.FontNeuzeit9"
+
+msgid "UT2ServerListFont.FontArrayNames<2>"
+msgstr "UT2003Fonts.FontNeuzeit9"
+
+msgid "UT2ServerListFont.FontArrayNames<3>"
+msgstr "UT2003Fonts.FontNeuzeit11"
+
+msgid "UT2SettingsPage.VideoTabLabel"
+msgstr "Видео"
+
+msgid "UT2SettingsPage.VideoTabHint"
+msgstr "Выберите разрешение экрана и измените яркость..."
+
+msgid "UT2SettingsPage.DetailsTabLabel"
+msgstr "Детализация"
+
+msgid "UT2SettingsPage.DetailsTabHint"
+msgstr "Настройка оптимальной детализации игры для достижения наилучшего качества или плавности..."
+
+msgid "UT2SettingsPage.AudioTabLabel"
+msgstr "Аудио"
+
+msgid "UT2SettingsPage.AudioTabHint"
+msgstr "Настройка звуковое сопровождение игры..."
+
+msgid "UT2SettingsPage.PlayerTabLabel"
+msgstr "Игрок"
+
+msgid "UT2SettingsPage.PlayerTabHint"
+msgstr "Измените вашего персонажа UT2004..."
+
+msgid "UT2SettingsPage.NetworkTabLabel"
+msgstr "Сеть"
+
+msgid "UT2SettingsPage.NetworkTabHint"
+msgstr "Настройка UT2004 для игры по локальной сети (LAN) или через интернет..."
+
+msgid "UT2SettingsPage.ControlsTabLabel"
+msgstr "Управление"
+
+msgid "UT2SettingsPage.ControlsTabHint"
+msgstr "Настройки управления..."
+
+msgid "UT2SettingsPage.IForceTabLabel"
+msgstr "Ввод"
+
+msgid "UT2SettingsPage.IForceTabHint"
+msgstr "Настройка дополнительных параметров управления..."
+
+msgid "UT2SettingsPage.WeaponsTabLabel"
+msgstr "Оружие"
+
+msgid "UT2SettingsPage.WeaponsTabHint"
+msgstr "Настройка приоритетов и параметров оружия..."
+
+msgid "UT2SettingsPage.GameTabLabel"
+msgstr "Игра"
+
+msgid "UT2SettingsPage.GameTabHint"
+msgstr "Конфигурация различных настроек игрового процесса..."
+
+msgid "UT2SettingsPage.HudTabLabel"
+msgstr "Интерфейс (HUD)"
+
+msgid "UT2SettingsPage.HudTabHint"
+msgstr "Настройка интерфейса (HUD)..."
+
+msgid "UT2SettingsPage.SpeechBinderTabLabel"
+msgstr "Общение"
+
+msgid "UT2SettingsPage.SpeechBinderTabHint"
+msgstr "Привязка сообщений к клавишам..."
+
+msgid "UT2SettingsPage.BackButton.Caption"
+msgstr "НАЗАД"
+
+msgid "UT2SettingsPage.BackButton.Hint"
+msgstr "Вернуться в предыдущее меню."
+
+msgid "UT2SettingsPage.SettingHeader.Caption"
+msgstr "Настройки"
+
+msgid "UT2SinglePlayerMain.MessageLadderAvailable"
+msgstr "таблица теперь доступна."
+
+msgid "UT2SinglePlayerMain.MessageLadderComplete"
+msgstr "таблица завершена."
+
+msgid "UT2SinglePlayerMain.MessageCreateProfileFirst"
+msgstr "Необходимо создать или загрузить профиль перед началом игры."
+
+msgid "UT2SinglePlayerMain.TabNameProfileNew"
+msgstr "Создать профиль"
+
+msgid "UT2SinglePlayerMain.TabNameProfileLoad"
+msgstr "Управление профилями"
+
+msgid "UT2SinglePlayerMain.TabNameQualification"
+msgstr "Квалификация"
+
+msgid "UT2SinglePlayerMain.TabNameLadder"
+msgstr "Турнирная таблица"
+
+msgid "UT2SinglePlayerMain.TabNameRoster"
+msgstr "Состав"
+
+msgid "UT2SinglePlayerMain.TabNameTutorials"
+msgstr "Обучение"
+
+msgid "UT2SinglePlayerMain.TabHintProfileNew"
+msgstr "Начать новую одиночную кампанию."
+
+msgid "UT2SinglePlayerMain.TabHintProfileLoad"
+msgstr "Управление текущими сохранениями одиночных кампаний."
+
+msgid "UT2SinglePlayerMain.TabHintQualification"
+msgstr "Одиночные состязания квалификационного этапа для допуска к Турниру."
+
+msgid "UT2SinglePlayerMain.TabHintLadder"
+msgstr "Командные состязания Турнира."
+
+msgid "UT2SinglePlayerMain.TabHintRoster"
+msgstr "Управление составом для предстоящего матча."
+
+msgid "UT2SinglePlayerMain.TabHintTutorials"
+msgstr "Просмотр обучающих материалов для каждого игрового режима."
+
+msgid "UT2SinglePlayerMain.SPBack.Caption"
+msgstr "МЕНЮ"
+
+msgid "UT2SinglePlayerMain.SPBack.Hint"
+msgstr "Вернуться в главное меню."
+
+msgid "UT2SinglePlayerMain.SPPageHeader.Caption"
+msgstr "Одиночная игры"
+
+msgid "UT2SinglePlayerMain.SPPlay.Caption"
+msgstr "ИГРАТЬ"
+
+msgid "UT2SinglePlayerMain.SPPlay.Hint"
+msgstr "Участвовать в выбранном матче."
+
+msgid "UT2SmallFont.FontArrayNames<0>"
+msgstr "UT2003Fonts.FontNeuzeit9"
+
+msgid "UT2SmallFont.FontArrayNames<1>"
+msgstr "UT2003Fonts.FontNeuzeit11"
+
+msgid "UT2SmallFont.FontArrayNames<2>"
+msgstr "UT2003Fonts.FontNeuzeit11"
+
+msgid "UT2SmallFont.FontArrayNames<3>"
+msgstr "UT2003Fonts.FontNeuzeit14"
+
+msgid "UT2SmallHeaderFont.FontArrayNames<0>"
+msgstr "UT2003Fonts.FontNeuzeit8"
+
+msgid "UT2SmallHeaderFont.FontArrayNames<1>"
+msgstr "UT2003Fonts.FontEurostile9"
+
+msgid "UT2SmallHeaderFont.FontArrayNames<2>"
+msgstr "UT2003Fonts.FontEurostile12"
+
+msgid "UT2SmallHeaderFont.FontArrayNames<3>"
+msgstr "UT2003Fonts.FontEurostile14"
+
+msgid "UT2StatsPrompt.NoButton.Caption"
+msgstr "НЕТ"
+
+msgid "UT2StatsPrompt.PromptDesc.Caption"
+msgstr "Подключиться к этому серверу можно только при активации опции 'Отслеживание статистики' и установке уникального имени пользователя и пароля для статистики. В настоящее время вы сможете подключаться только к серверам с ОТКЛЮЧЁННОЙ статистикой.||Желаете установить имя пользователя и пароль?"
+
+msgid "UT2StatsPrompt.PromptHeader.Caption"
+msgstr "Статистика UT2004 ВКЛЮЧЕНА для этого сервера!"
+
+msgid "UT2StatsPrompt.YesButton.Caption"
+msgstr "ДА"
+
+msgid "UT2StatusMsg.NetStatOk.Caption"
+msgstr "ОК"
+
+msgid "UT2VideoChangeOK.RestoreTextPre"
+msgstr "(Прежние настройки будут восстановлены через"
+
+msgid "UT2VideoChangeOK.RestoreTextPost"
+msgstr " секунд(-ы))"
+
+msgid "UT2VideoChangeOK.RestoreTextSingular"
+msgstr "(Прежние настройки будут восстановлены через 1 секунду)"
+
+msgid "UT2VideoChangeOK.AcceptButton.Caption"
+msgstr "Сохранить настройки"
+
+msgid "UT2VideoChangeOK.BackButton.Caption"
+msgstr "Отменить изменения"
+
+msgid "UT2VideoChangeOK.VideoOKDesc.Caption"
+msgstr "Применить настройки?"
+
+msgid "UT2VideoChangeOK.VideoOkTimerDesc.Caption"
+msgstr "(Прежние настройки будут восстановлены через 15 секунд)"
+
+msgid "moButton.ButtonCaption"
+msgstr "Изменить"

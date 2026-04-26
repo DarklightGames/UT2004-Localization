@@ -1,0 +1,102 @@
+msgid ""
+msgstr ""
+"Language: he\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain\n"
+"Content-Transfer-Encoding: 8bit; charset=UTF-8\n"
+
+msgid "LevelInfo0.Title"
+msgstr "Curse4"
+
+msgid "LevelSummary.Title"
+msgstr "Curse4"
+
+msgid "LevelSummary.Description"
+msgstr ".ללוקמ הלימה תועמשמ תא דמלת ,האלנ יתלב ףדור ידיב הניפל קחדנ ךמצע תא אצומ התאשכו ,ריוואה תא םיאלממ Shock לש םיאובמוקו ףועל ליחתמ Flak-כשה ?היבופורטסלק תצק ילוא ?ךילע םירגסנ תוריקהש שיגרמ"
+
+msgid "ZoneInfo0.LocationName"
+msgstr "UDamage-ה רדח"
+
+msgid "ZoneInfo1.LocationName"
+msgstr "ףתרמה ןורדסמ"
+
+msgid "ZoneInfo10.LocationName"
+msgstr "ןוילעה םוירטאה"
+
+msgid "ZoneInfo11.LocationName"
+msgstr "Flak Cannon-ה רדח"
+
+msgid "ZoneInfo13.LocationName"
+msgstr "ןוילעה םוירטאה"
+
+msgid "ZoneInfo14.LocationName"
+msgstr "ןוילעה םוירטאה"
+
+msgid "ZoneInfo15.LocationName"
+msgstr "ןוילעה םוירטאה"
+
+msgid "ZoneInfo16.LocationName"
+msgstr "Minigun-ה רדח"
+
+msgid "ZoneInfo17.LocationName"
+msgstr "Minigun-ה רדח"
+
+msgid "ZoneInfo18.LocationName"
+msgstr "ןוילעה םוירטאה"
+
+msgid "ZoneInfo19.LocationName"
+msgstr "Rocket Launcher-ה לש גגה תיילע"
+
+msgid "ZoneInfo2.LocationName"
+msgstr "ףתרמה ןורדסמ"
+
+msgid "ZoneInfo20.LocationName"
+msgstr "ןוילעה םוירטאה"
+
+msgid "ZoneInfo21.LocationName"
+msgstr "Flak Cannon-ה רדח"
+
+msgid "ZoneInfo22.LocationName"
+msgstr "Flak Cannon-ה רדח"
+
+msgid "ZoneInfo23.LocationName"
+msgstr "UDamage-ה רדח"
+
+msgid "ZoneInfo24.LocationName"
+msgstr "UDamage-ה רדח"
+
+msgid "ZoneInfo25.LocationName"
+msgstr "Sniper Rifle-ה ןורדסמ"
+
+msgid "ZoneInfo26.LocationName"
+msgstr "Sniper Rifle-ה ןורדסמ"
+
+msgid "ZoneInfo27.LocationName"
+msgstr "Sniper Rifle-ה ןורדסמ"
+
+msgid "ZoneInfo28.LocationName"
+msgstr "Sniper Rifle-ה ןורדסמ"
+
+msgid "ZoneInfo29.LocationName"
+msgstr "Double Damage-ה רדח"
+
+msgid "ZoneInfo3.LocationName"
+msgstr "ןוקרדה ישאר רוזא"
+
+msgid "ZoneInfo4.LocationName"
+msgstr "Sniper Rifle-ה ןורדסמ"
+
+msgid "ZoneInfo5.LocationName"
+msgstr "ידדצה ןורדסמה"
+
+msgid "ZoneInfo6.LocationName"
+msgstr "Sniper Rifle-ה ןורדסמ"
+
+msgid "ZoneInfo7.LocationName"
+msgstr "Flak Cannon-ה רדח"
+
+msgid "ZoneInfo8.LocationName"
+msgstr "Sniper Rifle-ה ןורדסמ"
+
+msgid "ZoneInfo9.LocationName"
+msgstr "יעצמאה רדחה"

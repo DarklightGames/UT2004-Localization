@@ -1,0 +1,51 @@
+msgid ""
+msgstr ""
+"Language: he\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain\n"
+"Content-Transfer-Encoding: 8bit; charset=UTF-8\n"
+
+msgid "LevelInfo0.Title"
+msgstr "Iron Deity"
+
+msgid "LevelSummary.Title"
+msgstr "Iron Deity"
+
+msgid "LevelSummary.Description"
+msgstr "!יובחה Redeemer-ה רחא שופיחב ךרדה ןמ םייניעה תא ריסת לא ,ףוסבלו .לופכה קזנב טלוש התאש אדוו ,ףופצה ררוואמה רדח ךרד ץר התאשכ ספתיהל אלש הסנ .םימחול לש תוינוניב תוצובק יתשל דחוימב המיאתמ תאזה תמייאמהו הלודגה הריזה"
+
+msgid "ZoneInfo0.LocationName"
+msgstr "Lightning Gun-ה דיל"
+
+msgid "ZoneInfo1.LocationName"
+msgstr "הנותחתה הפמרה"
+
+msgid "ZoneInfo10.LocationName"
+msgstr "ךומנה FPS-ה רדח"
+
+msgid "ZoneInfo11.LocationName"
+msgstr "Double Damage-ה דיל"
+
+msgid "ZoneInfo12.LocationName"
+msgstr "ןוראה"
+
+msgid "ZoneInfo2.LocationName"
+msgstr "Link Gun-ה דיל"
+
+msgid "ZoneInfo3.LocationName"
+msgstr "Minigun-ה רוזא"
+
+msgid "ZoneInfo4.LocationName"
+msgstr "Double Damage-ה רוזא"
+
+msgid "ZoneInfo5.LocationName"
+msgstr "Flak-ה רדח"
+
+msgid "ZoneInfo7.LocationName"
+msgstr "היטבמאה רדח"
+
+msgid "ZoneInfo8.LocationName"
+msgstr "ןוראה"
+
+msgid "ZoneInfo9.LocationName"
+msgstr "Shock Rifle-ה דיל"

@@ -1,0 +1,180 @@
+msgid ""
+msgstr ""
+"Language: ru\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain\n"
+"Content-Transfer-Encoding: 8bit; charset=UTF-8\n"
+
+msgid "LevelInfo0.Title"
+msgstr "Avaris"
+
+msgid "LevelSummary.Title"
+msgstr "Avaris"
+
+msgid "LevelSummary.Description"
+msgstr "Аварис, некогда столица могущественной империи, сегодня пустует, будучи покинутой на растерзание безжалостным стихиям пустыни. Участники, погибшие здесь во время Турнира, разделяют ту же участь."
+
+msgid "ZoneInfo0.LocationName"
+msgstr "Левый тамбур Синих"
+
+msgid "ZoneInfo1.LocationName"
+msgstr "Внутренний двор Синих"
+
+msgid "ZoneInfo10.LocationName"
+msgstr "Главный зал Синих"
+
+msgid "ZoneInfo11.LocationName"
+msgstr "Правый тамбур Красных"
+
+msgid "ZoneInfo12.LocationName"
+msgstr "Левый тамбур Красных (Разрушенный)"
+
+msgid "ZoneInfo13.LocationName"
+msgstr "База Красного флага"
+
+msgid "ZoneInfo15.LocationName"
+msgstr "Здание внутреннего двора"
+
+msgid "ZoneInfo16.LocationName"
+msgstr "Правый вход Красных"
+
+msgid "ZoneInfo17.LocationName"
+msgstr "Здание внутреннего двора"
+
+msgid "ZoneInfo18.LocationName"
+msgstr "Левый вход Красных"
+
+msgid "ZoneInfo19.LocationName"
+msgstr "Главный зал Красных"
+
+msgid "ZoneInfo2.LocationName"
+msgstr "База Синего флага"
+
+msgid "ZoneInfo20.LocationName"
+msgstr "Левый вход Синих"
+
+msgid "ZoneInfo21.LocationName"
+msgstr "Проходы с правой стороны Красных"
+
+msgid "ZoneInfo22.LocationName"
+msgstr "Внутренний двор (справа) Красных"
+
+msgid "ZoneInfo23.LocationName"
+msgstr "База Синего флага"
+
+msgid "ZoneInfo24.LocationName"
+msgstr "База Синего флага"
+
+msgid "ZoneInfo27.LocationName"
+msgstr "Левая сторона Синих"
+
+msgid "ZoneInfo28.LocationName"
+msgstr "Здание внутреннего двора"
+
+msgid "ZoneInfo29.LocationName"
+msgstr "Внутренний двор (центр)"
+
+msgid "ZoneInfo3.LocationName"
+msgstr "Центральная область"
+
+msgid "ZoneInfo30.LocationName"
+msgstr "Правый вход Синих"
+
+msgid "ZoneInfo31.LocationName"
+msgstr "Центральная область"
+
+msgid "ZoneInfo32.LocationName"
+msgstr "Левая лестница Синих"
+
+msgid "ZoneInfo33.LocationName"
+msgstr "Правый тамбур Синих"
+
+msgid "ZoneInfo34.LocationName"
+msgstr "Левая лестница Красных"
+
+msgid "ZoneInfo35.LocationName"
+msgstr "Центральная область"
+
+msgid "ZoneInfo36.LocationName"
+msgstr "Правая лестница Красных"
+
+msgid "ZoneInfo37.LocationName"
+msgstr "База Синего флага"
+
+msgid "ZoneInfo38.LocationName"
+msgstr "База Красного флага"
+
+msgid "ZoneInfo39.LocationName"
+msgstr "База Красного флага"
+
+msgid "ZoneInfo42.LocationName"
+msgstr "Внутренний двор Красных"
+
+msgid "ZoneInfo43.LocationName"
+msgstr "Здание внутреннего двора"
+
+msgid "ZoneInfo44.LocationName"
+msgstr "Левая сторона Синих"
+
+msgid "ZoneInfo45.LocationName"
+msgstr "Правый тамбур Синих"
+
+msgid "ZoneInfo46.LocationName"
+msgstr "Правый тамбур Синих"
+
+msgid "ZoneInfo47.LocationName"
+msgstr "База Синего флага"
+
+msgid "ZoneInfo48.LocationName"
+msgstr "Правый тамбур Синих"
+
+msgid "ZoneInfo49.LocationName"
+msgstr "Правая сторона Красных"
+
+msgid "ZoneInfo5.LocationName"
+msgstr "Внутренний двор (слева) Красных"
+
+msgid "ZoneInfo50.LocationName"
+msgstr "Правая сторона Синих"
+
+msgid "ZoneInfo51.LocationName"
+msgstr "База Синего флага"
+
+msgid "ZoneInfo52.LocationName"
+msgstr "База Синего флага"
+
+msgid "ZoneInfo53.LocationName"
+msgstr "База Красного флага"
+
+msgid "ZoneInfo54.LocationName"
+msgstr "База Красного флага"
+
+msgid "ZoneInfo55.LocationName"
+msgstr "Правая сторона Синих"
+
+msgid "ZoneInfo56.LocationName"
+msgstr "Центральная область"
+
+msgid "ZoneInfo57.LocationName"
+msgstr "Центральная область"
+
+msgid "ZoneInfo59.LocationName"
+msgstr "Правая сторона Красных"
+
+msgid "ZoneInfo6.LocationName"
+msgstr "Правая лестница Синих"
+
+msgid "ZoneInfo61.LocationName"
+msgstr "Левая сторона Красных"
+
+msgid "ZoneInfo62.LocationName"
+msgstr "Левая сторона Красных"
+
+msgid "ZoneInfo7.LocationName"
+msgstr "Левый тамбур Синих"
+
+msgid "ZoneInfo8.LocationName"
+msgstr "Левый тамбур Синих"
+
+msgid "ZoneInfo9.LocationName"
+msgstr "Внутренний двор (центр)"

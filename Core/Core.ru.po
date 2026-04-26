@@ -1,0 +1,234 @@
+msgid ""
+msgstr ""
+"Language: ru\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain\n"
+"Content-Transfer-Encoding: 8bit; charset=UTF-8\n"
+
+msgid "Public.Object"
+msgstr "(Name=Core.HelloWorldCommandlet,Class=Class,MetaClass=Core.Commandlet)"
+
+msgid "Public.Preferences"
+msgstr "(Caption=\"File System\",Parent=\"Advanced\",Class=Core.System,Immediate=True)"
+
+msgid "Errors.Unknown"
+msgstr "Неизвестная ошибка"
+
+msgid "Errors.Aborted"
+msgstr "Прервано"
+
+msgid "Errors.ExportOpen"
+msgstr "Ошибка экспорта %s: не удалось открыть файл %s"
+
+msgid "Errors.ExportWrite"
+msgstr "Ошибка экспорта %s: не удалось сохранить файл %s"
+
+msgid "Errors.FileNotFound"
+msgstr "Не удалось найти файл %s"
+
+msgid "Errors.ObjectNotFound"
+msgstr "Не удалось найти объект '%s %s.%s'"
+
+msgid "Errors.PackageNotFound"
+msgstr "Не удалось найти файл для архива %s"
+
+msgid "Errors.PackageResolveFailed"
+msgstr "Не удаётся распознать имя пакета"
+
+msgid "Errors.FilenameToPackage"
+msgstr "Ошибка преобразования имени файла %s в имя пакета"
+
+msgid "Errors.Sandbox"
+msgstr "Пакет %s недоступен в данной изолированной среде"
+
+msgid "Errors.PackageVersion"
+msgstr "Несоответствие версий пакета %s"
+
+msgid "Errors.FailedLoad"
+msgstr "Не удалось загрузить %s: %s"
+
+msgid "Errors.ConfigNotFound"
+msgstr "Не удаётся найти %s в файле конфигурации"
+
+msgid "Errors.LoadClassMismatch"
+msgstr "%s не является дочерним классом %s.%s"
+
+msgid "Errors.NotDll"
+msgstr "%s не является пакетом DLL; не удаётся найти экспорт %s"
+
+msgid "Errors.NotInDll"
+msgstr "Не удаётся найти %s в '%s.dll'"
+
+msgid "Errors.FailedLoadPackage"
+msgstr "Сбой при загрузке пакета: %s"
+
+msgid "Errors.FailedLoadObject"
+msgstr "Ошибка при загрузке '%s %s.%s': %s"
+
+msgid "Errors.TransientImport"
+msgstr "Импортирован временный объект: %s"
+
+msgid "Errors.FailedSavePrivate"
+msgstr "Не удаётся сохранить %s: граф связан с внешним закрытым объектом %s"
+
+msgid "Errors.FailedImportPrivate"
+msgstr "Не удаётся импортировать закрытый объект %s %s"
+
+msgid "Errors.FailedCreate"
+msgstr "%s %s не найден для создания"
+
+msgid "Errors.FailedImport"
+msgstr "Не удаётся найти %s в файле %s"
+
+msgid "Errors.FailedSaveFile"
+msgstr "Ошибка сохранения файла %s: %s"
+
+msgid "Errors.SaveWarning"
+msgstr "Ошибка при сохранении %s"
+
+msgid "Errors.NotPackaged"
+msgstr "Объект не упакован: %s %s"
+
+msgid "Errors.NotWithin"
+msgstr "Объект %s %s был ошибочно создан в %s, ожидалось: %s"
+
+msgid "Errors.Abstract"
+msgstr "Не удаётся создать объект %s: класс %s является абстрактным"
+
+msgid "Errors.NoReplace"
+msgstr "Не удаётся заменить %s на %s"
+
+msgid "Errors.NoFindImport"
+msgstr "Файл %s, необходимый для импорта, отсутствует"
+
+msgid "Errors.ReadFileFailed"
+msgstr "Сбой при чтении файла %s для импорта"
+
+msgid "Errors.SeekFailed"
+msgstr "Ошибка позиционирования в файле"
+
+msgid "Errors.OpenFailed"
+msgstr "Не удалось открыть файл"
+
+msgid "Errors.WriteFailed"
+msgstr "Ошибка при записи в файл"
+
+msgid "Errors.ReadEof"
+msgstr "Попытка чтения данных после завершения файла"
+
+msgid "Errors.IniReadOnly"
+msgstr "Файл %s защищён от записи; настройки не могут быть сохранены"
+
+msgid "Errors.UrlFailed"
+msgstr "Не удалось перейти по указанному адресу (URL)"
+
+msgid "Errors.Warning"
+msgstr "Внимание"
+
+msgid "Errors.Question"
+msgstr "Вопрос"
+
+msgid "Errors.OutOfMemory"
+msgstr "Нехватка виртуальной памяти. Для корректной работы необходимо освободить больше места на основном жёстком диске."
+
+msgid "Errors.History"
+msgstr "История"
+
+msgid "Errors.Assert"
+msgstr "Не удалось выполнить проверку: %s [Файл:%s] [Строка: %i]"
+
+msgid "Errors.Debug"
+msgstr "Критическая ошибка отладки: %s [Файл:%s] [Строка: %i]"
+
+msgid "Errors.LinkerExists"
+msgstr "Компоновщик для %s уже существует"
+
+msgid "Errors.BinaryFormat"
+msgstr "Файл %s повреждён или имеет неизвестный формат"
+
+msgid "Errors.SerialSize"
+msgstr "%s: ошибка размера данных при считывании: получено %i байт, ожидалось %i"
+
+msgid "Errors.ExportIndex"
+msgstr "Неверный индекс экспорта %i/%i"
+
+msgid "Errors.ImportIndex"
+msgstr "Неверный индекс импорта %i/%i"
+
+msgid "Errors.Password"
+msgstr "Пароль не распознан"
+
+msgid "Errors.Exec"
+msgstr "Неизвестная команда"
+
+msgid "Errors.BadProperty"
+msgstr "%s: свойство %s повреждено или не найдено"
+
+msgid "Errors.MisingIni"
+msgstr "Отсутствует .ini-файл: %s"
+
+msgid "General.Product"
+msgstr "Unreal"
+
+msgid "General.Engine"
+msgstr "Unreal Engine"
+
+msgid "General.Copyright"
+msgstr "Copyright 2004 Epic Games, Inc."
+
+msgid "General.True"
+msgstr "Верно"
+
+msgid "General.False"
+msgstr "Неверно"
+
+msgid "General.None"
+msgstr "Ничего"
+
+msgid "General.Yes"
+msgstr "Да"
+
+msgid "General.No"
+msgstr "Нет"
+
+msgid "Language.Language"
+msgstr "Русский"
+
+msgid "Language.LangId"
+msgstr "25"
+
+msgid "Language.SubLangId"
+msgstr "0"
+
+msgid "Progress.Saving"
+msgstr "Идёт сохранение файла %s..."
+
+msgid "Progress.Loading"
+msgstr "Идёт загрузка файла %s..."
+
+msgid "Progress.Closing"
+msgstr "Закрытие"
+
+msgid "Query.OldVersion"
+msgstr "Файл %s создан в устаревшей версии игры, не поддерживающей обратную совместимость. Его открытие может привести к критической ошибке или вылету программы. Желаете продолжить?"
+
+msgid "Query.Name"
+msgstr "Имя:"
+
+msgid "Query.Password"
+msgstr "Пароль:"
+
+msgid "Query.PassPrompt"
+msgstr "Введите ваши имя и пароль:"
+
+msgid "Query.PassDlg"
+msgstr "Проверка личности"
+
+msgid "Query.Overwrite"
+msgstr "Файл %s требует обновления. Вы хотите перезаписать существующую версию?"
+
+msgid "Query.OverwriteReadOnly"
+msgstr "Файл %s защищён от записи. Попробовать принудительную перезапись?"
+
+msgid "Query.CheckoutPerforce"
+msgstr "Файл %s доступен только для чтения. Попробовать извлечь его из системы управления версиями Perforce?"

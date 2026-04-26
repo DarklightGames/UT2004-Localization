@@ -1,0 +1,303 @@
+msgid ""
+msgstr ""
+"Language: es\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain\n"
+"Content-Transfer-Encoding: 8bit; charset=UTF-8\n"
+
+msgid "ASCriticalObjectiveVolume1.LocationName"
+msgstr "Entrada a la Instalación"
+
+msgid "ASCriticalObjectiveVolume4.LocationName"
+msgstr "Sala de Control del Laboratorio de Armas"
+
+msgid "ASOBJ_EnergyCore_Delivery1.ObjectiveName"
+msgstr "Punto de Escape"
+
+msgid "ASOBJ_EnergyCore_Delivery1.DestructionMessage"
+msgstr "¡Planos robados!"
+
+msgid "ASOBJ_EnergyCore_Delivery1.ObjectiveDescription"
+msgstr "Escápate con los Planos hacia las naves de escape."
+
+msgid "ASOBJ_EnergyCore_Delivery1.Objective_Info_Attacker"
+msgstr "Escapa con los Planos."
+
+msgid "ASOBJ_EnergyCore_Delivery1.Objective_Info_Defender"
+msgstr "Evita que se roben los Planos."
+
+msgid "ASOBJ_EnergyCore_Spawn0.PlayerDroppedMessage"
+msgstr " ha dejado caer los Planos"
+
+msgid "ASOBJ_EnergyCore_Spawn0.DroppedMessage"
+msgstr "¡Los Planos han sido soltados!"
+
+msgid "ASOBJ_EnergyCore_Spawn0.EnergyCorePickedUp"
+msgstr "¡Los Planos han sido recogidos!"
+
+msgid "ASOBJ_EnergyCore_Spawn0.PlayerPickedUpEnergyCore"
+msgstr " ha recogido los Planos"
+
+msgid "ASOBJ_EnergyCore_Spawn0.PlayerCoreReset"
+msgstr "¡¡Los Planos regresaron a su punto inicial!!"
+
+msgid "ASOBJ_EnergyCore_Spawn0.ObjectiveName"
+msgstr "Datos de Armas"
+
+msgid "ASOBJ_EnergyCore_Spawn0.DestructionMessage"
+msgstr "¡Datos Robados!"
+
+msgid "ASOBJ_EnergyCore_Spawn0.ObjectiveDescription"
+msgstr "Roba los Planos de Armas y escapa hacia las naves."
+
+msgid "ASOBJ_EnergyCore_Spawn0.Objective_Info_Attacker"
+msgstr "Roba los Planos de Armas."
+
+msgid "ASOBJ_EnergyCore_Spawn0.Objective_Info_Defender"
+msgstr "Protege los Planos de Armas."
+
+msgid "Action_DISPLAYMESSAGE0.Message"
+msgstr "¡Nave Inutilizada!"
+
+msgid "Action_DISPLAYMESSAGE2.Message"
+msgstr "¡Nave Inutilizada!"
+
+msgid "DestroyableObjective_SM1.ObjectiveName"
+msgstr "Reactor Superior"
+
+msgid "DestroyableObjective_SM1.DestructionMessage"
+msgstr "¡Reactor Superior Destruido!"
+
+msgid "DestroyableObjective_SM1.ObjectiveDescription"
+msgstr "Dispara al Núcleo del Reactor Superior."
+
+msgid "DestroyableObjective_SM1.Objective_Info_Attacker"
+msgstr "Dispara al Núcleo del Reactor."
+
+msgid "DestroyableObjective_SM1.Objective_Info_Defender"
+msgstr "Protege el Núcleo del Reactor."
+
+msgid "DestroyableObjective_SM2.ObjectiveName"
+msgstr "Motor de Nave"
+
+msgid "DestroyableObjective_SM2.DestructionMessage"
+msgstr "¡Motor Destruido!"
+
+msgid "DestroyableObjective_SM2.ObjectiveDescription"
+msgstr "Desactiva los Cruceros de Batalla destruyendo sus motores."
+
+msgid "DestroyableObjective_SM2.Objective_Info_Attacker"
+msgstr "Destruye los Motores de las Naves."
+
+msgid "DestroyableObjective_SM2.Objective_Info_Defender"
+msgstr "Protege los Motores de las Naves."
+
+msgid "DestroyableObjective_SM3.ObjectiveName"
+msgstr "Reactor Inferior"
+
+msgid "DestroyableObjective_SM3.DestructionMessage"
+msgstr "¡Reactor Inferior Destruido!"
+
+msgid "DestroyableObjective_SM3.ObjectiveDescription"
+msgstr "Dispara al Núcleo del Reactor Inferior."
+
+msgid "DestroyableObjective_SM3.Objective_Info_Attacker"
+msgstr "Dispara al Núcleo del Reactor."
+
+msgid "DestroyableObjective_SM3.Objective_Info_Defender"
+msgstr "Protege el Núcleo del Reactor."
+
+msgid "DestroyableObjective_SM7.ObjectiveName"
+msgstr "Motor de Nave"
+
+msgid "DestroyableObjective_SM7.DestructionMessage"
+msgstr "¡Motor Destruido!"
+
+msgid "DestroyableObjective_SM7.ObjectiveDescription"
+msgstr "Desactiva los Cruceros de Batalla destruyendo sus motores."
+
+msgid "DestroyableObjective_SM7.Objective_Info_Attacker"
+msgstr "Destruye los Motores de las Naves."
+
+msgid "DestroyableObjective_SM7.Objective_Info_Defender"
+msgstr "Protege los Motores de las Naves."
+
+msgid "DestroyableObjective_SM8.ObjectiveName"
+msgstr "Motor de Nave"
+
+msgid "DestroyableObjective_SM8.DestructionMessage"
+msgstr "¡Motor Destruido!"
+
+msgid "DestroyableObjective_SM8.ObjectiveDescription"
+msgstr "Desactiva los Cruceros de Batalla destruyendo sus motores."
+
+msgid "DestroyableObjective_SM8.Objective_Info_Attacker"
+msgstr "Destruye los Motores de las Naves."
+
+msgid "DestroyableObjective_SM8.Objective_Info_Defender"
+msgstr "Protege los Motores de las Naves."
+
+msgid "DestroyableObjective_SM9.ObjectiveName"
+msgstr "Motor de Nave"
+
+msgid "DestroyableObjective_SM9.DestructionMessage"
+msgstr "¡Motor Destruido!"
+
+msgid "DestroyableObjective_SM9.ObjectiveDescription"
+msgstr "Desactiva los Cruceros de Batalla destruyendo sus motores."
+
+msgid "DestroyableObjective_SM9.Objective_Info_Attacker"
+msgstr "Destruye los Motores de las Naves."
+
+msgid "DestroyableObjective_SM9.Objective_Info_Defender"
+msgstr "Protege los Motores de las Naves."
+
+msgid "HoldObjective1.ObjectiveName"
+msgstr "Puertas del Búnker"
+
+msgid "HoldObjective1.DestructionMessage"
+msgstr "¡Las Puertas del Búnker han sido Destruidas!"
+
+msgid "HoldObjective1.ObjectiveDescription"
+msgstr "Coloca los Explosivos para atravesar las Puertas Principales."
+
+msgid "HoldObjective1.Objective_Info_Attacker"
+msgstr "Destruye las Puertas Principales."
+
+msgid "HoldObjective1.Objective_Info_Defender"
+msgstr "Protege las Puertas Principales."
+
+msgid "HoldObjective2.ObjectiveName"
+msgstr "Puertas Principales"
+
+msgid "HoldObjective2.DestructionMessage"
+msgstr "¡Las Puertas Principales se están Abriendo!"
+
+msgid "HoldObjective2.ObjectiveDescription"
+msgstr "Utiliza el interruptor para abrir la Puerta de Seguridad."
+
+msgid "HoldObjective2.Objective_Info_Attacker"
+msgstr "Abre la Puerta de Seguridad."
+
+msgid "HoldObjective2.Objective_Info_Defender"
+msgstr "Protege la Puerta de Seguridad."
+
+msgid "InfoPod0.POD_Message"
+msgstr "Ala Izquierda del Crucero 2"
+
+msgid "InfoPod1.POD_Message"
+msgstr "Encima del Crucero 2"
+
+msgid "InfoPod2.POD_Message"
+msgstr "Ala Derecha del Crucero 2"
+
+msgid "InfoPod3.POD_Message"
+msgstr "Ala Izquierda del Crucero 1"
+
+msgid "InfoPod4.POD_Message"
+msgstr "Encima del Crucero 1"
+
+msgid "InfoPod5.POD_Message"
+msgstr "Ala Derecha del Crucero 1"
+
+msgid "LevelInfo0.Title"
+msgstr "La Invasión de Acatana"
+
+msgid "LevelSummary.Title"
+msgstr "La Invasión de Acatana"
+
+msgid "LevelSummary.Description"
+msgstr "Gracias a su peligroso campo de asteroides y los sistemas de defensa avanzados alrededor de la instalación de investigación Acatana, ningún intruso ha conseguido acercarse al planeta durante años. Sin embargo, cuando los Merodeadores Skaarj oyeron rumores sobre una tecnología muy lucrativa escondida allí, decidieron hacerla suya. Este escenario recrea el ataque de los Skaarj a las instalaciones de investigación Acatana, y la batalla para penetrar el campo de asteroides del planeta."
+
+msgid "MultiSkyZoneInfo0.LocationName"
+msgstr "Entrada a la Base"
+
+msgid "MultiSkyZoneInfo1.LocationName"
+msgstr "Espacio"
+
+msgid "MultiSkyZoneInfo18.LocationName"
+msgstr "Espacio"
+
+msgid "MultiSkyZoneInfo19.LocationName"
+msgstr "Superficie del Planeta"
+
+msgid "MultiSkyZoneInfo2.LocationName"
+msgstr "Hangar 2"
+
+msgid "MultiSkyZoneInfo20.LocationName"
+msgstr "Sala de Aparición del Laboratorio de Armas"
+
+msgid "MultiSkyZoneInfo21.LocationName"
+msgstr "Hangar 1"
+
+msgid "MultiSkyZoneInfo22.LocationName"
+msgstr "Salida de Aparición de la Defensa"
+
+msgid "MultiSkyZoneInfo23.LocationName"
+msgstr "Aparición Interior de los Defensores"
+
+msgid "MultiSkyZoneInfo24.LocationName"
+msgstr "Salida de Aparición de la Defensa"
+
+msgid "MultiSkyZoneInfo25.LocationName"
+msgstr "Salida de Aparición de la Defensa"
+
+msgid "MultiSkyZoneInfo27.LocationName"
+msgstr "Entrada al Núcleo del Reactor"
+
+msgid "MultiSkyZoneInfo28.LocationName"
+msgstr "Núcleo del Reactor"
+
+msgid "MultiSkyZoneInfo29.LocationName"
+msgstr "Entrada a la Base"
+
+msgid "MultiSkyZoneInfo30.LocationName"
+msgstr "Entrada al Laboratorio de Armas"
+
+msgid "MultiSkyZoneInfo31.LocationName"
+msgstr "Sala de Control del Laboratorio de Armas"
+
+msgid "MultiSkyZoneInfo32.LocationName"
+msgstr "Sala de Control del Laboratorio de Armas"
+
+msgid "MultiSkyZoneInfo33.LocationName"
+msgstr "Sala de Aparición del Laboratorio de Armas"
+
+msgid "PhysicsVolume26.LocationName"
+msgstr "En la Lava"
+
+msgid "SceneSubtitles0.SubTitles<0>"
+msgstr "Este escenario recrea el ataque de los Skaarj al cinturón de asteroides de Acatana."
+
+msgid "SceneSubtitles0.SubTitles<1>"
+msgstr "Por mucho tiempo, Acatana había sido un planeta perdido, inhabitable para muchas especies, el cual solo conocía una división científica secreta del N.G.T."
+
+msgid "SceneSubtitles0.SubTitles<2>"
+msgstr "Allí existe una base secreta escondida en un asteroide que orbita sobre el planeta desierto, creada con el solo propósito de investigar tecnologías de armamento avanzado."
+
+msgid "SceneSubtitles0.SubTitles<3>"
+msgstr "Gracias a su peligroso campo de asteroides y los sistemas de defensa avanzados, ninguna otra raza ha conseguido acercarse al planeta durante años."
+
+msgid "SceneSubtitles0.SubTitles<4>"
+msgstr "De hecho, esta barrera nunca había sido puesta a prueba hasta que los Merodeadores Skaarj escucharon rumores sobre una tecnología de armas altamente lucrativa, lista para ser robada."
+
+msgid "SceneSubtitles0.SubTitles<5>"
+msgstr "Primero, deberás navegar por el cinturón de asteroides y destruir el bloqueo impuesto por los Cruceros de Batalla. Desactívalos destruyendo sus motores, permitiendo que las naves Skaarj puedan aterrizar en la superficie del asteroide."
+
+msgid "SceneSubtitles0.SubTitles<6>"
+msgstr "Luego de aterrizar exitosamente, intenta llegar a la entrada y utiliza este interruptor para abrir las puertas de seguridad."
+
+msgid "SceneSubtitles0.SubTitles<7>"
+msgstr "Una vez adentro de las instalaciones, planta los explosivos en las puertas principales para destruirlas."
+
+msgid "SceneSubtitles0.SubTitles<8>"
+msgstr "Infíltrate en el complejo y destruye ambas secciones del reactor principal atacando sus núcleos. Esto activará el protocolo de evacuación y desbloqueará las puertas hacia el laboratorio de armas."
+
+msgid "SceneSubtitles0.SubTitles<9>"
+msgstr "Luego, ábrete paso hacia el laboratorio de armas y roba los planos de armas ubicados en la estación central de cómputos."
+
+msgid "SceneSubtitles0.SubTitles<10>"
+msgstr "Finalmente, lleva los planos hacia la entrada principal, en donde un escuadrón de caza te esperará para cubrir tu salida."
+
+msgid "Volume0.LocationName"
+msgstr "Túnel de Acceso al Laboratorio de Armas"

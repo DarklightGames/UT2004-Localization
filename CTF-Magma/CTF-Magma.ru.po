@@ -1,0 +1,78 @@
+msgid ""
+msgstr ""
+"Language: ru\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain\n"
+"Content-Transfer-Encoding: 8bit; charset=UTF-8\n"
+
+msgid "LevelInfo0.Title"
+msgstr "Magma"
+
+msgid "LevelSummary.Title"
+msgstr "Magma"
+
+msgid "Volume0.LocationName"
+msgstr "Внутри базы Синих"
+
+msgid "Volume1.LocationName"
+msgstr "Внутри базы Красных"
+
+msgid "Volume10.LocationName"
+msgstr "Проход на базу Красных"
+
+msgid "Volume11.LocationName"
+msgstr "Проход на базу Синих"
+
+msgid "Volume2.LocationName"
+msgstr "Верх базы Красных"
+
+msgid "Volume3.LocationName"
+msgstr "Верх базы Синих"
+
+msgid "Volume4.LocationName"
+msgstr "Башня Красных"
+
+msgid "Volume5.LocationName"
+msgstr "Башня Синих"
+
+msgid "Volume6.LocationName"
+msgstr "Подножие башни Синих"
+
+msgid "Volume7.LocationName"
+msgstr "Подножие башни Красных"
+
+msgid "Volume8.LocationName"
+msgstr "Под базой Красных"
+
+msgid "Volume9.LocationName"
+msgstr "Под базой Синих"
+
+msgid "WaterVolume0.LocationName"
+msgstr "Лавовая пропасть"
+
+msgid "ZoneInfo0.LocationName"
+msgstr "Пещера"
+
+msgid "ZoneInfo1.LocationName"
+msgstr "Синяя сторона"
+
+msgid "ZoneInfo2.LocationName"
+msgstr "Пещера"
+
+msgid "ZoneInfo3.LocationName"
+msgstr "Пещера"
+
+msgid "ZoneInfo4.LocationName"
+msgstr "Пещера"
+
+msgid "ZoneInfo5.LocationName"
+msgstr "Пещера"
+
+msgid "ZoneInfo6.LocationName"
+msgstr "Пещера"
+
+msgid "ZoneInfo7.LocationName"
+msgstr "Пещера"
+
+msgid "ZoneInfo8.LocationName"
+msgstr "Красная сторона"

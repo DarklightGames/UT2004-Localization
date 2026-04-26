@@ -1,0 +1,93 @@
+msgid ""
+msgstr ""
+"Language: de\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain\n"
+"Content-Transfer-Encoding: 8bit; charset=UTF-8\n"
+
+msgid "ASTurret_IonCannon.VehiclePositionString"
+msgstr "besetzt eine Ion Cannon"
+
+msgid "ASTurret_IonCannon.VehicleNameString"
+msgstr "Ion Cannon"
+
+msgid "ASTurret_LinkTurret.VehiclePositionString"
+msgstr "besetzt einen Link-Turm "
+
+msgid "ASTurret_LinkTurret.VehicleNameString"
+msgstr "Link-Turm"
+
+msgid "ASVehicle_SpaceFighter_Human.VehiclePositionString"
+msgstr "in einem Spacefighter"
+
+msgid "ASVehicle_SpaceFighter_Human.VehicleNameString"
+msgstr "Menschlicher Spacefighter"
+
+msgid "ASVehicle_SpaceFighter_Skaarj.VehicleNameString"
+msgstr "Skaarj Spacefighter"
+
+msgid "DamTypeBallTurretPlasma.DeathString"
+msgstr "%o bekam eine Extraportion von %ks Plasma."
+
+msgid "DamTypeBallTurretPlasma.FemaleSuicide"
+msgstr "%o hat sich mit ihrem eigenen Plasma gegrillt."
+
+msgid "DamTypeBallTurretPlasma.MaleSuicide"
+msgstr "%o hat sich mit seinem eigenen Plasma gegrillt."
+
+msgid "DamTypeIonCannonBlast.DeathString"
+msgstr "%o wurde AUSGELÖSCHT"
+
+msgid "DamTypeIonCannonBlast.FemaleSuicide"
+msgstr "%o wurde AUSGELÖSCHT"
+
+msgid "DamTypeIonCannonBlast.MaleSuicide"
+msgstr "%o wurde AUSGELÖSCHT"
+
+msgid "DamTypeLinkTurretBeam.DeathString"
+msgstr "%o wurde von %ks grünem Spieß aufgeschlitzt."
+
+msgid "DamTypeLinkTurretBeam.FemaleSuicide"
+msgstr "%o spießte sich auf."
+
+msgid "DamTypeLinkTurretBeam.MaleSuicide"
+msgstr "%o spießte sich auf."
+
+msgid "DamTypeLinkTurretPlasma.DeathString"
+msgstr "%o bekam eine Extraportion von %ks Plasma."
+
+msgid "DamTypeLinkTurretPlasma.FemaleSuicide"
+msgstr "%o hat sich mit ihrem eigenen Plasma gegrillt."
+
+msgid "DamTypeLinkTurretPlasma.MaleSuicide"
+msgstr "%o hat sich mit seinem eigenen Plasma gegrillt."
+
+msgid "DamTypeSpaceFighterLaser.DeathString"
+msgstr "%o bekam eine Extraportion von %ks Laser."
+
+msgid "DamTypeSpaceFighterLaser.FemaleSuicide"
+msgstr "%o hat sich mit ihrem eigenen Laser gegrillt."
+
+msgid "DamTypeSpaceFighterLaser.MaleSuicide"
+msgstr "%o hat sich mit seinem eigenen Laser gegrillt."
+
+msgid "DamTypeSpaceFighterMissile.DeathString"
+msgstr "%o konnte %ks Rakete nicht ausweichen."
+
+msgid "DamTypeSpaceFighterMissile.FemaleSuicide"
+msgstr "%o hat sich selbst weggefegt."
+
+msgid "DamTypeSpaceFighterMissile.MaleSuicide"
+msgstr "%o hat sich selbst weggefegt."
+
+msgid "Weapon_LinkTurret.ItemName"
+msgstr "Turmwaffe"
+
+msgid "Weapon_SpaceFighter.ItemName"
+msgstr "Spacefighter-Waffe"
+
+msgid "Weapon_Turret.ItemName"
+msgstr "Turmwaffe"
+
+msgid "Weapon_Turret_IonCannon.ItemName"
+msgstr "Ion Cannon-Turmwaffe"

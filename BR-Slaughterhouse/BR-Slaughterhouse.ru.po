@@ -1,0 +1,129 @@
+msgid ""
+msgstr ""
+"Language: ru\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain\n"
+"Content-Transfer-Encoding: 8bit; charset=UTF-8\n"
+
+msgid "LevelInfo0.Title"
+msgstr "Slaughterhouse"
+
+msgid "LevelInfo0.LevelEnterText"
+msgstr "Slaughterhouse"
+
+msgid "LevelSummary.Title"
+msgstr "Slaughterhouse"
+
+msgid "LevelSummary.LevelEnterText"
+msgstr "Slaughterhouse"
+
+msgid "ZoneInfo0.LocationName"
+msgstr "Камера хранения Синих"
+
+msgid "ZoneInfo1.LocationName"
+msgstr "Комната возрождения 'Бета' Синих"
+
+msgid "ZoneInfo10.LocationName"
+msgstr "Дренаж Синих"
+
+msgid "ZoneInfo11.LocationName"
+msgstr "Проход к камере хранения Синих"
+
+msgid "ZoneInfo12.LocationName"
+msgstr "Холодильник Красных"
+
+msgid "ZoneInfo13.LocationName"
+msgstr "Ворота Красных"
+
+msgid "ZoneInfo14.LocationName"
+msgstr "Комната возрождения 'Бета' Красных"
+
+msgid "ZoneInfo15.LocationName"
+msgstr "Задний проход Красных"
+
+msgid "ZoneInfo16.LocationName"
+msgstr "Красные фонтаны"
+
+msgid "ZoneInfo17.LocationName"
+msgstr "Комната возрождения 'Альфа' Синих"
+
+msgid "ZoneInfo18.LocationName"
+msgstr "Часовня Красных"
+
+msgid "ZoneInfo19.LocationName"
+msgstr "Дренаж Красных"
+
+msgid "ZoneInfo2.LocationName"
+msgstr "Ворота Синих"
+
+msgid "ZoneInfo20.LocationName"
+msgstr "От Чака остался только фарш в Синей комнате"
+
+msgid "ZoneInfo21.LocationName"
+msgstr "Комната возрождения 'Альфа' Красных"
+
+msgid "ZoneInfo22.LocationName"
+msgstr "Коридор с пилой Красных"
+
+msgid "ZoneInfo23.LocationName"
+msgstr "Внутренний двор Синих"
+
+msgid "ZoneInfo24.LocationName"
+msgstr "ООйй, он умер в Красной комнате"
+
+msgid "ZoneInfo25.LocationName"
+msgstr "Внутренний двор Синих"
+
+msgid "ZoneInfo26.LocationName"
+msgstr "Главный зал Синих"
+
+msgid "ZoneInfo27.LocationName"
+msgstr "Коридор с пилой Синих"
+
+msgid "ZoneInfo28.LocationName"
+msgstr "Камера хранения Синих"
+
+msgid "ZoneInfo29.LocationName"
+msgstr "Коридор с пилой Красных"
+
+msgid "ZoneInfo3.LocationName"
+msgstr "Коридор с пилой Синих"
+
+msgid "ZoneInfo30.LocationName"
+msgstr "Главный зал Красных"
+
+msgid "ZoneInfo35.LocationName"
+msgstr "Труба Красныхs"
+
+msgid "ZoneInfo36.LocationName"
+msgstr "Внутренний двор Красных"
+
+msgid "ZoneInfo37.LocationName"
+msgstr "Труба Синихes"
+
+msgid "ZoneInfo38.LocationName"
+msgstr "Проход в холодильник Красных"
+
+msgid "ZoneInfo4.LocationName"
+msgstr "Часовня Синих"
+
+msgid "ZoneInfo5.LocationName"
+msgstr "Синие фонтаны"
+
+msgid "ZoneInfo6.LocationName"
+msgstr "Задний проход Синих"
+
+msgid "ZoneInfo7.LocationName"
+msgstr "Внутренний двор с бомбой"
+
+msgid "ZoneInfo8.LocationName"
+msgstr "Внутренний двор Красных"
+
+msgid "ZoneInfo9.LocationName"
+msgstr "Холодильник Красных"
+
+msgid "xBombDelivery0.ObjectiveName"
+msgstr "Ворота Синих"
+
+msgid "xBombDelivery2.ObjectiveName"
+msgstr "Ворота Красных"

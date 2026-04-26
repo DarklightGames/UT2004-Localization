@@ -1,0 +1,258 @@
+msgid ""
+msgstr ""
+"Language: it\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain\n"
+"Content-Transfer-Encoding: 8bit; charset=UTF-8\n"
+
+msgid "DamTypeBelch.DeathString"
+msgstr "%o finisce arrosto a causa di un Gasbag."
+
+msgid "DamTypeBelch.FemaleSuicide"
+msgstr "Un Gasbag esplode da solo."
+
+msgid "DamTypeBelch.MaleSuicide"
+msgstr "Un Gasbag esplode da solo."
+
+msgid "DamTypeBruteRocket.DeathString"
+msgstr "%o viene disperso in mille pezzi dal razzo di un Bruto."
+
+msgid "DamTypeBruteRocket.FemaleSuicide"
+msgstr "Un Bruto ha lanciato troppo presto il suo razzo."
+
+msgid "DamTypeBruteRocket.MaleSuicide"
+msgstr "Un Bruto ha lanciato troppo presto il suo razzo."
+
+msgid "DamTypeKrallBolt.DeathString"
+msgstr "%o assaggia la capacità folgorante di un Krall."
+
+msgid "DamTypeSkaarjProj.DeathString"
+msgstr "%o si fa carbonizzare da uno Skaarj."
+
+msgid "DamTypeWarlordRocket.DeathString"
+msgstr "%o diventa pulviscolo grazie a un Signore della guerra."
+
+msgid "DamTypeWarlordRocket.FemaleSuicide"
+msgstr "Un Signore della guerra ha lanciato troppo presto il suo razzo."
+
+msgid "DamTypeWarlordRocket.MaleSuicide"
+msgstr "Un Signore della guerra ha lanciato troppo presto il suo razzo."
+
+msgid "HUDInvasion.YouveLostTheMatch"
+msgstr "L'invasione continua"
+
+msgid "Invasion.InvasionPropText[0]"
+msgstr "Ondata iniziale"
+
+msgid "Invasion.InvasionPropText[1]"
+msgstr "Ondata finale"
+
+msgid "Invasion.InvasionPropText[2]"
+msgstr "Configurazione ondate"
+
+msgid "Invasion.InvasionPropText[3]"
+msgstr "Invasori"
+
+msgid "Invasion.InvasionPropText[4]"
+msgstr "Numero ondata"
+
+msgid "Invasion.InvasionPropText[5]"
+msgstr "Limite invasori"
+
+msgid "Invasion.InvasionPropText[6]"
+msgstr "Durata"
+
+msgid "Invasion.InvasionPropText[7]"
+msgstr "Livello"
+
+msgid "Invasion.InvasionDescText[0]"
+msgstr "Definisce la prima ondata di mostri in arrivo in una mappa."
+
+msgid "Invasion.InvasionDescText[1]"
+msgstr "Definisce l'ondata finale, che bisogna superare per completare una mappa."
+
+msgid "Invasion.InvasionDescText[2]"
+msgstr "Configura le proprietà di ciascuna ondata."
+
+msgid "Invasion.InvasionDescText[3]"
+msgstr "Seleziona l'ondata da configurare."
+
+msgid "Invasion.InvasionDescText[4]"
+msgstr "Attiva la casella dei mostri che dovranno partecipare a questa ondata."
+
+msgid "Invasion.InvasionDescText[5]"
+msgstr "Numero limite dei mostri che possono essere presenti nella mappa."
+
+msgid "Invasion.InvasionDescText[6]"
+msgstr "Durata in secondi dell'ondata."
+
+msgid "Invasion.InvasionDescText[7]"
+msgstr "Regola l'intelligenza relativa degli invasori."
+
+msgid "Invasion.SPBotDesc"
+msgstr "Specifica il numero di bot presenti (massimo 2 per invasione)."
+
+msgid "Invasion.GameName"
+msgstr "Invasione"
+
+msgid "Invasion.Description"
+msgstr "Devi resistere il più a lungo possibile contro le orde di mostri, a fianco degli altri giocatori."
+
+msgid "Invasion.GIPropsDisplayText[0]"
+msgstr "Abilità mostri"
+
+msgid "Invasion.GIPropDescText[0]"
+msgstr "Imposta l'abilità dei mostri invasori."
+
+msgid "InvasionDeathMessage.SomeoneString"
+msgstr "un mostro"
+
+msgid "InvasionMessage.OutMessage"
+msgstr "È FUORI!"
+
+msgid "MeleeDamage.DeathString"
+msgstr "%o disperde ovunque i suoi visceri."
+
+msgid "MeleeDamage.FemaleSuicide"
+msgstr "%o viene fatta a pezzi."
+
+msgid "MeleeDamage.MaleSuicide"
+msgstr "%o viene fatta a pezzi."
+
+msgid "ScoreboardInvasion.TeamScoreString"
+msgstr "Punteggio di squadra"
+
+msgid "ScoreboardInvasion.WaveString"
+msgstr "Ondata"
+
+msgid "TAB_IAInvasion.IAInvasionWaveConfig.Caption"
+msgstr "Configura ondate"
+
+msgid "TAB_IAInvasion.IAInvasionInitialWave.Caption"
+msgstr "Ondata iniziale"
+
+msgid "TAB_IAInvasion.IAInvasionInitialWave.Hint"
+msgstr "Scegli l'ondata iniziale."
+
+msgid "InvasionWaveConfig.WCFGClose.Caption"
+msgstr "Chiudi"
+
+msgid "InvasionWaveConfig.WCFGReset.Caption"
+msgstr "Ripristina"
+
+msgid "InvasionWaveConfig.WCFGLabel1.Caption"
+msgstr "Configura ciascuna ondata..."
+
+msgid "InvasionWaveConfig.WCFGLabel2.Caption"
+msgstr "Livello"
+
+msgid "InvasionWaveConfig.WCFGDifficulty.Hint"
+msgstr "Il livello di difficoltà dei mostri nell'ondata."
+
+msgid "InvasionWaveConfig.WCFGCreat01.Caption"
+msgstr "Pupe"
+
+msgid "InvasionWaveConfig.WCFGCreat01.Hint"
+msgstr "Le Pupe Skaarj."
+
+msgid "InvasionWaveConfig.WCFGCreat02.Caption"
+msgstr "Razor Fly"
+
+msgid "InvasionWaveConfig.WCFGCreat02.Hint"
+msgstr "I Razor Fly."
+
+msgid "InvasionWaveConfig.WCFGCreat03.Caption"
+msgstr "Manta"
+
+msgid "InvasionWaveConfig.WCFGCreat03.Hint"
+msgstr "I Manta."
+
+msgid "InvasionWaveConfig.WCFGCreat04.Caption"
+msgstr "Krall"
+
+msgid "InvasionWaveConfig.WCFGCreat04.Hint"
+msgstr "I Krall."
+
+msgid "InvasionWaveConfig.WCFGCreat05.Caption"
+msgstr "Krall di élite"
+
+msgid "InvasionWaveConfig.WCFGCreat05.Hint"
+msgstr "I Krall di élite"
+
+msgid "InvasionWaveConfig.WCFGCreat06.Caption"
+msgstr "Gasbag"
+
+msgid "InvasionWaveConfig.WCFGCreat06.Hint"
+msgstr "I Gasbag."
+
+msgid "InvasionWaveConfig.WCFGCreat07.Caption"
+msgstr "Bruti"
+
+msgid "InvasionWaveConfig.WCFGCreat07.Hint"
+msgstr "I Bruti."
+
+msgid "InvasionWaveConfig.WCFGCreat08.Caption"
+msgstr "Skaarj"
+
+msgid "InvasionWaveConfig.WCFGCreat08.Hint"
+msgstr "Gli Skaarj."
+
+msgid "InvasionWaveConfig.WCFGCreat09.Caption"
+msgstr "Behemoth"
+
+msgid "InvasionWaveConfig.WCFGCreat09.Hint"
+msgstr "I Behemoth."
+
+msgid "InvasionWaveConfig.WCFGCreat10.Caption"
+msgstr "Skaarj dei ghiacci"
+
+msgid "InvasionWaveConfig.WCFGCreat10.Hint"
+msgstr "Gli Skaarj dei ghiacci."
+
+msgid "InvasionWaveConfig.WCFGCreat11.Caption"
+msgstr "Skaarj del fuoco"
+
+msgid "InvasionWaveConfig.WCFGCreat11.Hint"
+msgstr "Gli Skaarj del fuoco."
+
+msgid "InvasionWaveConfig.WCFGCreat12.Caption"
+msgstr "Signori della guerra"
+
+msgid "InvasionWaveConfig.WCFGCreat12.Hint"
+msgstr "I Signori della guerra."
+
+msgid "InvasionWaveConfig.WCFGCreat13.Caption"
+msgstr "Pupe"
+
+msgid "InvasionWaveConfig.WCFGCreat13.Hint"
+msgstr "Le Pupe Skaarj."
+
+msgid "InvasionWaveConfig.WCFGCreat14.Caption"
+msgstr "Pupe"
+
+msgid "InvasionWaveConfig.WCFGCreat14.Hint"
+msgstr "Le Pupe Skaarj."
+
+msgid "InvasionWaveConfig.WCFGCreat15.Caption"
+msgstr "Razor Fly"
+
+msgid "InvasionWaveConfig.WCFGCreat15.Hint"
+msgstr "I Razor Fly."
+
+msgid "InvasionWaveConfig.WCFGCreat16.Caption"
+msgstr "Razor Fly"
+
+msgid "InvasionWaveConfig.WCFGCreat16.Hint"
+msgstr "I Razor Fly."
+
+msgid "InvasionWaveConfig.WCFGDuration.Caption"
+msgstr "Durata"
+
+msgid "InvasionWaveConfig.WCFGDuration.Hint"
+msgstr "Quando dovrebbe durare ogni ondata."
+
+msgid "InvasionWaveConfig.WCFGWaveNo.Caption"
+msgstr "Ondata numero"
+
+msgid "InvasionWaveConfig.WCFGWaveNo.Hint"
+msgstr "Seleziona l'ondata da configurare."

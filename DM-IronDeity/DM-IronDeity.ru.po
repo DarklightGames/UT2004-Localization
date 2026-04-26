@@ -1,0 +1,51 @@
+msgid ""
+msgstr ""
+"Language: ru\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain\n"
+"Content-Transfer-Encoding: 8bit; charset=UTF-8\n"
+
+msgid "LevelInfo0.Title"
+msgstr "Iron Deity"
+
+msgid "LevelSummary.Title"
+msgstr "Iron Deity"
+
+msgid "LevelSummary.Description"
+msgstr "Эта огромная и внушающая трепет арена лучше всего раскрывается при игре двумя командами среднего состава. Старайтесь не попасться, пробегая через тесную комнату с вентиляторами, и обязательно удерживайте контроль над Двойным уроном. Наконец, глядите в оба в поисках спрятанного Искупителя!"
+
+msgid "ZoneInfo0.LocationName"
+msgstr "Рядом с Громобоем"
+
+msgid "ZoneInfo1.LocationName"
+msgstr "Нижний проход"
+
+msgid "ZoneInfo10.LocationName"
+msgstr "Комната низкого FPS"
+
+msgid "ZoneInfo11.LocationName"
+msgstr "Рядом с Двойным уроном"
+
+msgid "ZoneInfo12.LocationName"
+msgstr "Кладовая"
+
+msgid "ZoneInfo2.LocationName"
+msgstr "Рядом со Связующей пушкой"
+
+msgid "ZoneInfo3.LocationName"
+msgstr "Миниган"
+
+msgid "ZoneInfo4.LocationName"
+msgstr "Двойной урон"
+
+msgid "ZoneInfo5.LocationName"
+msgstr "Зал с Осколочной пушкой"
+
+msgid "ZoneInfo7.LocationName"
+msgstr "Ванная"
+
+msgid "ZoneInfo8.LocationName"
+msgstr "Кладовая"
+
+msgid "ZoneInfo9.LocationName"
+msgstr "Рядом с Шоковой винтовкой"

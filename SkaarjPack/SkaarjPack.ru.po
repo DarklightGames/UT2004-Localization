@@ -1,0 +1,258 @@
+msgid ""
+msgstr ""
+"Language: ru\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain\n"
+"Content-Transfer-Encoding: 8bit; charset=UTF-8\n"
+
+msgid "DamTypeBelch.DeathString"
+msgstr "%o был поджарен Гэзбэгом."
+
+msgid "DamTypeBelch.FemaleSuicide"
+msgstr "Гэзбэг подорвала сама себя."
+
+msgid "DamTypeBelch.MaleSuicide"
+msgstr "Гэзбэг подорвал сам себя."
+
+msgid "DamTypeBruteRocket.DeathString"
+msgstr "%o был взорван ракетой Брута."
+
+msgid "DamTypeBruteRocket.FemaleSuicide"
+msgstr "Брут преждевременно выпустила ракету."
+
+msgid "DamTypeBruteRocket.MaleSuicide"
+msgstr "Брут преждевременно выпустил ракету."
+
+msgid "DamTypeKrallBolt.DeathString"
+msgstr "%o получил разряд от Кралла."
+
+msgid "DamTypeSkaarjProj.DeathString"
+msgstr "%o был испепелён Скаарджем."
+
+msgid "DamTypeWarlordRocket.DeathString"
+msgstr "%o низведён до атомов Военачальником."
+
+msgid "DamTypeWarlordRocket.FemaleSuicide"
+msgstr "Военачальница преждевременно выпустила ракету."
+
+msgid "DamTypeWarlordRocket.MaleSuicide"
+msgstr "Военачальник преждевременно выпустил ракету."
+
+msgid "HUDInvasion.YouveLostTheMatch"
+msgstr "Вторжение продолжается"
+
+msgid "Invasion.InvasionPropText[0]"
+msgstr "Первая волна"
+
+msgid "Invasion.InvasionPropText[1]"
+msgstr "Последняя волна"
+
+msgid "Invasion.InvasionPropText[2]"
+msgstr "Настройка волны"
+
+msgid "Invasion.InvasionPropText[3]"
+msgstr "Захватчики"
+
+msgid "Invasion.InvasionPropText[4]"
+msgstr "Номер волны"
+
+msgid "Invasion.InvasionPropText[5]"
+msgstr "Максимум захватчиков"
+
+msgid "Invasion.InvasionPropText[6]"
+msgstr "Длительность"
+
+msgid "Invasion.InvasionPropText[7]"
+msgstr "Сложность"
+
+msgid "Invasion.InvasionDescText[0]"
+msgstr "Настройте первую волну нападающих монстров для карты."
+
+msgid "Invasion.InvasionDescText[1]"
+msgstr "Настройте последнюю волну, которую необходимо одолеть для завершения карты."
+
+msgid "Invasion.InvasionDescText[2]"
+msgstr "Настройте параметры для каждой волны."
+
+msgid "Invasion.InvasionDescText[3]"
+msgstr "Выберите волну для настройки."
+
+msgid "Invasion.InvasionDescText[4]"
+msgstr "Установите отметку рядом с монстром, который будет частью текущей волны."
+
+msgid "Invasion.InvasionDescText[5]"
+msgstr "Максимальное количество монстров, которое будет на карте одновременно."
+
+msgid "Invasion.InvasionDescText[6]"
+msgstr "Длительность волны (в секундах)."
+
+msgid "Invasion.InvasionDescText[7]"
+msgstr "Настройте уровень ИИ захватчиков."
+
+msgid "Invasion.SPBotDesc"
+msgstr "Укажите количество ботов (максимум 2 для режима 'Вторжение') для игры."
+
+msgid "Invasion.GameName"
+msgstr "Вторжение"
+
+msgid "Invasion.Description"
+msgstr "Бок о бок с другими игроками сдерживайте натиск атакующих волн противника как можно дольше."
+
+msgid "Invasion.GIPropsDisplayText[0]"
+msgstr "Способности монстра"
+
+msgid "Invasion.GIPropDescText[0]"
+msgstr "Установите способность вторгающихся монстров."
+
+msgid "InvasionDeathMessage.SomeoneString"
+msgstr "монстр"
+
+msgid "InvasionMessage.OutMessage"
+msgstr "ИЗГНАН!"
+
+msgid "InvasionWaveConfig.WCFGClose.Caption"
+msgstr "Закрыть"
+
+msgid "InvasionWaveConfig.WCFGCreat01.Caption"
+msgstr "Личинка"
+
+msgid "InvasionWaveConfig.WCFGCreat01.Hint"
+msgstr "Личинка Скаарджа."
+
+msgid "InvasionWaveConfig.WCFGCreat02.Caption"
+msgstr "Бритвомуха"
+
+msgid "InvasionWaveConfig.WCFGCreat02.Hint"
+msgstr "Бритвомуха."
+
+msgid "InvasionWaveConfig.WCFGCreat03.Caption"
+msgstr "Манта"
+
+msgid "InvasionWaveConfig.WCFGCreat03.Hint"
+msgstr "Манта."
+
+msgid "InvasionWaveConfig.WCFGCreat04.Caption"
+msgstr "Кралл"
+
+msgid "InvasionWaveConfig.WCFGCreat04.Hint"
+msgstr "Кралл."
+
+msgid "InvasionWaveConfig.WCFGCreat05.Caption"
+msgstr "Элитный Кралл"
+
+msgid "InvasionWaveConfig.WCFGCreat05.Hint"
+msgstr "Элитный Кралл."
+
+msgid "InvasionWaveConfig.WCFGCreat06.Caption"
+msgstr "Гэзбэг"
+
+msgid "InvasionWaveConfig.WCFGCreat06.Hint"
+msgstr "Гэзбэг."
+
+msgid "InvasionWaveConfig.WCFGCreat07.Caption"
+msgstr "Брут"
+
+msgid "InvasionWaveConfig.WCFGCreat07.Hint"
+msgstr "Брут."
+
+msgid "InvasionWaveConfig.WCFGCreat08.Caption"
+msgstr "Скаардж"
+
+msgid "InvasionWaveConfig.WCFGCreat08.Hint"
+msgstr "Скаардж."
+
+msgid "InvasionWaveConfig.WCFGCreat09.Caption"
+msgstr "Бегемот"
+
+msgid "InvasionWaveConfig.WCFGCreat09.Hint"
+msgstr "Бегемот."
+
+msgid "InvasionWaveConfig.WCFGCreat10.Caption"
+msgstr "Ледяной Скаардж"
+
+msgid "InvasionWaveConfig.WCFGCreat10.Hint"
+msgstr "Ледяной Скаардж."
+
+msgid "InvasionWaveConfig.WCFGCreat11.Caption"
+msgstr "Огненный Скаардж"
+
+msgid "InvasionWaveConfig.WCFGCreat11.Hint"
+msgstr "Огненный Скаардж."
+
+msgid "InvasionWaveConfig.WCFGCreat12.Caption"
+msgstr "Военачальник"
+
+msgid "InvasionWaveConfig.WCFGCreat12.Hint"
+msgstr "Военачальник."
+
+msgid "InvasionWaveConfig.WCFGCreat13.Caption"
+msgstr "Личинка"
+
+msgid "InvasionWaveConfig.WCFGCreat13.Hint"
+msgstr "Личинка Скаарджа."
+
+msgid "InvasionWaveConfig.WCFGCreat14.Caption"
+msgstr "Личинка"
+
+msgid "InvasionWaveConfig.WCFGCreat14.Hint"
+msgstr "Личинка Скаарджа."
+
+msgid "InvasionWaveConfig.WCFGCreat15.Caption"
+msgstr "Бритвомуха"
+
+msgid "InvasionWaveConfig.WCFGCreat15.Hint"
+msgstr "Бритвомуха."
+
+msgid "InvasionWaveConfig.WCFGCreat16.Caption"
+msgstr "Бритвомуха"
+
+msgid "InvasionWaveConfig.WCFGCreat16.Hint"
+msgstr "Бритвомуха."
+
+msgid "InvasionWaveConfig.WCFGDifficulty.Hint"
+msgstr "Насколько сложными будут монстры волны."
+
+msgid "InvasionWaveConfig.WCFGDuration.Caption"
+msgstr "Длительность"
+
+msgid "InvasionWaveConfig.WCFGDuration.Hint"
+msgstr "Как долго должна длится каждая волна."
+
+msgid "InvasionWaveConfig.WCFGLabel1.Caption"
+msgstr "Настройте каждую волну..."
+
+msgid "InvasionWaveConfig.WCFGLabel2.Caption"
+msgstr "Сложность"
+
+msgid "InvasionWaveConfig.WCFGReset.Caption"
+msgstr "Сброс"
+
+msgid "InvasionWaveConfig.WCFGWaveNo.Caption"
+msgstr "Волна номер"
+
+msgid "InvasionWaveConfig.WCFGWaveNo.Hint"
+msgstr "Выберите волну для настройки."
+
+msgid "MeleeDamage.DeathString"
+msgstr "%o был выпотрошен."
+
+msgid "MeleeDamage.FemaleSuicide"
+msgstr "%o была выпотрошена."
+
+msgid "MeleeDamage.MaleSuicide"
+msgstr "%o был выпотрошен."
+
+msgid "ScoreboardInvasion.TeamScoreString"
+msgstr "Командный счёт"
+
+msgid "ScoreboardInvasion.WaveString"
+msgstr "Волна"
+
+msgid "TAB_IAInvasion.IAInvasionInitialWave.Caption"
+msgstr "Первая волна"
+
+msgid "TAB_IAInvasion.IAInvasionInitialWave.Hint"
+msgstr "Выберите начальную волну."
+
+msgid "TAB_IAInvasion.IAInvasionWaveConfig.Caption"
+msgstr "Настройка волн"

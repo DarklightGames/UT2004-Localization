@@ -1,0 +1,72 @@
+msgid ""
+msgstr ""
+"Language: he\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain\n"
+"Content-Transfer-Encoding: 8bit; charset=UTF-8\n"
+
+msgid "LevelInfo0.Title"
+msgstr "Grendelkeep"
+
+msgid "LevelInfo6.Title"
+msgstr "Grendelkeep"
+
+msgid "LevelSummary.Title"
+msgstr "Grendelkeep"
+
+msgid "LevelSummary.Description"
+msgstr ".רתוי הברה קומע םתכ ריתוה ןאכ לדגש עורה ךא ,םדה תא ףטש ילוא םשגה .תחתמש םילפאה םיבולכב לדיגש םירוציל לכאמל ךלשוהו ולש וישנא ידיב תומוחה ןמ ררגנ Callas-ש רחאל בקריהל רתונש ,םיינטשה וינבממ ןורחאה אוה Grendelkeep .ומצעב הנבש תוריזב ויריסאב םתוא חלישו ,םיירזכאו םימוצע םירוצי לדיג אוה .םתומל םתוא חלשש ינפל ויביוא תא תונעל הנהנש ,רזכאו חושק םדא היה Prieth Callas"
+
+msgid "ZoneInfo0.LocationName"
+msgstr "לודגה םלואה םלוא"
+
+msgid "ZoneInfo1.LocationName"
+msgstr "לודגה םלואה"
+
+msgid "ZoneInfo10.LocationName"
+msgstr "םיפלצה ןק"
+
+msgid "ZoneInfo11.LocationName"
+msgstr "לודגה םלואה םלוא"
+
+msgid "ZoneInfo12.LocationName"
+msgstr "ןותחתה Flak-ה םלוא"
+
+msgid "ZoneInfo13.LocationName"
+msgstr "ןותחתה Flak-ה םלוא"
+
+msgid "ZoneInfo14.LocationName"
+msgstr "לודגה םלואה םלוא"
+
+msgid "ZoneInfo2.LocationName"
+msgstr "לודגה Amp-ה םלוא"
+
+msgid "ZoneInfo28.LocationName"
+msgstr "ןוילעה Rocket-ה םלוא"
+
+msgid "ZoneInfo3.LocationName"
+msgstr "ןוילעה Rocket-ה םלוא"
+
+msgid "ZoneInfo30.LocationName"
+msgstr "לודגה םלואה"
+
+msgid "ZoneInfo31.LocationName"
+msgstr "לודגה םלואה"
+
+msgid "ZoneInfo4.LocationName"
+msgstr "לודגה םלואה"
+
+msgid "ZoneInfo5.LocationName"
+msgstr "ןוילעה Rocket-ה םלוא"
+
+msgid "ZoneInfo6.LocationName"
+msgstr "Mini-ה םלוא"
+
+msgid "ZoneInfo7.LocationName"
+msgstr "Mini-ה םלוא"
+
+msgid "ZoneInfo8.LocationName"
+msgstr "לודגה לדגמה"
+
+msgid "ZoneInfo9.LocationName"
+msgstr "םיפלצה ןק"

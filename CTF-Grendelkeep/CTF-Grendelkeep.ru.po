@@ -1,0 +1,201 @@
+msgid ""
+msgstr ""
+"Language: ru\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain\n"
+"Content-Transfer-Encoding: 8bit; charset=UTF-8\n"
+
+msgid "LevelInfo0.Title"
+msgstr "Grendelkeep"
+
+msgid "LevelInfo12.Title"
+msgstr "Grendelkeep"
+
+msgid "LevelInfo6.Title"
+msgstr "Grendelkeep"
+
+msgid "LevelSummary.Title"
+msgstr "Grendelkeep"
+
+msgid "LevelSummary.Description"
+msgstr "Приет Каллас был жёстким, жестоким человеком, обожавшим пытать врагов перед тем, как отправить их на тот свет. Он выращивал чудовищ огромных размеров и невероятной ярости, стравливая их с пленниками на аренах собственного сочинения. Гренделл-Кип - последнее из его дьявольских творений, пришедшее в упадок после того, как Калласа стащили с крепостных стен его же люди и скормили тварям, которых он разводил в темных псарнях внизу. Дождь смыл кровь, но зло, порождённое здесь, оставило куда более глубокий след."
+
+msgid "ZoneInfo0.LocationName"
+msgstr "Главная комната СИНИХ"
+
+msgid "ZoneInfo1.LocationName"
+msgstr "Большой зал"
+
+msgid "ZoneInfo10.LocationName"
+msgstr "Центр"
+
+msgid "ZoneInfo11.LocationName"
+msgstr "Главный зал СИНИХ"
+
+msgid "ZoneInfo12.LocationName"
+msgstr "Большой зал"
+
+msgid "ZoneInfo13.LocationName"
+msgstr "Нижний зал с Осколочной пушкой СИНИХ"
+
+msgid "ZoneInfo14.LocationName"
+msgstr "Нижний зал СИНИХ"
+
+msgid "ZoneInfo2.LocationName"
+msgstr "База Синих"
+
+msgid "ZoneInfo28.LocationName"
+msgstr "Точка возрождения СИНИХ"
+
+msgid "ZoneInfo3.LocationName"
+msgstr "Точка возрождения СИНИХ"
+
+msgid "ZoneInfo30.LocationName"
+msgstr "Главная комната СИНИХ"
+
+msgid "ZoneInfo31.LocationName"
+msgstr "Большой зал"
+
+msgid "ZoneInfo32.LocationName"
+msgstr "Коридор большого зала"
+
+msgid "ZoneInfo33.LocationName"
+msgstr "Зал Усилителя"
+
+msgid "ZoneInfo34.LocationName"
+msgstr "Верхний ракетный зал"
+
+msgid "ZoneInfo35.LocationName"
+msgstr "Верхний ракетный зал"
+
+msgid "ZoneInfo36.LocationName"
+msgstr "Верхний ракетный зал"
+
+msgid "ZoneInfo37.LocationName"
+msgstr "Маленький зал"
+
+msgid "ZoneInfo38.LocationName"
+msgstr "Маленький зал"
+
+msgid "ZoneInfo39.LocationName"
+msgstr "Великая башня"
+
+msgid "ZoneInfo4.LocationName"
+msgstr "Главная комната СИНИХ"
+
+msgid "ZoneInfo40.LocationName"
+msgstr "Снайперское гнездо"
+
+msgid "ZoneInfo41.LocationName"
+msgstr "Коридор большого зала"
+
+msgid "ZoneInfo42.LocationName"
+msgstr "Нижний зал с Осколочной пушкой"
+
+msgid "ZoneInfo43.LocationName"
+msgstr "Коридор большого зала"
+
+msgid "ZoneInfo44.LocationName"
+msgstr "Большой зал"
+
+msgid "ZoneInfo45.LocationName"
+msgstr "Нижний зал с Осколочной пушкой КРАСНЫХ"
+
+msgid "ZoneInfo47.LocationName"
+msgstr "Большой зал"
+
+msgid "ZoneInfo48.LocationName"
+msgstr "Коридор большого зала"
+
+msgid "ZoneInfo49.LocationName"
+msgstr "Зал Усилителя"
+
+msgid "ZoneInfo5.LocationName"
+msgstr "Точка возрождения СИНИХ"
+
+msgid "ZoneInfo50.LocationName"
+msgstr "Главная комната КРАСНЫХ"
+
+msgid "ZoneInfo51.LocationName"
+msgstr "Главная комната КРАСНЫХ"
+
+msgid "ZoneInfo52.LocationName"
+msgstr "База Красных"
+
+msgid "ZoneInfo53.LocationName"
+msgstr "Точка возрождения КРАСНЫХ"
+
+msgid "ZoneInfo54.LocationName"
+msgstr "Точка возрождения КРАСНЫХ"
+
+msgid "ZoneInfo55.LocationName"
+msgstr "Точка возрождения КРАСНЫХ"
+
+msgid "ZoneInfo56.LocationName"
+msgstr "Снайперский зал КРАСНЫХ"
+
+msgid "ZoneInfo57.LocationName"
+msgstr "Снайперский зал КРАСНЫХ"
+
+msgid "ZoneInfo58.LocationName"
+msgstr "Закруглённая лестница КРАСНЫХS"
+
+msgid "ZoneInfo59.LocationName"
+msgstr "Центр"
+
+msgid "ZoneInfo6.LocationName"
+msgstr "Снайперское гнездо СИНИХ"
+
+msgid "ZoneInfo60.LocationName"
+msgstr "Верхний ракетный зал"
+
+msgid "ZoneInfo61.LocationName"
+msgstr "Главный зал КРАСНЫХ"
+
+msgid "ZoneInfo62.LocationName"
+msgstr "Верхний ракетный зал"
+
+msgid "ZoneInfo64.LocationName"
+msgstr "Нижний зал КРАСНЫХ"
+
+msgid "ZoneInfo65.LocationName"
+msgstr "Главная комната КРАСНЫХ"
+
+msgid "ZoneInfo66.LocationName"
+msgstr "Большой зал"
+
+msgid "ZoneInfo67.LocationName"
+msgstr "Большой зал"
+
+msgid "ZoneInfo68.LocationName"
+msgstr "Верхний ракетный зал"
+
+msgid "ZoneInfo69.LocationName"
+msgstr "Маленький зал"
+
+msgid "ZoneInfo7.LocationName"
+msgstr "Снайперский зал СИНИХ"
+
+msgid "ZoneInfo70.LocationName"
+msgstr "Маленький зал"
+
+msgid "ZoneInfo72.LocationName"
+msgstr "Снайперское гнездо"
+
+msgid "ZoneInfo73.LocationName"
+msgstr "Снайперское гнездо"
+
+msgid "ZoneInfo74.LocationName"
+msgstr "Коридор большого зала"
+
+msgid "ZoneInfo76.LocationName"
+msgstr "Коридор большого зала"
+
+msgid "ZoneInfo77.LocationName"
+msgstr "Большой зал"
+
+msgid "ZoneInfo8.LocationName"
+msgstr "Закруглённая лестница СИНИХ"
+
+msgid "ZoneInfo9.LocationName"
+msgstr "Центр"

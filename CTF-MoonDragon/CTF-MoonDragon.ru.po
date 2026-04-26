@@ -1,0 +1,57 @@
+msgid ""
+msgstr ""
+"Language: ru\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain\n"
+"Content-Transfer-Encoding: 8bit; charset=UTF-8\n"
+
+msgid "LevelInfo0.Title"
+msgstr "Moon Dragon"
+
+msgid "LevelSummary.Title"
+msgstr "Moon Dragon"
+
+msgid "LevelSummary.Description"
+msgstr "В глубинах древней Кореи, высоко в горах Лунного Дракона, не утихают сражения отважных воинов."
+
+msgid "Volume10.LocationName"
+msgstr "Комната с Красным флагом"
+
+msgid "Volume11.LocationName"
+msgstr "Вестибюль базы Красных"
+
+msgid "Volume12.LocationName"
+msgstr "Центральная пещера"
+
+msgid "Volume14.LocationName"
+msgstr "Щит со стороны Синих"
+
+msgid "Volume17.LocationName"
+msgstr "Вестибюль базы Синих"
+
+msgid "Volume18.LocationName"
+msgstr "Центр Синих"
+
+msgid "Volume19.LocationName"
+msgstr "Крепость Синих"
+
+msgid "Volume20.LocationName"
+msgstr "Крепость Красных"
+
+msgid "Volume21.LocationName"
+msgstr "Центральная пещера"
+
+msgid "Volume3.LocationName"
+msgstr "Центр Красных"
+
+msgid "Volume6.LocationName"
+msgstr "Щит со стороны Красных"
+
+msgid "Volume7.LocationName"
+msgstr "Обходной путь Красных"
+
+msgid "Volume8.LocationName"
+msgstr "Обходной путь Синих"
+
+msgid "Volume9.LocationName"
+msgstr "Комната с Синим флагом"

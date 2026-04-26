@@ -1,0 +1,132 @@
+msgid ""
+msgstr ""
+"Language: ru\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain\n"
+"Content-Transfer-Encoding: 8bit; charset=UTF-8\n"
+
+msgid "LevelInfo0.Title"
+msgstr "Bridge of Fate"
+
+msgid "LevelSummary.Title"
+msgstr "Bridge of Fate"
+
+msgid "LevelSummary.Description"
+msgstr "Две стороны, разделённые огромной пещерой, соединены тремя мостами. Эти переходы связывают команды, а также являются гранью между надеждой и отчаянием."
+
+msgid "ZoneInfo0.LocationName"
+msgstr "Центральная пещера"
+
+msgid "ZoneInfo1.LocationName"
+msgstr "Вход Синих (Щит)"
+
+msgid "ZoneInfo10.LocationName"
+msgstr "Помещение с колоннами Синих"
+
+msgid "ZoneInfo11.LocationName"
+msgstr "Комната с Синим флагом"
+
+msgid "ZoneInfo12.LocationName"
+msgstr "Тыловой чертог (Ракетная установка) Синих"
+
+msgid "ZoneInfo13.LocationName"
+msgstr "Вход Синих (Биовинтовка)"
+
+msgid "ZoneInfo14.LocationName"
+msgstr "Комната с Красным флагом"
+
+msgid "ZoneInfo15.LocationName"
+msgstr "Вход Красных (Биовинтовка)"
+
+msgid "ZoneInfo16.LocationName"
+msgstr "Вход Красных (Щит)"
+
+msgid "ZoneInfo17.LocationName"
+msgstr "Вход Красных (Щит)"
+
+msgid "ZoneInfo18.LocationName"
+msgstr "Вход Красных (Биовинтовка)"
+
+msgid "ZoneInfo19.LocationName"
+msgstr "Помещение с колоннами Красных"
+
+msgid "ZoneInfo2.LocationName"
+msgstr "Вход Синих (Биовинтовка)"
+
+msgid "ZoneInfo20.LocationName"
+msgstr "Вход Красных (Биовинтовка)"
+
+msgid "ZoneInfo21.LocationName"
+msgstr "Комната с Красным флагом"
+
+msgid "ZoneInfo22.LocationName"
+msgstr "Чертог Красных (Осколочная пушка)"
+
+msgid "ZoneInfo23.LocationName"
+msgstr "Вход Красных (Щит)"
+
+msgid "ZoneInfo24.LocationName"
+msgstr "Вход Синих (Щит)"
+
+msgid "ZoneInfo25.LocationName"
+msgstr "Вход Синих (Щит)"
+
+msgid "ZoneInfo26.LocationName"
+msgstr "Вход Синих (Биовинтовка)"
+
+msgid "ZoneInfo27.LocationName"
+msgstr "Комната с Синим флагом"
+
+msgid "ZoneInfo28.LocationName"
+msgstr "Комната с Синим флагом"
+
+msgid "ZoneInfo29.LocationName"
+msgstr "Комната с Красным флагом"
+
+msgid "ZoneInfo3.LocationName"
+msgstr "Тыловой чертог (Осколочная пушка) Синих"
+
+msgid "ZoneInfo30.LocationName"
+msgstr "Тыловой чертог (Осколочная пушка) Красных"
+
+msgid "ZoneInfo31.LocationName"
+msgstr "Тыловой чертог (Ракетная установка) Красных"
+
+msgid "ZoneInfo32.LocationName"
+msgstr "Чертог Красных (Осколочная пушка)"
+
+msgid "ZoneInfo33.LocationName"
+msgstr "Чертог (Ракетная установка) Красных"
+
+msgid "ZoneInfo34.LocationName"
+msgstr "Чертог Красных (Осколочная пушка)"
+
+msgid "ZoneInfo35.LocationName"
+msgstr "Чертог (Ракетная установка) Синих"
+
+msgid "ZoneInfo36.LocationName"
+msgstr "Чертог (Осколочная пушка) Синих"
+
+msgid "ZoneInfo38.LocationName"
+msgstr "Вход Красных (Биовинтовка)"
+
+msgid "ZoneInfo39.LocationName"
+msgstr "Вход Красных (Щит)"
+
+msgid "ZoneInfo4.LocationName"
+msgstr "Помещение с колоннами Синих"
+
+msgid "ZoneInfo5.LocationName"
+msgstr "Чертог (Осколочная пушка) Синих"
+
+msgid "ZoneInfo6.LocationName"
+msgstr "Чертог (Ракетная установка) Синих"
+
+msgid "ZoneInfo7.LocationName"
+msgstr "Помещение с колоннами Красных"
+
+msgid "ZoneInfo8.LocationName"
+msgstr "Вход Синих (Щит)"
+
+msgid "ZoneInfo9.LocationName"
+msgstr "Вход Синих (Биовинтовка)"

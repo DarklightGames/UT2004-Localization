@@ -1,0 +1,87 @@
+msgid ""
+msgstr ""
+"Language: ru\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain\n"
+"Content-Transfer-Encoding: 8bit; charset=UTF-8\n"
+
+msgid "LevelInfo0.Title"
+msgstr "Island Hop"
+
+msgid "LevelSummary.Title"
+msgstr "Island Hop"
+
+msgid "LevelSummary.Description"
+msgstr "Этот вулканический архипелаг когда-то был воротами в человеческих войнах XXI века. Теперь, после перестройки для Турнира, острова соединяет цепь мостов. Эти переправы отлично подходят для наземных машин, но не ведут напрямую в гущу боя. Манта - ваш основной транспорт."
+
+msgid "Volume0.LocationName"
+msgstr "Юго-Западный остров"
+
+msgid "Volume1.LocationName"
+msgstr "Юго-Западный остров"
+
+msgid "Volume10.LocationName"
+msgstr "База Красных"
+
+msgid "Volume11.LocationName"
+msgstr "Западный остров"
+
+msgid "Volume12.LocationName"
+msgstr "Северо-Западный остров"
+
+msgid "Volume13.LocationName"
+msgstr "Северо-Западный узел (1)"
+
+msgid "Volume14.LocationName"
+msgstr "Северо-Западный остров"
+
+msgid "Volume15.LocationName"
+msgstr "Северо-Восточный остров"
+
+msgid "Volume16.LocationName"
+msgstr "Северо-Восточный остров"
+
+msgid "Volume17.LocationName"
+msgstr "Северо-Восточный остров"
+
+msgid "Volume18.LocationName"
+msgstr "Главный узел Синих (4)"
+
+msgid "Volume19.LocationName"
+msgstr "Восточный остров"
+
+msgid "Volume2.LocationName"
+msgstr "Юго-Западный остров"
+
+msgid "Volume20.LocationName"
+msgstr "Маленький Северо-Восточный остров"
+
+msgid "Volume21.LocationName"
+msgstr "База Синих"
+
+msgid "Volume22.LocationName"
+msgstr "Восточный остров"
+
+msgid "Volume23.LocationName"
+msgstr "Юго-Восточный остров"
+
+msgid "Volume24.LocationName"
+msgstr "Юго-Восточный узел (3)"
+
+msgid "Volume25.LocationName"
+msgstr "Юго-Восточный остров"
+
+msgid "Volume26.LocationName"
+msgstr "Вулкан"
+
+msgid "Volume3.LocationName"
+msgstr "Главный узел Красных (2)"
+
+msgid "Volume5.LocationName"
+msgstr "Западный остров"
+
+msgid "Volume9.LocationName"
+msgstr "Маленький Юго-Западный остров"
+
+msgid "ZoneInfo1.LocationName"
+msgstr "Снаружи"

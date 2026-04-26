@@ -1,0 +1,75 @@
+msgid ""
+msgstr ""
+"Language: ru\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain\n"
+"Content-Transfer-Encoding: 8bit; charset=UTF-8\n"
+
+msgid "LevelInfo0.Title"
+msgstr "Corrugation"
+
+msgid "LevelSummary.Title"
+msgstr "Corrugation"
+
+msgid "LevelSummary.Description"
+msgstr "Спустя годы турнирных сражений эта арена медленно исчезает, пожираемая бесконечными залпами ракет и шоковых винтовок. Внеси свой вклад в её разрушение"
+
+msgid "ZoneInfo1.LocationName"
+msgstr "Зона печи"
+
+msgid "ZoneInfo10.LocationName"
+msgstr "Западная зона"
+
+msgid "ZoneInfo11.LocationName"
+msgstr "Вход в канализацию"
+
+msgid "ZoneInfo12.LocationName"
+msgstr "Восточная канализация"
+
+msgid "ZoneInfo13.LocationName"
+msgstr "Южная зона"
+
+msgid "ZoneInfo14.LocationName"
+msgstr "Восточная канализация"
+
+msgid "ZoneInfo15.LocationName"
+msgstr "Атриум"
+
+msgid "ZoneInfo16.LocationName"
+msgstr "Зона печи"
+
+msgid "ZoneInfo17.LocationName"
+msgstr "Северная лестница"
+
+msgid "ZoneInfo18.LocationName"
+msgstr "Восточный коридор"
+
+msgid "ZoneInfo19.LocationName"
+msgstr "Восточная зона"
+
+msgid "ZoneInfo2.LocationName"
+msgstr "Центральная канализация"
+
+msgid "ZoneInfo20.LocationName"
+msgstr "Южная зона канализации"
+
+msgid "ZoneInfo3.LocationName"
+msgstr "Западная шахта лифта"
+
+msgid "ZoneInfo4.LocationName"
+msgstr "Юго-Восточная канализация"
+
+msgid "ZoneInfo5.LocationName"
+msgstr "Юго-Западный изогнутый коридор"
+
+msgid "ZoneInfo6.LocationName"
+msgstr "Восточная зона"
+
+msgid "ZoneInfo7.LocationName"
+msgstr "Центральная зона"
+
+msgid "ZoneInfo8.LocationName"
+msgstr "Восточный изогнутый коридор"
+
+msgid "ZoneInfo9.LocationName"
+msgstr "Зона откачки"

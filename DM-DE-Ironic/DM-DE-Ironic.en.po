@@ -1,0 +1,75 @@
+msgid ""
+msgstr ""
+"Language: en\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain\n"
+"Content-Transfer-Encoding: 8bit; charset=UTF-8\n"
+
+msgid "LevelInfo0.Title"
+msgstr "Ironic"
+
+msgid "LevelSummary.Title"
+msgstr "Ironic"
+
+msgid "LevelSummary.Description"
+msgstr "In the solitude of the abandoned coastal platforms of New Argentina, the quiet hum of bird and animal life yields to the roar of rocket fire, and the blast of shock rifles. Looks like R&R has been put on hold for today, so grab some ammo and get out there. It's time for a little old fashioned deathmatch."
+
+msgid "ZoneInfo0.LocationName"
+msgstr "Shock Rifle"
+
+msgid "ZoneInfo1.LocationName"
+msgstr "Flak Cannon"
+
+msgid "ZoneInfo10.LocationName"
+msgstr "Top Hallway"
+
+msgid "ZoneInfo11.LocationName"
+msgstr "Top Hallway"
+
+msgid "ZoneInfo12.LocationName"
+msgstr "Bio Rifle"
+
+msgid "ZoneInfo13.LocationName"
+msgstr "Bio Rifle"
+
+msgid "ZoneInfo14.LocationName"
+msgstr "Link Gun"
+
+msgid "ZoneInfo15.LocationName"
+msgstr "Link Gun"
+
+msgid "ZoneInfo16.LocationName"
+msgstr "Rocket Launcher"
+
+msgid "ZoneInfo17.LocationName"
+msgstr "Shock Rifle"
+
+msgid "ZoneInfo18.LocationName"
+msgstr "Rocket Launcher"
+
+msgid "ZoneInfo19.LocationName"
+msgstr "Outside"
+
+msgid "ZoneInfo2.LocationName"
+msgstr "Rocket Launcher"
+
+msgid "ZoneInfo3.LocationName"
+msgstr "Elevator"
+
+msgid "ZoneInfo4.LocationName"
+msgstr "Elevator"
+
+msgid "ZoneInfo5.LocationName"
+msgstr "Super Shield Room"
+
+msgid "ZoneInfo6.LocationName"
+msgstr "Super Shield Room"
+
+msgid "ZoneInfo7.LocationName"
+msgstr "Top Hallway"
+
+msgid "ZoneInfo8.LocationName"
+msgstr "Top Hallway"
+
+msgid "ZoneInfo9.LocationName"
+msgstr "Elevator"

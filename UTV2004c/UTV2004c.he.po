@@ -1,0 +1,66 @@
+msgid ""
+msgstr ""
+"Language: he\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain\n"
+"Content-Transfer-Encoding: 8bit; charset=UTF-8\n"
+
+msgid "utvPrimaryMenu.Label1.Caption"
+msgstr "תוחוקלה ךס"
+
+msgid "utvPrimaryMenu.LabelD.Caption"
+msgstr "היהשה"
+
+msgid "utvPrimaryMenu.LabelJP.Caption"
+msgstr "תופרטצה תמסיס"
+
+msgid "utvPrimaryMenu.LabelLP.Caption"
+msgstr "הנזאה טרופ"
+
+msgid "utvPrimaryMenu.LabelMC.Caption"
+msgstr "יברמ תוחוקל רפסמ"
+
+msgid "utvPrimaryMenu.LabelMute.Caption"
+msgstr "UTV טא׳צ גצה"
+
+msgid "utvPrimaryMenu.LabelNP.Caption"
+msgstr "הליגר המסיס"
+
+msgid "utvPrimaryMenu.LabelPP.Caption"
+msgstr "תישאר המסיס"
+
+msgid "utvPrimaryMenu.LabelSA.Caption"
+msgstr "תרשה תבותכ"
+
+msgid "utvPrimaryMenu.LabelSP.Caption"
+msgstr "תרשה טרופ"
+
+msgid "utvPrimaryMenu.LabelTC.Caption"
+msgstr "tc"
+
+msgid "utvPrimaryMenu.LabelVP.Caption"
+msgstr "VIP תמסיס"
+
+msgid "utvPrimaryMenu.OkButton.Caption"
+msgstr "רושיא"
+
+msgid "utvPrimaryMenu.ResetButton.Caption"
+msgstr "סופיא"
+
+msgid "utvPrimaryMenu.TitleText.Caption"
+msgstr "UTV2004 לש תוישאר תורדגה"
+
+msgid "utvWatcherMenu.Label1.Caption"
+msgstr "הגוצת בוביס"
+
+msgid "utvWatcherMenu.Label2.Caption"
+msgstr "ישארה ירחא בוקע"
+
+msgid "utvWatcherMenu.Label3.Caption"
+msgstr "UTV טא׳צ גצה"
+
+msgid "utvWatcherMenu.OkButton.Caption"
+msgstr "רושיא"
+
+msgid "utvWatcherMenu.TitleText.Caption"
+msgstr "UTV2004 לש הפוצ תורדגה"

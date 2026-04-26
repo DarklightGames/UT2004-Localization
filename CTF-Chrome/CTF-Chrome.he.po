@@ -1,0 +1,96 @@
+msgid ""
+msgstr ""
+"Language: he\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain\n"
+"Content-Transfer-Encoding: 8bit; charset=UTF-8\n"
+
+msgid "LevelInfo0.Title"
+msgstr "Chrome"
+
+msgid "LevelSummary.Title"
+msgstr "Chrome"
+
+msgid "ZoneInfo0.LocationName"
+msgstr "לוחכה יברעמה ללוחמה"
+
+msgid "ZoneInfo1.LocationName"
+msgstr "לוחכה סיסבה"
+
+msgid "ZoneInfo10.LocationName"
+msgstr "םודאה יחרזמה העפוהה רוזא"
+
+msgid "ZoneInfo11.LocationName"
+msgstr "הלוחכה תיברעמה הסינכה"
+
+msgid "ZoneInfo12.LocationName"
+msgstr "לוחכה דצה - עצמאה"
+
+msgid "ZoneInfo13.LocationName"
+msgstr "םודאה דצה - עצמאה"
+
+msgid "ZoneInfo14.LocationName"
+msgstr "םודאה דצה - עצמאה"
+
+msgid "ZoneInfo15.LocationName"
+msgstr "םודאה יברעמה ללוחמה"
+
+msgid "ZoneInfo16.LocationName"
+msgstr "המודאה תיחרזמה הסינכה"
+
+msgid "ZoneInfo17.LocationName"
+msgstr "המודאה תיחרזמה הסינכה"
+
+msgid "ZoneInfo18.LocationName"
+msgstr "המודאה תיברעמה הסינכה"
+
+msgid "ZoneInfo2.LocationName"
+msgstr "םודאה סיסבה"
+
+msgid "ZoneInfo20.LocationName"
+msgstr "לוחכה יחרזמה העפוהה רוזא"
+
+msgid "ZoneInfo21.LocationName"
+msgstr "לוחכה יברעמה העפוהה רוזא"
+
+msgid "ZoneInfo22.LocationName"
+msgstr "יחרזמה ןורדסמה - עצמאה"
+
+msgid "ZoneInfo23.LocationName"
+msgstr "םודאה יחרזמה ללוחמה"
+
+msgid "ZoneInfo24.LocationName"
+msgstr "לוחכה דצה - עצמאה"
+
+msgid "ZoneInfo25.LocationName"
+msgstr "הלוחכה תיברעמה הסינכה"
+
+msgid "ZoneInfo26.LocationName"
+msgstr "הלוחכה תיחרזמה הסינכה"
+
+msgid "ZoneInfo27.LocationName"
+msgstr "לוחכה דצה - עצמאה"
+
+msgid "ZoneInfo28.LocationName"
+msgstr "יחרזמה ןורדסמה - עצמאה"
+
+msgid "ZoneInfo3.LocationName"
+msgstr "לוחכה יחרזמה ללוחמה"
+
+msgid "ZoneInfo4.LocationName"
+msgstr "המודאה תיברעמה הסינכה"
+
+msgid "ZoneInfo5.LocationName"
+msgstr "הלוחכה תיחרזמה הסינכה"
+
+msgid "ZoneInfo6.LocationName"
+msgstr "םודאה דצה - עצמאה"
+
+msgid "ZoneInfo7.LocationName"
+msgstr "לוחכה דצה - עצמאה"
+
+msgid "ZoneInfo8.LocationName"
+msgstr "םודאה יברעמה העפוהה רוזא"
+
+msgid "ZoneInfo9.LocationName"
+msgstr "יברעמה ןורדסמה - עצמאה"

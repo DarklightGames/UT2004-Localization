@@ -1,0 +1,60 @@
+msgid ""
+msgstr ""
+"Language: es\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain\n"
+"Content-Transfer-Encoding: 8bit; charset=UTF-8\n"
+
+msgid "Public.Class.Class"
+msgstr "WinDrv.WindowsClient"
+
+msgid "Public.Class.SuperClass"
+msgstr "Engine.Client"
+
+msgid "Public.Preferences.Caption"
+msgstr "Windows"
+
+msgid "Public.Preferences.Parent"
+msgstr "Joystick"
+
+msgid "Public.Preferences.Class"
+msgstr "WinDrv.WindowsClient"
+
+msgid "Public.Preferences.Immediate"
+msgstr "True"
+
+msgid "Public.Preferences.Category"
+msgstr "Joystick"
+
+msgid "Errors.Failed3D"
+msgstr "Inicialización de hardware 3D fallida"
+
+msgid "Errors.DDrawMode"
+msgstr "DirectDraw no ha podido configurar la modalidad de vídeo solicitada."
+
+msgid "General.ViewPersp"
+msgstr "Mapa de Perspectiva"
+
+msgid "General.ViewXY"
+msgstr "Mapa de Vista Aérea"
+
+msgid "General.ViewXZ"
+msgstr "Mapa XZ"
+
+msgid "General.ViewYZ"
+msgstr "Mapa YZ"
+
+msgid "General.ViewOther"
+msgstr "Ventana"
+
+msgid "General.Color16"
+msgstr "Color en &16 bits"
+
+msgid "General.Color32"
+msgstr "Color en &32 bits"
+
+msgid "General.AdvancedOptions"
+msgstr "Opciones Avanzadas"
+
+msgid "WindowsClient.ClassCaption"
+msgstr "Administrador de Windows Estándar"

@@ -1,0 +1,129 @@
+msgid ""
+msgstr ""
+"Language: es\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain\n"
+"Content-Transfer-Encoding: 8bit; charset=UTF-8\n"
+
+msgid "LevelInfo0.Title"
+msgstr "Matadero"
+
+msgid "LevelInfo0.LevelEnterText"
+msgstr "El Matadero"
+
+msgid "LevelSummary.Title"
+msgstr "Matadero"
+
+msgid "LevelSummary.LevelEnterText"
+msgstr "El Matadero"
+
+msgid "ZoneInfo0.LocationName"
+msgstr "Almacén de Carne Azul"
+
+msgid "ZoneInfo1.LocationName"
+msgstr "Sala de Reaparición Beta Azul"
+
+msgid "ZoneInfo10.LocationName"
+msgstr "Sala de Drenaje Azul"
+
+msgid "ZoneInfo11.LocationName"
+msgstr "Entrada al Almacén de Carne Azul"
+
+msgid "ZoneInfo12.LocationName"
+msgstr "Congelador Rojo"
+
+msgid "ZoneInfo13.LocationName"
+msgstr "Puerta de Bomba Roja"
+
+msgid "ZoneInfo14.LocationName"
+msgstr "Sala de Reaparición Beta Roja"
+
+msgid "ZoneInfo15.LocationName"
+msgstr "Pasillo Trasero Rojo"
+
+msgid "ZoneInfo16.LocationName"
+msgstr "Fuentes Rojas"
+
+msgid "ZoneInfo17.LocationName"
+msgstr "Sala de Reaparición Alfa Azul"
+
+msgid "ZoneInfo18.LocationName"
+msgstr "Capilla Roja"
+
+msgid "ZoneInfo19.LocationName"
+msgstr "Sala de Drenaje Roja"
+
+msgid "ZoneInfo2.LocationName"
+msgstr "Puerta de Bomba Azul"
+
+msgid "ZoneInfo20.LocationName"
+msgstr "Bajo Procesamiento a Carne Molida en la Sala Azul"
+
+msgid "ZoneInfo21.LocationName"
+msgstr "Sala de Reaparición Alfa Roja"
+
+msgid "ZoneInfo22.LocationName"
+msgstr "Pasillo de Sierra Rojo"
+
+msgid "ZoneInfo23.LocationName"
+msgstr "Patio Azul"
+
+msgid "ZoneInfo24.LocationName"
+msgstr "De color Rojo como la carne"
+
+msgid "ZoneInfo25.LocationName"
+msgstr "Patio Azul"
+
+msgid "ZoneInfo26.LocationName"
+msgstr "Salón Principal Azul"
+
+msgid "ZoneInfo27.LocationName"
+msgstr "Pasillo de Sierra Azul"
+
+msgid "ZoneInfo28.LocationName"
+msgstr "Almacén de Carne Azul"
+
+msgid "ZoneInfo29.LocationName"
+msgstr "Pasillo de Sierra Rojo"
+
+msgid "ZoneInfo3.LocationName"
+msgstr "Pasillo de Sierra Azul"
+
+msgid "ZoneInfo30.LocationName"
+msgstr "Salón Principal Rojo"
+
+msgid "ZoneInfo35.LocationName"
+msgstr "Tuberías Rojas"
+
+msgid "ZoneInfo36.LocationName"
+msgstr "Patio Rojo"
+
+msgid "ZoneInfo37.LocationName"
+msgstr "Tuberías Azules"
+
+msgid "ZoneInfo38.LocationName"
+msgstr "Entrada al Congelador Rojo"
+
+msgid "ZoneInfo4.LocationName"
+msgstr "Capilla Azul"
+
+msgid "ZoneInfo5.LocationName"
+msgstr "Fuentes Azules"
+
+msgid "ZoneInfo6.LocationName"
+msgstr "Pasillo Trasero Azul"
+
+msgid "ZoneInfo7.LocationName"
+msgstr "Patio de Bomba"
+
+msgid "ZoneInfo8.LocationName"
+msgstr "Patio Rojo"
+
+msgid "ZoneInfo9.LocationName"
+msgstr "Congelador Rojo"
+
+msgid "xBombDelivery0.ObjectiveName"
+msgstr "Portería Azul"
+
+msgid "xBombDelivery2.ObjectiveName"
+msgstr "Portería Roja"

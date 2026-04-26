@@ -1,0 +1,372 @@
+msgid ""
+msgstr ""
+"Language: de\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain\n"
+"Content-Transfer-Encoding: 8bit; charset=UTF-8\n"
+
+msgid "AssaultAmmo.ItemName"
+msgstr "Kugeln"
+
+msgid "AssaultAmmoPickup.PickupMessage"
+msgstr "Kiste mit Granaten und Kugeln erhalten."
+
+msgid "AssaultRifle.Description"
+msgstr "Die billig und ohne großen Aufwand produzierbare AR770 verfügt über ein leichtes 5,56 mm-Kaliber und eignet sich hervorragend für den Kampf gegen ungepanzerte Widersacher. Die Durchschlagskraft bei geringer oder moderater Panzerung macht dieses Gewehr zu einer idealen, leichten Unterstützungswaffe.|Kombiniert mit dem optionalen M355-Grenade Launcher verfügt das Assault Rifle sogar über den entsprechenden Punch, um selbst mit schwer gepanzerten Gegnern fertig zu werden."
+
+msgid "AssaultRifle.ItemName"
+msgstr "Assault Rifle"
+
+msgid "AssaultRiflePickup.PickupMessage"
+msgstr "Sie haben das Assault Rifle."
+
+msgid "BallAmmo.ItemName"
+msgstr "Ballmunition"
+
+msgid "BallLauncher.ItemName"
+msgstr "Ballwerfer"
+
+msgid "BioAmmo.ItemName"
+msgstr "Bio Rifle-Ladung"
+
+msgid "BioAmmoPickup.PickupMessage"
+msgstr "Bio Rifle-Munition aufgesammelt."
+
+msgid "BioRifle.Description"
+msgstr "Das GES-Bio Rifle bleibt nach wie vor eine der umstrittensten Waffen des Tournaments. Von den einen geliebt, von den anderen gehasst, ist es immer noch Thema langer Debatten.||Manche Tournament-Puristen vergleichen das Bio Rifle mit einem feigen Minenfeld. Die Befürworter hingegen heben die erweiterten taktischen Möglichkeiten für defensive Kämpfer hervor. |Doch trotz aller Diskussionen bietet diese Waffe Schnellfeuer im primären Feuermodus, um weite Bereiche abzudecken, und ein Einzelfeuer im sekundären Modus mit einer variablen Sprengladung. Laienhaft ausgedrückt, kann man damit also entweder ein Gebiet mit kleinen Bioschlamm-Kügelchen spicken oder eine riesengroße Kugel auf das Ziel werfen."
+
+msgid "BioRifle.ItemName"
+msgstr "Bio Rifle"
+
+msgid "BioRiflePickup.PickupMessage"
+msgstr "Sie haben das Bio Rifle."
+
+msgid "DamTypeAssaultBullet.DeathString"
+msgstr "%o wurde von %ks Assault Rifle weggeblasen."
+
+msgid "DamTypeAssaultBullet.FemaleSuicide"
+msgstr "%o hat sich selbst erledigt."
+
+msgid "DamTypeAssaultBullet.MaleSuicide"
+msgstr "%o hat sich selbst erledigt."
+
+msgid "DamTypeAssaultGrenade.DeathString"
+msgstr "%o wollte mit %ks Granate jonglieren."
+
+msgid "DamTypeAssaultGrenade.FemaleSuicide"
+msgstr "%o trat auf eigene Granate."
+
+msgid "DamTypeAssaultGrenade.MaleSuicide"
+msgstr "%o trat auf eigene Granate."
+
+msgid "DamTypeBioGlob.DeathString"
+msgstr "%o wurde von %ks Bio Rifle vollgeschleimt."
+
+msgid "DamTypeBioGlob.FemaleSuicide"
+msgstr "%o schleimte sich selbst voll."
+
+msgid "DamTypeBioGlob.MaleSuicide"
+msgstr "%o schleimte sich selbst voll."
+
+msgid "DamTypeFlakChunk.DeathString"
+msgstr "%o wurde von %ks Flak Cannon zerfetzt."
+
+msgid "DamTypeFlakChunk.FemaleSuicide"
+msgstr "%o von eigener Flak durchlöchert."
+
+msgid "DamTypeFlakChunk.MaleSuicide"
+msgstr "%o von eigener Flak durchlöchert."
+
+msgid "DamTypeFlakShell.DeathString"
+msgstr "%o wurde von %ks Schrapnell in Stücke gerissen"
+
+msgid "DamTypeFlakShell.FemaleSuicide"
+msgstr "%o sprengte sich mit einer Flak-Ladung"
+
+msgid "DamTypeFlakShell.MaleSuicide"
+msgstr "%o sprengte sich mit einer Flak-Ladung"
+
+msgid "DamTypeIonBlast.DeathString"
+msgstr "%o wurde AUSGELÖSCHT."
+
+msgid "DamTypeIonBlast.FemaleSuicide"
+msgstr "%o wurde AUSGELÖSCHT."
+
+msgid "DamTypeIonBlast.MaleSuicide"
+msgstr "%o wurde AUSGELÖSCHT."
+
+msgid "DamTypeLinkPlasma.DeathString"
+msgstr "%o bekam eine Extraportion von %ks Plasma."
+
+msgid "DamTypeLinkPlasma.FemaleSuicide"
+msgstr "%o hat sich mit ihrem eigenen Plasma gegrillt."
+
+msgid "DamTypeLinkPlasma.MaleSuicide"
+msgstr "%o hat sich mit seinem eigenen Plasma gegrillt."
+
+msgid "DamTypeLinkShaft.DeathString"
+msgstr "%o von %ks grünem Spieß aufgeschlitzt."
+
+msgid "DamTypeLinkShaft.FemaleSuicide"
+msgstr "%o spießte sich auf."
+
+msgid "DamTypeLinkShaft.MaleSuicide"
+msgstr "%o spießte sich auf."
+
+msgid "DamTypeMinigunBullet.DeathString"
+msgstr "%o wurde von %ks Minigun weggemäht."
+
+msgid "DamTypeMinigunBullet.FemaleSuicide"
+msgstr "%o hat sich Minigun-isiert."
+
+msgid "DamTypeMinigunBullet.MaleSuicide"
+msgstr "%o hat sich Minigun-isiert."
+
+msgid "DamTypeRedeemer.DeathString"
+msgstr "%o wurde von %k PULVERISIERT!"
+
+msgid "DamTypeRedeemer.FemaleSuicide"
+msgstr "%o wurde PULVERISIERT!"
+
+msgid "DamTypeRedeemer.MaleSuicide"
+msgstr "%o wurde PULVERISIERT!"
+
+msgid "DamTypeRocket.DeathString"
+msgstr "%o ist auf %ks Rakete in den Tod geritten!"
+
+msgid "DamTypeRocket.FemaleSuicide"
+msgstr "%o hat ihre Rakete verfrüht abgefeuert."
+
+msgid "DamTypeRocket.MaleSuicide"
+msgstr "%o hat seine Rakete verfrüht abgefeuert."
+
+msgid "DamTypeShieldImpact.DeathString"
+msgstr "%o wurde durch %ks Shield Cannon pulverisiert."
+
+msgid "DamTypeShieldImpact.FemaleSuicide"
+msgstr "%o hat sich zu oft ins Zeug geschmissen."
+
+msgid "DamTypeShieldImpact.MaleSuicide"
+msgstr "%o hat sich zu oft ins Zeug geschmissen."
+
+msgid "DamTypeShockBall.DeathString"
+msgstr "%o durch %ks Schockkern vernichtet."
+
+msgid "DamTypeShockBall.FemaleSuicide"
+msgstr "%o putzte sich mit ihrem eigenen Schockkern weg."
+
+msgid "DamTypeShockBall.MaleSuicide"
+msgstr "%o putzte sich mit seinem eigenen Schockkern weg."
+
+msgid "DamTypeShockBeam.DeathString"
+msgstr "%o wurde von %ks Schockstrahl tödlich geblendet."
+
+msgid "DamTypeShockBeam.FemaleSuicide"
+msgstr "%o erschoss sich selbst mit der Shock-Rifle."
+
+msgid "DamTypeShockBeam.MaleSuicide"
+msgstr "%o erschoss sich selbst mit der Shock-Rifle."
+
+msgid "DamTypeShockCombo.DeathString"
+msgstr "%o konnte der Explosion von %ks Shock-Kombo nicht ausweichen."
+
+msgid "DamTypeShockCombo.FemaleSuicide"
+msgstr "%o beging mit ihrer Shock-Kombo einen taktischen Fehler."
+
+msgid "DamTypeShockCombo.MaleSuicide"
+msgstr "%o beging mit seiner Shock-Kombo einen taktischen Fehler."
+
+msgid "DamTypeSniperHeadShot.DeathString"
+msgstr "%o Schädel wurde von %ks Lightning Gun gegrillt."
+
+msgid "DamTypeSniperHeadShot.FemaleSuicide"
+msgstr "%o hat gegen die Gesetze der Physik verstoßen und sich selbst abgeknallt."
+
+msgid "DamTypeSniperHeadShot.MaleSuicide"
+msgstr "%o hat gegen die Gesetze der Physik verstoßen und sich selbst abgeknallt."
+
+msgid "DamTypeSniperShot.DeathString"
+msgstr "%o wurde von %k geblitzt."
+
+msgid "DamTypeSniperShot.FemaleSuicide"
+msgstr "%o hatte ein elektrisierendes Erlebnis."
+
+msgid "DamTypeSniperShot.MaleSuicide"
+msgstr "%o hatte ein elektrisierendes Erlebnis."
+
+msgid "DamTypeTeleFrag.DeathString"
+msgstr "%o Atome wurden von %k in alle Winde zerstreut."
+
+msgid "DamTypeTeleFrag.FemaleSuicide"
+msgstr "%o wollte dahin, wo noch keine Frau zuvor war."
+
+msgid "DamTypeTeleFrag.MaleSuicide"
+msgstr "%o wollte dahin, wo noch kein Mann zuvor war."
+
+msgid "FlakAmmo.ItemName"
+msgstr "Flak-Geschosse"
+
+msgid "FlakAmmoPickup.PickupMessage"
+msgstr "10 Flak-Geschosse aufgesammelt."
+
+msgid "FlakCannon.Description"
+msgstr "Die Nadelgeschoss-Kanone der 7-Serie von Trident Defensive Technologies hat mit der Produktion der MK3 'Negotiator' eine neue Entwicklungsstufe erreicht. Die ionisierten Nadelgeschosse hinterlassen auf organischem Gewebe Verbrennungen zweiten oder dritten Grades sowie schwere Verätzungen.||Die gefährliche Ladung kann auf zwei verschiedenen Wegen an den Mann gebracht werden: entweder direkt über das Geschützrohr, um weite Gebiete abzudecken, oder mit Hilfe von Splittergranaten, die beim Aufprall explodieren und ihre Fracht in alle Richtungen verbreiten."
+
+msgid "FlakCannon.ItemName"
+msgstr "Flak Cannon"
+
+msgid "FlakCannonPickup.PickupMessage"
+msgstr "Sie haben die Flak Cannon."
+
+msgid "GrenadeAmmo.ItemName"
+msgstr "Granaten"
+
+msgid "LinkAmmo.ItemName"
+msgstr "Link-Munition"
+
+msgid "LinkAmmoPickup.PickupMessage"
+msgstr "Link-Munition aufgesammelt."
+
+msgid "LinkGun.Description"
+msgstr "Riordian Dynamic Weapon Systems kombinierte bestes Waffendesign im Advanced Plasma Rifle v23, das als Link Gun bekannt ist.|Der primäre Feuermodus des Link Gun bleibt derselbe wie bei seinem Plasma abfeuernden Vorgänger, aber die sekundäre Schneideflamme wurde durch eine umschaltbare Energiematrix ersetzt. Wenn man mit dieser Waffe auf einen Teamkameraden feuert, wird die Energiematrix zu einem harmlosen Trägerstrahl, der Energie von der integrierten Batterie abgibt, um die Wirkung des Link Guns des erfassten Spielers zu erhöhen.|Es sollte erwähnt werden, dass während der Verstärkung eines Teamkameraden man sich selbst nicht gegen einen Angriff wehren kann."
+
+msgid "LinkGun.ItemName"
+msgstr "Link Gun"
+
+msgid "LinkGunPickup.PickupMessage"
+msgstr "Sie haben die Link Gun."
+
+msgid "Minigun.Description"
+msgstr "Die Schultz-Metzger T23-A 23 mm Rotationskanone kann extrem schnelle Munition sowohl mit als auch ohne Hülle abfeuern. Bei einem Nettogewicht von nur 8 Kilogramm ist das T23 leicht zu transportieren bzw. zu manövrieren und kann mit Hilfe des optionalen Tragegurts problemlos auf den Rücken geschnallt werden.|Das T23-A ist das ideale Geschütz für den umsichtigen Soldaten."
+
+msgid "Minigun.ItemName"
+msgstr "Minigun"
+
+msgid "MinigunAmmo.ItemName"
+msgstr "Kugeln"
+
+msgid "MinigunAmmoPickup.PickupMessage"
+msgstr "50 Kugeln aufgesammelt."
+
+msgid "MinigunPickup.PickupMessage"
+msgstr "Sie haben Minigun."
+
+msgid "MutArena.ArenaDisplayText"
+msgstr "Arenawaffe"
+
+msgid "MutArena.ArenaDescText"
+msgstr "Bestimmt, welche Waffe im Arena-Match verwendet wird."
+
+msgid "MutArena.FriendlyName"
+msgstr "Arena"
+
+msgid "MutArena.Description"
+msgstr "Waffen und Munition in Map ersetzen."
+
+msgid "MutNoSuperWeapon.FriendlyName"
+msgstr "Keine Superwaffen"
+
+msgid "MutNoSuperWeapon.Description"
+msgstr "Aufsammelbare Superwaffen werden aus der Map entfernt."
+
+msgid "Painter.Description"
+msgstr "Der Ion Painter sieht auf den ersten Blick eigentlich recht harmlos aus. Im primären Feuermodus verschießt er lediglich einen wenig furchterregenden, energiearmen Laserstrahl, um das Ziel zu erfassen. Sekunden später feuert eine orbitale Multi-Megawatt Ionenkanone auf das Ziel und neutralisiert alle Kämpfer in ihrer näheren Umgebung.||Der Ion Painter ist also eigentlich nur eine Art Fernbedienung für die VAPOR-Ionenkanone. |Mit Hilfe seines Zielfernrohrs, das sich problemlos über den sekundären Feuermodus aktivieren lässt, sorgt er für verbesserte Zielgenauigkeit. Hat der Ion Painter ein Ziel erst einmal erfasst, ist es ratsam, sich schleunigst aus seinem Wirkungsbereich zu entfernen und das Geschehen aus gebührender Distanz zu verfolgen."
+
+msgid "Painter.ItemName"
+msgstr "Ion Painter"
+
+msgid "PainterPickup.PickupMessage"
+msgstr "Sie haben den Ion Painter."
+
+msgid "Redeemer.Description"
+msgstr "Wenn man das erste Mal diese Miniatur-Nuklearwaffe in Aktion erlebt, stimmt man zu, dass es sich hierbei um die gefährlichste Waffe des Tournaments handelt.|Sie können eine langsame aber abartig zerstörerische Rakete mit dem primären Feuermodus abfeuern; sie sollten sich aber außerhalb des beeindruckenden Explosionsradius des Redeemers befinden, bevor er einschlägt.|Mit Hilfe des sekundären Feuermodus können Sie den nuklearen Sprengkopf aus Sicht der Rakete steuern. Beachten Sie jedoch, dass Sie während der Steuerung des Reedemer-Geschosses angegriffen werden können und verwundbar sind. Aufgrund der extremen Sperrigkeit seiner Munition ist der Redeemer nach einem einzigen Schuss aufgebraucht."
+
+msgid "Redeemer.ItemName"
+msgstr "Redeemer"
+
+msgid "RedeemerAmmo.ItemName"
+msgstr "Redeemer-Munition"
+
+msgid "RedeemerPickup.PickupMessage"
+msgstr "Sie haben den Redeemer."
+
+msgid "RocketAmmo.ItemName"
+msgstr "Raketen"
+
+msgid "RocketAmmoPickup.PickupMessage"
+msgstr "Raketensatz aufgesammelt."
+
+msgid "RocketLauncher.Description"
+msgstr "Der dreiläufige Trident-Rocket Launcher ist bei all jenen beliebt, die mehr \"Bumms\" fürs Geld verlangen.|Aufgrund des Konstruktionsprinzips mit rotierenden Hinterläufen kann er sowohl mit Einzel- als auch mit Mehrfachsprengköpfen bestückt werden - bis zu drei Raketen lassen sich gleichzeitig montieren.|Die Sprengköpfe entfalten bei der Explosion eine unvorstellbare Kraft über dem Ziel und der unmittelbaren Umgebung"
+
+msgid "RocketLauncher.ItemName"
+msgstr "Rocket Launcher"
+
+msgid "RocketLauncherPickup.PickupMessage"
+msgstr "Sie haben den Rocket Launcher."
+
+msgid "ShieldAmmo.ItemName"
+msgstr "Schild"
+
+msgid "ShieldGun.Description"
+msgstr "Mit dem DD280 von Kemphler zur Kontrolle von Aufständen können Sie heranfliegenden Projektilen und Energiestrahlen widerstehen und diese zurückwerfen.||Die Plasmawelle verursacht schwerste Schäden, lässt Gewebe zerplatzen, pulverisiert Organe und erzeugt im Blutkreislauf des Gegners gefährliche Gasblasen. Diese ursprünglich nur für den Nahkampf konzipierte Waffe ist bei richtiger Handhabung genauso gefährlich wie jede andere Waffe in Ihrem Arsenal."
+
+msgid "ShieldGun.ItemName"
+msgstr "Shield Gun"
+
+msgid "ShieldGunPickup.PickupMessage"
+msgstr "Sie haben die Shield Gun."
+
+msgid "ShockAmmo.ItemName"
+msgstr "Schockkern"
+
+msgid "ShockAmmoPickup.PickupMessage"
+msgstr "Schockkern aufgesammelt."
+
+msgid "ShockRifle.Description"
+msgstr "Die ASMD-Shock Rifle wurde seit ihrer Einführung in den Tournaments nur unwesentlich verändert. Die ASMD verfügt über zwei verschiedene Feuermodi, die in einer konzertierten Aktion mögliche Gegner mit einer zerstörerischen Schockwelle völlig neutralisieren können.||Ein solcher Kombinationsangriff wird möglich, wenn der Waffenträger den sekundären Feuermodus dazu verwendet, eine Plasmaladung auf sein Ziel abzufeuern.|Sobald die träge Plasmamasse sich in Reichweite des Ziels befindet, feuert der Waffenträger einen Photonenstrahl auf den Plasmakern ab und setzt so die explosive Energie der Anti-Photonen frei, die sich im Inneren des EM-Feldes des Plasmas befinden."
+
+msgid "ShockRifle.ItemName"
+msgstr "Shock Rifle"
+
+msgid "ShockRiflePickup.PickupMessage"
+msgstr "Sie haben Shock Rifle."
+
+msgid "SniperAmmo.ItemName"
+msgstr "Lightning-Munition"
+
+msgid "SniperAmmoPickup.PickupMessage"
+msgstr "Lightning-Munition aufgesammelt."
+
+msgid "SniperRifle.Description"
+msgstr "Das Lightning Gun ist ein Hochleistungsenergiegeschütz, das selbst schwerst gepanzerte Ziele in Flammen setzt. Das Anvisieren von Zielen aus großer Entfernung verlangt zwar eine ruhige Hand, aber der Anti-Zitter-Effekt des optischen Zielsystems verringert die Lernkurve der Waffe erheblich. Ist das Ziel erfasst, drückt der Waffenträger auf den Auslöser und malt ein Proton-'Muster' auf das Ziel. Nur Millisekunden später stößt das Geschütz einen Hochspannungsbogen elektrischer Energie aus, der sich in Staffeln entlädt und das Ziel auslöscht."
+
+msgid "SniperRifle.ItemName"
+msgstr "Lightning Gun"
+
+msgid "SniperRiflePickup.PickupMessage"
+msgstr "Sie haben die Lightning Gun."
+
+msgid "SuperShockRifle.ItemName"
+msgstr "Super Shock Rifle."
+
+msgid "SuperShockRiflePickup.PickupMessage"
+msgstr "Sie haben das Super Shock Rifle."
+
+msgid "TransAmmo.ItemName"
+msgstr "Trans Launcher"
+
+msgid "Translauncher.Description"
+msgstr "Der Translocator wurde ursprünglich von der Forschungs- und Entwicklungsabteilung der Liandri Corporation entworfen, um die Minenarbeiter bei Tunneleinbrüchen möglichst schnell zu evakuieren. Die schnelle Auflösung und Wiederherstellung kann jedoch zahlreiche unwillkommene Nebeneffekte verursachen wie z. B. den Anstieg von Aggressionen und Paranoia.||Um die Karrieren unserer heutigen Kämpfer zu verlängern, wurde die Verwendung des Translocators in niedrigeren Ligen eingeschränkt. Die jüngste Version des Translocators verfügt über eine ferngesteuerte Kamera - außergewöhnlich hilfreich, wenn man umstrittene Gebiete auskundschaften will.|Der Nachteil: Solange man sich die Ergebnisse der Überwachungskamera anschaut, bleibt man leider blind für alles, was sich in der unmittelbaren Umgebung tut."
+
+msgid "Translauncher.ItemName"
+msgstr "Translocator"
+
+msgid "Transpickup.PickupMessage"
+msgstr "Sie haben den Translocator."
+
+msgid "WeaponLocker.LockerString"
+msgstr "Waffenkammer"
+
+msgid "WeaponLocker.PickupMessage"
+msgstr "Ausrüstung in der Waffenkammer aufgestockt."

@@ -1,0 +1,27 @@
+msgid ""
+msgstr ""
+"Language: en\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain\n"
+"Content-Transfer-Encoding: 8bit; charset=UTF-8\n"
+
+msgid "LevelInfo0.Title"
+msgstr "Spirit"
+
+msgid "LevelSummary.Title"
+msgstr "Spirit"
+
+msgid "LevelSummary.Description"
+msgstr "This ancient structure once had a high religious significance to its inhabitants. However since their departure, the spirit of this old place of worship has become jaded. Now only the spirits of fallen combatants can be heard...will you join them?"
+
+msgid "ZoneInfo0.LocationName"
+msgstr "Link Gun Hall"
+
+msgid "ZoneInfo2.LocationName"
+msgstr "Rocket Launcher Area"
+
+msgid "ZoneInfo3.LocationName"
+msgstr "Double Bridge Area"
+
+msgid "ZoneInfo4.LocationName"
+msgstr "Flak Cannon Area"

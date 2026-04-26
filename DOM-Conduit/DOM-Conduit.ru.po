@@ -1,0 +1,33 @@
+msgid ""
+msgstr ""
+"Language: ru\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain\n"
+"Content-Transfer-Encoding: 8bit; charset=UTF-8\n"
+
+msgid "LevelInfo0.Title"
+msgstr "Conduit"
+
+msgid "LevelSummary.Title"
+msgstr "Conduit"
+
+msgid "LevelSummary.Description"
+msgstr "Приливы и отливы статического заряда в Проводнике, питающие нужды энергозависимого общества. Приливы и отливы командного боя в Проводнике, транслируемые для нужд развращённого, жаждущего крови общества."
+
+msgid "ZoneInfo0.LocationName"
+msgstr "Центральная база"
+
+msgid "ZoneInfo1.LocationName"
+msgstr "Синяя раздевалка"
+
+msgid "ZoneInfo3.LocationName"
+msgstr "Красная раздевалка"
+
+msgid "ZoneInfo4.LocationName"
+msgstr "Точка Б"
+
+msgid "ZoneInfo5.LocationName"
+msgstr "Центральный проводник"
+
+msgid "ZoneInfo6.LocationName"
+msgstr "Точка А"

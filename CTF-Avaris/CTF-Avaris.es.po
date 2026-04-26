@@ -1,0 +1,180 @@
+msgid ""
+msgstr ""
+"Language: es\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain\n"
+"Content-Transfer-Encoding: 8bit; charset=UTF-8\n"
+
+msgid "LevelInfo0.Title"
+msgstr "Avaris"
+
+msgid "LevelSummary.Title"
+msgstr "Avaris"
+
+msgid "LevelSummary.Description"
+msgstr "Avaris, que en tiempos más antiguos ha sido capital de un poderoso imperio, ahora está vacía, abandonada a los inexorables elementos del desierto. Quienes mueran aquí, durante el Torneo, compartirán el mismo destino."
+
+msgid "ZoneInfo0.LocationName"
+msgstr "Antecámara Izquierda Azul"
+
+msgid "ZoneInfo1.LocationName"
+msgstr "Patio Azul"
+
+msgid "ZoneInfo10.LocationName"
+msgstr "Corredor Principal Azul"
+
+msgid "ZoneInfo11.LocationName"
+msgstr "Antecámara Derecha Roja"
+
+msgid "ZoneInfo12.LocationName"
+msgstr "Antecámara Izquierda Roja (Destruida)"
+
+msgid "ZoneInfo13.LocationName"
+msgstr "Base de Bandera Roja"
+
+msgid "ZoneInfo15.LocationName"
+msgstr "Edificio del Patio"
+
+msgid "ZoneInfo16.LocationName"
+msgstr "Entrada Derecha Roja"
+
+msgid "ZoneInfo17.LocationName"
+msgstr "Edificio del Patio"
+
+msgid "ZoneInfo18.LocationName"
+msgstr "Entrada Izquierda Roja"
+
+msgid "ZoneInfo19.LocationName"
+msgstr "Corredor Principal Rojo"
+
+msgid "ZoneInfo2.LocationName"
+msgstr "Base de Bandera Azul"
+
+msgid "ZoneInfo20.LocationName"
+msgstr "Entrada Izquierda Azul"
+
+msgid "ZoneInfo21.LocationName"
+msgstr "Pasadizos Derechos Base Roja"
+
+msgid "ZoneInfo22.LocationName"
+msgstr "Patio Derecho Rojo"
+
+msgid "ZoneInfo23.LocationName"
+msgstr "Base de Bandera Azul"
+
+msgid "ZoneInfo24.LocationName"
+msgstr "Base de Bandera Azul"
+
+msgid "ZoneInfo27.LocationName"
+msgstr "Lado Izquierdo Azul"
+
+msgid "ZoneInfo28.LocationName"
+msgstr "Edificio del Patio"
+
+msgid "ZoneInfo29.LocationName"
+msgstr "Patio Central"
+
+msgid "ZoneInfo3.LocationName"
+msgstr "Area Central"
+
+msgid "ZoneInfo30.LocationName"
+msgstr "Entrada Derecha Azul"
+
+msgid "ZoneInfo31.LocationName"
+msgstr "Area Central"
+
+msgid "ZoneInfo32.LocationName"
+msgstr "Escalera Izquierda Azul"
+
+msgid "ZoneInfo33.LocationName"
+msgstr "Antecámara Derecha Azul"
+
+msgid "ZoneInfo34.LocationName"
+msgstr "Escalera Izquierda Roja"
+
+msgid "ZoneInfo35.LocationName"
+msgstr "Area Central"
+
+msgid "ZoneInfo36.LocationName"
+msgstr "Escalera Derecha Roja"
+
+msgid "ZoneInfo37.LocationName"
+msgstr "Base de Bandera Azul"
+
+msgid "ZoneInfo38.LocationName"
+msgstr "Base de Bandera Roja"
+
+msgid "ZoneInfo39.LocationName"
+msgstr "Base de Bandera Roja"
+
+msgid "ZoneInfo42.LocationName"
+msgstr "Patio Rojo"
+
+msgid "ZoneInfo43.LocationName"
+msgstr "Edificio del Patio"
+
+msgid "ZoneInfo44.LocationName"
+msgstr "Lado Izquierdo Azul"
+
+msgid "ZoneInfo45.LocationName"
+msgstr "Antecámara Derecha Azul"
+
+msgid "ZoneInfo46.LocationName"
+msgstr "Antecámara Derecha Azul"
+
+msgid "ZoneInfo47.LocationName"
+msgstr "Base de Bandera Azul"
+
+msgid "ZoneInfo48.LocationName"
+msgstr "Antecámara Derecha Azul"
+
+msgid "ZoneInfo49.LocationName"
+msgstr "Lado Derecho Rojo"
+
+msgid "ZoneInfo5.LocationName"
+msgstr "Patio Izquierdo Rojo"
+
+msgid "ZoneInfo50.LocationName"
+msgstr "Lado Derecho Azul"
+
+msgid "ZoneInfo51.LocationName"
+msgstr "Base de Bandera Azul"
+
+msgid "ZoneInfo52.LocationName"
+msgstr "Base de Bandera Azul"
+
+msgid "ZoneInfo53.LocationName"
+msgstr "Base de Bandera Roja"
+
+msgid "ZoneInfo54.LocationName"
+msgstr "Base de Bandera Roja"
+
+msgid "ZoneInfo55.LocationName"
+msgstr "Lado Derecho Azul"
+
+msgid "ZoneInfo56.LocationName"
+msgstr "Area Central"
+
+msgid "ZoneInfo57.LocationName"
+msgstr "Area Central"
+
+msgid "ZoneInfo59.LocationName"
+msgstr "Lado Derecho Rojo"
+
+msgid "ZoneInfo6.LocationName"
+msgstr "Escalera Derecha Azul"
+
+msgid "ZoneInfo61.LocationName"
+msgstr "Lado Izquierdo Rojo"
+
+msgid "ZoneInfo62.LocationName"
+msgstr "Lado Izquierdo Rojo"
+
+msgid "ZoneInfo7.LocationName"
+msgstr "Antecámara Izquierda Azul"
+
+msgid "ZoneInfo8.LocationName"
+msgstr "Antecámara Izquierda Azul"
+
+msgid "ZoneInfo9.LocationName"
+msgstr "Patio Central"

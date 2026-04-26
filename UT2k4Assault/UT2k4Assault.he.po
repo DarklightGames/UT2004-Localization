@@ -1,0 +1,381 @@
+msgid ""
+msgstr ""
+"Language: he\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain\n"
+"Content-Transfer-Encoding: 8bit; charset=UTF-8\n"
+
+msgid "ACTION_ASOpenSentinel.ActionString"
+msgstr "Sentinel לעפה"
+
+msgid "ACTION_ASSetPlayerSpawnArea.ActionString"
+msgstr "ןקחש תעפוה רוזא רדגה"
+
+msgid "ACTION_ASTeleportToSpawnArea.ActionString"
+msgstr "העפוהה רוזא לא טרופלט"
+
+msgid "ACTION_PlayExplosionSound.ActionString"
+msgstr "ץוציפ לילצ ןגנ"
+
+msgid "ACTION_PlayerViewShake.ActionString"
+msgstr "ןקחש תגוצת רענ"
+
+msgid "ASGameInfo.ASPropsDisplayText[0]"
+msgstr "םיבוביס גוז"
+
+msgid "ASGameInfo.ASPropsDisplayText[1]"
+msgstr "בוביסל ןמז תלבגמ"
+
+msgid "ASGameInfo.ASPropsDisplayText[2]"
+msgstr "רוחאל סופיא תריפס"
+
+msgid "ASGameInfo.ASPropsDisplayText[3]"
+msgstr "תורובגת ןמז"
+
+msgid "ASGameInfo.ASPropsDisplayText[4]"
+msgstr "ןומיא ןמז"
+
+msgid "ASGameInfo.ASPropDescText[0]"
+msgstr ".הז קחשמב )הנגהו הפקתה( םיבוביסה תוגוז רפסמ"
+
+msgid "ASGameInfo.ASPropDescText[1]"
+msgstr ".בוביס לכ ךשמנ ןמז המכ עבוק"
+
+msgid "ASGameInfo.ASPropDescText[2]"
+msgstr ".בוביסל בוביס לכ ןיב שי ןמז המכ עבוק"
+
+msgid "ASGameInfo.ASPropDescText[3]"
+msgstr ".תורובגת תעפוה ןיב ןמזה תא עבוק"
+
+msgid "ASGameInfo.ASPropDescText[4]"
+msgstr ".)תוינשב( ןווקמה ןומיאה בוביס ךשמנ ןמז המכ עבוק"
+
+msgid "ASGameInfo.ASHints<0>"
+msgstr ".דעיה םוקימ תא ןייצמ HUD-ה לע ךרד ןמס"
+
+msgid "ASGameInfo.ASHints<1>"
+msgstr ".הנכסב אצמנ דעי רשאכ הקעזא ילילצלו HUD תורהזאל בל םיש"
+
+msgid "ASGameInfo.ASHints<2>"
+msgstr ".דימ וילא רגתשהל ידכ %SWITCHWEAPON 10% לע ץוחלל רשפא ,לעפוה שדח העפוה רוזא רשאכ"
+
+msgid "ASGameInfo.ASHints<3>"
+msgstr ".םידעיה תמישר תא ףולשלו וילא ביתנ גיצהל ,יחכונה דעיה תא שיגדהל ידכ %BASEPATH 1% וא %BASEPATH 0% לע ץחל"
+
+msgid "ASGameInfo.ASHints<4>"
+msgstr ".תורובגתל תופצל יתמ תעדל ידכ שדחמ העפוהה תריפס רחא בוקע"
+
+msgid "ASGameInfo.ASHints<5>"
+msgstr ".ביואה לש Spider Mines תדמשהב םירחאמ רתוי םיבוט קשנה ילכמ קלח"
+
+msgid "ASGameInfo.ASHints<6>"
+msgstr ".ךתברקב בכר ילכ לש ץוציפמ גרהיהל וא עגפיהל לולע התא"
+
+msgid "ASGameInfo.ASHints<7>"
+msgstr ".Link Gun-ה לש יפולחה יריה תרזעב יתודידי בכר ילכ אפרל רשפא"
+
+msgid "ASGameInfo.ASHints<8>"
+msgstr ".וצצופתי תיריש םינומירה וא Spider Mines-ה לכ ,תומת םא"
+
+msgid "ASGameInfo.ASHints<9>"
+msgstr ".תפסונ תשומחת שי ןורא ותואבש ןייצמ קשנה תונורא לעמש קוריה רואה"
+
+msgid "ASGameInfo.ASHints<10>"
+msgstr ".%MOVEBACKWARD% לע הציחלב קחרתהלו %MOVEFORWARD% לע הציחל ידי-לע םיחירצה לכב םוז עצבל רשפא"
+
+msgid "ASGameInfo.ASHints<11>"
+msgstr ".Link Gun-ל ומכ תונוכת ןתוא שי Link יחירצל"
+
+msgid "ASGameInfo.ASHints<12>"
+msgstr ".הניעטה ןמזב רזייל ןרקב םתרטמ תא םינמסמ Ion Plasma-ה קנטו Ion-ה חתות"
+
+msgid "ASGameInfo.ASHints<13>"
+msgstr ".%PREVWEAPON%-ו %NEXTWEAPON% תועצמאב קוחרמ םיטלשנ םיחירצ ןיב רובעל רשפא"
+
+msgid "ASGameInfo.ASHints<14>"
+msgstr ".%PREVWEAPON%-ו %NEXTWEAPON% תועצמאב תורטמ ןיב רובעל רשפא SpaceFighter-ב"
+
+msgid "ASGameInfo.ASHints<15>"
+msgstr ".תחלצומ הפיקת וא דעי תמלשה ,)חירצ וא( חתפמ בכר תדמשה לע םינוש םיעיבגב תוכזל רשפא"
+
+msgid "ASGameInfo.ASHints<16>"
+msgstr ".ומרתש ימ לכ ןיב קלחתמ דוקינה ךא ,עיבג לבקמ דעי םילשמש ןקחש"
+
+msgid "ASGameInfo.ASHints<17>"
+msgstr ".בכר ילכ ךותב ישילש ףוגל ןושאר ףוג תגוצת ןיב רובעל ידכ %TOGGLEBEHINDVIEW% לע ץחל"
+
+msgid "ASGameInfo.GameName"
+msgstr "Assault"
+
+msgid "ASGameInfo.Description"
+msgstr ".הדוקנ תלבקמ תפקותכ רתוי החילצהש הצובקה ,םיבוביס גוז רחאל .)הצמשל םיעודי וא( םימסרופמ םישיחרת לש םירוזחשב ,הניגמ היינשה הצובקה דועב ,תפקותה דיקפת תא תאלממ תחא הצובק ,בוביס לכב"
+
+msgid "ASGameReplicationInfo.ERW_PracticeRoundEndedStr"
+msgstr "!ןנוכתה .םייתסה ןומיאה בוביס"
+
+msgid "ASGameReplicationInfo.ERW_RedAttackedStr"
+msgstr "!החלצהב הפקת המודאה הצובקה"
+
+msgid "ASGameReplicationInfo.ERW_BlueAttackedStr"
+msgstr "!החלצהב הפקת הלוחכה הצובקה"
+
+msgid "ASGameReplicationInfo.ERW_RedDefendedStr"
+msgstr "!החלצהב הנגה המודאה הצובקה"
+
+msgid "ASGameReplicationInfo.ERW_BlueDefendedStr"
+msgstr "!החלצהב הנגה הלוחכה הצובקה"
+
+msgid "ASGameReplicationInfo.ERW_RedMoreObjectivesStr"
+msgstr ".)םידעי רתוי( הדוקנ הלביק המודאה הצובקה"
+
+msgid "ASGameReplicationInfo.ERW_BlueMoreObjectivesStr"
+msgstr ".)םידעי רתוי( הדוקנ הלביק הלוחכה הצובקה"
+
+msgid "ASGameReplicationInfo.ERW_RedMoreProgressStr"
+msgstr ".)המלשהל רתוי בורק העיגה( הדוקנ הלביק המודאה הצובקה"
+
+msgid "ASGameReplicationInfo.ERW_BlueMoreProgressStr"
+msgstr ".)המלשהל רתוי בורק העיגה( הדוקנ הלביק הלוחכה הצובקה"
+
+msgid "ASGameReplicationInfo.ERW_RedGotSameOBJFasterStr"
+msgstr ".)רתויב הריהמה( הדוקנ הלביק המודאה הצובקה"
+
+msgid "ASGameReplicationInfo.ERW_BlueGotSameOBJFasterStr"
+msgstr ".)רתויב הריהמה( הדוקנ הלביק הלוחכה הצובקה"
+
+msgid "ASGameReplicationInfo.ERW_DrawStr"
+msgstr ".וקית קחשמ"
+
+msgid "ASOBJ_EnergyCore_Delivery.ObjectiveName"
+msgstr "היגרנא תביל תריסמ"
+
+msgid "ASOBJ_EnergyCore_Spawn.PlayerDroppedMessage"
+msgstr "!היגרנאה תביל תא ליפה "
+
+msgid "ASOBJ_EnergyCore_Spawn.DroppedMessage"
+msgstr "!הלפוה היגרנאה תביל"
+
+msgid "ASOBJ_EnergyCore_Spawn.EnergyCorePickedUp"
+msgstr "!הפסאנ היגרנאה תביל"
+
+msgid "ASOBJ_EnergyCore_Spawn.PlayerPickedUpEnergyCore"
+msgstr "!היגרנאה תביל תא ףסא "
+
+msgid "ASOBJ_EnergyCore_Spawn.PlayerCoreReset"
+msgstr "!הספוא היגרנאה תביל"
+
+msgid "ASOBJ_EnergyCore_Spawn.ObjectiveName"
+msgstr "היגרנאה תביל תעפוה תדוקנ"
+
+msgid "ASTurret.VehiclePositionString"
+msgstr "חירצ שייאמ"
+
+msgid "ASTurret.VehicleNameString"
+msgstr "היגרנא חירצ"
+
+msgid "ASTurret_Minigun.VehiclePositionString"
+msgstr "Minigun חירצ שייאמ"
+
+msgid "ASTurret_Minigun.VehicleNameString"
+msgstr "Minigun חירצ"
+
+msgid "ASVehicle_Sentinel.VehicleNameString"
+msgstr "Sentinel"
+
+msgid "ASVehicle_Sentinel_Ceiling.VehicleNameString"
+msgstr "יתרקת Sentinel"
+
+msgid "ASVehicle_Sentinel_Floor.VehicleNameString"
+msgstr "יתפצר Sentinel"
+
+msgid "ASVehicle_SpaceFighter.Text_Speed"
+msgstr ":תוריהמ"
+
+msgid "Ammo_Dummy.ItemName"
+msgstr "המד"
+
+msgid "DamTypeExploBarrel.DeathString"
+msgstr ".תיבח ץוציפב %o תא לסיח %k"
+
+msgid "DamTypeExploBarrel.FemaleSuicide"
+msgstr ".הצצופש תיבחל ידמ הבורק תצק התייה %o"
+
+msgid "DamTypeExploBarrel.MaleSuicide"
+msgstr ".ץצופש תיבחל ידמ בורק תצק היה %o"
+
+msgid "DamTypeMinigunTurretBullet.DeathString"
+msgstr ".%k לש Minigun-ה חירצ ידיב רצקנ %o"
+
+msgid "DamTypeMinigunTurretBullet.FemaleSuicide"
+msgstr ".המצע לא Minigun-ה תא התנפה %o"
+
+msgid "DamTypeMinigunTurretBullet.MaleSuicide"
+msgstr ".ומצע לא Minigun-ה תא הנפה %o"
+
+msgid "DamTypeSentinelLaser.DeathString"
+msgstr ".%k לש םירזיילהמ תפסונ הנמ לביק %o"
+
+msgid "DamTypeSentinelLaser.FemaleSuicide"
+msgstr ".הלש רזיילה תעיגפב המצע תא התלצ %o"
+
+msgid "DamTypeSentinelLaser.MaleSuicide"
+msgstr ".ולש רזיילה תעיגפב ומצע תא הלצ %o"
+
+msgid "DestroyVehicleObjective.ObjectiveName"
+msgstr "בכר דעי דמשה"
+
+msgid "DestroyVehicleObjective.ObjectiveDescription"
+msgstr ".ותיבשהל ידכ דעיה תא דמשה"
+
+msgid "DestroyVehicleObjective.Objective_Info_Attacker"
+msgstr "בכרה דעי תא דמשה"
+
+msgid "DestroyVehicleObjective.Objective_Info_Defender"
+msgstr "בכרה דעי לע ןגה"
+
+msgid "GameObject_EnergyCore.PlayerDroppedMessage"
+msgstr "!היגרנאה תביל תא ליפה "
+
+msgid "GameObject_EnergyCore.DroppedMessage"
+msgstr "!הלפוה היגרנאה תביל"
+
+msgid "GameObject_EnergyCore.EnergyCorePickedUp"
+msgstr "!הפסאנ היגרנאה תביל"
+
+msgid "GameObject_EnergyCore.PlayerPickedUpEnergyCore"
+msgstr "!היגרנאה תביל תא ףסא "
+
+msgid "GameObject_EnergyCore.PlayerCoreReset"
+msgstr "!הספוא היגרנאה תביל"
+
+msgid "HUD_Assault.IP_Bracket_Open"
+msgstr "["
+
+msgid "HUD_Assault.IP_Bracket_Close"
+msgstr "]"
+
+msgid "HUD_Assault.Cardinal_North"
+msgstr "N"
+
+msgid "HUD_Assault.Cardinal_East"
+msgstr "E"
+
+msgid "HUD_Assault.Cardinal_South"
+msgstr "S"
+
+msgid "HUD_Assault.Cardinal_West"
+msgstr "W"
+
+msgid "HUD_Assault.NoGameReplicationInfoString"
+msgstr "...תרשה בצמ לבקתמ"
+
+msgid "HUD_Assault.MetersString"
+msgstr "׳מ"
+
+msgid "HUD_Assault.TargetString"
+msgstr ":הרטמ"
+
+msgid "HUD_Assault.NoTargetString"
+msgstr "הרטמ ןיא"
+
+msgid "HUD_Assault.PracticeRoundString"
+msgstr "ןומיא בוביס"
+
+msgid "InfoPod.POD_Message"
+msgstr "-= עדימ דופ =-"
+
+msgid "Message_ASKillMessages.KillString[0]"
+msgstr "Top Gun!"
+
+msgid "Message_ASKillMessages.KillString[1]"
+msgstr "!בירחמ"
+
+msgid "Message_ASKillMessages.KillString[2]"
+msgstr "תוינש : 5הרהזא !בכר תעפוה תמיסח"
+
+msgid "Message_ASKillMessages.KillString[3]"
+msgstr "תוינש : 4הרהזא !בכר תעפוה תמיסח"
+
+msgid "Message_ASKillMessages.KillString[4]"
+msgstr "תוינש : 3הרהזא !בכר תעפוה תמיסח"
+
+msgid "Message_ASKillMessages.KillString[5]"
+msgstr "תוינש : 2הרהזא !בכר תעפוה תמיסח"
+
+msgid "Message_ASKillMessages.KillString[6]"
+msgstr "תחא היינש :הרהזא !בכר תעפוה תמיסח"
+
+msgid "Message_ASKillMessages.KillString[7]"
+msgstr "!ברקה הדש תא בזוע התא"
+
+msgid "Message_AssaultTeamRole.Message_PostLogin_Attacker"
+msgstr "!!ףקותה התא"
+
+msgid "Message_AssaultTeamRole.Message_PostLogin_Defender"
+msgstr "!!ןגמה התא"
+
+msgid "Message_Awards.Msg[0]"
+msgstr "!דעיה תא תמלשה"
+
+msgid "Message_Awards.Msg[1]"
+msgstr "!דעיה תא תמלשה"
+
+msgid "ObjectiveProgressDisplay.HeaderText"
+msgstr "םידעי"
+
+msgid "ObjectiveProgressDisplay.OptionalObjectivePrefix"
+msgstr "*"
+
+msgid "ObjectiveProgressDisplay.ObjTimesString"
+msgstr "x"
+
+msgid "ObjectiveProgressDisplay.TextCutSuffix"
+msgstr "..."
+
+msgid "ObjectiveProgressDisplay.SpaceSeparator"
+msgstr " "
+
+msgid "ObjectiveProgressDisplay.PrimaryObjectivePrefix"
+msgstr "-"
+
+msgid "ScoreBoard_Assault.RemainingRoundTime"
+msgstr ":רתונש בוביס ןמז"
+
+msgid "ScoreBoard_Assault.CurrentRound"
+msgstr ":בוביס"
+
+msgid "ScoreBoard_Assault.RoundSeparator"
+msgstr "/"
+
+msgid "ScoreBoard_Assault.Defender"
+msgstr ") ןגמ ("
+
+msgid "ScoreBoard_Assault.Attacker"
+msgstr ") ףקות ("
+
+msgid "ScoreBoard_Assault.WaitForReinforcements"
+msgstr "דועב תורובגת .תגרהנ   "
+
+msgid "ScoreBoard_Assault.WaitingToSpawnReinforcements"
+msgstr "...תורובגתל ןיתממ"
+
+msgid "ScoreBoard_Assault.AutoRespawn"
+msgstr "...דועב תיטמוטוא שדחתמ"
+
+msgid "ScoreBoard_Assault.YouWonRound"
+msgstr "!בוביסב תחצינ"
+
+msgid "ScoreBoard_Assault.YouLostRound"
+msgstr ".בוביסב תדספה"
+
+msgid "ScoreBoard_Assault.PracticeRoundOver"
+msgstr ".םייתסה ןומיאה בוביס"
+
+msgid "Trigger_ASMessageTrigger.Message"
+msgstr "ילש העדוהה"
+
+msgid "Weapon_Sentinel.ItemName"
+msgstr "Sentinel קשנ"
+
+msgid "Weapon_Turret_Minigun.ItemName"
+msgstr "חירצ קשנ"

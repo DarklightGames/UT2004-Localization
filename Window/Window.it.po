@@ -1,0 +1,177 @@
+msgid ""
+msgstr ""
+"Language: it\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain\n"
+"Content-Transfer-Encoding: 8bit; charset=UTF-8\n"
+
+msgid "Errors.Critical"
+msgstr "Errore critico"
+
+msgid "Errors.FailedConfigLoad"
+msgstr "%s (caricamento fallito)"
+
+msgid "General.BrowseButton"
+msgstr "..."
+
+msgid "General.UseButton"
+msgstr "Usa"
+
+msgid "General.ClearButton"
+msgstr "Azzera"
+
+msgid "General.ColorButton"
+msgstr "Colore"
+
+msgid "General.PickButton"
+msgstr "Prendi"
+
+msgid "General.FindButton"
+msgstr "Trova"
+
+msgid "General.OkButton"
+msgstr "OK"
+
+msgid "General.AddButton"
+msgstr "Aggiungi"
+
+msgid "General.EmptyButton"
+msgstr "Svuota"
+
+msgid "General.InsertButton"
+msgstr "Inserisci"
+
+msgid "General.DeleteButton"
+msgstr "Elimina"
+
+msgid "General.DefaultsButton"
+msgstr "Predefiniti"
+
+msgid "General.BackButton"
+msgstr "< &Indietro"
+
+msgid "General.NextButton"
+msgstr "&Avanti >"
+
+msgid "General.FinishButton"
+msgstr "&Fine"
+
+msgid "General.CancelButton"
+msgstr "Annulla"
+
+msgid "General.InstallButton"
+msgstr "&Installa"
+
+msgid "General.YesButton"
+msgstr "&Sì"
+
+msgid "General.NoButton"
+msgstr "&No"
+
+msgid "General.AgreeButton"
+msgstr "&Accetto"
+
+msgid "General.LanguagePrompt"
+msgstr "Lingua:"
+
+msgid "General.LanguageWindow"
+msgstr "Scelta lingua"
+
+msgid "General.LogWindow"
+msgstr "Finestra del registro di %s"
+
+msgid "General.PropNone"
+msgstr "Nessuna selezione"
+
+msgid "General.PropSingle"
+msgstr "Proprietà di %s"
+
+msgid "General.PropMulti"
+msgstr "Proprietà di %s (selezionato %i)"
+
+msgid "General.InsertCdText"
+msgstr "Inserisci il CD-ROM di Unreal nel relativo lettore e clicca su 'OK' per continuare o su 'Annulla' per uscire."
+
+msgid "General.InsertCdTitle"
+msgstr "All'avvio serve il CD"
+
+msgid "General.AdvancedOptionsTitle"
+msgstr "Advanced Options"
+
+msgid "General.Low"
+msgstr "Basso"
+
+msgid "General.High"
+msgstr "Alto"
+
+msgid "General.New"
+msgstr "Nuovo"
+
+msgid "FirstRun.Caption"
+msgstr "Configurazione iniziale"
+
+msgid "FirstRun.LowMemory"
+msgstr "Unreal ha rilevato %i MB di RAM disponibili. Per migliorare le prestazioni, sono state attivate le opzioni relative a texture e audio di bassa qualità. Puoi cambiare queste impostazioni nel menu 'Prestazioni'."
+
+msgid "FirstRun.NonMMX"
+msgstr "Unreal ha rilevato che stai usando un PC non MMX. Pertanto, è stata scelta la frequenza di riproduzione audio che utilizza al minimo la CPU. Puoi cambiare queste impostazioni nel menu 'Opzioni avanzate / Audio'."
+
+msgid "FirstRun.Starting"
+msgstr "Unreal sta partendo con le nuove impostazioni. Se ci sono problemi, leggi la sezione dedicata alla risoluzione problemi nelle Note sul gioco, accessibili dal menu 'Start'."
+
+msgid "IDDIALOG_Directory.IDC_Directory"
+msgstr "Cartella di installazione"
+
+msgid "IDDIALOG_Directory.IDC_ChoosePrompt"
+msgstr "Scegli la cartella di installazione."
+
+msgid "IDDIALOG_Directory.IDC_PathTitle"
+msgstr "&Percorso:"
+
+msgid "IDDIALOG_Directory.IDC_DirectoryTitle"
+msgstr "&Cartelle:"
+
+msgid "IDDIALOG_Directory.IDC_DrivesTitle"
+msgstr "&Unità:"
+
+msgid "IDDIALOG_Directory.IDC_NetworkButton"
+msgstr "&Rete"
+
+msgid "IDDIALOG_Password.IDC_Password"
+msgstr "&Password:"
+
+msgid "IDDIALOG_Password.IDC_Prompt"
+msgstr "Inserisci nome e password."
+
+msgid "IDDIALOG_Password.IDC_Name"
+msgstr "&Nome:"
+
+msgid "IDMENU_NotifyIcon.ID_NotifyIcon"
+msgstr "Menu"
+
+msgid "IDMENU_NotifyIcon.ID_NotifyShowLog"
+msgstr "Console di &UnrealServer"
+
+msgid "IDMENU_NotifyIcon.ID_NotifyAdvancedOptions"
+msgstr "Opzioni &avanzate"
+
+msgid "IDMENU_NotifyIcon.ID_NotifyExit"
+msgstr "&Esci da UnrealServer"
+
+msgid "IDMENU_Log.ID_LogFile"
+msgstr "&File"
+
+msgid "IDMENU_Log.ID_LogAdvancedOptions"
+msgstr "Opzioni &avanzate"
+
+msgid "IDMENU_Log.ID_LogFileExit"
+msgstr "&Esci"
+
+msgid "IDDIALOG_CrashBox.IDC_Copy"
+msgstr "Copia"
+
+msgid "IDDIALOG_CrashBox.IDC_BugReport"
+msgstr "Invia rapporto errori"
+
+msgid "IDDIALOG_CrashBox.BugReportURL"
+msgstr "http://mail1.epicgames.com/utbugreport.php3"

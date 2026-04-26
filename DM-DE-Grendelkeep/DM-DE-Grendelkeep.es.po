@@ -1,0 +1,72 @@
+msgid ""
+msgstr ""
+"Language: es\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain\n"
+"Content-Transfer-Encoding: 8bit; charset=UTF-8\n"
+
+msgid "LevelInfo0.Title"
+msgstr "Bastión de Grendel"
+
+msgid "LevelInfo6.Title"
+msgstr "Bastión de Grendel"
+
+msgid "LevelSummary.Title"
+msgstr "Bastión de Grendel"
+
+msgid "LevelSummary.Description"
+msgstr "Prieth Callas fue un hombre cruel y duro, aficionado a torturar a sus enemigos antes de acabar definitivamente con ellos. Crió seres de gran tamaño y ferocidad, arrojándolos contra sus prisioneros en estadios que él mismo diseñó. El Bastión de Grendel es la última de sus diabólicas creaciones, abandonada desde que Callas fue arrojado desde las almenas por sus propios hombres y fue ofrecido como comida a las criaturas que criaba en las oscuras perreras subterráneas. La lluvia ha borrado la sangre, pero el mal que creció allí tiene raíces mucho más profundas."
+
+msgid "ZoneInfo0.LocationName"
+msgstr "Gran Vestíbulo"
+
+msgid "ZoneInfo1.LocationName"
+msgstr "Gran Sala"
+
+msgid "ZoneInfo10.LocationName"
+msgstr "Nido de Francotirador"
+
+msgid "ZoneInfo11.LocationName"
+msgstr "Gran Vestíbulo"
+
+msgid "ZoneInfo12.LocationName"
+msgstr "Salón de Antiaéreo Inferior"
+
+msgid "ZoneInfo13.LocationName"
+msgstr "Salón de Antiaéreo Inferior"
+
+msgid "ZoneInfo14.LocationName"
+msgstr "Gran Vestíbulo"
+
+msgid "ZoneInfo2.LocationName"
+msgstr "Gran Salón de Doble Daño"
+
+msgid "ZoneInfo28.LocationName"
+msgstr "Cámara Superior de Cohetes"
+
+msgid "ZoneInfo3.LocationName"
+msgstr "Cámara Superior de Cohetes"
+
+msgid "ZoneInfo30.LocationName"
+msgstr "Gran Sala"
+
+msgid "ZoneInfo31.LocationName"
+msgstr "Gran Sala"
+
+msgid "ZoneInfo4.LocationName"
+msgstr "Gran Sala"
+
+msgid "ZoneInfo5.LocationName"
+msgstr "Cámara Superior de Cohetes"
+
+msgid "ZoneInfo6.LocationName"
+msgstr "Minicámara"
+
+msgid "ZoneInfo7.LocationName"
+msgstr "Minicámara"
+
+msgid "ZoneInfo8.LocationName"
+msgstr "Gran Torre"
+
+msgid "ZoneInfo9.LocationName"
+msgstr "Nido de Francotirador"

@@ -1,0 +1,183 @@
+msgid ""
+msgstr ""
+"Language: en\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain\n"
+"Content-Transfer-Encoding: 8bit; charset=UTF-8\n"
+
+msgid "ComboCrate.ExecMessage"
+msgstr "Camouflaged!"
+
+msgid "ComboMiniMe.ExecMessage"
+msgstr "Pint-sized!"
+
+msgid "DamTypeMutant.DeathString"
+msgstr "%o suffered a fatal mutation!"
+
+msgid "DamTypeMutant.FemaleSuicide"
+msgstr "%o suffered a fatal mutation!"
+
+msgid "DamTypeMutant.MaleSuicide"
+msgstr "%o suffered a fatal mutation!"
+
+msgid "HudLMS.LivesRemainingString"
+msgstr "Lives Remaining"
+
+msgid "HudLMS.PlayersRemainString"
+msgstr "Players Remain -- "
+
+msgid "HudMutant.MutantRangeFontName"
+msgstr "UT2003Fonts.FontMono"
+
+msgid "HudMutant.BottomFeederText"
+msgstr "BOTTOM FEEDER"
+
+msgid "LMSMessage.YouAreCamperMessage"
+msgstr "You Are Camping!"
+
+msgid "LMSMessage.SomeoneIsCamperMessage"
+msgstr " "
+
+msgid "LMSMessage.SomeoneIsCamperMessageTrailer"
+msgstr "Is Camping!"
+
+msgid "MutCrateCombo.CamoDisplayText"
+msgstr "Camouflage Combo"
+
+msgid "MutCrateCombo.MiniDisplayText"
+msgstr "Pint-sized Combo"
+
+msgid "MutCrateCombo.CamoDescText"
+msgstr "When enabled, this adrenaline combo covers you with a holographic projection of a rock or a part of a building"
+
+msgid "MutCrateCombo.MiniDescText"
+msgstr "When enabled, this adrenaline combo makes you smaller"
+
+msgid "MutCrateCombo.FriendlyName"
+msgstr "Bonus Combos"
+
+msgid "MutCrateCombo.Description"
+msgstr "Adds the Pint-sized combo (LLLL) and the Camouflage Combo (RRRR)."
+
+msgid "MutantMessage.YouAreMutantMessage"
+msgstr "You Have Mutated!"
+
+msgid "MutantMessage.SomeoneIsMutantMessage"
+msgstr " "
+
+msgid "MutantMessage.SomeoneIsMutantMessageTrailer"
+msgstr "Has Mutated!"
+
+msgid "MutantMessage.FFAMessage"
+msgstr "First Blood Mutates!"
+
+msgid "MutantMessage.BottomFeederMessage"
+msgstr "You Are The Bottom Feeder!"
+
+msgid "MutantMessage.NotBottomFeederMessage"
+msgstr "No Longer Bottom Feeder!"
+
+msgid "MutantNameMessage.BottomFeederMesg"
+msgstr "(BOTTOM FEEDER)"
+
+msgid "ScoreBoardLMS.LivesText"
+msgstr "LIVES"
+
+msgid "Tab_IALastManStanding.IARulesExtraLives.Caption"
+msgstr "Killing Gives Health"
+
+msgid "Tab_IALastManStanding.IARulesExtraLives.Hint"
+msgstr "When selected, a portion of the player's health is restored with each kill."
+
+msgid "Tab_IALastManStanding.IARulesLMSAllowAdrenaline.Caption"
+msgstr "Allow Adrenaline"
+
+msgid "Tab_IALastManStanding.IARulesLMSAllowAdrenaline.Hint"
+msgstr "When selected, players can use Adrenaline."
+
+msgid "Tab_IALastManStanding.IARulesLMSAllowPickups.Caption"
+msgstr "Allow Pickups"
+
+msgid "Tab_IALastManStanding.IARulesLMSAllowPickups.Hint"
+msgstr "When selected, allow normal pickups."
+
+msgid "Tab_IALastManStanding.IARulesSuperWeaps.Caption"
+msgstr "Allow Super Weapons"
+
+msgid "Tab_IALastManStanding.IARulesSuperWeaps.Hint"
+msgstr "When selected, allow super weapon pickups."
+
+msgid "Tab_IAMutant.TargetScoreString"
+msgstr "Score Limit"
+
+msgid "Tab_IAMutant.IARulesBottomFeeders.Caption"
+msgstr "Bottom Feeder"
+
+msgid "Tab_IAMutant.IARulesBottomFeeders.Hint"
+msgstr "When selected, bottom ranked player(s) can kill anyone."
+
+msgid "xLastManStandingGame.LMSPropsDisplayText[0]"
+msgstr "Camping Threshold"
+
+msgid "xLastManStandingGame.LMSPropsDisplayText[1]"
+msgstr "Camper Warning Interval"
+
+msgid "xLastManStandingGame.LMSPropsDisplayText[2]"
+msgstr "Gain Health For Kills"
+
+msgid "xLastManStandingGame.LMSPropsDisplayText[3]"
+msgstr "Allow SuperWeapons"
+
+msgid "xLastManStandingGame.LMSPropsDisplayText[4]"
+msgstr "Camper Alarm"
+
+msgid "xLastManStandingGame.LMSPropsDisplayText[5]"
+msgstr "Allow Pickups"
+
+msgid "xLastManStandingGame.LMSPropsDisplayText[6]"
+msgstr "Allow Adrenaline"
+
+msgid "xLastManStandingGame.LMSPropsDisplayText[7]"
+msgstr "Full Ammo"
+
+msgid "xLastManStandingGame.LMSPropDescText[0]"
+msgstr "Determines how long a player can stand in one spot before triggering a camper warning."
+
+msgid "xLastManStandingGame.LMSPropDescText[1]"
+msgstr "Specifies how often the camper warning is played"
+
+msgid "xLastManStandingGame.LMSPropDescText[2]"
+msgstr "If this option is enabled, a player gains health after killing another player."
+
+msgid "xLastManStandingGame.LMSPropDescText[3]"
+msgstr "If checked, super weapons are included in the player load out."
+
+msgid "xLastManStandingGame.LMSPropDescText[4]"
+msgstr "Enable this option to cause an alarm to be played if a player stands in one spot too long."
+
+msgid "xLastManStandingGame.LMSPropDescText[5]"
+msgstr "If checked, pickups will be available in the map."
+
+msgid "xLastManStandingGame.LMSPropDescText[6]"
+msgstr "If checked, adrenaline combos will be enabled."
+
+msgid "xLastManStandingGame.LMSPropDescText[7]"
+msgstr "If checked, players start with max ammo for all weapons."
+
+msgid "xLastManStandingGame.GameName"
+msgstr "Last Man Standing"
+
+msgid "xLastManStandingGame.Description"
+msgstr "Each player starts with a limited number of lives.  The goal is to be the last player left when the smoke clears."
+
+msgid "xMutantGame.MutPropText"
+msgstr "Enable BottomFeeder"
+
+msgid "xMutantGame.MutDescText"
+msgstr "If enabled, the player with the lowest score is the BottomFeeder, and can kill other players."
+
+msgid "xMutantGame.GameName"
+msgstr "Mutant"
+
+msgid "xMutantGame.Description"
+msgstr "The first player to score a frag becomes the Mutant.  Everyone else hunts the Mutant, as by killing the mutant, a player becomes the mutant, with superhuman powers.  The player with the lowest score is the Bottom Feeder.  He can also kill other players."

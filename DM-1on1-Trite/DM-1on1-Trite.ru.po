@@ -1,0 +1,30 @@
+msgid ""
+msgstr ""
+"Language: ru\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain\n"
+"Content-Transfer-Encoding: 8bit; charset=UTF-8\n"
+
+msgid "LevelInfo0.Title"
+msgstr "Trite"
+
+msgid "LevelSummary.Title"
+msgstr "Trite"
+
+msgid "LevelSummary.Description"
+msgstr "Не теряй бдительности в этом заброшенном комплексе, иначе рискуешь остыть быстрее, чем сталь, что тебя окружает..."
+
+msgid "ZoneInfo0.LocationName"
+msgstr "Зона с Осколочной пушкой"
+
+msgid "ZoneInfo1.LocationName"
+msgstr "Зона с Двойным уроном"
+
+msgid "ZoneInfo2.LocationName"
+msgstr "Комната с щитом"
+
+msgid "ZoneInfo3.LocationName"
+msgstr "Зона со Снайперской винтовкой"
+
+msgid "ZoneInfo4.LocationName"
+msgstr "Зона с Шоковой винтовкой"

@@ -1,0 +1,372 @@
+msgid ""
+msgstr ""
+"Language: en\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain\n"
+"Content-Transfer-Encoding: 8bit; charset=UTF-8\n"
+
+msgid "AssaultAmmo.ItemName"
+msgstr "Bullets"
+
+msgid "AssaultAmmoPickup.PickupMessage"
+msgstr "You got a box of grenades and bullets."
+
+msgid "AssaultRifle.Description"
+msgstr "Inexpensive and easily produced, the AR770 provides a lightweight 5.56mm combat solution that is most effective against unarmored foes. With low-to-moderate armor penetration capabilities, this rifle is best suited to a role as a light support weapon.|The optional M355 Grenade Launcher provides the punch that makes this weapon effective against heavily armored enemies.  Pick up a second assault rifle to double your fire power."
+
+msgid "AssaultRifle.ItemName"
+msgstr "Assault Rifle"
+
+msgid "AssaultRiflePickup.PickupMessage"
+msgstr "You got the Assault Rifle."
+
+msgid "BallAmmo.ItemName"
+msgstr "BallAmmo"
+
+msgid "BallLauncher.ItemName"
+msgstr "Ball Launcher"
+
+msgid "BioAmmo.ItemName"
+msgstr "Bio-Rifle Goop"
+
+msgid "BioAmmoPickup.PickupMessage"
+msgstr "You picked up some Bio-Rifle ammo"
+
+msgid "BioRifle.Description"
+msgstr "The GES BioRifle continues to be one of the most controversial weapons in the Tournament. Loved by some, loathed by others, the BioRifle has long been the subject of debate over its usefulness.||Some Tournament purists argue that it is the equivalent of a cowardly minefield. Others argue that it enhances the tactical capabilities of defensive combatants.|Despite the debate, the weapon provides rapid-fire wide-area coverage in primary firing mode, and a single-fire variable payload secondary firing mode. In layman's terms, this equates to being able to pepper an area with small globs of Biosludge, or launch one large glob at the target."
+
+msgid "BioRifle.ItemName"
+msgstr "Bio-Rifle"
+
+msgid "BioRiflePickup.PickupMessage"
+msgstr "You got the Bio-Rifle"
+
+msgid "DamTypeAssaultBullet.DeathString"
+msgstr "%o was ventilated by %k's assault rifle."
+
+msgid "DamTypeAssaultBullet.FemaleSuicide"
+msgstr "%o assaulted herself."
+
+msgid "DamTypeAssaultBullet.MaleSuicide"
+msgstr "%o assaulted himself."
+
+msgid "DamTypeAssaultGrenade.DeathString"
+msgstr "%o tried to juggle %k's grenade."
+
+msgid "DamTypeAssaultGrenade.FemaleSuicide"
+msgstr "%o jumped on her own grenade."
+
+msgid "DamTypeAssaultGrenade.MaleSuicide"
+msgstr "%o jumped on his own grenade."
+
+msgid "DamTypeBioGlob.DeathString"
+msgstr "%o was slimed by %k's bio-rifle."
+
+msgid "DamTypeBioGlob.FemaleSuicide"
+msgstr "%o was slimed by her own goop."
+
+msgid "DamTypeBioGlob.MaleSuicide"
+msgstr "%o was slimed by his own goop."
+
+msgid "DamTypeFlakChunk.DeathString"
+msgstr "%o was shredded by %k's flak cannon."
+
+msgid "DamTypeFlakChunk.FemaleSuicide"
+msgstr "%o was perforated by her own flak."
+
+msgid "DamTypeFlakChunk.MaleSuicide"
+msgstr "%o was perforated by his own flak."
+
+msgid "DamTypeFlakShell.DeathString"
+msgstr "%o was ripped to shreds by %k's shrapnel."
+
+msgid "DamTypeFlakShell.FemaleSuicide"
+msgstr "%o blew herself up with a flak shell."
+
+msgid "DamTypeFlakShell.MaleSuicide"
+msgstr "%o blew himself up with a flak shell."
+
+msgid "DamTypeIonBlast.DeathString"
+msgstr "%o was OBLITERATED by %k!"
+
+msgid "DamTypeIonBlast.FemaleSuicide"
+msgstr "%o was OBLITERATED"
+
+msgid "DamTypeIonBlast.MaleSuicide"
+msgstr "%o was OBLITERATED"
+
+msgid "DamTypeLinkPlasma.DeathString"
+msgstr "%o was served an extra helping of %k's plasma."
+
+msgid "DamTypeLinkPlasma.FemaleSuicide"
+msgstr "%o fried herself with her own plasma blast."
+
+msgid "DamTypeLinkPlasma.MaleSuicide"
+msgstr "%o fried himself with his own plasma blast."
+
+msgid "DamTypeLinkShaft.DeathString"
+msgstr "%o was carved up by %k's green shaft."
+
+msgid "DamTypeLinkShaft.FemaleSuicide"
+msgstr "%o shafted herself."
+
+msgid "DamTypeLinkShaft.MaleSuicide"
+msgstr "%o shafted himself."
+
+msgid "DamTypeMinigunBullet.DeathString"
+msgstr "%o was mowed down by %k's minigun."
+
+msgid "DamTypeMinigunBullet.FemaleSuicide"
+msgstr "%o turned the minigun on herself."
+
+msgid "DamTypeMinigunBullet.MaleSuicide"
+msgstr "%o turned the minigun on himself."
+
+msgid "DamTypeRedeemer.DeathString"
+msgstr "%o was PULVERIZED by %k!"
+
+msgid "DamTypeRedeemer.FemaleSuicide"
+msgstr "%o was PULVERIZED!"
+
+msgid "DamTypeRedeemer.MaleSuicide"
+msgstr "%o was PULVERIZED!"
+
+msgid "DamTypeRocket.DeathString"
+msgstr "%o rode %k's rocket into oblivion."
+
+msgid "DamTypeRocket.FemaleSuicide"
+msgstr "%o fired her rocket prematurely."
+
+msgid "DamTypeRocket.MaleSuicide"
+msgstr "%o fired his rocket prematurely."
+
+msgid "DamTypeShieldImpact.DeathString"
+msgstr "%o was pulverized by %k's shield gun."
+
+msgid "DamTypeShieldImpact.FemaleSuicide"
+msgstr "%o threw her weight around once too often."
+
+msgid "DamTypeShieldImpact.MaleSuicide"
+msgstr "%o threw his weight around once too often."
+
+msgid "DamTypeShockBall.DeathString"
+msgstr "%o was wasted by %k's shock core."
+
+msgid "DamTypeShockBall.FemaleSuicide"
+msgstr "%o snuffed herself with the shock core."
+
+msgid "DamTypeShockBall.MaleSuicide"
+msgstr "%o snuffed himself with the shock core."
+
+msgid "DamTypeShockBeam.DeathString"
+msgstr "%o was fatally enlightened by %k's shock beam."
+
+msgid "DamTypeShockBeam.FemaleSuicide"
+msgstr "%o somehow managed to shoot herself with the shock rifle."
+
+msgid "DamTypeShockBeam.MaleSuicide"
+msgstr "%o somehow managed to shoot himself with the shock rifle."
+
+msgid "DamTypeShockCombo.DeathString"
+msgstr "%o couldn't avoid the blast from %k's shock combo."
+
+msgid "DamTypeShockCombo.FemaleSuicide"
+msgstr "%o made a tactical error with her shock combo."
+
+msgid "DamTypeShockCombo.MaleSuicide"
+msgstr "%o made a tactical error with his shock combo."
+
+msgid "DamTypeSniperHeadShot.DeathString"
+msgstr "%o's cranium was made extra crispy by %k's lightning gun."
+
+msgid "DamTypeSniperHeadShot.FemaleSuicide"
+msgstr "%o violated the laws of space-time and sniped herself."
+
+msgid "DamTypeSniperHeadShot.MaleSuicide"
+msgstr "%o violated the laws of space-time and sniped himself."
+
+msgid "DamTypeSniperShot.DeathString"
+msgstr "%o rode %k's lightning."
+
+msgid "DamTypeSniperShot.FemaleSuicide"
+msgstr "%o had an electrifying experience."
+
+msgid "DamTypeSniperShot.MaleSuicide"
+msgstr "%o had an electrifying experience."
+
+msgid "DamTypeTeleFrag.DeathString"
+msgstr "%o had their atoms scattered by %k."
+
+msgid "DamTypeTeleFrag.FemaleSuicide"
+msgstr "%o tried to go where no woman has gone before."
+
+msgid "DamTypeTeleFrag.MaleSuicide"
+msgstr "%o tried to go where no man has gone before."
+
+msgid "FlakAmmo.ItemName"
+msgstr "Flak Shells"
+
+msgid "FlakAmmoPickup.PickupMessage"
+msgstr "You picked up 10 Flak Shells."
+
+msgid "FlakCannon.Description"
+msgstr "Trident Defensive Technologies Series 7 Flechette Cannon has been taken to the next step in evolution with the production of the Mk3 \"Negotiator\". The ionized flechettes are capable of delivering second and third-degree burns to organic tissue, cauterizing the wound instantly.||Payload delivery is achieved via one of two methods: ionized flechettes launched in a spread pattern directly from the barrel; or via fragmentation grenades that explode on impact, radiating flechettes in all directions."
+
+msgid "FlakCannon.ItemName"
+msgstr "Flak Cannon"
+
+msgid "FlakCannonPickup.PickupMessage"
+msgstr "You got the Flak Cannon."
+
+msgid "GrenadeAmmo.ItemName"
+msgstr "Grenades"
+
+msgid "LinkAmmo.ItemName"
+msgstr "Link Ammo"
+
+msgid "LinkAmmoPickup.PickupMessage"
+msgstr "You picked up link charges."
+
+msgid "LinkGun.Description"
+msgstr "Riordan Dynamic Weapon Systems combines the best of weapon design in the Advanced Plasma Rifle v23, commonly known as the Link Gun.|While the primary firing mode of the Link remains the same as its plasma-firing predecessor, the secondary cutting torch has been replaced with a switchable energy matrix. Upon contacting a teammate, it converts to a harmless carrier stream, offloading energy from the onboard cells to boost the output of any targeted player also using the Link.|It should be noted that while players are boosting a teammate, they are unable to defend themselves from attack."
+
+msgid "LinkGun.ItemName"
+msgstr "Link Gun"
+
+msgid "LinkGunPickup.PickupMessage"
+msgstr "You got the Link Gun."
+
+msgid "Minigun.Description"
+msgstr "The Schultz-Metzger T23-A 23mm rotary cannon is capable of firing both high-velocity caseless ammunition and cased rounds. With an unloaded weight of only 8 kilograms, the T23 is portable and maneuverable, easily worn across the back when employing the optional carrying strap.|The T23-A is the rotary cannon of choice for the discerning soldier."
+
+msgid "Minigun.ItemName"
+msgstr "Minigun"
+
+msgid "MinigunAmmo.ItemName"
+msgstr "Bullets"
+
+msgid "MinigunAmmoPickup.PickupMessage"
+msgstr "You picked up 50 bullets."
+
+msgid "MinigunPickup.PickupMessage"
+msgstr "You got the Minigun."
+
+msgid "MutArena.ArenaDisplayText"
+msgstr "Arena Weapon"
+
+msgid "MutArena.ArenaDescText"
+msgstr "Determines which weapon will be used in the arena match"
+
+msgid "MutArena.FriendlyName"
+msgstr "Arena"
+
+msgid "MutArena.Description"
+msgstr "Replace weapons and ammo in map."
+
+msgid "MutNoSuperWeapon.FriendlyName"
+msgstr "No SuperWeapons"
+
+msgid "MutNoSuperWeapon.Description"
+msgstr "SuperWeapon pickups are removed from the map."
+
+msgid "Painter.Description"
+msgstr "The Ion Painter seems innocuous enough at first glance, emitting a harmless low-power laser beam when the primary firing mode is engaged. Several seconds later a multi-gigawatt orbital ion cannon fires on the target, neutralizing any combatants in the vicinity.||The Ion Painter is a remote targeting device used to orient and fire the VAPOR Ion Cannon. The Ion Painter offers increased targeting accuracy via its telescopic sight, easily activated by the secondary fire mode of the weapon.|Once the Ion Painter has been used to designate a target it is highly recommended that the user put considerable distance between themselves and the weapon's area of effect."
+
+msgid "Painter.ItemName"
+msgstr "Ion Painter"
+
+msgid "PainterPickup.PickupMessage"
+msgstr "You got the Ion Painter."
+
+msgid "Redeemer.Description"
+msgstr "The first time you witness this miniature nuclear device in action, you'll agree it is the most powerful weapon in the Tournament.|Launch a slow-moving but utterly devastating missile with the primary fire; but make sure you're out of the Redeemer's impressive blast radius before it impacts. The secondary fire allows you to guide the nuke yourself with a rocket's-eye view.||Keep in mind, however, that you are vulnerable to attack when steering the Redeemer's projectile. Due to the extreme bulkiness of its ammo, the Redeemer is exhausted after a single shot."
+
+msgid "Redeemer.ItemName"
+msgstr "Redeemer"
+
+msgid "RedeemerAmmo.ItemName"
+msgstr "Redeemer Ammo"
+
+msgid "RedeemerPickup.PickupMessage"
+msgstr "You got the Redeemer."
+
+msgid "RocketAmmo.ItemName"
+msgstr "Rockets"
+
+msgid "RocketAmmoPickup.PickupMessage"
+msgstr "You picked up a rocket pack."
+
+msgid "RocketLauncher.Description"
+msgstr "The Trident Tri-barrel Rocket Launcher is extremely popular among competitors who enjoy more bang for their buck.|The rotating rear loading barrel design allows for both single- and multi-warhead launches, letting you place up to three dumb fire rockets on target.|The warheads are designed to deliver maximum concussive force to the target and surrounding area upon detonation."
+
+msgid "RocketLauncher.ItemName"
+msgstr "Rocket Launcher"
+
+msgid "RocketLauncherPickup.PickupMessage"
+msgstr "You got the Rocket Launcher."
+
+msgid "ShieldAmmo.ItemName"
+msgstr "Shield"
+
+msgid "ShieldGun.Description"
+msgstr "The Kemphler DD280 Riot Control Device has the ability to resist and reflect incoming projectiles and energy beams. The plasma wave inflicts massive damage, rupturing tissue, pulverizing organs, and flooding the bloodstream with dangerous gas bubbles.||This weapon may be intended for combat at close range, but when wielded properly should be considered as dangerous as any other armament in your arsenal."
+
+msgid "ShieldGun.ItemName"
+msgstr "Shield Gun"
+
+msgid "ShieldGunPickup.PickupMessage"
+msgstr "You got the Shield Gun."
+
+msgid "ShockAmmo.ItemName"
+msgstr "Shock Core"
+
+msgid "ShockAmmoPickup.PickupMessage"
+msgstr "You picked up a Shock Core."
+
+msgid "ShockRifle.Description"
+msgstr "The ASMD Shock Rifle has changed little since its incorporation into the Tournaments. The ASMD sports two firing modes capable of acting in concert to neutralize opponents in a devastating shockwave.||This combination attack is achieved when the weapon operator utilizes the secondary fire mode to deliver a charge of seeded plasma to the target.|Once the slow-moving plasma charge is within range of the target, the weapon operator may fire the photon beam into the plasma core, releasing the explosive energy of the anti-photons contained within the plasma's EM field."
+
+msgid "ShockRifle.ItemName"
+msgstr "Shock Rifle"
+
+msgid "ShockRiflePickup.PickupMessage"
+msgstr "You got the Shock Rifle."
+
+msgid "SniperAmmo.ItemName"
+msgstr "Lightning Charges"
+
+msgid "SniperAmmoPickup.PickupMessage"
+msgstr "You picked up lightning ammo."
+
+msgid "SniperRifle.Description"
+msgstr "The Lightning Gun is a high-power energy rifle capable of ablating even the heaviest carapace armor. Acquisition of a target at long range requires a steady hand, but the anti-jitter effect of the optical system reduces the weapon's learning curve significantly. Once the target has been acquired, the operator depresses the trigger, painting a proton 'patch' on the target. Milliseconds later the rifle emits a high voltage arc of electricity, which seeks out the charge differential and annihilates the target."
+
+msgid "SniperRifle.ItemName"
+msgstr "Lightning Gun"
+
+msgid "SniperRiflePickup.PickupMessage"
+msgstr "You got the Lightning Gun."
+
+msgid "SuperShockRifle.ItemName"
+msgstr "Super Shock Rifle"
+
+msgid "SuperShockRiflePickup.PickupMessage"
+msgstr "You got the Super Shock Rifle."
+
+msgid "TransAmmo.ItemName"
+msgstr "TransLauncher"
+
+msgid "Translauncher.Description"
+msgstr "The Translocator was originally designed by Liandri Corporation's R&D sector to facilitate the rapid recall of miners during tunnel collapses. However, rapid deresolution and reconstitution can have several unwelcome effects, including increases in aggression and paranoia.||In order to prolong the careers of today's contenders, limits have been placed on Translocator use in the lower-ranked leagues. The latest iteration of the Translocator features a remotely operated camera, exceptionally useful when scouting out areas of contention.|It should be noted that while viewing the camera's surveillance output, the user is effectively blind to their immediate surroundings."
+
+msgid "Translauncher.ItemName"
+msgstr "Translocator"
+
+msgid "Transpickup.PickupMessage"
+msgstr "You got the Translocator."
+
+msgid "WeaponLocker.LockerString"
+msgstr "Weapon Locker"
+
+msgid "WeaponLocker.PickupMessage"
+msgstr "You loaded up at a weapon locker."

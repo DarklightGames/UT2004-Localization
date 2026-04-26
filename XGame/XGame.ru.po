@@ -1,0 +1,1266 @@
+msgid ""
+msgstr ""
+"Language: ru\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain\n"
+"Content-Transfer-Encoding: 8bit; charset=UTF-8\n"
+
+msgid "Public.Object.Name"
+msgstr "XGame.RobotVoice"
+
+msgid "Public.Object.Class"
+msgstr "Class"
+
+msgid "Public.Object.MetaClass"
+msgstr "XGame.xVoicePack"
+
+msgid "AlienFemaleVoice.TauntString[21]"
+msgstr "Отлижи"
+
+msgid "AlienFemaleVoice.TauntString[22]"
+msgstr "Кэмпер!"
+
+msgid "AlienFemaleVoice.TauntString[23]"
+msgstr "Придурок!"
+
+msgid "AlienFemaleVoice.TauntString[24]"
+msgstr "Спаммер!"
+
+msgid "AlienFemaleVoice.TauntString[25]"
+msgstr "Лох"
+
+msgid "AlienFemaleVoice.TauntString[26]"
+msgstr "Не беси меня"
+
+msgid "AlienFemaleVoice.TauntString[27]"
+msgstr "Мудила!"
+
+msgid "AlienFemaleVoice.VoicePackName"
+msgstr "Женский (Инопланетянин)"
+
+msgid "AlienMaleVoice.TauntString[21]"
+msgstr "Отсоси"
+
+msgid "AlienMaleVoice.TauntString[22]"
+msgstr "Кэмпер"
+
+msgid "AlienMaleVoice.TauntString[23]"
+msgstr "Придурок!"
+
+msgid "AlienMaleVoice.TauntString[24]"
+msgstr "Спаммер!"
+
+msgid "AlienMaleVoice.TauntString[25]"
+msgstr "Лох"
+
+msgid "AlienMaleVoice.TauntString[26]"
+msgstr "Не беси меня"
+
+msgid "AlienMaleVoice.TauntString[27]"
+msgstr "Мудила!"
+
+msgid "AlienMaleVoice.VoicePackName"
+msgstr "Мужской (Инопланетянин)"
+
+msgid "BloodRites.ChallengeName"
+msgstr "Кровавый обряд"
+
+msgid "BloodRites.ChallengeDescription"
+msgstr "Вызовите одного из членов вражеской команды на поединок."
+
+msgid "BossDM.GameName"
+msgstr "Чемпионат"
+
+msgid "CLOnslaught.EntryLabels"
+msgstr "("Сбил и смылся", "Дорожное убийство", "Стрельба на ходу", "Рыцарь дорог", "Плавление реактора", "Бойня на колёсах")"
+
+msgid "ChallengeGame.msgGotChallenged"
+msgstr "Нам бросили вызов"
+
+msgid "ChallengeGame.msgWeChallenged"
+msgstr "Мы бросили вызов"
+
+msgid "ChallengeGame.msgFor"
+msgstr "ради"
+
+msgid "ChampRosterFinal.TeamName"
+msgstr "Матч чемпионата"
+
+msgid "ChampRosterSemiFinal.TeamName"
+msgstr "Матч чемпионата"
+
+msgid "ComboBerserk.ExecMessage"
+msgstr "Берсерк!"
+
+msgid "ComboDefensive.ExecMessage"
+msgstr "Регенерация!"
+
+msgid "ComboInvis.ExecMessage"
+msgstr "Невидимость!"
+
+msgid "ComboSpeed.ExecMessage"
+msgstr "Скорость!"
+
+msgid "DMRosterBeatTeam.TeamName"
+msgstr "Бой насмерть"
+
+msgid "DMRosterGael.TeamName"
+msgstr "Бой насмерть"
+
+msgid "DMRosterLeviathan.TeamName"
+msgstr "Бой насмерть"
+
+msgid "DMRosterOceanic.TeamName"
+msgstr "Бой насмерть"
+
+msgid "DMRosterTrainingDay.TeamName"
+msgstr "Бой насмерть"
+
+msgid "DamTypeIonVolume.DeathString"
+msgstr "%k СТЁРТ В ПОРОШОК %o!"
+
+msgid "DamTypeIonVolume.FemaleSuicide"
+msgstr "%o РАСЩЕПИЛАСЬ!"
+
+msgid "DamTypeIonVolume.MaleSuicide"
+msgstr "%o РАСЩЕПИЛСЯ!"
+
+msgid "InstagibCTF.ZoomDisplayText"
+msgstr "Разрешить приближение"
+
+msgid "InstagibCTF.ZoomDescText"
+msgstr "Винтовки в режиме мгновенной смерти (Instagib) оснащаются снайперскими прицелами"
+
+msgid "InstagibCTF.GameName"
+msgstr "Захват флага (Instagib)"
+
+msgid "InstagibCTF.Description"
+msgstr "Захват флага с мгновенной смертью! Ваша команда должна захватывать флаги, забирая их с вражеской базы и доставляя к своему флагу.  Если несущий флаг игрок погибает, флаг падает на землю, и его может подобрать любой участник.  Если ваш флаг украден, его необходимо вернуть (коснувшись его после того, как он будет брошен), прежде чем ваша команда сможет заработать очко."
+
+msgid "IonCannonKillWarning.CountDownTrailer"
+msgstr "..."
+
+msgid "IonCannonKillWarning.WarningString"
+msgstr "На вас нацелен орбитальный ионный спутник!"
+
+msgid "JuggFemaleVoice.TauntString[12]"
+msgstr "О, ДА!"
+
+msgid "JuggFemaleVoice.TauntString[13]"
+msgstr "Тебя поимели!"
+
+msgid "JuggFemaleVoice.TauntString[21]"
+msgstr "Жизнь боль, когда ХП ноль"
+
+msgid "JuggFemaleVoice.TauntString[22]"
+msgstr "В яблочко!"
+
+msgid "JuggFemaleVoice.TauntString[23]"
+msgstr "Готов к отправке в морг"
+
+msgid "JuggFemaleVoice.TauntString[24]"
+msgstr "Ну и мерзость"
+
+msgid "JuggFemaleVoice.TauntString[25]"
+msgstr "Тебе бы в доноры, а не в снайперы"
+
+msgid "JuggFemaleVoice.TauntString[26]"
+msgstr "Днище"
+
+msgid "JuggFemaleVoice.TauntString[27]"
+msgstr "Отлижи!"
+
+msgid "JuggFemaleVoice.OtherString[6]"
+msgstr "Тут никого нет! (%l)"
+
+msgid "JuggFemaleVoice.OtherString[32]"
+msgstr "Я ног не чувствую"
+
+msgid "JuggFemaleVoice.OtherString[33]"
+msgstr "Меткий выстрел!"
+
+msgid "JuggFemaleVoice.VoicePackName"
+msgstr "Женский (Джаггернаут)"
+
+msgid "JuggMaleVoice.TauntString[21]"
+msgstr "Жизнь боль, когда ХП ноль"
+
+msgid "JuggMaleVoice.TauntString[22]"
+msgstr "Прямо в яблочко!"
+
+msgid "JuggMaleVoice.TauntString[23]"
+msgstr "Готов к отправке в морг"
+
+msgid "JuggMaleVoice.TauntString[24]"
+msgstr "Ну и мерзость"
+
+msgid "JuggMaleVoice.TauntString[25]"
+msgstr "Тебе бы в доноры, а не в снайперы"
+
+msgid "JuggMaleVoice.TauntString[26]"
+msgstr "Днище"
+
+msgid "JuggMaleVoice.OtherString[32]"
+msgstr "Я ног не чувствую"
+
+msgid "JuggMaleVoice.OtherString[33]"
+msgstr "Меткий выстрел"
+
+msgid "JuggMaleVoice.VoicePackName"
+msgstr "Мужской (Джаггернаут)"
+
+msgid "LavaVolume.LocationName"
+msgstr "в лаве"
+
+msgid "ManoEMano.ChallengeName"
+msgstr "Дуэль капитанов"
+
+msgid "ManoEMano.ChallengeDescription"
+msgstr "Матч 1 на 1 против лидера вражеской команды."
+
+msgid "MercFemaleVoice.TauntString[12]"
+msgstr "О, ДА!"
+
+msgid "MercFemaleVoice.TauntString[13]"
+msgstr "Тебя поимели!"
+
+msgid "MercFemaleVoice.TauntString[21]"
+msgstr "Шустрее надо нагибаться"
+
+msgid "MercFemaleVoice.TauntString[22]"
+msgstr "Стой смирно, баклан"
+
+msgid "MercFemaleVoice.TauntString[23]"
+msgstr "Срань Господня"
+
+msgid "MercFemaleVoice.TauntString[24]"
+msgstr "Стой смирно, я закончу быстро"
+
+msgid "MercFemaleVoice.TauntString[25]"
+msgstr "Убить их всех"
+
+msgid "MercFemaleVoice.TauntString[26]"
+msgstr "Пришил!"
+
+msgid "MercFemaleVoice.TauntString[27]"
+msgstr "Даже не близко"
+
+msgid "MercFemaleVoice.TauntString[28]"
+msgstr "Отойди"
+
+msgid "MercFemaleVoice.TauntString[29]"
+msgstr "Выкуси"
+
+msgid "MercFemaleVoice.TauntString[30]"
+msgstr "В следующий раз сними с предохранителя"
+
+msgid "MercFemaleVoice.TauntAbbrev[24]"
+msgstr "Не дёргайся"
+
+msgid "MercFemaleVoice.OtherString[6]"
+msgstr "Тут никого нет! (%l)"
+
+msgid "MercFemaleVoice.OtherString[32]"
+msgstr "Не дурно"
+
+msgid "MercFemaleVoice.VoicePackName"
+msgstr "Женский (Наёмник)"
+
+msgid "MercMaleVoice.TauntString[21]"
+msgstr "Шустрее надо нагибаться"
+
+msgid "MercMaleVoice.TauntString[22]"
+msgstr "Стой смирно, баклан"
+
+msgid "MercMaleVoice.TauntString[23]"
+msgstr "Срань Господня"
+
+msgid "MercMaleVoice.TauntString[24]"
+msgstr "Стой смирно, я закончу быстро"
+
+msgid "MercMaleVoice.TauntString[25]"
+msgstr "Убить их всех"
+
+msgid "MercMaleVoice.TauntString[26]"
+msgstr "Пришил!"
+
+msgid "MercMaleVoice.TauntString[27]"
+msgstr "Даже не близко"
+
+msgid "MercMaleVoice.TauntString[28]"
+msgstr "Отойди"
+
+msgid "MercMaleVoice.TauntString[29]"
+msgstr "Выкуси"
+
+msgid "MercMaleVoice.TauntString[30]"
+msgstr "В следующий раз сними с предохранителя"
+
+msgid "MercMaleVoice.TauntString[31]"
+msgstr "Уж больно быстро ты кончился"
+
+msgid "MercMaleVoice.TauntAbbrev[24]"
+msgstr "Не дёргайся"
+
+msgid "MercMaleVoice.OtherString[32]"
+msgstr "Не дурно"
+
+msgid "MercMaleVoice.VoicePackName"
+msgstr "Мужской (Наёмник)"
+
+msgid "MultiKillMessage.KillString[0]"
+msgstr "Двойное убийство!"
+
+msgid "MultiKillMessage.KillString[1]"
+msgstr "Мульти-убийство!"
+
+msgid "MultiKillMessage.KillString[2]"
+msgstr "Мега-убийство!"
+
+msgid "MultiKillMessage.KillString[3]"
+msgstr "УЛЬТРАНАСИЛИЕ"
+
+msgid "MultiKillMessage.KillString[4]"
+msgstr "М О Н С Т Р У О З Н О !!!"
+
+msgid "MultiKillMessage.KillString[5]"
+msgstr "Н Е М Ы С Л И М О !!!"
+
+msgid "MultiKillMessage.KillString[6]"
+msgstr "С Р А Н Ь  Г О С П О Д Н Я !"
+
+msgid "MutFastWeapSwitch.FriendlyName"
+msgstr "Как в UT2003"
+
+msgid "MutFastWeapSwitch.Description"
+msgstr "Быстрая смена оружия и усиленные уклонения как в UT2003."
+
+msgid "MutInstaGib.TranslocDisplayText"
+msgstr "Разрешить Транслокатор"
+
+msgid "MutInstaGib.BoostDisplayText"
+msgstr "Разрешить ускорение напарников"
+
+msgid "MutInstaGib.TranslocDescText"
+msgstr "Игроки получают Транслокатор в свой инвентарь."
+
+msgid "MutInstaGib.BoostDescText"
+msgstr "В режиме мгновенное убийство (Instagib) позволяет стрелять в своих напарников, чтобы подбросить их вверх или придать им мощное ускорение. Поскольку в этом режиме выстрел обычно смертелен, при включении этой опции урон по своим отключается, заменяясь на физический импульс."
+
+msgid "MutInstaGib.FriendlyName"
+msgstr "Мгновенное убийство (InstaGib)"
+
+msgid "MutInstaGib.Description"
+msgstr "Смертельный бой с модифицированными шоковыми винтовками, убивающими с одного попадания."
+
+msgid "MutNoAdrenaline.FriendlyName"
+msgstr "Без адреналина"
+
+msgid "MutNoAdrenaline.Description"
+msgstr "Адреналин удалён с карты (капсулы, которые игрок подбирает с земли)."
+
+msgid "MutQuadJump.FriendlyName"
+msgstr "Квадропрыжок"
+
+msgid "MutQuadJump.Description"
+msgstr "Когда двойного недостаточно."
+
+msgid "MutRegen.FriendlyName"
+msgstr "Регенерация"
+
+msgid "MutRegen.Description"
+msgstr "Все игроки регенерируются."
+
+msgid "MutSlomoDeath.FriendlyName"
+msgstr "Трупы в слоу-мо"
+
+msgid "MutSlomoDeath.Description"
+msgstr "После смерти торопиться уже некуда."
+
+msgid "MutSpeciesStats.FriendlyName"
+msgstr "Видовое разнообразие"
+
+msgid "MutSpeciesStats.Description"
+msgstr "Каждая раса обладает уникальными физиологическими и боевыми характеристиками (количество здровья, скорость, размер хитбокса)."
+
+msgid "MutUDamageReward.FriendlyName"
+msgstr "Вдвойне приятно"
+
+msgid "MutUDamageReward.Description"
+msgstr "Неизрасходованный 'Усилитель' (UDamage - двойной урон) выпадает из игрока в момент его гибели."
+
+msgid "MutVampire.FriendlyName"
+msgstr "Вампиризм"
+
+msgid "MutVampire.Description"
+msgstr "Урон по противнику восстанавливает часть вашего здровья."
+
+msgid "MutZoomInstagib.FriendlyName"
+msgstr "Instagib с прицелом"
+
+msgid "MutZoomInstagib.Description"
+msgstr "Мгновенные убийства из шоковых винтовок через снайперский прицел."
+
+msgid "NightFemaleVoice.TauntString[12]"
+msgstr "О, ДА!"
+
+msgid "NightFemaleVoice.TauntString[13]"
+msgstr "Тебя поимели!"
+
+msgid "NightFemaleVoice.TauntString[21]"
+msgstr "Свежее мясо"
+
+msgid "NightFemaleVoice.TauntString[22]"
+msgstr "Я переломлю твой хребет"
+
+msgid "NightFemaleVoice.TauntString[23]"
+msgstr "Я поглощу твою душу"
+
+msgid "NightFemaleVoice.TauntString[24]"
+msgstr "Твоя душа обречена"
+
+msgid "NightFemaleVoice.TauntString[25]"
+msgstr "Узри своего палача"
+
+msgid "NightFemaleVoice.TauntString[26]"
+msgstr "Имя мне - смерть"
+
+msgid "NightFemaleVoice.TauntString[27]"
+msgstr "Не нужно слёз, пожалуйста. Не стоит попусту тратить такие страдания!"
+
+msgid "NightFemaleVoice.TauntString[28]"
+msgstr "Страдание очистит твой дух"
+
+msgid "NightFemaleVoice.TauntAbbrev[27]"
+msgstr "Не нужно слёз, пожалуйста..."
+
+msgid "NightFemaleVoice.OtherString[6]"
+msgstr "Тут никого нет! (%l)"
+
+msgid "NightFemaleVoice.VoicePackName"
+msgstr "Женский (Кошмар)"
+
+msgid "NightMaleVoice.TauntString[21]"
+msgstr "Свежее мясо"
+
+msgid "NightMaleVoice.TauntString[22]"
+msgstr "Я переломлю твой хребет"
+
+msgid "NightMaleVoice.TauntString[23]"
+msgstr "Я поглощу твою душу"
+
+msgid "NightMaleVoice.TauntString[24]"
+msgstr "Твоя душа обречена"
+
+msgid "NightMaleVoice.TauntString[25]"
+msgstr "Узри своего палача"
+
+msgid "NightMaleVoice.TauntString[26]"
+msgstr "Имя мне - смерть"
+
+msgid "NightMaleVoice.TauntString[27]"
+msgstr "Не нужно слёз, пожалуйста. Не стоит попусту тратить такие страдания!"
+
+msgid "NightMaleVoice.TauntString[28]"
+msgstr "Страдание очистит твой дух"
+
+msgid "NightMaleVoice.TauntAbbrev[27]"
+msgstr "Не нужно слёз, пожалуйста...!"
+
+msgid "NightMaleVoice.VoicePackName"
+msgstr "Мужской (Кошмар)"
+
+msgid "PhantomBloodReavers.TeamDescription"
+msgstr "Blood Reavers - это организация наёмников и бывших военных специалистов, которых интересуют лишь слава и богатство. Они стремятся выиграть Турнир ради главного приза: практически безграничной власти и денег."
+
+msgid "PhantomBloodReavers.TeamName"
+msgstr "Blood Reavers"
+
+msgid "PhantomDarkPhalanx.TeamDescription"
+msgstr "Отряд доблестных ветеранов и военных экспертов. Пройдя через горнило войны людей против расы Скаарджей, бойцы Dark Phalanx стремятся к новой славе на аренах Турнира."
+
+msgid "PhantomDarkPhalanx.TeamName"
+msgstr "Dark Phalanx"
+
+msgid "PhantomEpic.TeamDescription"
+msgstr "Основанная в 1991 году, компания Epic долгое время была пионером в создании крутых игр для ПК, новых бизнес-моделей и определяющих индустрию игровых технологий. Epic была основана Тимом Суини (Jill of the Jungle, Unreal), к которому вскоре присоединились Марк Рейн (вице-президент по маркетингу), Джеймс Шмальц (Epic Pinball, Extreme Pinball, Unreal) и Клифф Блезински (Jazz Jackrabbit, Unreal)."
+
+msgid "PhantomEpic.TeamName"
+msgstr "Epic Games, Inc."
+
+msgid "PhantomNecrisBlackLegion.TeamDescription"
+msgstr "Группа могущественный ассасинов Necris Phayder стремится установить своё господство на Турнире."
+
+msgid "PhantomNecrisBlackLegion.TeamName"
+msgstr "Necris Black Legion"
+
+msgid "PhantomRawSteel.TeamDescription"
+msgstr "Только мужчины допускаются в команду 'Ржавая Сталь'. Это сочетание человеческих мускулов и литого металла, ставящее силу и власть выше других достоинств."
+
+msgid "PhantomRawSteel.TeamName"
+msgstr "Raw Steel"
+
+msgid "RobotVoice.TauntString[21]"
+msgstr "Умри, человек"
+
+msgid "RobotVoice.TauntString[22]"
+msgstr "Быстрее, сильнее, совершеннее"
+
+msgid "RobotVoice.TauntString[23]"
+msgstr "Бойся меня"
+
+msgid "RobotVoice.TauntString[24]"
+msgstr "Плоть - дефект конструкции"
+
+msgid "RobotVoice.TauntString[25]"
+msgstr "Моя победа, твоя смерть"
+
+msgid "RobotVoice.TauntString[26]"
+msgstr "Неприемлемо"
+
+msgid "RobotVoice.TauntString[27]"
+msgstr "Вредоносный процесс завершён"
+
+msgid "RobotVoice.TauntString[28]"
+msgstr "Узри моё совершенство"
+
+msgid "RobotVoice.TauntString[29]"
+msgstr "Нужно повысить сложность - слишком просто"
+
+msgid "RobotVoice.TauntString[30]"
+msgstr "Слишком лёгкая добыча"
+
+msgid "RobotVoice.TauntString[31]"
+msgstr "Твой софт - дерьмо"
+
+msgid "RobotVoice.OtherString[32]"
+msgstr "Перераспределение ресурсов системы"
+
+msgid "RobotVoice.OtherString[33]"
+msgstr "Быстро адаптируешься"
+
+msgid "RobotVoice.VoicePackName"
+msgstr "Робот"
+
+msgid "SPECIES_Alien.SpeciesName"
+msgstr "Инопланетянин"
+
+msgid "SPECIES_Alien.TauntAnimNames[8]"
+msgstr "Виляние хвостом"
+
+msgid "SPECIES_Alien.TauntAnimNames[9]"
+msgstr "Проверка оружия"
+
+msgid "SPECIES_Alien.TauntAnimNames[10]"
+msgstr "Вольно"
+
+msgid "SPECIES_Alien.TauntAnimNames[11]"
+msgstr "360"
+
+msgid "SPECIES_Bot.SpeciesName"
+msgstr "Робот"
+
+msgid "SPECIES_Bot.TauntAnimNames[8]"
+msgstr "Кому добавки?"
+
+msgid "SPECIES_Egypt.SpeciesName"
+msgstr "Египтянин"
+
+msgid "SPECIES_Jugg.SpeciesName"
+msgstr "Джаггернаут"
+
+msgid "SPECIES_Jugg.TauntAnimNames[7]"
+msgstr "Играть мышцами"
+
+msgid "SPECIES_Jugg.TauntAnimNames[8]"
+msgstr "Растаптывание"
+
+msgid "SPECIES_Jugg.TauntAnimNames[9]"
+msgstr "Почесать задницу"
+
+msgid "SPECIES_Jugg.TauntAnimNames[10]"
+msgstr "Показать задницу"
+
+msgid "SPECIES_Jugg.TauntAnimNames[11]"
+msgstr "Недоумение"
+
+msgid "SPECIES_Merc.SpeciesName"
+msgstr "Наёмник"
+
+msgid "SPECIES_Night.SpeciesName"
+msgstr "Кошмар"
+
+msgid "SpecialKillMessage.DecapitationString"
+msgstr "Прямо в голову!!"
+
+msgid "SpeciesSkaarj.SpeciesName"
+msgstr "Скаардж"
+
+msgid "SpeciesSkaarj.TauntAnimNames[4]"
+msgstr "Взмах волосами"
+
+msgid "SpeciesSkaarj.TauntAnimNames[5]"
+msgstr "Удар наотмашь"
+
+msgid "SpeciesSkaarj.TauntAnimNames[6]"
+msgstr "Сканирование"
+
+msgid "SpeciesSkaarj.TauntAnimNames[7]"
+msgstr "Ткнуть пальцем"
+
+msgid "SpeciesSkaarj.TauntAnimNames[8]"
+msgstr "Бездействие"
+
+msgid "SpeciesType.SpeciesName"
+msgstr "Человек"
+
+msgid "SpeciesType.TauntAnimNames[0]"
+msgstr "Указать"
+
+msgid "SpeciesType.TauntAnimNames[1]"
+msgstr "Подозвать"
+
+msgid "SpeciesType.TauntAnimNames[2]"
+msgstr "Замереть"
+
+msgid "SpeciesType.TauntAnimNames[3]"
+msgstr "Приветствие"
+
+msgid "SpeciesType.TauntAnimNames[4]"
+msgstr "Вращение таза"
+
+msgid "SpeciesType.TauntAnimNames[5]"
+msgstr "Шлепок по заднице"
+
+msgid "SpeciesType.TauntAnimNames[6]"
+msgstr "Перерезать глотку"
+
+msgid "SpeciesType.TauntAnimNames[7]"
+msgstr "Особый"
+
+msgid "SpeciesType.TauntAnimNames[8]"
+msgstr "Командная насмешка"
+
+msgid "SpeciesType.TauntAnimNames[9]"
+msgstr "Командное бездействие"
+
+msgid "TeamApocalypse.TeamName"
+msgstr "Apocalypse"
+
+msgid "TeamBlackLegion.TeamName"
+msgstr "Black Legion"
+
+msgid "TeamBloodFists.TeamName"
+msgstr "Blood Fists"
+
+msgid "TeamBoneCrushers.TeamName"
+msgstr "Bone Crushers"
+
+msgid "TeamColdSteel.TeamName"
+msgstr "Cold Steel"
+
+msgid "TeamCorrupt.TeamDescription"
+msgstr "Ксан Кригор долгое время считался непобедимым, пока Малкольм не одолел его в финале четвёртого официального Турнира.  После долгого отсутствия он вернулся, чтобы вновь привести команду Liandri - Осквернённых (The Corrupt) - к чемпионству.  Ксан пропускает отборочные этапы, считая их ниже своего достоинства."
+
+msgid "TeamCorrupt.TeamName"
+msgstr "TeamName="The Corrupt""
+
+msgid "TeamCrusaders.TeamName"
+msgstr "Crusaders"
+
+msgid "TeamDragonBreath.TeamName"
+msgstr "Dragon Breath"
+
+msgid "TeamFirestorm.TeamName"
+msgstr "Fire Storm"
+
+msgid "TeamGoliath.TeamDescription"
+msgstr "Вдохновившись успехом Джаггернаутов Горджа (Juggernauts) в прошлогоднем турнире, корпорация Axon Research теперь спонсирует Голиаф (Goliath). Их цель - устроить финал, в котором сойдутся исключительно команды Джаггернаутов."
+
+msgid "TeamGoliath.TeamName"
+msgstr "Goliath"
+
+msgid "TeamHellions.TeamDescription"
+msgstr "Выродки (Hellions), которых когда-то боялись и проклинали во всём обитаемом космосе как пиратов и отступников, теперь стремятся заслужить репутацию надёжного отряда наёмников.  Они вышли в Турнир, чтобы продемонстрировать свои возможности потенциальным заказчикам."
+
+msgid "TeamHellions.TeamName"
+msgstr "Hellions"
+
+msgid "TeamIronGuard.TeamName"
+msgstr "Iron Guard"
+
+msgid "TeamIronSkull.TeamDescription"
+msgstr "В этом году Империю Скаарджей представляет клан Железный череп (Iron Skull).  Они стремятся вернуть былую честь после того, как долгое время считались виновными в потере флагманского корабля во время войны людей и Скаарджей."
+
+msgid "TeamIronSkull.TeamName"
+msgstr "Iron Skull Skaarj"
+
+msgid "TeamJuggernauts.TeamDescription"
+msgstr "Гордж полон решимости доказать, что его прошлогоднее чемпионство не было случайностью.  Он вновь собрал команду Джаггернаутов (Juggernauts), которую когда-то привёл к победе.  Специально к этому Турниру корпорация Axon Research подготовила для них новую броню и внесла биогенетические улучшения в конструкцию Джаггернаутов (Juggernauts)."
+
+msgid "TeamJuggernauts.TeamName"
+msgstr "Juggernauts"
+
+msgid "TeamNewBlacklegion.TeamDescription"
+msgstr "Чёрный легион (Black Legion) состоит из ужасающе изуродованных подопытных, прошедших через тесты по созданию боевых генетических мутаций.  В этом году их возглавляет Абаддон - нынешняя вершина достижений в этой линейке экспериментов."
+
+msgid "TeamNewBlacklegion.TeamName"
+msgstr "Black Legion"
+
+msgid "TeamNewBloodfist.TeamDescription"
+msgstr "Единственная команда в Турнире, официально признанная полностью кибернетической.  Программное обеспечение воинов Кровавого кулака (Blood Fist) обновляется каждый год, делая их всё более и более смертоносными."
+
+msgid "TeamNewBloodfist.TeamName"
+msgstr "Blood Fist"
+
+msgid "TeamNewFirestorm.TeamDescription"
+msgstr "Мокара пользуются уважением и внушают страх как искусные воины.  Элитное боевое подразделение Мокара - Огненный шторм (Fire Storm) - ежегодно отправляет на Турнир команду своих лучших бойцов."
+
+msgid "TeamNewFirestorm.TeamName"
+msgstr "Fire Storm"
+
+msgid "TeamNewIronGuard.TeamDescription"
+msgstr "Брок и Лорен объединились с Малкольмом в период его чемпионства. Однако внутренние распри и череда скандалов после сокрушительного поражения в прошлогоднем Турнире поставили крест на их команде. Теперь Брок и Лорен вернулись, вновь возглавив свой старый отряд - Железная гвардия (Iron Guard)."
+
+msgid "TeamNewIronGuard.TeamName"
+msgstr "Iron Guard"
+
+msgid "TeamNewSunblade.TeamDescription"
+msgstr "Отряд Клинок Солнца (Sun Blade) состоит из бывших храмовых стражей и ветеранов Пустынного легиона (Desert Legion). Они видят в победе на Турнире свою единственную надежду на достойное погребение и вечную жизнь в Долине Царей на планете Люксор IV."
+
+msgid "TeamNewSunblade.TeamName"
+msgstr "Sun Blade"
+
+msgid "TeamNewSuperNova.TeamDescription"
+msgstr "Сверхновая (Super Nova) - это отряд наёмников из Седьмого наёмничьего флота. Они вышли на Турнир с единственной целью: расплатиться по долгам с корпорацией Izanagi."
+
+msgid "TeamNewSuperNova.TeamName"
+msgstr "Super Nova"
+
+msgid "TeamNightstalkers.TeamName"
+msgstr "Night Stalkers"
+
+msgid "TeamPainMachine.TeamName"
+msgstr "Pain Machine"
+
+msgid "TeamSunBlades.TeamName"
+msgstr "Sun Blades"
+
+msgid "TeamSupernova.TeamName"
+msgstr "Super Nova"
+
+msgid "TeamThundercrash.TeamDescription"
+msgstr "После широко известного распада команды и разрыва со своими давними напарниками, Броком и Лорен, Малкольм вернулся, чтобы вновь возглавить свой старый отряд - Громовой удар (Thunder Crash). Сейчас Малкольм проходит реабилитацию после травмы, полученной в прошлогоднем финале, но ожидается, что он встанет на ноги как раз к началу финальных игр Турнира."
+
+msgid "TeamThundercrash.TeamName"
+msgstr "Thunder Crash"
+
+msgid "TeamVenom.TeamName"
+msgstr "Venom"
+
+msgid "TeamWarCry.TeamName"
+msgstr "War Cry"
+
+msgid "UT2003LadderInfo.CHAMP1.MenuName"
+msgstr "Полуфинал Турнира"
+
+msgid "UT2003LadderInfo.CHAMP2.MenuName"
+msgstr "Финал Турнира"
+
+msgid "UT2003LadderInfo.DM0.MenuName"
+msgstr "Обучение режима 'Бой насмерть'"
+
+msgid "UT2K4DMRoster.TeamName"
+msgstr "Бой насмерть"
+
+msgid "UT2K4GameProfile.msgSpecialAward[0]"
+msgstr "Осколочная пушка-макака"
+
+msgid "UT2K4GameProfile.msgSpecialAward[1]"
+msgstr "Комбо-маньяк"
+
+msgid "UT2K4GameProfile.msgSpecialAward[2]"
+msgstr "Охотник за головами"
+
+msgid "UT2K4GameProfile.msgSpecialAward[3]"
+msgstr "Лихач"
+
+msgid "UT2K4GameProfile.msgSpecialAward[4]"
+msgstr "Хет-трик"
+
+msgid "UT2K4GameProfile.msgSpecialAward[5]"
+msgstr "Недотрога"
+
+msgid "UT2K4GameProfile.msgCheater"
+msgstr "ЧИТАК!!!"
+
+msgid "UT2K4GameProfile.msgCredits"
+msgstr "кредитов"
+
+msgid "UT2K4GameProfile.msgCredit"
+msgstr "кредит"
+
+msgid "UT2K4GameProfile.msgChallengeGame"
+msgstr "Вызов на поединок"
+
+msgid "UT2K4GameProfile.msgAdditionalLadder"
+msgstr "Дополнительная игра таблицы"
+
+msgid "UT2K4GameProfile.msgMatch"
+msgstr "матч"
+
+msgid "UT2K4GameProfile.msgLadderGame"
+msgstr "Турнирная сетка"
+
+msgid "UT2K4GameProfile.msgChampionship"
+msgstr "Чемпионат"
+
+msgid "UT2K4LadderInfo.DM0.MenuName"
+msgstr "Обучение режима 'Бой насмерть'"
+
+msgid "xBlueFlagBase.ObjectiveName"
+msgstr "Синий флаг"
+
+msgid "xBombDelivery.ObjectiveStringSuffix"
+msgstr " Гол"
+
+msgid "xBombHUDMessage.YouHaveFlagString"
+msgstr "Сфера у тебя! Доставьте её на базу противника!"
+
+msgid "xBombHUDMessage.EnemyHasFlagString"
+msgstr "Сфера у противника, верните её!"
+
+msgid "xBombMessage.ReturnBlue"
+msgstr "возвращает сферу!"
+
+msgid "xBombMessage.ReturnRed"
+msgstr "возвращает сферу!"
+
+msgid "xBombMessage.ReturnedBlue"
+msgstr "Сфера возвращёна!"
+
+msgid "xBombMessage.ReturnedRed"
+msgstr "Сфера возвращён!"
+
+msgid "xBombMessage.CaptureBlue"
+msgstr "забивает гол!"
+
+msgid "xBombMessage.CaptureRed"
+msgstr "забивает гол!"
+
+msgid "xBombMessage.DroppedBlue"
+msgstr "теряет сферу!"
+
+msgid "xBombMessage.DroppedRed"
+msgstr "теряет сферу!"
+
+msgid "xBombMessage.HasBlue"
+msgstr "хватает сферу!"
+
+msgid "xBombMessage.HasRed"
+msgstr "хватает сферу!"
+
+msgid "xBombSpawn.ObjectiveName"
+msgstr "Точка появления сферы"
+
+msgid "xBombingRun.BRPropText"
+msgstr "Задержка касания сферы"
+
+msgid "xBombingRun.BRPropText2"
+msgstr "Сферомёт расходует заряд Транслокатора"
+
+msgid "xBombingRun.BRDescText"
+msgstr "Если активно, игрок должен подождать несколько секунд после броска сферы, прежде чем сможет подобрать его снова."
+
+msgid "xBombingRun.BRDescText2"
+msgstr "Если активно, игрок должен подождать несколько секунд после броска сферы, прежде чем сможет использовать Транслокатор (или пока кто-то другой не поймает или не подберёт сферу)."
+
+msgid "xBombingRun.BRHints<0>"
+msgstr "Вы можете использовать %BASEPATH 0%, чтобы увидеть путь к базе Красной команды, и %BASEPATH 1%, чтобы проложить маршрут к базе Синей команды."
+
+msgid "xBombingRun.BRHints<1>"
+msgstr "Выстрел из Транслокатора выпускает маячок.  Повторное нажатие %FIRE% вернёт маячок назад, а нажатие %ALTFIRE% мгновенно телепортирует вас к нему (если в конечной точке достаточно места)."
+
+msgid "xBombingRun.BRHints<2>"
+msgstr "Неся сферу, вы можете навестись на напарника, нажав %ALTFIRE%.  Нажатие %FIRE% пасует сферу выбранному игроку."
+
+msgid "xBombingRun.BRHints<3>"
+msgstr "Нажатие %SWITCHWEAPON 10% после броска маячка позволит вам переключиться на вид из его встроенной камеры."
+
+msgid "xBombingRun.BRHints<4>"
+msgstr "Если после телепортации вы нажмёте %FIRE%, всё ещё удерживая %ALTFIRE%, вы мгновенно переключитесь на своё предыдущее оружие."
+
+msgid "xBombingRun.GameName"
+msgstr "Бомбовый забег"
+
+msgid "xBombingRun.Description"
+msgstr "На каждом уровне в центре игрового поля находится сфера.  Цель вашей команды - забросить или занести его в кольцо противника.  Вы получите 7 очков за прыжок в кольцо вместе со сферой и 3 очка за точный бросок сферы сквозь него.  Сферу можно пасовать напарникам.  Если игрока со сферой убивают, он теряет снаряд."
+
+msgid "xCTFGame.GameName"
+msgstr "Захват флага"
+
+msgid "xCTFGame.Description"
+msgstr "Ваша команда должна зарабатывать очки, захватывая вражеский флаг на базе противника и доставляя его к своему флагу.  Если флагоносец убит, флаг падает на землю, и его может подобрать любой игрок.   Если ваш флаг украден, его необходимо вернуть (коснувшись его после того, как враг его выронит), прежде чем ваша команда сможет получить очко."
+
+msgid "xDeathMatch.GameName"
+msgstr "Бой насмерть"
+
+msgid "xDeathMatch.Description"
+msgstr "Каждый сам за себя - убей или будешь убит.  Побеждает игрок, набравший наибольшее количество убийств."
+
+msgid "xDeathMessage.KilledString"
+msgstr "убит"
+
+msgid "xDeathMessage.SomeoneString"
+msgstr "кто-то"
+
+msgid "xDomMessage.YouControlBothPointsString"
+msgstr "Ваша команда удерживает обе точки!"
+
+msgid "xDomMessage.EnemyControlsBothPointsString"
+msgstr "Команда противника удерживает обе точки!"
+
+msgid "xDomPointA.PointName"
+msgstr "A"
+
+msgid "xDomPointA.ObjectiveName"
+msgstr "Точка A"
+
+msgid "xDomPointB.PointName"
+msgstr "B"
+
+msgid "xDomPointB.ObjectiveName"
+msgstr "Точка B"
+
+msgid "xDoubleDom.DDomPropsDisplayText[0]"
+msgstr "Время удержания точек"
+
+msgid "xDoubleDom.DDomPropsDisplayText[1]"
+msgstr "Пауза после захвата"
+
+msgid "xDoubleDom.DDomPropDescText[0]"
+msgstr "Определяет, как долго нужно удерживать обе точки доминирования для получения очка"
+
+msgid "xDoubleDom.DDomPropDescText[1]"
+msgstr "Определяет, на какое время точки доминирования становятся неактивными после начисления очка."
+
+msgid "xDoubleDom.GameName"
+msgstr "Двойное доминирование"
+
+msgid "xDoubleDom.Description"
+msgstr "Ваша команда зарабатывает очки, захватывая и удерживая обе контрольные точки в течение десяти секунд (по умолчанию).  Чтобы захватить точку, достаточно коснуться её. После начисления очка контрольные точки возвращаются в нейтральное состояние."
+
+msgid "xFallingVolume.LocationName"
+msgstr "в воздухе"
+
+msgid "xKillerMessagePlus.YouKilled"
+msgstr "Вы убили"
+
+msgid "xRedFlagBase.ObjectiveName"
+msgstr "Красный флаг"
+
+msgid "xTeamGame.GameName"
+msgstr "Командный бой насмерть"
+
+msgid "xTeamGame.Description"
+msgstr "Две команды сходятся в битве за господство на поле боя. Побеждает команда, набравшая наибольшее общее количество убийств."
+
+msgid "xUtil.NoPreference"
+msgstr "Без предпочтений по оружию"
+
+msgid "xUtil.FavoriteWeapon"
+msgstr "Любимое оружие:"
+
+msgid "xUtil.AgilityString"
+msgstr "Ловкость:"
+
+msgid "xUtil.TacticsString"
+msgstr "Командная тактичность:"
+
+msgid "xUtil.AccuracyString"
+msgstr "Точность:"
+
+msgid "xUtil.AggressivenessString"
+msgstr "Агрессивность:"
+
+msgid "xVehicleCTFGame.VCTFHints<0>"
+msgstr "Вы не можете нести флаг, находясь в Манте или Рапторе."
+
+msgid "xVehicleCTFGame.GameName"
+msgstr "Захват флага с транспортом"
+
+msgid "xVehicleCTFGame.Description"
+msgstr "Тот же 'Захват флага', только с добавлением техники! Помните: перевозить флаг может только наземный транспорт."
+
+msgid "xVictimMessage.YouWereKilledBy"
+msgstr "Вы были убиты"
+
+msgid "xVictimMessage.KilledByTrailer"
+msgstr "!"
+
+msgid "xVoicePack.LeaderSign[0]"
+msgstr ", лидер Красной команды"
+
+msgid "xVoicePack.LeaderSign[1]"
+msgstr ", лидер Синей команды"
+
+msgid "xVoicePack.LeaderSign[2]"
+msgstr ", лидер Зелёной команды"
+
+msgid "xVoicePack.LeaderSign[3]"
+msgstr ", лидер Золотой команды"
+
+msgid "xVoicePack.AckString[0]"
+msgstr "Так точно"
+
+msgid "xVoicePack.AckString[1]"
+msgstr "Понял"
+
+msgid "xVoicePack.AckString[2]"
+msgstr "Выдвигаюсь"
+
+msgid "xVoicePack.AckString[3]"
+msgstr "Принято"
+
+msgid "xVoicePack.FFireString[0]"
+msgstr "Я в твоей команде!"
+
+msgid "xVoicePack.FFireString[1]"
+msgstr "Я из твоей команды, дебил!"
+
+msgid "xVoicePack.FFireString[2]"
+msgstr "Союзник!"
+
+msgid "xVoicePack.FFireAbbrev[1]"
+msgstr "Я союзник, дебил!"
+
+msgid "xVoicePack.TauntString[0]"
+msgstr "Не вставай!"
+
+msgid "xVoicePack.TauntString[1]"
+msgstr "Кто-нибудь хочет добавки?"
+
+msgid "xVoicePack.TauntString[2]"
+msgstr "Бум!"
+
+msgid "xVoicePack.TauntString[3]"
+msgstr "ГОРИ, детка!"
+
+msgid "xVoicePack.TauntString[4]"
+msgstr "Сдохни, сука!"
+
+msgid "xVoicePack.TauntString[5]"
+msgstr "ВЫКУСИ!"
+
+msgid "xVoicePack.TauntString[6]"
+msgstr "Дерёшься как Нали!"
+
+msgid "xVoicePack.TauntString[7]"
+msgstr "Это всё, что ты можешь?"
+
+msgid "xVoicePack.TauntString[8]"
+msgstr "Поцелуй меня в зад!"
+
+msgid "xVoicePack.TauntString[9]"
+msgstr "Посмешище!"
+
+msgid "xVoicePack.TauntString[10]"
+msgstr "Я тут ХОЗЯИН!"
+
+msgid "xVoicePack.TauntString[11]"
+msgstr "Следующий!"
+
+msgid "xVoicePack.TauntString[12]"
+msgstr "О, ДА!"
+
+msgid "xVoicePack.TauntString[13]"
+msgstr "Тебя поимели!"
+
+msgid "xVoicePack.TauntString[14]"
+msgstr "Чао!"
+
+msgid "xVoicePack.TauntString[15]"
+msgstr "ДОЛЖНО быть больно"
+
+msgid "xVoicePack.TauntString[16]"
+msgstr "Ничтожество"
+
+msgid "xVoicePack.TauntString[17]"
+msgstr "Играешь как девчонка"
+
+msgid "xVoicePack.TauntString[18]"
+msgstr "Ты труп"
+
+msgid "xVoicePack.TauntString[19]"
+msgstr "Нравится?"
+
+msgid "xVoicePack.TauntString[20]"
+msgstr "Шлюха"
+
+msgid "xVoicePack.OrderString[0]"
+msgstr "Защищайте базу"
+
+msgid "xVoicePack.OrderString[1]"
+msgstr "Удерживайте позицию"
+
+msgid "xVoicePack.OrderString[2]"
+msgstr "Атакуйте базу"
+
+msgid "xVoicePack.OrderString[3]"
+msgstr "Прикройте меня"
+
+msgid "xVoicePack.OrderString[4]"
+msgstr "Найти и уничтожить"
+
+msgid "xVoicePack.OrderString[10]"
+msgstr "Захватите флаг"
+
+msgid "xVoicePack.OrderString[11]"
+msgstr "Защищайте флаг"
+
+msgid "xVoicePack.OrderString[12]"
+msgstr "Атакуйте Альфа"
+
+msgid "xVoicePack.OrderString[13]"
+msgstr "Атакуйте Браво"
+
+msgid "xVoicePack.OrderString[14]"
+msgstr "Хватайте сферу"
+
+msgid "xVoicePack.OrderAbbrev[0]"
+msgstr "Оборона"
+
+msgid "xVoicePack.OrderAbbrev[2]"
+msgstr "Атака"
+
+msgid "xVoicePack.OtherString[0]"
+msgstr "База без защиты!"
+
+msgid "xVoicePack.OtherString[1]"
+msgstr "Живо верните наш флаг!"
+
+msgid "xVoicePack.OtherString[2]"
+msgstr "Флаг у меня"
+
+msgid "xVoicePack.OtherString[3]"
+msgstr "Я прикрою"
+
+msgid "xVoicePack.OtherString[4]"
+msgstr "Я ранен"
+
+msgid "xVoicePack.OtherString[5]"
+msgstr "У нас потери!"
+
+msgid "xVoicePack.OtherString[6]"
+msgstr "Тут никого нет! (%l)"
+
+msgid "xVoicePack.OtherString[7]"
+msgstr "Никак нет!"
+
+msgid "xVoicePack.OtherString[8]"
+msgstr "Понял!"
+
+msgid "xVoicePack.OtherString[9]"
+msgstr "На позиции! (%l)"
+
+msgid "xVoicePack.OtherString[10]"
+msgstr "Выдвигаюсь!"
+
+msgid "xVoicePack.OtherString[11]"
+msgstr "Зона под контролем!"
+
+msgid "xVoicePack.OtherString[12]"
+msgstr "Вражеский боец с флагом здесь! (%l)"
+
+msgid "xVoicePack.OtherString[13]"
+msgstr "Нужно подкрепление! (%l)"
+
+msgid "xVoicePack.OtherString[14]"
+msgstr "Внимание!"
+
+msgid "xVoicePack.OtherString[15]"
+msgstr "Вражеский боец со сферой здесь! (%l)"
+
+msgid "xVoicePack.OtherString[16]"
+msgstr "Альфа под контролем!"
+
+msgid "xVoicePack.OtherString[17]"
+msgstr "Браво под контролем!"
+
+msgid "xVoicePack.OtherString[18]"
+msgstr "Атакуйте Альфа!"
+
+msgid "xVoicePack.OtherString[19]"
+msgstr "Атакуйте Браво!"
+
+msgid "xVoicePack.OtherString[20]"
+msgstr "База атакована! (%l)"
+
+msgid "xVoicePack.OtherString[21]"
+msgstr "Нас окружили! (%l)"
+
+msgid "xVoicePack.OtherString[22]"
+msgstr "Под плотным огнём! (%l)"
+
+msgid "xVoicePack.OtherString[23]"
+msgstr "Удерживайте точку Альфа!"
+
+msgid "xVoicePack.OtherString[24]"
+msgstr "Удерживайте точку Браво!"
+
+msgid "xVoicePack.OtherString[25]"
+msgstr "Хватайте сферу"
+
+msgid "xVoicePack.OtherString[26]"
+msgstr "Я на защите"
+
+msgid "xVoicePack.OtherString[27]"
+msgstr "Я в атаке"
+
+msgid "xVoicePack.OtherString[28]"
+msgstr "Захватите Альфа"
+
+msgid "xVoicePack.OtherString[29]"
+msgstr "Захватите Браво"
+
+msgid "xVoicePack.OtherString[30]"
+msgstr "Врача"
+
+msgid "xVoicePack.OtherString[31]"
+msgstr "Класс"
+
+msgid "xVoicePack.OtherAbbrev[1]"
+msgstr "Верните флаг!"
+
+msgid "xVoicePack.OtherAbbrev[2]"
+msgstr "Флаг у меня"
+
+msgid "xVoicePack.OtherAbbrev[3]"
+msgstr "Прикрою"
+
+msgid "xVoicePack.OtherAbbrev[6]"
+msgstr "Совсем один!"
+
+msgid "xVoicePack.OtherAbbrev[8]"
+msgstr "Вернул флаг"
+
+msgid "xVoicePack.OtherAbbrev[9]"
+msgstr "На позиции"
+
+msgid "xVoicePack.OtherAbbrev[12]"
+msgstr "Вражеский флагоносец"
+
+msgid "xVoicePack.OtherAbbrev[13]"
+msgstr "Нужна поддержка"
+
+msgid "xVoicePack.OtherAbbrev[15]"
+msgstr "Вражеский боец со сферой"
+
+msgid "xVoicePack.OtherAbbrev[20]"
+msgstr "База атакован"
+
+msgid "xVoicePack.OtherAbbrev[21]"
+msgstr "Нас зажали"
+
+msgid "xVoicePack.OtherAbbrev[22]"
+msgstr "Под плотным огнём"

@@ -1,0 +1,27 @@
+msgid ""
+msgstr ""
+"Language: es\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain\n"
+"Content-Transfer-Encoding: 8bit; charset=UTF-8\n"
+
+msgid "LevelInfo0.Title"
+msgstr "Ruina"
+
+msgid "LevelSummary.Title"
+msgstr "Ruina"
+
+msgid "Volume0.LocationName"
+msgstr "Campo Abierto"
+
+msgid "Volume1.LocationName"
+msgstr "Punto DOM A"
+
+msgid "Volume2.LocationName"
+msgstr "Punto DOM B"
+
+msgid "Volume3.LocationName"
+msgstr "Ruinas de Punto B"
+
+msgid "Volume5.LocationName"
+msgstr "Ruinas de Punto A"

@@ -1,0 +1,180 @@
+msgid ""
+msgstr ""
+"Language: he\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain\n"
+"Content-Transfer-Encoding: 8bit; charset=UTF-8\n"
+
+msgid "LevelInfo0.Title"
+msgstr "Avaris"
+
+msgid "LevelSummary.Title"
+msgstr "Avaris"
+
+msgid "LevelSummary.Description"
+msgstr ".לרוגה ותוא תא קלוח רינרוטב ןאכ תמש ימ .םיקסופ יתלבה רבדמה ינתיא ידסחל השוטנ ,הקיר תנכוש איה תעכו ,הרידא הירפמיא לש התריב Avaris התייה םעפ"
+
+msgid "ZoneInfo0.LocationName"
+msgstr "לוחכה ילאמשה אובמה רדח"
+
+msgid "ZoneInfo1.LocationName"
+msgstr "הלוחכה רצחה"
+
+msgid "ZoneInfo10.LocationName"
+msgstr "לוחכה ישארה םלואה"
+
+msgid "ZoneInfo11.LocationName"
+msgstr "םודאה ינמיה אובמה רדח"
+
+msgid "ZoneInfo12.LocationName"
+msgstr ")סורה( םודאה ילאמשה אובמה רדח"
+
+msgid "ZoneInfo13.LocationName"
+msgstr "םודאה לגדה סיסב"
+
+msgid "ZoneInfo15.LocationName"
+msgstr "רצחה הנבמ"
+
+msgid "ZoneInfo16.LocationName"
+msgstr "המודאה תינמיה הסינכה"
+
+msgid "ZoneInfo17.LocationName"
+msgstr "רצחה הנבמ"
+
+msgid "ZoneInfo18.LocationName"
+msgstr "המודאה תילאמשה הסינכה"
+
+msgid "ZoneInfo19.LocationName"
+msgstr "םודאה ישארה םלואה"
+
+msgid "ZoneInfo2.LocationName"
+msgstr "לוחכה לגדה סיסב"
+
+msgid "ZoneInfo20.LocationName"
+msgstr "הלוחכה תילאמשה הסינכה"
+
+msgid "ZoneInfo21.LocationName"
+msgstr "םימודאה םיינמיה םירבעמה"
+
+msgid "ZoneInfo22.LocationName"
+msgstr "המודאה תינמיה רצחה"
+
+msgid "ZoneInfo23.LocationName"
+msgstr "לוחכה לגדה סיסב"
+
+msgid "ZoneInfo24.LocationName"
+msgstr "לוחכה לגדה סיסב"
+
+msgid "ZoneInfo27.LocationName"
+msgstr "לוחכה ילאמשה דצה"
+
+msgid "ZoneInfo28.LocationName"
+msgstr "רצחה הנבמ"
+
+msgid "ZoneInfo29.LocationName"
+msgstr "תיזכרמה רצחה"
+
+msgid "ZoneInfo3.LocationName"
+msgstr "יזכרמה רוזאה"
+
+msgid "ZoneInfo30.LocationName"
+msgstr "הלוחכה תינמיה הסינכה"
+
+msgid "ZoneInfo31.LocationName"
+msgstr "יזכרמה רוזאה"
+
+msgid "ZoneInfo32.LocationName"
+msgstr "לוחכה ילאמשה תוגרדמה םרג"
+
+msgid "ZoneInfo33.LocationName"
+msgstr "לוחכה ינמיה אובמה רדח"
+
+msgid "ZoneInfo34.LocationName"
+msgstr "םודאה ילאמשה תוגרדמה םרג"
+
+msgid "ZoneInfo35.LocationName"
+msgstr "יזכרמה רוזאה"
+
+msgid "ZoneInfo36.LocationName"
+msgstr "םודאה ינמיה תוגרדמה םרג"
+
+msgid "ZoneInfo37.LocationName"
+msgstr "לוחכה לגדה סיסב"
+
+msgid "ZoneInfo38.LocationName"
+msgstr "םודאה לגדה סיסב"
+
+msgid "ZoneInfo39.LocationName"
+msgstr "םודאה לגדה סיסב"
+
+msgid "ZoneInfo42.LocationName"
+msgstr "המודאה רצחה"
+
+msgid "ZoneInfo43.LocationName"
+msgstr "רצחה הנבמ"
+
+msgid "ZoneInfo44.LocationName"
+msgstr "לוחכה ילאמשה דצה"
+
+msgid "ZoneInfo45.LocationName"
+msgstr "לוחכה ינמיה אובמה רדח"
+
+msgid "ZoneInfo46.LocationName"
+msgstr "לוחכה ינמיה אובמה רדח"
+
+msgid "ZoneInfo47.LocationName"
+msgstr "לוחכה לגדה סיסב"
+
+msgid "ZoneInfo48.LocationName"
+msgstr "לוחכה ינמיה אובמה רדח"
+
+msgid "ZoneInfo49.LocationName"
+msgstr "םודאה ינמיה דצה"
+
+msgid "ZoneInfo5.LocationName"
+msgstr "המודאה תילאמשה רצחה"
+
+msgid "ZoneInfo50.LocationName"
+msgstr "לוחכה ינמיה דצה"
+
+msgid "ZoneInfo51.LocationName"
+msgstr "לוחכה לגדה סיסב"
+
+msgid "ZoneInfo52.LocationName"
+msgstr "לוחכה לגדה סיסב"
+
+msgid "ZoneInfo53.LocationName"
+msgstr "םודאה לגדה סיסב"
+
+msgid "ZoneInfo54.LocationName"
+msgstr "םודאה לגדה סיסב"
+
+msgid "ZoneInfo55.LocationName"
+msgstr "לוחכה ינמיה דצה"
+
+msgid "ZoneInfo56.LocationName"
+msgstr "יזכרמה רוזאה"
+
+msgid "ZoneInfo57.LocationName"
+msgstr "יזכרמה רוזאה"
+
+msgid "ZoneInfo59.LocationName"
+msgstr "םודאה ינמיה דצה"
+
+msgid "ZoneInfo6.LocationName"
+msgstr "לוחכה ינמיה תוגרדמה םרג"
+
+msgid "ZoneInfo61.LocationName"
+msgstr "םודאה ילאמשה דצה"
+
+msgid "ZoneInfo62.LocationName"
+msgstr "םודאה ילאמשה דצה"
+
+msgid "ZoneInfo7.LocationName"
+msgstr "לוחכה ילאמשה אובמה רדח"
+
+msgid "ZoneInfo8.LocationName"
+msgstr "לוחכה ילאמשה אובמה רדח"
+
+msgid "ZoneInfo9.LocationName"
+msgstr "תיזכרמה רצחה"

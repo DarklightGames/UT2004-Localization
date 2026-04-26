@@ -1,0 +1,63 @@
+msgid ""
+msgstr ""
+"Language: ru\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain\n"
+"Content-Transfer-Encoding: 8bit; charset=UTF-8\n"
+
+msgid "LevelInfo0.Title"
+msgstr "Inferno"
+
+msgid "LevelSummary.Title"
+msgstr "Inferno"
+
+msgid "ZoneInfo0.LocationName"
+msgstr "Башня с Миниганом"
+
+msgid "ZoneInfo1.LocationName"
+msgstr "горит в Аду"
+
+msgid "ZoneInfo10.LocationName"
+msgstr "Шоковая башня"
+
+msgid "ZoneInfo11.LocationName"
+msgstr "Центральная башня"
+
+msgid "ZoneInfo12.LocationName"
+msgstr "Шоковая башня"
+
+msgid "ZoneInfo13.LocationName"
+msgstr "Шоковая башня"
+
+msgid "ZoneInfo14.LocationName"
+msgstr "горит в Аду"
+
+msgid "ZoneInfo15.LocationName"
+msgstr "горит в Аду"
+
+msgid "ZoneInfo16.LocationName"
+msgstr "горит в Аду"
+
+msgid "ZoneInfo2.LocationName"
+msgstr "Осколочная башня"
+
+msgid "ZoneInfo3.LocationName"
+msgstr "Центральная башня"
+
+msgid "ZoneInfo4.LocationName"
+msgstr "Башня с Миниганом"
+
+msgid "ZoneInfo5.LocationName"
+msgstr "Башня с Миниганом"
+
+msgid "ZoneInfo6.LocationName"
+msgstr "Осколочная башня"
+
+msgid "ZoneInfo7.LocationName"
+msgstr "Осколочная башня"
+
+msgid "ZoneInfo8.LocationName"
+msgstr "Центральная башня"
+
+msgid "ZoneInfo9.LocationName"
+msgstr "Центральная башня"

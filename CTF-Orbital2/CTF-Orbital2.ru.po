@@ -1,0 +1,96 @@
+msgid ""
+msgstr ""
+"Language: ru\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain\n"
+"Content-Transfer-Encoding: 8bit; charset=UTF-8\n"
+
+msgid "LevelInfo0.Title"
+msgstr "Орбита2"
+
+msgid "LevelSummary.Title"
+msgstr "Орбита2"
+
+msgid "ZoneInfo0.LocationName"
+msgstr "Зал с Синим флагом"
+
+msgid "ZoneInfo1.LocationName"
+msgstr "Зал с Синим флагом"
+
+msgid "ZoneInfo10.LocationName"
+msgstr "Центральный зал"
+
+msgid "ZoneInfo11.LocationName"
+msgstr "Зал Синих (Миниган)"
+
+msgid "ZoneInfo12.LocationName"
+msgstr "Нижние залы Синих"
+
+msgid "ZoneInfo13.LocationName"
+msgstr "Верхние залы Синих"
+
+msgid "ZoneInfo14.LocationName"
+msgstr "Нижние залы Синих"
+
+msgid "ZoneInfo15.LocationName"
+msgstr "Зал Красных (Связующая пушка)"
+
+msgid "ZoneInfo16.LocationName"
+msgstr "Верхние залы Красных"
+
+msgid "ZoneInfo17.LocationName"
+msgstr "Зал с Красным флагом"
+
+msgid "ZoneInfo18.LocationName"
+msgstr "Верхние залы Красных"
+
+msgid "ZoneInfo19.LocationName"
+msgstr "Зал Красных (Осколочная пушка)"
+
+msgid "ZoneInfo2.LocationName"
+msgstr "Зал с Синим флагом"
+
+msgid "ZoneInfo20.LocationName"
+msgstr "Нижние залы Красных"
+
+msgid "ZoneInfo21.LocationName"
+msgstr "Зал Красных (Миниган)"
+
+msgid "ZoneInfo22.LocationName"
+msgstr "Зал с Красным флагом"
+
+msgid "ZoneInfo23.LocationName"
+msgstr "Зал с Красным флагом"
+
+msgid "ZoneInfo24.LocationName"
+msgstr "Зал с Красным флагом"
+
+msgid "ZoneInfo25.LocationName"
+msgstr "Нижние залы Красных"
+
+msgid "ZoneInfo26.LocationName"
+msgstr "Верхние залы Красных"
+
+msgid "ZoneInfo27.LocationName"
+msgstr "Зал Красных (Миниган)"
+
+msgid "ZoneInfo3.LocationName"
+msgstr "Зал с Синим флагом"
+
+msgid "ZoneInfo4.LocationName"
+msgstr "Центральный зал"
+
+msgid "ZoneInfo5.LocationName"
+msgstr "Верхние залы Синих"
+
+msgid "ZoneInfo6.LocationName"
+msgstr "Зал Синих (Осколочная пушка)"
+
+msgid "ZoneInfo7.LocationName"
+msgstr "Зал Синих (Миниган)"
+
+msgid "ZoneInfo8.LocationName"
+msgstr "Верхние залы Синих"
+
+msgid "ZoneInfo9.LocationName"
+msgstr "Верхние залы Синих"

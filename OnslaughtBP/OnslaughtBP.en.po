@@ -1,0 +1,90 @@
+msgid ""
+msgstr ""
+"Language: en\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain\n"
+"Content-Transfer-Encoding: 8bit; charset=UTF-8\n"
+
+msgid "DamTypeArtilleryShell.DeathString"
+msgstr "%k rained on %o's parade."
+
+msgid "DamTypeArtilleryShell.FemaleSuicide"
+msgstr "%o was killed by an artillery strike."
+
+msgid "DamTypeArtilleryShell.MaleSuicide"
+msgstr "%o was killed by an artillery strike."
+
+msgid "DamTypeONSCicadaLaser.DeathString"
+msgstr "%k's blaster stung %o."
+
+msgid "DamTypeONSCicadaLaser.FemaleSuicide"
+msgstr "%o used her blaster on herself."
+
+msgid "DamTypeONSCicadaLaser.MaleSuicide"
+msgstr "%o used his blaster on himself."
+
+msgid "DamTypeONSCicadaRocket.DeathString"
+msgstr "%k's blew %o to bits."
+
+msgid "DamTypeONSCicadaRocket.FemaleSuicide"
+msgstr "%o blew herself up good."
+
+msgid "DamTypeONSCicadaRocket.MaleSuicide"
+msgstr "%o blew himself up good."
+
+msgid "DamTypeShockTankProximityExplosion.DeathString"
+msgstr "%o got too close to %k's Paladin."
+
+msgid "DamTypeShockTankShockBall.DeathString"
+msgstr "%o couldn't avoid the blast from %k's Paladin."
+
+msgid "MutVehiclePickups.FriendlyName"
+msgstr "Vehicle Pickups"
+
+msgid "MutVehiclePickups.Description"
+msgstr "Vehicles will pickup items and give them to the driver"
+
+msgid "MutBonusVehicles.FriendlyName"
+msgstr "Bonus Vehicles"
+
+msgid "MutBonusVehicles.Description"
+msgstr "On certain official maps, it replaces certain vehicles with the Cicada, SPMA or Paladin"
+
+msgid "ONSArtillery.VehiclePositionString"
+msgstr "in a SPMA"
+
+msgid "ONSArtillery.VehicleNameString"
+msgstr "SPMA"
+
+msgid "ONSArtillerySideGunPawn.VehiclePositionString"
+msgstr "in a SPMA side turret"
+
+msgid "ONSArtillerySideGunPawn.VehicleNameString"
+msgstr "SPMA Side Turret"
+
+msgid "ONSDualACGatlingGunPawn.LockedMsg"
+msgstr " INCOMING "
+
+msgid "ONSDualACGatlingGunPawn.VehiclePositionString"
+msgstr "in a Cicada turret"
+
+msgid "ONSDualACGatlingGunPawn.VehicleNameString"
+msgstr "Cicada Laser Turret"
+
+msgid "ONSDualAttackCraft.LockedMsg"
+msgstr " Locked "
+
+msgid "ONSDualAttackCraft.CoPilotLabel"
+msgstr "Gunner"
+
+msgid "ONSDualAttackCraft.VehiclePositionString"
+msgstr "in a Cicada"
+
+msgid "ONSDualAttackCraft.VehicleNameString"
+msgstr "Cicada"
+
+msgid "ONSShockTank.VehiclePositionString"
+msgstr "in a Paladin"
+
+msgid "ONSShockTank.VehicleNameString"
+msgstr "Paladin"

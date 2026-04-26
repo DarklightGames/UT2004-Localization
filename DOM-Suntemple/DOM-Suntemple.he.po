@@ -1,0 +1,72 @@
+msgid ""
+msgstr ""
+"Language: he\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain\n"
+"Content-Transfer-Encoding: 8bit; charset=UTF-8\n"
+
+msgid "LevelInfo0.Title"
+msgstr "Sun Temple"
+
+msgid "LevelSummary.Title"
+msgstr "Sun Temple"
+
+msgid "ZoneInfo0.LocationName"
+msgstr "החותפ עקרק"
+
+msgid "ZoneInfo10.LocationName"
+msgstr "Dom B לש תונורדסמה"
+
+msgid "ZoneInfo11.LocationName"
+msgstr "Dom B לש ןוילעה רדחה"
+
+msgid "ZoneInfo12.LocationName"
+msgstr "Dom B תדוקנ"
+
+msgid "ZoneInfo13.LocationName"
+msgstr "Dom A לש תונורדסמה"
+
+msgid "ZoneInfo14.LocationName"
+msgstr "Dom A לש תונורדסמה"
+
+msgid "ZoneInfo15.LocationName"
+msgstr "Dom A תאובמ"
+
+msgid "ZoneInfo16.LocationName"
+msgstr "Dom A לש ןוילעה רדחה"
+
+msgid "ZoneInfo17.LocationName"
+msgstr "Dom A לש ןוילעה רדחה"
+
+msgid "ZoneInfo18.LocationName"
+msgstr "Dom A לש רצחה"
+
+msgid "ZoneInfo2.LocationName"
+msgstr "Dom B תאובמ"
+
+msgid "ZoneInfo23.LocationName"
+msgstr "Dom A תדוקנ"
+
+msgid "ZoneInfo24.LocationName"
+msgstr "Dom B לש ןוילעה רדחה"
+
+msgid "ZoneInfo3.LocationName"
+msgstr "יזכרמה הציפקה רדח"
+
+msgid "ZoneInfo4.LocationName"
+msgstr "Dom B לש רצחה"
+
+msgid "ZoneInfo5.LocationName"
+msgstr "Dom B לש תונורדסמה"
+
+msgid "ZoneInfo6.LocationName"
+msgstr "Dom B לש תונורדסמה"
+
+msgid "ZoneInfo7.LocationName"
+msgstr "Dom A לש תונורדסמה"
+
+msgid "ZoneInfo8.LocationName"
+msgstr "Dom A לש תונורדסמה"
+
+msgid "ZoneInfo9.LocationName"
+msgstr "Dom B לש תונורדסמה"

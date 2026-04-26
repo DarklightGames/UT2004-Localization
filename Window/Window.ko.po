@@ -1,0 +1,177 @@
+msgid ""
+msgstr ""
+"Language: ko\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain\n"
+"Content-Transfer-Encoding: 8bit; charset=UTF-8\n"
+
+msgid "Errors.Critical"
+msgstr "치명적 오류"
+
+msgid "Errors.FailedConfigLoad"
+msgstr "%s (로딩 실패)"
+
+msgid "General.BrowseButton"
+msgstr "..."
+
+msgid "General.UseButton"
+msgstr "사용"
+
+msgid "General.ClearButton"
+msgstr "지우기"
+
+msgid "General.ColorButton"
+msgstr "컬러"
+
+msgid "General.PickButton"
+msgstr "선택"
+
+msgid "General.FindButton"
+msgstr "검색"
+
+msgid "General.OkButton"
+msgstr "확인"
+
+msgid "General.AddButton"
+msgstr "추가"
+
+msgid "General.EmptyButton"
+msgstr "비우기"
+
+msgid "General.InsertButton"
+msgstr "삽입"
+
+msgid "General.DeleteButton"
+msgstr "삭제"
+
+msgid "General.DefaultsButton"
+msgstr "기본 설정으로 복구"
+
+msgid "General.BackButton"
+msgstr "< 뒤로(B)"
+
+msgid "General.NextButton"
+msgstr "다음(N) >"
+
+msgid "General.FinishButton"
+msgstr "끝내기(F)"
+
+msgid "General.CancelButton"
+msgstr "취소"
+
+msgid "General.InstallButton"
+msgstr "인스톨(I)"
+
+msgid "General.YesButton"
+msgstr "예(Y)"
+
+msgid "General.NoButton"
+msgstr "아니오"
+
+msgid "General.AgreeButton"
+msgstr "동의함(A)"
+
+msgid "General.LanguagePrompt"
+msgstr "언어:"
+
+msgid "General.LanguageWindow"
+msgstr "언어 선택"
+
+msgid "General.LogWindow"
+msgstr "%s 로그 윈도우"
+
+msgid "General.PropNone"
+msgstr "선택 없음"
+
+msgid "General.PropSingle"
+msgstr "%s 특성"
+
+msgid "General.PropMulti"
+msgstr "%s 특성 (%i 선택)"
+
+msgid "General.InsertCdText"
+msgstr "CD-ROM 드라이브에 언리얼 CD를 삽입하고 '확인'을 클릭하여 계속하거나 '취소'를 눌러 종료합니다."
+
+msgid "General.InsertCdTitle"
+msgstr "시작시에 CD가 필요합니다."
+
+msgid "General.AdvancedOptionsTitle"
+msgstr "고급 옵션"
+
+msgid "General.Low"
+msgstr "낮음"
+
+msgid "General.High"
+msgstr "높음"
+
+msgid "General.New"
+msgstr "새로운"
+
+msgid "FirstRun.Caption"
+msgstr "초기 구성"
+
+msgid "FirstRun.LowMemory"
+msgstr "게임은 사용자의 PC가 %i 메가바이트의 메모리를 탑제하고 있는것을 탐지했습니다. 성능을 향상시키기 위해 'Low Detail Textures' 와 'Low Sound Quality' 옵션이 사용됩니다. 이것은 '성능 설정' 메뉴에서 변경할 수 있습니다."
+
+msgid "FirstRun.NonMMX"
+msgstr "게임은 사용자의 CPU가 MMX가 탑재되지 않은 구 기종임을 탐지했습니다. 사운드 품질은 CPU 점유율을 최소한도로 줄이기 위해 낮게 설정합니다. 고급 옵션/오디오 메뉴에서 설정을 변경할 수 있습니다."
+
+msgid "FirstRun.Starting"
+msgstr "언리얼이 새로운 세팅으로 시작합니다. 만약 문제가 발생한다면 릴리즈 노트의 '시작' 메뉴에서 문제 해결 섹션을 읽으십시오."
+
+msgid "IDDIALOG_Directory.IDC_Directory"
+msgstr "인스톨 폴더"
+
+msgid "IDDIALOG_Directory.IDC_ChoosePrompt"
+msgstr "인스톨 폴더를 선택하십시오."
+
+msgid "IDDIALOG_Directory.IDC_PathTitle"
+msgstr "경로(P):"
+
+msgid "IDDIALOG_Directory.IDC_DirectoryTitle"
+msgstr "디렉토리(D):"
+
+msgid "IDDIALOG_Directory.IDC_DrivesTitle"
+msgstr "드라이브(V):"
+
+msgid "IDDIALOG_Directory.IDC_NetworkButton"
+msgstr "네트워크(N)"
+
+msgid "IDDIALOG_Password.IDC_Password"
+msgstr "패스워드(P):"
+
+msgid "IDDIALOG_Password.IDC_Prompt"
+msgstr "당신의 이름과 패스워드를 입력하십시오"
+
+msgid "IDDIALOG_Password.IDC_Name"
+msgstr "이름(N):"
+
+msgid "IDMENU_NotifyIcon.ID_NotifyIcon"
+msgstr "메뉴"
+
+msgid "IDMENU_NotifyIcon.ID_NotifyShowLog"
+msgstr "언리얼 서버 콘솔(U)"
+
+msgid "IDMENU_NotifyIcon.ID_NotifyAdvancedOptions"
+msgstr "어드밴스드 옵션(A)"
+
+msgid "IDMENU_NotifyIcon.ID_NotifyExit"
+msgstr "언리얼서버 종료(X)"
+
+msgid "IDMENU_Log.ID_LogFile"
+msgstr "파일(F)"
+
+msgid "IDMENU_Log.ID_LogAdvancedOptions"
+msgstr "어드밴스드 옵션(A)"
+
+msgid "IDMENU_Log.ID_LogFileExit"
+msgstr "종료(X)"
+
+msgid "IDDIALOG_CrashBox.IDC_Copy"
+msgstr "복사"
+
+msgid "IDDIALOG_CrashBox.IDC_BugReport"
+msgstr "버그 리포트 제출"
+
+msgid "IDDIALOG_CrashBox.BugReportURL"
+msgstr "http://mail1.epicgames.com/utbugreport.php3"

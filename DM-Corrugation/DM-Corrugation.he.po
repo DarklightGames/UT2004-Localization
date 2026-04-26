@@ -1,0 +1,75 @@
+msgid ""
+msgstr ""
+"Language: he\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain\n"
+"Content-Transfer-Encoding: 8bit; charset=UTF-8\n"
+
+msgid "LevelInfo0.Title"
+msgstr "Corrugation"
+
+msgid "LevelSummary.Title"
+msgstr "Corrugation"
+
+msgid "LevelSummary.Description"
+msgstr ".הנברוחל ךתמורת תא התא םג ףסוה .Shock יבורו תוטקר לש םירזוח םיצוציפ ידיב הטאל תלכאנ תאזה הריזה ,רינרוט תוברק לש תובר םינש רחאל"
+
+msgid "ZoneInfo1.LocationName"
+msgstr "ןשבכה רוזא"
+
+msgid "ZoneInfo10.LocationName"
+msgstr "יברעמה רוזאה"
+
+msgid "ZoneInfo11.LocationName"
+msgstr "בויבה תסינכ"
+
+msgid "ZoneInfo12.LocationName"
+msgstr "יחרזמה בויבה רוזא"
+
+msgid "ZoneInfo13.LocationName"
+msgstr "ימורדה רוזאה"
+
+msgid "ZoneInfo14.LocationName"
+msgstr "יחרזמה בויבה רוזא"
+
+msgid "ZoneInfo15.LocationName"
+msgstr "םוירטאה"
+
+msgid "ZoneInfo16.LocationName"
+msgstr "ןשבכה רוזא"
+
+msgid "ZoneInfo17.LocationName"
+msgstr "ינופצה תוגרדמה םרג"
+
+msgid "ZoneInfo18.LocationName"
+msgstr "יחרזמה ןורדסמה"
+
+msgid "ZoneInfo19.LocationName"
+msgstr "יחרזמה רוזאה"
+
+msgid "ZoneInfo2.LocationName"
+msgstr "יזכרמה בויבה"
+
+msgid "ZoneInfo20.LocationName"
+msgstr "ימורדה בויבה רוזא"
+
+msgid "ZoneInfo3.LocationName"
+msgstr "יברעמה תילעמה ריפ"
+
+msgid "ZoneInfo4.LocationName"
+msgstr "יחרזמ-םורדה בויבה"
+
+msgid "ZoneInfo5.LocationName"
+msgstr "יברעמ-םורדה לגועמה ןורדסמה"
+
+msgid "ZoneInfo6.LocationName"
+msgstr "יחרזמה רוזאה"
+
+msgid "ZoneInfo7.LocationName"
+msgstr "יזכרמה רוזאה"
+
+msgid "ZoneInfo8.LocationName"
+msgstr "יחרזמה לגועמה ןורדסמה"
+
+msgid "ZoneInfo9.LocationName"
+msgstr "הבאשמה רוזא"

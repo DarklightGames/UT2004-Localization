@@ -1,0 +1,288 @@
+msgid ""
+msgstr ""
+"Language: de\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain\n"
+"Content-Transfer-Encoding: 8bit; charset=UTF-8\n"
+
+msgid "Public.Object"
+msgstr "(Name=Editor.SetNormalLODCommandlet,Class=Class,MetaClass=Core.Commandlet)"
+
+msgid "Public.Preferences"
+msgstr "(Caption=\"Rotationsgitter\",Parent=\"Editor\",Class=Editor.EditorEngine,Immediate=True,Category=RotationGrid)"
+
+msgid "PkgCommandlet.HelpCmd"
+msgstr "pkg"
+
+msgid "PkgCommandlet.HelpOneLiner"
+msgstr "Importiert/Exportiert Daten aus/nach Paketen m. Verzeichnisstruk."
+
+msgid "PkgCommandlet.HelpUsage"
+msgstr "pkg [import/export] [texture/sound] [packagename] [directory]"
+
+msgid "PkgCommandlet.HelpParm[0]"
+msgstr "import/export"
+
+msgid "PkgCommandlet.HelpDesc[0]"
+msgstr "Zweckbestimmung der Daten"
+
+msgid "PkgCommandlet.HelpParm[1]"
+msgstr "texture/sound"
+
+msgid "PkgCommandlet.HelpDesc[1]"
+msgstr "Paket-Typ, mit dem Sie arbeiten"
+
+msgid "PkgCommandlet.HelpParm[2]"
+msgstr "packagename"
+
+msgid "PkgCommandlet.HelpDesc[2]"
+msgstr "Paket, aus dem Sie erstellen/exportieren"
+
+msgid "PkgCommandlet.HelpParm[3]"
+msgstr "directory"
+
+msgid "PkgCommandlet.HelpDesc[3]"
+msgstr "Zu lesendes/beschreib. Verzeichnis"
+
+msgid "MasterCommandlet.HelpCmd"
+msgstr "master"
+
+msgid "MasterCommandlet.HelpOneLiner"
+msgstr "Master-Installer-Dat. erst."
+
+msgid "MasterCommandlet.HelpUsage"
+msgstr "master [-option...] [parm=value]..."
+
+msgid "MasterCommandlet.HelpParm[0]"
+msgstr "MasterPath"
+
+msgid "MasterCommandlet.HelpDesc[0]"
+msgstr "Stammverz., v. d. Quelldat. kopiert wer."
+
+msgid "MasterCommandlet.HelpParm[1]"
+msgstr "SrcPath"
+
+msgid "MasterCommandlet.HelpDesc[1]"
+msgstr "Stammverz., i. d. Quell- (Freig.-)Dat. kop. wer."
+
+msgid "MasterCommandlet.HelpParm[2]"
+msgstr "RefPath"
+
+msgid "MasterCommandlet.HelpDesc[2]"
+msgstr "Pfade für delta-komprimierte Pfadangabe"
+
+msgid "MapConvertCommandlet.HelpCmd"
+msgstr "mapconvert"
+
+msgid "MapConvertCommandlet.HelpOneLiner"
+msgstr "Konvertiert Map aus altem Format (keine Brush-Umwandl.)"
+
+msgid "MapConvertCommandlet.HelpUsage"
+msgstr "mapconvert SrcFilename DstFilename"
+
+msgid "MapConvertCommandlet.HelpParm[0]"
+msgstr "SrcFilename"
+
+msgid "MapConvertCommandlet.HelpDesc[0]"
+msgstr "Zu lesende Mapdatei"
+
+msgid "MapConvertCommandlet.HelpParm[1]"
+msgstr "DstFilename"
+
+msgid "MapConvertCommandlet.HelpDesc[1]"
+msgstr "Zu beschreibende Mapdatei"
+
+msgid "MakeCommandlet.HelpCmd"
+msgstr "make"
+
+msgid "MakeCommandlet.HelpOneLiner"
+msgstr "UnrealScript-P. neu erstell."
+
+msgid "MakeCommandlet.HelpUsage"
+msgstr "make [-option...] [parm=value] ..."
+
+msgid "MakeCommandlet.HelpParm[0]"
+msgstr "Silent"
+
+msgid "MakeCommandlet.HelpDesc[0]"
+msgstr "Keine Eingabeaufforderungen; bei allen Fragen von \"Ja\" ausgehen."
+
+msgid "MakeCommandlet.HelpParm[1]"
+msgstr "NoBind"
+
+msgid "MakeCommandlet.HelpDesc[1]"
+msgstr "Fixe Verknü. ursprüngl. Funkt. mit DLLs aufheben"
+
+msgid "MakeCommandlet.HelpParm[2]"
+msgstr "All"
+
+msgid "MakeCommandlet.HelpDesc[2]"
+msgstr "Neu Erstellte bereinigen (sonst inkrem. Status)"
+
+msgid "DXTConvertCommandlet.HelpCmd"
+msgstr "dxtconvert"
+
+msgid "DXTConvertCommandlet.HelpOneLiner"
+msgstr "Umwand. v. DXT3/5 Text. in DXT1/ RGBA"
+
+msgid "DXTConvertCommandlet.HelpUsage"
+msgstr "dxtconvert srcpath destpath"
+
+msgid "DXTConvertCommandlet.HelpParm[0]"
+msgstr "srcpath"
+
+msgid "DXTConvertCommandlet.HelpDesc[0]"
+msgstr "Pfad mit Quelldateien"
+
+msgid "DXTConvertCommandlet.HelpParm[1]"
+msgstr "destpath"
+
+msgid "DXTConvertCommandlet.HelpDesc[1]"
+msgstr "Pfad für Zieldateien"
+
+msgid "DataRipCommandlet.HelpCmd"
+msgstr "datarip"
+
+msgid "DataRipCommandlet.HelpOneLiner"
+msgstr "Paket anlegen mit geripptenTextur-, Musik- und Sounddaten."
+
+msgid "DataRipCommandlet.HelpUsage"
+msgstr "datarip srcpackage.ext dstpackage.ext"
+
+msgid "DataRipCommandlet.HelpParm[0]"
+msgstr "srcpackage.ext"
+
+msgid "DataRipCommandlet.HelpDesc[0]"
+msgstr "Quellpaket"
+
+msgid "DataRipCommandlet.HelpParm[1]"
+msgstr "dstpackage.ext"
+
+msgid "DataRipCommandlet.HelpDesc[1]"
+msgstr "Zielpaket"
+
+msgid "PackageFlagCommandlet.HelpCmd"
+msgstr "packageflag"
+
+msgid "PackageFlagCommandlet.HelpOneLiner"
+msgstr "Paket-Flags in Paketdateien setzen"
+
+msgid "PackageFlagCommandlet.HelpUsage"
+msgstr "packageflag src.ext [dest.ext <+|->flag [<+|->flag] ...]"
+
+msgid "PackageFlagCommandlet.HelpParm[0]"
+msgstr "src.ext"
+
+msgid "PackageFlagCommandlet.HelpDesc[0]"
+msgstr "Zu ladende vorhan. Paketdatei"
+
+msgid "PackageFlagCommandlet.HelpParm[1]"
+msgstr "dest.exe"
+
+msgid "PackageFlagCommandlet.HelpDesc[1]"
+msgstr "Name der neuen Paketdatei mit neuen Flag-Einstell."
+
+msgid "PackageFlagCommandlet.HelpParm[2]"
+msgstr "flag"
+
+msgid "PackageFlagCommandlet.HelpDesc[2]"
+msgstr "+ setzt eine Flag, - entfernt eine Flag, gefolgt von:"
+
+msgid "PackageFlagCommandlet.HelpParm[3]"
+msgstr " "
+
+msgid "PackageFlagCommandlet.HelpDesc[3]"
+msgstr "  AllowDownload"
+
+msgid "PackageFlagCommandlet.HelpParm[4]"
+msgstr " "
+
+msgid "PackageFlagCommandlet.HelpDesc[4]"
+msgstr "  ClientOptional"
+
+msgid "PackageFlagCommandlet.HelpParm[5]"
+msgstr " "
+
+msgid "PackageFlagCommandlet.HelpDesc[5]"
+msgstr "  ServerSideOnly"
+
+msgid "PackageFlagCommandlet.HelpParm[6]"
+msgstr " "
+
+msgid "PackageFlagCommandlet.HelpDesc[6]"
+msgstr "  BrokenLinks"
+
+msgid "PackageFlagCommandlet.HelpParm[7]"
+msgstr " "
+
+msgid "PackageFlagCommandlet.HelpDesc[7]"
+msgstr "  Unsecure"
+
+msgid "ConformCommandlet.HelpCmd"
+msgstr "conform"
+
+msgid "ConformCommandlet.HelpOneLiner"
+msgstr "Erstellung entspr. Binärdateien"
+
+msgid "ConformCommandlet.HelpUsage"
+msgstr "conform existing_file.ext old_file.ext"
+
+msgid "ConformCommandlet.HelpParm[0]"
+msgstr "existingfile.ext"
+
+msgid "ConformCommandlet.HelpDesc[0]"
+msgstr "Vorhand. Binärdatei, zu laden, bestät. u. speich."
+
+msgid "ConformCommandlet.HelpParm[1]"
+msgstr "oldfile.ext"
+
+msgid "ConformCommandlet.HelpDesc[1]"
+msgstr "Alte Datei um Quelldatei Binär-kompatibel zu machen"
+
+msgid "BatchExportCommandlet.HelpCmd"
+msgstr "batchexport"
+
+msgid "BatchExportCommandlet.HelpOneLiner"
+msgstr "Obj. in Stapel export."
+
+msgid "BatchExportCommandlet.HelpUsage"
+msgstr "batchexport package.ext classname export_ext"
+
+msgid "BatchExportCommandlet.HelpParm[0]"
+msgstr "package.ext"
+
+msgid "BatchExportCommandlet.HelpDesc[0]"
+msgstr "Paket, dessen Obj. Sie export. möchten"
+
+msgid "BatchExportCommandlet.HelpParm[1]"
+msgstr "classname"
+
+msgid "BatchExportCommandlet.HelpDesc[1]"
+msgstr "Zu export. Objektklasse"
+
+msgid "BatchExportCommandlet.HelpParm[2]"
+msgstr "export_ext"
+
+msgid "BatchExportCommandlet.HelpDesc[2]"
+msgstr "Dateierweit. für Exp."
+
+msgid "BatchExportCommandlet.HelpParm[3]"
+msgstr "path"
+
+msgid "BatchExportCommandlet.HelpDesc[3]"
+msgstr "Pfad für Dateiexport., wie C:\MeinPfad"
+
+msgid "AnalyzeContentCommandlet.HelpCmd"
+msgstr "analyzecontent"
+
+msgid "AnalyzeContentCommandlet.HelpOneLiner"
+msgstr "Mapanaly."
+
+msgid "AnalyzeContentCommandlet.HelpUsage"
+msgstr "analyzecontent mapname"
+
+msgid "AnalyzeContentCommandlet.HelpParm[0]"
+msgstr "mapname"
+
+msgid "AnalyzeContentCommandlet.HelpDesc[0]"
+msgstr "Pfad zu Mapdat."

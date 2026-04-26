@@ -1,0 +1,69 @@
+msgid ""
+msgstr ""
+"Language: ru\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain\n"
+"Content-Transfer-Encoding: 8bit; charset=UTF-8\n"
+
+msgid "LevelInfo0.Title"
+msgstr "Adara Canyon"
+
+msgid "LevelSummary.Title"
+msgstr "Adara Canyon"
+
+msgid "LevelSummary.Description"
+msgstr "Сейсмические толчки и эоны эрозии создали это поле боя. Каньон Адара - природа в своём самом впечатляющем проявлении. Но пусть красота не вводит вас в заблуждение: здесь легко сорваться в пропасть, а из-за узких коридоров каньона увернуться от ракет AVRiL бывает непросто."
+
+msgid "Volume0.LocationName"
+msgstr "Восточный водопад"
+
+msgid "Volume1.LocationName"
+msgstr "Западный водопад"
+
+msgid "Volume10.LocationName"
+msgstr "Узел поддержки Синих (5)"
+
+msgid "Volume11.LocationName"
+msgstr "Южный узел (3)"
+
+msgid "Volume13.LocationName"
+msgstr "Главный узел Красных (1)"
+
+msgid "Volume14.LocationName"
+msgstr "Энергоядро Красных"
+
+msgid "Volume15.LocationName"
+msgstr "Узел поддержки Красных (7)"
+
+msgid "Volume16.LocationName"
+msgstr "Северный узел (4)"
+
+msgid "Volume17.LocationName"
+msgstr "Центральный узел (6)"
+
+msgid "Volume2.LocationName"
+msgstr "Восточная база"
+
+msgid "Volume3.LocationName"
+msgstr "Западная база"
+
+msgid "Volume4.LocationName"
+msgstr "Северный переход моста"
+
+msgid "Volume5.LocationName"
+msgstr "Южный переход моста"
+
+msgid "Volume6.LocationName"
+msgstr "Мост"
+
+msgid "Volume7.LocationName"
+msgstr "Центральный остров"
+
+msgid "Volume8.LocationName"
+msgstr "Главный узел Синих (2)"
+
+msgid "Volume9.LocationName"
+msgstr "Энергоядро Синих"
+
+msgid "ZoneInfo0.LocationName"
+msgstr "Каньон"

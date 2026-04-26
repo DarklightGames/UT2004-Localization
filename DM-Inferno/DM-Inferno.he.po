@@ -1,0 +1,63 @@
+msgid ""
+msgstr ""
+"Language: he\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain\n"
+"Content-Transfer-Encoding: 8bit; charset=UTF-8\n"
+
+msgid "LevelInfo0.Title"
+msgstr "Inferno"
+
+msgid "LevelSummary.Title"
+msgstr "Inferno"
+
+msgid "ZoneInfo0.LocationName"
+msgstr "Minigun-ה לדגמ"
+
+msgid "ZoneInfo1.LocationName"
+msgstr "םוניהיגב רעוב"
+
+msgid "ZoneInfo10.LocationName"
+msgstr "Shock-ה לדגמ"
+
+msgid "ZoneInfo11.LocationName"
+msgstr "יעצמאה לדגמה"
+
+msgid "ZoneInfo12.LocationName"
+msgstr "Shock-ה לדגמ"
+
+msgid "ZoneInfo13.LocationName"
+msgstr "Shock-ה לדגמ"
+
+msgid "ZoneInfo14.LocationName"
+msgstr "םוניהיגב רעוב"
+
+msgid "ZoneInfo15.LocationName"
+msgstr "םוניהיגב רעוב"
+
+msgid "ZoneInfo16.LocationName"
+msgstr "םוניהיגב רעוב"
+
+msgid "ZoneInfo2.LocationName"
+msgstr "Flak-ה לדגמ"
+
+msgid "ZoneInfo3.LocationName"
+msgstr "יעצמאה לדגמה"
+
+msgid "ZoneInfo4.LocationName"
+msgstr "Minigun-ה לדגמ"
+
+msgid "ZoneInfo5.LocationName"
+msgstr "Minigun-ה לדגמ"
+
+msgid "ZoneInfo6.LocationName"
+msgstr "Flak-ה לדגמ"
+
+msgid "ZoneInfo7.LocationName"
+msgstr "Flak-ה לדגמ"
+
+msgid "ZoneInfo8.LocationName"
+msgstr "יעצמאה לדגמה"
+
+msgid "ZoneInfo9.LocationName"
+msgstr "יעצמאה לדגמה"

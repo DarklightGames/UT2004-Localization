@@ -1,0 +1,102 @@
+msgid ""
+msgstr ""
+"Language: ko\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain\n"
+"Content-Transfer-Encoding: 8bit; charset=UTF-8\n"
+
+msgid "LevelInfo0.Title"
+msgstr "제뉴어리"
+
+msgid "LevelSummary.Title"
+msgstr "제뉴어리"
+
+msgid "LevelSummary.Description"
+msgstr "라이언드리사는 2358년에 재공사에 실패한후, 32356기지의 재구성과 재정비를 허락하였습니다. 약 3년후, 이 기지는 다시 문을 열었습니다. 분명 이곳의 물은 벌거게 물들고 말것입니다. 32356 기지에 오신것을 환영합니다. 코드이름은'JANUARY'!!"
+
+msgid "ZoneInfo0.LocationName"
+msgstr "청팀 입구 홀"
+
+msgid "ZoneInfo10.LocationName"
+msgstr "청팀 파이프 출구"
+
+msgid "ZoneInfo11.LocationName"
+msgstr "청팀 깃발 액세스"
+
+msgid "ZoneInfo12.LocationName"
+msgstr "홍팀 입구 홀"
+
+msgid "ZoneInfo14.LocationName"
+msgstr "홍팀 입구 계단"
+
+msgid "ZoneInfo15.LocationName"
+msgstr "홍팀 로비"
+
+msgid "ZoneInfo16.LocationName"
+msgstr "청팀 깃발 기지"
+
+msgid "ZoneInfo17.LocationName"
+msgstr "청팀 상층부 깃발 기지"
+
+msgid "ZoneInfo18.LocationName"
+msgstr "홍팀 플랫폼"
+
+msgid "ZoneInfo19.LocationName"
+msgstr "홍팀 현관 (좌측)"
+
+msgid "ZoneInfo2.LocationName"
+msgstr "청팀 플랫폼"
+
+msgid "ZoneInfo20.LocationName"
+msgstr "홍팀 액세스 홀"
+
+msgid "ZoneInfo21.LocationName"
+msgstr "홍팀 파이프 출구"
+
+msgid "ZoneInfo22.LocationName"
+msgstr "홍팀 깃발 액세스"
+
+msgid "ZoneInfo23.LocationName"
+msgstr "홍팀 벙커"
+
+msgid "ZoneInfo24.LocationName"
+msgstr "홍팀 깃발 기지"
+
+msgid "ZoneInfo25.LocationName"
+msgstr "홍팀 상층부 깃발 기지"
+
+msgid "ZoneInfo26.LocationName"
+msgstr "홍팀 교차점"
+
+msgid "ZoneInfo27.LocationName"
+msgstr "청팀 입구 홀"
+
+msgid "ZoneInfo29.LocationName"
+msgstr "홍팀 상층부 깃발 기지"
+
+msgid "ZoneInfo3.LocationName"
+msgstr "청팀 입구 계단"
+
+msgid "ZoneInfo30.LocationName"
+msgstr "홍팀 입구 홀"
+
+msgid "ZoneInfo31.LocationName"
+msgstr "중간"
+
+msgid "ZoneInfo4.LocationName"
+msgstr "청팀 로비"
+
+msgid "ZoneInfo46.LocationName"
+msgstr "청팀 벙커"
+
+msgid "ZoneInfo6.LocationName"
+msgstr "청팀 교차점"
+
+msgid "ZoneInfo7.LocationName"
+msgstr "청팀 현관 (좌측)"
+
+msgid "ZoneInfo8.LocationName"
+msgstr "청팀 액세스 홀"
+
+msgid "ZoneInfo9.LocationName"
+msgstr "청팀 상층부 깃발 기지"

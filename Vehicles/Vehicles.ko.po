@@ -1,0 +1,18 @@
+msgid ""
+msgstr ""
+"Language: ko\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain\n"
+"Content-Transfer-Encoding: 8bit; charset=UTF-8\n"
+
+msgid "BulldogMessage.GetInMessage"
+msgstr "탑승을 위해 [사용]을 누릅니다."
+
+msgid "BulldogMessage.GetOutMessage"
+msgstr "하차를 위해 [사용]을 누릅니다."
+
+msgid "BulldogMessage.TooManyCarsMessage"
+msgstr "차량이 너무 많습니다!"
+
+msgid "BulldogMessage.FlipCarMessage"
+msgstr "전복된 차량을 원상태로 돌려놓으려면 [사용]을 누릅니다."

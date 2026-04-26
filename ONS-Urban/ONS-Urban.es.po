@@ -1,0 +1,156 @@
+msgid ""
+msgstr ""
+"Language: es\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain\n"
+"Content-Transfer-Encoding: 8bit; charset=UTF-8\n"
+
+msgid "LevelInfo0.Title"
+msgstr "Urbano"
+
+msgid "LevelSummary.Title"
+msgstr "Urbano"
+
+msgid "LevelSummary.Description"
+msgstr "Este denso centro urbano, que alguna vez fuera el pináculo de la civilización modernizada, ha sido víctima del crimen, la corrupción y la guerra civil. Ahora casi vacío, se ha convertido en un refugio para la actividad criminal clandestina y la anarquía. Los organizadores de Liandri aprovecharon la oportunidad de ser propietarios de esta excelente propiedad inmobiliaria. En lugar de nivelar el área y construir una nueva arena, decidieron dejar que los combatientes hicieran el trabajo de demolición ellos mismos."
+
+msgid "Volume0.LocationName"
+msgstr "Base Azul"
+
+msgid "Volume2.LocationName"
+msgstr "Nodo Central (5)"
+
+msgid "Volume3.LocationName"
+msgstr "Nodo Principal Azul (3)"
+
+msgid "Volume4.LocationName"
+msgstr "Nodo Metro Azul (2)"
+
+msgid "Volume5.LocationName"
+msgstr "Nodo Leviatán Azul (7)"
+
+msgid "Volume6.LocationName"
+msgstr "Base Roja"
+
+msgid "Volume7.LocationName"
+msgstr "Nodo Principal Rojo (4)"
+
+msgid "Volume8.LocationName"
+msgstr "Nodo Metro Rojo (1)"
+
+msgid "Volume9.LocationName"
+msgstr "Nodo Leviatán Rojo (6)"
+
+msgid "ZoneInfo0.LocationName"
+msgstr "Fosas Sépticas"
+
+msgid "ZoneInfo10.LocationName"
+msgstr "Ave. Caudle (Oeste)"
+
+msgid "ZoneInfo11.LocationName"
+msgstr "Ruinas del Este"
+
+msgid "ZoneInfo12.LocationName"
+msgstr "Ave. Caudle (Este)"
+
+msgid "ZoneInfo13.LocationName"
+msgstr "Ave. Caudle (Este)"
+
+msgid "ZoneInfo14.LocationName"
+msgstr "Blvd. Blezinski"
+
+msgid "ZoneInfo15.LocationName"
+msgstr "Entrada a Base Azul"
+
+msgid "ZoneInfo16.LocationName"
+msgstr "Entrada a Base Azul"
+
+msgid "ZoneInfo17.LocationName"
+msgstr "Entrada a Base Azul"
+
+msgid "ZoneInfo18.LocationName"
+msgstr "Entrada a Base Azul"
+
+msgid "ZoneInfo2.LocationName"
+msgstr "Patio de Leviatán Azul"
+
+msgid "ZoneInfo20.LocationName"
+msgstr "Blvd. Blezinski (Este)"
+
+msgid "ZoneInfo21.LocationName"
+msgstr "Ruinas del Oeste"
+
+msgid "ZoneInfo22.LocationName"
+msgstr "Blvd. Blezinski (Oeste)"
+
+msgid "ZoneInfo23.LocationName"
+msgstr "Blvd. Blezinski (Oeste)"
+
+msgid "ZoneInfo24.LocationName"
+msgstr "Patio de Leviatán Rojo"
+
+msgid "ZoneInfo25.LocationName"
+msgstr "Entrada a Metro Roja"
+
+msgid "ZoneInfo26.LocationName"
+msgstr "Metro Azul"
+
+msgid "ZoneInfo27.LocationName"
+msgstr "Metro Azul"
+
+msgid "ZoneInfo28.LocationName"
+msgstr "Base Delantera Azul"
+
+msgid "ZoneInfo29.LocationName"
+msgstr "Núcleo Azul"
+
+msgid "ZoneInfo3.LocationName"
+msgstr "Plat. Despegue Raptors"
+
+msgid "ZoneInfo30.LocationName"
+msgstr "Caída NorOeste"
+
+msgid "ZoneInfo31.LocationName"
+msgstr "Caída SudOeste"
+
+msgid "ZoneInfo32.LocationName"
+msgstr "Metro Rojo"
+
+msgid "ZoneInfo33.LocationName"
+msgstr "Metro Rojo"
+
+msgid "ZoneInfo34.LocationName"
+msgstr "Base Delantera Roja"
+
+msgid "ZoneInfo35.LocationName"
+msgstr "Núcleo Rojo"
+
+msgid "ZoneInfo36.LocationName"
+msgstr "Caída Sudeste"
+
+msgid "ZoneInfo37.LocationName"
+msgstr "Caída Nordeste"
+
+msgid "ZoneInfo38.LocationName"
+msgstr "Fosas Sépticas"
+
+msgid "ZoneInfo4.LocationName"
+msgstr "Ave. Caudle"
+
+msgid "ZoneInfo40.LocationName"
+msgstr "Fosas Sépticas"
+
+msgid "ZoneInfo5.LocationName"
+msgstr "Entrada a Base Roja"
+
+msgid "ZoneInfo6.LocationName"
+msgstr "Entrada a Base Roja"
+
+msgid "ZoneInfo7.LocationName"
+msgstr "Entrada a Base Roja"
+
+msgid "ZoneInfo8.LocationName"
+msgstr "Entrada a Base Roja"
+
+msgid "ZoneInfo9.LocationName"
+msgstr "Entrada a Metro Azul"

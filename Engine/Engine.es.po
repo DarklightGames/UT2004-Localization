@@ -1,0 +1,1269 @@
+msgid ""
+msgstr ""
+"Language: es\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain\n"
+"Content-Transfer-Encoding: 8bit; charset=UTF-8\n"
+
+msgid "Public.Object.Name"
+msgstr "Engine.ExportCacheCommandlet"
+
+msgid "Public.Object.Class"
+msgstr "Class"
+
+msgid "Public.Object.MetaClass"
+msgstr "Core.Commandlet"
+
+msgid "Public.Preferences.Caption"
+msgstr "Public Server Information"
+
+msgid "Public.Preferences.Parent"
+msgstr "Networking"
+
+msgid "Public.Preferences.Class"
+msgstr "Engine.GameReplicationInfo"
+
+msgid "Public.Preferences.Immediate"
+msgstr "True"
+
+msgid "Errors.NetOpen"
+msgstr "Error abriendo archivo"
+
+msgid "Errors.NetWrite"
+msgstr "Error escribiendo en archivo"
+
+msgid "Errors.NetRefused"
+msgstr "El servidor no envió %s"
+
+msgid "Errors.NetClose"
+msgstr "Error cerrando archivo"
+
+msgid "Errors.NetSize"
+msgstr "Tamaño archivo erróneo"
+
+msgid "Errors.NetMove"
+msgstr "Error moviendo archivo"
+
+msgid "Errors.NetInvalid"
+msgstr "Recibida petición inválida de archivo"
+
+msgid "Errors.NoDownload"
+msgstr "Paquete %s no descargable"
+
+msgid "Errors.DownloadFailed"
+msgstr "Error al descargar paquete %s: %s"
+
+msgid "Errors.RequestDenied"
+msgstr "El servidor solicitó archivo de un nivel pendiente: solicitud denegada"
+
+msgid "Errors.ConnectionFailed"
+msgstr "Conexión fallida"
+
+msgid "Errors.ChAllocate"
+msgstr "No se pudo asignar canal"
+
+msgid "Errors.NetAlready"
+msgstr "Conexión de red ya realizada"
+
+msgid "Errors.NetListen"
+msgstr "Comunicación fallida: no hay enlazador disponible"
+
+msgid "Errors.LoadEntry"
+msgstr "Imposible cargar Entry: %s"
+
+msgid "Errors.InvalidUrl"
+msgstr "URL no válida: %s"
+
+msgid "Errors.InvalidLink"
+msgstr "Enlace inválido: %s"
+
+msgid "Errors.FailedBrowse"
+msgstr "Imposible ingresar %s: %s"
+
+msgid "Errors.Listen"
+msgstr "Comunicación fallida: %s"
+
+msgid "Errors.AbortToEntry"
+msgstr "Error; regresando a Entry"
+
+msgid "Errors.ServerOpen"
+msgstr "El servidor no puede abrir URL de red"
+
+msgid "Errors.ServerListen"
+msgstr "Servidor dedicado, no puede recibir: %s"
+
+msgid "Errors.Pending"
+msgstr "Conexión pendiente con %s errónea; %s"
+
+msgid "Errors.LoadPlayerClass"
+msgstr "No se pudo cargar clase de jugador"
+
+msgid "Errors.ServerOutdated"
+msgstr "Versión del servidor obsoleta"
+
+msgid "Errors.ClientOutdated"
+msgstr "Debes aplicar los parches más recientes"
+
+msgid "Errors.InvalidCDKey"
+msgstr "La clave del CD parece ser inválida. Para solucionar el problema, tendrás que reinstalar el juego e introducir la clave correcta."
+
+msgid "Errors.ConnectLost"
+msgstr "Conexión Interrumpida"
+
+msgid "Errors.DemoFileMissing"
+msgstr "No se encuentra el paquete %s para la reproducción de la demo"
+
+msgid "Errors.DownloadNotAllowed"
+msgstr "No se permite descargar 's%'"
+
+msgid "General.Upgrade"
+msgstr "Para acceder al servidor, necesitarás el último parche de actualización gratuito de Unreal, disponible en la web de Epic:"
+
+msgid "General.UpgradeURL"
+msgstr "http://www.unreal.com/upgrade"
+
+msgid "General.UpgradeQuestion"
+msgstr "¿Quieres abrir el explorador de Internet e ir a la página de actualización ahora?"
+
+msgid "General.Version"
+msgstr "Versión %i"
+
+msgid "KeyNames.Up"
+msgstr "ARRIBA"
+
+msgid "KeyNames.Right"
+msgstr "DERECHA"
+
+msgid "KeyNames.Left"
+msgstr "IZQUIERDA"
+
+msgid "KeyNames.Down"
+msgstr "ABAJO"
+
+msgid "KeyNames.LeftMouse"
+msgstr "RATÓN IZDO."
+
+msgid "KeyNames.RightMouse"
+msgstr "RATÓN DCHO."
+
+msgid "KeyNames.MiddleMouse"
+msgstr "RATÓN CTRO."
+
+msgid "KeyNames.MouseX"
+msgstr "RATÓN X"
+
+msgid "KeyNames.MouseY"
+msgstr "RATÓN Y"
+
+msgid "KeyNames.MouseZ"
+msgstr "RATÓN Z"
+
+msgid "KeyNames.MouseW"
+msgstr "RATÓN W"
+
+msgid "KeyNames.JoyX"
+msgstr "MANDO X"
+
+msgid "KeyNames.JoyY"
+msgstr "MANDO Y"
+
+msgid "KeyNames.JoyZ"
+msgstr "MANDO Z"
+
+msgid "KeyNames.JoyU"
+msgstr "MANDO U"
+
+msgid "KeyNames.JoyV"
+msgstr "MANDO V"
+
+msgid "KeyNames.JoySlider1"
+msgstr "DESL. MANDO 1"
+
+msgid "KeyNames.JoySlider2"
+msgstr "DESL. MANDO 2"
+
+msgid "KeyNames.MouseWheelUp"
+msgstr "RUEDA RATÓN ARR."
+
+msgid "KeyNames.MouseWheelDown"
+msgstr "RUEDA RATÓN ABA."
+
+msgid "KeyNames.Joy1"
+msgstr "MANDO 1"
+
+msgid "KeyNames.Joy2"
+msgstr "MANDO 2"
+
+msgid "KeyNames.Joy3"
+msgstr "MANDO 3"
+
+msgid "KeyNames.Joy4"
+msgstr "MANDO 4"
+
+msgid "KeyNames.Joy5"
+msgstr "MANDO 5"
+
+msgid "KeyNames.Joy6"
+msgstr "MANDO 6"
+
+msgid "KeyNames.Joy7"
+msgstr "MANDO 7"
+
+msgid "KeyNames.Joy8"
+msgstr "MANDO 8"
+
+msgid "KeyNames.Joy9"
+msgstr "MANDO 9"
+
+msgid "KeyNames.Joy10"
+msgstr "MANDO 10"
+
+msgid "KeyNames.Joy11"
+msgstr "MANDO 11"
+
+msgid "KeyNames.Joy12"
+msgstr "MANDO 12"
+
+msgid "KeyNames.Joy13"
+msgstr "MANDO 13"
+
+msgid "KeyNames.Joy14"
+msgstr "MANDO 14"
+
+msgid "KeyNames.Joy15"
+msgstr "MANDO 15"
+
+msgid "KeyNames.Joy16"
+msgstr "MANDO 16"
+
+msgid "KeyNames.Space"
+msgstr "ESPACIO"
+
+msgid "KeyNames.PageUp"
+msgstr "AV. PÁG."
+
+msgid "KeyNames.PageDown"
+msgstr "RE. PÁG"
+
+msgid "KeyNames.End"
+msgstr "FIN"
+
+msgid "KeyNames.Home"
+msgstr "INICIO"
+
+msgid "KeyNames.Select"
+msgstr "SELECCIONAR"
+
+msgid "KeyNames.Print"
+msgstr "IMPRIMIR"
+
+msgid "KeyNames.Execute"
+msgstr "EJECUTAR"
+
+msgid "KeyNames.PrintScrn"
+msgstr "IMPR. PANT."
+
+msgid "KeyNames.Insert"
+msgstr "INSERTAR"
+
+msgid "KeyNames.Delete"
+msgstr "SUPRIMIR"
+
+msgid "KeyNames.Help"
+msgstr "AYUDA"
+
+msgid "KeyNames.NumPad0"
+msgstr "T. NUMÉ. 0"
+
+msgid "KeyNames.NumPad1"
+msgstr "T. NUMÉ. 1"
+
+msgid "KeyNames.NumPad2"
+msgstr "T. NUMÉ. 2"
+
+msgid "KeyNames.NumPad3"
+msgstr "T. NUMÉ. 3"
+
+msgid "KeyNames.NumPad4"
+msgstr "T. NUMÉ. 4"
+
+msgid "KeyNames.NumPad5"
+msgstr "T. NUMÉ. 5"
+
+msgid "KeyNames.NumPad6"
+msgstr "T. NUMÉ. 6"
+
+msgid "KeyNames.NumPad7"
+msgstr "T. NUMÉ. 7"
+
+msgid "KeyNames.NumPad8"
+msgstr "T. NUMÉ. 8"
+
+msgid "KeyNames.NumPad9"
+msgstr "T. NUMÉ. 9"
+
+msgid "KeyNames.GreyStar"
+msgstr "T. NUMÉ. *"
+
+msgid "KeyNames.GreyPlus"
+msgstr "T. NUMÉ. +"
+
+msgid "KeyNames.Separator"
+msgstr "SEPARADOR"
+
+msgid "KeyNames.GreyMinus"
+msgstr "T. NUMÉ. -"
+
+msgid "KeyNames.NumPadPeriod"
+msgstr "T. NUMÉ. ."
+
+msgid "KeyNames.GreySlash"
+msgstr "T. NUMÉ. /"
+
+msgid "KeyNames.Pause"
+msgstr "PAUSA"
+
+msgid "KeyNames.CapsLock"
+msgstr "BLOQ. MAYÚS"
+
+msgid "KeyNames.Tab"
+msgstr "TAB"
+
+msgid "KeyNames.Enter"
+msgstr "INTRO"
+
+msgid "KeyNames.Shift"
+msgstr "MAYÚS"
+
+msgid "KeyNames.NumLock"
+msgstr "BLOQ. NUM."
+
+msgid "KeyNames.Escape"
+msgstr "ESCAPE"
+
+msgid "Progress.CancelledConnect"
+msgstr "Intento de Conexión Cancelado"
+
+msgid "Progress.RunningNet"
+msgstr "%s: %s (%i jugadores)"
+
+msgid "Progress.NetReceiving"
+msgstr "Recibiendo %s: %i/%i"
+
+msgid "Progress.NetReceiveOk"
+msgstr "Recibido exitosamente %s"
+
+msgid "Progress.NetSend"
+msgstr "Enviando %s"
+
+msgid "Progress.NetSending"
+msgstr "Enviando %s: %i/%i"
+
+msgid "Progress.Connecting"
+msgstr "Conectando (F10 para Cancelar)..."
+
+msgid "Progress.Listening"
+msgstr "Esperando clientes..."
+
+msgid "Progress.Loading"
+msgstr "Cargando"
+
+msgid "Progress.Saving"
+msgstr "Guardando"
+
+msgid "Progress.Paused"
+msgstr "Pausado por %s"
+
+msgid "Progress.ReceiveFile"
+msgstr "Recibiendo %s (F10 cancela)"
+
+msgid "Progress.ReceiveOptionalFile"
+msgstr "Recibiendo fichero opcional %s (Presione F10 para Omitir)"
+
+msgid "Progress.ReceiveSize"
+msgstr "Tamaño %iK, Completado %3.1f%%"
+
+msgid "Progress.ReceiveTotalPackages"
+msgstr "%i of %i Packages Downloaded"
+
+msgid "Progress.ReceiveTotalSize"
+msgstr "Total Uncompressed Size %iK, Complete %3.1f%% (%iK)"
+
+msgid "Progress.ConnectingText"
+msgstr "Conectando (F10 para Cancelar):"
+
+msgid "Progress.ConnectingURL"
+msgstr "%s://%s/%s"
+
+msgid "Progress.CorruptConnect"
+msgstr "¡Archivos de juegos incompatibles!"
+
+msgid "UpgradeDrivers.OutdatedDrivers"
+msgstr "Tienes una tarjeta gráfica antigua que puede que no funcione con este juego."
+
+msgid "UpgradeDrivers.OursOrWeb"
+msgstr "Escoge SÍ para instalar los controladores actualizados desde nuestro CD y NO para visitar el sitio web del fabricante"
+
+msgid "UpgradeDrivers.InsertCD"
+msgstr "Insertar el CD 3 de Unreal Tournament 2004"
+
+msgid "UpgradeDrivers.NvidiaURL"
+msgstr "http://www.nvidia.com/content/drivers/drivers.asp"
+
+msgid "UpgradeDrivers.AtiURL"
+msgstr "http://www.ati.com/support/driver.html"
+
+msgid "UpgradeDrivers.CDButton"
+msgstr "Actualizar desde CD"
+
+msgid "UpgradeDrivers.WebButton"
+msgstr "Actualizar desde la Web"
+
+msgid "UpgradeDrivers.cancelButton"
+msgstr "No Actualizar"
+
+msgid "MasterMD5Commandlet.HelpCmd"
+msgstr "mastermd5"
+
+msgid "MasterMD5Commandlet.HelpOneLiner"
+msgstr "Manipula la base de datos maestra MD5."
+
+msgid "MasterMD5Commandlet.HelpUsage"
+msgstr "mastermd5 [-opción ..] <parámetros>"
+
+msgid "MasterMD5Commandlet.HelpWebLink"
+msgstr "http://unreal.epicgames.com/servertips.htm"
+
+msgid "MasterMD5Commandlet.HelpParm[0]"
+msgstr "-c"
+
+msgid "MasterMD5Commandlet.HelpDesc[0]"
+msgstr "Crea una nueva base de datos maestra MD5."
+
+msgid "MasterMD5Commandlet.HelpParm[1]"
+msgstr "-a"
+
+msgid "MasterMD5Commandlet.HelpDesc[1]"
+msgstr "Añade nuevos paquetes a la base de datos."
+
+msgid "MasterMD5Commandlet.HelpParm[2]"
+msgstr "-s"
+
+msgid "MasterMD5Commandlet.HelpDesc[2]"
+msgstr "Muestra la base de datos actual."
+
+msgid "MasterMD5Commandlet.HelpParm[3]"
+msgstr "-r"
+
+msgid "MasterMD5Commandlet.HelpDesc[3]"
+msgstr "Fuerza la revisión de todas las entradas a <parámetros>."
+
+msgid "UModUnpackCommandlet.HelpCmd"
+msgstr "umodunpack"
+
+msgid "UModUnpackCommandlet.HelpOneLiner"
+msgstr "Descomprime archivos UMOD."
+
+msgid "UModUnpackCommandlet.HelpUsage"
+msgstr "umodunpack [-opción] <nombredearchivo>"
+
+msgid "UModUnpackCommandlet.HelpWebLink"
+msgstr "http://unreal.epicgames.com/servertips.htm"
+
+msgid "UModUnpackCommandlet.HelpParm[0]"
+msgstr "-x"
+
+msgid "UModUnpackCommandlet.HelpDesc[0]"
+msgstr "Extrae archivos de <nombredearchivo>."
+
+msgid "UModUnpackCommandlet.HelpParm[1]"
+msgstr "-l"
+
+msgid "UModUnpackCommandlet.HelpDesc[1]"
+msgstr "Lista los archivos en <nombredearchivo> sin extraerlos."
+
+msgid "ServerCommandlet.HelpCmd"
+msgstr "server"
+
+msgid "ServerCommandlet.HelpOneLiner"
+msgstr "Servidor de juegos en red"
+
+msgid "ServerCommandlet.HelpUsage"
+msgstr "server map.unr[?game=tipoDeJuego] [-opción...] [parámetro=valor]..."
+
+msgid "ServerCommandlet.HelpWebLink"
+msgstr "http://unreal.epicgames.com/servertips.htm"
+
+msgid "ServerCommandlet.HelpParm[0]"
+msgstr "Log"
+
+msgid "ServerCommandlet.HelpDesc[0]"
+msgstr "Especifica el archivo de registro a generar."
+
+msgid "ServerCommandlet.HelpParm[1]"
+msgstr "AllAdmin"
+
+msgid "ServerCommandlet.HelpDesc[1]"
+msgstr "Otorga privilegios de administrador a todos los jugadores."
+
+msgid "ExportCacheCommandlet.HelpCmd"
+msgstr "exportcache"
+
+msgid "ExportCacheCommandlet.HelpOneLiner"
+msgstr "Genera entradas de registro de caché para los paquetes especificados."
+
+msgid "ExportCacheCommandlet.HelpUsage"
+msgstr "exportcache [-a] [-y] [-v] <paquete.ext> [paquete.ext ...] [nombArchDestino.ucl]"
+
+msgid "ExportCacheCommandlet.HelpWebLink"
+msgstr "http://unreal.epicgames.com/unrealcaching.htm"
+
+msgid "ExportCacheCommandlet.HelpParm[0]"
+msgstr "-a"
+
+msgid "ExportCacheCommandlet.HelpDesc[0]"
+msgstr "Actualiza las entradas coincidentes en nombArchDestino.ucl. Añade cualquier entrada nueva."
+
+msgid "ExportCacheCommandlet.HelpParm[1]"
+msgstr "-y"
+
+msgid "ExportCacheCommandlet.HelpDesc[1]"
+msgstr "Responde automáticamente 'Sí' a cualquier mensaje durante la operación."
+
+msgid "ExportCacheCommandlet.HelpParm[2]"
+msgstr "-v"
+
+msgid "ExportCacheCommandlet.HelpDesc[2]"
+msgstr "Salida detallada (a ucc.log)"
+
+msgid "ExportCacheCommandlet.HelpParm[3]"
+msgstr "paquete.ext"
+
+msgid "ExportCacheCommandlet.HelpDesc[3]"
+msgstr "Lista de paquetes delimitada por espacios (incluida la extensión) que se deben exportar. Se admiten comodines. No se requieren rutas."
+
+msgid "ExportCacheCommandlet.HelpParm[4]"
+msgstr "nombArchDestino.ucl"
+
+msgid "ExportCacheCommandlet.HelpDesc[4]"
+msgstr "Archivo de destino para entradas exportadas. El nombre de archivo predeterminado es el nombre del paquete que se exporta. Para exportar varios paquetes a un solo archivo .ucl, se debe especificar un nombre de archivo de destino."
+
+msgid "AccessControl.IPBanned"
+msgstr "Tu dirección IP ha sido vetada en este servidor."
+
+msgid "AccessControl.WrongPassword"
+msgstr "La contraseña que has ingresado es incorrecta."
+
+msgid "AccessControl.NeedPassword"
+msgstr "Necesitas ingresar una contraseña para unirte a esta partida."
+
+msgid "AccessControl.SessionBanned"
+msgstr "Tu dirección IP ha sido vetada en la sesión actual del juego."
+
+msgid "AccessControl.KickedMsg"
+msgstr "Te han sacado forzosamente del juego."
+
+msgid "AccessControl.DefaultKickReason"
+msgstr "Sin especificar"
+
+msgid "AccessControl.IdleKickReason"
+msgstr "Expulsado por inactividad."
+
+msgid "AccessControl.ACDisplayText[0]"
+msgstr "Contraseña de Juego"
+
+msgid "AccessControl.ACDisplayText[1]"
+msgstr "Políticas de Acceso"
+
+msgid "AccessControl.ACDisplayText[2]"
+msgstr "Contraseña de Admin."
+
+msgid "AccessControl.ACDisplayText[3]"
+msgstr "Demora de Identificación"
+
+msgid "AccessControl.ACDescText[0]"
+msgstr "Si se establece esta contraseña, los jugadores deberán ingresarla para unirse a este servidor."
+
+msgid "AccessControl.ACDescText[1]"
+msgstr "Especifica direcciones IP o rangos de direcciones que han sido vetados."
+
+msgid "AccessControl.ACDescText[2]"
+msgstr "La contraseña requerida para iniciar sesión con privilegios de administrador en este servidor."
+
+msgid "AccessControl.ACDescText[3]"
+msgstr "Número de segundos que el usuario deberá esperar después de un intento fallido de inicio de sesión antes de poder iniciar sesión nuevamente."
+
+msgid "AdminBase.Msg_PlayerList"
+msgstr "Lista de Jugadores:"
+
+msgid "AdminBase.Msg_AllGameMaps"
+msgstr "Los mapas que son válidos (pueden añadirse) a"
+
+msgid "AdminBase.Msg_AllMapLists"
+msgstr "Listas de mapas disponibles para %gametype%."
+
+msgid "AdminBase.Msg_MapRotationList"
+msgstr "Mapas activos para la lista de mapas %maplist%."
+
+msgid "AdminBase.Msg_NoMapsAdded"
+msgstr "No hay mapas añadidos a la lista de mapas %maplist%."
+
+msgid "AdminBase.Msg_AddedMapToList"
+msgstr "Mapas añadidos con éxito a lista de mapas"
+
+msgid "AdminBase.Msg_NoMapsRemoved"
+msgstr "No se quitaron mapas de la lista de mapas %maplist%."
+
+msgid "AdminBase.Msg_RemovedFromList"
+msgstr "Mapas eliminados con éxito de la lista de mapas"
+
+msgid "AdminBase.Msg_PlayerBanned"
+msgstr "%Player% ha sido rechazado por este servidor"
+
+msgid "AdminBase.Msg_SessionBanned"
+msgstr "%Player% ha sido rechazado para este encuentro"
+
+msgid "AdminBase.Msg_PlayerKicked"
+msgstr "%Player% ha sido expulsado."
+
+msgid "AdminBase.Msg_NextMapNotFound"
+msgstr "No se encuentra siguiente mapa; reiniciando mismo mapa"
+
+msgid "AdminBase.Msg_ChangingMapTo"
+msgstr "Cambiando Mapa a %NextMap%"
+
+msgid "AdminBase.Msg_NoMapInRotation"
+msgstr "No hay mapas configurados para %maplist%."
+
+msgid "AdminBase.Msg_NoMapsFound"
+msgstr "No se encontraron mapas que correspondiera en la lista de mapas %maplist%."
+
+msgid "AdminBase.Msg_MapIsInRotation"
+msgstr "Mapas de %maplist% que corresponden"
+
+msgid "AdminBase.Msg_MapNotInRotation"
+msgstr "Mapas que corresponden y no son miembros de %maplist%."
+
+msgid "AdminBase.Msg_UnknownParam"
+msgstr "Parámetro Desconocido: %Value%"
+
+msgid "AdminBase.Msg_NoParamsFound"
+msgstr "¡Parámetros No Encontrados!"
+
+msgid "AdminBase.Msg_ParamModified"
+msgstr "Modificación Exitosa"
+
+msgid "AdminBase.Msg_ParamNotModified"
+msgstr "No Se Pudo Modificar Parámetro"
+
+msgid "AdminBase.Msg_MapListAdded"
+msgstr "Lista de mapas %listname% añadida satisfactoriamente a tipo de juego"
+
+msgid "AdminBase.Msg_MapListRemoved"
+msgstr "Lista de mapas %listname% eliminada satisfactoriamente de tipo de juego"
+
+msgid "AdminBase.Msg_EditingMapList"
+msgstr "Editando lista de mapas"
+
+msgid "Ammo.PickupMessage"
+msgstr "Has recogido munición."
+
+msgid "BroadcastHandler.BHDisplayText[0]"
+msgstr "Silenciar Espectadores"
+
+msgid "BroadcastHandler.BHDisplayText[1]"
+msgstr "Separar Espectadores"
+
+msgid "BroadcastHandler.BHDescText[0]"
+msgstr "Marque esta opción para evitar que los espectadores conversen durante el juego."
+
+msgid "BroadcastHandler.BHDescText[1]"
+msgstr "Marque esta opción para separar el chat de espectadores del chat de jugadores."
+
+msgid "Canvas.TinyFontName"
+msgstr "UT2003Fonts.FontMono"
+
+msgid "Canvas.SmallFontName"
+msgstr "UT2003Fonts.FontMono"
+
+msgid "Canvas.MedFontName"
+msgstr "UT2003Fonts.FontMono800x600"
+
+msgid "ChatRoomMessage.AnonText"
+msgstr "Alguien"
+
+msgid "ChatRoomMessage.ChatRoomString[0]"
+msgstr "Canal no válido o no se pudo encontrar: '%title%'."
+
+msgid "ChatRoomMessage.ChatRoomString[1]"
+msgstr "Ya es miembro del canal '%title%'."
+
+msgid "ChatRoomMessage.ChatRoomString[2]"
+msgstr "¡El canal '%title%' requiere contraseña!"
+
+msgid "ChatRoomMessage.ChatRoomString[3]"
+msgstr "Contraseña para canal '%title%' incorrecta."
+
+msgid "ChatRoomMessage.ChatRoomString[4]"
+msgstr "Has sido rechazado del canal '%title%'."
+
+msgid "ChatRoomMessage.ChatRoomString[5]"
+msgstr "No se pudo conectar a canal '%title%'. ¡Canal lleno!"
+
+msgid "ChatRoomMessage.ChatRoomString[6]"
+msgstr "No estás autorizado a unirte al canal '%title%'."
+
+msgid "ChatRoomMessage.ChatRoomString[7]"
+msgstr "Te has unido al canal '%title%'."
+
+msgid "ChatRoomMessage.ChatRoomString[8]"
+msgstr "Has dejado el canal '%title%'."
+
+msgid "ChatRoomMessage.ChatRoomString[9]"
+msgstr "Ahora hablas en canal '%title%'."
+
+msgid "ChatRoomMessage.ChatRoomString[10]"
+msgstr "Ya no hablas en canal '%title%'."
+
+msgid "ChatRoomMessage.ChatRoomString[11]"
+msgstr "%pri%' se ha unido al canal '%title%'."
+
+msgid "ChatRoomMessage.ChatRoomString[12]"
+msgstr "%pri%' ha dejado el canal '%title%'."
+
+msgid "ChatRoomMessage.ChatRoomString[13]"
+msgstr "Se ha rechazado a '%pri%' de tu canal de chat personal."
+
+msgid "ChatRoomMessage.ChatRoomString[14]"
+msgstr "Acción de rechazo en canal de chat de voz fallida. No se ha encontrado al jugador con la ID especificada."
+
+msgid "ChatRoomMessage.ChatRoomString[15]"
+msgstr "El chat de voz no está activado en este servidor."
+
+msgid "Crushed.DeathString"
+msgstr "%k ha aplastado a %o."
+
+msgid "Crushed.FemaleSuicide"
+msgstr "%o ha sido machacada."
+
+msgid "Crushed.MaleSuicide"
+msgstr "%o ha sido machacado."
+
+msgid "DamRanOver.DeathString"
+msgstr "%k ha atropellado a %o."
+
+msgid "DamRanOver.FemaleSuicide"
+msgstr "%o se ha atropellado a sí misma."
+
+msgid "DamRanOver.MaleSuicide"
+msgstr "%o se ha atropellado a sí mismo."
+
+msgid "DamTypeTelefragged.DeathString"
+msgstr "%o ha intentado invadir el espacio personal de %k."
+
+msgid "DamTypeTelefragged.FemaleSuicide"
+msgstr "%o ha sido teleabatida por %k."
+
+msgid "DamTypeTelefragged.MaleSuicide"
+msgstr "%o ha sido teleabatido por %k."
+
+msgid "DamageType.DeathString"
+msgstr "%k ha asesinado a %o."
+
+msgid "DamageType.FemaleSuicide"
+msgstr "%o se ha suicidado."
+
+msgid "DamageType.MaleSuicide"
+msgstr "%o se ha suicidado."
+
+msgid "FailedConnect.FailMessage[0]"
+msgstr "ERROR AL UNIRSE AL JUEGO. HACE FALTA CONTRASEÑA."
+
+msgid "FailedConnect.FailMessage[1]"
+msgstr "ERROR AL UNIRSE AL JUEGO. CONTRASEÑA ERRÓNEA."
+
+msgid "FailedConnect.FailMessage[2]"
+msgstr "ERROR AL UNIRSE AL JUEGO. JUEGO YA INICIADO."
+
+msgid "FailedConnect.FailMessage[3]"
+msgstr "ERROR AL UNIRSE AL JUEGO."
+
+msgid "FellLava.DeathString"
+msgstr "%k le dio a %o un baño caliente mortal."
+
+msgid "FellLava.FemaleSuicide"
+msgstr "%o se ha convertido en comida caliente."
+
+msgid "FellLava.MaleSuicide"
+msgstr "%o se ha convertido en comida caliente."
+
+msgid "GameInfo.bAlternateMode"
+msgstr "False"
+
+msgid "GameInfo.GoreLevelText[0]"
+msgstr "Nula"
+
+msgid "GameInfo.GoreLevelText[1]"
+msgstr "Reducida"
+
+msgid "GameInfo.GoreLevelText[2]"
+msgstr "Máxima"
+
+msgid "GameInfo.DefaultPlayerName"
+msgstr "Player"
+
+msgid "GameInfo.GameName"
+msgstr "Juego"
+
+msgid "GameInfo.GIPropsDisplayText[0]"
+msgstr "Habilidad de Bot"
+
+msgid "GameInfo.GIPropsDisplayText[1]"
+msgstr "Permanencia de Armas"
+
+msgid "GameInfo.GIPropsDisplayText[2]"
+msgstr "Reducir Nivel Violencia"
+
+msgid "GameInfo.GIPropsDisplayText[3]"
+msgstr "Velocidad del Juego"
+
+msgid "GameInfo.GIPropsDisplayText[4]"
+msgstr "Máximo Espectadores"
+
+msgid "GameInfo.GIPropsDisplayText[5]"
+msgstr "Máximo Jugadores"
+
+msgid "GameInfo.GIPropsDisplayText[6]"
+msgstr "Límite de Puntuación"
+
+msgid "GameInfo.GIPropsDisplayText[7]"
+msgstr "Límite de Vidas"
+
+msgid "GameInfo.GIPropsDisplayText[8]"
+msgstr "Límite de Tiempo"
+
+msgid "GameInfo.GIPropsDisplayText[9]"
+msgstr "Registro Estad. Mundiales"
+
+msgid "GameInfo.GIPropsDisplayText[10]"
+msgstr "Permitir Arrojar Armas"
+
+msgid "GameInfo.GIPropsDisplayText[11]"
+msgstr "Permitir 3ª Persona"
+
+msgid "GameInfo.GIPropsDisplayText[12]"
+msgstr "Permitir Pausa de Admin."
+
+msgid "GameInfo.GIPropsDisplayText[13]"
+msgstr "Tiempo Exp. Inactivos"
+
+msgid "GameInfo.GIPropsDisplayText[14]"
+msgstr "Vibración de las Armas"
+
+msgid "GameInfo.GIPropDescText[0]"
+msgstr "Especificar habilidad de oponentes bot."
+
+msgid "GameInfo.GIPropDescText[1]"
+msgstr "Si se activa, las armas siempre estarán listas para recogerse."
+
+msgid "GameInfo.GIPropDescText[2]"
+msgstr "Activa esta opción para reducir la cantidad de sangre y entrañas que se mostrará."
+
+msgid "GameInfo.GIPropDescText[3]"
+msgstr "Controla la velocidad del paso del tiempo en el juego."
+
+msgid "GameInfo.GIPropDescText[4]"
+msgstr "Especifica el número máximo de espectadores que pueden ver el juego."
+
+msgid "GameInfo.GIPropDescText[5]"
+msgstr "Especifica el número máximo de jugadores que pueden unirse al servidor."
+
+msgid "GameInfo.GIPropDescText[6]"
+msgstr "El juego termina cuando alguien llega a este puntaje."
+
+msgid "GameInfo.GIPropDescText[7]"
+msgstr "Limita el número de reapariciones posibles después de morir."
+
+msgid "GameInfo.GIPropDescText[8]"
+msgstr "El juego termina después de esta cantidad de minutos de juego."
+
+msgid "GameInfo.GIPropDescText[9]"
+msgstr "Activa esta opción para enviar las estadísticas de la partida al servidor global de estadísticas de UT2004."
+
+msgid "GameInfo.GIPropDescText[10]"
+msgstr "Si se activa, los jugadores podrán arrojar su arma actual."
+
+msgid "GameInfo.GIPropDescText[11]"
+msgstr "Controla si los jugadores pueden pasar a una cámara en tercera persona."
+
+msgid "GameInfo.GIPropDescText[12]"
+msgstr "Controla si los administradores pueden pausar el juego."
+
+msgid "GameInfo.GIPropDescText[13]"
+msgstr "Determina el tiempo de espera para expulsar a un jugador inactivo del servidor."
+
+msgid "GameInfo.GIPropDescText[14]"
+msgstr "Cuando se activa, algunas armas hacen vibrar la visión mientras se disparan."
+
+msgid "GameInfo.GIPropsExtras[0]"
+msgstr "0.000000;Novato;1.000000;Promedio;2.000000;Experimentado;3.000000;Experto;4.000000;Adepto;5.000000;Maestro;6.000000;Superhumano;7.000000;Supremo"
+
+msgid "GameInfo.NoBindString"
+msgstr "[Ninguno]"
+
+msgid "GameMessage.SwitchLevelMessage"
+msgstr "Cambiando Niveles"
+
+msgid "GameMessage.LeftMessage"
+msgstr " ha abandonado la partida."
+
+msgid "GameMessage.FailedTeamMessage"
+msgstr "No se pudo encontrar equipo para el jugador"
+
+msgid "GameMessage.FailedPlaceMessage"
+msgstr "No se pudo encontrar lugar de inicio"
+
+msgid "GameMessage.FailedSpawnMessage"
+msgstr "No se pudo generar jugador"
+
+msgid "GameMessage.EnteredMessage"
+msgstr " ha ingresado a la partida."
+
+msgid "GameMessage.MaxedOutMessage"
+msgstr "El servidor está lleno."
+
+msgid "GameMessage.OvertimeMessage"
+msgstr "Partida empatada. ¡Tiempo adicional con muerte súbita!"
+
+msgid "GameMessage.GlobalNameChange"
+msgstr "se ha cambiado el nombre a"
+
+msgid "GameMessage.NewTeamMessage"
+msgstr "está ahora en"
+
+msgid "GameMessage.NoNameChange"
+msgstr "El nombre ya está en uso."
+
+msgid "GameMessage.VoteStarted"
+msgstr "ha iniciado una votación."
+
+msgid "GameMessage.VotePassed"
+msgstr "Votación aprobada."
+
+msgid "GameMessage.MustHaveStats"
+msgstr "Deberás tener las estadísticas habilitadas para unirte a este servidor."
+
+msgid "GameMessage.CantBeSpectator"
+msgstr "Lo sentimos, no puedes convertirte en espectador en este momento."
+
+msgid "GameMessage.CantBePlayer"
+msgstr "Lo sentimos, no puedes convertirte en jugador activo en este momento."
+
+msgid "GameMessage.BecameSpectator"
+msgstr "se ha convertido en espectador."
+
+msgid "GameMessage.NewPlayerMessage"
+msgstr "Un nuevo jugador se ha unido a la partida."
+
+msgid "GameMessage.KickWarning"
+msgstr "¡Estás a punto de ser expulsado por inactividad!"
+
+msgid "GameMessage.NewSpecMessage"
+msgstr "Un espectador ha entrado en la partida/"
+
+msgid "GameMessage.SpecEnteredMessage"
+msgstr " se ha unido como espectador."
+
+msgid "GameMessage.SomeoneBecameSpectator"
+msgstr "Alguien se ha convertido en espectador."
+
+msgid "GameProfile.PositionName[0]"
+msgstr "AUTOASIGNAR"
+
+msgid "GameProfile.PositionName[1]"
+msgstr "DEFENSA"
+
+msgid "GameProfile.PositionName[2]"
+msgstr "ATAQUE"
+
+msgid "GameProfile.PositionName[3]"
+msgstr "MERODEAR"
+
+msgid "GameProfile.PositionName[4]"
+msgstr "APOYO"
+
+msgid "GameReplicationInfo.GRIPropsDisplayText[0]"
+msgstr "Nombre de Servidor"
+
+msgid "GameReplicationInfo.GRIPropsDisplayText[1]"
+msgstr "Nombre de Admin."
+
+msgid "GameReplicationInfo.GRIPropsDisplayText[2]"
+msgstr "E-mail de Admin."
+
+msgid "GameReplicationInfo.GRIPropsDisplayText[3]"
+msgstr "MDD"
+
+msgid "GameReplicationInfo.GRIPropsDisplayText[4]"
+msgstr "NDCC"
+
+msgid "GameReplicationInfo.GRIPropDescText[0]"
+msgstr "Nombre de servidor mostrado en el Explorador de Servidores."
+
+msgid "GameReplicationInfo.GRIPropDescText[1]"
+msgstr "Nombre del administrador del servidor."
+
+msgid "GameReplicationInfo.GRIPropDescText[2]"
+msgstr "Dirección de correo electrónico del administrador de servidor."
+
+msgid "GameReplicationInfo.GRIPropDescText[3]"
+msgstr "Mensaje del Día"
+
+msgid "GameReplicationInfo.GRIPropDescText[4]"
+msgstr "Nombre de Dominio Completamente Calificado (NDCC/FQDN) (si no se usa dirección IPv4 estática)"
+
+msgid "Gibbed.DeathString"
+msgstr "%o ha explotado en pedazos."
+
+msgid "Gibbed.FemaleSuicide"
+msgstr "%o ha explotado en pedazos."
+
+msgid "Gibbed.MaleSuicide"
+msgstr "%o ha explotado en pedazos."
+
+msgid "HUD.ProgressFontName"
+msgstr "UT2003Fonts.FontEurostile12"
+
+msgid "HUD.FontArrayNames[0]"
+msgstr "Engine.DefaultFont"
+
+msgid "HUD.FontArrayNames[1]"
+msgstr "Engine.DefaultFont"
+
+msgid "HUD.FontArrayNames[2]"
+msgstr "Engine.DefaultFont"
+
+msgid "HUD.FontArrayNames[3]"
+msgstr "Engine.DefaultFont"
+
+msgid "HUD.FontArrayNames[4]"
+msgstr "Engine.DefaultFont"
+
+msgid "HUD.FontArrayNames[5]"
+msgstr "Engine.DefaultFont"
+
+msgid "HUD.FontArrayNames[6]"
+msgstr "Engine.DefaultFont"
+
+msgid "HUD.FontArrayNames[7]"
+msgstr "Engine.DefaultFont"
+
+msgid "HUD.FontArrayNames[8]"
+msgstr "Engine.DefaultFont"
+
+msgid "Info.RulesGroup"
+msgstr "Reglas"
+
+msgid "Info.GameGroup"
+msgstr "Juego"
+
+msgid "Info.ServerGroup"
+msgstr "Servidor"
+
+msgid "Info.ChatGroup"
+msgstr "Chat"
+
+msgid "Info.BotsGroup"
+msgstr "Bots"
+
+msgid "Info.MapVoteGroup"
+msgstr "Votación de Mapa"
+
+msgid "Info.KickVoteGroup"
+msgstr "Votación de Expulsión"
+
+msgid "LevelInfo.Title"
+msgstr "Sin Título"
+
+msgid "MaplistManager.DefaultListName"
+msgstr "Por Defecto"
+
+msgid "MaplistManager.InvalidGameType"
+msgstr "no pudo ser cargado. Normalmente, esto significa que se ha eliminado un archivo .u, pero no el archivo .int/.est."
+
+msgid "MaplistManager.ReallyInvalidGameType"
+msgstr "No se ha podido cargar el tipo de juego solicitado '%gametype%'."
+
+msgid "MaplistManager.DefaultListExists"
+msgstr "¡El tipo de juego ya tiene una lista predeterminada!"
+
+msgid "MatSubAction.Desc"
+msgstr "N/A"
+
+msgid "Pickup.PickupMessage"
+msgstr "Has recogido un objeto."
+
+msgid "PlayerController.QuickSaveString"
+msgstr "Guardado Rápido"
+
+msgid "PlayerController.NoPauseMessage"
+msgstr "El juego no se puede pausar"
+
+msgid "PlayerController.ViewingFrom"
+msgstr "Ahora siguiendo a"
+
+msgid "PlayerController.OwnCamera"
+msgstr "Ahora viendo desde su propia cámara"
+
+msgid "PlayerReplicationInfo.StringDead"
+msgstr "Muerto"
+
+msgid "PlayerReplicationInfo.StringSpectating"
+msgstr "Espectador"
+
+msgid "PlayerReplicationInfo.StringUnknown"
+msgstr "Desconocido"
+
+msgid "StreamPlaylistManager.DefaultPlaylistName"
+msgstr "Nueva Lista de Reproducción"
+
+msgid "SubActionCameraEffect.Desc"
+msgstr "Efecto de cámara"
+
+msgid "SubActionCameraShake.Desc"
+msgstr "Agita"
+
+msgid "SubActionFOV.Desc"
+msgstr "FOV"
+
+msgid "SubActionFade.Desc"
+msgstr "Desvanecer"
+
+msgid "SubActionGameSpeed.Desc"
+msgstr "Velocidad del juego"
+
+msgid "SubActionOrientation.Desc"
+msgstr "Orientación"
+
+msgid "SubActionSceneSpeed.Desc"
+msgstr "Velocidad de escena"
+
+msgid "SubActionSubTitle.Desc"
+msgstr "Subtítulo"
+
+msgid "SubActionTrigger.Desc"
+msgstr "Disparador"
+
+msgid "Suicided.DeathString"
+msgstr "%o ha tenido un aneurisma."
+
+msgid "Suicided.FemaleSuicide"
+msgstr "%o ha tenido un aneurisma."
+
+msgid "Suicided.MaleSuicide"
+msgstr "%o ha tenido un aneurisma."
+
+msgid "TeamInfo.TeamName"
+msgstr "Equipo"
+
+msgid "TeamInfo.ColorNames[0]"
+msgstr "Rojo"
+
+msgid "TeamInfo.ColorNames[1]"
+msgstr "Azul"
+
+msgid "TeamInfo.ColorNames[2]"
+msgstr "Verde"
+
+msgid "TeamInfo.ColorNames[3]"
+msgstr "Oro"
+
+msgid "Vehicle.VehiclePositionString"
+msgstr "en un vehículo"
+
+msgid "Vehicle.VehicleNameString"
+msgstr "Vehículo"
+
+msgid "VoiceChatReplicationInfo.PublicChannelNames<0>"
+msgstr "Público"
+
+msgid "VoiceChatReplicationInfo.PublicChannelNames<1>"
+msgstr "Local"
+
+msgid "VoiceChatReplicationInfo.VCDisplayText[0]"
+msgstr "Activar Chat de Voz"
+
+msgid "VoiceChatReplicationInfo.VCDisplayText[1]"
+msgstr "Activar Canal Local"
+
+msgid "VoiceChatReplicationInfo.VCDisplayText[2]"
+msgstr "Alcance Canal Local"
+
+msgid "VoiceChatReplicationInfo.VCDisplayText[3]"
+msgstr "Radio Canal Local"
+
+msgid "VoiceChatReplicationInfo.VCDisplayText[4]"
+msgstr "Códecs VoIP Permitidos"
+
+msgid "VoiceChatReplicationInfo.VCDisplayText[5]"
+msgstr "Códecs de LAN VoIP Permitidos"
+
+msgid "VoiceChatReplicationInfo.VCDescText[0]"
+msgstr "Habilita el chat de voz en el servidor."
+
+msgid "VoiceChatReplicationInfo.VCDescText[1]"
+msgstr "Determina si se crea el canal de chat de voz 'Local', que permite a los jugadores transmitir transmisiones de voz a todos los jugadores en las inmediaciones."
+
+msgid "VoiceChatReplicationInfo.VCDescText[2]"
+msgstr "Distancia máxima a la que se puede escuchar una transmisión en el canal Local."
+
+msgid "VoiceChatReplicationInfo.VCDescText[3]"
+msgstr "Distancia en la cual las transmisiones locales comienzan a desvanecerse."
+
+msgid "VoiceChatReplicationInfo.VCDescText[4]"
+msgstr "Configura qué códecs existen en el servidor y deben usarse en juegos de Internet."
+
+msgid "VoiceChatReplicationInfo.VCDescText[5]"
+msgstr "Configura qué códecs existen en el servidor y deben usarse en juegos LAN."
+
+msgid "VoiceChatReplicationInfo.InstalledCodec<0>.CodecName"
+msgstr "Menos Ancho de Banda"
+
+msgid "VoiceChatReplicationInfo.InstalledCodec<0>.CodecDescription"
+msgstr "(4,8kbps) - Utiliza menos ancho de banda, pero el sonido no es tan nítido."
+
+msgid "VoiceChatReplicationInfo.InstalledCodec<1>.CodecName"
+msgstr "Mejor calidad"
+
+msgid "VoiceChatReplicationInfo.InstalledCodec<1>.CodecDescription"
+msgstr "(9,6kbps) - Utiliza más ancho de banda, pero el sonido es mucho más nítido."
+
+msgid "Volume.LocationName"
+msgstr "sin especificar"
+
+msgid "Weapon.MessageNoAmmo"
+msgstr " no tiene munición"
+
+msgid "WeaponPickup.PickupMessage"
+msgstr "Has recogido un arma"
+
+msgid "XBoxPlayerInput.LookPresets[0].PresetName"
+msgstr "Lineal"
+
+msgid "XBoxPlayerInput.LookPresets[1].PresetName"
+msgstr "Exponencial"
+
+msgid "XBoxPlayerInput.LookPresets[2].PresetName"
+msgstr "Híbrido"
+
+msgid "XBoxPlayerInput.LookPresets[3].PresetName"
+msgstr "Personalizado"
+
+msgid "fell.DeathString"
+msgstr "%k ha empujado a %o al vacío."
+
+msgid "fell.FemaleSuicide"
+msgstr "%o ha dejado un pequeño cráter."
+
+msgid "fell.MaleSuicide"
+msgstr "%o ha dejado un pequeño cráter."

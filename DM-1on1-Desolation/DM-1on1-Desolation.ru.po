@@ -1,0 +1,33 @@
+msgid ""
+msgstr ""
+"Language: ru\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain\n"
+"Content-Transfer-Encoding: 8bit; charset=UTF-8\n"
+
+msgid "LevelInfo0.Title"
+msgstr "Desolation"
+
+msgid "LevelSummary.Title"
+msgstr "Desolation"
+
+msgid "LevelSummary.Description"
+msgstr "В поисках уединения художник построил свой дом на вершине небоскрёба, вдали от цивилизации. На самом верху он устроил частную галерею - работы, которые никто не должен был увидеть до самой его смерти. В завещании, найденном рядом с его разлагающимся телом, художник просил превратить его музей в дуэльную арену для Турнира — единственное удовольствие, которое он ценил наравне с искусством. Некогда высочайший небоскрёб, сегодня он известен как Башня Опустошения."
+
+msgid "ZoneInfo0.LocationName"
+msgstr "Зона с фонтанами"
+
+msgid "ZoneInfo1.LocationName"
+msgstr "Статуя женщины"
+
+msgid "ZoneInfo2.LocationName"
+msgstr "Зал Шоковой винтовки"
+
+msgid "ZoneInfo3.LocationName"
+msgstr "Зона с открытым горизонтом"
+
+msgid "ZoneInfo4.LocationName"
+msgstr "Зал с Осколочной пушкой"
+
+msgid "ZoneInfo5.LocationName"
+msgstr "Высшее искусство"

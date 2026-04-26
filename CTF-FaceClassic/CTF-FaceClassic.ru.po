@@ -1,0 +1,84 @@
+msgid ""
+msgstr ""
+"Language: ru\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain\n"
+"Content-Transfer-Encoding: 8bit; charset=UTF-8\n"
+
+msgid "LevelInfo0.Title"
+msgstr "Face Classic"
+
+msgid "LevelInfo13.Title"
+msgstr "Face Classic"
+
+msgid "LevelSummary.Title"
+msgstr "Face Classic"
+
+msgid "LevelSummary.Description"
+msgstr "Этот астероид-остров с двумя башнями стал идеальной сценой для матчей в режиме 'Захват флага'. Встречайте врага лицом к лицу - игры начинаются!"
+
+msgid "Volume0.LocationName"
+msgstr "Нижняя снайперская позиция базы Синих"
+
+msgid "Volume1.LocationName"
+msgstr "Верхняя снайперская позиция базы Синих"
+
+msgid "Volume2.LocationName"
+msgstr "Верхняя снайперская позиция базы Красных"
+
+msgid "Volume3.LocationName"
+msgstr "Нижняя снайперская позиция базы Красных"
+
+msgid "Volume4.LocationName"
+msgstr "Центральная открытая зона"
+
+msgid "ZoneInfo0.LocationName"
+msgstr "Нижний уровень базы Красных"
+
+msgid "ZoneInfo1.LocationName"
+msgstr "Верхняя снайперская позиция базы Красных"
+
+msgid "ZoneInfo10.LocationName"
+msgstr "Открытая зона Синих"
+
+msgid "ZoneInfo18.LocationName"
+msgstr "Нижний уровень базы Синих"
+
+msgid "ZoneInfo19.LocationName"
+msgstr "Верхняя снайперская позиция базы Синих"
+
+msgid "ZoneInfo2.LocationName"
+msgstr "Нижняя снайперская позиция базы Красных"
+
+msgid "ZoneInfo20.LocationName"
+msgstr "Нижняя снайперская позиция базы Синих"
+
+msgid "ZoneInfo21.LocationName"
+msgstr "Место появления Искупителя Синих"
+
+msgid "ZoneInfo22.LocationName"
+msgstr "Проход на базу Синих"
+
+msgid "ZoneInfo24.LocationName"
+msgstr "Нижний уровень базы Синих"
+
+msgid "ZoneInfo25.LocationName"
+msgstr "Нижний уровень базы Синих"
+
+msgid "ZoneInfo3.LocationName"
+msgstr "Место появления Искупителя Красных"
+
+msgid "ZoneInfo4.LocationName"
+msgstr "Проход на базу Красных"
+
+msgid "ZoneInfo6.LocationName"
+msgstr "Нижний уровень базы Красных"
+
+msgid "ZoneInfo7.LocationName"
+msgstr "Нижний уровень базы Красных"
+
+msgid "ZoneInfo8.LocationName"
+msgstr "Нижний уровень базы Красных"
+
+msgid "ZoneInfo9.LocationName"
+msgstr "Открытая зона Красных"

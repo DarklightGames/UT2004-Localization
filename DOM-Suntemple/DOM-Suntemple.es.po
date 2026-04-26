@@ -1,0 +1,72 @@
+msgid ""
+msgstr ""
+"Language: es\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain\n"
+"Content-Transfer-Encoding: 8bit; charset=UTF-8\n"
+
+msgid "LevelInfo0.Title"
+msgstr "Templo del Sol"
+
+msgid "LevelSummary.Title"
+msgstr "Templo del Sol"
+
+msgid "ZoneInfo0.LocationName"
+msgstr "Campo abierto"
+
+msgid "ZoneInfo10.LocationName"
+msgstr "Pasadizos Dom B"
+
+msgid "ZoneInfo11.LocationName"
+msgstr "Sala superior Dom B"
+
+msgid "ZoneInfo12.LocationName"
+msgstr "Punto Dom B"
+
+msgid "ZoneInfo13.LocationName"
+msgstr "Pasadizos Dom A"
+
+msgid "ZoneInfo14.LocationName"
+msgstr "Pasadizos Dom A"
+
+msgid "ZoneInfo15.LocationName"
+msgstr "Entrada Dom A"
+
+msgid "ZoneInfo16.LocationName"
+msgstr "Sala superior Dom A"
+
+msgid "ZoneInfo17.LocationName"
+msgstr "Sala supeior Dom A"
+
+msgid "ZoneInfo18.LocationName"
+msgstr "Patio Dom A"
+
+msgid "ZoneInfo2.LocationName"
+msgstr "Entrada Dom B"
+
+msgid "ZoneInfo23.LocationName"
+msgstr "Punto Dom A"
+
+msgid "ZoneInfo24.LocationName"
+msgstr "Sala superior Dom B"
+
+msgid "ZoneInfo3.LocationName"
+msgstr "Sala de salto central"
+
+msgid "ZoneInfo4.LocationName"
+msgstr "Patio Dom B"
+
+msgid "ZoneInfo5.LocationName"
+msgstr "Pasadizos Dom B"
+
+msgid "ZoneInfo6.LocationName"
+msgstr "Pasadizos Dom B"
+
+msgid "ZoneInfo7.LocationName"
+msgstr "Pasadizos Dom A"
+
+msgid "ZoneInfo8.LocationName"
+msgstr "Pasadizos Dom A"
+
+msgid "ZoneInfo9.LocationName"
+msgstr "Pasadizos Dom B"

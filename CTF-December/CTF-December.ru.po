@@ -1,0 +1,138 @@
+msgid ""
+msgstr ""
+"Language: ru\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain\n"
+"Content-Transfer-Encoding: 8bit; charset=UTF-8\n"
+
+msgid "LevelInfo0.Title"
+msgstr "December"
+
+msgid "LevelSummary.Title"
+msgstr "December"
+
+msgid "ZoneInfo0.LocationName"
+msgstr "Нижний проход Синих"
+
+msgid "ZoneInfo1.LocationName"
+msgstr "Платформа Синих"
+
+msgid "ZoneInfo10.LocationName"
+msgstr "Выход из трубы Красных"
+
+msgid "ZoneInfo11.LocationName"
+msgstr "Проход к флагу Красных"
+
+msgid "ZoneInfo12.LocationName"
+msgstr "Красные двери (Справа)"
+
+msgid "ZoneInfo13.LocationName"
+msgstr "Лифт 2 Красных"
+
+msgid "ZoneInfo14.LocationName"
+msgstr "Техотсек Синих"
+
+msgid "ZoneInfo16.LocationName"
+msgstr "База Красного флага"
+
+msgid "ZoneInfo17.LocationName"
+msgstr "Верхняя база флага Красных"
+
+msgid "ZoneInfo18.LocationName"
+msgstr "Вестибюль Синих"
+
+msgid "ZoneInfo19.LocationName"
+msgstr "Лестница вестибюля базы Синих"
+
+msgid "ZoneInfo20.LocationName"
+msgstr "Фойе Синих"
+
+msgid "ZoneInfo21.LocationName"
+msgstr "Нижний проход Красных"
+
+msgid "ZoneInfo22.LocationName"
+msgstr "Перекрёсток Синих"
+
+msgid "ZoneInfo23.LocationName"
+msgstr "Проходной зал Синих"
+
+msgid "ZoneInfo24.LocationName"
+msgstr "Синие двери (Слева)"
+
+msgid "ZoneInfo25.LocationName"
+msgstr "Выход из трубы Синих"
+
+msgid "ZoneInfo26.LocationName"
+msgstr "Проход к флагу Синих"
+
+msgid "ZoneInfo27.LocationName"
+msgstr "Вестибюль Красных"
+
+msgid "ZoneInfo28.LocationName"
+msgstr "Синие двери (Справа)"
+
+msgid "ZoneInfo29.LocationName"
+msgstr "Лифт 2 Синих"
+
+msgid "ZoneInfo3.LocationName"
+msgstr "Лестница вестибюля базы Красных"
+
+msgid "ZoneInfo31.LocationName"
+msgstr "База Синего флага"
+
+msgid "ZoneInfo32.LocationName"
+msgstr "Верхняя база флага Синих"
+
+msgid "ZoneInfo34.LocationName"
+msgstr "Бункер Синих"
+
+msgid "ZoneInfo35.LocationName"
+msgstr "Бункер Синих"
+
+msgid "ZoneInfo36.LocationName"
+msgstr "Нижний проход Красных"
+
+msgid "ZoneInfo38.LocationName"
+msgstr "Доки"
+
+msgid "ZoneInfo39.LocationName"
+msgstr "Лифт Красных"
+
+msgid "ZoneInfo4.LocationName"
+msgstr "Фойе Красных"
+
+msgid "ZoneInfo40.LocationName"
+msgstr "Нижний проход Синих"
+
+msgid "ZoneInfo41.LocationName"
+msgstr "Вспомогательный зал Красных"
+
+msgid "ZoneInfo42.LocationName"
+msgstr "Лифт Синих"
+
+msgid "ZoneInfo43.LocationName"
+msgstr "Вспомогательный зал Синих"
+
+msgid "ZoneInfo44.LocationName"
+msgstr "Лифт 1 Красных"
+
+msgid "ZoneInfo45.LocationName"
+msgstr "Лифт 1 Синих"
+
+msgid "ZoneInfo46.LocationName"
+msgstr "Бункер Красных"
+
+msgid "ZoneInfo47.LocationName"
+msgstr "Техотсек Красных"
+
+msgid "ZoneInfo5.LocationName"
+msgstr "Платформа Красных"
+
+msgid "ZoneInfo6.LocationName"
+msgstr "Перекрёсток Красных"
+
+msgid "ZoneInfo7.LocationName"
+msgstr "Красные двери (Слева)"
+
+msgid "ZoneInfo8.LocationName"
+msgstr "Проходной зал Красных"

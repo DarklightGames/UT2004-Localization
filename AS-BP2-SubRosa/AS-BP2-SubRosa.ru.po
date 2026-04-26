@@ -1,0 +1,228 @@
+msgid ""
+msgstr ""
+"Language: ru\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain\n"
+"Content-Transfer-Encoding: 8bit; charset=UTF-8\n"
+
+msgid "ASCriticalObjectiveVolume0.LocationName"
+msgstr "Центральный офис"
+
+msgid "ASCriticalObjectiveVolume1.LocationName"
+msgstr "Правый блокиратор"
+
+msgid "ASCriticalObjectiveVolume2.LocationName"
+msgstr "Левый блокиратор"
+
+msgid "ASCriticalObjectiveVolume3.LocationName"
+msgstr "Левый блокиратор"
+
+msgid "ASCriticalObjectiveVolume4.LocationName"
+msgstr "Правый блокиратор"
+
+msgid "ASCriticalObjectiveVolume5.LocationName"
+msgstr "Внутри хранилища"
+
+msgid "ASCriticalObjectiveVolume6.LocationName"
+msgstr "Радио терминал"
+
+msgid "ASOBJ_EnergyCore_Delivery0.Objective_Info_Attacker"
+msgstr "Загрузите данные с накопителя в терминал"
+
+msgid "ASOBJ_EnergyCore_Delivery0.Objective_Info_Defender"
+msgstr "Защищайте терминал"
+
+msgid "ASOBJ_EnergyCore_Delivery1.DestructionMessage"
+msgstr "Антенна перенастроена!"
+
+msgid "ASOBJ_EnergyCore_Delivery1.Objective_Info_Attacker"
+msgstr "Перенастройте антенну"
+
+msgid "ASOBJ_EnergyCore_Delivery1.Objective_Info_Defender"
+msgstr "Защищайте антенну"
+
+msgid "ASOBJ_EnergyCore_Spawn0.PlayerDroppedMessage"
+msgstr " теряет Накопитель данных!"
+
+msgid "ASOBJ_EnergyCore_Spawn0.DroppedMessage"
+msgstr "Накопитель данных потерян!"
+
+msgid "ASOBJ_EnergyCore_Spawn0.EnergyCorePickedUp"
+msgstr "Накопитель данных подобран!"
+
+msgid "ASOBJ_EnergyCore_Spawn0.PlayerPickedUpEnergyCore"
+msgstr " подбирает Накопитель данных!"
+
+msgid "ASOBJ_EnergyCore_Spawn0.PlayerCoreReset"
+msgstr "Накопитель данных возвращён!"
+
+msgid "ASOBJ_EnergyCore_Spawn0.ObjectiveName"
+msgstr "Демонстрация"
+
+msgid "ASOBJ_EnergyCore_Spawn0.DestructionMessage"
+msgstr "Накопитель данных был украден!"
+
+msgid "ASOBJ_EnergyCore_Spawn0.ObjectiveDescription"
+msgstr "Накопитель данных"
+
+msgid "ASOBJ_EnergyCore_Spawn0.Objective_Info_Attacker"
+msgstr "Захватите Накопитель данных!"
+
+msgid "ASOBJ_EnergyCore_Spawn0.Objective_Info_Defender"
+msgstr "Защищайте Накопитель данных!"
+
+msgid "ASOBJ_EnergyCore_Spawn1.PlayerDroppedMessage"
+msgstr " теряет Накопитель данных!"
+
+msgid "ASOBJ_EnergyCore_Spawn1.DroppedMessage"
+msgstr "Накопитель данных потерян!"
+
+msgid "ASOBJ_EnergyCore_Spawn1.EnergyCorePickedUp"
+msgstr "Накопитель данных подобран!"
+
+msgid "ASOBJ_EnergyCore_Spawn1.PlayerPickedUpEnergyCore"
+msgstr " подбирает Накопитель данных!"
+
+msgid "ASOBJ_EnergyCore_Spawn1.ObjectiveName"
+msgstr "Демонстрация"
+
+msgid "ASOBJ_EnergyCore_Spawn1.DestructionMessage"
+msgstr "Накопитель данных был украден!"
+
+msgid "ASOBJ_EnergyCore_Spawn1.ObjectiveDescription"
+msgstr "Накопитель данных"
+
+msgid "ASOBJ_EnergyCore_Spawn1.Objective_Info_Attacker"
+msgstr "Захватите Накопитель данных!"
+
+msgid "ASOBJ_EnergyCore_Spawn1.Objective_Info_Defender"
+msgstr "Защищайте Накопитель данных!"
+
+msgid "DestroyableObjective_SM0.DestructionMessage"
+msgstr "Блокиратор двери уничтожен!"
+
+msgid "DestroyableObjective_SM0.Objective_Info_Attacker"
+msgstr "Уничтожьте контроллер главной двери"
+
+msgid "DestroyableObjective_SM0.Objective_Info_Defender"
+msgstr "Защищайте контроллер главной двери"
+
+msgid "DestroyableObjective_SM1.ObjectiveName"
+msgstr "Защитное поле накопителя"
+
+msgid "DestroyableObjective_SM1.DestructionMessage"
+msgstr "Защита поле уничтожено!"
+
+msgid "DestroyableObjective_SM1.ObjectiveDescription"
+msgstr "Уничтожение защитного поля."
+
+msgid "DestroyableObjective_SM1.Objective_Info_Attacker"
+msgstr "Уничтожьте защитное поле"
+
+msgid "DestroyableObjective_SM1.Objective_Info_Defender"
+msgstr "Не дайте защитному полю пасть"
+
+msgid "DestroyableObjective_SM2.DestructionMessage"
+msgstr "блокиратор уничтожен!"
+
+msgid "DestroyableObjective_SM2.Objective_Info_Attacker"
+msgstr "Уничтожьте контроллер главной двери"
+
+msgid "DestroyableObjective_SM2.Objective_Info_Defender"
+msgstr "Защищайте контроллер главной двери"
+
+msgid "DestroyableObjective_SM4.DestructionMessage"
+msgstr "Главные ворота уничтожены!"
+
+msgid "DestroyableObjective_SM4.Objective_Info_Attacker"
+msgstr "Уничтожьте главные ворота"
+
+msgid "DestroyableObjective_SM4.Objective_Info_Defender"
+msgstr "Защищайте главные ворота"
+
+msgid "HoldObjective1.DestructionMessage"
+msgstr "Блокировка хранилища снята!"
+
+msgid "HoldObjective1.Objective_Info_Attacker"
+msgstr "Используйте ключи, чтобы открыть хранилище"
+
+msgid "HoldObjective1.Objective_Info_Defender"
+msgstr "Не дайте противнику попасть в хранилище"
+
+msgid "HoldObjective2.DestructionMessage"
+msgstr "Блокировка хранилища снята!"
+
+msgid "HoldObjective2.Objective_Info_Attacker"
+msgstr "Используйте ключи, чтобы открыть хранилище"
+
+msgid "HoldObjective2.Objective_Info_Defender"
+msgstr "Не дайте противнику попасть в хранилище"
+
+msgid "HoldObjective3.DestructionMessage"
+msgstr "Ключи украдены!"
+
+msgid "HoldObjective3.Objective_Info_Attacker"
+msgstr "Достаньте ключи из Центрального офиса"
+
+msgid "HoldObjective3.Objective_Info_Defender"
+msgstr "Не дайте противнику попасть в Центральный офис"
+
+msgid "LevelInfo0.Title"
+msgstr "Sub Rosa"
+
+msgid "LevelSummary.Title"
+msgstr "Sub Rosa"
+
+msgid "LevelSummary.Description"
+msgstr "У всякой розы есть шипы, и даже в самых чистых мирах зреют зловещие планы."
+
+msgid "SceneSubtitles0.SubTitles<0>"
+msgstr "Данный сценарий воссоздаёт вторжение сил N.E.G. (Правительства Новой Земли) в информационный комплекс Liandri."
+
+msgid "SceneSubtitles0.SubTitles<1>"
+msgstr "Правительство Новой Земли обнаружило, что Liandri передают данные об экспериментальном оружии через этот объект, и направило элитный отряд для изъятия разработок."
+
+msgid "SceneSubtitles0.SubTitles<2>"
+msgstr "Атакующим необходимо добраться до комплекса и уничтожить главные ворота, чтобы попасть во внутренний двор."
+
+msgid "SceneSubtitles0.SubTitles<4>"
+msgstr "Затем нужно уничтожить панели управления передней двери, чтобы получить доступ к главному зданию."
+
+msgid "SceneSubtitles0.SubTitles<6>"
+msgstr "Оказавшись внутри, пробивайтесь к центральному офису за ключами от хранилища."
+
+msgid "SceneSubtitles0.SubTitles<8>"
+msgstr "После используйте ключи, чтобы открыть двери хранилища."
+
+msgid "SceneSubtitles0.SubTitles<10>"
+msgstr "Внутри хранилища уничтожьте защитное поле вокруг накопителя данных."
+
+msgid "SceneSubtitles0.SubTitles<11>"
+msgstr "Затем доставьте накопитель к станции доступа для перенастройки антенны."
+
+msgid "SceneSubtitles0.SubTitles<13>"
+msgstr "Наконец, перенесите обновлеённые данные с антенны на терминал и передайте сведения об оружии Правительству Новой Земли."
+
+msgid "ZoneInfo0.LocationName"
+msgstr "Снаружи"
+
+msgid "ZoneInfo1.LocationName"
+msgstr "Главный зал"
+
+msgid "ZoneInfo2.LocationName"
+msgstr "Офис"
+
+msgid "ZoneInfo3.LocationName"
+msgstr "Блокиратор замка хранилища"
+
+msgid "ZoneInfo4.LocationName"
+msgstr "Блокиратор замка хранилища"
+
+msgid "ZoneInfo5.LocationName"
+msgstr "Блокиратор замка хранилища"
+
+msgid "ZoneInfo6.LocationName"
+msgstr "Внутри хранилища"
+
+msgid "ZoneInfo7.LocationName"
+msgstr "Радио терминал"

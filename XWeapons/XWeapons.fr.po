@@ -1,0 +1,369 @@
+msgid ""
+msgstr ""
+"Language: fr\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain\n"
+"Content-Transfer-Encoding: 8bit; charset=UTF-8\n"
+
+msgid "AssaultAmmo.ItemName"
+msgstr "Cartouches"
+
+msgid "AssaultAmmoPickup.PickupMessage"
+msgstr "Vous avez une caisse de grenades et de cartouches."
+
+msgid "AssaultRifle.Description"
+msgstr "Peu coûteux et facile à produire, l'AR770 fournit une solution de combat légère de 5,56 mm surtout efficace contre les adversaires dépourvus d'armure. Doté d'une capacité de pénétration faible à modérée, ce fusil donne les meilleurs résultats dans le rôle d'arme de soutien légère.|Le lance-grenades optionnel M355 lui apporte le punch qui le rend efficace contre les cibles lourdement blindées."
+
+msgid "AssaultRifle.ItemName"
+msgstr "Fusil assaut"
+
+msgid "AssaultRiflePickup.PickupMessage"
+msgstr "Vous avez le fusil assaut."
+
+msgid "BallAmmo.ItemName"
+msgstr "Mun. balle"
+
+msgid "BallLauncher.ItemName"
+msgstr "Propulseur de balle"
+
+msgid "BioAmmo.ItemName"
+msgstr "Biogelée"
+
+msgid "BioAmmoPickup.PickupMessage"
+msgstr "Vous avez munitions de fusil bio"
+
+msgid "BioRifle.Description"
+msgstr "Le fusil bio GES demeure l'une des armes les plus controversées du tournoi. Adoré par certains, décrié par d'autres, le fusil bio a longtemps fait l'objet de débats portant sur son utilité. ||Certains puristes déclarent qu'il n'est qu'un 'poseur de mines' pour lâches. Ses partisans prétendent au contraire qu'il augmente les capacités tactiques des combattants d'un naturel défensif. |Quoi qu'il en soit, cette arme offre une large couverture à cadence de tir élevée en tir primaire, tandis que le tir secondaire permet d'expédier un seul projectile de masse variable. En jargon de fantassin, cela revient à crépir une zone de petites boules de biogelée ou à balancer un gros crachat sur la cible..."
+
+msgid "BioRifle.ItemName"
+msgstr "Fusil bio"
+
+msgid "BioRiflePickup.PickupMessage"
+msgstr "Vous avez fusil bio"
+
+msgid "DamTypeAssaultBullet.DeathString"
+msgstr "%o ventilé(e) par fusil assaut de %k."
+
+msgid "DamTypeAssaultBullet.FemaleSuicide"
+msgstr "%o s'est tuée au F.A."
+
+msgid "DamTypeAssaultBullet.MaleSuicide"
+msgstr "%o s'est tué au F.A."
+
+msgid "DamTypeAssaultGrenade.DeathString"
+msgstr "%o a jonglé avec grenade de %k."
+
+msgid "DamTypeAssaultGrenade.FemaleSuicide"
+msgstr "%o a sauté sur sa grenade."
+
+msgid "DamTypeAssaultGrenade.MaleSuicide"
+msgstr "%o a sauté sur sa  grenade."
+
+msgid "DamTypeBioGlob.DeathString"
+msgstr "%o englué par fusil bio de %k."
+
+msgid "DamTypeBioGlob.FemaleSuicide"
+msgstr "%o s'est engluée."
+
+msgid "DamTypeBioGlob.MaleSuicide"
+msgstr "%o s'est englué."
+
+msgid "DamTypeFlakChunk.DeathString"
+msgstr "%o mis en pièces par F.C. de %k."
+
+msgid "DamTypeFlakChunk.FemaleSuicide"
+msgstr "%o s'est perforé avec son flak."
+
+msgid "DamTypeFlakChunk.MaleSuicide"
+msgstr "%o s'est perforé avec son flak."
+
+msgid "DamTypeFlakShell.DeathString"
+msgstr "%o haché(e) par les shrapnels de %k."
+
+msgid "DamTypeFlakShell.FemaleSuicide"
+msgstr "%o s'est explosée avec obus de flak."
+
+msgid "DamTypeFlakShell.MaleSuicide"
+msgstr "%o s'est explosé avec obus de flak."
+
+msgid "DamTypeIonBlast.DeathString"
+msgstr "%o OBLITERE(E)"
+
+msgid "DamTypeIonBlast.FemaleSuicide"
+msgstr "%o OBLITERE(E)"
+
+msgid "DamTypeIonBlast.MaleSuicide"
+msgstr "%o OBLITERE(E)"
+
+msgid "DamTypeLinkPlasma.DeathString"
+msgstr "%o a pris une ration de trop de plasma de %k."
+
+msgid "DamTypeLinkPlasma.FemaleSuicide"
+msgstr "%o s'est faite frire avec son plasma."
+
+msgid "DamTypeLinkPlasma.MaleSuicide"
+msgstr "%o s'est fait frire avec son plasma."
+
+msgid "DamTypeLinkShaft.DeathString"
+msgstr "%o empalé(e) par le pieu vert de %k."
+
+msgid "DamTypeLinkShaft.FemaleSuicide"
+msgstr "%o s'est empalée."
+
+msgid "DamTypeLinkShaft.MaleSuicide"
+msgstr "%o s'est empalé."
+
+msgid "DamTypeMinigunBullet.DeathString"
+msgstr "%o a été découpé(e) par le minigun de %k."
+
+msgid "DamTypeMinigunBullet.FemaleSuicide"
+msgstr "%o a retourné son minigun c/elle."
+
+msgid "DamTypeMinigunBullet.MaleSuicide"
+msgstr "%o a retourné son minigun c/lui."
+
+msgid "DamTypeRedeemer.DeathString"
+msgstr "%o a été PULVERISE par %k !"
+
+msgid "DamTypeRedeemer.FemaleSuicide"
+msgstr "%o s'est fait PULVERISER !"
+
+msgid "DamTypeRedeemer.MaleSuicide"
+msgstr "%o s'est fait PULVERISER !"
+
+msgid "DamTypeRocket.DeathString"
+msgstr "%o a embrassé la roquette de %k."
+
+msgid "DamTypeRocket.FemaleSuicide"
+msgstr "%o a tiré trop vite sa roquette."
+
+msgid "DamTypeRocket.MaleSuicide"
+msgstr "%o a tiré trop vite sa roquette."
+
+msgid "DamTypeShieldImpact.DeathString"
+msgstr "%o pulvérisé(e) au shield cannon par %k."
+
+msgid "DamTypeShieldImpact.FemaleSuicide"
+msgstr "%o a frimé une fois de trop."
+
+msgid "DamTypeShieldImpact.MaleSuicide"
+msgstr "%o a frimé une fois de trop."
+
+msgid "DamTypeShockBall.DeathString"
+msgstr "%o laminé(e) au shock core par %k"
+
+msgid "DamTypeShockBall.FemaleSuicide"
+msgstr "%o s'est faite avoir par son shock core."
+
+msgid "DamTypeShockBall.MaleSuicide"
+msgstr "%o s'est fait avoir par son shock core."
+
+msgid "DamTypeShockBeam.DeathString"
+msgstr "%o a vu la lumière grâce au shock de %k."
+
+msgid "DamTypeShockBeam.FemaleSuicide"
+msgstr "%o a réussi à se tuer avec son shock rifle."
+
+msgid "DamTypeShockBeam.MaleSuicide"
+msgstr "%o a réussi à se tuer avec son shock rifle."
+
+msgid "DamTypeShockCombo.DeathString"
+msgstr "%o n'a pas pu éviter le combo shock de %k."
+
+msgid "DamTypeShockCombo.FemaleSuicide"
+msgstr "%o a fait une erreur avec son combo shock."
+
+msgid "DamTypeShockCombo.MaleSuicide"
+msgstr "%o a fait une erreur avec son combo shock."
+
+msgid "DamTypeSniperHeadShot.DeathString"
+msgstr "%o s'est fait ramollir le bulbe par le lightning gun de %k."
+
+msgid "DamTypeSniperHeadShot.FemaleSuicide"
+msgstr "%o a violé les lois de l'espace-temps et s'est snipée."
+
+msgid "DamTypeSniperHeadShot.MaleSuicide"
+msgstr "%o a violé les lois de l'espace-temps et s'est snipé."
+
+msgid "DamTypeSniperShot.DeathString"
+msgstr "%o eu par éclair de %k."
+
+msgid "DamTypeSniperShot.FemaleSuicide"
+msgstr "%o a eu une expérience électrique."
+
+msgid "DamTypeSniperShot.MaleSuicide"
+msgstr "%o a eu une expérience électrique."
+
+msgid "DamTypeTeleFrag.DeathString"
+msgstr "%o a été désagrégé(e) par %k."
+
+msgid "DamTypeTeleFrag.FemaleSuicide"
+msgstr "%o est allée là où aucune femme n'était allée."
+
+msgid "DamTypeTeleFrag.MaleSuicide"
+msgstr "%o est allé là où aucun homme n'était allé."
+
+msgid "FlakAmmo.ItemName"
+msgstr "Obus de Flak"
+
+msgid "FlakAmmoPickup.PickupMessage"
+msgstr "Vous avez 10 obus de Flak."
+
+msgid "FlakCannon.Description"
+msgstr "Le Trident Defensive Technologies Series 7 Flechette Cannon a connu une nouvelle étape de son évolution avec l'entrée en production du Mk3 \"Negotiator\". Les fléchettes ionisées sont capables d'infliger aux tissus organiques des brûlures aux 2e et 3e degrés avec cautérisation immédiate.||Le lancement des projectiles utilise deux méthodes : large faisceau de fléchettes tirées par le canon de l'arme ou grenades à fragmentation explosant à l'impact et expédiant des fléchettes dans toutes les directions."
+
+msgid "FlakCannon.ItemName"
+msgstr "Flak Cannon"
+
+msgid "FlakCannonPickup.PickupMessage"
+msgstr "Vous avez le Flak Cannon."
+
+msgid "GrenadeAmmo.ItemName"
+msgstr "Grenades"
+
+msgid "LinkAmmo.ItemName"
+msgstr "Mun. Link"
+
+msgid "LinkAmmoPickup.PickupMessage"
+msgstr "Vous avez 40 charges de link."
+
+msgid "LinkGun.Description"
+msgstr "Riordan Dynamic Weapon Systems associe le meilleur au sein de l'Advanced Plasma Rifle v23, communément appelé Link Gun.|Si le tir principal du Link demeure inchangé par rapport à l'arme à plasma à laquelle il a succédé, la torche de découpe secondaire a été remplacée par une matrice d'énergie à balayage actif. Au contact avec un équipier, le faisceau demeure une banale porteuse de signal qui transmet l'énergie des cellules embarquées, augmentant ainsi la puissance de feu de tout équipier visé employant également le link.|Mais les joueurs boostant ainsi leurs équipiers sont incapables de se défendre contre une attaque."
+
+msgid "LinkGun.ItemName"
+msgstr "Link Gun"
+
+msgid "LinkGunPickup.PickupMessage"
+msgstr "Vous avez le Link Gun."
+
+msgid "Minigun.Description"
+msgstr "Le Schultz-Metzger T23-A 23 mm à canons rotatifs peut tirer aussi bien des munitions sans douille à haute vélocité que les obus à douille. Avec une masse à vide de 8 kg, le T23 est maniable et facile à transporter sur le dos à l'aide de la courroie livrée en option.|Le T23-A est l'arme à canons rotatifs de choix du combattant avisé"
+
+msgid "Minigun.ItemName"
+msgstr "Minigun"
+
+msgid "MinigunAmmo.ItemName"
+msgstr "Cartouches"
+
+msgid "MinigunAmmoPickup.PickupMessage"
+msgstr "Vous avez 50 cartouches."
+
+msgid "MinigunPickup.PickupMessage"
+msgstr "Vous avez le Minigun."
+
+msgid "MutArena.ArenaDisplayText"
+msgstr "Arme d'arène"
+
+msgid "MutArena.ArenaDescText"
+msgstr "Détermine quelle arme sera utilisée dans l'arène du match"
+
+msgid "MutArena.FriendlyName"
+msgstr "Arène"
+
+msgid "MutArena.Description"
+msgstr "Replacer armes et munitions sur map."
+
+msgid "MutNoSuperWeapon.FriendlyName"
+msgstr "Pas de super armes"
+
+msgid "MutNoSuperWeapon.Description"
+msgstr "Pas de bonus de super armes sur la map."
+
+msgid "Painter.Description"
+msgstr "Le pointeur ionique semble sans danger car son tir primaire se borne à émettre un faisceau laser de très faible puissance. Cependant, quelques secondes plus tard, un canon ionique de plusieurs térawatts tire sur la cible depuis sa position en orbite, neutralisant tous les combattants situés à proximité.|Le pointeur ionique est un dispositif de désignation servant à orienter et activer le canon ionique VAPOR. Il offre une précision de visée accrue grâce à sa lunette actionnée par la commande de tir secondaire.|Lorsque le pointeur ionique a été utilisé pour désigner une cible, il est vivement recommandé à son utilisateur de s'éloigner à toutes jambes afin de quitter le rayon de létalité du canon ionique"
+
+msgid "Painter.ItemName"
+msgstr "Pointeur ionique"
+
+msgid "PainterPickup.PickupMessage"
+msgstr "Vous avez le pointeur ionique"
+
+msgid "Redeemer.Description"
+msgstr "Lorsque vous verrez cette charge nucléaire miniature en action pour la première fois, vous saurez qu'il s'agit de l'arme la plus puissante du tournoi.|Utilisez la commande de tir primaire pour expédier une roquette lente mais dévastatrice et assurez-vous surtout d'être hors de son rayon létal avant l'impact. Le tir secondaire vous permet de guider le projectile grâce à la vue roquette.||Rappelez-vous cependant que vous êtes très vulnérable durant la phase de guidage. En raison du volume de la munition, le Rédempteur est une arme à usage unique."
+
+msgid "Redeemer.ItemName"
+msgstr "Rédempteur"
+
+msgid "RedeemerAmmo.ItemName"
+msgstr "Mun. Rédempteur"
+
+msgid "RedeemerPickup.PickupMessage"
+msgstr "Vous avez le Redeemer."
+
+msgid "RocketAmmo.ItemName"
+msgstr "Roquettes"
+
+msgid "RocketAmmoPickup.PickupMessage"
+msgstr "Vous avez des roquettes."
+
+msgid "RocketLauncher.Description"
+msgstr "Le lance-roquettes Trident Tri-barrel est très apprécié des concurrents qui aiment en avoir pour leur argent.|Sa conception à canons rotatifs et chargement par l'arrière permet le lancement d'une ou plusieurs charges (jusqu'à trois roquettes sur la cible).|Les projectiles délivrent une puissance de concussion maximale à la cible et à ses environs immédiats lors de la détonation."
+
+msgid "RocketLauncher.ItemName"
+msgstr "Lance-roquettes"
+
+msgid "RocketLauncherPickup.PickupMessage"
+msgstr "Vous avez le lance-roquettes."
+
+msgid "ShieldAmmo.ItemName"
+msgstr "Bouclier"
+
+msgid "ShieldGun.Description"
+msgstr "Le Kemphler DD280 Riot Control Device est capable de résister aux projectiles et faisceaux d'énergie et de les réfléchir. L'onde de plasma génère des dégâts majeurs en déchirant les tissus, en pulvérisant les organes et en introduisant de dangereuses bulles de gaz dans le flux sanguin.||Bien que conçu pour le combat à très courte portée, cet engin est aussi dangereux que toute autre arme disponible."
+
+msgid "ShieldGun.ItemName"
+msgstr "Marteau Bouclier"
+
+msgid "ShieldGunPickup.PickupMessage"
+msgstr "Vous avez le Shield Gun."
+
+msgid "ShockAmmo.ItemName"
+msgstr "Shock Core"
+
+msgid "ShockAmmoPickup.PickupMessage"
+msgstr "Vous avez un Shock Core."
+
+msgid "ShockRifle.Description"
+msgstr "Le fusil shock ASMD a peu évolué depuis son entrée en service dans le Tournoi. L'ASMD est doté de deux modes de tir capables de travailler de concert pour neutraliser les adversaires grâce à une onde de choc dévastatrice.||Cette attaque combinée repose sur l'emploi du tir secondaire pour expédier une charge de plasma vers la cible.|Lorsque la cible se trouve à portée efficace de cette charge à vitesse lente, l'utilisateur de l'arme peut tirer un faisceau de photons dans la boule de plasma, ce qui libère l'énergie explosive des anti-photons emprisonnés dans le champ EM du plasma."
+
+msgid "ShockRifle.ItemName"
+msgstr "Shock Rifle"
+
+msgid "ShockRiflePickup.PickupMessage"
+msgstr "Vous avez le Shock Rifle."
+
+msgid "SniperAmmo.ItemName"
+msgstr "Charges Lightning"
+
+msgid "SniperAmmoPickup.PickupMessage"
+msgstr "Munitions de lightning ramassées."
+
+msgid "SniperRifle.Description"
+msgstr "Le lightning gun est un fusil à énergie de grande puissance capable de venir à bout de l'armure la plus lourde. L'acquisition d'une cible à grande distance exige une main de fer, mais l'effet stabilisateur du système optique réduit considérablement la courbe d'apprentissage de l'arme. Une fois la cible acquise, le tireur presse la détente, ce qui illumine la cible d'une 'tache' de protons. Quelques millisecondes plus tard, le fusil émet un arc électrique à fort voltage qui recherche le différentiel de charge et annihile la cible."
+
+msgid "SniperRifle.ItemName"
+msgstr "Lightning Gun"
+
+msgid "SniperRiflePickup.PickupMessage"
+msgstr "Vous avez le Lightning Gun."
+
+msgid "SuperShockRifle.ItemName"
+msgstr "Super Shock Rifle."
+
+msgid "SuperShockRiflePickup.PickupMessage"
+msgstr "Vous avez le Super Shock Rifle."
+
+msgid "TransAmmo.ItemName"
+msgstr "Téléporteur"
+
+msgid "Translauncher.Description"
+msgstr "Ce matériel a été développé initialement par le département R&D de la Liandri Corporation afin de faciliter le rappel rapide des mineurs en cas d'effondrement de galerie. Cependant, la dissociation et recombinaison rapide de l'organisme du sujet peut avoir des effets peu enviables tels que l'accroissement de l'agressivité et la paranoïa.||Afin de prolonger la carrière des concurrents actuels, l'emploi du téléporteur a été limité dans les ligues mineures.|La dernière version du téléporteur incorpore une caméra télécommandée très utile lors de l'examen des zones disputées, mais l'emploi de la caméra de surveillance empêche l'utilisateur de suivre ce qui se passe autour de lui."
+
+msgid "Translauncher.ItemName"
+msgstr "Téléporteur"
+
+msgid "WeaponLocker.LockerString"
+msgstr "Râtelier d'armes"
+
+msgid "WeaponLocker.PickupMessage"
+msgstr "Vous avez fait le plein à un râtelier d'armes."

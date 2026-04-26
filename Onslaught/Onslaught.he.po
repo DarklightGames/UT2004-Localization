@@ -1,0 +1,639 @@
+msgid ""
+msgstr ""
+"Language: he\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain\n"
+"Content-Transfer-Encoding: 8bit; charset=UTF-8\n"
+
+msgid "ActionMessage_ONS.Messages[0]"
+msgstr ".Onslaught ןומיאל םיאבה םיכורב"
+
+msgid "ActionMessage_ONS.Messages[1]"
+msgstr ".בכר ילכ לש םיבר םיגוס םנשי"
+
+msgid "ActionMessage_ONS.Messages[2]"
+msgstr ".בכר ילכמ תאצלו סנכיהל רשפאמ 'USE' שקמה"
+
+msgid "ActionMessage_ONS.Messages[3]"
+msgstr ".םיעסונ עיסהל ןתינ בכרה ילכמ קלחב"
+
+msgid "ActionMessage_ONS.Messages[4]"
+msgstr ".PowerCore שי Onslaught-ב הצובק לכל"
+
+msgid "ActionMessage_ONS.Messages[5]"
+msgstr ".PowerNodes ךרד הזל הז םירבוחמ PowerCores-ה"
+
+msgid "ActionMessage_ONS.Messages[6]"
+msgstr ".הנוילעה הפמב PowerNodes-ה תשר תא תוארל רשפא"
+
+msgid "ActionMessage_ONS.Messages[7]"
+msgstr ".הביריה הצובקה לש PowerCore-ה תא דימשהל איה הרטמה"
+
+msgid "ActionMessage_ONS.Messages[8]"
+msgstr ".ךתטילשב םיאצמנ רבכש Core-ל וא Node-ל םירשוקמש Nodes Cores-ו קר ףוקתל רשפא"
+
+msgid "ActionMessage_ONS.Messages[9]"
+msgstr ".ביואה תטילשב אוה םא ותוא דמשה ,PowerNode שובכל ידכ"
+
+msgid "ActionMessage_ONS.Messages[10]"
+msgstr ".יתודידי PowerNode רוציל ידכ ילרטינ PowerAccessPoint-ב עג"
+
+msgid "ActionMessage_ONS.Messages[11]"
+msgstr ".ךלש Core-ה דילו םייתודידי Nodes דיל םיעיפומ בכר ילכ"
+
+msgid "ActionMessage_ONS.Messages[12]"
+msgstr ".הביריה הצובקה ינפב םילוענ בכרה ילכ ,וזזוה אל דוע לכ"
+
+msgid "ActionMessage_ONS.Messages[13]"
+msgstr ".Nodes-ו בכר ילכ אפרל לוכי Link Gun-ה"
+
+msgid "ActionMessage_ONS.Messages[14]"
+msgstr ".וקוזינש PowerCores אפרל רשפא יא"
+
+msgid "ActionMessage_ONS.Messages[15]"
+msgstr ",ביואה לש Core-ה לא השיג לבקל ידכ Nodes לש תשר הנב"
+
+msgid "ActionMessage_ONS.Messages[16]"
+msgstr ".ותוא דמשה זאו"
+
+msgid "ActionMessage_ONS.Messages[17]"
+msgstr ".החלצהב .Onslaught-ה ךירדמ תא םייסמ הז"
+
+msgid "DamTypeAttackCraftMissle.DeathString"
+msgstr ".%k לש ריווא-ריוואה ליטמ קמחתהל חילצה אל %o"
+
+msgid "DamTypeAttackCraftMissle.FemaleSuicide"
+msgstr ".םיימשה ןמ המצע תא הצצופ %o"
+
+msgid "DamTypeAttackCraftMissle.MaleSuicide"
+msgstr ".םיימשה ןמ ומצע תא ץצופ %o"
+
+msgid "DamTypeAttackCraftPlasma.DeathString"
+msgstr ".המזלפב %o תא אלימ %k לש Raptor־ה"
+
+msgid "DamTypeAttackCraftPlasma.FemaleSuicide"
+msgstr ".הלש המזלפה תייריב המצע תא התלצ %o"
+
+msgid "DamTypeAttackCraftPlasma.MaleSuicide"
+msgstr ".ולש המזלפה תייריב ומצע תא הלצ %o"
+
+msgid "DamTypeChargingBeam.DeathString"
+msgstr ".%k לש תומואתה םיינרקה ידי-לע לילכ ףרשנ %o"
+
+msgid "DamTypeChargingBeam.FemaleSuicide"
+msgstr ".חירצ םע המצעב תוריל החילצה והשכיא %o"
+
+msgid "DamTypeChargingBeam.MaleSuicide"
+msgstr ".חירצ םע ומצעב תוריל חילצה והשכיא %o"
+
+msgid "DamTypeDestroyedVehicleRoadKill.DeathString"
+msgstr "%o תא ץחמ דימשה %k-ש בכר"
+
+msgid "DamTypeDestroyedVehicleRoadKill.FemaleSuicide"
+msgstr ".הדימשה איהש בכרהמ קמחתהל החילצה אל %o"
+
+msgid "DamTypeDestroyedVehicleRoadKill.MaleSuicide"
+msgstr ".דימשה אוהש בכרהמ קמחתהל חילצה אל %o"
+
+msgid "DamTypeHoverBikeHeadshot.DeathString"
+msgstr "%o לש ושאר תא ףרע %k"
+
+msgid "DamTypeHoverBikePlasma.DeathString"
+msgstr ".המזלפב %o תא אלימ %k לש Manta־ה"
+
+msgid "DamTypeHoverBikePlasma.FemaleSuicide"
+msgstr ".הלש המזלפה תייריב המצע תא התלצ %o"
+
+msgid "DamTypeHoverBikePlasma.MaleSuicide"
+msgstr ".ולש המזלפה תייריב ומצע תא הלצ %o"
+
+msgid "DamTypeONSAVRiLRocket.DeathString"
+msgstr ".AVRiL םע %o תא ףיעה %k"
+
+msgid "DamTypeONSAVRiLRocket.FemaleSuicide"
+msgstr ".ןוכנ אלה ןוויכל הלש קשנה תא הנוויכ %o"
+
+msgid "DamTypeONSAVRiLRocket.MaleSuicide"
+msgstr ".ןוכנ אלה ןוויכל ולש קשנה תא ןוויכ %o"
+
+msgid "DamTypeONSChainGun.DeathString"
+msgstr ".%k לש ןאגינימה ידי-לע בקונ %o"
+
+msgid "DamTypeONSChainGun.FemaleSuicide"
+msgstr ".המצע יפלכ ןאגינימה תא התנפה %o"
+
+msgid "DamTypeONSChainGun.MaleSuicide"
+msgstr ".ומצע יפלכ ןאגינימה תא הנפה %o"
+
+msgid "DamTypeONSGrenade.DeathString"
+msgstr "...%k לש ףיכה רודכ םע קחיש %o"
+
+msgid "DamTypeONSGrenade.FemaleSuicide"
+msgstr "...םיביוא ליבשב םה םינומיר ,%o השפיט"
+
+msgid "DamTypeONSGrenade.MaleSuicide"
+msgstr "...םיביוא ליבשב םה םינומיר ,%o שפיט"
+
+msgid "DamTypeONSMine.DeathString"
+msgstr "%k לש חטשל שלפ %o"
+
+msgid "DamTypeONSMine.FemaleSuicide"
+msgstr "!דבע הז ...הלש םישקומהמ דחא התסינ %o"
+
+msgid "DamTypeONSMine.MaleSuicide"
+msgstr "!דבע הז ...ולש םישקומהמ דחא הסינ %o"
+
+msgid "DamTypeONSRVBlade.DeathString"
+msgstr ".ףסוש %o"
+
+msgid "DamTypeONSRVBlade.FemaleSuicide"
+msgstr ".הפסוש %o"
+
+msgid "DamTypeONSRVBlade.MaleSuicide"
+msgstr ".ףסוש %o"
+
+msgid "DamTypeONSVehicle.DeathString"
+msgstr ".הנואת רבע %o"
+
+msgid "DamTypeONSVehicle.FemaleSuicide"
+msgstr ".הנואת הרבע %o"
+
+msgid "DamTypeONSVehicle.MaleSuicide"
+msgstr ".הנואת רבע %o"
+
+msgid "DamTypeONSVehicleExplosion.DeathString"
+msgstr ".בכר ץוציפב %o תא לסיח %k"
+
+msgid "DamTypeONSVehicleExplosion.FemaleSuicide"
+msgstr ".הצצופ איהש בכרל ידמ הבורק תצק התייה %o"
+
+msgid "DamTypeONSVehicleExplosion.MaleSuicide"
+msgstr ".ץצופ אוהש בכרל ידמ בורק תצק היה %o"
+
+msgid "DamTypeONSWeb.DeathString"
+msgstr ".%k לש תשרב דכלנ %o"
+
+msgid "DamTypeONSWeb.FemaleSuicide"
+msgstr ".קיבד ףוסל העיגה %o"
+
+msgid "DamTypeONSWeb.MaleSuicide"
+msgstr ".קיבד ףוסל עיגה %o"
+
+msgid "DamTypePRVCombo.DeathString"
+msgstr ".%k לש Skymine-ה ובמוק תמצועמ טלמיהל חילצה אל %o"
+
+msgid "DamTypePRVCombo.FemaleSuicide"
+msgstr ".הלש Skymines-ה תא ץצופל ידמ רתוי תצק הרהימ %o"
+
+msgid "DamTypePRVCombo.MaleSuicide"
+msgstr ".ולש Skymines-ה תא ץצופל ידמ רתוי תצק רהימ %o"
+
+msgid "DamTypePRVLaser.DeathString"
+msgstr ".%o תא םלה %k לש רזיילה"
+
+msgid "DamTypePRVLaser.FemaleSuicide"
+msgstr ".המצע לע רזיילב השמתשה %o"
+
+msgid "DamTypePRVLaser.MaleSuicide"
+msgstr ".ומצע לע רזיילב שמתשה %o"
+
+msgid "DamTypePancake.DeathString"
+msgstr "%k ידי-לע ץחמנ %o"
+
+msgid "DamTypePancake.FemaleSuicide"
+msgstr ".הצחמנ %o"
+
+msgid "DamTypePancake.MaleSuicide"
+msgstr ".ץחמנ %o"
+
+msgid "DamTypeRoadkill.DeathString"
+msgstr "%o תא סרד %k"
+
+msgid "DamTypeRoadkill.FemaleSuicide"
+msgstr ".המצע תא הסרד %o"
+
+msgid "DamTypeRoadkill.MaleSuicide"
+msgstr ".ומצע תא סרד %o"
+
+msgid "DamTypeSkyMine.DeathString"
+msgstr ".%k לש Skymine-ב שגנתה %o"
+
+msgid "DamTypeSkyMine.FemaleSuicide"
+msgstr ".המצע לש Skymine-ב השגנתה %o"
+
+msgid "DamTypeSkyMine.MaleSuicide"
+msgstr ".ומצע לש Skymine-ב שגנתה %o"
+
+msgid "DamTypeTankShell.DeathString"
+msgstr ".תורעוב תוכיתחל %o תא רזיפ %k לש קנטה זגפ"
+
+msgid "DamTypeTankShell.FemaleSuicide"
+msgstr ".ידמ םדקומ הלש הטקרה תא התרי %o"
+
+msgid "DamTypeTankShell.MaleSuicide"
+msgstr ".ידמ םדקומ ולש הטקרה תא הרי %o"
+
+msgid "DamTypeTurretBeam.DeathString"
+msgstr ".%o תא למשיח %k לש חירצה"
+
+msgid "DamTypeTurretBeam.FemaleSuicide"
+msgstr ".חירצ םע המצעב תוריל החילצה והשכיא %o"
+
+msgid "DamTypeTurretBeam.MaleSuicide"
+msgstr ".חירצ םע ומצעב תוריל חילצה והשכיא %o"
+
+msgid "MutBigWheels.FriendlyName"
+msgstr "BigWheels"
+
+msgid "MutBigWheels.Description"
+msgstr ".ותוא ודימשהו ופקת ,ביואה לש PowerCore-ה לא רושיק שי ךלש הצובקלש עגרב .היינבה ךילהת תא ליחתהל ידכ וב עג ,ךלש הצובקה רובע PowerNode לע טלתשהל ידכ .ביואה תטילשב אוה םא ותוא דימשהל ןתינ ,אבה PowerNode-ה לא רושיק רצונש רחאל .ביואה לש PowerCore-ה לא רישי וק רוציל ידכ PowerNodes לע טלתשהל ךלש הצובקה לע"
+
+msgid "MutLightweightVehicles.DisplayText"
+msgstr "הפונת ליפכמ"
+
+msgid "MutLightweightVehicles.DescText"
+msgstr "קזנמ הפונת רתוי המכ יפ ולבקי בכר ילכ"
+
+msgid "MutLightweightVehicles.FriendlyName"
+msgstr "לקשמ-ילק בכר ילכ"
+
+msgid "MutLightweightVehicles.Description"
+msgstr ".ותוא ודימשהו ופקת ,ביואה לש PowerCore-ה לא רושיק שי ךלש הצובקלש עגרב .היינבה ךילהת תא ליחתהל ידכ וב עג ,ךלש הצובקה רובע PowerNode לע טלתשהל ידכ .ביואה תטילשב אוה םא ותוא דימשהל ןתינ ,אבה PowerNode-ה לא רושיק רצונש רחאל .ביואה לש PowerCore-ה לא רישי וק רוציל ידכ PowerNodes לע טלתשהל ךלש הצובקה לע"
+
+msgid "MutOnslaughtWeapons.ONSWeaponDisplayText[0]"
+msgstr "AVRiL לולכ"
+
+msgid "MutOnslaughtWeapons.ONSWeaponDisplayText[1]"
+msgstr "AVRiL־ב הז תא ףלחה"
+
+msgid "MutOnslaughtWeapons.ONSWeaponDisplayText[2]"
+msgstr "Mine Layer לולכ"
+
+msgid "MutOnslaughtWeapons.ONSWeaponDisplayText[3]"
+msgstr "Mine Layer-ב הז תא ףלחה"
+
+msgid "MutOnslaughtWeapons.ONSWeaponDisplayText[4]"
+msgstr "Grenade Launcher לולכ"
+
+msgid "MutOnslaughtWeapons.ONSWeaponDisplayText[5]"
+msgstr "Grenade Launcher-ב הז תא ףלחה"
+
+msgid "MutOnslaughtWeapons.ONSWeaponDescText[0]"
+msgstr "קחשמל ףסוותי AVRiL־ה םא עבק"
+
+msgid "MutOnslaughtWeapons.ONSWeaponDescText[1]"
+msgstr "AVRiL־ב הזה קשנה תא ףלחה"
+
+msgid "MutOnslaughtWeapons.ONSWeaponDescText[2]"
+msgstr "קחשמל ףסוותי Mine Layer-ה םא עבק"
+
+msgid "MutOnslaughtWeapons.ONSWeaponDescText[3]"
+msgstr "Mine Layer-ב הזה קשנה תא ףלחה"
+
+msgid "MutOnslaughtWeapons.ONSWeaponDescText[4]"
+msgstr "קחשמל ףסוותי Grenade Launcher-ה םא עבק"
+
+msgid "MutOnslaughtWeapons.ONSWeaponDescText[5]"
+msgstr "Grenade Launcher-ב הזה קשנה תא ףלחה"
+
+msgid "MutOnslaughtWeapons.FriendlyName"
+msgstr "Onslaught יקשנ"
+
+msgid "MutOnslaughtWeapons.Description"
+msgstr ".ותוא ודימשהו ופקת ,ביואה לש PowerCore-ה לא רושיק שי ךלש הצובקלש עגרב .היינבה ךילהת תא ליחתהל ידכ וב עג ,ךלש הצובקה רובע PowerNode לע טלתשהל ידכ .ביואה תטילשב אוה םא ותוא דימשהל ןתינ ,אבה PowerNode-ה לא רושיק רצונש רחאל .ביואה לש PowerCore-ה לא רישי וק רוציל ידכ PowerNodes לע טלתשהל ךלש הצובקה לע"
+
+msgid "MutWheeledVehicleStunts.FriendlyName"
+msgstr "םילולעפ יבכר"
+
+msgid "MutWheeledVehicleStunts.Description"
+msgstr ".ותוא ודימשהו ופקת ,ביואה לש PowerCore-ה לא רושיק שי ךלש הצובקלש עגרב .היינבה ךילהת תא ליחתהל ידכ וב עג ,ךלש הצובקה רובע PowerNode לע טלתשהל ידכ .ביואה תטילשב אוה םא ותוא דימשהל ןתינ ,אבה PowerNode-ה לא רושיק רצונש רחאל .ביואה לש PowerCore-ה לא רישי וק רוציל ידכ PowerNodes לע טלתשהל ךלש הצובקה לע"
+
+msgid "ONSAVRiL.Description"
+msgstr ".ותוא ודימשהו ופקת ,ביואה לש PowerCore-ה לא רושיק שי ךלש הצובקלש עגרב .היינבה ךילהת תא ליחתהל ידכ וב עג ,ךלש הצובקה רובע PowerNode לע טלתשהל ידכ .ביואה תטילשב אוה םא ותוא דימשהל ןתינ ,אבה PowerNode-ה לא רושיק רצונש רחאל .ביואה לש PowerCore-ה לא רישי וק רוציל ידכ PowerNodes לע טלתשהל ךלש הצובקה לע"
+
+msgid "ONSAVRiL.ItemName"
+msgstr "AVRiL"
+
+msgid "ONSAVRiLAmmo.ItemName"
+msgstr "בכר ילכ דגנ םיליט"
+
+msgid "ONSAVRiLAmmoPickup.PickupMessage"
+msgstr "בכר ילכ דגנ םיליט תפסא"
+
+msgid "ONSAVRiLPickup.PickupMessage"
+msgstr ".AVRiL־ה תא תלביק"
+
+msgid "ONSAttackCraft.VehiclePositionString"
+msgstr "Raptor ךותב"
+
+msgid "ONSAttackCraft.VehicleNameString"
+msgstr "Raptor"
+
+msgid "ONSCrosshairs.Crosshair<0>.FriendlyName"
+msgstr "Circle (3)"
+
+msgid "ONSCrosshairs.Crosshair<1>.FriendlyName"
+msgstr "Circle (4)"
+
+msgid "ONSCrosshairs.Crosshair<2>.FriendlyName"
+msgstr "Circle (5)"
+
+msgid "ONSDaredevilMessage.StuntInfoString1"
+msgstr " הגרד  !ןלולעפ"
+
+msgid "ONSDaredevilMessage.StuntInfoString2"
+msgstr " ,"
+
+msgid "ONSDaredevilMessage.StuntInfoString3"
+msgstr "׳מ"
+
+msgid "ONSDaredevilMessage.StuntInfoString4"
+msgstr " :בוביס"
+
+msgid "ONSDaredevilMessage.StuntInfoString5"
+msgstr " :תוכפהתה"
+
+msgid "ONSDaredevilMessage.StuntInfoString6"
+msgstr " :לוגלג"
+
+msgid "ONSDaredevilMessage.StuntInfoString7"
+msgstr " ,"
+
+msgid "ONSDaredevilMessage.StuntInfoString8"
+msgstr "׳נש "
+
+msgid "ONSDaredevilMessage.StuntDegrees"
+msgstr "°"
+
+msgid "ONSGrenadeAmmo.ItemName"
+msgstr "םינומיר"
+
+msgid "ONSGrenadeAmmoPickup.PickupMessage"
+msgstr "םינומיר המכ תפסא"
+
+msgid "ONSGrenadeLauncher.Description"
+msgstr ".ותוא ודימשהו ופקת ,ביואה לש PowerCore-ה לא רושיק שי ךלש הצובקלש עגרב .היינבה ךילהת תא ליחתהל ידכ וב עג ,ךלש הצובקה רובע PowerNode לע טלתשהל ידכ .ביואה תטילשב אוה םא ותוא דימשהל ןתינ ,אבה PowerNode-ה לא רושיק רצונש רחאל .ביואה לש PowerCore-ה לא רישי וק רוציל ידכ PowerNodes לע טלתשהל ךלש הצובקה לע"
+
+msgid "ONSGrenadeLauncher.ItemName"
+msgstr "Grenade Launcher"
+
+msgid "ONSGrenadePickup.PickupMessage"
+msgstr ".Grenade Launcher-ה תא תלביק"
+
+msgid "ONSHoverBike.VehiclePositionString"
+msgstr "Manta ךותב"
+
+msgid "ONSHoverBike.VehicleNameString"
+msgstr "Manta"
+
+msgid "ONSHoverTank.VehiclePositionString"
+msgstr "Goliath ךותב"
+
+msgid "ONSHoverTank.VehicleNameString"
+msgstr "Goliath"
+
+msgid "ONSLinkDesignMessage.SaveSetupString"
+msgstr ".החלצהב הרמשנ Link תרוצת"
+
+msgid "ONSLinkDesignMessage.LoadSetupString"
+msgstr ".החלצהב הנעטנ Link תרוצת"
+
+msgid "ONSLinkDesignMessage.SaveFailedString"
+msgstr "!תוימשר Link תורוצת סורדל רשפא יא"
+
+msgid "ONSLinkDesignMessage.LoadFailedString"
+msgstr ".הזה םשב הרוצת תמייק אל יכ הלשכנ Link תרוצת תניעט"
+
+msgid "ONSLinkDesignMessage.DeleteSetupString"
+msgstr ".החלצהב הקחמנ Link תרוצת"
+
+msgid "ONSLinkDesignMessage.DeleteOfficialFailedString"
+msgstr "!תוימשר Link תורוצת קוחמל רשפא יא"
+
+msgid "ONSLinkDesignMessage.DeleteNothingString"
+msgstr ".הזה םשב הרוצת תמייק אל יכ הלשכנ Link תרוצת תקיחמ"
+
+msgid "ONSLinkDesignMessage.NoPathToPowerCoreString"
+msgstr ".PowerCores־ה ןיב אלמ לולסמ תויהל בייח Link Setup: רומשל רשפא יא"
+
+msgid "ONSLinkDesignMessage.LoadFailedNoPathToCoreString"
+msgstr ".PowerCores־ה ןיב אלמ לולסמ הב ןיא יכ הלשכנ Link Setup תניעט"
+
+msgid "ONSMineAmmo.ItemName"
+msgstr "ליפט ישקומ"
+
+msgid "ONSMineAmmoPickup.PickupMessage"
+msgstr "ליפט ישקומ המכ תפסא"
+
+msgid "ONSMineLayer.Description"
+msgstr ".ותוא ודימשהו ופקת ,ביואה לש PowerCore-ה לא רושיק שי ךלש הצובקלש עגרב .היינבה ךילהת תא ליחתהל ידכ וב עג ,ךלש הצובקה רובע PowerNode לע טלתשהל ידכ .ביואה תטילשב אוה םא ותוא דימשהל ןתינ ,אבה PowerNode-ה לא רושיק רצונש רחאל .ביואה לש PowerCore-ה לא רישי וק רוציל ידכ PowerNodes לע טלתשהל ךלש הצובקה לע"
+
+msgid "ONSMineLayer.ItemName"
+msgstr "Mine Layer"
+
+msgid "ONSMineLayerPickup.PickupMessage"
+msgstr ".Mine Layer-ה תא תלביק"
+
+msgid "ONSOnslaughtGame.ONSPropsDisplayText[0]"
+msgstr "הכראהב הביל זוקינ"
+
+msgid "ONSOnslaughtGame.ONSPropsDisplayText[1]"
+msgstr "סופיא רחאל תיארקא Link תרוצת"
+
+msgid "ONSOnslaughtGame.ONSPropsDisplayText[2]"
+msgstr "סופיא רחאל םידדצ תופילחמ תוצובקה"
+
+msgid "ONSOnslaughtGame.ONSPropDescText[0]"
+msgstr ".היינש לכב תואירב לש וז תומכ רתויה לכל דבאמ PowerCore לכ ,הכראהב"
+
+msgid "ONSOnslaughtGame.ONSPropDescText[1]"
+msgstr ".יארקאב השדח Link תרוצת רחבית ,סופיא רחאל"
+
+msgid "ONSOnslaughtGame.ONSPropDescText[2]"
+msgstr ".ןכל םדוק ופקת ותואש PowerCore־ה לע ןגהל ידכ םידדצ ופילחי תוצובקה ,סופיא רחאל"
+
+msgid "ONSOnslaughtGame.ONSHints"
+msgstr "("!תוריהמב הייארה וקמ תאצל הסנ ,ליט תליענ תרהזא תלביק םא",".םירחא Raptors לעו Mantas לע תיטמוטוא םילעננ Raptor־ה לש םיליטה",".תדרל ידכ %%DUCK לעו תולעל ידכ %%JUMP לע ץחל Raptor־ב",".%%ALTFIRE וא %%DUCK לע הציחלב םיביוא ךועמל ידכ תוריהמב לולצל לוכי Manta־ה",".Scorpion־ב וא Hellbender־ב תולעמ 180 לש בוביס עצבל ידכ %%JUMP לע ץחל",".ץופקל לגוסמש דיחיה בכרה ילכ אוה Manta־ה",".תויריווא תופקתהל דואמ עיגפ אוה ,סורפ Leviathan־השכ",".link gun־ה לש ינשמה יריה תועצמאב יתודידי בכר אפרל רשפא",".link gun־ה לש ינשמה יריה תועצמאב יתודידי PowerNode אפרל רשפא","!ריחמ לכב וילע ןגה ןכל ,יפוסה PowerCore־ה תא אפרל רשפא יא","כמה תפמ תא תובכל וא ליעפהל ידכ %%TOGGLERADARMAP לע ץחל"ם.","אתה עלול להיפגע או להיהרג מפיצוץ של כלי רכב לידך.","אפשר להשמיד Spider Mines של האויב, אבל יש נשקים שמתאימים לכך יותר מאחרים.","לחיצה על %USE% ליד PowerNode מאפשרת לך להשתגר לכל PowerNode שנמצא בשליטת הקבוצה שלך.","לא תוכל להופיע ב־PowerNode שנמצא תחת מתקפה, גם אם הקבוצה שלך שולטת בו.","אם תמות, כל ה־Spider Mines או הרימונים שירית יתפוצצו.","לחץ על %VOICETALK% כדי לדבר עם הקבוצה שלך בצ'אט קולי.","%BASEPATH 0% יראה את הדרך אל ה־PowerNode או ה־PowerCore הקרוב ביותר שהקבוצה האדומה יכולה לתקוף, ו־%BASEPATH 1% יעשה אותו דבר עבור הקבוצה הכחולה.","לחץ על %TOGGLEBEHINDVIEW% כדי לעבור בין מצב גוף ראשון לגוף שלישי בתוך כלי רכב.","טילי AVRiL יתבייתו על רכב אויב מאויש כל עוד הכוונת נשארת עליו.","כשאתה מאתר מטרה עם ה־AVRiL, לחץ על ירי משני כדי לבצע זום ולנעול את המבט על אותה מטרה.","האור הירוק שמעל weaponlockers מציין שיש בארון הזה תחמושת נוספת.","תקוף PowerNodes שמעליהם נראות אלומות שמיים בצבע של קבוצת האויב.","אי אפשר לתקוף את ה־PowerCore או את ה־PowerNodes כל עוד קיים מגן אנרגיה. כדי להסיר אותו, שלוט בצומת שמקושר אליו.","ה־Grenade Launcher יורה רימונים דביקים שנצמדים לכלי רכב ולשחקנים. כדי לפוצץ אותם, עליך להפעיל את הירי המשני בעצמך (לחץ על %ALTFIRE%).","המפציץ שה־Target Painter מזמן יכול להיות מופל באש אויב.","ב־Onslaught הקבוצה שלך מקבלת 2 נקודות על ניצחון לפני הארכה ו־1 נקודה על ניצחון במהלך הארכה.")"
+
+msgid "ONSOnslaughtGame.GameName"
+msgstr "Onslaught"
+
+msgid "ONSOnslaughtGame.Description"
+msgstr ".ותוא ודימשהו ופקת ,ביואה לש PowerCore-ה לא רושיק שי ךלש הצובקלש עגרב .היינבה ךילהת תא ליחתהל ידכ וב עג ,ךלש הצובקה רובע PowerNode לע טלתשהל ידכ .ביואה תטילשב אוה םא ותוא דימשהל ןתינ ,אבה PowerNode-ה לא רושיק רצונש רחאל .ביואה לש PowerCore-ה לא רישי וק רוציל ידכ PowerNodes לע טלתשהל ךלש הצובקה לע"
+
+msgid "ONSOnslaughtMessage.RedTeamDominatesString"
+msgstr "!תחצנמ המודאה הצובקה"
+
+msgid "ONSOnslaughtMessage.BlueTeamDominatesString"
+msgstr "!תחצנמ הלוחכה הצובקה"
+
+msgid "ONSOnslaughtMessage.RedTeamPowerCoreString"
+msgstr "!םלשוה המודאה הצובקה לש PowerNode־ה"
+
+msgid "ONSOnslaughtMessage.BlueTeamPowerCoreString"
+msgstr "!םלשוה הלוחכה הצובקה לש PowerNode־ה"
+
+msgid "ONSOnslaughtMessage.VehicleLockedString"
+msgstr "!לוענ בכרה"
+
+msgid "ONSOnslaughtMessage.InvincibleCoreString"
+msgstr "!םירשוקמ םניאש PowerNodes־ב עוגפל רשפא יא"
+
+msgid "ONSOnslaughtMessage.UnattainableNodeString"
+msgstr "!םירשוקמ םניאש PowerNodes שובכל רשפא יא"
+
+msgid "ONSOnslaughtMessage.RedPowerCoreAttackedString"
+msgstr "!הפקתמ תחת המודאה הצובקה לש PowerCore־ה"
+
+msgid "ONSOnslaughtMessage.BluePowerCoreAttackedString"
+msgstr "!הפקתמ תחת הלוחכה הצובקה לש PowerCore־ה"
+
+msgid "ONSOnslaughtMessage.RedPowerNodeAttackedString"
+msgstr "!הפקתמ תחת המודאה הצובקה לש PowerNode־ה"
+
+msgid "ONSOnslaughtMessage.BluePowerNodeAttackedString"
+msgstr "!הפקתמ תחת הלוחכה הצובקה לש PowerNode־ה"
+
+msgid "ONSOnslaughtMessage.InWayOfVehicleSpawnString"
+msgstr "!בכר לש העפוה םסוח התא"
+
+msgid "ONSOnslaughtMessage.MissileLockOnString"
+msgstr "!ליט תליענ"
+
+msgid "ONSOnslaughtMessage.UnpoweredString"
+msgstr "!חתמ אלל חירצה"
+
+msgid "ONSOnslaughtMessage.RedPowerCoreDestroyedString"
+msgstr "דמשוה םודאה PowerCore־ה"
+
+msgid "ONSOnslaughtMessage.BluePowerCoreDestroyedString"
+msgstr "דמשוה לוחכה PowerCore־ה"
+
+msgid "ONSOnslaughtMessage.RedPowerNodeDestroyedString"
+msgstr "דמשוה םודאה PowerNode־ה"
+
+msgid "ONSOnslaughtMessage.BluePowerNodeDestroyedString"
+msgstr "דמשוה לוחכה PowerNode־ה"
+
+msgid "ONSOnslaughtMessage.RedPowerCoreCriticalString"
+msgstr "!יטירק בצמב םודאה PowerCore־ה"
+
+msgid "ONSOnslaughtMessage.BluePowerCoreCriticalString"
+msgstr "!יטירק בצמב לוחכה PowerCore־ה"
+
+msgid "ONSOnslaughtMessage.PressUseToTeleportString"
+msgstr "רחא תמוצל רגתשהל ידכ Use לע ץחל"
+
+msgid "ONSOnslaughtMessage.RedPowerCoreVulnerableString"
+msgstr "!עיגפ םודאה PowerCore־ה"
+
+msgid "ONSOnslaughtMessage.BluePowerCoreVulnerableString"
+msgstr "!עיגפ לוחכה PowerCore־ה"
+
+msgid "ONSOnslaughtMessage.RedPowerNodeUnderConstructionString"
+msgstr "!היינבב םודאה PowerNode־ה"
+
+msgid "ONSOnslaughtMessage.BluePowerNodeUnderConstructionString"
+msgstr "!היינבב לוחכה PowerNode־ה"
+
+msgid "ONSOnslaughtMessage.RedPowerCoreDamagedString"
+msgstr "!%50־ב םודאה PowerCore־ה"
+
+msgid "ONSOnslaughtMessage.BluePowerCoreDamagedString"
+msgstr "!%50־ב לוחכה PowerCore־ה"
+
+msgid "ONSOnslaughtMessage.RedPowerNodeSeveredString"
+msgstr "!קתונמ םודאה PowerNode־ה"
+
+msgid "ONSOnslaughtMessage.BluePowerNodeSeveredString"
+msgstr "!קתונמ לוחכה PowerNode־ה"
+
+msgid "ONSOnslaughtMessage.PowerCoresAreDrainingString"
+msgstr "!םינקורתמ PowerCores־ה"
+
+msgid "ONSOnslaughtMessage.UnhealablePowerCoreString"
+msgstr "!ךלש PowerCore־ה תא אפרל רשפא יא"
+
+msgid "ONSOnslaughtMessage.AvrilLockOnString"
+msgstr "!ךרדב םוח החנומ ליט"
+
+msgid "ONSOnslaughtMessage.CameraDeploy"
+msgstr "!המלצמ סורפל ידכ Alt-Fire לע ץחל"
+
+msgid "ONSOnslaughtMessage.MoveReticle"
+msgstr "תנווכה תא ןווכל ידכ Strafe־בו Forward־ב שמתשה"
+
+msgid "ONSOnslaughtMessage.SPMAAcquiredString"
+msgstr "גשוה SPMA-ה"
+
+msgid "ONSPRV.VehiclePositionString"
+msgstr "HellBender ךותב"
+
+msgid "ONSPRV.VehicleNameString"
+msgstr "HellBender"
+
+msgid "ONSPRVRearGunPawn.VehiclePositionString"
+msgstr "HellBender לש ירוחאה חירצב"
+
+msgid "ONSPRVRearGunPawn.VehicleNameString"
+msgstr "HellBender לש ירוחאה חירצה"
+
+msgid "ONSPRVSideGunPawn.VehiclePositionString"
+msgstr "HellBender לש ידדצה חירצב"
+
+msgid "ONSPRVSideGunPawn.VehicleNameString"
+msgstr "HellBender לש ידדצה חירצה"
+
+msgid "ONSPowerCore.ObjectiveStringSuffix"
+msgstr " PowerCore"
+
+msgid "ONSPowerNode.NeutralString"
+msgstr "ילרטינ PowerNode"
+
+msgid "ONSPowerNode.ConstructingString"
+msgstr "PowerNode תיינבב "
+
+msgid "ONSPowerNode.ObjectiveStringSuffix"
+msgstr " PowerNode"
+
+msgid "ONSRV.VehiclePositionString"
+msgstr "Scorpion ךותב"
+
+msgid "ONSRV.VehicleNameString"
+msgstr "Scorpion"
+
+msgid "ONSStationaryWeaponPawn.VehiclePositionString"
+msgstr "חירצ ליעפמ"
+
+msgid "ONSStationaryWeaponPawn.VehicleNameString"
+msgstr "היגרנא חירצ"
+
+msgid "ONSTankSecondaryTurretPawn.VehiclePositionString"
+msgstr "Goliath לש חירצב"
+
+msgid "ONSTankSecondaryTurretPawn.VehicleNameString"
+msgstr "Goliath לש Minigun-ה חירצ"
+
+msgid "ONSVehicleKillMessage.KillString[0]"
+msgstr "!הסירד"
+
+msgid "ONSVehicleKillMessage.KillString[1]"
+msgstr "!חרבו עגפ"
+
+msgid "ONSVehicleKillMessage.KillString[2]"
+msgstr "!שיבכ םעז"
+
+msgid "ONSVehicleKillMessage.KillString[3]"
+msgstr "!בכרב הגירה"
+
+msgid "ONSVehicleKillMessage.KillString[4]"
+msgstr "!קייקנפ"
+
+msgid "ONSVehicleKillMessage.KillString[5]"
+msgstr "!ץנ ןיע"
+
+msgid "ONSVehicleKillMessage.KillString[6]"
+msgstr "Top Gun!"
+
+msgid "ONSVehicleKillMessage.KillString[7]"
+msgstr "!חפ תכמ"

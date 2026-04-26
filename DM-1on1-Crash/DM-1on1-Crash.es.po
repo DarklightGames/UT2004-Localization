@@ -1,0 +1,39 @@
+msgid ""
+msgstr ""
+"Language: es\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain\n"
+"Content-Transfer-Encoding: 8bit; charset=UTF-8\n"
+
+msgid "LevelInfo0.Title"
+msgstr "Choque"
+
+msgid "LevelSummary.Title"
+msgstr "Choque"
+
+msgid "LevelSummary.Description"
+msgstr "Hace mucho tiempo, en una galaxia muy lejana, un hombre con el corazón lleno de dolor construyó este complejo para luchar su propio torneo y meditar sobre las batallas de su pasado. La leyenda no dice si encontró su libertad, pero parece que los gritos de tristeza infinita de los viejos muros intentan dar una respuesta..."
+
+msgid "ZoneInfo0.LocationName"
+msgstr "Corredor de Plataforma"
+
+msgid "ZoneInfo1.LocationName"
+msgstr "Sala de Bio Rifle"
+
+msgid "ZoneInfo2.LocationName"
+msgstr "Corredor del Rifle de Choque"
+
+msgid "ZoneInfo3.LocationName"
+msgstr "Sala de Armadura Pequeña"
+
+msgid "ZoneInfo4.LocationName"
+msgstr "Sala de Ametralladora"
+
+msgid "ZoneInfo5.LocationName"
+msgstr "Sala de Doble Daño"
+
+msgid "ZoneInfo6.LocationName"
+msgstr "Corredor Inferior"
+
+msgid "ZoneInfo7.LocationName"
+msgstr "Sala de Antiaéreo"

@@ -1,0 +1,18 @@
+msgid ""
+msgstr ""
+"Language: en\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain\n"
+"Content-Transfer-Encoding: 8bit; charset=UTF-8\n"
+
+msgid "BulldogMessage.GetInMessage"
+msgstr "Press [Use] To Enter Vehicle."
+
+msgid "BulldogMessage.GetOutMessage"
+msgstr "Press [Use] To Exit Vehicle."
+
+msgid "BulldogMessage.TooManyCarsMessage"
+msgstr "Too Many Cars Already!"
+
+msgid "BulldogMessage.FlipCarMessage"
+msgstr "Press [Use] To Flip Vehicle."

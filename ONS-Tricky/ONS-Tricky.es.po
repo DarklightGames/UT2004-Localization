@@ -1,0 +1,78 @@
+msgid ""
+msgstr ""
+"Language: es\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain\n"
+"Content-Transfer-Encoding: 8bit; charset=UTF-8\n"
+
+msgid "LevelInfo0.Title"
+msgstr "Difícil"
+
+msgid "LevelSummary.Title"
+msgstr "Difícil"
+
+msgid "LevelSummary.Description"
+msgstr "ESTE SÁBADO, ÚNICAMENTE UN DÍA, EN LA ARENA DE M-M-MONSTER VALLEY, SEA PRESENCIADO DEL AAAAWESOME SPECTACLE OF ONSLAUGHT TOURNAMENT COMBAT !!! ¡DOS EQUIPOS Y 65 TONELADAS DE BOLAS PARA EL CAUSA VEHICULAR DE LA ARMA DE PARED! ¡ESTÉ AQUÍ PARA LOS AROS LLAMATIVOS, LOS SALTOS DE MONSTRUOS, LA MITAD DE LA SANGRE Y LA LOCURA DE LOS 150 METROS DE ALTA TORRE DE DOOM! ESTAR ALLÍ !!!"
+
+msgid "MessageTrigger1.Message"
+msgstr "ha completado el Desafío La Leche"
+
+msgid "MessageTrigger10.Message"
+msgstr "ha completado el Desafío Carnaval de Sangre"
+
+msgid "MessageTrigger11.Message"
+msgstr "¡Completados todos los Desafíos!"
+
+msgid "MessageTrigger12.Message"
+msgstr "ha completado todos los Desafíos"
+
+msgid "MessageTrigger2.Message"
+msgstr "¡Desafío La Leche!"
+
+msgid "MessageTrigger3.Message"
+msgstr "Desafío Preferido de Ben"
+
+msgid "MessageTrigger4.Message"
+msgstr "ha completado el Desafío Preferido de Ben"
+
+msgid "MessageTrigger5.Message"
+msgstr "¡Desafío Unreal!"
+
+msgid "MessageTrigger6.Message"
+msgstr "ha completado el Desafío Unreal"
+
+msgid "MessageTrigger7.Message"
+msgstr "¡Desafío Superdestructivo!"
+
+msgid "MessageTrigger8.Message"
+msgstr "ha completado el Desafío Superdestructivo"
+
+msgid "MessageTrigger9.Message"
+msgstr "¡Desafío Carnaval de Sangre!"
+
+msgid "Volume10.LocationName"
+msgstr "Base Roja"
+
+msgid "Volume11.LocationName"
+msgstr "Base Azul"
+
+msgid "Volume12.LocationName"
+msgstr "Torre"
+
+msgid "Volume5.LocationName"
+msgstr "Nodo Principal Rojo (3)"
+
+msgid "Volume6.LocationName"
+msgstr "Nodo Principal Azul (2)"
+
+msgid "Volume7.LocationName"
+msgstr "Nodo SudOeste (4)"
+
+msgid "Volume8.LocationName"
+msgstr "Nodo Sudeste"
+
+msgid "Volume9.LocationName"
+msgstr "Nodo Central (1)"
+
+msgid "ZoneInfo1.LocationName"
+msgstr "Exterior"

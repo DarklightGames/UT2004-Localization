@@ -1,0 +1,147 @@
+msgid ""
+msgstr ""
+"Language: en\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain\n"
+"Content-Transfer-Encoding: 8bit; charset=UTF-8\n"
+
+msgid "ASCriticalObjectiveVolume0.LocationName"
+msgstr "Guidance Rocket Switch"
+
+msgid "ASCriticalObjectiveVolume1.LocationName"
+msgstr "Pressure Tanks"
+
+msgid "Action_DISPLAYMESSAGE0.Message"
+msgstr "5..."
+
+msgid "Action_DISPLAYMESSAGE1.Message"
+msgstr "4..."
+
+msgid "Action_DISPLAYMESSAGE2.Message"
+msgstr "3..."
+
+msgid "Action_DISPLAYMESSAGE3.Message"
+msgstr "2..."
+
+msgid "Action_DISPLAYMESSAGE5.Message"
+msgstr "1..."
+
+msgid "Action_DISPLAYMESSAGE6.Message"
+msgstr "Pressure tanks destroyed!"
+
+msgid "DestroyableObjective_SM0.ObjectiveName"
+msgstr "SAM Launcher 1"
+
+msgid "DestroyableObjective_SM0.DestructionMessage"
+msgstr "SAM Launcher 1 Destroyed!"
+
+msgid "DestroyableObjective_SM0.ObjectiveDescription"
+msgstr "Destroy the SAM launcher to allow the dropship to land."
+
+msgid "DestroyableObjective_SM0.Objective_Info_Attacker"
+msgstr "Destroy SAM Launcher 1"
+
+msgid "DestroyableObjective_SM0.Objective_Info_Defender"
+msgstr "Protect SAM Launcher 1"
+
+msgid "DestroyableObjective_SM1.ObjectiveName"
+msgstr "SAM Launcher 2"
+
+msgid "DestroyableObjective_SM1.DestructionMessage"
+msgstr "SAM Launcher 2 Destroyed!"
+
+msgid "DestroyableObjective_SM1.ObjectiveDescription"
+msgstr "Destroy SAM Launcher to allow the dropship to land."
+
+msgid "DestroyableObjective_SM1.Objective_Info_Attacker"
+msgstr "Destroy SAM Launcher 2"
+
+msgid "DestroyableObjective_SM1.Objective_Info_Defender"
+msgstr "Protect SAM Launcher 2"
+
+msgid "HoldObjective0.ObjectiveName"
+msgstr "Main Rocket Launch Switch"
+
+msgid "HoldObjective0.DestructionMessage"
+msgstr "Rocket Launched!"
+
+msgid "HoldObjective0.ObjectiveDescription"
+msgstr "Launch the Main Rocket."
+
+msgid "HoldObjective0.Objective_Info_Attacker"
+msgstr "Launch the Main Rocket"
+
+msgid "HoldObjective0.Objective_Info_Defender"
+msgstr "Defend the Main Rocket Switch"
+
+msgid "HoldObjective1.ObjectiveName"
+msgstr "Guidance Rocket"
+
+msgid "HoldObjective1.DestructionMessage"
+msgstr "Guidance Rocket Launched!"
+
+msgid "HoldObjective1.ObjectiveDescription"
+msgstr "Launch the Guidance Rocket, it is required for a successful launch of the main rocket."
+
+msgid "HoldObjective1.Objective_Info_Attacker"
+msgstr "Launch the Guidance Rocket"
+
+msgid "HoldObjective1.Objective_Info_Defender"
+msgstr "Defend the Guidance Rocket"
+
+msgid "HoldObjective5.ObjectiveName"
+msgstr "DockObjective"
+
+msgid "HoldObjective5.DestructionMessage"
+msgstr "The explosives are in place!"
+
+msgid "HoldObjective5.ObjectiveDescription"
+msgstr "Place explosives on the pressure tanks to reduce hydraulic pressure and open the security door."
+
+msgid "HoldObjective5.Objective_Info_Attacker"
+msgstr "Place explosives on the pressure tanks"
+
+msgid "HoldObjective5.Objective_Info_Defender"
+msgstr "Defend the pressure tanks"
+
+msgid "LevelInfo0.Title"
+msgstr "Thrust"
+
+msgid "LevelInfo0.LocationName"
+msgstr "Outside"
+
+msgid "LevelSummary.Title"
+msgstr "Thrust"
+
+msgid "LevelSummary.Description"
+msgstr "A recreation of the infamous destruction of the Saturn IX PCNR rocket where a crack team of anti-N.E.G. rebels stormed the launch facility and scuttled the rocket by launching it unguided and half-fueled."
+
+msgid "SceneSubtitles0.SubTitles<0>"
+msgstr "This scenario recreates the premature launching of the half-fueled Saturn IX rocket by anti-N.E.G. rebels."
+
+msgid "SceneSubtitles0.SubTitles<1>"
+msgstr "First, your team must toggle the switch on the roof of this small building to launch the Guidance Rocket, which serves as a necessary navigational beacon for the Main Rocket."
+
+msgid "SceneSubtitles0.SubTitles<2>"
+msgstr "If you wish, you may choose to secure the auxiliary landing pad by destroying two these SAM launchers. If the SAM site is destroyed, your team then may spawn at the landing pad, and an airstrike will drastically weaken the enemy defenses at your next objective."
+
+msgid "SceneSubtitles0.SubTitles<3>"
+msgstr "Place and detonate explosives on the hydraulic pressure tanks. This will open all base doors, and allow access to the facility's main control room."
+
+msgid "SceneSubtitles0.SubTitles<4>"
+msgstr "Finally, you will need to activate the launch switch inside Mission Control before final fueling is complete.  This will scuttle the Main Rocket into an improper launch orbit."
+
+msgid "Volume0.LocationName"
+msgstr "SAM Platform"
+
+msgid "ZoneInfo0.LocationName"
+msgstr "Outside"
+
+msgid "ZoneInfo1.LocationName"
+msgstr "Guidance Rocket Building"
+
+msgid "ZoneInfo2.LocationName"
+msgstr "Defender Spawn in Rocker Building"
+
+msgid "ZoneInfo3.LocationName"
+msgstr "Rocket Control Room"

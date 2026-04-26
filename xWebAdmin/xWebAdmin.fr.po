@@ -1,0 +1,357 @@
+msgid ""
+msgstr ""
+"Language: fr\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain\n"
+"Content-Transfer-Encoding: 8bit; charset=UTF-8\n"
+
+msgid "Public.Object.Name"
+msgstr "XWebAdmin.UnrealAdminPage"
+
+msgid "Public.Object.Class"
+msgstr "Class"
+
+msgid "Public.Object.MetaClass"
+msgstr "XWebAdmin.WebSkin"
+
+msgid "ClassicUT.DisplayName"
+msgstr "UT classique"
+
+msgid "UT2K3Skin.DisplayName"
+msgstr "UT2K4 Standard"
+
+msgid "UT2K3Stats.DisplayName"
+msgstr "Stats UT2K3"
+
+msgid "UTServerAdmin.Accept"
+msgstr "Accepter"
+
+msgid "UTServerAdmin.Deny"
+msgstr "Refuser"
+
+msgid "UTServerAdmin.Update"
+msgstr "M.à.j."
+
+msgid "UTServerAdmin.Custom"
+msgstr "Perso."
+
+msgid "UTServerAdmin.Error"
+msgstr "Erreur"
+
+msgid "UTServerAdmin.NoneText"
+msgstr "Rien"
+
+msgid "UTServerAdmin.SwitchText"
+msgstr "Changer"
+
+msgid "UTServerAdmin.DeleteText"
+msgstr "Suppr."
+
+msgid "UTServerAdmin.NewText"
+msgstr "Nouv."
+
+msgid "UTServerAdmin.Edit"
+msgstr "Modif."
+
+msgid "UTServerAdmin.WaitTitle"
+msgstr "Un instant..."
+
+msgid "UTServerAdmin.MapChanging"
+msgstr "Le serveur change de maps. Ceci peut demander 10-15 secondes."
+
+msgid "UTServerAdmin.MapChangingTo"
+msgstr "Le serveur passe à la map %MapName%. Ceci peut demander 10-15 secondes."
+
+msgid "UTServerAdmin.AccessDeniedText"
+msgstr "Accès refusé"
+
+msgid "UTServerAdmin.ErrorAuthenticating"
+msgstr "Exception intervenue durant l'authentification !"
+
+msgid "UTServerAdmin.NoPrivs"
+msgstr "Privilèges insuffisants pour consulter cette page."
+
+msgid "UTServerAdmin.LoadingGames"
+msgstr "Chargement types de jeu"
+
+msgid "UTServerAdmin.LoadingMaps"
+msgstr "Chargement maps disponibles"
+
+msgid "UTServerAdmin.Initialized"
+msgstr "Initialisation de %class% sur le port %port%"
+
+msgid "UnrealAdminPage.DisplayName"
+msgstr "Page admin Unreal"
+
+msgid "WebSkin.DisplayName"
+msgstr "SomeSkin"
+
+msgid "xWebQueryAdmins.NoteUserHomePage"
+msgstr "Bienvenue à la gestion admin. &amp; groupes"
+
+msgid "xWebQueryAdmins.NoteAccountPage"
+msgstr "Vous pouvez ici changer votre code si besoin est. Vous pouvez aussi voir les privilèges qui vous ont été accordés par votre gestionnaire."
+
+msgid "xWebQueryAdmins.NoteUserAddPage"
+msgstr "En tant qu'administrateur de ce serveur, vous pouvez créer d'autres admin. et leur accorder des privilèges. Vérifiez que le code affecté au nouvel admin. est difficile à pirater."
+
+msgid "xWebQueryAdmins.NoteUserEditPage"
+msgstr "En tant qu'administrateur de ce serveur, vous pouvez modifier les infos et privilèges d'un autre admin. que vous pouvez gérer."
+
+msgid "xWebQueryAdmins.NoteUsersBrowsePage"
+msgstr "Vous pouvez voir ici les autres admin. que vous pouvez gérer et modifier leurs affectations de privilèges et groupes."
+
+msgid "xWebQueryAdmins.NoteGroupAddPage"
+msgstr "Vous pouvez créer de nouveaux groupes qui auront un ensemble commun de privilèges. Les groupes servent à accorder les mêmes privilèges à plusieurs admin."
+
+msgid "xWebQueryAdmins.NoteGroupEditPage"
+msgstr "Vous pouvez modifier les privilèges affectés à ce groupe. Note : vous ne pouvez modifier que les privilèges dont vous disposez."
+
+msgid "xWebQueryAdmins.NoteGroupsBrowsePage"
+msgstr "Vous pouvez voir ici tous les groupes que vous pouvez gérer. Cliquez sur un groupe pour le modifier."
+
+msgid "xWebQueryAdmins.NoteGroupAccessPage"
+msgstr "Vous pouvez décider ici des groupes dont fera partie l'admin. sélectionné. Ceci déterminera ses privilèges de base."
+
+msgid "xWebQueryAdmins.NoteMGroupAccessPage"
+msgstr "Vous pouvez définir ici quels groupes cet admin. pourra gérer. Il pourra affecter d'autres admin. à ce groupe."
+
+msgid "xWebQueryAdmins.NameText"
+msgstr "Nom "
+
+msgid "xWebQueryAdmins.Deleting"
+msgstr "suppression"
+
+msgid "xWebQueryAdmins.Group"
+msgstr "groupe"
+
+msgid "xWebQueryAdmins.Groups"
+msgstr "Groupes"
+
+msgid "xWebQueryAdmins.User"
+msgstr "utilisateur"
+
+msgid "xWebQueryAdmins.Modify"
+msgstr "modifier"
+
+msgid "xWebQueryAdmins.Managed"
+msgstr "Géré(s)"
+
+msgid "xWebQueryAdmins.Privileges"
+msgstr "Privilèges"
+
+msgid "xWebQueryAdmins.SecurityLevel"
+msgstr "Niveau sécurité"
+
+msgid "xWebQueryAdmins.AdminPageTitle"
+msgstr "Gestion utilisateur &amp; groupes"
+
+msgid "xWebQueryAdmins.AdminHomeTitle"
+msgstr "Page d'accueil admin."
+
+msgid "xWebQueryAdmins.AdminAccountTitle"
+msgstr "Compte"
+
+msgid "xWebQueryAdmins.BrowseUsersTitle"
+msgstr "Défil. utilisateurs dispo."
+
+msgid "xWebQueryAdmins.BrowseGroupsTitle"
+msgstr "Défil. groupes dispo."
+
+msgid "xWebQueryAdmins.AddUserTitle"
+msgstr "Ajouter nouv. administrateur"
+
+msgid "xWebQueryAdmins.AddUserButton"
+msgstr "Ajouter admin."
+
+msgid "xWebQueryAdmins.AddGroupTitle"
+msgstr "Ajouter nouv. groupe administration"
+
+msgid "xWebQueryAdmins.AddGroupButton"
+msgstr "Ajouter groupe"
+
+msgid "xWebQueryAdmins.EditUserTitle"
+msgstr "Modifier administrateur"
+
+msgid "xWebQueryAdmins.EditUserButton"
+msgstr "Modifier admin."
+
+msgid "xWebQueryAdmins.EditGroupTitle"
+msgstr "Modifier groupe administration"
+
+msgid "xWebQueryAdmins.EditGroupButton"
+msgstr "Modifier groupe"
+
+msgid "xWebQueryAdmins.ModifyUserGroup"
+msgstr "Modifier groupes pour"
+
+msgid "xWebQueryAdmins.ModifyMUserGroup"
+msgstr "Modifier groupes gérés pour"
+
+msgid "xWebQueryAdmins.UserRemoved"
+msgstr "Utilisateur %UserName% retiré !"
+
+msgid "xWebQueryAdmins.GroupRemoved"
+msgstr "Groupe %GroupName% retiré !"
+
+msgid "xWebQueryAdmins.AdminNotFound"
+msgstr "Admin. introuvable"
+
+msgid "xWebQueryAdmins.GroupNotFound"
+msgstr "Groupe introuvable"
+
+msgid "xWebQueryAdmins.PrivTitle"
+msgstr "Privilèges insuffisants"
+
+msgid "xWebQueryAdmins.NoneText"
+msgstr "*** Néant ***"
+
+msgid "xWebQueryAdmins.NoneItemText"
+msgstr "** Pas de %Item%s à lister **"
+
+msgid "xWebQueryAdmins.PasswordError"
+msgstr "Code avec caractères incorrects ou inférieur à 6 caractères."
+
+msgid "xWebQueryAdmins.InsufficientPrivs"
+msgstr "%Action% ce %Item% est impossible avec vos privilèges."
+
+msgid "xWebQueryAdmins.InvalidItem"
+msgstr "Nom de %Item% indiqué incorrect !"
+
+msgid "xWebQueryAdmins.InvalidCharacters"
+msgstr "Caractères incorrects dans nom de %Item% !"
+
+msgid "xWebQueryAdmins.NameExists"
+msgstr "Nom unique obligatoire pour"
+
+msgid "xWebQueryAdmins.YouMustSelect"
+msgstr "Vous devez choisir un"
+
+msgid "xWebQueryAdmins.DoesNotExist"
+msgstr "%Item% sélectionné inexistant !"
+
+msgid "xWebQueryAdmins.CouldNotCreate"
+msgstr "Erreur exceptionnelle à la création de"
+
+msgid "xWebQueryAdmins.NegSecLevel"
+msgstr "Niveau de sécurité négatif incorrect !"
+
+msgid "xWebQueryAdmins.CannotAssignHigher"
+msgstr "Impossible d'affecter un niveau de sécurité supérieur au vôtre"
+
+msgid "xWebQueryAdmins.CannotAssignPrivs"
+msgstr "Vous ne pouvez pas affecter de privilèges"
+
+msgid "xWebQueryCurrent.BadGameType"
+msgstr "Type de partie non pris en charge"
+
+msgid "xWebQueryCurrent.CurrentLinks[0]"
+msgstr "Partie en cours"
+
+msgid "xWebQueryCurrent.CurrentLinks[1]"
+msgstr "Liste joueurs"
+
+msgid "xWebQueryCurrent.CurrentLinks[2]"
+msgstr "Console serv."
+
+msgid "xWebQueryCurrent.CurrentLinks[3]"
+msgstr "Variantes"
+
+msgid "xWebQueryCurrent.CurrentLinks[4]"
+msgstr "Bots"
+
+msgid "xWebQueryCurrent.CurrentLinks[5]"
+msgstr "Relancer map"
+
+msgid "xWebQueryCurrent.NoBotsTitle"
+msgstr "Bots indisponibles"
+
+msgid "xWebQueryCurrent.KickButtonText[0]"
+msgstr "Ejecter"
+
+msgid "xWebQueryCurrent.KickButtonText[1]"
+msgstr "Bannir"
+
+msgid "xWebQueryCurrent.KickButtonText[2]"
+msgstr "Eject./bann."
+
+msgid "xWebQueryCurrent.NoPlayersConnected"
+msgstr "Aucun joueur connecté"
+
+msgid "xWebQueryCurrent.SelectedMutators"
+msgstr "Variantes sélect."
+
+msgid "xWebQueryCurrent.PickMutators"
+msgstr "Sélect. variantes souhaitées"
+
+msgid "xWebQueryCurrent.GameTypeUnsupported"
+msgstr "Le type de partie %GameType% n'emploie pas les bots standards."
+
+msgid "xWebQueryCurrent.NoBots"
+msgstr "Impossible d'ajouter des bots en cas de connexion aux stats mondiales."
+
+msgid "xWebQueryCurrent.Added"
+msgstr "ajouté(s)."
+
+msgid "xWebQueryCurrent.Removed"
+msgstr "retiré(s)."
+
+msgid "xWebQueryCurrent.BotStatus"
+msgstr "bots ont été %Action%"
+
+msgid "xWebQueryCurrent.SingleBotStatus"
+msgstr "bot a été %Action%"
+
+msgid "xWebQueryCurrent.ConsoleUserlist"
+msgstr "Obtenir ou définir des comptes admin. et groupes est interdit via la console webadmin. Cette action a été enregistrée."
+
+msgid "xWebQueryCurrent.NoteGamePage"
+msgstr "Vous pouvez voir et sélectionner des maps d'autres types de partie grâce à la boîte de dialogue. Sélectionner des maps d'autres types de partie basculera le serveur sur ce type de partie."
+
+msgid "xWebQueryCurrent.NotePlayersPage"
+msgstr "Pour voir l'ID mondiale des joueurs connectés, donnez la valeur True à bBanbyID dans la section [Engine.AccessControl] de votre fichier ini. On ne peut pas bannir les bots."
+
+msgid "xWebQueryCurrent.NoteConsolePage"
+msgstr "Vous pouvez communiquer avec les joueurs de la partie en saisissant du texte dans la case de texte puis en cliquant sur Envoyer. Vous pouvez aussi saisir des commandes de console pour contrôler le serveur. Les messages du jeu sont affichés dans la fenêtre de journal, à l'exception des messages d'équipe."
+
+msgid "xWebQueryCurrent.NoteMutatorsPage"
+msgstr "Sélectionnez les variantes à utiliser lors de la relance de la connexion du serveur."
+
+msgid "xWebQueryCurrent.NoteBotsPage"
+msgstr "Une fois la partie lancée, vous ne pouvez ajouter que des bots. L'ajout de bots a un effet adverse sur le paramètre MinPlayers et peut en modifier la valeur. Si les stats sont activées, vous ne pouvez ajouter des bots que si la partie en compte déjà."
+
+msgid "xWebQueryDefaults.DefaultsMapsLink"
+msgstr "Maps"
+
+msgid "xWebQueryDefaults.DefaultsIPPolicyLink"
+msgstr "Polit. d'accès"
+
+msgid "xWebQueryDefaults.DefaultsRestartLink"
+msgstr "Relancer niveau"
+
+msgid "xWebQueryDefaults.IDBan"
+msgstr "(Bann. global)"
+
+msgid "xWebQueryDefaults.DefaultsVotingGameConfigLink"
+msgstr "Config. partie - vote"
+
+msgid "xWebQueryDefaults.ActiveMapNotFound"
+msgstr "Map active introuvable :"
+
+msgid "xWebQueryDefaults.InactiveMapNotFound"
+msgstr "Map inactive introuvable :"
+
+msgid "xWebQueryDefaults.CannotModify"
+msgstr "** Impossible de modifier des paramètres dans cette section **"
+
+msgid "xWebQueryDefaults.NoteMapsPage"
+msgstr "Pour sauvegarder les modifications d'une liste de maps, cliquez sur le bouton de sauvegarde. Pour appliquer la liste de maps sélectionnée à la rotation de maps du serveur, cliquez sur le bouton Utiliser."
+
+msgid "xWebQueryDefaults.NoteRulesPage"
+msgstr "Les paramètres de jeu configurables peuvent être modifiés dans cette page. Certains peuvent affecter plusieurs types de partie."
+
+msgid "xWebQueryDefaults.NotePolicyPage"
+msgstr "Tout joueur banni sera automatiquement ajouté à cette liste. Vous ne pourrez ajouter que des bannissements manuels d'adresses IP."
+
+msgid "xWebQueryDefaults.NoteVotingGameConfigPage"
+msgstr "Les configurations de partie pour vote de map peuvent être modifiées sur cette page."

@@ -1,0 +1,147 @@
+msgid ""
+msgstr ""
+"Language: es\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain\n"
+"Content-Transfer-Encoding: 8bit; charset=UTF-8\n"
+
+msgid "ASCriticalObjectiveVolume0.LocationName"
+msgstr "Interruptor de Cohete de Orientación"
+
+msgid "ASCriticalObjectiveVolume1.LocationName"
+msgstr "Tanques de Presión"
+
+msgid "Action_DISPLAYMESSAGE0.Message"
+msgstr "5..."
+
+msgid "Action_DISPLAYMESSAGE1.Message"
+msgstr "4..."
+
+msgid "Action_DISPLAYMESSAGE2.Message"
+msgstr "3..."
+
+msgid "Action_DISPLAYMESSAGE3.Message"
+msgstr "2..."
+
+msgid "Action_DISPLAYMESSAGE5.Message"
+msgstr "1..."
+
+msgid "Action_DISPLAYMESSAGE6.Message"
+msgstr "¡Tanques de Presión Destruidos!"
+
+msgid "DestroyableObjective_SM0.ObjectiveName"
+msgstr "Lanzador SAM 1"
+
+msgid "DestroyableObjective_SM0.DestructionMessage"
+msgstr "¡Lanzador SAM 1 destruido!"
+
+msgid "DestroyableObjective_SM0.ObjectiveDescription"
+msgstr "Destruye el Lanzador SAM para permitir que la nave aterrice."
+
+msgid "DestroyableObjective_SM0.Objective_Info_Attacker"
+msgstr "Destruye el Lanzador SAM 1"
+
+msgid "DestroyableObjective_SM0.Objective_Info_Defender"
+msgstr "Protege el Lanzador SAM 1"
+
+msgid "DestroyableObjective_SM1.ObjectiveName"
+msgstr "Lanzador SAM 2"
+
+msgid "DestroyableObjective_SM1.DestructionMessage"
+msgstr "¡Lanzador SAM 2 destruido!"
+
+msgid "DestroyableObjective_SM1.ObjectiveDescription"
+msgstr "Destruye el Lanzador SAM para permitir que la nave aterrice."
+
+msgid "DestroyableObjective_SM1.Objective_Info_Attacker"
+msgstr "Destruye el Lanzador SAM 2"
+
+msgid "DestroyableObjective_SM1.Objective_Info_Defender"
+msgstr "Protege el Lanzador SAM 2"
+
+msgid "HoldObjective0.ObjectiveName"
+msgstr "Interruptor Principal de Lanzamiento de Cohetes"
+
+msgid "HoldObjective0.DestructionMessage"
+msgstr "¡El Cohete ha sido Lanzado!"
+
+msgid "HoldObjective0.ObjectiveDescription"
+msgstr "Lanza el Cohete Principal"
+
+msgid "HoldObjective0.Objective_Info_Attacker"
+msgstr "Lanza el Cohete Principal"
+
+msgid "HoldObjective0.Objective_Info_Defender"
+msgstr "Defiende el Interruptor Principal del Cohete"
+
+msgid "HoldObjective1.ObjectiveName"
+msgstr "Cohete de Orientación"
+
+msgid "HoldObjective1.DestructionMessage"
+msgstr "¡Cohete de Orientación Lanzado!"
+
+msgid "HoldObjective1.ObjectiveDescription"
+msgstr "Lanza el Cohete de Orientación, es necesario para que el cohete principal sea lanzado exitosamente."
+
+msgid "HoldObjective1.Objective_Info_Attacker"
+msgstr "Lanza el Cohete de Orientación"
+
+msgid "HoldObjective1.Objective_Info_Defender"
+msgstr "Defiende el Cohete de Orientación"
+
+msgid "HoldObjective5.ObjectiveName"
+msgstr "Objetivo de Dique"
+
+msgid "HoldObjective5.DestructionMessage"
+msgstr "¡Los explosivos están en su lugar!"
+
+msgid "HoldObjective5.ObjectiveDescription"
+msgstr "Coloque explosivos en los tanques de presión para reducir la presión hidráulica y abra la puerta de seguridad."
+
+msgid "HoldObjective5.Objective_Info_Attacker"
+msgstr "Coloca explosivos en los tanques de presión"
+
+msgid "HoldObjective5.Objective_Info_Defender"
+msgstr "Defiende los tanques de presión"
+
+msgid "LevelInfo0.Title"
+msgstr "Lanzamiento"
+
+msgid "LevelInfo0.LocationName"
+msgstr "Afueras"
+
+msgid "LevelSummary.Title"
+msgstr "Lanzamiento"
+
+msgid "LevelSummary.Description"
+msgstr "Una recreación de la infame destrucción del cohete Saturn IX PCNR, en la cual un equipo de rebeldes anti-N.G.T. irrumpió en la instalación de lanzamiento y hundió el cohete lanzándolo sin guía y con la mitad de combustible."
+
+msgid "SceneSubtitles0.SubTitles<0>"
+msgstr "Este escenario recrea el lanzamiento prematuro del cohete Saturn IX, con su tanque a medio llenar, por parte de fuerzas rebeldes anti-N.G.T."
+
+msgid "SceneSubtitles0.SubTitles<1>"
+msgstr "Primero, deberás activar el interruptor en el techo de este pequeño edificio para lanzar el Cohete de Orientación, el cual oficia de guía necesaria para el Cohete Principal."
+
+msgid "SceneSubtitles0.SubTitles<2>"
+msgstr "Opcionalmente, quizás quieras activar la bahía de aterrizaje alternativa destruyendo estos dos Lanzadores SAM. Si el sitio SAM es destruido, tu equipo entonces podrá reaparecer en la bahía de aterrizaje, y un ataque aéreo debilitará drásticamente las defensas enemigas en el siguiente objetivo."
+
+msgid "SceneSubtitles0.SubTitles<3>"
+msgstr "Deberás colocar y detonar los explosivos en los tanques de presión hidráulicos. Esto abrirá todas las puertas de la base, y permitirá el acceso a la sala principal de controles del edificio."
+
+msgid "SceneSubtitles0.SubTitles<4>"
+msgstr "Finalmente, deberás activar el interruptor de lanzamiento dentro del Control de Misiones antes de que se complete el llenado del tanque. Esto lanzará el Cohete Principal hacia una órbita de lanzamiento no apta."
+
+msgid "Volume0.LocationName"
+msgstr "Plataforma SAM"
+
+msgid "ZoneInfo0.LocationName"
+msgstr "Afueras"
+
+msgid "ZoneInfo1.LocationName"
+msgstr "Edificio de Cohetes de Orientación"
+
+msgid "ZoneInfo2.LocationName"
+msgstr "Aparición de Defensores en el Edificio del Cohete"
+
+msgid "ZoneInfo3.LocationName"
+msgstr "Sala de Control de Cohetes"
