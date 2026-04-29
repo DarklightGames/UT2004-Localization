@@ -5,20 +5,11 @@ msgstr ""
 "Content-Type: text/plain\n"
 "Content-Transfer-Encoding: 8bit; charset=UTF-8\n"
 
-msgid "Public.Object"
-msgstr "(Name=D3DDrv.D3DRenderDevice,Class=Class,MetaClass=Engine.RenderDevice,Autodetect=)"
-
 msgid "Public.Preferences.Caption"
 msgstr "다이렉트3D 지원"
 
 msgid "Public.Preferences.Parent"
 msgstr "렌더링"
-
-msgid "Public.Preferences.Class"
-msgstr "D3DDrv.D3DRenderDevice"
-
-msgid "Public.Preferences.Immediate"
-msgstr "True"
 
 msgid "D3DRenderDevice.ClassCaption"
 msgstr "다이렉트3D 지원"

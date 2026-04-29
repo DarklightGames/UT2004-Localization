@@ -11,9 +11,6 @@ msgstr "Err. critique"
 msgid "Errors.FailedConfigLoad"
 msgstr "%s (échec charg)"
 
-msgid "General.BrowseButton"
-msgstr "..."
-
 msgid "General.UseButton"
 msgstr "Util."
 
@@ -95,9 +92,6 @@ msgstr "Insérez le CD-ROM d'Unreal et appuyez sur OK pour continuer ou Annuler 
 msgid "General.InsertCdTitle"
 msgstr "CD exigé au lancement"
 
-msgid "General.AdvancedOptionsTitle"
-msgstr "Advanced Options"
-
 msgid "General.Low"
 msgstr "Bas"
 
@@ -146,9 +140,6 @@ msgstr "Tapez vos nom et code"
 msgid "IDDIALOG_Password.IDC_Name"
 msgstr "&Nom :"
 
-msgid "IDMENU_NotifyIcon.ID_NotifyIcon"
-msgstr "Menu"
-
 msgid "IDMENU_NotifyIcon.ID_NotifyShowLog"
 msgstr "Console serv. &Unreal"
 
@@ -172,6 +163,3 @@ msgstr "Cop."
 
 msgid "IDDIALOG_CrashBox.IDC_BugReport"
 msgstr "Exp. rapp. bogues"
-
-msgid "IDDIALOG_CrashBox.BugReportURL"
-msgstr "http://mail1.epicgames.com/utbugreport.php3"

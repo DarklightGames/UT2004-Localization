@@ -98,14 +98,8 @@ msgstr "Téléchargement de '%s' interdit"
 msgid "General.Upgrade"
 msgstr "Entrer sur ce serveur exige la dern. mise à jour gratuite d'Unreal dispo. sur le site d'Epic :"
 
-msgid "General.UpgradeURL"
-msgstr "http://www.unreal.com/upgrade"
-
 msgid "General.UpgradeQuestion"
 msgstr "Lancer votre navigateur et rejoindre la page de mise à jour ?"
-
-msgid "General.Version"
-msgstr "Version %i"
 
 msgid "KeyNames.Up"
 msgstr "FLECHE HAUT"
@@ -140,21 +134,6 @@ msgstr "SOURIS Z"
 msgid "KeyNames.MouseW"
 msgstr "SOURIS W"
 
-msgid "KeyNames.JoyX"
-msgstr "JOY X"
-
-msgid "KeyNames.JoyY"
-msgstr "JOY Y"
-
-msgid "KeyNames.JoyZ"
-msgstr "JOY Z"
-
-msgid "KeyNames.JoyU"
-msgstr "JOY U"
-
-msgid "KeyNames.JoyV"
-msgstr "JOY V"
-
 msgid "KeyNames.JoySlider1"
 msgstr "CURS JOY 1"
 
@@ -166,54 +145,6 @@ msgstr "MOLETTE HAUT"
 
 msgid "KeyNames.MouseWheelDown"
 msgstr "MOLETTE BAS"
-
-msgid "KeyNames.Joy1"
-msgstr "JOY 1"
-
-msgid "KeyNames.Joy2"
-msgstr "JOY 2"
-
-msgid "KeyNames.Joy3"
-msgstr "JOY 3"
-
-msgid "KeyNames.Joy4"
-msgstr "JOY 4"
-
-msgid "KeyNames.Joy5"
-msgstr "JOY 5"
-
-msgid "KeyNames.Joy6"
-msgstr "JOY 6"
-
-msgid "KeyNames.Joy7"
-msgstr "JOY 7"
-
-msgid "KeyNames.Joy8"
-msgstr "JOY 8"
-
-msgid "KeyNames.Joy9"
-msgstr "JOY 9"
-
-msgid "KeyNames.Joy10"
-msgstr "JOY 10"
-
-msgid "KeyNames.Joy11"
-msgstr "JOY 11"
-
-msgid "KeyNames.Joy12"
-msgstr "JOY 12"
-
-msgid "KeyNames.Joy13"
-msgstr "JOY 13"
-
-msgid "KeyNames.Joy14"
-msgstr "JOY 14"
-
-msgid "KeyNames.Joy15"
-msgstr "JOY 15"
-
-msgid "KeyNames.Joy16"
-msgstr "JOY 16"
 
 msgid "KeyNames.Space"
 msgstr "ESP."
@@ -229,9 +160,6 @@ msgstr "FIN"
 
 msgid "KeyNames.Home"
 msgstr "DEB."
-
-msgid "KeyNames.Select"
-msgstr "SELECT"
 
 msgid "KeyNames.Print"
 msgstr "IMPR."
@@ -251,36 +179,6 @@ msgstr "SUPPR"
 msgid "KeyNames.Help"
 msgstr "AIDE"
 
-msgid "KeyNames.NumPad0"
-msgstr "NUM 0"
-
-msgid "KeyNames.NumPad1"
-msgstr "NUM 1"
-
-msgid "KeyNames.NumPad2"
-msgstr "NUM 2"
-
-msgid "KeyNames.NumPad3"
-msgstr "NUM 3"
-
-msgid "KeyNames.NumPad4"
-msgstr "NUM 4"
-
-msgid "KeyNames.NumPad5"
-msgstr "NUM 5"
-
-msgid "KeyNames.NumPad6"
-msgstr "NUM 6"
-
-msgid "KeyNames.NumPad7"
-msgstr "NUM 7"
-
-msgid "KeyNames.NumPad8"
-msgstr "NUM 8"
-
-msgid "KeyNames.NumPad9"
-msgstr "NUM 9"
-
 msgid "KeyNames.GreyStar"
 msgstr "ETOILE NUM"
 
@@ -299,14 +197,8 @@ msgstr "NUM."
 msgid "KeyNames.GreySlash"
 msgstr "SLASH NUM"
 
-msgid "KeyNames.Pause"
-msgstr "PAUSE"
-
 msgid "KeyNames.CapsLock"
 msgstr "VERR MAJ"
-
-msgid "KeyNames.Tab"
-msgstr "TAB"
 
 msgid "KeyNames.Enter"
 msgstr "ENTR."
@@ -365,32 +257,14 @@ msgstr "Taille %i Ko, %3.1f%% eff."
 msgid "Progress.ConnectingText"
 msgstr "Connexion (F10 pour annuler) :"
 
-msgid "Progress.ConnectingURL"
-msgstr "%s://%s/%s"
-
 msgid "Progress.CorruptConnect"
 msgstr "Fichiers de jeu incompatibles !"
-
-msgid "Public.Object.Name"
-msgstr "Engine.ExportCacheCommandlet"
-
-msgid "Public.Object.Class"
-msgstr "Class"
-
-msgid "Public.Object.MetaClass"
-msgstr "Core.Commandlet"
 
 msgid "Public.Preferences.Caption"
 msgstr "Paramètres de jeu"
 
 msgid "Public.Preferences.Parent"
 msgstr "Options avancées"
-
-msgid "Public.Preferences.Class"
-msgstr "Engine.GameInfo"
-
-msgid "Public.Preferences.Immediate"
-msgstr "True"
 
 msgid "UpgradeDrivers.OutdatedDrivers"
 msgstr "Les pilotes de carte graphique que vous utilisez sont anciens et risquent de ne pas être compatibles avec le jeu."
@@ -401,12 +275,6 @@ msgstr "Choisissez OUI pour installer des pilotes à jour depuis notre CD et NON
 msgid "UpgradeDrivers.InsertCD"
 msgstr "Veuillez insérer le CD 3 d'Unreal Tournament"
 
-msgid "UpgradeDrivers.NvidiaURL"
-msgstr "http://www.nvidia.com/content/drivers/drivers.asp"
-
-msgid "UpgradeDrivers.AtiURL"
-msgstr "http://www.ati.com/support/driver.html"
-
 msgid "UpgradeDrivers.CDButton"
 msgstr "Mettre à jour depuis le CD"
 
@@ -416,44 +284,23 @@ msgstr "Mettre à jour depuis internet"
 msgid "UpgradeDrivers.cancelButton"
 msgstr "Ne pas mettre à jour"
 
-msgid "MasterMD5Commandlet.HelpCmd"
-msgstr "mastermd5"
-
 msgid "MasterMD5Commandlet.HelpOneLiner"
 msgstr "Manipuler base donn. Master MD5"
 
 msgid "MasterMD5Commandlet.HelpUsage"
 msgstr "mastermd5 [-option..] <param.>"
 
-msgid "MasterMD5Commandlet.HelpWebLink"
-msgstr "http://unreal.epicgames.com/servertips.htm"
-
-msgid "MasterMD5Commandlet.HelpParm[0]"
-msgstr "-c"
-
 msgid "MasterMD5Commandlet.HelpDesc[0]"
 msgstr "Crée nouv. base donn. MD5"
-
-msgid "MasterMD5Commandlet.HelpParm[1]"
-msgstr "-a"
 
 msgid "MasterMD5Commandlet.HelpDesc[1]"
 msgstr "Ajoute nouv. packages à base donn."
 
-msgid "MasterMD5Commandlet.HelpParm[2]"
-msgstr "-s"
-
 msgid "MasterMD5Commandlet.HelpDesc[2]"
 msgstr "Affiche base donn. actuelle."
 
-msgid "MasterMD5Commandlet.HelpParm[3]"
-msgstr "-r"
-
 msgid "MasterMD5Commandlet.HelpDesc[3]"
 msgstr "Oblige révision de toutes entrées de <param>"
-
-msgid "UModUnpackCommandlet.HelpCmd"
-msgstr "umodunpack"
 
 msgid "UModUnpackCommandlet.HelpOneLiner"
 msgstr "Décompr. fichiers UMOD"
@@ -461,17 +308,8 @@ msgstr "Décompr. fichiers UMOD"
 msgid "UModUnpackCommandlet.HelpUsage"
 msgstr "umodunpack [-option] <nomfich>"
 
-msgid "UModUnpackCommandlet.HelpWebLink"
-msgstr "http://unreal.epicgames.com/servertips.htm"
-
-msgid "UModUnpackCommandlet.HelpParm[0]"
-msgstr "-x"
-
 msgid "UModUnpackCommandlet.HelpDesc[0]"
 msgstr "Extraire fich. de <nomfich>"
-
-msgid "UModUnpackCommandlet.HelpParm[1]"
-msgstr "-l"
 
 msgid "UModUnpackCommandlet.HelpDesc[1]"
 msgstr "Présenter fich. de <nomfich> sans extraction"
@@ -485,23 +323,11 @@ msgstr "Serv. partie réseau"
 msgid "ServerCommandlet.HelpUsage"
 msgstr "server map.unr[?game=gametype] [-option...] [param=val]..."
 
-msgid "ServerCommandlet.HelpWebLink"
-msgstr "http://unreal.epicgames.com/servertips.htm"
-
-msgid "ServerCommandlet.HelpParm[0]"
-msgstr "Log"
-
 msgid "ServerCommandlet.HelpDesc[0]"
 msgstr "Indiquer fich. de log à générer"
 
-msgid "ServerCommandlet.HelpParm[1]"
-msgstr "AllAdmin"
-
 msgid "ServerCommandlet.HelpDesc[1]"
 msgstr "Donner priv. admin. à ts joueurs"
-
-msgid "ExportCacheCommandlet.HelpCmd"
-msgstr "exportcache"
 
 msgid "ExportCacheCommandlet.HelpOneLIner"
 msgstr "Mettre à jour les entrées d'enregistrement de cache."
@@ -509,22 +335,10 @@ msgstr "Mettre à jour les entrées d'enregistrement de cache."
 msgid "ExportCacheCommandlet.HelpUsage"
 msgstr "exportcache [-option...] <package.ext> [package.ext...] [destfilename.ucl]"
 
-msgid "ExportCacheCommandlet.HelpWebLink"
-msgstr "http://unreal.epicgames.com/unrealcaching.htm"
-
-msgid "ExportCacheCommandlet.HelpParm[0]"
-msgstr "-a"
-
-msgid "ExportCacheCommandlet.HelpParm[1]"
-msgstr "-y"
-
 msgid "ExportCacheCommandlet.HelpParm[2]"
 msgstr "package.ext"
 
 msgid "ExportCacheCommandlet.HelpParm[3]"
-msgstr "destfilename.ucl"
-
-msgid "ExportCacheCommandlet.HelpParm[4]"
 msgstr "destfilename.ucl"
 
 msgid "ExportCacheCommandlet.HelpDesc[0]"
@@ -674,15 +488,6 @@ msgstr "Cocher cette option pour empêcher les discussions de spectateurs."
 msgid "BroadcastHandler.BHDescText[1]"
 msgstr "Cocher cette option pour séparer les discussions de spectateurs."
 
-msgid "Canvas.TinyFontName"
-msgstr "UT2003Fonts.FontMono"
-
-msgid "Canvas.SmallFontName"
-msgstr "UT2003Fonts.FontMono"
-
-msgid "Canvas.MedFontName"
-msgstr "UT2003Fonts.FontMono800x600"
-
 msgid "ChatRoomMessage.AnonText"
 msgstr "Quelqu'un"
 
@@ -805,9 +610,6 @@ msgstr "Gore total"
 
 msgid "GameInfo.DefaultPlayerName"
 msgstr "Joueur"
-
-msgid "GameInfo.GameName"
-msgstr "Game"
 
 msgid "GameInfo.GIPropsDisplayText[0]"
 msgstr "Compétences bots"
@@ -971,17 +773,11 @@ msgstr " a rejoint la partie en tant que spectateur."
 msgid "GameProfile.PositionName[0]"
 msgstr "AUTO-AFFECT."
 
-msgid "GameProfile.PositionName[1]"
-msgstr "DEFENSE"
-
 msgid "GameProfile.PositionName[2]"
 msgstr "ATTAQUE"
 
 msgid "GameProfile.PositionName[3]"
 msgstr "ERRANT"
-
-msgid "GameProfile.PositionName[4]"
-msgstr "SUPPORT"
 
 msgid "GameReplicationInfo.GRIPropsDisplayText[0]"
 msgstr "Nom serveur"
@@ -1055,12 +851,6 @@ msgstr "Jeu"
 msgid "Info.ServerGroup"
 msgstr "Serveur"
 
-msgid "Info.ChatGroup"
-msgstr "Chat"
-
-msgid "Info.BotsGroup"
-msgstr "Bots"
-
 msgid "Info.MapVoteGroup"
 msgstr "Vote Map"
 
@@ -1081,9 +871,6 @@ msgstr "Le type de partie %gametype% demandé n'a pas pu être chargé."
 
 msgid "MaplistManager.DefaultListExists"
 msgstr "Le type de partie a déjà une liste par défaut !"
-
-msgid "MatSubAction.Desc"
-msgstr "N/A"
 
 msgid "Pickup.PickupMessage"
 msgstr "a pris un objet."
@@ -1127,9 +914,6 @@ msgstr "Fond"
 msgid "SubActionGameSpeed.Desc"
 msgstr "Vitesse de jeu"
 
-msgid "SubActionOrientation.Desc"
-msgstr "Orientation"
-
 msgid "SubActionSceneSpeed.Desc"
 msgstr "Vitesse de scène"
 
@@ -1168,12 +952,6 @@ msgstr "dans un engin"
 
 msgid "Vehicle.VehicleNameString"
 msgstr "Engin"
-
-msgid "VoiceChatReplicationInfo.PublicChannelNames<0>"
-msgstr "Public"
-
-msgid "VoiceChatReplicationInfo.PublicChannelNames<1>"
-msgstr "Local"
 
 msgid "VoiceChatReplicationInfo.VCDisplayText[0]"
 msgstr "Activer discussion orale"

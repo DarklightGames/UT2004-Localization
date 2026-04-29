@@ -161,14 +161,8 @@ msgstr "%s': proprietà '%s' corrotta o mancante"
 msgid "Errors.MisingIni"
 msgstr "File .ini mancante: %s"
 
-msgid "General.Product"
-msgstr "Unreal"
-
 msgid "General.Engine"
 msgstr "Motore di Unreal"
-
-msgid "General.Copyright"
-msgstr "Copyright 2004 Epic Games, Inc."
 
 msgid "General.True"
 msgstr "Vero"
@@ -181,9 +175,6 @@ msgstr "Nessuno"
 
 msgid "General.Yes"
 msgstr "Sì"
-
-msgid "General.No"
-msgstr "No"
 
 msgid "Language.Language"
 msgstr "Italiano"
@@ -203,20 +194,11 @@ msgstr "Caricamento file %s..."
 msgid "Progress.Closing"
 msgstr "Chiusura"
 
-msgid "Public.Object"
-msgstr "(Name=Core.HelloWorldCommandlet,Class=Class,MetaClass=Core.Commandlet)"
-
-msgid "Public.Preferences"
-msgstr "(Caption=\"File System\",Parent=\"Advanced\",Class=Core.System,Immediate=True)"
-
 msgid "Query.OldVersion"
 msgstr "Il file %s è stato salvato da una versione precedente, non compatibile verso il basso con questa. Leggendolo, potrebbe verificarsi un errore e il blocco del programma. Vuoi proseguire lo stesso?"
 
 msgid "Query.Name"
 msgstr "Nome:"
-
-msgid "Query.Password"
-msgstr "Password:"
 
 msgid "Query.PassPrompt"
 msgstr "Inserisci nome e password:"

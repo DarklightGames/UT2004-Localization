@@ -149,12 +149,6 @@ msgstr "유효한 맵(추가 가능)"
 msgid "xExtraPrivs.LoadMsg"
 msgstr "추가 권한이 로드됩니다"
 
-msgid "xExtraPrivs.MainPrivs"
-msgstr "X"
-
-msgid "xExtraPrivs.SubPrivs"
-msgstr "Xb|Xc|Xp|Xs|Xi|Xv|Xm"
-
 msgid "xExtraPrivs.Tags[0]"
 msgstr "기타"
 
@@ -181,12 +175,6 @@ msgstr "매치 설정"
 
 msgid "xGamePrivs.LoadMsg"
 msgstr "맵과 게임 권한이 로드됩니다."
-
-msgid "xGamePrivs.MainPrivs"
-msgstr "M"
-
-msgid "xGamePrivs.SubPrivs"
-msgstr "Mr|Mt|Mm|Ml|Ms|Mu|Mb|Ma"
 
 msgid "xGamePrivs.Tags[0]"
 msgstr "맵/게임 설정사항"
@@ -218,12 +206,6 @@ msgstr "게임 상황"
 msgid "xKickPrivs.LoadMsg"
 msgstr "추방과 금지 권한이 로드됩니다."
 
-msgid "xKickPrivs.MainPrivs"
-msgstr "K"
-
-msgid "xKickPrivs.SubPrivs"
-msgstr "Kp|Kb|Ko"
-
 msgid "xKickPrivs.Tags[0]"
 msgstr "추방/금지"
 
@@ -238,12 +220,6 @@ msgstr "봇을 추방합니다."
 
 msgid "xUserGroupPrivs.LoadMsg"
 msgstr "관리자와 그룹관리가 로드됩니다."
-
-msgid "xUserGroupPrivs.MainPrivs"
-msgstr "A|G"
-
-msgid "xUserGroupPrivs.SubPrivs"
-msgstr "Al|Aa|Ae|Ag|Am|Gl|Ga|Ge"
 
 msgid "xUserGroupPrivs.Tags[0]"
 msgstr "사용자"

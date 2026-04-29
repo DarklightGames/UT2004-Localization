@@ -11,9 +11,6 @@ msgstr "치명적 오류"
 msgid "Errors.FailedConfigLoad"
 msgstr "%s (로딩 실패)"
 
-msgid "General.BrowseButton"
-msgstr "..."
-
 msgid "General.UseButton"
 msgstr "사용"
 
@@ -172,6 +169,3 @@ msgstr "복사"
 
 msgid "IDDIALOG_CrashBox.IDC_BugReport"
 msgstr "버그 리포트 제출"
-
-msgid "IDDIALOG_CrashBox.BugReportURL"
-msgstr "http://mail1.epicgames.com/utbugreport.php3"

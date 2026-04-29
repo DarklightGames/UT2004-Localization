@@ -200,9 +200,6 @@ msgstr "&Eléments :"
 msgid "IDDIALOG_FilerPageComponents.IDC_DiskSpaceFrame"
 msgstr "Espace disque"
 
-msgid "IDDIALOG_FilerPageComponents.IDC_DescriptionFrame"
-msgstr "Description"
-
 msgid "IDDIALOG_FilerPageComponents.IDC_SpaceRequiredMessage"
 msgstr "Requis :"
 
@@ -331,9 +328,6 @@ msgstr "Progression du téléchargement"
 
 msgid "IDDIALOG_AutopatchPageGo.IDC_Manual"
 msgstr "Cliquez ici pour télécharger manuellement la page sur le web"
-
-msgid "IDDIALOG_AutopatchPageGo.ManualDownloadPage"
-msgstr "http://unreal.epicgames.com/ut2004versions.htm"
 
 msgid "IDDIALOG_AutopatchPageGo.CancelText"
 msgstr "Tant que la mise à jour automatique n'aura pas eu lieu, vous ne pourrez jouer qu'en solo ou en réseau local. Vraiment annuler cette mise à jour automatique ?"

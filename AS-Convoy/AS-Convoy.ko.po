@@ -5,12 +5,6 @@ msgstr ""
 "Content-Type: text/plain\n"
 "Content-Transfer-Encoding: 8bit; charset=UTF-8\n"
 
-msgid "Action_DISPLAYMESSAGE10.Message"
-msgstr "2..."
-
-msgid "Action_DISPLAYMESSAGE11.Message"
-msgstr "1..."
-
 msgid "Action_DISPLAYMESSAGE12.Message"
 msgstr "지금 문을 여십시오!"
 
@@ -19,15 +13,6 @@ msgstr "공격자들이 수리 상선에 침투하였습니다!"
 
 msgid "Action_DISPLAYMESSAGE6.Message"
 msgstr "공격자들이 무기 트레일러에 도달하였습니다!"
-
-msgid "Action_DISPLAYMESSAGE7.Message"
-msgstr "5..."
-
-msgid "Action_DISPLAYMESSAGE8.Message"
-msgstr "4..."
-
-msgid "Action_DISPLAYMESSAGE9.Message"
-msgstr "3..."
 
 msgid "HoldObjective1.DestructionMessage"
 msgstr "전방 무기 은닉처에 도달했습니다"

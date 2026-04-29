@@ -11,9 +11,6 @@ msgstr "Errore critico"
 msgid "Errors.FailedConfigLoad"
 msgstr "%s (caricamento fallito)"
 
-msgid "General.BrowseButton"
-msgstr "..."
-
 msgid "General.UseButton"
 msgstr "Usa"
 
@@ -95,9 +92,6 @@ msgstr "Inserisci il CD-ROM di Unreal nel relativo lettore e clicca su 'OK' per 
 msgid "General.InsertCdTitle"
 msgstr "All'avvio serve il CD"
 
-msgid "General.AdvancedOptionsTitle"
-msgstr "Advanced Options"
-
 msgid "General.Low"
 msgstr "Basso"
 
@@ -137,17 +131,11 @@ msgstr "&Unità:"
 msgid "IDDIALOG_Directory.IDC_NetworkButton"
 msgstr "&Rete"
 
-msgid "IDDIALOG_Password.IDC_Password"
-msgstr "&Password:"
-
 msgid "IDDIALOG_Password.IDC_Prompt"
 msgstr "Inserisci nome e password."
 
 msgid "IDDIALOG_Password.IDC_Name"
 msgstr "&Nome:"
-
-msgid "IDMENU_NotifyIcon.ID_NotifyIcon"
-msgstr "Menu"
 
 msgid "IDMENU_NotifyIcon.ID_NotifyShowLog"
 msgstr "Console di &UnrealServer"
@@ -157,9 +145,6 @@ msgstr "Opzioni &avanzate"
 
 msgid "IDMENU_NotifyIcon.ID_NotifyExit"
 msgstr "&Esci da UnrealServer"
-
-msgid "IDMENU_Log.ID_LogFile"
-msgstr "&File"
 
 msgid "IDMENU_Log.ID_LogAdvancedOptions"
 msgstr "Opzioni &avanzate"
@@ -172,6 +157,3 @@ msgstr "Copia"
 
 msgid "IDDIALOG_CrashBox.IDC_BugReport"
 msgstr "Invia rapporto errori"
-
-msgid "IDDIALOG_CrashBox.BugReportURL"
-msgstr "http://mail1.epicgames.com/utbugreport.php3"

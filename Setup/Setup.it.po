@@ -332,9 +332,6 @@ msgstr "Progresso di scaricamento"
 msgid "IDDIALOG_AutopatchPageGo.IDC_Manual"
 msgstr "Clicca qui per raggiungere la pagina Web di scaricamento manuale"
 
-msgid "IDDIALOG_AutopatchPageGo.ManualDownloadPage"
-msgstr "http://unreal.epicgames.com/ut2004versions.htm"
-
 msgid "IDDIALOG_AutopatchPageGo.CancelText"
 msgstr "Finché non avrai completato l'aggiornamento automatico, potrai giocare soltanto a un giocatore o su LAN. Vuoi davvero annullare questo aggiornamento automatico?"
 

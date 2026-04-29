@@ -119,9 +119,6 @@ msgstr "Echec lancement URL"
 msgid "Errors.Warning"
 msgstr "Avert."
 
-msgid "Errors.Question"
-msgstr "Question"
-
 msgid "Errors.OutOfMemory"
 msgstr "Mémoire virtuelle insuffisante. Pour éviter cela, libérez de l'espace sur le disque dur principal."
 
@@ -161,15 +158,6 @@ msgstr "'%s' : Prop. mauv. ou manq. '%s'"
 msgid "Errors.MisingIni"
 msgstr "Fichier ini manq.: %s"
 
-msgid "General.Product"
-msgstr "Unreal"
-
-msgid "General.Engine"
-msgstr "Unreal Engine"
-
-msgid "General.Copyright"
-msgstr "Copyright 2004 Epic Games, Inc."
-
 msgid "General.True"
 msgstr "Vrai"
 
@@ -202,12 +190,6 @@ msgstr "Charg. fich. %s..."
 
 msgid "Progress.Closing"
 msgstr "Fermet."
-
-msgid "Public.Object"
-msgstr "(Name=Core.HelloWorldCommandlet,Class=Class,MetaClass=Core.Commandlet)"
-
-msgid "Public.Preferences"
-msgstr "(Caption=\"File System\",Parent=\"Advanced\",Class=Core.System,Immediate=True)"
 
 msgid "Query.OldVersion"
 msgstr "Le fichier %s a été sauvegardé par une version antérieure incompatible. Sa lecture va probablement échouer et peut causer un plantage. Voulez-vous la tenter ?"

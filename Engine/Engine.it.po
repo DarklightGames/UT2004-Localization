@@ -98,9 +98,6 @@ msgstr "Lo scaricamento di '%s' non è consentito"
 msgid "General.Upgrade"
 msgstr "Per accedere a questo server, ti serve l'ultimo aggiornamento a Unreal, disponibile gratuitamente sul sito Web di Epic:"
 
-msgid "General.UpgradeURL"
-msgstr "http://www.unreal.com/upgrade"
-
 msgid "General.UpgradeQuestion"
 msgstr "Vuoi aprire il tuo browser e raggiungere subito la pagina degli aggiornamenti?"
 
@@ -127,18 +124,6 @@ msgstr "PULSANTE DX MOUSE"
 
 msgid "KeyNames.MiddleMouse"
 msgstr "PULSANTE CENTRALE MOUSE"
-
-msgid "KeyNames.MouseX"
-msgstr "MOUSE X"
-
-msgid "KeyNames.MouseY"
-msgstr "MOUSE Y"
-
-msgid "KeyNames.MouseZ"
-msgstr "MOUSE Z"
-
-msgid "KeyNames.MouseW"
-msgstr "MOUSE W"
 
 msgid "KeyNames.JoyX"
 msgstr "JOYSTICK X"
@@ -227,9 +212,6 @@ msgstr "PAG GIÙ"
 msgid "KeyNames.End"
 msgstr "FINE"
 
-msgid "KeyNames.Home"
-msgstr "HOME"
-
 msgid "KeyNames.Select"
 msgstr "SCEGLI"
 
@@ -305,9 +287,6 @@ msgstr "PAUSA"
 msgid "KeyNames.CapsLock"
 msgstr "BLOCCA MAIUSC"
 
-msgid "KeyNames.Tab"
-msgstr "TAB"
-
 msgid "KeyNames.Enter"
 msgstr "INVIO"
 
@@ -365,32 +344,14 @@ msgstr "Dimensioni %iK, progresso %3.1f%%"
 msgid "Progress.ConnectingText"
 msgstr "Connessione (F10 annulla):"
 
-msgid "Progress.ConnectingURL"
-msgstr "%s://%s/%s"
-
 msgid "Progress.CorruptConnect"
 msgstr "File di gioco non compatibili!"
-
-msgid "Public.Object.Name"
-msgstr "Engine.ExportCacheCommandlet"
-
-msgid "Public.Object.Class"
-msgstr "Class"
-
-msgid "Public.Object.MetaClass"
-msgstr "Core.Commandlet"
 
 msgid "Public.Preferences.Caption"
 msgstr "Impostazioni di gioco"
 
 msgid "Public.Preferences.Parent"
 msgstr "Opzioni avanzate"
-
-msgid "Public.Preferences.Class"
-msgstr "Engine.GameInfo"
-
-msgid "Public.Preferences.Immediate"
-msgstr "True"
 
 msgid "UpgradeDrivers.OutdatedDrivers"
 msgstr "Stai utilizzando i vecchi driver della scheda video che potrebbero non funzionare con il gioco"
@@ -401,12 +362,6 @@ msgstr "Scegli SÌ per installare driver aggiornati dal nostro CD, oppure NO per
 msgid "UpgradeDrivers.InsertCD"
 msgstr "Inserisci il CD 3 di Unreal Tournament"
 
-msgid "UpgradeDrivers.NvidiaURL"
-msgstr "http://www.nvidia.com/content/drivers/drivers.asp"
-
-msgid "UpgradeDrivers.AtiURL"
-msgstr "http://www.ati.com/support/driver.html"
-
 msgid "UpgradeDrivers.CDButton"
 msgstr "Aggiorna da CD"
 
@@ -416,44 +371,23 @@ msgstr "Aggiorna da Internet"
 msgid "UpgradeDrivers.cancelButton"
 msgstr "Non aggiornare"
 
-msgid "MasterMD5Commandlet.HelpCmd"
-msgstr "mastermd5"
-
 msgid "MasterMD5Commandlet.HelpOneLiner"
 msgstr "Manipola il database principale MD5"
 
 msgid "MasterMD5Commandlet.HelpUsage"
 msgstr "mastermd5 [-opzione..] <parametri>"
 
-msgid "MasterMD5Commandlet.HelpWebLink"
-msgstr "http://unreal.epicgames.com/servertips.htm"
-
-msgid "MasterMD5Commandlet.HelpParm[0]"
-msgstr "-c"
-
 msgid "MasterMD5Commandlet.HelpDesc[0]"
 msgstr "Crea un nuovo database MD5"
-
-msgid "MasterMD5Commandlet.HelpParm[1]"
-msgstr "-a"
 
 msgid "MasterMD5Commandlet.HelpDesc[1]"
 msgstr "Aggiunge nuovi pacchetti al database"
 
-msgid "MasterMD5Commandlet.HelpParm[2]"
-msgstr "-s"
-
 msgid "MasterMD5Commandlet.HelpDesc[2]"
 msgstr "Mostra il database attuale"
 
-msgid "MasterMD5Commandlet.HelpParm[3]"
-msgstr "-r"
-
 msgid "MasterMD5Commandlet.HelpDesc[3]"
 msgstr "Forza la revisione di tutte le voci di <parametro>"
-
-msgid "UModUnpackCommandlet.HelpCmd"
-msgstr "umodunpack"
 
 msgid "UModUnpackCommandlet.HelpOneLiner"
 msgstr "Scompatta i file UMOD"
@@ -461,17 +395,8 @@ msgstr "Scompatta i file UMOD"
 msgid "UModUnpackCommandlet.HelpUsage"
 msgstr "umodunpack [-opzione] <nome_file>"
 
-msgid "UModUnpackCommandlet.HelpWebLink"
-msgstr "http://unreal.epicgames.com/servertips.htm"
-
-msgid "UModUnpackCommandlet.HelpParm[0]"
-msgstr "-x"
-
 msgid "UModUnpackCommandlet.HelpDesc[0]"
 msgstr "Estrae file da <nome_file>"
-
-msgid "UModUnpackCommandlet.HelpParm[1]"
-msgstr "-l"
 
 msgid "UModUnpackCommandlet.HelpDesc[1]"
 msgstr "Elenca i file in <nome_file> senza estrarli."
@@ -482,26 +407,11 @@ msgstr "Server"
 msgid "ServerCommandlet.HelpOneLiner"
 msgstr "Server di gioco in rete"
 
-msgid "ServerCommandlet.HelpUsage"
-msgstr "server map.unr[?game=gametype] [-option...] [parm=value]..."
-
-msgid "ServerCommandlet.HelpWebLink"
-msgstr "http://unreal.epicgames.com/servertips.htm"
-
-msgid "ServerCommandlet.HelpParm[0]"
-msgstr "Log"
-
 msgid "ServerCommandlet.HelpDesc[0]"
 msgstr "Specifica il file di registro da generare"
 
-msgid "ServerCommandlet.HelpParm[1]"
-msgstr "AllAdmin"
-
 msgid "ServerCommandlet.HelpDesc[1]"
 msgstr "Conferisce a tutti i giocatori i privilegi di amministratore"
-
-msgid "ExportCacheCommandlet.HelpCmd"
-msgstr "exportcache"
 
 msgid "ExportCacheCommandlet.HelpOneLIner"
 msgstr "Aggiorna l'elenco cache"
@@ -509,32 +419,11 @@ msgstr "Aggiorna l'elenco cache"
 msgid "ExportCacheCommandlet.HelpUsage"
 msgstr "exportcache [-opzione...] <package.ext> [package.ext...] [destfilename.ucl]"
 
-msgid "ExportCacheCommandlet.HelpWebLink"
-msgstr "http://unreal.epicgames.com/unrealcaching.htm"
-
-msgid "ExportCacheCommandlet.HelpParm[0]"
-msgstr "-a"
-
-msgid "ExportCacheCommandlet.HelpParm[1]"
-msgstr "-y"
-
-msgid "ExportCacheCommandlet.HelpParm[2]"
-msgstr "-v"
-
-msgid "ExportCacheCommandlet.HelpParm[3]"
-msgstr "package.ext"
-
-msgid "ExportCacheCommandlet.HelpParm[4]"
-msgstr "destfilename.ucl"
-
 msgid "ExportCacheCommandlet.HelpDesc[0]"
 msgstr "Aggiorna le voci corrispondenti in destfilename.ucl. Aggiungi ogni nuova voce"
 
 msgid "ExportCacheCommandlet.HelpDesc[1]"
 msgstr "Rispondi in automatico SÌ a ogni quesito nel corso della procedura"
-
-msgid "ExportCacheCommandlet.HelpDesc[2]"
-msgstr "Verbose output (to ucc.log)"
 
 msgid "ExportCacheCommandlet.HelpDesc[3]"
 msgstr "Si può specificare il nome del file di destinazione. Se non ne specifichi una, verrà utilizzata l'estensione predefinita per un file di elenco cache"
@@ -673,15 +562,6 @@ msgstr "Attiva questa opzione per impedire agli spettatori di chattare durante l
 
 msgid "BroadcastHandler.BHDescText[1]"
 msgstr "Attiva questa opzione per separare i messaggi di chat degli spettatori da quelli dei giocatori."
-
-msgid "Canvas.TinyFontName"
-msgstr "UT2003Fonts.FontMono"
-
-msgid "Canvas.SmallFontName"
-msgstr "UT2003Fonts.FontMono"
-
-msgid "Canvas.MedFontName"
-msgstr "UT2003Fonts.FontMono800x600"
 
 msgid "ChatRoomMessage.AnonText"
 msgstr "Qualcuno"
@@ -1051,12 +931,6 @@ msgstr "Regole"
 
 msgid "Info.GameGroup"
 msgstr "Partita"
-
-msgid "Info.ServerGroup"
-msgstr "Server"
-
-msgid "Info.ChatGroup"
-msgstr "Chat"
 
 msgid "Info.BotsGroup"
 msgstr "Bot"

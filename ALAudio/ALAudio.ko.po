@@ -5,26 +5,11 @@ msgstr ""
 "Content-Type: text/plain\n"
 "Content-Transfer-Encoding: 8bit; charset=UTF-8\n"
 
-msgid "Public.Object.Name"
-msgstr "ALAudio.ALAudioSubsystem"
-
-msgid "Public.Object.Class"
-msgstr "Class"
-
-msgid "Public.Object.MetaClass"
-msgstr "Engine.AudioSubsystem"
-
 msgid "Public.Preferences.Caption"
 msgstr "오디오"
 
 msgid "Public.Preferences.Parent"
 msgstr "세부 설정"
-
-msgid "Public.Preferences.Class"
-msgstr "ALAudio.ALAudioSubsystem"
-
-msgid "Public.Preferences.Immediate"
-msgstr "True"
 
 msgid "ALAudioSubsystem.ClassCaption"
 msgstr "윈도우용 OpenAL 오디오"
